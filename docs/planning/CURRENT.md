@@ -1,8 +1,8 @@
-# Current work — M313 affect memory and chosen reappraisal
+# Current work — M313 passed; current Affect acceptance continues
 Owner2026-11-30 delegates full current Affect/decision-consumer completion under self-approval.
 M310 memory/M311 evidence/M312 response-execution pass. Production133043a5,0.167-candidate.
 
-## Active card — M313 (2026-11-30)
+## Completed card — M313 (2026-11-30)
 Capabilities: prior affect changes actual recalled experience and later appraisal;
 chosen reappraisal completion changes later hypothetical threat and response;
 privacy, timing, ownership and exact continuation survive both connections.
@@ -59,3 +59,10 @@ Add one diagnostic on captured actual raw/context: compile current versus origin
 with only threshold changed, assert original two nuclei/probabilities return and all
 other nuclei/parameters remain. No native retuning; exact save unchanged by diagnostic,
 full101 finish. Existing1800s/600s budget; forecast extra120s. All original gates remain.
+
+Six original gates and activation diagnostic pass: [M313](ASSEMBLED_CHARACTER_M313_RESULT.md).
+Next: original embarrassment gates on the same current candidate.
+
+| Registry | Current count |
+|---|---|
+| Research obligations | **0 active / 18 conditional / 0 unowned** |

@@ -1,0 +1,216 @@
+Plan df99bf36; original M186/M187 gates; production133043a5 unchanged.
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit"]
+
+EXIT 0; 23.757s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledAffectMemoryCarry.test.ts", "-t", "^carry313 memory", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledAffectMemoryCarry.test.ts > carry313 memory primary affect changes learned retrieval and actual appraisal
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledAffectMemoryCarry.test.ts > carry313 memory primary affect changes learned retrieval and actual appraisal
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledAffectMemoryCarry.test.ts > carry313 memory primary affect changes learned retrieval and actual appraisal
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledAffectMemoryCarry.test.ts > carry313 memory primary affect changes learned retrieval and actual appraisal
+M313 MEMORY PRIOR [{"kind":"text","value":"Known"},{"kind":"list","items":[{"kind":"rational","numerator":"199","denominator":"400"},{"kind":"rational","numerator":"199","denominator":"400"}]}]
+M313 MEMORY PRIOR [{"kind":"text","value":"Known"},{"kind":"list","items":[{"kind":"rational","numerator":"0","denominator":"1"},{"kind":"rational","numerator":"0","denominator":"1"}]}]
+M313 MEMORY PRIOR [{"kind":"text","value":"Known"},{"kind":"list","items":[{"kind":"rational","numerator":"199","denominator":"400"},{"kind":"rational","numerator":"199","denominator":"400"}]}]
+M313 MEMORY RANK {"gain":"599/400","scores":[{"acquisition":"138","base":{"numerator":"1","denominator":"17"},"pull":{"numerator":"64","denominator":"125"},"score":{"numerator":"43857","denominator":"53125"}},{"acquisition":"206","base":{"numerator":"1","denominator":"16"},"pull":{"numerator":"1017","denominator":"2000"},"score":{"numerator":"659183","denominator":"800000"}}],"winner":"10"}
+M313 MEMORY PROBE {"law":"UncontrolledGain","carry":{"at":10,"status":"Known","exposure":"199/400","uncontrolled":"199/400"},"gain":"599/400","scores":[{"at":"10","base":{"numerator":"1","denominator":"17"},"pull":{"numerator":"64","denominator":"125"},"score":{"numerator":"43857","denominator":"53125"}},{"at":"11","base":{"numerator":"1","denominator":"16"},"pull":{"numerator":"1017","denominator":"2000"},"score":{"numerator":"659183","denominator":"800000"}}],"winner":"10","mean":"1/1"}
+M313 MEMORY RANK {"gain":"1/1","scores":[{"acquisition":"138","base":{"numerator":"1","denominator":"17"},"pull":{"numerator":"64","denominator":"125"},"score":{"numerator":"1213","denominator":"2125"}},{"acquisition":"206","base":{"numerator":"1","denominator":"16"},"pull":{"numerator":"1017","denominator":"2000"},"score":{"numerator":"571","denominator":"1000"}}],"winner":"11"}
+M313 MEMORY PROBE {"law":"UncontrolledGain","carry":{"at":10,"status":"Known","exposure":"0/1","uncontrolled":"0/1"},"gain":"1/1","scores":[{"at":"10","base":{"numerator":"1","denominator":"17"},"pull":{"numerator":"64","denominator":"125"},"score":{"numerator":"1213","denominator":"2125"}},{"at":"11","base":{"numerator":"1","denominator":"16"},"pull":{"numerator":"1017","denominator":"2000"},"score":{"numerator":"571","denominator":"1000"}}],"winner":"11","mean":"0/1"}
+M313 MEMORY RANK {"gain":"1/1","scores":[{"acquisition":"138","base":{"numerator":"1","denominator":"17"},"pull":{"numerator":"64","denominator":"125"},"score":{"numerator":"1213","denominator":"2125"}},{"acquisition":"206","base":{"numerator":"1","denominator":"16"},"pull":{"numerator":"1017","denominator":"2000"},"score":{"numerator":"571","denominator":"1000"}}],"winner":"11"}
+M313 MEMORY PROBE {"law":"NoFeedback","carry":{"at":10,"status":"Known","exposure":"199/400","uncontrolled":"199/400"},"gain":"1/1","scores":[{"at":"10","base":{"numerator":"1","denominator":"17"},"pull":{"numerator":"64","denominator":"125"},"score":{"numerator":"1213","denominator":"2125"}},{"at":"11","base":{"numerator":"1","denominator":"16"},"pull":{"numerator":"1017","denominator":"2000"},"score":{"numerator":"571","denominator":"1000"}}],"winner":"11","mean":"0/1"}
+M313 MEMORY PRIMARY PASS current0.167; matched actual history/graph, prior-only gain599/400 vs1, social/joint appraisal1 vs0; zero-calibration observation0.2; stress11=249/0/249 without danger evidence; all queues101
+
+stdout | src/test/assembledAffectMemoryCarry.test.ts > carry313 memory controls distinguish unknown denied and later evidence
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+ ✓ src/test/assembledAffectMemoryCarry.test.ts > carry313 memory primary affect changes learned retrieval and actual appraisal 95168ms
+stdout | src/test/assembledAffectMemoryCarry.test.ts > carry313 memory controls distinguish unknown denied and later evidence
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledAffectMemoryCarry.test.ts > carry313 memory controls distinguish unknown denied and later evidence
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledAffectMemoryCarry.test.ts > carry313 memory controls distinguish unknown denied and later evidence
+M313 MEMORY PRIOR [{"kind":"text","value":"Unavailable"},{"kind":"list","items":[]}]
+M313 MEMORY PRIOR [{"kind":"text","value":"Known"},{"kind":"list","items":[{"kind":"rational","numerator":"199","denominator":"400"},{"kind":"rational","numerator":"199","denominator":"400"}]}]
+M313 MEMORY PRIOR [{"kind":"text","value":"Known"},{"kind":"list","items":[{"kind":"rational","numerator":"199","denominator":"400"},{"kind":"rational","numerator":"199","denominator":"400"}]}]
+M313 MEMORY RANK {"gain":"1/1","scores":[{"acquisition":"135","base":{"numerator":"1","denominator":"17"},"pull":{"numerator":"64","denominator":"125"},"score":{"numerator":"1213","denominator":"2125"}},{"acquisition":"203","base":{"numerator":"1","denominator":"16"},"pull":{"numerator":"1017","denominator":"2000"},"score":{"numerator":"571","denominator":"1000"}}],"winner":"11"}
+M313 MEMORY PROBE {"law":"UncontrolledGain","carry":{"at":10,"status":"Unavailable","exposure":null,"uncontrolled":null},"gain":"1/1","scores":[{"at":"10","base":{"numerator":"1","denominator":"17"},"pull":{"numerator":"64","denominator":"125"},"score":{"numerator":"1213","denominator":"2125"}},{"at":"11","base":{"numerator":"1","denominator":"16"},"pull":{"numerator":"1017","denominator":"2000"},"score":{"numerator":"571","denominator":"1000"}}],"winner":"11","mean":"0/1"}
+M313 MEMORY RANK {"gain":"599/400","scores":[{"acquisition":"138","base":{"numerator":"1","denominator":"17"},"pull":{"numerator":"64","denominator":"125"},"score":{"numerator":"43857","denominator":"53125"}},{"acquisition":"206","base":{"numerator":"1","denominator":"16"},"pull":{"numerator":"1017","denominator":"2000"},"score":{"numerator":"659183","denominator":"800000"}}],"winner":"10"}
+M313 MEMORY PROBE {"law":"UncontrolledGain","carry":{"at":10,"status":"Known","exposure":"199/400","uncontrolled":"199/400"},"gain":"599/400","scores":[{"at":"10","base":{"numerator":"1","denominator":"17"},"pull":{"numerator":"64","denominator":"125"},"score":{"numerator":"43857","denominator":"53125"}},{"at":"11","base":{"numerator":"1","denominator":"16"},"pull":{"numerator":"1017","denominator":"2000"},"score":{"numerator":"659183","denominator":"800000"}}],"winner":"10","mean":"1/1"}
+M313 MEMORY CONTROLS PASS unknown != known-zero; source denied gives no social recall26; current changed appraisal cannot rewrite authentic prior10; full queues101
+
+stdout | src/test/assembledAffectMemoryCarry.test.ts > carry313 memory exact continuation privacy and post-publication rollback
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+ ✓ src/test/assembledAffectMemoryCarry.test.ts > carry313 memory controls distinguish unknown denied and later evidence 90707ms
+stdout | src/test/assembledAffectMemoryCarry.test.ts > carry313 memory exact continuation privacy and post-publication rollback
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledAffectMemoryCarry.test.ts > carry313 memory exact continuation privacy and post-publication rollback
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledAffectMemoryCarry.test.ts > carry313 memory exact continuation privacy and post-publication rollback
+M313 MEMORY RANK {"gain":"599/400","scores":[{"acquisition":"138","base":{"numerator":"1","denominator":"17"},"pull":{"numerator":"64","denominator":"125"},"score":{"numerator":"43857","denominator":"53125"}},{"acquisition":"206","base":{"numerator":"1","denominator":"16"},"pull":{"numerator":"1017","denominator":"2000"},"score":{"numerator":"659183","denominator":"800000"}}],"winner":"10"}
+M313 MEMORY PROBE {"law":"UncontrolledGain","carry":{"at":10,"status":"Known","exposure":"199/400","uncontrolled":"199/400"},"gain":"599/400","scores":[{"at":"10","base":{"numerator":"1","denominator":"17"},"pull":{"numerator":"64","denominator":"125"},"score":{"numerator":"43857","denominator":"53125"}},{"at":"11","base":{"numerator":"1","denominator":"16"},"pull":{"numerator":"1017","denominator":"2000"},"score":{"numerator":"659183","denominator":"800000"}}],"winner":"10","mean":"1/1"}
+M313 MEMORY PERSISTENCE PASS every later state/output/trace/save/run byte repeat and public save12 through101; hidden safe state/output equal; actual publication fault rolls back and recovers exactly
+
+ ✓ src/test/assembledAffectMemoryCarry.test.ts > carry313 memory exact continuation privacy and post-publication rollback 184350ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 5 skipped (8)
+   Start at  08:52:13
+   Duration  436.46s (transform 3.45s, setup 0ms, collect 65.84s, tests 370.23s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 437.018s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledReappraisalCarry.test.ts", "-t", "^carry313 reappraisal", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledReappraisalCarry.test.ts > carry313 reappraisal connection: chosen completion changes later hypothetical threat and grounded choice
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledReappraisalCarry.test.ts > carry313 reappraisal connection: chosen completion changes later hypothetical threat and grounded choice
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+M313 REAPPRAISAL OPERATION {"mode":"3","probabilities":["47/72","23/72","1/36"],"nuclei":[{"task":"cognition","die":"6","base":"1/2"},{"task":"physical-A","die":"4","base":"1/3"},{"task":"physical-B","die":"4","base":"1/3"}],"sources":[{"task":"cognition","role":"1","strength":"1/1"},{"task":"cognition","role":"2","strength":"119/400"},{"task":"physical-A","role":"1","strength":"1/2"},{"task":"physical-A","role":"2","strength":"199/600"},{"task":"physical-B","role":"1","strength":"1/2"}]}
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+M313 REAPPRAISAL OPERATION {"mode":"3","probabilities":["47/72","23/72","1/36"],"nuclei":[{"task":"cognition","die":"6","base":"1/2"},{"task":"physical-A","die":"4","base":"1/3"},{"task":"physical-B","die":"4","base":"1/3"}],"sources":[{"task":"cognition","role":"1","strength":"1/1"},{"task":"cognition","role":"2","strength":"119/400"},{"task":"physical-A","role":"1","strength":"1/2"},{"task":"physical-A","role":"2","strength":"199/600"},{"task":"physical-B","role":"1","strength":"1/2"}]}
+M313 REAPPRAISAL DIAGNOSTIC {"changed":36,"cases":"72","counts":["36","72"],"modes":["3","1"],"probabilities":[["1/2","1/2"],["7/9","2/9"]],"nuclei":[[{"roles":["1/2","0/1","0/1"],"die":"6","standing":"0","situation":"0"},{"roles":["1/2","0/1","0/1"],"die":"6","standing":"0","situation":"0"}],[{"roles":["1/2","0/1","199/799"],"die":"6","standing":"0","situation":"2"},{"roles":["1/2","0/1","0/1"],"die":"6","standing":"0","situation":"0"}]]}
+M313 REAPPRAISAL EXACT {"cases":"72","changed":36,"firstCandidateWins":["36","72"],"probabilities":["36/72","72/72"],"scope":"captured actual contexts; paired uniform faces and fair ties; no seed-pair claim"}
+
+stdout | src/test/assembledReappraisalCarry.test.ts > carry313 reappraisal connection: chosen completion changes later hypothetical threat and grounded choice
+M313 REAPPRAISAL STRESS 0 {"at":"12","level":83}
+M313 REAPPRAISAL STRESS 1 {"at":"12","level":249}
+M313 REAPPRAISAL CONNECTION PASS perceived context means -> chosen operation10 -> frame140 -> later hypothetical appraisal11 -> actual coupled response; stress12 dose0/166; complete101; original conditional semantics agree.
+
+stdout | src/test/assembledReappraisalCarry.test.ts > carry313 reappraisal controls: suppression unknown ineffective and hidden truth
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+ ✓ src/test/assembledReappraisalCarry.test.ts > carry313 reappraisal connection: chosen completion changes later hypothetical threat and grounded choice 104077ms
+stdout | src/test/assembledReappraisalCarry.test.ts > carry313 reappraisal controls: suppression unknown ineffective and hidden truth
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+M313 REAPPRAISAL OPERATION {"mode":"3","probabilities":["47/72","23/72","1/36"],"nuclei":[{"task":"cognition","die":"6","base":"1/2"},{"task":"physical-A","die":"4","base":"1/3"},{"task":"physical-B","die":"4","base":"1/3"}],"sources":[{"task":"cognition","role":"1","strength":"1/1"},{"task":"cognition","role":"2","strength":"119/400"},{"task":"physical-A","role":"1","strength":"1/2"},{"task":"physical-A","role":"2","strength":"199/600"},{"task":"physical-B","role":"1","strength":"1/2"}]}
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledReappraisalCarry.test.ts > carry313 reappraisal controls: suppression unknown ineffective and hidden truth
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledReappraisalCarry.test.ts > carry313 reappraisal controls: suppression unknown ineffective and hidden truth
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledReappraisalCarry.test.ts > carry313 reappraisal controls: suppression unknown ineffective and hidden truth
+M313 REAPPRAISAL CONTROLS PASS NoReappraisal/denied alternative/ineffective benefit; full101; invalid bundle and direct frame input reject.
+
+stdout | src/test/assembledReappraisalCarry.test.ts > carry313 reappraisal persistence privacy and actual frame-write rollback
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+ ✓ src/test/assembledReappraisalCarry.test.ts > carry313 reappraisal controls: suppression unknown ineffective and hidden truth 138299ms
+stdout | src/test/assembledReappraisalCarry.test.ts > carry313 reappraisal persistence privacy and actual frame-write rollback
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledReappraisalCarry.test.ts > carry313 reappraisal persistence privacy and actual frame-write rollback
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+M313 REAPPRAISAL OPERATION {"mode":"3","probabilities":["47/72","23/72","1/36"],"nuclei":[{"task":"cognition","die":"6","base":"1/2"},{"task":"physical-A","die":"4","base":"1/3"},{"task":"physical-B","die":"4","base":"1/3"}],"sources":[{"task":"cognition","role":"1","strength":"1/1"},{"task":"cognition","role":"2","strength":"119/400"},{"task":"physical-A","role":"1","strength":"1/2"},{"task":"physical-A","role":"2","strength":"199/600"},{"task":"physical-B","role":"1","strength":"1/2"}]}
+M313 REAPPRAISAL PERSISTENCE PASS every full state/output/trace/save/run byte repeat/restore9/recovery9->101; every hidden safe prefix; actual frame patch rollback.
+
+ ✓ src/test/assembledReappraisalCarry.test.ts > carry313 reappraisal persistence privacy and actual frame-write rollback 219978ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 5 skipped (8)
+   Start at  08:59:42
+   Duration  529.03s (transform 3.51s, setup 0ms, collect 66.31s, tests 462.35s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 529.606s
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit"]
+
+EXIT 0; 23.594s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledReappraisalCarry.test.ts", "-t", "^carry313 activation", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledReappraisalCarry.test.ts > carry313 activation correspondence on actual operation10
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledReappraisalCarry.test.ts > carry313 activation correspondence on actual operation10
+M313 ACTIVATION PASS same actual raw/context; threshold0 activates weak B relevance1/3; original threshold37/100 restores exact two nuclei and2/3,1/3,0; current47/72,23/72,1/36; no native mutation;full101.
+
+ ✓ src/test/assembledReappraisalCarry.test.ts > carry313 activation correspondence on actual operation10 44342ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 8 skipped (9)
+   Start at  09:09:48
+   Duration  111.35s (transform 3.51s, setup 0ms, collect 66.66s, tests 44.34s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 111.907s
+
+PASS mechanical original M186/M187 body preservation after declared receiving/reader/label substitutions. Extra activation diagnostic separate.
+
+COMMAND ["npm.cmd", "run", "check:boundaries"]
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 3.838s
+
+COMMAND ["npm.cmd", "run", "check:research"]
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: CURRENT obligation counts are stale
+    at file:///C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/scripts/check-research-obligations.mjs:75:1
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.20.0
+
+EXIT 1; 3.883s
+
+COMMAND ["npm.cmd", "run", "check:research"]
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.897s
+
+COMMAND git diff --cached --check
+src/test/assembledReappraisalCarry.test.ts:157: trailing whitespace.
++ 
+EXIT 2; 0.053s
+
+COMMAND git diff --cached --check
+docs/planning/ASSEMBLED_CHARACTER_M313_CHECKS.txt:210: trailing whitespace.
+++ 
+EXIT 2; 0.053s
