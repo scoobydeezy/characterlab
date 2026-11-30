@@ -1,8 +1,9 @@
-# Current work — M311 affect evidence reaches current appraisal and stress
+# Current work — M311 current affect evidence package complete
 Memory12.3 is accepted on0.167 by M310. Next checkpoint:12.5 and decision consumers.
-Owner continuation2026-11-30 starts its first bounded current receiving package.
+[M311 result](ASSEMBLED_CHARACTER_M311_RESULT.md): all four original evidence/stress gates
+pass on0.167, with exact continuation and no production or comparison changes.
 
-## Active card — M311 (2026-11-30)
+## Completed card — M311 (2026-11-30)
 Capability: contradictory permitted evidence changes learned danger, live appraisal,
 and later physical stress; unknown evidence remains unknown and truth stays separated.
 Production133043a5/rules0.167 pinned. Source: original M184 final four acceptance tests,
@@ -39,7 +40,7 @@ MEC003/004/007/008/010/012..019/022, P3-001..005/009 and FND4/6 retain boundarie
 RO003/006/008/010/011/019/020/021 remain scoped and conditional as recorded.
 
 ## Remaining checkpoint
-After M311, current affect response/execution, relief/reappraisal, embarrassment,
+Next: original M185 response/execution on0.167. Relief/reappraisal, embarrassment,
 factorial/scalar/goal/no-ground comparisons and decision consumers remain required.
 Use M190/M191's full acceptance maps; do not replace them with this evidence-source gate.
 M297's0.167 affect-memory gate may be retained only with exact source/criterion mapping.
