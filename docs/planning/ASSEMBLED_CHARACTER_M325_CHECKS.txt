@@ -1,0 +1,158 @@
+Plan831c3f1f; baseaff51837; production133043a5/current0.167. Original tolerance, masked/zero learning, full continuation and phase124 rollback; <=1800s total/600s command. No production/law/scenario change.
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit"]
+
+EXIT 0; 23.535s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledToleranceCarry.test.ts", "-t", "^(tolerance325|continuation325|hidden325) ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledToleranceCarry.test.ts > tolerance325 independent action earns and receives tolerance
+M219 TOLERANCE Reciprocal {"effects":[{"at":4,"magnitude":2,"requested":"40/1","potential":"40/3"},{"at":5,"magnitude":3,"requested":"40/1","potential":"10/1"},{"at":6,"magnitude":4,"requested":"40/1","potential":"8/1"},{"at":7,"magnitude":5,"requested":"40/1","potential":"20/3"}],"views":[{"at":3,"factors":["7/10","5/6","77/120","77/120"],"net":["77/197"]},{"at":5,"factors":["7/10","2/3","7/12","7/12"],"net":["7/19"]},{"at":7,"factors":["7/10","1/3","7/15","7/15"],"net":["7/22"]}]}
+
+stdout | src/test/assembledToleranceCarry.test.ts > tolerance325 independent action earns and receives tolerance
+M219 TOLERANCE Unattenuated {"effects":[{"at":4,"magnitude":2,"requested":"40/1","potential":"40/1"},{"at":5,"magnitude":3,"requested":"40/1","potential":"40/1"},{"at":6,"magnitude":4,"requested":"40/1","potential":"40/1"},{"at":7,"magnitude":5,"requested":"40/1","potential":"40/1"}],"views":[{"at":3,"factors":["7/10","5/6","77/120","77/120"],"net":["77/197"]},{"at":5,"factors":["7/10","1/6","49/120","49/120"],"net":["49/169"]},{"at":7,"factors":["7/10","0/1","7/20","7/20"],"net":["7/27"]}]}
+
+ ✓ src/test/assembledToleranceCarry.test.ts > tolerance325 independent action earns and receives tolerance 169150ms
+ ✓ src/test/assembledToleranceCarry.test.ts > continuation325 earned adaptation and pending receipt 135795ms
+ ✓ src/test/assembledToleranceCarry.test.ts > hidden325 unseen later reserve stays outside cognition 71923ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 34 skipped (37)
+   Start at  15:48:33
+   Duration  441.63s (transform 3.67s, setup 0ms, collect 64.40s, tests 376.87s, environment 0ms, prepare 101ms)
+
+
+EXIT 0; 442.184s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledRewardCarry.test.ts", "-t", "^reward325 masked ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledRewardCarry.test.ts > reward325 masked intoxication keeps whole observer and learning equal
+M325 masked whole observer/held learning/actual execution PASS
+
+ ✓ src/test/assembledRewardCarry.test.ts > reward325 masked intoxication keeps whole observer and learning equal 149467ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 34 skipped (35)
+   Start at  15:56:05
+   Duration  213.38s (transform 3.61s, setup 0ms, collect 63.53s, tests 149.47s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 213.942s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledRewardCarry.test.ts", "-t", "^reward325 observed zero ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledRewardCarry.test.ts > reward325 observed zero changes weak receiving without disclosing physical success
+M325 observed zero/native weak reason/current reference correspondence PASS
+
+ ✓ src/test/assembledRewardCarry.test.ts > reward325 observed zero changes weak receiving without disclosing physical success 141410ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 34 skipped (35)
+   Start at  15:59:47
+   Duration  207.14s (transform 3.84s, setup 0ms, collect 65.31s, tests 141.41s, environment 0ms, prepare 105ms)
+
+
+EXIT 0; 207.711s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledRewardCarry.test.ts", "-t", "^reward325 known-zero learning ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledRewardCarry.test.ts > reward325 known-zero learning repeat and restore exactly
+M325 exact continuation zero PASS
+
+ ✓ src/test/assembledRewardCarry.test.ts > reward325 known-zero learning repeat and restore exactly 209816ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 34 skipped (35)
+   Start at  16:03:23
+   Duration  274.88s (transform 3.65s, setup 0ms, collect 64.66s, tests 209.82s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 275.452s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledRewardRollbackCarry.test.ts", "-t", "^rollback325 ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledRewardRollbackCarry.test.ts > rollback325 repeat prepared restore rollback and closed numeric versions
+M217 PERSISTENCE PASS repeat9, complete prepared9->10, phase124 rollback, closed numeric versions
+
+ ✓ src/test/assembledRewardRollbackCarry.test.ts > rollback325 repeat prepared restore rollback and closed numeric versions 166563ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 32 skipped (33)
+   Start at  16:08:10
+   Duration  231.71s (transform 3.66s, setup 0ms, collect 64.71s, tests 166.56s, environment 0ms, prepare 104ms)
+
+
+EXIT 0; 232.279s
+
+Lossless archive: verified compressed SHA, decoded SHA/length and exact original bytes before index removal; originals remain restored at exact paths.
+[
+  {
+    "path": "docs/planning/ASSEMBLED_CHARACTER_M268_EVIDENCE.json",
+    "bytes": 2504935,
+    "sha256": "c5bf97933df8388cd0cc27b4fc9b0df94b9036adb9e304fd90aeffa0b23d4f18",
+    "archive": {
+      "path": "evidence-archives/ASSEMBLED_CHARACTER_M268_EVIDENCE.json.gz",
+      "bytes": 1795937,
+      "sha256": "1e67e0bb24098f93ad704f60ce66b5930ce2eac60730a65e130bc1fe57914c61"
+    }
+  },
+  {
+    "path": "docs/planning/ASSEMBLED_CHARACTER_M325_REWARD_EVIDENCE.json",
+    "bytes": 1834409,
+    "sha256": "ea9c90a0c81f8f094fb36c83e53ad8e4ad0452534f00dbead42f1bd5ce66d208",
+    "archive": {
+      "path": "evidence-archives/ASSEMBLED_CHARACTER_M325_REWARD_EVIDENCE.json.gz",
+      "bytes": 1323618,
+      "sha256": "af0211c31efd02012f39532790d479e3e736e9c40e9212bd42127267756d072d"
+    }
+  }
+]
+EXIT 0; 0.269s
+
+COMMAND ["node", "--input-type=module", "-e", "import fs from 'node:fs';import {restoreOne} from './scripts/restore-evidence.mjs';const m=JSON.parse(fs.readFileSync('evidence-archives/manifest.json','utf8'));for(const e of m.files.filter(e=>/M268_EVIDENCE|M325_REWARD_EVIDENCE/.test(e.path)))console.log(await restoreOne(process.cwd(),e),e.path);"]
+already verified docs/planning/ASSEMBLED_CHARACTER_M268_EVIDENCE.json
+already verified docs/planning/ASSEMBLED_CHARACTER_M325_REWARD_EVIDENCE.json
+
+EXIT 0; 0.134s
+
+COMMAND ["npm.cmd", "run", "check:boundaries"]
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.121s
+
+COMMAND ["npm.cmd", "run", "check:research"]
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.905s
+
+PASS original native test bodies preserved; production and named historical physical/admission dependencies unchanged; decoded current reward 40190940 bytes hash verified; originals/failures retained in exact archives.
+
+COMMAND git diff --cached --check
+EXIT 0; 0.099s
+
+COMMAND npm.cmd run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+EXIT 0; 0.849s
+PASS preservation, document/artifact limits and staged checks. Verification 1404.480s +30s closing = 1434.480s/1800; longest 442.184s/600.
