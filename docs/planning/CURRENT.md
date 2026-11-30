@@ -50,3 +50,10 @@ Then M191 decision consumers and final original eight-clause map; no further fea
 | Registry | Current count |
 |---|---|
 | Research obligations | **0 active / 18 conditional / 0 unowned** |
+
+M316 amendment: historical0.127 physical prefix has455 fields1/2 (193 bytes), current
+adds3/4 (413). Initial known-absence attempt failed full cross-version byte comparison.
+Keep complete physical equality for current risk/absent at every prefix; separately
+compare legacy common1/2 exactly, assert current extra3/4 unchanged from initial and no
+appraisal physical reads. Keep legacy unmodified, all interval/knowledge/status/consumer
+assertions and full101. New explicit projection helper; retry only failed gate.
