@@ -32,7 +32,7 @@ import {CanonicalValue} from '../substrate/canonicalEncoding';
 // @ts-expect-error Node-only receipt selection.
 import {env} from 'node:process';
 const evidencePackage=env.CHARACTER_INTOXICATION_PACKAGE??'M323';
-expect(['M323','M324']).toContain(evidencePackage);
+expect(['M323','M324','M326']).toContain(evidencePackage);
 export const file='docs/planning/ASSEMBLED_CHARACTER_'+evidencePackage+'_INTOXICATION_EVIDENCE.json';
 const fixture=(...args:Parameters<typeof historicalFixture>)=>{
  const original=historicalFixture(...args),b=candidate271(original,true),slots=items(decode(b.s.registry),'list');
@@ -111,8 +111,20 @@ async function runCase(c:Case){
 }
 for(const c of cases)it('cohort323 '+caseKey(c),()=>runCase(c),600000);
 
+// M326 plan76825d5b: join immutable receipts for the unchanged original full gate.
+function readCombinedIntoxication():any{
+ expect(evidencePackage).toBe('M326');
+ const runs:Record<string,any>={},retained:{path:string;sha256:string}[]=[];
+ for(const milestone of[323,324,326]){
+  const path='docs/planning/ASSEMBLED_CHARACTER_M'+milestone+'_INTOXICATION_EVIDENCE.json',bytes=readFileSync(path),data=JSON.parse(bytes.toString());
+  expect(data.candidate).toBe('0.167');
+  for(const [name,record]of Object.entries(data.runs)){expect(runs[name],'duplicate package case '+name).toBeUndefined();expect((record as any).correspondence.pass).toBe(true);runs[name]=record;}
+  if(milestone!==326){expect(data.mainQualification.pass).toBe(true);retained.push({path,sha256:hash(bytes)});}
+ }
+ return {runs,retained};
+}
 it('compare323 full original intoxication gate',()=>{
- const whole=JSON.parse(readFileSync(file,'utf8')),runs=whole.runs as Record<string,Awaited<ReturnType<typeof runCase>>>;expect(Object.keys(runs).sort()).toEqual(cases.map(caseKey).sort());const get=(s:string,seed=0,law='Full')=>runs[law+'/'+s+'/'+seed],row=(s:string,t:number,seed=0,law='Full')=>get(s,seed,law).rows[t-1];
+ const whole=readCombinedIntoxication(),runs=whole.runs as Record<string,Awaited<ReturnType<typeof runCase>>>;expect(Object.keys(runs).sort()).toEqual(cases.map(caseKey).sort());const get=(s:string,seed=0,law='Full')=>runs[law+'/'+s+'/'+seed],row=(s:string,t:number,seed=0,law='Full')=>get(s,seed,law).rows[t-1];
  const prefixes=Object.values(runs).flatMap(x=>x.prefixes);expect(prefixes).toHaveLength(55);expect(prefixes.filter(x=>x.terminal)).toHaveLength(20);expect(new Set(Object.values(runs).map(x=>x.model)).size).toBe(5);
  for(const r of Object.values(runs)){expect(r.rows[1].probabilities).toEqual([{action:'drug',p:'1/2'},{action:'withhold',p:'1/2'}]);for(const v of r.rows.slice(2)){expect(v.active).toBe(true);expect(v.maintained).toBe(true);expect(v.mean).toBe(600);expect(v.journal).toBe(r.rows[1].journal);expect(v.formation).toBe(r.rows[1].formation);expect(v.learned).toBe(r.rows[0].learned);}}
  for(let seed=0;seed<4;seed++){
@@ -129,7 +141,8 @@ it('compare323 full original intoxication gate',()=>{
  const stream=(name:string)=>normalizeStoredStream(get(name).safeCompressed!);eqbytes(stream('BlindSober'),stream('BlindSlow'));expect(row('BlindSlow',8)).toMatchObject({capacity:null,motorAllowed:false,physicalBurden:700});expect(row('BlindSober',8).motorAllowed).toBe(true);
  expect(row('FalseSober',8)).toMatchObject({capacity:1000,inhibited:true,physicalBurden:700,motorAllowed:false});eqbytes(stream('Interference'),stream('Sober'));for(const p of get('Interference').physical){expect(p.available).toBe(false);expect(p.chosen).toBe('withhold');expect(p.status).toBe('Withheld');}
  if(replay273){
-  const path='docs/planning/ASSEMBLED_CHARACTER_M268_EVIDENCE.json',bytes=readFileSync(path),e=JSON.parse(bytes.toString()),mask=e.masked,zero=e['zero-finding'],continuation=e['zero-continuation'];
+  const path='docs/planning/ASSEMBLED_CHARACTER_M325_REWARD_EVIDENCE.json',bytes=readFileSync(path),e=JSON.parse(bytes.toString()),mask=e.masked,zero=e['zero-finding'],continuation=e['zero-continuation'];
+  expect(e.candidate).toBe('0.167');expect(e.production).toBe('133043a5');expect(mask.correspondence.pass).toBe(true);expect(zero.correspondence.pass).toBe(true);
   expect(mask).toMatchObject({wholeObserverEqual:true,learnedStateEqual:true,privateAppliedBlocked:true,count:1,mean:600});
   expect(zero).toMatchObject({wholeObserverEqual:true,privateAppliedBlocked:true,count:2,mean:300,sameProducedSemantics:true});
   expect(continuation.fullStateOutputTraceSave).toBe(true);
@@ -140,7 +153,7 @@ it('compare323 full original intoxication gate',()=>{
  expect(whole.boundary?.fixedMask?.pass).toBe(true);expect(whole.boundary?.fixedLearning?.pass).toBe(true);
  const learningStream=items(decode(inflateSync(Uint8Array.from(atob(whole.boundary.fixedLearning.observer.deflate),c=>c.charCodeAt(0)))),'list'),learningReason=tagged(items(learningStream[0],'list'),OBSERVED_REWARD+'/reasons').find(v=>uint(v[1])===10n)!;expect(learningReason).toBeDefined();expect(learningReason[2]).toBe(true);expect(rational(learningReason[5])).toBe('3/10');
  }
- whole.qualification={pass:true,originalRuns:20,models:5,selectedPrefixes:55,advancing:35,terminal:20,observerPrivateTags:[...privateTags],blindBytes:stream('BlindSlow').length,interferenceBytes:stream('Interference').length};writeFileSync(file,JSON.stringify(whole,null,2)+'\n');console.info('M323 FULL PASS20 original runs/55 prefixes;5 models; all original comparisons; held history; whole masked and inert observer equality; no whole12.1 acceptance');
+ whole.qualification={pass:true,originalRuns:20,models:5,selectedPrefixes:55,advancing:35,terminal:20,observerPrivateTags:[...privateTags],blindBytes:stream('BlindSlow').length,interferenceBytes:stream('Interference').length};writeFileSync(file,JSON.stringify({...JSON.parse(readFileSync(file,'utf8')),qualification:whole.qualification,retained:whole.retained,boundaryReference:whole.boundaryReference},null,2)+'\n');console.info('M323 FULL PASS20 original runs/55 prefixes;5 models; all original comparisons; held history; whole masked and inert observer equality; no whole12.1 acceptance');
 });
 
 it('compareMain323 bounded seed0 intoxication control and clearance',()=>{
