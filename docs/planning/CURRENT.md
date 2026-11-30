@@ -1,40 +1,51 @@
-# Current work — M310 memory accepted on current0.167
-All10 Family12.3 clauses and C-MEM comparisons pass on production133043a5/rules0.167.
-[Acceptance](ASSEMBLED_CHARACTER_M310_RESULT.md): all68 defining cases, current perception,
-access/appraisal, affect, exact recovery and eight hidden-world pairs. No production change.
-Owner2026-11-29 delegates full current-version memory acceptance under self-approval.
+# Current work — M311 affect evidence reaches current appraisal and stress
+Memory12.3 is accepted on0.167 by M310. Next checkpoint:12.5 and decision consumers.
+Owner continuation2026-11-30 starts its first bounded current receiving package.
 
-## Completed card — M310 (2026-11-29)
-Observable result: all10 pinned Family12.3 clauses and C-MEM accepted together on0.167.
-Scope: reconcile completed current receipts; no new simulation, law or test-source edit.
-Predeclared checks: exactly68 unique successful current cases00..67, original spec and
-SHA equality including the preserved M173 receipt hashes, all full5001 endings;
-56 SignificanceFirst reference cases, four each of the three original alternatives;
-12 rehearsal cases,10 retained-but-unselected cases and eight matched hidden-world
-pairs with equal permitted evidence, historical/current meaning, memory and recall.
-Reference failures cannot be replaced by variants; all existing failures remain.
-Verify original-input recovery, actual rollback, and M295–M297 current clause evidence.
-Map all10 clauses and C-MEM:2..9; :10/:11 remain standing seam/reopen requirements.
-Production/test/formal/reference dependencies unchanged since M298; retain passing
-behavioral/types/boundary checks under V1. No repeated simulations without invalidation.
-Record compressed/decoded artifact totals; touched machine JSON>=1MiB uses existing
-exact-byte archive path. Current cohort files and M173 source JSON are below threshold.
-Files: CURRENT, existing reconciliation rows, one M310 result/check log; clarify M309's
-stale template phrase about remaining cases. No original receipt/log/source changes.
-Update current candidate/version and F-12.3/C-MEM/LIMIT-MEM, preserve0.126 history and
-other eight historical family versions. No second ledger or changed denominator.
-Check research, document/artifact limits, source/evidence preservation and staged size.
-<=600s/command,<=1800s cumulative,<=20 evidence files/5MiB,<=12 production/test files
-(expect0), one validation job. Forecast closing checks<60s; no runtime extension.
-Done only when all cross-case/clause checks pass and current acceptance is committed.
-MEC004/007/008/009/010/015/019/020/022 and conditional debts retain dispositions.
+## Active card — M311 (2026-11-30)
+Capability: contradictory permitted evidence changes learned danger, live appraisal,
+and later physical stress; unknown evidence remains unknown and truth stays separated.
+Production133043a5/rules0.167 pinned. Source: original M184 final four acceptance tests,
+fixture and M79 evidence kernels. PHEN-AFFECT-001:8/11; not whole12.5 acceptance.
+Risk: model/admission/state/runtime/body/memory/reason paths changed since0.129/f72efa19;
+reappraisal, its execution and regulatoryStress source files themselves did not change.
+Native current gates are required across those shared paths; source equality alone is
+insufficient. Current memory M295–M310 remains valid if production/receiver stays fixed.
+One new test path: assembledAffectEvidenceCarry.test.ts, bounded original assertion port.
+Use unchanged M295 carryMemory after complete original fixture construction.
+Only receiver/current rules, registry count55->63, test labels and receipt labels change;
+all behavioral assertions, modes, seeds, history, goals, physical state and laws stay.
+Check original declarations/initial entries/source inputs remain through the existing
+receiver; assert preserved affect/body slots and current version. Existing current
+physical roots/activation0 are disclosed, with no learned starting state or new events.
+Scenario: seed0, body51/cap100/rate1/grid20/threshold60, stress0, sensing calibration0;
+three tasks, threat nonsocial, original passive encounters10..12; trials1..9, samples10/26;
+protocol disabled, early routes closed. MeanAll/SplitExposure and L4 OFF remain.
+Primary: historyRisk/contradiction/hidden, actual supports1 vs1/2; Known U7/20 vs7/40;
+actual phase50 -> reason80 and stress52 receiver11=175/88, safe prefixes/full101.
+Controls: missing action, denied Motion, censored After, no opportunity, zero baseline,
+unknown catalogue, observed empty catalogue, known ineffective; original distinct
+knowledge/Unavailable versus Known/0 versus175 stress; all complete101.
+Continuation: independent repeat and public original-input save8, every later full byte
+through101 across contradiction9/appraisal10/stress11; later stress is not new evidence.
+Original Mean/Latest/NoLearning controls and within-model exactness remain; no choice claim.
+Checks serial: types; primary; source controls; catalogue controls; continuation;
+source/assertion preservation, boundary/research, staged Git size and document limits.
+<=600s/command,<=1800s cumulative including failures/closing,<=20 evidence files/5MiB;
+<=12 production/test files (expect1). Forecast4 native commands plus types<1400s.
+Split before budget risk; diagnose ordinary defects with failed evidence retained.
+Done: all four original current gates pass with differences classified, result committed.
+MEC003/004/007/008/010/012..019/022, P3-001..005/009 and FND4/6 retain boundaries;
+RO003/006/008/010/011/019/020/021 remain scoped and conditional as recorded.
 
-## Remaining checkpoint after memory
-Other eight accepted families still need current-version carry:12.5/decision first,
-then12.1,12.2,12.4,12.6,12.7,12.8,12.14. Final whole-candidate replay stays open.
-M293 seeds4..7/negative-control reconciliation follows the checkpoint unchanged.
-No unrelated feature breadth, autonomous peers, UI/Campaign4 or reduction is authorized.
-E88/P21/N10/U13=132;21members/15families;9 version-scoped historical acceptances.
+## Remaining checkpoint
+After M311, current affect response/execution, relief/reappraisal, embarrassment,
+factorial/scalar/goal/no-ground comparisons and decision consumers remain required.
+Use M190/M191's full acceptance maps; do not replace them with this evidence-source gate.
+M297's0.167 affect-memory gate may be retained only with exact source/criterion mapping.
+Other seven historical families follow12.5; M293 seeds4..7/control reconciliation follows
+this checkpoint. No unrelated breadth, autonomous peers, UI/Campaign4 or reduction.
+E88/P21/N10/U13=132;21members/15families;9 version-scoped acceptances, memory current0.167.
 | Registry | Current count |
 |---|---|
 | Research obligations | **0 active / 18 conditional / 0 unowned** |
