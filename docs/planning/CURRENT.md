@@ -6,9 +6,9 @@ M310 memory accepted; M311 current affect evidence/stress gates pass. Production
 Capabilities: same affect/different motivated response; actual execution vs obstruction
 changes later perceived affect; hidden/unpermitted evidence and exact recovery preserved.
 Original M185 seven gates: assembledAffectResponseCurrent and assembledExecutedAffectCurrent.
-Two new bounded test ports, named *ResponseCarry and *ExecutedAffectCarry. Reuse unchanged
+Two bounded test ports plus one small receiving reader; *ResponseCarry/*ExecutedAffectCarry. Reuse unchanged
 M295 carryMemory AFTER historical fixture construction; current rules/registry0.167,
-explicit63 slots, original input/initial-state guards. Only receiver/version and labels
+explicit63 slots, original input/initial-state guards. Only receiver/version, accepted expression decoder and labels
 change; original helper/assertion bodies and fixtures remain intact.
 Scenario response: seed0, body51/cap100/rate1/grid20/threshold60, stress0/bias0; threat
 nonsocial, passive bindings10..12, trials1..9, samples10/26, protocol disabled. Routes25;
@@ -31,7 +31,7 @@ Contracts: inherited regulatory-stress/0.1, calibrated-sensing/0.1, existing arb
 and intent/attempt/outcome semantics within current0.167. No new law or reduction.
 Checks serial: types; response primary, denied, recovery; execution primary, withheld,
 recovery/declarations; boundary/research; original-source/assertion, doc/size preservation.
-<=600s/job,<=1800s cumulative,<=20 evidence files/5MiB,<=12 production/test files(expect2).
+<=600s/job,<=1800s cumulative,<=20 evidence files/5MiB,<=12 production/test files(expect3).
 Forecast<1500s. Split before budget risk; retain failures and diagnose before amendments.
 Done: seven original current gates pass or explicitly repaired/classified, result committed.
 MEC003/004/012..019/022, FND4/6, RO003/006/008/010/011/019/020/021 retain dispositions.
@@ -49,3 +49,7 @@ E88/P21/N10/U13=132;21members/15families;9 version-scoped acceptances, memory cu
 | Registry | Current count |
 |---|---|
 | Research obligations | **0 active / 18 conditional / 0 unowned** |
+
+M312 self-amendment: original outputs() forces426/1; current protection emits426/2.
+Preserve failed primary125.461s; use production receivingRecord for typed output reads,
+with no projection removal or scenario/assertion change. This is a test-reader defect.
