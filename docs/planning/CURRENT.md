@@ -58,3 +58,10 @@ M317 receiver diagnostic: M295 guard rejects added nonphysical initial entries
 before simulation. Add one focused source correspondence gate to identify every
 added path/value and prove original entries unchanged; no guard relaxation or native
 rerun until the declared initial-state correspondence is resolved.
+
+M317 amendment: diagnostic found donor243/2 name/alias and name/visitor mappings,
+not required defaults. Use the same promote then original initial entries plus ONLY
+new physical455/3,4 and1600/1; discard the two explicitly checked donor mappings.
+Preserve all M295 input/memory-declaration/current-version guards locally; reject any
+other added state. No original catalog or learned state changes. Correspondence gate
+checks final initials; rerun it plus failed regimes. No shared helper edit.
