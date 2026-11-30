@@ -1,9 +1,9 @@
-# Current work — M298 defining-memory recovery and first fixed cases
+# Current work — M298 complete; defining cases04..67 next
 M295/M296/M297 carry perceptual, access/appraisal and affect9 to0.167. No production
-changes. Remaining: defining2, all68 original cases and current defining recovery.
+changes. Current recovery and cases00..03 pass; defining cases04..67 remain.
 Owner2026-11-29 delegates full memory completion with bounded self-approved repairs.
 
-## Active card — M298 (2026-11-29)
+## Completed card — M298 (2026-11-29)
 Production133043a5/0.167 fixed. Preserve M173 original68 receipts and M172/M173 tests.
 Capabilities: exact long-history continuation/rollback and original defining retention
 versus the three named competitors, under current shared owners.

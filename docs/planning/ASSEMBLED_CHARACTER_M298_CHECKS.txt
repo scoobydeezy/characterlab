@@ -1,0 +1,142 @@
+M298 plan4c7dbb13; current133043a5/0.167; recovery and fixed cases00..03.
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit"]
+
+EXIT 0; 23.214s
+PASS original68 assertion body unchanged except test/log/receipt metadata; original artifact destination absent from current port.
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledDefiningRecoveryCarry.test.ts", "-t", "^continuation172", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledDefiningRecoveryCarry.test.ts > continuation172: original-input save21 preserves every later canonical boundary
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledDefiningRecoveryCarry.test.ts > continuation172: original-input save21 preserves every later canonical boundary
+M172 CONTINUATION PASS original-input21, every later state/output/trace/save/run byte through5001 including use/rehearsal/current report.
+
+ ✓ src/test/assembledDefiningRecoveryCarry.test.ts > continuation172: original-input save21 preserves every later canonical boundary 380674ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 15 skipped (16)
+   Start at  19:52:51
+   Duration  447.65s (transform 3.75s, setup 0ms, collect 66.54s, tests 380.67s, environment 0ms, prepare 104ms)
+
+
+EXIT 0; 448.212s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledDefiningRecoveryCarry.test.ts", "-t", "^negative172", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledDefiningRecoveryCarry.test.ts > negative172: unsupported natural use is empty and actual post-consumer fault rolls back
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledDefiningRecoveryCarry.test.ts > negative172: unsupported natural use is empty and actual post-consumer fault rolls back
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledDefiningRecoveryCarry.test.ts > negative172: unsupported natural use is empty and actual post-consumer fault rolls back
+M172 NEGATIVE PASS actual post-consumer rollback; no natural delivery => no attribution use, full5001.
+
+ ✓ src/test/assembledDefiningRecoveryCarry.test.ts > negative172: unsupported natural use is empty and actual post-consumer fault rolls back 176392ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 15 skipped (16)
+   Start at  20:00:30
+   Duration  242.36s (transform 3.59s, setup 0ms, collect 65.59s, tests 176.39s, environment 0ms, prepare 106ms)
+
+
+EXIT 0; 242.932s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledDefiningCarry.test.ts", "-t", "^definingCurrent (00|01) ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledDefiningCarry.test.ts > definingCurrent 00 High SignificanceFirst
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledDefiningCarry.test.ts > definingCurrent 00 High SignificanceFirst
+CURRENT DEFINING case0 historical PASS {"kind":"Qualifies","direction":"MovingCloser"}; actual early3 and16 consumed.
+CURRENT DEFINING case0 retention/current PASS {"retained":[3],"current":{"kind":"Qualifies","direction":"MovingCloser"}}
+CURRENT DEFINING CASE PASS {"index":0,"historical":{"kind":"Qualifies","direction":"MovingCloser"},"current":{"kind":"Qualifies","direction":"MovingCloser"},"retained":[3],"selected":[3],"elapsedMs":146548}
+
+stdout | src/test/assembledDefiningCarry.test.ts > definingCurrent 01 High SharedProtection
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+ ✓ src/test/assembledDefiningCarry.test.ts > definingCurrent 00 High SignificanceFirst 146549ms
+stdout | src/test/assembledDefiningCarry.test.ts > definingCurrent 01 High SharedProtection
+CURRENT DEFINING case1 historical PASS {"kind":"Qualifies","direction":"MovingCloser"}; actual early3 and16 consumed.
+CURRENT DEFINING case1 retention/current PASS {"retained":[15],"current":{"kind":"Qualifies","direction":"MovingCloser"}}
+CURRENT DEFINING CASE PASS {"index":1,"historical":{"kind":"Qualifies","direction":"MovingCloser"},"current":{"kind":"Qualifies","direction":"MovingCloser"},"retained":[15],"selected":[15],"elapsedMs":146437}
+
+ ✓ src/test/assembledDefiningCarry.test.ts > definingCurrent 01 High SharedProtection 146435ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 82 skipped (84)
+   Start at  20:04:46
+   Duration  360.64s (transform 3.66s, setup 0ms, collect 67.28s, tests 292.99s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 361.196s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledDefiningCarry.test.ts", "-t", "^definingCurrent (02|03) ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledDefiningCarry.test.ts > definingCurrent 02 High UseOnly
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledDefiningCarry.test.ts > definingCurrent 02 High UseOnly
+CURRENT DEFINING case2 historical PASS {"kind":"Qualifies","direction":"MovingCloser"}; actual early3 and16 consumed.
+CURRENT DEFINING case2 retention/current PASS {"retained":[15],"current":{"kind":"Qualifies","direction":"MovingCloser"}}
+CURRENT DEFINING CASE PASS {"index":2,"historical":{"kind":"Qualifies","direction":"MovingCloser"},"current":{"kind":"Qualifies","direction":"MovingCloser"},"retained":[15],"selected":[15],"elapsedMs":147135}
+
+stdout | src/test/assembledDefiningCarry.test.ts > definingCurrent 03 High AgeOnly
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+ ✓ src/test/assembledDefiningCarry.test.ts > definingCurrent 02 High UseOnly 147135ms
+stdout | src/test/assembledDefiningCarry.test.ts > definingCurrent 03 High AgeOnly
+CURRENT DEFINING case3 historical PASS {"kind":"Qualifies","direction":"MovingCloser"}; actual early3 and16 consumed.
+CURRENT DEFINING case3 retention/current PASS {"retained":[15],"current":{"kind":"Qualifies","direction":"MovingCloser"}}
+CURRENT DEFINING CASE PASS {"index":3,"historical":{"kind":"Qualifies","direction":"MovingCloser"},"current":{"kind":"Qualifies","direction":"MovingCloser"},"retained":[15],"selected":[15],"elapsedMs":133485}
+
+ ✓ src/test/assembledDefiningCarry.test.ts > definingCurrent 03 High AgeOnly 133484ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 82 skipped (84)
+   Start at  20:10:59
+   Duration  348.66s (transform 3.62s, setup 0ms, collect 67.65s, tests 280.62s, environment 0ms, prepare 104ms)
+
+
+EXIT 0; 349.223s
+
+COMMAND ["npm.cmd", "run", "check:boundaries"]
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.090s
+
+COMMAND ["npm.cmd", "run", "check:research"]
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.911s
+PASS current cases00..03 original specs/hashes, full5001; production and original evidence unchanged.
+
+COMMAND git diff --cached --check
+EXIT 0; 0.056s
+
+COMMAND npm.cmd run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+EXIT 0; 0.846s
+PASS preservation, document/artifact limits and staged checks. Verification 1433.680s +30s closing = 1463.680s/1800; longest 448.212s/600.
