@@ -33,7 +33,7 @@ import {CanonicalValue} from '../substrate/canonicalEncoding';
 // @ts-expect-error Node-only evidence destination, never a simulation selector.
 import {env} from 'node:process';
 const evidencePackage=env.CHARACTER_SLEEP_PACKAGE??'M320';
-expect(['M320','M321']).toContain(evidencePackage);
+expect(['M320','M321','M322']).toContain(evidencePackage);
 const file='docs/planning/ASSEMBLED_CHARACTER_'+evidencePackage+'_SLEEP_EVIDENCE.json';
 const fixture=(...args:Parameters<typeof historicalFixture>)=>{
  const original=historicalFixture(...args),b=candidate271(original,true),slots=items(decode(b.s.registry),'list');
@@ -111,8 +111,22 @@ async function runCase(c:Case){
  console.info('M320 PASS',result.key,checks.length,'prefixes; safe bytes',safeBytes.length,'seconds',result.elapsed.toFixed(3),'probe8',JSON.stringify(rows[7]));return result;
 }
 for(const c of cases)it('sleep320 '+caseKey(c),()=>runCase(c),600000);
+// M322 plan8f3c569c: immutable package records joined only for the original full gate.
+function readCombinedSleep(){
+ expect(evidencePackage).toBe('M322');
+ const runs:Record<string,any>={},retained:{path:string;sha256:string}[]=[];let inertExecution:any;
+ for(const milestone of[320,321,322]){
+  const path='docs/planning/ASSEMBLED_CHARACTER_M'+milestone+'_SLEEP_EVIDENCE.json',bytes=readFileSync(path),data=JSON.parse(bytes.toString());
+  expect(data.candidate).toBe('0.167');
+  for(const [name,record]of Object.entries(data.runs)){expect(runs[name],'duplicate package case '+name).toBeUndefined();runs[name]=record;}
+  if(milestone===320){expect(data.mainQualification.pass).toBe(true);expect(data.inertExecution.pass).toBe(true);inertExecution=data.inertExecution;}
+  if(milestone===321){expect(data.mainQualification.pass).toBe(true);expect(data.mainQualification.retained).toEqual(retained[0]);}
+  if(milestone!==322)retained.push({path,sha256:hash(bytes)});
+ }
+ return {runs,retained,inertExecution};
+}
 it('compareSleep320 full frozen twenty-case gate',()=>{
- const runs=JSON.parse(readFileSync(file,'utf8')).runs as Record<string,Awaited<ReturnType<typeof runCase>>>;expect(Object.keys(runs).sort()).toEqual(cases.map(caseKey).sort());const get=(scenario:string,seed=0,law='Full')=>runs[law+'/'+scenario+'/'+seed],row=(scenario:string,at:number,seed=0,law='Full')=>get(scenario,seed,law).rows[at-1];
+ const combined:any=readCombinedSleep(),runs=combined.runs as Record<string,Awaited<ReturnType<typeof runCase>>>;expect(Object.keys(runs).sort()).toEqual(cases.map(caseKey).sort());const get=(scenario:string,seed=0,law='Full')=>runs[law+'/'+scenario+'/'+seed],row=(scenario:string,at:number,seed=0,law='Full')=>get(scenario,seed,law).rows[at-1];
  const prior=JSON.parse(readFileSync('docs/planning/ASSEMBLED_CHARACTER_M215_EVIDENCE.json','utf8')).runs;const receiving=['logical','sleep','capacity','inhibited','active','maintained','spare','options','outcome','chosen','probabilities','draws','drawCount','journalCount','identity','mean','physicalDebt','rewardReason'];for(const [name,r]of Object.entries(runs))for(const [i,row]of r.rows.entries())for(const k of receiving)expect((row as any)[k],name+'/'+i+'/'+k).toEqual(k==='outcome'?(prior[name].rows[i].outcome??(prior[name].rows[i].chosen===null?'NoReasons':'Chosen')):prior[name].rows[i][k]);
  expect(Object.values(runs).flatMap(x=>x.prefixes)).toHaveLength(52);expect(Object.values(runs).flatMap(x=>x.prefixes).filter(x=>x.terminal)).toHaveLength(20);expect(new Set(Object.values(runs).map(x=>x.model)).size).toBe(2);
  for(const r of Object.values(runs)){expect(r.rows[1].probabilities).toEqual([{action:'drug',p:'1/2'},{action:'withhold',p:'1/2'}]);if(r.seed===0)expect(r.rows[1].journal).toBe(row('Rested',2).journal);}
@@ -124,11 +138,11 @@ it('compareSleep320 full frozen twenty-case gate',()=>{
  }
  const stream=(name:string)=>normalizeStoredStream(get(name).safeCompressed!);eqbytes(stream('BlindRested'),stream('BlindDeprived'));expect(get('BlindRested').safe).toBe(get('BlindDeprived').safe);expect(row('BlindRested',8).physicalDebt).not.toBe(row('BlindDeprived',8).physicalDebt);expect(row('BlindRested',8).capacity).toBeNull();expect(row('BlindDeprived',8).capacity).toBeNull();
  const falseRested=row('FalseRested',8);expect(falseRested.physicalDebt).toBe(600);expect(falseRested.sleep[0]).toBe(0);expect(falseRested.capacity).toBe(1000);expect(falseRested.inhibited).toBe(true);
- expect(get('FailedExecution').decisions).toBe(get('Recovered').decisions);expect(get('FailedExecution').presentation).toBe(get('Recovered').presentation);expect(get('FailedExecution').safe).not.toBe(get('Recovered').safe);expect(get('FailedExecution').physical[0]).toMatchObject({logical:8,available:false,status:'Blocked',chosen:'drug'});expect(get('Recovered').physical[0]).toMatchObject({logical:8,available:true,status:'Applied',chosen:'drug'});const failedSafe=items(decode(stream('FailedExecution')),'list'),recoveredSafe=items(decode(stream('Recovered')),'list'),fo=items(failedSafe[0],'list'),ro=items(recoveredSafe[0],'list');expect(fo.length).toBe(ro.length);const differences:string[]=[];for(let i=0;i<fo.length;i++)if(key(fo[i])!==key(ro[i])){const a=tag(fo[i]),b=tag(ro[i]);expect(a).toBe(b);expect(a?.startsWith('assembled-reward-experience/')||a?.startsWith('assembled-numeric-reward/0.2')).toBe(true);differences.push(a!);}expect(differences.length).toBeGreaterThan(0);expect(failedSafe.slice(1)).toEqual(recoveredSafe.slice(1));console.info('M320 execution sensory interaction',JSON.stringify([...new Set(differences)]));const whole=JSON.parse(readFileSync(file,'utf8'));expect(whole.inertExecution?.pass).toBe(true);
+ expect(get('FailedExecution').decisions).toBe(get('Recovered').decisions);expect(get('FailedExecution').presentation).toBe(get('Recovered').presentation);expect(get('FailedExecution').safe).not.toBe(get('Recovered').safe);expect(get('FailedExecution').physical[0]).toMatchObject({logical:8,available:false,status:'Blocked',chosen:'drug'});expect(get('Recovered').physical[0]).toMatchObject({logical:8,available:true,status:'Applied',chosen:'drug'});const failedSafe=items(decode(stream('FailedExecution')),'list'),recoveredSafe=items(decode(stream('Recovered')),'list'),fo=items(failedSafe[0],'list'),ro=items(recoveredSafe[0],'list');expect(fo.length).toBe(ro.length);const differences:string[]=[];for(let i=0;i<fo.length;i++)if(key(fo[i])!==key(ro[i])){const a=tag(fo[i]),b=tag(ro[i]);expect(a).toBe(b);expect(a?.startsWith('assembled-reward-experience/')||a?.startsWith('assembled-numeric-reward/0.2')).toBe(true);differences.push(a!);}expect(differences.length).toBeGreaterThan(0);expect(failedSafe.slice(1)).toEqual(recoveredSafe.slice(1));console.info('M320 execution sensory interaction',JSON.stringify([...new Set(differences)]));const whole=combined;expect(whole.inertExecution?.pass).toBe(true);
  const originalUnmaintained=JSON.parse(readFileSync('docs/planning/SLEEP_CONTROL_RUN_16_REV1.json','utf8'));for(const at of [10,11]){expect(originalUnmaintained.semantic[at-1].choice).toMatchObject({mode:'NoActiveReasons',chosen:null,draws:[],probabilities:[]});expect(row('Unmaintained',at)).toMatchObject({outcome:'NoReasons',chosen:null,drawCount:0,probabilities:[]});}
  const unmaintained=row('Unmaintained',9);expect(unmaintained.active).toBe(true);expect(unmaintained.maintained).toBe(false);expect(unmaintained.inhibited).toBe(false);expect(unmaintained.capacity).toBe(950);expect(unmaintained.goal).toBe(row('Recovered',9).goal);expect(unmaintained.probabilities).not.toEqual(row('Recovered',9).probabilities);
  for(const name of main){const a=row(name,8,0,'NoControl');expect(a.inhibited).toBe(false);expect(a.drawCount).toBeGreaterThan(0);expect(a.probabilities).toEqual(row('Rested',8,0,'NoControl').probabilities);expect(a.chosen).toEqual(row('Rested',8,0,'NoControl').chosen);expect(a.draws).toBe(row('Rested',8,0,'NoControl').draws);expect(row(name,2,0,'NoControl').journal).toBe(row(name,2).journal);}expect(row('Rested',8,0,'NoControl').capacity).not.toBe(row('Deprived',8,0,'NoControl').capacity);
- whole.qualification={pass:true,originalRuns:20,selectedPrefixes:52,advancing:32,terminal:20,observerPrivateTags:[...privateTags],observerStreams:Object.fromEntries(['BlindRested','BlindDeprived','Recovered','FailedExecution'].map(name=>{const b=stream(name);return [name,{sha256:hash(b),bytes:b.length}];})),executionDifferenceTags:[...new Set(differences)],supplementaryInertRuns:2};writeFileSync(file,JSON.stringify(whole,null,2)+'\n');
+ whole.qualification={pass:true,originalRuns:20,selectedPrefixes:52,advancing:32,terminal:20,observerPrivateTags:[...privateTags],observerStreams:Object.fromEntries(['BlindRested','BlindDeprived','Recovered','FailedExecution'].map(name=>{const b=stream(name);return [name,{sha256:hash(b),bytes:b.length}];})),executionDifferenceTags:[...new Set(differences)],supplementaryInertRuns:2};writeFileSync(file,JSON.stringify({...JSON.parse(readFileSync(file,'utf8')),qualification:whole.qualification,retained:whole.retained},null,2)+'\n');
  console.info('M320 COMPLETE20/52: all original main, hidden/biased sensing, execution, maintenance and NoControl comparisons; held acquired histories; actual probability differences;32 advancing/20 true terminal saves');
 });
 
