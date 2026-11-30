@@ -61,3 +61,9 @@ assertions and full101. New explicit projection helper; retry only failed gate.
 M316 diagnostic: alias privacy gate found an undeclared455 read after the native
 probe. Keep assertion unchanged; add event/phase/seam/path to its failure message
 and rerun only alias to identify the exact owner. Unknown/denied gate passed.
+
+M316 amendment: diagnostic10814c05 identifies reward-apply@26/phase110, owned
+reward-experience seam (rewardExperience.ts/runtime.ts), not cognition. Permit only
+that event/seam/phase and exact rewardBodyPath(C)455/4; count/reach it and retain
+FULL trace equality excluding run identity (no physical projection for this row).
+All other cognitive reads still exclude455. Retry alias only; original failure kept.
