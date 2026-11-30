@@ -11,7 +11,7 @@ Every queue ends5001. There are 2 three-rehearsal cases and
 No failure, comparison amendment, law tuning, seed search or authored memory.
 Original receipts/tests remain intact; M298 types/recovery/boundary and M295–M297
 behavioral passes remain valid because all production/test dependencies are unchanged.
-Current receipts now cover00–67; full memory acceptance awaits remaining cases
-and all-clause reconciliation.21/15/132, E88/P21/N10/U13 and conditional debts unchanged.
+Current receipts cover all68 cases; full memory acceptance awaits
+all-clause reconciliation.21/15/132, E88/P21/N10/U13 and conditional debts unchanged.
 
 PASS research, preservation, document/artifact and staged checks. Verification763.291s +30s closing = 793.291s/1800; longest384.117s/600.

@@ -1,9 +1,10 @@
-# Current work — M310 current-version memory acceptance
-All68 original defining cases now pass on production133043a5/rules0.167.
-M295–M297 carry perception, access/appraisal, affect and C-MEM; M298 passes recovery.
+# Current work — M310 memory accepted on current0.167
+All10 Family12.3 clauses and C-MEM comparisons pass on production133043a5/rules0.167.
+[Acceptance](ASSEMBLED_CHARACTER_M310_RESULT.md): all68 defining cases, current perception,
+access/appraisal, affect, exact recovery and eight hidden-world pairs. No production change.
 Owner2026-11-29 delegates full current-version memory acceptance under self-approval.
 
-## Active card — M310 (2026-11-29)
+## Completed card — M310 (2026-11-29)
 Observable result: all10 pinned Family12.3 clauses and C-MEM accepted together on0.167.
 Scope: reconcile completed current receipts; no new simulation, law or test-source edit.
 Predeclared checks: exactly68 unique successful current cases00..67, original spec and

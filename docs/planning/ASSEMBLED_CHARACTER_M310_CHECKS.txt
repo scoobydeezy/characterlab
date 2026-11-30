@@ -1,0 +1,190 @@
+
+COMMAND ["python", "-c", "from pathlib import Path\nimport json,hashlib,collections,subprocess\np=Path('docs/planning')\nrecords=[]\nsources=[]\nfor f in [p/f'ASSEMBLED_CHARACTER_M{m}_CASES.json' for m in range(298,310)]:\n try:d=json.loads(f.read_text())\n except (UnicodeDecodeError,json.JSONDecodeError):continue\n if d.get('version')!='assembled-defining-current/0.1':continue\n assert d['candidate']=='133043a5' and d['rules']=='0.167-candidate'\n sources.append(f.name);records.extend(d['attempts'])\nassert len(records)==68,len(records)\nrecords.sort(key=lambda r:r['index'])\nassert [r['index'] for r in records]==list(range(68))\nold={r['index']:r for r in json.loads((p/'ASSEMBLED_CHARACTER_M173_CASES.json').read_text())['attempts'] if r['status']=='PASS'}\nassert len(old)==68\nfor r in records:\n assert r['originalReceipt']==old[r['index']]['originalReceipt'],('historical source SHA',r['index'])\n for key in ['spec','historical','current','retained','selected','retainedButUnselectedEarly','finalReads']:\n  assert r[key]==old[r['index']][key],('prior acceptance correspondence',r['index'],key)\n b=(p/f\"defining-native-cohort-rev1/CASE_{r['index']:02}.json\").read_bytes();gold=json.loads(b)\n assert r['originalReceipt']==hashlib.sha256(b).hexdigest() and r['spec']==gold['spec']\n assert r['status']=='PASS' and r['candidate']=='0.167-candidate' and r['final']['clock']=='5001'\n assert r['historical']==gold['historical'] and r['current']==gold['current']\n assert r['classification']=='Equivalent in pinned semantic correspondence'\n assert [v['consumed'] for v in r['rehearsals']]==([16]*3 if r['spec']['rehearsals'] else [0]*3)\ncounts=collections.Counter(r['spec']['law'] for r in records)\nassert counts=={'SignificanceFirst':56,'SharedProtection':4,'UseOnly':4,'AgeOnly':4},counts\nassert sum(r['spec']['rehearsals']==3 for r in records)==12\nassert sum(r['retainedButUnselectedEarly'] for r in records)==10\npairs=[]\nfor r in records:\n if r['spec']['worldAfter']!=20:continue\n spec={**r['spec'],'worldAfter':30}\n matches=[other for other in records if other['spec']==spec]\n assert len(matches)==1,(r['index'],len(matches))\n other=matches[0]\n for field in ['historical','current','currentEvidence','acquired','rehearsals','retained','selected','retainedButUnselectedEarly','access','finalReads','episodic']:\n  assert r[field]==other[field],(r['index'],other['index'],field)\n pairs.append([other['index'],r['index']])\nassert len(pairs)==8,pairs\nassert not subprocess.check_output(['git','diff','fbff9326','--name-only','--','src','docs/formal','reference']).strip()\nassert not subprocess.check_output(['git','diff','133043a5','--name-only','--','src/assembled','src/campaign2','src/campaign3','src/substrate','src/observation','src/semanticBinding','docs/formal','reference','docs/planning/defining-native-cohort-rev1','docs/planning/ASSEMBLED_CHARACTER_M173_CASES.json']).strip()\nfor m,patterns in [(295,['9 unique']), (296,['^M175 mapped','^M175 encoding','^M175 retained','^connection175']), (297,['^final176 (primary|controls)','^final176 exact']), (298,['M172 CONTINUATION PASS','M172 NEGATIVE PASS'])]:\n log=(p/f'ASSEMBLED_CHARACTER_M{m}_CHECKS.txt').read_text()\n # The perceptual completion receipt is also summarized in its committed result.\n if m==295:assert 'All nine' in (p/f'ASSEMBLED_CHARACTER_M{m}_RESULT.md').read_text()\n else:\n  for marker in patterns:assert marker in log,(m,marker)\n assert 'EXIT 0' in log\nprint(json.dumps({'candidate':'133043a5','rules':'0.167-candidate','cases':68,'laws':dict(counts),'rehearsalCases':12,'retainedButUnselected':10,'hiddenWorldPairs':pairs,'allQueuesEnd':5001,'caseFiles':sources,'earlierCurrentGates':[295,296,297,298],'productionAndOriginalsUnchanged':True},indent=2))\n"]
+{
+  "candidate": "133043a5",
+  "rules": "0.167-candidate",
+  "cases": 68,
+  "laws": {
+    "SignificanceFirst": 56,
+    "SharedProtection": 4,
+    "UseOnly": 4,
+    "AgeOnly": 4
+  },
+  "rehearsalCases": 12,
+  "retainedButUnselected": 10,
+  "hiddenWorldPairs": [
+    [
+      0,
+      12
+    ],
+    [
+      10,
+      13
+    ],
+    [
+      17,
+      29
+    ],
+    [
+      27,
+      30
+    ],
+    [
+      34,
+      46
+    ],
+    [
+      44,
+      47
+    ],
+    [
+      51,
+      63
+    ],
+    [
+      61,
+      64
+    ]
+  ],
+  "allQueuesEnd": 5001,
+  "caseFiles": [
+    "ASSEMBLED_CHARACTER_M298_CASES.json",
+    "ASSEMBLED_CHARACTER_M299_CASES.json",
+    "ASSEMBLED_CHARACTER_M300_CASES.json",
+    "ASSEMBLED_CHARACTER_M301_CASES.json",
+    "ASSEMBLED_CHARACTER_M302_CASES.json",
+    "ASSEMBLED_CHARACTER_M303_CASES.json",
+    "ASSEMBLED_CHARACTER_M304_CASES.json",
+    "ASSEMBLED_CHARACTER_M305_CASES.json",
+    "ASSEMBLED_CHARACTER_M306_CASES.json",
+    "ASSEMBLED_CHARACTER_M307_CASES.json",
+    "ASSEMBLED_CHARACTER_M308_CASES.json",
+    "ASSEMBLED_CHARACTER_M309_CASES.json"
+  ],
+  "earlierCurrentGates": [
+    295,
+    296,
+    297,
+    298
+  ],
+  "productionAndOriginalsUnchanged": true
+}
+
+EXIT 0; 0.236s
+
+COMMAND ["python", "-c", "from pathlib import Path\nimport json,re,subprocess\np=Path('docs/planning')\nbudget={}\nfor m in range(295,310):\n s=(p/f'ASSEMBLED_CHARACTER_M{m}_CHECKS.txt').read_text(encoding='utf-8')\n ts=[float(t) for t in re.findall(r'EXIT \\d+; ([\\d.]+)s',s)]\n assert ts and max(ts)<600 and sum(ts)+30<1800,(m,ts)\n budget[m]={'secondsWithClosing':round(sum(ts)+30,3),'longest':max(ts)}\n fs=list(p.glob(f'ASSEMBLED_CHARACTER_M{m}_*'))\n assert len(fs)<=20 and sum(f.stat().st_size for f in fs)<5*1024*1024\nnew=[p/f'ASSEMBLED_CHARACTER_M{m}_CASES.json' for m in range(298,310)]\nold=[p/'ASSEMBLED_CHARACTER_M173_CASES.json',p/'ASSEMBLED_CHARACTER_M173_INTERRUPTION.json',*sorted((p/'defining-native-cohort-rev1').glob('CASE_*.json'))]\nassert len(old)==70 and sum(f.stat().st_size for f in new)==276746 and sum(f.stat().st_size for f in old)==618993\nassert max(f.stat().st_size for f in new+old)<1048576\nchanges=subprocess.check_output(['git','diff','133043a5','--name-status','--','src']).decode().splitlines()\nassert len(changes)==7 and all(c.startswith('A\\tsrc/test/') for c in changes),changes\nassert not subprocess.check_output(['git','diff','133043a5','--name-only','--','docs/formal','reference']).strip()\nr=(p/'ASSEMBLED_CHARACTER_RECONCILIATION.md').read_text(encoding='utf-8')\nfor marker in ['Current candidate0.167','12.3@0.167','All10 current0.167 clauses/C-MEM pass','M296_RESULT.md)/0.167: :2..9 PASS; :10/:11 TRACKED','Accepted0.167/133043a5']:\n assert marker in r,marker\nresult=(p/'ASSEMBLED_CHARACTER_M310_RESULT.md').read_text(encoding='utf-8')\nassert [int(n) for n in re.findall(r'^\\|(\\d+) ',result,re.M)]==list(range(1,11))\nfor path,limit in [('AGENTS.md',120),('docs/planning/CURRENT.md',80),('docs/planning/ASSEMBLED_CHARACTER_WORK_ORDER.md',250),('docs/planning/ASSEMBLED_CHARACTER_RECONCILIATION.md',250)]:\n text=Path(path).read_text(encoding='utf-8');assert len(text.splitlines())<=limit\n if 'RECONCILIATION' in path:assert len(text.replace('\\n','\\r\\n').encode())<=65536\nprint(json.dumps({'packageBudgets':budget,'M295toM309SecondsIncludingAllowances':round(sum(v['secondsWithClosing'] for v in budget.values()),3),'sourceChanges':changes,'newMachineJsonBytes':276746,'referencedSourceJsonBytes':618993,'newCompressedArchiveBytes':0,'largestTouchedJson':273708,'clauses':list(range(1,11)),'currentC_MEM':'2..9 PASS;10/11 standing constraints','preservationAndLimits':'PASS'},indent=2))"]
+{
+  "packageBudgets": {
+    "295": {
+      "secondsWithClosing": 1190.767,
+      "longest": 227.275
+    },
+    "296": {
+      "secondsWithClosing": 794.717,
+      "longest": 349.028
+    },
+    "297": {
+      "secondsWithClosing": 563.607,
+      "longest": 251.521
+    },
+    "298": {
+      "secondsWithClosing": 1463.68,
+      "longest": 448.212
+    },
+    "299": {
+      "secondsWithClosing": 1132.561,
+      "longest": 384.607
+    },
+    "300": {
+      "secondsWithClosing": 1135.093,
+      "longest": 384.358
+    },
+    "301": {
+      "secondsWithClosing": 1184.083,
+      "longest": 397.358
+    },
+    "302": {
+      "secondsWithClosing": 1107.414,
+      "longest": 364.304
+    },
+    "303": {
+      "secondsWithClosing": 1200.096,
+      "longest": 411.55
+    },
+    "304": {
+      "secondsWithClosing": 1155.001,
+      "longest": 398.491
+    },
+    "305": {
+      "secondsWithClosing": 1101.018,
+      "longest": 363.578
+    },
+    "306": {
+      "secondsWithClosing": 1166.603,
+      "longest": 390.296
+    },
+    "307": {
+      "secondsWithClosing": 1134.52,
+      "longest": 381.264
+    },
+    "308": {
+      "secondsWithClosing": 1094.929,
+      "longest": 354.827
+    },
+    "309": {
+      "secondsWithClosing": 793.291,
+      "longest": 384.117
+    }
+  },
+  "M295toM309SecondsIncludingAllowances": 16217.38,
+  "sourceChanges": [
+    "A\tsrc/test/assembledAffectMemoryCarry.test.ts",
+    "A\tsrc/test/assembledDefiningCarry.test.ts",
+    "A\tsrc/test/assembledDefiningRecoveryCarry.test.ts",
+    "A\tsrc/test/assembledMemoryAccessCarry.test.ts",
+    "A\tsrc/test/assembledMemoryAppraisalCarry.test.ts",
+    "A\tsrc/test/assembledPerceptualMemoryCarry.test.ts",
+    "A\tsrc/test/fixtures/assembledMemoryCarry.ts"
+  ],
+  "newMachineJsonBytes": 276746,
+  "referencedSourceJsonBytes": 618993,
+  "newCompressedArchiveBytes": 0,
+  "largestTouchedJson": 273708,
+  "clauses": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "currentC_MEM": "2..9 PASS;10/11 standing constraints",
+  "preservationAndLimits": "PASS"
+}
+
+EXIT 0; 0.352s
+
+COMMAND ["npm.cmd", "run", "check:research"]
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.873s
+
+COMMAND git diff --cached --check
+EXIT 0; 0.052s
+
+COMMAND npm.cmd run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+EXIT 0; 0.836s
+PASS preservation, document/artifact limits and staged checks. Verification 5.349s +30s closing = 35.349s/1800; longest 3.873s/600.
