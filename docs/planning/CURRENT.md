@@ -1,68 +1,47 @@
-# Current work — M313 passed; current Affect acceptance continues
-Owner2026-11-30 delegates full current Affect/decision-consumer completion under self-approval.
-M310 memory/M311 evidence/M312 response-execution pass. Production133043a5,0.167-candidate.
+# Current work — M314 current embarrassment and grounded response
+Owner2026-11-30 delegates full Affect/decision consumers under bounded self-approval.
+Production133043a5/rules0.167 unchanged. M310 memory and M311–313 Affect gates pass.
 
-## Completed card — M313 (2026-11-30)
-Capabilities: prior affect changes actual recalled experience and later appraisal;
-chosen reappraisal completion changes later hypothetical threat and response;
-privacy, timing, ownership and exact continuation survive both connections.
-Two bounded ports: assembledAffectMemoryCurrent and assembledReappraisalCurrent ->
-*AffectMemoryStressCarry/*ReappraisalCarry; unchanged M295 receiver after complete fixtures,
-M312 accepted typed-output reader. Original scenarios/assertions/controls preserved.
-No production/formal changes planned. Current63 slots/activation0; no learned bootstrap.
-BRIEF12.5-5/6/7 and PHEN-AFFECT:6/9/10/11; original M186/M187 full gates.
+## Active card — M314 (2026-11-30)
+Capability: normally perceived evaluator history changes contextual affect/reasons/choice,
+with positive continuation despite embarrassment; preserve access/ownership/recovery.
+Original M188 three gates in one new assembledEmbarrassmentCarry.test.ts port.
+Reuse unchanged complete original fixture, then M295 receiver; M312 typed-output reader.
+Original helper/assertion bodies/seed/laws/scenarios unchanged; strip incidental trailing
+whitespace only in the new port. Check target path absent before creating; preserve M188.
+No production/formal edit. Current63 slots/activation0; prior source/initial guards.
 
-Memory scenario: seed0; body30/cap100/rate10/grid1, stress0/bias0; nonsocial threat,
-passive-target evidence, position trials1..9; reports A10/B11, silent12. Memory32,
-capacity2 graph, delay16/K1, workspace6; routes closed1/open25; full101.
-Risk/Safe/NoFeedback original sources; equal episodes/graph before recall.
-Require live appraisal10, gain599/400 vs1, actual kernel scores/select10 vs11,
-publication/workspace -> social/joint appraisal1 vs0, person belief1/2.
-Stress11=249/0/249 from authentic prior report, never new danger evidence;
-zero-bias observation0.2. Unknown/denied/later controls, full hidden equality,
-repeat/public save12 and reached publication26 fault/recovery every later byte.
-M297 renewed M176; M186's added stress/sensing criteria require this affected transfer.
+Scenario: one holder, seed0; three nonsocial tasks; normally perceived coat evaluator.
+Mixed negative/nonnegative reports1/2; reputation/withdrawal importance3/5,
+completion1, third0; urgency1, unsensed reserve10, stress0/bias0, workspace6.
+Protocol enabled/observation hidden; no practice. Only perceived mismatch differs.
+Require live appraisal3, actual learned judgment1/2 and U3/10 vs0 -> source/raw/nucleus
+-> native decision/expression/attempt. Exact uniform captured production48 cases;
+original withdrawal32 vs16,16 changed winners and16 positive continuation cases.
+Do not confuse analytical and automatic probabilities; no same-seed coupling claim.
 
-Reappraisal: seed0, three nonsocial tasks and perceived stand-ins; body30/cap100/
-rate10/grid1/threshold60, stress0/bias0, workspace6. Glyph0 danger1..3/7..9,
-glyph2 safe4..6; severity1/3,importance1; cognitive urgency10, physical routes11.
-Protocol enabled/observation hidden; no practice, phase4, competence/difficulty0.
-Only completion permission10 differs; same safe prefix9 and chosen intent/attempt.
-Require actual completion -> owned frame140 -> appraisal11 protected0 vs199/600;
-unchanged danger evidence/body. Captured production coupled arbitration72 outcomes,
-original36 vs72 threat wins, native modes distinguished from analytical probabilities.
-Strictly later stress12=83/249, dose0/166. Original SafetyOnly/Interrupted controls;
-NoReappraisal/denied/ineffective, malformed bundle/direct frame rejection; full101.
-Hidden truth, repeat/public save9 and reached frame-write fault rollback/recovery exact.
-Live compared appraisals/reasons/consumers are preconditions, no seed search or tuning.
+All original controls: unknown three factors, denied encounter, foreign/unrecognized
+signals, late learning, unseen/nonnegative known-zero, ZeroBase, unseen judgment equality,
+correction at140 affects only later appraisal; five original Contextual counterparts.
+Actual person owner810 append-only/wrong-owner/bootstrap/malformed-source rejection.
+Every hidden safe prefix; independent repeat/public save2; reached second person-write
+fault at2 from publicsave1, rollback and exact recovery; full queues18, no truncation.
+Keep original M59 null and M188 fixture/reader failures; no comparator retired.
+BRIEF12.5-4, PHEN-AFFECT response/source/provenance scopes; original Contextual contract,
+current accepted reasons/arbitration/protection, FND4/6, MEC004/012..019/022/P3-008.
+RO003/006/008/010/011/019/020/021 and wider claims retain their dispositions.
 
-Contracts: existing SplitExposure/MeanAll/UncontrolledGain/BenefitRelative, regulatory
-stress0.1/calibrated-sensing0.1 and current accepted arbitration/protection schemas.
-Reference L4 OFF, biography feedback TRUE and current activation0 remain.
-MEC004/007..010/012..019/022,FND4/6,RO005/006/007/009/010/011/017/019..022 retain scope.
-Risk: changed shared runtime/state/body/reason/choice wiring; original kernel agreement
-alone insufficient. Reader/schema or setup repairs declared before retry, failures kept.
-Checks serial: types; original three memory gates; original three reappraisal gates;
-boundary/research, original assertion/source preservation, docs/size. Split jobs if needed.
-<=600s/job,<=1800s total including failures/closing; forecast1200s; one validation job.
-<=12 production/test paths(expected2),20 evidence files/5MiB; no new machine JSON planned.
-Done: all six original gates pass/classified; compact result and current mapping committed.
-
-Remaining Affect: embarrassment; factorial/body/scalar controls; goal absence/adoption/
-no-ground; affected stress seam/sensing controls; M191 decision consumers; final M190 map.
-Full current12.5 acceptance only after all gates. Production repair repins affected passes.
-Original0.129 acceptance remains;21members/15families/132clauses,E88/P21/N10/U13 unchanged.
-No UI/Campaign4, new laws, reduction or autonomous peers. Final whole-character replay open.
-
-M313 amendment: observed operation10 probabilities47/72,23/72,1/36 vs original2/3,1/3,0.
-Add one diagnostic on captured actual raw/context: compile current versus original dice
-with only threshold changed, assert original two nuclei/probabilities return and all
-other nuclei/parameters remain. No native retuning; exact save unchanged by diagnostic,
-full101 finish. Existing1800s/600s budget; forecast extra120s. All original gates remain.
-
-Six original gates and activation diagnostic pass: [M313](ASSEMBLED_CHARACTER_M313_RESULT.md).
-Next: original embarrassment gates on the same current candidate.
-
+Risk: changed shared admission/perception/state/reason/execution since0.129; full original
+native gates needed. Additional current differences get captured-input classification,
+no tuning. Any repair declared before retry; production repair repins affected prior passes.
+Checks serial: types; primary; controls; persistence; boundary/research; source/body
+preservation and doc/Git size. Separate functional commands (historical controls295s).
+<=600s/job,<=1800s/package including failures/closing; forecast1200s; one long job.
+<=12 production/test paths(expected1),20 evidence files/5MiB; no new machine JSON planned.
+Done: all three original gates pass/classified and compact result committed.
+Remaining: factorial/body/scalar+stress seam; goals/no-ground/calibrated sensing;
+M191 decision consumers; final eight-clause current acceptance. No new breadth.
+21members/15families/132clauses,E88/P21/N10/U13 unchanged; no UI/reduction/autonomous peers.
 | Registry | Current count |
 |---|---|
 | Research obligations | **0 active / 18 conditional / 0 unowned** |
