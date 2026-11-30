@@ -1,49 +1,33 @@
-# Current work — M319 current embodiment reserve and sensing
-Owner2026-11-30 continues the post-M293 sequence after M318 Affect completion.
-Same bounded self-approval/repair discipline; laws, original controls and scope remain.
-Production133043a5/rules0.167; M310 memory/M318 Affect acceptance remain valid.
+# Current work — M319 reserve and sensing complete
+Owner2026-11-30 continues post-M293 under bounded self-approval/repair rules.
+Production133043a5/rules0.167; no production or law changes.
+M310 full current memory and M318 full current Affect remain accepted.
 
-## Active card — M319 (2026-11-30)
-Capabilities: reserve kinetics and delivery reach actual appraisal/reasons/decisions;
-coarse/fine and denied/missing sensing preserve epistemic boundaries; repeat and
-pending continuation remain exact. BRIEF12.1-1..5, original M220 reserve8/M271 carry.
-One new test port assembledEmbodimentCarry.test.ts; no production/formal/old-test edit.
-Reuse original reserve fixture, capture, assertions and full case/checkpoint lists.
-Use candidate271(original,true), then append empty BENEFIT/COUNT declarations61/62
-and current0.167 version. Original58 slots exact after historical threshold normalization;
-original inputs/seeds/initial entries remain; only existing M271 private physical item added.
-No donor knowledge, new source event, tuning or invented psychological intermediate.
-Current activation0 fixed; old37/100 remains historical. No sampled-choice causal claim.
+## Completed — M319
+Plan20fb54f9; original eight reserve/sensing cases plus aggregate pass.
+Original inputs/seeds/state/58 registry slots preserved; empty current declarations.
+Fast/slow/no-delivery physical and receiving rows exactly match M271.
+Coarse alias41/49 whole observer bytes equal before permitted evidence diverges;
+fine sensing changes pressure; denied/missing sensing stays explicitly Unavailable.
+Nineteen actual decision checkpoints consume reasons; chosen decisions execute.
+Repeat31 and publicsave31->complete101 exact. All eight calendars finish101.
+Threshold60 is the immutable fixture value; M271 prose's40 retained as historical error.
+One new test port; no production/formal/old-source edits. No budget extension.
+See ASSEMBLED_CHARACTER_M319_RESULT.md and its checks/native evidence.
 
-Scenario: original physical tasks (no social dependency), live normal measurement/
-position/interoceptive sources. Fast/slow/no-delivery start reserve80; rates1 vs1/2,
-delivery31 vs absent, threshold40, seed0. Samples1/31/41/61; full queue through101.
-All original levels, intervals, pressure/appraisal/net rows must match M271,
-whose M247/M220 correspondence stays pinned. Same31 then different41 reasons.
-Fast repeat31 and public prepared-save31->101 complete terminal bytes match.
-Aliased levels41/49 share coarse observation and whole observer bytes at10;
-fine41 changes pressure. At12 coarse aliases separate through permitted evidence.
-Denied/unavailable sample has no455 read and live appraisal explicitly Unavailable.
-All eight cases finish101. Nineteen captured decision checkpoints must consume actual
-reason contexts; chosen decisions reach execution. Keep full raw causal evidence and
-verify compressed bytes/hash, not just final-choice hashes. All original comparisons.
+## Next bounded package
+Continue current Family12.1 with original sleep20/52, then intoxication20/55,
+earned tolerance and reward/privacy receiving before family acceptance.
+Write and commit the next bounded card before implementation. Keep all original
+comparison/control keys, full horizons, causal consumers and frozen artifacts.
+One active package/job; <=3 capabilities,12 production/test files,20 evidence/5MiB,
+<=600s/command and1800s/package. Split planned work rather than extend checks.
+No production change is presumed; rerun changed paths, retain named no-impact controls.
+New completed JSON>=1MiB uses the existing lossless evidence-archive workflow.
 
-Production changed since0.160, so actual current paths rerun. Body kinetics/exact math/
-historical Campaign0–3 kernels unchanged: retain M11716/79 and M39 null/saturation/
-wrong-key/atomic controls with named no-impact proof; no historical result relabelled.
-MEC001/003/011..019/022, FND1/3/4/6; RO008/009/010/011/012/013/015/020 remain scoped.
-Risks: current schema/declaration admission, added downstream state, draw/presentation
-identity, consumer/observer projection; classify differences before changing assertions.
-
-Serial checks: types; fast; slow+no-delivery; five sensor cases (split if forecast600);
-finite original aggregate; boundary/research/preservation/Git size. <=600s/job,
-<=1800s total including failures/closing, forecast1250s; one long job. <=12 source/test
-paths(expected1),20 evidence files/5MiB(expected3). New JSON>=1MiB gets existing
-lossless archive workflow; original touched JSON220/247/271 each<1MiB retained.
-Done: eight native cases plus aggregate pass/classified, compact result committed.
-Then original sleep20/52, intoxication20/55, earned tolerance and reward/privacy
-receiving in bounded packages before full Family12.1 current acceptance.
-21/15/132,E88/P21/N10/U13 unchanged. No family pass from this package, UI or peers.
+21members/15families/132clauses; E88/P21/N10/U13 unchanged.
+Nine historical family acceptances; only12.3/12.5 currently renewed0.167.
+M293 follow-up and final whole-candidate replay remain. No UI/Campaign4 or reduction.
 | Registry | Current count |
 |---|---|
 | Research obligations | **0 active / 18 conditional / 0 unowned** |
