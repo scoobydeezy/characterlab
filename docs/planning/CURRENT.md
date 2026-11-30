@@ -1,9 +1,9 @@
-# Current work — M307 current defining-memory cases 52–57
+# Current work — M307 complete; cases00–57 pass
 Owner2026-11-29 authorizes full current-version memory completion under self-approval.
 Production133043a5/rules0.167 remains fixed. M295–M297 carry nine clauses and C-MEM;
-M298 passes defining recovery. Original cases00–51 have current receipts.
+M298 passes defining recovery. Original cases00–57 have current receipts.
 
-## Active card — M307 (2026-11-29)
+## Completed card — M307 (2026-11-29)
 Observable capability: defining memory retains/recalls the original distinctions
 under the same current character, including the prescribed negative/alternative cases.
 Scope: original fixed definingMeaningCases indices52–57 inclusive only.
