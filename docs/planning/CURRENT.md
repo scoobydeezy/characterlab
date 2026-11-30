@@ -53,3 +53,8 @@ Then final eight-clause/member reconciliation; not another feature package.
 | Registry | Current count |
 |---|---|
 | Research obligations | **0 active / 18 conditional / 0 unowned** |
+
+M317 receiver diagnostic: M295 guard rejects added nonphysical initial entries
+before simulation. Add one focused source correspondence gate to identify every
+added path/value and prove original entries unchanged; no guard relaxation or native
+rerun until the declared initial-state correspondence is resolved.
