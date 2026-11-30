@@ -1,14 +1,14 @@
-# Current work — M302 complete; cases00–27 pass
+# Current work — M303 current defining-memory cases 28–33
 Owner2026-11-29 authorizes full current-version memory completion under self-approval.
 Production133043a5/rules0.167 remains fixed. M295–M297 carry nine clauses and C-MEM;
 M298 passes defining recovery. Original cases00–27 have current receipts.
 
-## Completed card — M302 (2026-11-29)
+## Active card — M303 (2026-11-29)
 Observable capability: defining memory retains/recalls the original distinctions
 under the same current character, including the prescribed negative/alternative cases.
-Scope: original fixed definingMeaningCases indices22–27 inclusive only.
+Scope: original fixed definingMeaningCases indices28–33 inclusive only.
 Exact specs and SHA hashes from defining-native-cohort-rev1/CASE_XX.json.
-Scenario domains in this batch: {"law":["SignificanceFirst"],"goal":["Low"],"rehearsals":["0"],"capacity":["0","1","8"],"now":["400","4000","50"],"cue":["absent","matching"],"report":["contrary","original"],"worldAfter":["30"]}
+Scenario domains in this batch: {"law":["SignificanceFirst"],"goal":["Low"],"rehearsals":["0","3"],"capacity":["0","1","8"],"now":["4000","50"],"cue":["matching"],"report":["contrary","missing","original"],"worldAfter":["20","30"]}
 All use original observed trials/body channel, goal declarations and original seed.
 No scenario, law, report, event, timing, capacity, coupling or acceptance change.
 Use unchanged assembledDefiningCarry.test.ts and carryMemory, first validated M298.
