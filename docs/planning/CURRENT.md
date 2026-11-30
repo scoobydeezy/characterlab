@@ -15,7 +15,13 @@ Original M220/M271/M273 semantic receiving and M268 activation findings preserve
 M323/324 receipts immutable and hash-linked; M325 large evidence archived losslessly.
 See ASSEMBLED_CHARACTER_M326_RESULT.md and full gate/family acceptance receipt.
 All packages stayed within1800s/600s budgets; no native criteria or laws changed.
-Verification stopped on pass. No whole-character or UI acceptance follows.
+Native verification stopped on pass; closing packaging repair pending.
+Self-approved repair: preserve exact M326 receipt bytes; declare CR-at-EOL on its
+exact .gitattributes path, keeping all default whitespace checks. Python wrote CRLF
+under -text, so staged diff flagged each line. Retain full failure; rerun only
+closing checks. No new native validation, criteria or budget extension.
+The acceptance commit preceded this failed-check inspection; finish in a follow-up
+commit, preserving its history and evidence. No whole-character/UI acceptance.
 
 ## Next ordered carry
 Family12.2, then12.4/12.6/12.7/12.8/12.14 at this same candidate, one bounded
