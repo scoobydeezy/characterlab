@@ -1,0 +1,216 @@
+Plan6c8ae49c; production133043a5/current0.167. Original M191 sources and all6 gates retained. Declared empty-Need/header/version reader adaptations only.
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit"]
+
+EXIT 0; 23.289s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledDecisionCarry.test.ts", "-t", "^M317 regimes", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ × src/test/assembledDecisionCarry.test.ts > M317 regimes and original alternatives retain exact receiving correspondence on0.167 6204ms
+   → M295 added nonphysical starting state
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledDecisionCarry.test.ts > M317 regimes and original alternatives retain exact receiving correspondence on0.167
+Error: M295 added nonphysical starting state
+ ❯ Module.carryMemory src/test/fixtures/assembledMemoryCarry.ts:12:149
+     10|  for(const entry of before){const found=after.find(e=>pathKey(e.path)=…
+     11|  const added=after.filter(e=>!before.some(x=>pathKey(x.path)===pathKey…
+     12|  if(added.some(e=>!(e.path.rootStateTypeId===455n&&[2n,3n,4n].includes…
+       |                                                                                                                                                     ^
+     13|  if(key(decode(next.d.orderedInputs))!==key(decode(b.d.orderedInputs))…
+     14|  const old=items(decode(b.s.registry),'list'),slots=items(decode(next.…
+ ❯ receive src/test/fixtures/assembledDecisionCarry.ts:20:13
+ ❯ Module.fixture src/test/fixtures/assembledDecisionCarry.ts:24:66
+ ❯ src/test/assembledDecisionCarry.test.ts:16:24
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 6 skipped (7)
+   Start at  10:25:58
+   Duration  70.57s (transform 3.48s, setup 0ms, collect 64.03s, tests 6.21s, environment 0ms, prepare 101ms)
+
+
+EXIT 1; 71.137s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledDecisionCarry.test.ts", "-t", "^M317 original initial", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledDecisionCarry.test.ts > M317 original initial-state correspondence
+M317 RECEIVER DIAGNOSTIC additions [{"path":{"rootStateTypeId":"1600","fieldId":"1","selectors":[{"kind":"mapKey","key":{"kind":"typedIdentifier","namespaceId":"1601","payload":{"kind":"text","value":"item/m256-parcel"}}}]},"value":{"kind":"typedIdentifier","namespaceId":"1602","payload":{"kind":"text","value":"place/m256-origin"}}},{"path":{"rootStateTypeId":"455","fieldId":"3","selectors":[{"kind":"mapKey","key":{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}}]},"value":{"kind":"list","items":[{"kind":"text","value":"assembled-sleep-control/0.1"},{"kind":"signed","value":"0"},{"kind":"unsigned","value":"0"},{"kind":"unsigned","value":"8"},{"kind":"unsigned","value":"0"},{"kind":"unsigned","value":"500"}]}},{"path":{"rootStateTypeId":"455","fieldId":"4","selectors":[{"kind":"mapKey","key":{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}}]},"value":{"kind":"list","items":[{"kind":"text","value":"assembled-reward-experience/0.1"},{"kind":"signed","value":"0"},{"kind":"unsigned","value":"300"}]}},{"path":{"rootStateTypeId":"243","fieldId":"2","selectors":[{"kind":"mapKey","key":{"kind":"list","items":[{"kind":"typedIdentifier","namespaceId":"1000","payload":{"kind":"text","value":"observer/bridge-subject"}},{"kind":"typedIdentifier","namespaceId":"1017","payload":{"kind":"text","value":"name/alias"}}]}}]},"value":{"kind":"record","schema":{"typeId":"229","schemaVersion":"1","name":"ObserverIdentitySymbolMapping","fields":[{"id":"1","name":"ObserverSymbolCandidateMappingId","required":true},{"id":"2","name":"ObserverId","required":true},{"id":"3","name":"PerceivedIdentitySymbolId","required":true},{"id":"4","name":"CandidateSemanticReferentId","required":true},{"id":"5","name":"MappingVersion","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1107","payload":{"kind":"unsigned","value":"0"}}],["2",{"kind":"typedIdentifier","namespaceId":"1000","payload":{"kind":"text","value":"observer/bridge-subject"}}],["3",{"kind":"typedIdentifier","namespaceId":"1017","payload":{"kind":"text","value":"name/alias"}}],["4",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"content/assembled-social/target"}}}}],["5",{"kind":"text","value":"assembled-character-recognition-symbol/0.1-candidate"}]]}},{"path":{"rootStateTypeId":"243","fieldId":"2","selectors":[{"kind":"mapKey","key":{"kind":"list","items":[{"kind":"typedIdentifier","namespaceId":"1000","payload":{"kind":"text","value":"observer/bridge-subject"}},{"kind":"typedIdentifier","namespaceId":"1017","payload":{"kind":"text","value":"name/visitor"}}]}}]},"value":{"kind":"record","schema":{"typeId":"229","schemaVersion":"1","name":"ObserverIdentitySymbolMapping","fields":[{"id":"1","name":"ObserverSymbolCandidateMappingId","required":true},{"id":"2","name":"ObserverId","required":true},{"id":"3","name":"PerceivedIdentitySymbolId","required":true},{"id":"4","name":"CandidateSemanticReferentId","required":true},{"id":"5","name":"MappingVersion","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1107","payload":{"kind":"unsigned","value":"1"}}],["2",{"kind":"typedIdentifier","namespaceId":"1000","payload":{"kind":"text","value":"observer/bridge-subject"}}],["3",{"kind":"typedIdentifier","namespaceId":"1017","payload":{"kind":"text","value":"name/visitor"}}],["4",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"content/assembled-social/target"}}}}],["5",{"kind":"text","value":"assembled-character-recognition-symbol/0.1-candidate"}]]}}]
+
+ ✓ src/test/assembledDecisionCarry.test.ts > M317 original initial-state correspondence 3486ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 7 skipped (8)
+   Start at  10:28:32
+   Duration  69.55s (transform 3.48s, setup 0ms, collect 65.74s, tests 3.49s, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 70.115s
+
+Receiver amendment: original initial state plus physical defaults only; named donor243/2 symbol mappings excluded; all source/declaration guards retained.
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit"]
+
+EXIT 0; 23.688s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledDecisionCarry.test.ts", "-t", "^M317 (regimes|original initial)", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledDecisionCarry.test.ts > M317 original initial-state correspondence
+M317 RECEIVER PASS all original initial entries/inputs exact; only physical455/3,4 and1600/1 added; no donor symbol mappings.
+
+ × src/test/assembledDecisionCarry.test.ts > M317 regimes and original alternatives retain exact receiving correspondence on0.167 26786ms
+   → expected undefined to be defined
+ ✓ src/test/assembledDecisionCarry.test.ts > M317 original initial-state correspondence 971ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledDecisionCarry.test.ts > M317 regimes and original alternatives retain exact receiving correspondence on0.167
+AssertionError: expected undefined to be defined
+ ❯ Module.capture src/test/fixtures/assembledDecisionCarry.ts:51:20
+     49|  expect(appraisal).toBeDefined();expect(txt(appraisal![5])).toBe('Know…
+     50|  const receiving=traces.find(t=>key(f(t,5n))===key(sid(1036,'seam/asse…
+     51|  expect(receiving).toBeDefined();const input=items(f(receiving,12n),'l…
+       |                    ^
+     52|  expect(items(input[2],'list')[0]).toEqual(text('assembled-priority-mo…
+     53|  const before=items(f(prior,3n),'set').map(v=>rec(v,402n));
+ ❯ src/test/assembledDecisionCarry.test.ts:16:53
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 1 passed | 6 skipped (8)
+   Start at  10:31:35
+   Duration  93.53s (transform 3.54s, setup 0ms, collect 65.42s, tests 27.76s, environment 0ms, prepare 103ms)
+
+
+EXIT 1; 94.111s
+
+Trace amendment: original raw403/3 source identity/fields1..6 equal final403/4; empty Need and identical producer event required. Original live source/priority assertions retained.
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit"]
+
+EXIT 0; 23.788s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledDecisionCarry.test.ts", "-t", "^M317 regimes", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledDecisionCarry.test.ts > M317 regimes and original alternatives retain exact receiving correspondence on0.167
+M317 REGIME PASS {"regime":"settled","mode":1,"AProbability":"7/8","uniformCases":32,"AWins":{"1":32,"2":28,"3":32,"4":32,"5":32},"decorativeDifferences":0,"authoritativeDraws":0,"fullCalendar101":true}
+
+stdout | src/test/assembledDecisionCarry.test.ts > M317 regimes and original alternatives retain exact receiving correspondence on0.167
+M317 REGIME PASS {"regime":"quiet","mode":2,"AProbability":"23/32","uniformCases":32,"AWins":{"1":23,"2":23,"3":32,"4":32},"decorativeDifferences":9,"authoritativeDraws":2,"fullCalendar101":true}
+
+stdout | src/test/assembledDecisionCarry.test.ts > M317 regimes and original alternatives retain exact receiving correspondence on0.167
+M317 REGIME PASS {"regime":"balanced","mode":3,"AProbability":"1/2","uniformCases":32,"AWins":{"1":16,"2":16,"3":32,"4":32,"5":16},"decorativeDifferences":16,"authoritativeDraws":2,"fullCalendar101":true}
+
+ ✓ src/test/assembledDecisionCarry.test.ts > M317 regimes and original alternatives retain exact receiving correspondence on0.167 93954ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 7 skipped (8)
+   Start at  10:35:08
+   Duration  159.26s (transform 3.57s, setup 0ms, collect 64.96s, tests 93.95s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 159.823s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledDecisionCarry.test.ts", "-t", "^M317 significance", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledDecisionCarry.test.ts > M317 significance preserves matched dice and winner while changing presentation mode
+M317 SIGNIFICANCE PASS acquired personal history vs witnessed;standing-2/0;P1/2 both;stake1/3 vs5/7;Quiet/Player;matched2 face draws and winner;no rounding;full calendars101
+
+ ✓ src/test/assembledDecisionCarry.test.ts > M317 significance preserves matched dice and winner while changing presentation mode 142158ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 7 skipped (8)
+   Start at  10:37:59
+   Duration  207.93s (transform 3.53s, setup 0ms, collect 65.41s, tests 142.16s, environment 0ms, prepare 104ms)
+
+
+EXIT 0; 208.496s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledDecisionCarryHistory.test.ts", "-t", "^M317 history", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledDecisionCarryHistory.test.ts > M317 history keeps frozen intent separate from visible and unknown outcomes
+M317 HISTORY PASS all4 permission cells;frozen meaning identical;visible failure differs from unknown;IntentEqualsOutcome fails;hidden entry equal;closure/join negatives;all calendars101
+
+ ✓ src/test/assembledDecisionCarryHistory.test.ts > M317 history keeps frozen intent separate from visible and unknown outcomes 146821ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 8 skipped (9)
+   Start at  10:41:41
+   Duration  211.53s (transform 3.50s, setup 0ms, collect 64.25s, tests 146.82s, environment 0ms, prepare 105ms)
+
+
+EXIT 0; 212.090s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledDecisionCarryHistory.test.ts", "-t", "^M317 (player|continuation|current reason draw)", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledDecisionCarryHistory.test.ts > M317 player view exposes authoritative faces without private draw records
+M317 PLAYER PASS exact native0.5 faces/modifiers/contributions/tie;private draw rejected;Auto/Quiet suppressed;read-only;calendar101
+
+ ✓ src/test/assembledDecisionCarryHistory.test.ts > M317 player view exposes authoritative faces without private draw records 35583ms
+stdout | src/test/assembledDecisionCarryHistory.test.ts > M317 continuation preserves every settled byte and public view after save9
+M317 CONTINUATION PASS9 -> 10,11,12,13,14,20,40,101;state/output/trace/save/identity/history/player exact;exhausted
+
+ ✓ src/test/assembledDecisionCarryHistory.test.ts > M317 continuation preserves every settled byte and public view after save9 135320ms
+stdout | src/test/assembledDecisionCarryHistory.test.ts > M317 current reason draw rolls back atomically and recovers from public save
+M317 ROLLBACK PASS fault after actual reason-face draw at10; public state/output/trace unchanged; public save9 recovery matches independent run through101 including frozen history/player.
+
+ ✓ src/test/assembledDecisionCarryHistory.test.ts > M317 current reason draw rolls back atomically and recovers from public save 62189ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 6 skipped (9)
+   Start at  10:45:25
+   Duration  298.57s (transform 3.50s, setup 0ms, collect 65.05s, tests 233.09s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 299.146s
+
+PASS mechanical original source/assertion correspondence for all3 new paths, including declared receiver/Need/version repairs and source diagnostic.
+
+PASS M103/104 no-impact: arbitration.ts, standingRounding.ts, Campaign2/3, substrate, observation, semanticBinding unchanged final0.129 f6652c93 -> production133043a5. Current reached draw fault/continuation checks changed surrounding composition.
+
+COMMAND ["npm.cmd", "run", "check:boundaries"]
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 3.943s
+
+COMMAND ["npm.cmd", "run", "check:research"]
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.934s
+
+COMMAND git diff --cached --check
+EXIT 0; 0.054s
+
+COMMAND npm.cmd run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+EXIT 0; 0.853s
+PASS preservation, document/artifact limits and staged checks. Verification 1194.467s +30s closing = 1224.467s/1800; longest 299.146s/600.
