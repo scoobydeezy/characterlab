@@ -1,28 +1,51 @@
-# Current work — M297 complete; defining-memory carry next
-M295's nine perceptual tests pass on0.167. Full current-version memory acceptance
-remains open for access/appraisal, affect retrieval and the68 defining cases.
-Owner2026-11-29 delegates completion under bounded self-approval; preserve all criteria.
+# Current work — M298 defining-memory recovery and first fixed cases
+M295/M296/M297 carry perceptual, access/appraisal and affect9 to0.167. No production
+changes. Remaining: defining2, all68 original cases and current defining recovery.
+Owner2026-11-29 delegates full memory completion with bounded self-approved repairs.
 
-## M297 complete
-[Result](ASSEMBLED_CHARACTER_M297_RESULT.md); original primary/controls and exact
-continuation/privacy/publication rollback pass unchanged on0.167. Affect9 carried;
-M295/M296 still valid. Defining68 and its recovery gate remain before full acceptance.
+## Active card — M298 (2026-11-29)
+Production133043a5/0.167 fixed. Preserve M173 original68 receipts and M172/M173 tests.
+Capabilities: exact long-history continuation/rollback and original defining retention
+versus the three named competitors, under current shared owners.
+Two new test files: assembledDefiningRecoveryCarry (original continuation172/negative172
+assertions through a complete-fixture adapter); assembledDefiningCarry (bounded port
+of M173 assertion body, replacing only receiver, names and evidence destination/version).
+Reuse unchanged carryMemory, original fixture172 and original semantic/kernel helpers.
+All source events, goals, seeds, pressure, K, horizons and law variants remain fixed.
+No new learned initial state; only current physical admission additions/activation0.
+M298 covers recovery plus cases00..03 exactly: High, horizon50, capacity1, no rehearsal,
+matching cue/original report/world30; SignificanceFirst, SharedProtection, UseOnly, AgeOnly.
+Reference success is not replaced by a variant. Other64 cases stay required.
+Recovery: Low/cap8/rehearsal3 save21, every later byte through5001; actual phase50
+post-consumer fault rolls back; unsupported natural34 use is empty; full queues.
+Matrix: compare exact original spec/hash, live Supported attribution/16 consumed uses,
+historical meaning, actual8 event acquisitions, three rehearsal opportunities,
+original retention kernel plus original mapped survivors, immutable historical memory
+under current/contrary/missing reports, original recall IDs/K/scores/read boundaries,
+selected-only history writes and full5001 terminal. Keep every failed attempt.
+Each new case receipt names0.167/model/input/run hashes; separate current artifact,
+never append to M173. Evidence output may use package number only, never alter scenario.
+Checks serial: tsc; continuation172; negative172; defining00/01; defining02/03;
+boundary/research, case/preservation/size/doc checks.600s/command,1800s cumulative,
+20 artifacts/5MiB,<=12 test/production files (expect2), one validation job.
+Forecast native cases~150s each plus65s collection; two-case commands remain bounded.
+Before each command check remaining budget. Split before limits rather than trimming.
+Done: both recovery gates and all four original cases pass with classified differences.
+No whole-family acceptance until all68/current clause map closes. No production edit planned.
+MEC004/007/008/009/010/015/019/020/022 and obligations retain original dispositions.
 
-## Remaining finite memory acceptance
-M295:12.3-1/3/6/7/8/10 current. M296:4/5, C-MEM and appraisal consumer.
-Then M176 affect-biased retrieval9 with actual social/joint consumption, privacy,
-repeat/save/rollback. Then defining2: all68 original cases, original competitors,
-full5001 queues, meaningful/rehearsal/retention/recall and hidden-world comparisons.
-Current defining continuation/rollback must also be discharged. No historical-only pass.
-Split finite batches within budgets; do not narrow the final matrix or retune laws.
-Retain one compact result/package and existing C/F register; no parallel audit track.
-At full memory closure reconcile all10 clauses/C-MEM on the current production pin.
-
-## Retained boundaries
-The other eight accepted families follow the reviewed checkpoint order. M293 seeds4..7
-and original reinforcement controls remain unchanged for after that checkpoint.
-Archive completed machine JSON>=1MiB as touched; verify exact restore before untracking.
-No autonomous peer dependency, UI, new law or reduction. Final whole-candidate replay open.
+## Remaining sequence and stop rules
+Complete the remaining fixed cases in ascending order, bounded batches, same code/laws.
+Every case must reach5001; all56 reference and12 original alternative cases required.
+Keep12 rehearsal cases,10 retained-but-unselected cases and eight hidden-world pairs.
+Use original receipts/fixtures, not new catalogs or separate pipelines. No seed search.
+Passing checks stop; unchanged production means M295–M297 need no repeat. Repin any
+necessary production repair and identify affected earlier checks before claiming carry.
+At closure reconcile all10 clauses/C-MEM on0.167 in existing F/LIMIT rows; no denominator
+or conditional-debt change. Final whole-candidate replay remains open.
+The other eight accepted families then follow the checkpoint, before unchanged M293
+seeds4..7/negative-control reconciliation. No unrelated breadth, UI or autonomous peers.
+Archive touched completed machine JSON>=1MiB through exact-byte manifest/restore.
 E88/P21/N10/U13=132;21members/15families;9 historical version-scoped acceptances.
 | Registry | Current count |
 |---|---|
