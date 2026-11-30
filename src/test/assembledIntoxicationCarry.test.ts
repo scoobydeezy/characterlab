@@ -29,7 +29,11 @@ import {EXTENDED_TIME_LIMIT} from '../assembled/timeDomain';
 import {cognitiveRecord as r} from '../assembled/codecs';
 import {readQ} from '../campaign2/cognitiveMath';
 import {CanonicalValue} from '../substrate/canonicalEncoding';
-export const file='docs/planning/ASSEMBLED_CHARACTER_M323_INTOXICATION_EVIDENCE.json';
+// @ts-expect-error Node-only receipt selection.
+import {env} from 'node:process';
+const evidencePackage=env.CHARACTER_INTOXICATION_PACKAGE??'M323';
+expect(['M323','M324']).toContain(evidencePackage);
+export const file='docs/planning/ASSEMBLED_CHARACTER_'+evidencePackage+'_INTOXICATION_EVIDENCE.json';
 const fixture=(...args:Parameters<typeof historicalFixture>)=>{
  const original=historicalFixture(...args),b=candidate271(original,true),slots=items(decode(b.s.registry),'list');
  expect(slots).toHaveLength(61);
@@ -159,4 +163,26 @@ it('compareMain323 bounded seed0 intoxication control and clearance',()=>{
  data.mainQualification={pass:true,candidate:'0.167',cases:3,rows:36,prefixes:21,advancing:18,terminal:3,scope:'seed0 main connection only; full20/55 remains required'};
  writeFileSync(file,JSON.stringify(data,null,2)+'\n');
  console.info('M323 main seed0 PASS: actual inhibition/probability/clearance, acquired histories,21 saves; full cohort pending');
+});
+
+it('compareMain324 bounded seeds1..3 intoxication control and clearance',()=>{
+ const data=JSON.parse(readFileSync(file,'utf8')),runs=data.runs as Record<string,Awaited<ReturnType<typeof runCase>>&{correspondence:{pass:boolean}}>;
+ expect(Object.keys(runs).sort()).toEqual([1,2,3].flatMap(seed=>main.map(scenario=>caseKey({scenario,law:'Full',seed}))).sort());
+ const get=(scenario:string,seed=0,law='Full')=>runs[law+'/'+scenario+'/'+seed],row=(scenario:string,t:number,seed=0,law='Full')=>get(scenario,seed,law).rows[t-1];
+ expect(Object.values(runs).flatMap(x=>x.prefixes)).toHaveLength(18);
+ expect(Object.values(runs).flatMap(x=>x.prefixes).filter(x=>x.terminal)).toHaveLength(9);
+ expect(new Set(Object.values(runs).map(x=>x.model)).size).toBe(2);
+ for(const r of Object.values(runs)){expect(r.correspondence.pass).toBe(true);expect(r.terminalClock).toBe(101);expect(r.rows).toHaveLength(12);expect(r.rows[1].probabilities).toEqual([{action:'drug',p:'1/2'},{action:'withhold',p:'1/2'}]);}
+ for(let seed=1;seed<4;seed++){
+  expect(get('Slow',seed).input).toBe(get('Fast',seed).input);expect(get('Slow',seed).initial).toBe(get('Fast',seed).initial);
+  for(let t=1;t<=12;t++)for(const name of ['Slow','Fast']){expect(row(name,t,seed).learned).toBe(row('Sober',t,seed).learned);expect(row(name,t,seed).journal).toBe(row('Sober',t,seed).journal);expect(row(name,t,seed).goal).toBe(row('Sober',t,seed).goal);}
+  const before=row('Slow',7,seed),soberBefore=row('Sober',7,seed);expect(before.chosen).toBe(soberBefore.chosen);expect(before.probabilities).toEqual(soberBefore.probabilities);expect(before.draws).toBe(soberBefore.draws);expect(before.challenge).toBe(0);expect(before.physicalBurden).toBe(800);
+  const a=[8,9,10,11,12].map(t=>row('Slow',t,seed));expect(a.map(v=>v.sleep[2])).toEqual([700,600,500,400,300]);expect(a.map(v=>v.challenge)).toEqual([350,300,250,200,150]);expect(a.map(v=>v.capacity)).toEqual([650,700,750,800,850]);expect(a.map(v=>v.motorAllowed)).toEqual([false,false,true,true,true]);expect(a.map(v=>v.inhibited)).toEqual([false,false,false,true,true]);
+  for(const name of main)for(const t of [8,9,10,11,12]){const r=row(name,t,seed);expect([r.sleep[0],r.sleep[1],r.sleep[3]]).toEqual([0,0,500]);}
+  expect(row('Fast',8,seed)).toMatchObject({capacity:800,challenge:200,motorAllowed:true,inhibited:true});expect(row('Sober',8,seed).inhibited).toBe(true);expect(row('Slow',8,seed).probabilities).not.toEqual(row('Sober',8,seed).probabilities);
+ }
+
+ data.mainQualification={pass:true,candidate:'0.167',cases:9,rows:108,prefixes:18,advancing:9,terminal:9,scope:'seeds1..3 main connection only; full20/55 remains required'};
+ writeFileSync(file,JSON.stringify(data,null,2)+'\n');
+ console.info('M324 main seeds1..3 PASS: actual inhibition/probability/clearance, acquired histories,18 saves; full cohort pending');
 });

@@ -1,36 +1,21 @@
-# Current work — M324 intoxication main seeds1..3
-Owner delegates full Family12.1 under bounded self-acceptance; basea95d5f76.
-Production133043a5/rules0.167 fixed; M310/M318/M319/M322/M323 remain valid.
+# Current work — M324 intoxication main seeds complete
+Owner delegates full current Family12.1 under bounded self-acceptance.
+Production133043a5/rules0.167 unchanged; M310/M318/M319/M322 remain current.
+M323/324: all original main12 cases/144 rows/39 saves pass, complete queue101.
+All receiving values/probabilities/draws/choices match M220/M273.
+Perceived control and physical execution remain distinct; acquired histories held.
+M324 nine cases/18 saves and main aggregate pass without failure or extension.
+See ASSEMBLED_CHARACTER_M324_RESULT.md, checks and evidence; M323 stays immutable.
 
-## Bounded card — before implementation
-Capability: original acquired history, sensed intoxication and motor/control
-separation across the remaining three original seeds. BRIEF12.1-7 partial only.
-Nine Full Sober/Slow/Fast cases, seeds1..3;108 receiving rows/18 original saves
-(9 advancing/9 terminal), each complete calendar101. No seed search or retuning.
-Same nonsocial tasks, genuine reward600/protection acquisition, exposure800 after
-choice7, clearance100/400, competence300, threshold800, initial burden/debt0,
-stress0/arousal500/reserve10. Current activation0; no learned initial state.
-Contracts and MEC001/003/011..019/022 unchanged from M323; no production edit.
-One source/test path: existing assembledIntoxicationCarry.test.ts receipt selector
-and bounded aggregate only. Original native capture/run assertions unchanged.
-Exact new evidence path in .gitattributes; CURRENT/reconciliation/result/log/JSON.
-Preserve M323 immutable; explicit environment selector routes M324 evidence.
-Compare all original M220/M273 receiving values, actual probabilities/draws/choices,
-physical results and checkpoint locations. Aggregate original main loop seeds1..3.
-Checks: types; one serial three-case command per seed; saved aggregate; boundary,
-research, source/receipt integrity and staged Git-size/document limits.
-Forecast3x450s +100s checks/closing <1800s total; each command <=600s.
-<=3 capabilities/12 source-test paths/20 evidence files/5MiB; one job at a time.
-Risks: seed-specific receiving change, lost checkpoints or altered prior receipt.
-Persist failure; diagnose/repair within delegated scope, never substitute a seed.
-Done: all nine cases/18 saves and original comparisons pass; compact result committed.
-Full20/55, tolerance/reward boundaries and whole Family12.1 remain open.
-
-## Continue after this package
-Current tolerance and reward masking/known-zero learning/phase124 rollback;
-eight original intoxication controls/16 saves; full20/55 and eight-clause acceptance.
-Retain prior controls with named no-impact proof; no unrelated breadth.
+## Next bounded package
+Current earned tolerance and reward masking/known-zero learning/phase124 rollback.
+Then eight original intoxication controls/16 saves and full20/55 aggregate;
+reconcile all eight Family12.1 clauses for current acceptance.
+Commit card before implementation; no criteria/laws/scenarios silently changed.
+One active package/job;3 capabilities/12 paths/20 evidence/5MiB;
+600s/command,1800s/package; split before limits; archive completed JSON>=1MiB.
 21/15/132,E88/P21/N10/U13 and18 conditional debts unchanged; no UI/peers/new law.
+M293 follow-up and final whole-candidate replay remain after version carries.
 | Registry | Current count |
 |---|---|
 | Research obligations | **0 active / 18 conditional / 0 unowned** |

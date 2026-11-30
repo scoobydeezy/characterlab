@@ -1,0 +1,156 @@
+Planaff0f509; basea95d5f76; production133043a5/current0.167. Original Full main seeds1..3,108 rows/18 saves; no native assertion change. <=1800s total/600s command.
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit"]
+
+EXIT 0; 23.719s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledIntoxicationCarry.test.ts", "-t", "^cohort323 Full/(Sober|Slow|Fast)/1$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledIntoxicationCarry.test.ts > cohort323 Full/Sober/1
+M323 START Full/Sober/1
+
+stdout | src/test/assembledIntoxicationCarry.test.ts > cohort323 Full/Sober/1
+M323 PASS Full/Sober/1 2 prefixes; safe bytes 766721 seconds 190.226 probe8 {"logical":8,"sleep":[0,0,0,500],"capacity":1000,"inhibited":true,"active":true,"maintained":true,"spare":2,"options":["withhold"],"outcome":"Chosen","chosen":"withhold","probabilities":[{"action":"withhold","p":"1/1"}],"draws":"0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd","drawCount":0,"journal":"6646c0551d3cebe743ea4bbfb1a29a8766d89fd2f625f95ab8ddb14da0f1ea4a","journalCount":1,"identity":"15/224","formation":"aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d","learned":"779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1","mean":600,"physicalDebt":0,"physicalBurden":0,"challenge":0,"competence":300,"motorAllowed":true,"goal":"3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32","maintenance":"04ba6dc45b812689703a1a1b98b7aaac57a15d093ab868bfc4cbbabf90ded61f","rewardReason":"3/5"}
+
+ ✓ src/test/assembledIntoxicationCarry.test.ts > cohort323 Full/Sober/1 191361ms
+stdout | src/test/assembledIntoxicationCarry.test.ts > cohort323 Full/Slow/1
+M323 START Full/Slow/1
+
+stdout | src/test/assembledIntoxicationCarry.test.ts > cohort323 Full/Slow/1
+M323 PASS Full/Slow/1 2 prefixes; safe bytes 867605 seconds 125.656 probe8 {"logical":8,"sleep":[0,0,700,500],"capacity":650,"inhibited":false,"active":true,"maintained":true,"spare":2,"options":["drug","withhold"],"outcome":"Chosen","chosen":"drug","probabilities":[{"action":"drug","p":"32886777347/68719476736"},{"action":"withhold","p":"35832699389/68719476736"}],"draws":"e5b139c37195646b0a8f96b8e651fddfb0aa9b66550d1791c241fa6e359acd83","drawCount":2,"journal":"6646c0551d3cebe743ea4bbfb1a29a8766d89fd2f625f95ab8ddb14da0f1ea4a","journalCount":1,"identity":"15/224","formation":"aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d","learned":"779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1","mean":600,"physicalDebt":0,"physicalBurden":700,"challenge":350,"competence":300,"motorAllowed":false,"goal":"3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32","maintenance":"04ba6dc45b812689703a1a1b98b7aaac57a15d093ab868bfc4cbbabf90ded61f","rewardReason":"3/5"}
+
+ ✓ src/test/assembledIntoxicationCarry.test.ts > cohort323 Full/Slow/1 126724ms
+stdout | src/test/assembledIntoxicationCarry.test.ts > cohort323 Full/Fast/1
+M323 START Full/Fast/1
+
+stdout | src/test/assembledIntoxicationCarry.test.ts > cohort323 Full/Fast/1
+M323 PASS Full/Fast/1 2 prefixes; safe bytes 766729 seconds 121.479 probe8 {"logical":8,"sleep":[0,0,400,500],"capacity":800,"inhibited":true,"active":true,"maintained":true,"spare":2,"options":["withhold"],"outcome":"Chosen","chosen":"withhold","probabilities":[{"action":"withhold","p":"1/1"}],"draws":"0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd","drawCount":0,"journal":"6646c0551d3cebe743ea4bbfb1a29a8766d89fd2f625f95ab8ddb14da0f1ea4a","journalCount":1,"identity":"15/224","formation":"aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d","learned":"779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1","mean":600,"physicalDebt":0,"physicalBurden":400,"challenge":200,"competence":300,"motorAllowed":true,"goal":"3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32","maintenance":"04ba6dc45b812689703a1a1b98b7aaac57a15d093ab868bfc4cbbabf90ded61f","rewardReason":"3/5"}
+
+ ✓ src/test/assembledIntoxicationCarry.test.ts > cohort323 Full/Fast/1 122554ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 31 skipped (34)
+   Start at  15:22:44
+   Duration  446.39s (transform 3.58s, setup 0ms, collect 5.33s, tests 440.64s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 446.956s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledIntoxicationCarry.test.ts", "-t", "^cohort323 Full/(Sober|Slow|Fast)/2$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledIntoxicationCarry.test.ts > cohort323 Full/Sober/2
+M323 START Full/Sober/2
+
+stdout | src/test/assembledIntoxicationCarry.test.ts > cohort323 Full/Sober/2
+M323 PASS Full/Sober/2 2 prefixes; safe bytes 766729 seconds 189.186 probe8 {"logical":8,"sleep":[0,0,0,500],"capacity":1000,"inhibited":true,"active":true,"maintained":true,"spare":2,"options":["withhold"],"outcome":"Chosen","chosen":"withhold","probabilities":[{"action":"withhold","p":"1/1"}],"draws":"0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd","drawCount":0,"journal":"89cb7bc346b63844b9fb1f496a7cbcf3f46a617646060d49665dc7aa3af569ab","journalCount":1,"identity":"15/224","formation":"aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d","learned":"779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1","mean":600,"physicalDebt":0,"physicalBurden":0,"challenge":0,"competence":300,"motorAllowed":true,"goal":"3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32","maintenance":"04ba6dc45b812689703a1a1b98b7aaac57a15d093ab868bfc4cbbabf90ded61f","rewardReason":"3/5"}
+
+ ✓ src/test/assembledIntoxicationCarry.test.ts > cohort323 Full/Sober/2 190230ms
+stdout | src/test/assembledIntoxicationCarry.test.ts > cohort323 Full/Slow/2
+M323 START Full/Slow/2
+
+stdout | src/test/assembledIntoxicationCarry.test.ts > cohort323 Full/Slow/2
+M323 PASS Full/Slow/2 2 prefixes; safe bytes 866288 seconds 123.380 probe8 {"logical":8,"sleep":[0,0,700,500],"capacity":650,"inhibited":false,"active":true,"maintained":true,"spare":2,"options":["drug","withhold"],"outcome":"Chosen","chosen":"withhold","probabilities":[{"action":"drug","p":"32886777347/68719476736"},{"action":"withhold","p":"35832699389/68719476736"}],"draws":"31d3052a956811e95ffe8b5ca755100c1e77abe09ba0cd39c7860a71f0163844","drawCount":2,"journal":"89cb7bc346b63844b9fb1f496a7cbcf3f46a617646060d49665dc7aa3af569ab","journalCount":1,"identity":"15/224","formation":"aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d","learned":"779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1","mean":600,"physicalDebt":0,"physicalBurden":700,"challenge":350,"competence":300,"motorAllowed":false,"goal":"3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32","maintenance":"04ba6dc45b812689703a1a1b98b7aaac57a15d093ab868bfc4cbbabf90ded61f","rewardReason":"3/5"}
+
+ ✓ src/test/assembledIntoxicationCarry.test.ts > cohort323 Full/Slow/2 124438ms
+stdout | src/test/assembledIntoxicationCarry.test.ts > cohort323 Full/Fast/2
+M323 START Full/Fast/2
+
+stdout | src/test/assembledIntoxicationCarry.test.ts > cohort323 Full/Fast/2
+M323 PASS Full/Fast/2 2 prefixes; safe bytes 766737 seconds 121.473 probe8 {"logical":8,"sleep":[0,0,400,500],"capacity":800,"inhibited":true,"active":true,"maintained":true,"spare":2,"options":["withhold"],"outcome":"Chosen","chosen":"withhold","probabilities":[{"action":"withhold","p":"1/1"}],"draws":"0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd","drawCount":0,"journal":"89cb7bc346b63844b9fb1f496a7cbcf3f46a617646060d49665dc7aa3af569ab","journalCount":1,"identity":"15/224","formation":"aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d","learned":"779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1","mean":600,"physicalDebt":0,"physicalBurden":400,"challenge":200,"competence":300,"motorAllowed":true,"goal":"3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32","maintenance":"04ba6dc45b812689703a1a1b98b7aaac57a15d093ab868bfc4cbbabf90ded61f","rewardReason":"3/5"}
+
+ ✓ src/test/assembledIntoxicationCarry.test.ts > cohort323 Full/Fast/2 122532ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 31 skipped (34)
+   Start at  15:30:20
+   Duration  442.97s (transform 3.59s, setup 0ms, collect 5.33s, tests 437.20s, environment 0ms, prepare 104ms)
+
+
+EXIT 0; 443.541s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledIntoxicationCarry.test.ts", "-t", "^cohort323 Full/(Sober|Slow|Fast)/3$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledIntoxicationCarry.test.ts > cohort323 Full/Sober/3
+M323 START Full/Sober/3
+
+stdout | src/test/assembledIntoxicationCarry.test.ts > cohort323 Full/Sober/3
+M323 PASS Full/Sober/3 2 prefixes; safe bytes 767373 seconds 189.430 probe8 {"logical":8,"sleep":[0,0,0,500],"capacity":1000,"inhibited":true,"active":true,"maintained":true,"spare":2,"options":["withhold"],"outcome":"Chosen","chosen":"withhold","probabilities":[{"action":"withhold","p":"1/1"}],"draws":"0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd","drawCount":0,"journal":"28bd8eddd93cdd07bbe5f8631ba36000d710a83a9020a60255312d78552ad79e","journalCount":1,"identity":"-15/224","formation":"ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327","learned":"779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1","mean":600,"physicalDebt":0,"physicalBurden":0,"challenge":0,"competence":300,"motorAllowed":true,"goal":"3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32","maintenance":"04ba6dc45b812689703a1a1b98b7aaac57a15d093ab868bfc4cbbabf90ded61f","rewardReason":"3/5"}
+
+ ✓ src/test/assembledIntoxicationCarry.test.ts > cohort323 Full/Sober/3 190454ms
+stdout | src/test/assembledIntoxicationCarry.test.ts > cohort323 Full/Slow/3
+M323 START Full/Slow/3
+
+stdout | src/test/assembledIntoxicationCarry.test.ts > cohort323 Full/Slow/3
+M323 PASS Full/Slow/3 2 prefixes; safe bytes 858601 seconds 130.924 probe8 {"logical":8,"sleep":[0,0,700,500],"capacity":650,"inhibited":false,"active":true,"maintained":true,"spare":2,"options":["drug","withhold"],"outcome":"Chosen","chosen":"withhold","probabilities":[{"action":"drug","p":"35832699389/68719476736"},{"action":"withhold","p":"32886777347/68719476736"}],"draws":"520dd27f9e11f5d8b307d606f387cc6e4058e38953a5b6176292f8fe12bd4a97","drawCount":2,"journal":"28bd8eddd93cdd07bbe5f8631ba36000d710a83a9020a60255312d78552ad79e","journalCount":1,"identity":"-15/224","formation":"ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327","learned":"779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1","mean":600,"physicalDebt":0,"physicalBurden":700,"challenge":350,"competence":300,"motorAllowed":false,"goal":"3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32","maintenance":"04ba6dc45b812689703a1a1b98b7aaac57a15d093ab868bfc4cbbabf90ded61f","rewardReason":"3/5"}
+
+ ✓ src/test/assembledIntoxicationCarry.test.ts > cohort323 Full/Slow/3 132002ms
+stdout | src/test/assembledIntoxicationCarry.test.ts > cohort323 Full/Fast/3
+M323 START Full/Fast/3
+
+stdout | src/test/assembledIntoxicationCarry.test.ts > cohort323 Full/Fast/3
+M323 PASS Full/Fast/3 2 prefixes; safe bytes 767381 seconds 123.419 probe8 {"logical":8,"sleep":[0,0,400,500],"capacity":800,"inhibited":true,"active":true,"maintained":true,"spare":2,"options":["withhold"],"outcome":"Chosen","chosen":"withhold","probabilities":[{"action":"withhold","p":"1/1"}],"draws":"0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd","drawCount":0,"journal":"28bd8eddd93cdd07bbe5f8631ba36000d710a83a9020a60255312d78552ad79e","journalCount":1,"identity":"-15/224","formation":"ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327","learned":"779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1","mean":600,"physicalDebt":0,"physicalBurden":400,"challenge":200,"competence":300,"motorAllowed":true,"goal":"3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32","maintenance":"04ba6dc45b812689703a1a1b98b7aaac57a15d093ab868bfc4cbbabf90ded61f","rewardReason":"3/5"}
+
+ ✓ src/test/assembledIntoxicationCarry.test.ts > cohort323 Full/Fast/3 124505ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 31 skipped (34)
+   Start at  15:37:51
+   Duration  452.61s (transform 3.53s, setup 0ms, collect 5.24s, tests 446.96s, environment 0ms, prepare 100ms)
+
+
+EXIT 0; 453.171s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledIntoxicationCarry.test.ts", "-t", "^compareMain324 ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledIntoxicationCarry.test.ts > compareMain324 bounded seeds1..3 intoxication control and clearance
+M324 main seeds1..3 PASS: actual inhibition/probability/clearance, acquired histories,18 saves; full cohort pending
+
+ ✓ src/test/assembledIntoxicationCarry.test.ts > compareMain324 bounded seeds1..3 intoxication control and clearance
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 33 skipped (34)
+   Start at  15:45:32
+   Duration  5.56s (transform 3.53s, setup 0ms, collect 5.24s, tests 11ms, environment 0ms, prepare 101ms)
+
+
+EXIT 0; 6.119s
+
+COMMAND ["npm.cmd", "run", "check:boundaries"]
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 3.855s
+
+COMMAND ["npm.cmd", "run", "check:research"]
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.943s
+
+PASS native source and M323 bytes unchanged; all source/control dependencies retained. New evidence 179895 bytes, no archive trigger.
+
+COMMAND git diff --cached --check
+EXIT 0; 0.054s
+
+COMMAND npm.cmd run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+EXIT 0; 0.835s
+PASS preservation, document/artifact limits and staged checks. Verification 1382.193s +30s closing = 1412.193s/1800; longest 453.171s/600.
