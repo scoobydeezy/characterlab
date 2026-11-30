@@ -1,0 +1,277 @@
+M295 current perceptual-memory carry; plan e5480199; production133043a5/0.167
+Planning guard rejected81-line draft before writing/code; shortened to80 and committed. No implementation before plan.
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit"]
+
+EXIT 0; 25.960s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledPerceptualMemoryCarry.test.ts", "-t", "^final174 familiarity", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledPerceptualMemoryCarry.test.ts [ src/test/assembledPerceptualMemoryCarry.test.ts ]
+Error: M295 receiver not initialized
+ ❯ Proxy.currentMemory src/test/assembledPerceptualMemoryCarry.test.ts:6:35
+      4| import type {MemoryFixture} from './fixtures/assembledMemoryFinal';
+      5| const receiving=vi.hoisted(()=>({promote:undefined as undefined|((b:Me…
+      6| vi.mock('./fixtures/assembledMemoryFinal',async importOriginal=>{
+       |                                   ^
+      7|  const original=await importOriginal<typeof import('./fixtures/assembl…
+      8|  return {...original,currentMemory:(b:MemoryFixture)=>{
+ ❯ Module.fixture src/test/fixtures/assembledAffectMemoryFinal.ts:20:10
+ ❯ Module.fixture src/test/fixtures/assembledAffectMemoryCurrent.ts:8:10
+ ❯ Module.fixture src/test/fixtures/assembledPerceivedControl.ts:26:22
+ ❯ src/test/fixtures/assembledWorkspaceFamily.ts:28:12
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  no tests
+   Start at  18:53:21
+   Duration  62.95s (transform 3.54s, setup 0ms, collect 0ms, tests 0ms, environment 0ms, prepare 309ms)
+
+
+EXIT 1; 63.914s
+
+REPAIR: M287 template construction imports currentMemory before test adapter initialization. Preserve historical data construction during collection; assert receiver installed before tests and assert every startMemory input requests0.167. First attempt ran no tests. No production/scenario/law amendment.
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledPerceptualMemoryCarry.test.ts", "-t", "^final174 familiarity", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 familiarity: real loss leaves a familiar percept without importing truth or identity
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 familiarity: real loss leaves a familiar percept without importing truth or identity
+M174 familiarity PASS real true detail1 -> loss4 -> Familiar5, original PartialMax on traced prior imprints, immutable experience, no duplicate claim episode; full101.
+
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 familiarity contrasts: missing false partial person place and separate capacity
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+ ✓ src/test/assembledPerceptualMemoryCarry.test.ts > final174 familiarity: real loss leaves a familiar percept without importing truth or identity 16360ms
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 familiarity contrasts: missing false partial person place and separate capacity
+M174 familiarity contrast PASS partial status5
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 familiarity contrasts: missing false partial person place and separate capacity
+M174 familiarity contrast PASS novel status3
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 familiarity contrasts: missing false partial person place and separate capacity
+M174 familiarity contrast PASS missing status2
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 familiarity contrasts: missing false partial person place and separate capacity
+M174 familiarity contrast PASS place status4
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 familiarity contrasts: missing false partial person place and separate capacity
+M174 familiarity contrast PASS crossCategory status1
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 familiarity contrasts: missing false partial person place and separate capacity
+M174 familiarity contrast PASS denied status4
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 familiarity contrasts: missing false partial person place and separate capacity
+M174 capacity interaction PASS: separate event cap2 retains fragmented1 at4, evicts1 at5; latest4/5 retained, body separate; original pooled loss4 not imposed.
+
+ ✓ src/test/assembledPerceptualMemoryCarry.test.ts > final174 familiarity contrasts: missing false partial person place and separate capacity 111068ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 22 skipped (24)
+   Start at  18:54:55
+   Duration  193.75s (transform 3.58s, setup 0ms, collect 65.97s, tests 127.43s, environment 0ms, prepare 105ms)
+
+
+EXIT 0; 194.306s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledPerceptualMemoryCarry.test.ts", "-t", "^final174 reconstruction", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 reconstruction: original known truth becomes tagged wrong guess then evidence repairs summary
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 reconstruction: original known truth becomes tagged wrong guess then evidence repairs summary
+M174 reconstruction PASS retainedtrue -> lostdetail -> taggedfalse -> taggedtrue; immutable experience, original ModalFill/KeepFragmentary, exactly5 known source credits and no guess reencoding/full101.
+
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 reconstruction controls: unknown tie category isolation eviction and denied history
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+ ✓ src/test/assembledPerceptualMemoryCarry.test.ts > final174 reconstruction: original known truth becomes tagged wrong guess then evidence repairs summary 28731ms
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 reconstruction controls: unknown tie category isolation eviction and denied history
+M174 reconstruction control PASS missing; actual original-kernel correspondence and once-only known-source credit/full101.
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 reconstruction controls: unknown tie category isolation eviction and denied history
+M174 reconstruction control PASS tie; actual original-kernel correspondence and once-only known-source credit/full101.
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 reconstruction controls: unknown tie category isolation eviction and denied history
+M174 reconstruction control PASS otherCategory; actual original-kernel correspondence and once-only known-source credit/full101.
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 reconstruction controls: unknown tie category isolation eviction and denied history
+M174 reconstruction control PASS evicted; actual original-kernel correspondence and once-only known-source credit/full101.
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 reconstruction controls: unknown tie category isolation eviction and denied history
+M174 reconstruction control PASS denied; actual original-kernel correspondence and once-only known-source credit/full101.
+
+ ✓ src/test/assembledPerceptualMemoryCarry.test.ts > final174 reconstruction controls: unknown tie category isolation eviction and denied history 131902ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 22 skipped (24)
+   Start at  18:58:22
+   Duration  226.71s (transform 3.57s, setup 0ms, collect 65.73s, tests 160.63s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 227.275s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledPerceptualMemoryCarry.test.ts", "-t", "^final174 sensory", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 sensory: same selected values different permitted clarity and actual three-to-one loss
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 sensory: same selected values different permitted clarity and actual three-to-one loss
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 sensory: same selected values different permitted clarity and actual three-to-one loss
+M174 sensory PASS permitted clarity changes Vivid/Weak at same actual source/values; true3->1 retained fidelity loss; Fragmentary versus AccessOnly/KeepRich; semantic outputs unchanged/full101.
+
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 sensory controls: missing partial and denied evidence remain distinct
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+ ✓ src/test/assembledPerceptualMemoryCarry.test.ts > final174 sensory: same selected values different permitted clarity and actual three-to-one loss 32917ms
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 sensory controls: missing partial and denied evidence remain distinct
+M174 sensory control PASS partial Fragmentary/full101.
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 sensory controls: missing partial and denied evidence remain distinct
+M174 sensory control PASS unspecified Empty/full101.
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 sensory controls: missing partial and denied evidence remain distinct
+M174 sensory control PASS deniedQuality Empty/full101.
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 sensory controls: missing partial and denied evidence remain distinct
+M174 sensory control PASS deniedEpisode Unavailable/full101.
+
+ ✓ src/test/assembledPerceptualMemoryCarry.test.ts > final174 sensory controls: missing partial and denied evidence remain distinct 62091ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 22 skipped (24)
+   Start at  19:02:26
+   Duration  160.93s (transform 3.57s, setup 0ms, collect 65.59s, tests 95.01s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 161.493s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledPerceptualMemoryCarry.test.ts", "-t", "^final174 privacy", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 privacy: hidden truth identity and denied quality preserve all safe bytes
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 privacy: hidden truth identity and denied quality preserve all safe bytes
+M174 privacy pair0 PASS every safe state/output byte, full101.
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 privacy: hidden truth identity and denied quality preserve all safe bytes
+M174 privacy pair1 PASS every safe state/output byte, full101.
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 privacy: hidden truth identity and denied quality preserve all safe bytes
+M174 privacy pair2 PASS every safe state/output byte, full101.
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 privacy: hidden truth identity and denied quality preserve all safe bytes
+M174 privacy pair3 PASS every safe state/output byte, full101.
+
+ ✓ src/test/assembledPerceptualMemoryCarry.test.ts > final174 privacy: hidden truth identity and denied quality preserve all safe bytes 144599ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 23 skipped (24)
+   Start at  19:05:17
+   Duration  210.32s (transform 3.59s, setup 0ms, collect 65.38s, tests 144.60s, environment 0ms, prepare 104ms)
+
+
+EXIT 0; 210.886s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledPerceptualMemoryCarry.test.ts", "-t", "^final174 continuation", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 continuation: independent repeat and saves on both sides of actual fragmentation
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 continuation: independent repeat and saves on both sides of actual fragmentation
+M174 continuation PASS independent repeat, public original-input save1/save4, every later complete state/output/trace/save/run byte/full101.
+
+ ✓ src/test/assembledPerceptualMemoryCarry.test.ts > final174 continuation: independent repeat and saves on both sides of actual fragmentation 69659ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 23 skipped (24)
+   Start at  19:08:57
+   Duration  135.62s (transform 3.58s, setup 0ms, collect 65.60s, tests 69.66s, environment 0ms, prepare 105ms)
+
+
+EXIT 0; 136.180s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledPerceptualMemoryCarry.test.ts", "-t", "^final174 rollback", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 rollback: actual post-loss fault and sole-owner immutable-content guards
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledPerceptualMemoryCarry.test.ts > final174 rollback: actual post-loss fault and sole-owner immutable-content guards
+M174 rollback PASS actual fidelity removal reached then whole instant reverted; public recovery exact/full101; foreign owner, learned S0 and reintroduced content rejected.
+
+ ✓ src/test/assembledPerceptualMemoryCarry.test.ts > final174 rollback: actual post-loss fault and sole-owner immutable-content guards 41576ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 23 skipped (24)
+   Start at  19:11:23
+   Duration  108.45s (transform 3.58s, setup 0ms, collect 66.52s, tests 41.58s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 109.005s
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit"]
+
+EXIT 0; 23.408s
+
+COMMAND ["node", "scripts/check-reference-boundary.mjs"]
+Reference boundary check passed.
+
+EXIT 0; 3.460s
+
+COMMAND ["node", "scripts/check-research-obligations.mjs"]
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.530s
+
+COMMAND ["git", "diff", "--cached", "--check"]
+EXIT 0; 0.055s
+
+COMMAND ["npm.cmd", "run", "check:git-size"]
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+EXIT 0; 1.295s
+PASS 9 unique final174 tests on0.167; 4 full privacy pairs; two new test paths only; original production/formal/reference/test/evidence bytes unchanged; document/link/size limits. Logged verification 1160.767s +30s finalization = 1190.767s /1800; longest 227.275s.
