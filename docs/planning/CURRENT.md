@@ -1,8 +1,8 @@
-# Current work — M314 current embarrassment and grounded response
+# Current work — M314 passed; current Affect acceptance continues
 Owner2026-11-30 delegates full Affect/decision consumers under bounded self-approval.
 Production133043a5/rules0.167 unchanged. M310 memory and M311–313 Affect gates pass.
 
-## Active card — M314 (2026-11-30)
+## Completed card — M314 (2026-11-30)
 Capability: normally perceived evaluator history changes contextual affect/reasons/choice,
 with positive continuation despite embarrassment; preserve access/ownership/recovery.
 Original M188 three gates in one new assembledEmbarrassmentCarry.test.ts port.
@@ -25,7 +25,7 @@ signals, late learning, unseen/nonnegative known-zero, ZeroBase, unseen judgment
 correction at140 affects only later appraisal; five original Contextual counterparts.
 Actual person owner810 append-only/wrong-owner/bootstrap/malformed-source rejection.
 Every hidden safe prefix; independent repeat/public save2; reached second person-write
-fault at2 from publicsave1, rollback and exact recovery; full queues18, no truncation.
+fault at2 from publicsave1, rollback and exact recovery; full original queues (18; later/correction19), no truncation.
 Keep original M59 null and M188 fixture/reader failures; no comparator retired.
 BRIEF12.5-4, PHEN-AFFECT response/source/provenance scopes; original Contextual contract,
 current accepted reasons/arbitration/protection, FND4/6, MEC004/012..019/022/P3-008.
@@ -45,3 +45,6 @@ M191 decision consumers; final eight-clause current acceptance. No new breadth.
 | Registry | Current count |
 |---|---|
 | Research obligations | **0 active / 18 conditional / 0 unowned** |
+
+All three gates pass: [M314](ASSEMBLED_CHARACTER_M314_RESULT.md).
+Next: factor/body controls and current stress seam.
