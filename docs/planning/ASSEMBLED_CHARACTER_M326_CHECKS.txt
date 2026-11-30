@@ -10379,3 +10379,19 @@ docs/planning/ASSEMBLED_CHARACTER_M326_INTOXICATION_EVIDENCE.json:5116: trailing
 EXIT 2; 0.065s
 
 Self-approved packaging repair before edit: M326 acceptance writer preserved CRLF via -text; Git default whitespace flags CR. Keep exact evidence bytes and full failed-check output; add cr-at-eol on only that exact path with default whitespace checks retained. Acceptance commit98508321 was created before failed closing output was inspected; follow-up closes checks, no amended history. No native rerun. Evidence SHA256 8cdd1a30ac8c067dc412655229021fa6ea73582633c7663049f11239e646cdd1
+
+COMMAND ["git", "diff", "de8bfe12", "--check"]
+
+EXIT 0; 0.150s
+
+COMMAND git diff --cached --check
+EXIT 0; 0.053s
+
+COMMAND npm.cmd run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+EXIT 0; 0.850s
+PASS preservation, document/artifact limits and staged checks. Verification 1289.734s +30s closing = 1319.734s/1800; longest 463.487s/600.

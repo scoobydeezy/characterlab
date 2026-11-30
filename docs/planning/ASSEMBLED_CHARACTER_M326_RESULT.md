@@ -59,7 +59,12 @@ M325 rechecked learned-state privacy, old/current activation, exact continuation
 and closed codecs. All historical failures and genuine alternative laws remain.
 MEC001/003/011..019/022 and FND1/3/4/6 retain scope. Eighteen conditional obligations
 retain their triggers; no new verdict or debt closure follows.
-This final package had no failure, scenario/criterion change or budget extension.
+No native failure, scenario/criterion change or budget extension occurred.
+The final Python receipt writer used CRLF under an exact -text path; Git flagged
+those CR bytes as whitespace. Its complete failed output remains. The acceptance
+commit98508321 preceded inspection of that closing failure; a recorded follow-up
+repairs only the exact path whitespace declaration, preserving every receipt byte
+and default whitespace rule. No simulation rerun or history rewrite.
 M323's type-command and added subset-count errors remain recorded; neither changed
 native evidence, laws or the original full gate.
 M310 memory and M318 Affect remain current because production is unchanged.
@@ -77,3 +82,6 @@ Completed passing native evidence was retained, not rerun after unrelated IO edi
 No combined native-data copy: M323/M324 are immutable hash-linked partitions.
 The receipt lists hashes/lengths of all current family machine artifacts.
 Current-family machine JSON totals 3835061 decoded file bytes; 3324270 stored bytes with the M325 reward archive. Embedded causal/observer payloads decode to 61752432 bytes, all checked by length/SHA-256. M326 JSON 327706 bytes is below1MiB. M325 also archives historical M268 losslessly, including its original failure; those old bytes are excluded from current-family totals.
+
+Types, boundary/research, preservation and staged Git-size/diff checks pass.
+PASS preservation, document/artifact limits and staged checks. Verification 1289.734s +30s closing = 1319.734s/1800; longest 463.487s/600.
