@@ -1,0 +1,89 @@
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledDefiningCarry.test.ts", "-t", "^definingCurrent (64|65) ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledDefiningCarry.test.ts > definingCurrent 64 Absent SignificanceFirst
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledDefiningCarry.test.ts > definingCurrent 64 Absent SignificanceFirst
+CURRENT DEFINING case64 historical PASS {"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"}; actual early3 and16 consumed.
+CURRENT DEFINING case64 retention/current PASS {"retained":[15],"current":{"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"}}
+CURRENT DEFINING CASE PASS {"index":64,"historical":{"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"},"current":{"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"},"retained":[15],"selected":[15],"elapsedMs":142251}
+
+stdout | src/test/assembledDefiningCarry.test.ts > definingCurrent 65 Absent SignificanceFirst
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+ ✓ src/test/assembledDefiningCarry.test.ts > definingCurrent 64 Absent SignificanceFirst 142254ms
+stdout | src/test/assembledDefiningCarry.test.ts > definingCurrent 65 Absent SignificanceFirst
+CURRENT DEFINING case65 historical PASS {"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"}; actual early3 and16 consumed.
+CURRENT DEFINING case65 retention/current PASS {"retained":[15],"current":{"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"}}
+CURRENT DEFINING CASE PASS {"index":65,"historical":{"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"},"current":{"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"},"retained":[15],"selected":[15],"elapsedMs":174660}
+
+ ✓ src/test/assembledDefiningCarry.test.ts > definingCurrent 65 Absent SignificanceFirst 174663ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 82 skipped (84)
+   Start at  23:25:55
+   Duration  383.55s (transform 3.60s, setup 0ms, collect 66.22s, tests 316.92s, environment 0ms, prepare 104ms)
+
+
+EXIT 0; 384.117s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledDefiningCarry.test.ts", "-t", "^definingCurrent (66|67) ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledDefiningCarry.test.ts > definingCurrent 66 Absent SignificanceFirst
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledDefiningCarry.test.ts > definingCurrent 66 Absent SignificanceFirst
+CURRENT DEFINING case66 historical PASS {"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"}; actual early3 and16 consumed.
+CURRENT DEFINING case66 retention/current PASS {"retained":[],"current":{"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"}}
+CURRENT DEFINING CASE PASS {"index":66,"historical":{"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"},"current":{"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"},"retained":[],"selected":[],"elapsedMs":141920}
+
+stdout | src/test/assembledDefiningCarry.test.ts > definingCurrent 67 Absent SignificanceFirst
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+ ✓ src/test/assembledDefiningCarry.test.ts > definingCurrent 66 Absent SignificanceFirst 141922ms
+stdout | src/test/assembledDefiningCarry.test.ts > definingCurrent 67 Absent SignificanceFirst
+CURRENT DEFINING case67 historical PASS {"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"}; actual early3 and16 consumed.
+CURRENT DEFINING case67 retention/current PASS {"retained":[2,3,6,7,10,11,14,15],"current":{"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"}}
+CURRENT DEFINING CASE PASS {"index":67,"historical":{"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"},"current":{"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"},"retained":[2,3,6,7,10,11,14,15],"selected":[15],"elapsedMs":164864}
+
+ ✓ src/test/assembledDefiningCarry.test.ts > definingCurrent 67 Absent SignificanceFirst 164866ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 82 skipped (84)
+   Start at  23:32:19
+   Duration  373.69s (transform 3.56s, setup 0ms, collect 66.52s, tests 306.79s, environment 0ms, prepare 101ms)
+
+
+EXIT 0; 374.240s
+
+PASS exact original specs/hashes, current versions, complete indices64..67, full5001 and source/original-evidence preservation.
+
+COMMAND npm.cmd run check:research
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+EXIT 0; 3.965s
+
+COMMAND git add docs/planning/CURRENT.md docs/planning/ASSEMBLED_CHARACTER_M309_RESULT.md docs/planning/ASSEMBLED_CHARACTER_M309_CHECKS.txt docs/planning/ASSEMBLED_CHARACTER_M309_CASES.json
+warning: in the working copy of 'docs/planning/ASSEMBLED_CHARACTER_M309_CASES.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/planning/ASSEMBLED_CHARACTER_M309_CHECKS.txt', LF will be replaced by CRLF the next time Git touches it
+EXIT 0; 0.083s
+
+COMMAND git diff --cached --check
+EXIT 0; 0.050s
+
+COMMAND npm.cmd run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+EXIT 0; 0.836s
+PASS research, preservation, document/artifact and staged checks. Verification763.291s +30s closing = 793.291s/1800; longest384.117s/600.
