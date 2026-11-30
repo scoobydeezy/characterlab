@@ -7,7 +7,7 @@ Capabilities: prior affect changes actual recalled experience and later appraisa
 chosen reappraisal completion changes later hypothetical threat and response;
 privacy, timing, ownership and exact continuation survive both connections.
 Two bounded ports: assembledAffectMemoryCurrent and assembledReappraisalCurrent ->
-*AffectMemoryCarry/*ReappraisalCarry; unchanged M295 receiver after complete fixtures,
+*AffectMemoryStressCarry/*ReappraisalCarry; unchanged M295 receiver after complete fixtures,
 M312 accepted typed-output reader. Original scenarios/assertions/controls preserved.
 No production/formal changes planned. Current63 slots/activation0; no learned bootstrap.
 BRIEF12.5-5/6/7 and PHEN-AFFECT:6/9/10/11; original M186/M187 full gates.

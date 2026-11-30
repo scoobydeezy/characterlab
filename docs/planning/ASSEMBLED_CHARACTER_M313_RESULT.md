@@ -5,7 +5,7 @@ response and stress without rewriting the original danger evidence.
 
 Plans df99bf36/aa88a8e0; production133043a5, rules/registry0.167-candidate.
 [Checks](ASSEMBLED_CHARACTER_M313_CHECKS.txt). All six original M186/M187 gates pass,
-plus one captured-input diagnostic. Two test ports, no production/formal/original
+plus one captured-input diagnostic. Two new test ports (*MemoryStressCarry and *ReappraisalCarry), no production/formal/original
 fixture changes; existing M295 receiving guards and M312 typed-output reader reused.
 Original declarations, seeds, controls, horizons and full assertion bodies preserved.
 
@@ -48,3 +48,12 @@ still awaits embarrassment, factor/body/scalar, goal/no-ground, seam/sensing and
 MEC004/007..010/012..019/022,FND4/6 and applicable RO005/006/007/009/010/011/017/019..022
 retain their dispositions; no original control/debt is retired.21/15/132 unchanged.
 Two evidence files, no new machine JSON or >=1MiB archival candidate. No UI/reduction.
+
+Closing correction: M313 initially reused M297's wrapper filename. The original M297
+file is restored byte-for-byte; the tested M186 port is now *MemoryStressCarry.
+Commit78c97ec3 was made before closing checks succeeded; the corrective commit carries
+the valid closing receipt. Diagnostic trailing spaces are losslessly escaped in the log
+to avoid reintroducing the reported whitespace failure. No functional result is waived.
+
+Types, boundary/research, preservation and staged Git-size/diff checks pass.
+PASS preservation, document/artifact limits and staged checks. Verification 1161.531s +30s closing = 1191.531s/1800; longest 529.606s/600.

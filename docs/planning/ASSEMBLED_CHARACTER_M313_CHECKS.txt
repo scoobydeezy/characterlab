@@ -207,10 +207,30 @@ EXIT 0; 3.897s
 
 COMMAND git diff --cached --check
 src/test/assembledReappraisalCarry.test.ts:157: trailing whitespace.
-+ 
++\x20
 EXIT 2; 0.053s
 
 COMMAND git diff --cached --check
 docs/planning/ASSEMBLED_CHARACTER_M313_CHECKS.txt:210: trailing whitespace.
-++ 
+++\x20
 EXIT 2; 0.053s
+
+Closing correction: diagnostic trailing spaces above encoded as \x20/\x09 losslessly.
+Commit78c97ec3 preceded successful closing checks in error; no acceptance from that commit alone.
+M313 test had collided with existing M297 wrapper name. Restored M297 exact bytes from e5aa7dc9; new M186 carry renamed assembledAffectMemoryStressCarry.test.ts, identical tested contents. No functional test/assertion or model change.
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit"]
+
+EXIT 0; 23.032s
+
+COMMAND git diff --cached --check
+EXIT 0; 0.053s
+
+COMMAND npm.cmd run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+EXIT 0; 0.840s
+PASS preservation, document/artifact limits and staged checks. Verification 1161.531s +30s closing = 1191.531s/1800; longest 529.606s/600.
