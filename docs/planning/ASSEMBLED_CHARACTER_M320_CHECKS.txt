@@ -1,0 +1,158 @@
+Plan443a159d; basebde43f61; production133043a5/current0.167. Bounded original main seed0 three cases/18 saves plus inert pair; full20/52 remains. <=1800s total/600s command. Original assertion bodies and full horizons preserved.
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit"]
+src/test/assembledSleepCarry.test.ts(145,47): error TS2339: Property 'correspondence' does not exist on type '{ key: string; model: any; input: any; initial: any; run: any; rows: { logical: number; sleep: (number | null)[]; capacity: number | null; inhibited: CanonicalValue; active: CanonicalValue; ... 17 more ...; rewardReason: string; }[]; ... 12 more ...; seed: number; }'.
+
+EXIT 2; 23.838s
+
+Type repair: persisted evidence adds correspondence after runCase returns its base result. Declare this existing receipt field in the subset reader type; no runtime/test comparison change. Initial type failure retained.
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit"]
+
+EXIT 0; 23.871s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledSleepCarry.test.ts", "-t", "^sleep320 Full/Rested/0$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledSleepCarry.test.ts > sleep320 Full/Rested/0
+M320 START Full/Rested/0
+
+stdout | src/test/assembledSleepCarry.test.ts > sleep320 Full/Rested/0
+M320 PASS Full/Rested/0 6 prefixes; safe bytes 766899 seconds 339.730 probe8 {"logical":8,"sleep":[100,0,0,500],"capacity":950,"inhibited":true,"active":true,"maintained":true,"spare":2,"options":["withhold"],"outcome":"Chosen","chosen":"withhold","probabilities":[{"action":"withhold","p":"1/1"}],"draws":"0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd","drawCount":0,"journal":"ac23ae1b4450cc3c65111c1ccb56042fe42f7a1cfa006caf3e6a150d2e8efe2e","journalCount":1,"identity":"15/224","formation":"aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d","learned":"779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1","mean":600,"physicalDebt":0,"goal":"3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32","maintenance":"04ba6dc45b812689703a1a1b98b7aaac57a15d093ab868bfc4cbbabf90ded61f","rewardReason":"3/5"}
+
+ ✓ src/test/assembledSleepCarry.test.ts > sleep320 Full/Rested/0 339850ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 33 skipped (34)
+   Start at  11:47:23
+   Duration  345.68s (transform 3.62s, setup 0ms, collect 5.37s, tests 339.85s, environment 0ms, prepare 103ms)
+
+599606aca4d20289ac15445bd0a411022890d603f729b01f318f27e3cb42 598655 bytes
+docs/planning/ASSEMBLED_CHARACTER_M272_SLEEP_EVIDENCE.json 390959747f1597d4c6d0e4f2b5778fe991e80a05ac4769745b042ea7b3a416cb 615878 bytes
+docs/planning/ASSEMBLED_CHARACTER_M215_EVIDENCE.json 7ac1c156e59f9378a4201ca392f2bb6e04c845877b3ecab04b1e5030bad19f38 582604 bytes
+
+EXIT 0; 346.249s
+
+Receipt handling correction: a read-only preservation check appended its receipt while native stdout held the same file. Native stdout overwrote that interim receipt on Windows; the complete native PASS and type-failure outputs remain. Retain the residual text above. Re-emit integrity/documentation receipts after native jobs; no concurrent log writers henceforth. Scenario docs now explicitly name original reserve10/rate0, debt0/phase7/burden0/arousal500, reward baseline300; no runtime change.
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledSleepCarry.test.ts", "-t", "^sleep320 Full/Deprived/0$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledSleepCarry.test.ts > sleep320 Full/Deprived/0
+M320 START Full/Deprived/0
+
+stdout | src/test/assembledSleepCarry.test.ts > sleep320 Full/Deprived/0
+M320 PASS Full/Deprived/0 6 prefixes; safe bytes 861997 seconds 344.558 probe8 {"logical":8,"sleep":[600,0,0,500],"capacity":700,"inhibited":false,"active":true,"maintained":true,"spare":2,"options":["drug","withhold"],"outcome":"Chosen","chosen":"drug","probabilities":[{"action":"drug","p":"32886777347/68719476736"},{"action":"withhold","p":"35832699389/68719476736"}],"draws":"376e13586500461d6b3b8c3ee22bc36e013f6add991cd58fe1ed950538e5b8f2","drawCount":2,"journal":"ac23ae1b4450cc3c65111c1ccb56042fe42f7a1cfa006caf3e6a150d2e8efe2e","journalCount":1,"identity":"15/224","formation":"aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d","learned":"779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1","mean":600,"physicalDebt":600,"goal":"3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32","maintenance":"04ba6dc45b812689703a1a1b98b7aaac57a15d093ab868bfc4cbbabf90ded61f","rewardReason":"3/5"}
+
+ ✓ src/test/assembledSleepCarry.test.ts > sleep320 Full/Deprived/0 344678ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 33 skipped (34)
+   Start at  11:53:45
+   Duration  350.50s (transform 3.62s, setup 0ms, collect 5.39s, tests 344.68s, environment 0ms, prepare 104ms)
+
+
+EXIT 0; 351.075s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledSleepCarry.test.ts", "-t", "^sleep320 Full/Recovered/0$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledSleepCarry.test.ts > sleep320 Full/Recovered/0
+M320 START Full/Recovered/0
+
+stdout | src/test/assembledSleepCarry.test.ts > sleep320 Full/Recovered/0
+M320 PASS Full/Recovered/0 6 prefixes; safe bytes 797555 seconds 336.651 probe8 {"logical":8,"sleep":[600,0,0,500],"capacity":700,"inhibited":false,"active":true,"maintained":true,"spare":2,"options":["drug","withhold"],"outcome":"Chosen","chosen":"drug","probabilities":[{"action":"drug","p":"32886777347/68719476736"},{"action":"withhold","p":"35832699389/68719476736"}],"draws":"376e13586500461d6b3b8c3ee22bc36e013f6add991cd58fe1ed950538e5b8f2","drawCount":2,"journal":"ac23ae1b4450cc3c65111c1ccb56042fe42f7a1cfa006caf3e6a150d2e8efe2e","journalCount":1,"identity":"15/224","formation":"aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d","learned":"779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1","mean":600,"physicalDebt":0,"goal":"3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32","maintenance":"04ba6dc45b812689703a1a1b98b7aaac57a15d093ab868bfc4cbbabf90ded61f","rewardReason":"3/5"}
+
+ ✓ src/test/assembledSleepCarry.test.ts > sleep320 Full/Recovered/0 336768ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 33 skipped (34)
+   Start at  11:59:45
+   Duration  342.59s (transform 3.63s, setup 0ms, collect 5.38s, tests 336.77s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 343.165s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledSleepCarry.test.ts", "-t", "^inertSleep320 ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledSleepCarry.test.ts > inertSleep320 fixed rested withheld execution boundary
+M320 INERT PASS fixed rested seed0, three blocked withholding attempts; entire safe stream byte-equal, no positive reward failure hidden
+
+ ✓ src/test/assembledSleepCarry.test.ts > inertSleep320 fixed rested withheld execution boundary 168884ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 33 skipped (34)
+   Start at  12:05:37
+   Duration  174.65s (transform 3.62s, setup 0ms, collect 5.38s, tests 168.88s, environment 0ms, prepare 104ms)
+
+
+EXIT 0; 175.207s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledSleepCarry.test.ts", "-t", "^compareMain320 ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledSleepCarry.test.ts > compareMain320 bounded seed0 sleep control and recovery
+M320 main seed0 PASS: actual control/probability/recovery, acquired histories,18 prefixes and inert withholding; full cohort pending
+
+ ✓ src/test/assembledSleepCarry.test.ts > compareMain320 bounded seed0 sleep control and recovery
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 33 skipped (34)
+   Start at  12:08:41
+   Duration  5.70s (transform 3.62s, setup 0ms, collect 5.37s, tests 13ms, environment 0ms, prepare 104ms)
+
+
+EXIT 0; 6.264s
+
+Closing preservation receipt, re-emitted after native jobs because the earlier concurrent append was overwritten.
+PASS exact original assertion-port/subset extraction checked. No original assertion weakened.
+PASS unchanged dependency controls af7ae9c7->133043a5: src/assembled/sleepControl.ts, src/assembled/body.ts, src/campaign2, src/campaign3, src/substrate, src/observation, src/semanticBinding. Changed native consumers rerun.
+PASS original source/evidence unchanged frombde43f61:
+src/test/assembledSleepCurrent.test.ts 6f2f62bf9115bed3612d87b855d3439e92f270e6ce15d52c4b9f6d4234211c3b 21549 bytes
+src/test/fixtures/assembledSleepCohort.ts 7749d8058a763b7dce8b65e849487b20b8f57b283ca6be7bc2231e2cb2d49bcc 2479 bytes
+src/test/fixtures/assembledEmbodimentCurrent.ts d62149c4d9b5ae5e24f8c15f1cbb2cfafa0af69bdc0ba292b4f5bd0617e4b3d0 8463 bytes
+src/test/fixtures/assembledActivationBody.ts 98d2859507de86b4d377b204702fa02c91419c9ed1562215d5c41742bb2a4e6b 4087 bytes
+src/test/assembledRewardExperience.test.ts 8098847682e15549e880b27853870144bc7b1e73b7ed4cf9561549dd2a8ecb26 13682 bytes
+src/test/sleepControlFixtures.ts 81a7d3f3d359371179b8beff35cf4c8f7bffaab99167d4ef254e7fcabae73a68 2443 bytes
+docs/planning/ASSEMBLED_CHARACTER_M218_SLEEP_EVIDENCE.json 19c29a153acbf55f8f2cd74589d8375d1ade79dae6701bd79d2bbd59c7305c49 589493 bytes
+docs/planning/ASSEMBLED_CHARACTER_M220_SLEEP_EVIDENCE.json 232a599606aca4d20289ac15445bd0a411022890d603f729b01f318f27e3cb42 598655 bytes
+docs/planning/ASSEMBLED_CHARACTER_M272_SLEEP_EVIDENCE.json 390959747f1597d4c6d0e4f2b5778fe991e80a05ac4769745b042ea7b3a416cb 615878 bytes
+docs/planning/ASSEMBLED_CHARACTER_M215_EVIDENCE.json 7ac1c156e59f9378a4201ca392f2bb6e04c845877b3ecab04b1e5030bad19f38 582604 bytes
+
+PASS three original current cases/36 rows/18 saves plus inert pair. Native JSON 154557 bytes; 1564454 decoded retained observer bytes, hashes verified. No archive trigger.
+
+COMMAND ["npm.cmd", "run", "check:boundaries"]
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.132s
+
+COMMAND ["npm.cmd", "run", "check:research"]
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 4.036s
+
+COMMAND git diff --cached --check
+EXIT 0; 0.055s
+
+COMMAND npm.cmd run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+EXIT 0; 0.853s
+PASS preservation, document/artifact limits and staged checks. Verification 1278.745s +30s closing = 1308.745s/1800; longest 351.075s/600.
