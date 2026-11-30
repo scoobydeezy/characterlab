@@ -1,45 +1,39 @@
-# Current work — M309 complete; cases00–67 pass
-Owner2026-11-29 authorizes full current-version memory completion under self-approval.
-Production133043a5/rules0.167 remains fixed. M295–M297 carry nine clauses and C-MEM;
-M298 passes defining recovery. Original cases00–67 have current receipts.
+# Current work — M310 current-version memory acceptance
+All68 original defining cases now pass on production133043a5/rules0.167.
+M295–M297 carry perception, access/appraisal, affect and C-MEM; M298 passes recovery.
+Owner2026-11-29 delegates full current-version memory acceptance under self-approval.
 
-## Completed card — M309 (2026-11-29)
-Observable capability: defining memory retains/recalls the original distinctions
-under the same current character, including the prescribed negative/alternative cases.
-Scope: original fixed definingMeaningCases indices64–67 inclusive only.
-Exact specs and SHA hashes from defining-native-cohort-rev1/CASE_XX.json.
-Scenario domains in this batch: {"law":["SignificanceFirst"],"goal":["Absent"],"rehearsals":["0","3"],"capacity":["0","1","8"],"now":["4000","50"],"cue":["matching"],"report":["contrary","original"],"worldAfter":["20","30"]}
-All use original observed trials/body channel, goal declarations and original seed.
-No scenario, law, report, event, timing, capacity, coupling or acceptance change.
-Use unchanged assembledDefiningCarry.test.ts and carryMemory, first validated M298.
-No production/test file edit expected; package metadata changes receipt destination only.
-Original source inputs and initial entries remain intact; disclosed physical additions
-and activation0 are the same current receiver used by M295–M298.
-Compare live Supported four-group attribution/16 consumed records at21;
-actual eight acquired event memories and historical/current qualifications;
-three rehearsal opportunities, original retention kernel and exact mapped survivors;
-immutable history under later reports, original recall IDs/K/scores/read boundaries,
-selected-only presentation writes, and full5001 ending, never truncated.
-Each case must pass its original expectations. Alternative passes cannot close reference
-failures. Preserve failed attempts, original controls and historical acceptance.
-One serial job, two cases/command, <=600s each; <=1800s cumulative including checks.
-At most20 evidence files/5MiB; <=12 production/test files. Forecast3 paired commands
-~1100–1400s. Split before any next job would exceed remaining budget.
-Types/recovery/perception/access/affect passes retained on unchanged dependencies;
-no redundant reruns. Check receipt indices/spec hashes/full endings, production and
-original evidence preservation, boundary/research, document limits and staged Git size.
-Done: all six (or final remaining) fixed cases in this card pass and differences are
-classified. No family closure from this subset; remaining indices stay required.
-
-## Remaining sequence and stop rules
-Continue original cases in ascending bounded batches through67, then reconcile all10
-clauses and C-MEM on0.167. Require56 reference/12 alternatives,12 rehearsal cases,
-10 retained-but-unselected cases, eight hidden-world pairs, current exact recovery.
+## Active card — M310 (2026-11-29)
+Observable result: all10 pinned Family12.3 clauses and C-MEM accepted together on0.167.
+Scope: reconcile completed current receipts; no new simulation, law or test-source edit.
+Predeclared checks: exactly68 unique successful current cases00..67, original spec and
+SHA equality including the preserved M173 receipt hashes, all full5001 endings;
+56 SignificanceFirst reference cases, four each of the three original alternatives;
+12 rehearsal cases,10 retained-but-unselected cases and eight matched hidden-world
+pairs with equal permitted evidence, historical/current meaning, memory and recall.
+Reference failures cannot be replaced by variants; all existing failures remain.
+Verify original-input recovery, actual rollback, and M295–M297 current clause evidence.
+Map all10 clauses and C-MEM:2..9; :10/:11 remain standing seam/reopen requirements.
+Production/test/formal/reference dependencies unchanged since M298; retain passing
+behavioral/types/boundary checks under V1. No repeated simulations without invalidation.
+Record compressed/decoded artifact totals; touched machine JSON>=1MiB uses existing
+exact-byte archive path. Current cohort files and M173 source JSON are below threshold.
+Files: CURRENT, existing reconciliation rows, one M310 result/check log; clarify M309's
+stale template phrase about remaining cases. No original receipt/log/source changes.
+Update current candidate/version and F-12.3/C-MEM/LIMIT-MEM, preserve0.126 history and
+other eight historical family versions. No second ledger or changed denominator.
+Check research, document/artifact limits, source/evidence preservation and staged size.
+<=600s/command,<=1800s cumulative,<=20 evidence files/5MiB,<=12 production/test files
+(expect0), one validation job. Forecast closing checks<60s; no runtime extension.
+Done only when all cross-case/clause checks pass and current acceptance is committed.
 MEC004/007/008/009/010/015/019/020/022 and conditional debts retain dispositions.
-No new catalogs, pipelines, laws, learned starting state, seed search, UI or reduction.
-A necessary production repair must repin and identify invalidated earlier checks.
-E88/P21/N10/U13=132;21members/15families;9 historical version-scoped acceptances.
-Other eight families/current full replay remain open; do not claim whole-character closure.
+
+## Remaining checkpoint after memory
+Other eight accepted families still need current-version carry:12.5/decision first,
+then12.1,12.2,12.4,12.6,12.7,12.8,12.14. Final whole-candidate replay stays open.
+M293 seeds4..7/negative-control reconciliation follows the checkpoint unchanged.
+No unrelated feature breadth, autonomous peers, UI/Campaign4 or reduction is authorized.
+E88/P21/N10/U13=132;21members/15families;9 version-scoped historical acceptances.
 | Registry | Current count |
 |---|---|
 | Research obligations | **0 active / 18 conditional / 0 unowned** |
