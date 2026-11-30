@@ -1,8 +1,8 @@
-# Current work — M312 affect response and execution on current0.167
+# Current work — M312 passed; current Affect acceptance continues
 Owner2026-11-30 delegates full Affect completion under bounded self-approval.
 M310 memory accepted; M311 current affect evidence/stress gates pass. Production133043a5.
 
-## Active card — M312 (2026-11-30)
+## Completed card — M312 (2026-11-30)
 Capabilities: same affect/different motivated response; actual execution vs obstruction
 changes later perceived affect; hidden/unpermitted evidence and exact recovery preserved.
 Original M185 seven gates: assembledAffectResponseCurrent and assembledExecutedAffectCurrent.
@@ -53,3 +53,6 @@ E88/P21/N10/U13=132;21members/15families;9 version-scoped acceptances, memory cu
 M312 self-amendment: original outputs() forces426/1; current protection emits426/2.
 Preserve failed primary125.461s; use production receivingRecord for typed output reads,
 with no projection removal or scenario/assertion change. This is a test-reader defect.
+
+Seven M185 gates pass; see [M312 result](ASSEMBLED_CHARACTER_M312_RESULT.md).
+Next bounded package: original M186 retrieval and M187 deliberate reappraisal.
