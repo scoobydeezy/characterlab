@@ -30,7 +30,11 @@ import {EXTENDED_TIME_LIMIT} from '../assembled/timeDomain';
 import {cognitiveRecord as r} from '../assembled/codecs';
 import {readQ} from '../campaign2/cognitiveMath';
 import {CanonicalValue} from '../substrate/canonicalEncoding';
-const file='docs/planning/ASSEMBLED_CHARACTER_M320_SLEEP_EVIDENCE.json';
+// @ts-expect-error Node-only evidence destination, never a simulation selector.
+import {env} from 'node:process';
+const evidencePackage=env.CHARACTER_SLEEP_PACKAGE??'M320';
+expect(['M320','M321']).toContain(evidencePackage);
+const file='docs/planning/ASSEMBLED_CHARACTER_'+evidencePackage+'_SLEEP_EVIDENCE.json';
 const fixture=(...args:Parameters<typeof historicalFixture>)=>{
  const original=historicalFixture(...args),b=candidate271(original,true),slots=items(decode(b.s.registry),'list');
  expect(slots).toHaveLength(61);
@@ -156,4 +160,27 @@ it('compareMain320 bounded seed0 sleep control and recovery',()=>{
  data.mainQualification={pass:true,candidate:'0.167',cases:3,rows:36,prefixes:18,advancing:15,terminal:3,inertRuns:2,scope:'seed0 main connection only; full20/52 remains required'};
  writeFileSync(file,JSON.stringify(data,null,2)+'\n');
  console.info('M320 main seed0 PASS: actual control/probability/recovery, acquired histories,18 prefixes and inert withholding; full cohort pending');
+});
+
+it('compareMain321 all original main seeds with retained M320 evidence',()=>{
+ const firstPath='docs/planning/ASSEMBLED_CHARACTER_M320_SLEEP_EVIDENCE.json',firstBytes=readFileSync(firstPath),first=JSON.parse(firstBytes.toString()),data=JSON.parse(readFileSync(file,'utf8'));
+ expect(evidencePackage).toBe('M321');expect(first.mainQualification.pass).toBe(true);expect(first.inertExecution.pass).toBe(true);
+ expect(Object.keys(data.runs).sort()).toEqual(cases.filter(c=>c.law==='Full'&&c.seed>0).map(caseKey).sort());
+ expect(Object.keys(first.runs).sort()).toEqual(main.map(scenario=>caseKey({scenario,law:'Full',seed:0})).sort());
+ const runs:Record<string,any>={...first.runs,...data.runs};
+ expect(Object.keys(runs)).toHaveLength(12);expect(new Set(Object.values(runs).map(r=>r.model)).size).toBe(1);
+ const get=(scenario:string,seed=0,law='Full')=>runs[law+'/'+scenario+'/'+seed],row=(scenario:string,at:number,seed=0,law='Full')=>get(scenario,seed,law).rows[at-1];
+ expect(Object.values(data.runs as Record<string,Awaited<ReturnType<typeof runCase>>>).flatMap(r=>r.prefixes)).toHaveLength(18);expect(Object.values(data.runs as Record<string,Awaited<ReturnType<typeof runCase>>>).flatMap(r=>r.prefixes).filter(p=>p.terminal)).toHaveLength(9);
+ for(const r of Object.values(runs)){expect(r.correspondence.pass).toBe(true);expect(r.terminalClock).toBe(101);expect(r.rows).toHaveLength(12);expect(r.rows[1].probabilities).toEqual([{action:'drug',p:'1/2'},{action:'withhold',p:'1/2'}]);}
+ for(let seed=0;seed<4;seed++){
+  const rested=row('Rested',8,seed),deprived=row('Deprived',8,seed),recovered=row('Recovered',8,seed);
+  expect([rested.sleep[0],deprived.sleep[0],recovered.sleep[0]]).toEqual([100,600,600]);expect([rested.capacity,deprived.capacity,recovered.capacity]).toEqual([950,700,700]);expect([rested.inhibited,deprived.inhibited,recovered.inhibited]).toEqual([true,false,false]);expect(rested.options).toEqual(['withhold']);expect(deprived.options.sort()).toEqual(['drug','withhold']);expect(recovered.probabilities).toEqual(deprived.probabilities);expect(deprived.drawCount).toBeGreaterThan(0);expect(recovered.drawCount).toBe(deprived.drawCount);expect(recovered.draws).toBe(deprived.draws);expect(recovered.chosen).toBe(deprived.chosen);expect(recovered.physicalDebt).toBe(0);expect(deprived.physicalDebt).toBe(600);expect(rested.probabilities).not.toEqual(deprived.probabilities);
+  for(const at of [9,12]){expect(row('Recovered',at,seed).inhibited).toBe(true);expect(row('Recovered',at,seed).capacity).toBe(950);}
+  for(let at=1;at<=12;at++){const a=row('Rested',at,seed);for(const name of ['Deprived','Recovered']){const b=row(name,at,seed);expect(b.learned).toBe(a.learned);expect(b.journal).toBe(a.journal);expect(b.formation).toBe(a.formation);expect(b.goal).toBe(a.goal);}if(at>=3)expect(a.sleep.slice(1)).toEqual([0,0,500]);}
+ }
+
+ expect(row('Deprived',8,3).identity).toBe('-15/224');
+ data.mainQualification={pass:true,candidate:'0.167',newCases:9,newRows:108,newPrefixes:18,allMainCases:12,retained:{path:firstPath,sha256:hash(firstBytes)},scope:'all main cases only; remaining eight controls and full20/52 gate required'};
+ writeFileSync(file,JSON.stringify(data,null,2)+'\n');
+ console.info('M321 original four-seed main comparison PASS; full sleep gate pending');
 });
