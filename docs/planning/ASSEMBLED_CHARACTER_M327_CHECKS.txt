@@ -1,0 +1,74 @@
+Plan16a54653; base9acf8728; production133043a5/current0.167. Original nine Need scenarios, live receiving/privacy/bounds and full repeat/save1/rollback. <=1800s total/600s command; original predicates unchanged.
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit"]
+
+EXIT 0; 23.995s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledNeedCarry.test.ts", "-t", "^need327 ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledNeedCarry.test.ts > need327 primary current Need acts without task adoption
+M327 PRIMARY PASS current0.167; pressure49/60; two Need reasons/options; no task; P1/2 each; actual execution
+
+ ✓ src/test/assembledNeedCarry.test.ts > need327 primary current Need acts without task adoption 61920ms
+stdout | src/test/assembledNeedCarry.test.ts > need327 joint independent sources change actual decision probabilities
+M327 JOINT PASS same task source, same action with independent Need/Commitment grounds, changed exact production probabilities
+
+stdout | src/test/assembledNeedCarry.test.ts > need327 correspondence resolves retained joint evidence identities
+M327 CORRESPONDENCE PASS saved native outputs; each source resolved; full task meaning equal; probabilities377/432,55/432 versus1
+
+ ✓ src/test/assembledNeedCarry.test.ts > need327 joint independent sources change actual decision probabilities 17225ms
+ ✓ src/test/assembledNeedCarry.test.ts > need327 correspondence resolves retained joint evidence identities
+stdout | src/test/assembledNeedCarry.test.ts > need327 response zero unknown boundaries
+M327 BOUNDARY PASS one response vs positive/no-response vs known zero vs unknown; no surrogate task
+
+ ✓ src/test/assembledNeedCarry.test.ts > need327 response zero unknown boundaries 12303ms
+stdout | src/test/assembledNeedCarry.test.ts > need327 hidden bodily truth aliases
+M327 PRIVACY PASS physical11/19, same selected bin, same Need/reason/probability
+
+ ✓ src/test/assembledNeedCarry.test.ts > need327 hidden bodily truth aliases 7964ms
+stdout | src/test/assembledNeedCarry.test.ts > need327 exact repeat restore rollback and current physical perception
+M327 CONTINUATION PASS repeat/restore exact at every remaining instant; atomic receiving rollback; current movement and probe120 10
+
+ ✓ src/test/assembledNeedCarry.test.ts > need327 exact repeat restore rollback and current physical perception 55309ms
+
+ Test Files  1 passed (1)
+      Tests  6 passed | 11 skipped (17)
+   Start at  16:43:55
+   Duration  160.72s (transform 3.71s, setup 0ms, collect 5.51s, tests 154.85s, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 161.281s
+
+COMMAND ["npm.cmd", "run", "check:boundaries"]
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 3.961s
+
+COMMAND ["npm.cmd", "run", "check:research"]
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.981s
+
+PASS all9 original receiving comparisons; native predicates/source dependencies unchanged; 6406231 decoded bytes checked; 404469 JSON bytes below archive trigger.
+
+COMMAND git diff --cached --check
+EXIT 0; 0.054s
+
+COMMAND npm.cmd run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+EXIT 0; 0.869s
+PASS preservation, document/artifact limits and staged checks. Verification 194.141s +30s closing = 224.141s/1800; longest 161.281s/600.
