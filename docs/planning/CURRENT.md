@@ -58,3 +58,8 @@ still awaits intoxication/tolerance/reward-private receiving; final replay remai
 | Registry | Current count |
 |---|---|
 | Research obligations | **0 active / 18 conditional / 0 unowned** |
+
+Packaging amendment: core.autocrlf=true and no attributes would convert new receipt
+bytes on checkout, invalidating inter-package SHA links. Pin only M320/M321/M322
+sleep JSON as -text in .gitattributes; existing bytes/hashes and all comparisons stay.
+One ancillary configuration path, no production/test scope increase or new budget.
