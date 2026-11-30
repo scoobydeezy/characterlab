@@ -1,0 +1,102 @@
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit"]
+
+EXIT 0; 23.845s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledAlternativeCorrectionCarry.test.ts", "-t", "^carry331 ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledAlternativeCorrectionCarry.test.ts > carry331 A unseenTraining
+M331 PASS unseenTraining -1,-1,-1 ,
+
+ ✓ src/test/assembledAlternativeCorrectionCarry.test.ts > carry331 A unseenTraining 126376ms
+stdout | src/test/assembledAlternativeCorrectionCarry.test.ts > carry331 A correctedConcentrated
+M331 PASS correctedConcentrated 0,0,0 800,0
+
+ ✓ src/test/assembledAlternativeCorrectionCarry.test.ts > carry331 A correctedConcentrated 80967ms
+stdout | src/test/assembledAlternativeCorrectionCarry.test.ts > carry331 A correctedDiversified
+M331 PASS correctedDiversified 0,1,0 667,667
+
+ ✓ src/test/assembledAlternativeCorrectionCarry.test.ts > carry331 A correctedDiversified 83506ms
+stdout | src/test/assembledAlternativeCorrectionCarry.test.ts > carry331 A otherCue
+M331 PASS otherCue 0,1,0 667,667
+
+ ✓ src/test/assembledAlternativeCorrectionCarry.test.ts > carry331 A otherCue 77922ms
+stdout | src/test/assembledAlternativeCorrectionCarry.test.ts > carry331 A restoredA
+M331 PASS restoredA -1,-1,0 1000,
+
+ ✓ src/test/assembledAlternativeCorrectionCarry.test.ts > carry331 A restoredA 67839ms
+ ✓ src/test/assembledAlternativeCorrectionCarry.test.ts > carry331 saved correspondence
+
+ Test Files  1 passed (1)
+      Tests  6 passed | 36 skipped (42)
+   Start at  17:44:46
+   Duration  442.43s (transform 3.64s, setup 0ms, collect 5.39s, tests 436.64s, environment 0ms, prepare 101ms)
+
+
+EXIT 0; 442.984s
+
+COMMAND ["npm.cmd", "run", "check:boundaries"]
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 3.851s
+
+COMMAND ["npm.cmd", "run", "check:research"]
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.913s
+
+PASS 15 lossless blocks/25844393 decoded bytes; production/formal/control trees unchanged at133043a5.
+EXIT 0; 0.120s
+
+Lossless archive: compressed/decoded SHA, length and exact original bytes verified before index removal; originals restored at exact paths.
+[
+  {
+    "path": "docs/planning/ASSEMBLED_CHARACTER_M250_EVIDENCE.json",
+    "bytes": 3618466,
+    "sha256": "b29499054a35412bd43b55fbfcf96ae1bc07e612472f754137d4534cba611055",
+    "archive": {
+      "path": "evidence-archives/ASSEMBLED_CHARACTER_M250_EVIDENCE.json.gz",
+      "bytes": 2516809,
+      "sha256": "22891dbd88e1e91a1e337eef10d7a14e00afd15edcbe48df00b8908f7f473c54"
+    }
+  },
+  {
+    "path": "docs/planning/ASSEMBLED_CHARACTER_M331_CORRECTIONS_EVIDENCE.json",
+    "bytes": 1367311,
+    "sha256": "d1516aff606d0c4f44a9651c199014c5ee8c550fc68e880915d7b8fe09a9a401",
+    "archive": {
+      "path": "evidence-archives/ASSEMBLED_CHARACTER_M331_CORRECTIONS_EVIDENCE.json.gz",
+      "bytes": 956957,
+      "sha256": "b4ee1ed4474c0cf28da1211b8135f7aeef0c1ad767b8f81f93b70715e22e3090"
+    }
+  }
+]
+EXIT 0; 0.321s
+
+COMMAND ["node", "--input-type=module", "-e", "import fs from 'node:fs';import {restoreOne} from './scripts/restore-evidence.mjs';const m=JSON.parse(fs.readFileSync('evidence-archives/manifest.json'));for(const e of m.files.filter(e=>/M(250|331)_/.test(e.path)))console.log(await restoreOne(process.cwd(),e,true),e.path);"]
+already verified docs/planning/ASSEMBLED_CHARACTER_M250_EVIDENCE.json
+already verified docs/planning/ASSEMBLED_CHARACTER_M331_CORRECTIONS_EVIDENCE.json
+
+EXIT 0; 0.137s
+
+COMMAND git diff --cached --check
+EXIT 0; 0.101s
+
+COMMAND npm.cmd run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+EXIT 0; 0.852s
+PASS preservation, document/artifact limits and staged checks. Verification 476.124s +30s closing = 506.124s/1800; longest 442.984s/600.
