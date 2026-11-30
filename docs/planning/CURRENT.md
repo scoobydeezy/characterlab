@@ -53,3 +53,9 @@ no-ground; affected stress seam/sensing controls; M191 decision consumers; final
 Full current12.5 acceptance only after all gates. Production repair repins affected passes.
 Original0.129 acceptance remains;21members/15families/132clauses,E88/P21/N10/U13 unchanged.
 No UI/Campaign4, new laws, reduction or autonomous peers. Final whole-character replay open.
+
+M313 amendment: observed operation10 probabilities47/72,23/72,1/36 vs original2/3,1/3,0.
+Add one diagnostic on captured actual raw/context: compile current versus original dice
+with only threshold changed, assert original two nuclei/probabilities return and all
+other nuclei/parameters remain. No native retuning; exact save unchanged by diagnostic,
+full101 finish. Existing1800s/600s budget; forecast extra120s. All original gates remain.
