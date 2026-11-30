@@ -1,0 +1,129 @@
+Plan95f60625; baseb3cb86fc; production133043a5/current0.167. Original priority24 decisions/seven bounds/save1+5/full continuation. <=1800s total/600s job; no native predicate/scenario change.
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit"]
+src/test/assembledPriorityCarry.test.ts(1,19): error TS1003: Identifier expected.
+src/test/assembledPriorityCarry.test.ts(1,26): error TS1005: ',' expected.
+src/test/assembledPriorityCarry.test.ts(1,71): error TS1005: ';' expected.
+src/test/assembledPriorityCarry.test.ts(25,10): error TS1128: Declaration or statement expected.
+src/test/assembledPriorityCarry.test.ts(25,12): error TS1434: Unexpected keyword or identifier.
+
+EXIT 2; 4.130s
+
+Type-only port repair: insertion anchor matched afterEach in the import instead of the hook. Anchor the hook line; original native bodies/scenarios unchanged. No native run occurred before correction.
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit"]
+
+EXIT 0; 23.975s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledPriorityCarry.test.ts", "-t", "^priority328 four ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledPriorityCarry.test.ts > priority328 four cells retain importance distinction with all motives active
+M328 priority24 native motives/decisions/executions PASS; initial collision and later separation retained
+
+ ✓ src/test/assembledPriorityCarry.test.ts > priority328 four cells retain importance distinction with all motives active 234125ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 13 skipped (14)
+   Start at  16:49:57
+   Duration  239.86s (transform 3.59s, setup 0ms, collect 5.33s, tests 234.13s, environment 0ms, prepare 104ms)
+
+
+EXIT 0; 240.428s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledPriorityCarry.test.ts", "-t", "^priority328 (boundaries|repeat) ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledPriorityCarry.test.ts > priority328 boundaries preserve known zero unknown and denied evidence
+M328 priority7 controls PASS zero/absence, privacy and omission/return
+
+ ✓ src/test/assembledPriorityCarry.test.ts > priority328 boundaries preserve known zero unknown and denied evidence 126867ms
+stdout | src/test/assembledPriorityCarry.test.ts > priority328 repeat restore1 and restore5 match all settled bytes
+M328 priority repeat/save1/save5 through termination PASS
+
+ ✓ src/test/assembledPriorityCarry.test.ts > priority328 repeat restore1 and restore5 match all settled bytes 182988ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 12 skipped (14)
+   Start at  16:54:11
+   Duration  315.58s (transform 3.56s, setup 0ms, collect 5.30s, tests 309.86s, environment 0ms, prepare 104ms)
+
+
+EXIT 0; 316.152s
+
+COMMAND ["npm.cmd", "run", "check:boundaries"]
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.175s
+
+COMMAND ["npm.cmd", "run", "check:research"]
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.971s
+
+PASS 36 lossless blocks/35149011 decoded bytes; production/formal/control trees unchanged at133043a5.
+EXIT 0; 0.141s
+
+Lossless archive: compressed/decoded SHA, length and exact original bytes verified before index removal; originals restored at exact paths.
+[
+  {
+    "path": "docs/planning/ASSEMBLED_CHARACTER_M248_EVIDENCE.json",
+    "bytes": 1603504,
+    "sha256": "defa085a71c0f5049afa2bbafb1677a0f6a8f9c24721d8d6bc29a0e2543c8aa3",
+    "archive": {
+      "path": "evidence-archives/ASSEMBLED_CHARACTER_M248_EVIDENCE.json.gz",
+      "bytes": 1127696,
+      "sha256": "10969ca57f3345c22bfa30d6b2bcd19bd7ad74e60469f48c093c260fbe29ece5"
+    }
+  },
+  {
+    "path": "docs/planning/ASSEMBLED_CHARACTER_M267_EVIDENCE.json",
+    "bytes": 3521693,
+    "sha256": "f04b253b88c681a326211d93a530eb2c81e7eb81fb2384ca85d1e513037786d9",
+    "archive": {
+      "path": "evidence-archives/ASSEMBLED_CHARACTER_M267_EVIDENCE.json.gz",
+      "bytes": 2517695,
+      "sha256": "8337f5b270646ac4fe3a1284d76ccd9393d2b9fe1a9adc95bac02742cb7bb6a1"
+    }
+  },
+  {
+    "path": "docs/planning/ASSEMBLED_CHARACTER_M328_PRIORITY_EVIDENCE.json",
+    "bytes": 1622962,
+    "sha256": "eb53bda551cb90cced3c553342857def5d4662c284d8b4c3254dae96d789c27c",
+    "archive": {
+      "path": "evidence-archives/ASSEMBLED_CHARACTER_M328_PRIORITY_EVIDENCE.json.gz",
+      "bytes": 1143060,
+      "sha256": "6763148c6467efa85395ecc4cd8e30ecdac8eb3694208baa72ffc78ac13784a0"
+    }
+  }
+]
+EXIT 0; 0.483s
+
+COMMAND ["node", "--input-type=module", "-e", "import fs from 'node:fs';import {restoreOne} from './scripts/restore-evidence.mjs';const m=JSON.parse(fs.readFileSync('evidence-archives/manifest.json'));for(const e of m.files.filter(e=>/M(248|267|328)_/.test(e.path)))console.log(await restoreOne(process.cwd(),e,true),e.path);"]
+already verified docs/planning/ASSEMBLED_CHARACTER_M248_EVIDENCE.json
+already verified docs/planning/ASSEMBLED_CHARACTER_M267_EVIDENCE.json
+already verified docs/planning/ASSEMBLED_CHARACTER_M328_PRIORITY_EVIDENCE.json
+
+EXIT 0; 0.155s
+
+COMMAND git diff --cached --check
+EXIT 0; 0.129s
+
+COMMAND npm.cmd run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+EXIT 0; 0.956s
+PASS preservation, document/artifact limits and staged checks. Verification 594.695s +30s closing = 624.695s/1800; longest 316.152s/600.
