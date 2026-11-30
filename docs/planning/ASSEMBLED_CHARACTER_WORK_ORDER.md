@@ -211,12 +211,12 @@ amendment; ordinary bugs may be repaired with the original failure retained.
   follows. Neither file counts nor audit counts constitute feature progress.
 
 ## Foundation clarification — owner adopted 2026-10-25
-
 Adopted foundationConstraints: C0/C1 requirements, affected conformance/reopen checks,
 five C2 conditions and Experience mapping; no new denominator. C2 already uses OBS/SEM;
 identify actual gaps. Historical gate status does not override later accepted closure.
 
 ## Current authorization boundary
+Owner2026-11-29 delegates full current-version memory12.3 acceptance under bounded self-approval, including necessary comparison/setup amendments and diagnosed repairs; laws, original controls and full criteria remain.
 Owner2026-11-25 adopts global activation0 with ZeroBase retained and Hyperbolic1/(1+d) delayed reference after M273. Engineering defaults, no superiority verdict; other calibration unchanged, previous threshold/curves retained as controls. Family12.7 completed. Owner2026-11-26 adopts M284 PeriodicDisuse/0.1 H4/half and delegates full Family12.8 completion under bounded self-approval; preserve controls/classify replays; final scope unchanged.
 Owner2026-11-19 delegates AFFECT completion under the same bounded self-approval rules. Owner2026-11-18 delegates memory-family completion with bounded self-approved amendments; laws, pinned scope and final acceptance remain. Prior0.85 adoption stands. Owner2026-11-21 delegates protective identity, explicit withholding and full sleep-control acceptance under bounded self-approval; original20 runs/52 prefixes and BRIEF-12.1-6 remain, with no whole12.1/intoxication waiver.
 Owner2026-11-17 delegates completion of MULTI, REL and LONG with bounded self-approved amendments after M149;18/21 mapped. Laws/scope unchanged; final acceptance open. Shared/UnitBudget; feedback TRUE.
