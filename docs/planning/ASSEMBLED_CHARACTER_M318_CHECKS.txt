@@ -1,0 +1,86 @@
+Plance2087c2; current Affect acceptance reconciliation. Production133043a5/rules0.167 unchanged. No behavioral reruns or source edits.
+
+PASS candidate source/formal/original control preservation, all7 final package receipts and final named statuses, full original clause/member map, unchanged scope/debts and M294 archive.
+[
+  {
+    "milestone": 311,
+    "budgetSeconds": 929.032,
+    "longestSeconds": 253.22,
+    "lastNamedFailures": [],
+    "evidenceBytes": 15599
+  },
+  {
+    "milestone": 312,
+    "budgetSeconds": 872.486,
+    "longestSeconds": 330.523,
+    "lastNamedFailures": [],
+    "evidenceBytes": 19031
+  },
+  {
+    "milestone": 313,
+    "budgetSeconds": 1191.531,
+    "longestSeconds": 529.606,
+    "lastNamedFailures": [],
+    "evidenceBytes": 28921
+  },
+  {
+    "milestone": 314,
+    "budgetSeconds": 711.78,
+    "longestSeconds": 333.924,
+    "lastNamedFailures": [],
+    "evidenceBytes": 17796
+  },
+  {
+    "milestone": 315,
+    "budgetSeconds": 1040.969,
+    "longestSeconds": 360.264,
+    "lastNamedFailures": [],
+    "evidenceBytes": 19355
+  },
+  {
+    "milestone": 316,
+    "budgetSeconds": 1398.651,
+    "longestSeconds": 301.944,
+    "lastNamedFailures": [],
+    "evidenceBytes": 25866
+  },
+  {
+    "milestone": 317,
+    "budgetSeconds": 1224.467,
+    "longestSeconds": 299.146,
+    "lastNamedFailures": [],
+    "evidenceBytes": 20510
+  }
+]
+Machine JSON:0 added/changed files,0 decoded bytes,0 compressed bytes. All new evidence readable below per-package cap; original artifacts unchanged.
+EXIT 0; 0.738s
+
+COMMAND ["npm.cmd", "run", "check:boundaries"]
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.081s
+
+COMMAND ["npm.cmd", "run", "check:research"]
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.888s
+
+COMMAND git diff --cached --check
+EXIT 0; 0.054s
+
+COMMAND npm.cmd run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+EXIT 0; 0.850s
+PASS preservation, document/artifact limits and staged checks. Verification 9.611s +30s closing = 39.611s/600; longest 4.081s/600.
