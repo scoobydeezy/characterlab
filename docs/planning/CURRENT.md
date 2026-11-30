@@ -1,4 +1,4 @@
-# Current work — M294 complete; current-version memory checkpoint next
+# Current work — M295 current perceptual-memory checkpoint
 Perceived success strengthens later action probability in the current0.167 character.
 M293 seeds0..3 passed their bounded full/withheld-outcome comparisons; reinforcement
 acceptance remains open. [Result](ASSEMBLED_CHARACTER_M293_RESULT.md), code133043a5.
@@ -24,14 +24,33 @@ Research check exposed the prior plan's missing machine-read obligation table; r
 its formatting and reran only that check. Failure retained; counts unchanged.
 No production/test/formal edits, simulation reruns or new acceptance claims.
 
-## Next bounded item — current-version memory checkpoint
-Before coding/running, pin M173–M176's complete acceptance map and current receiving
-schema, original fixtures/laws, changed producers/consumers and invalidation risks.
-Write/commit the next bounded card with exact affected tests and comparisons.
-Old tests that explicitly request0.126 do not establish acceptance on0.167.
-One package/validation job;12 production/test files,20 artifacts/5MiB,
-600s/job and1800s total. Split before execution; no scope reduction or automatic replay
-of unchanged controls. No new adapter may supply authored psychological state.
+## Active card — M295 current perceptual-memory carry (2026-11-29)
+Capability: carry familiarity after detail loss, reconstruction without duplicate credit,
+and permitted sensory vividness to0.167, with original perceptual negatives/recovery.
+Baseline: BRIEF-12.3-1/3/6/7/8/10; M174 nine tests under M176's acceptance map.
+Candidate production133043a5/0.167 fixed. Remaining defining68/access/affect gates stay open.
+Source review: familiarity/recollection math unchanged since ba92eef0; shared memory
+adds instruction paths/body version checks; runtime/model/physical owners changed.
+These invalidate whole-family carry. Execute the actual current path, not old0.126.
+Files: new assembledPerceptualMemoryCarry.test.ts and fixture assembledMemoryCarry.ts;
+reuse M174 assertions through a test-only fixture adapter, leaving all old tests intact.
+Receiving: existing M287 promote supplies required schema/physical declarations; select
+GENERAL_HABIT0.167 explicitly. Keep observations, times, permissions, seeds, capacity
+and memory laws. Adopted activation0 applies; disclose added physical roots/declarations.
+No learned initial state, source retiming, reports or new knowledge.
+Comparison: original statuses/content, original kernels on traced operands, once-only
+summary credit, full101 queues, hidden truth/identity/quality safe bytes, independent
+repeat/save1/4 every later byte, actual rollback/ownership. Original liveness retained.
+Assert every promoted model requests0.167. Tests serial: tsc; familiarity2;
+reconstruction2; sensory2; privacy1; continuation1; rollback1 (existing final174 only).
+Each command600s cap, total1800s. Exact file/name filters exclude imported older tests.
+Run boundary/research and preservation/size checks. Stop passed checks; keep failures.
+Budget:2 new test paths, zero production/formal changes;20 artifacts/5MiB, one job.
+If current interactions change a result, diagnose before a bounded amendment; never
+restore older laws or disable current owners merely to pass. Split before budget limits.
+Done: nine current tests pass with classified differences and immutable old controls,
+or record incomplete with exact failed gate; no full12.3/current-family acceptance yet.
+MEC004/007/008/009/010/022 and relevant conditional debts retain existing dispositions.
 
 ## Following sequence — no feature breadth between packages
 After the pilot, carry nine accepted families to pinned0.167 production133043a5:
