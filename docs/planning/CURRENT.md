@@ -1,8 +1,8 @@
-# Current work — M315 affect factors and owned physical consequences
+# Current work — M315 passed; current Affect acceptance continues
 Owner2026-11-30 delegates full current Affect/decision consumers under bounded self-approval.
 M310 memory/M311–314 Affect connections pass; production133043a5/rules0.167 unchanged.
 
-## Active card — M315 (2026-11-30)
+## Completed card — M315 (2026-11-30)
 Capabilities: independently sourced affect factors reach actual response; complete body
 history alone does not determine learned appraisal; authentic affect reaches owned later
 stress with atomic rollback. Original M189 factorial and M179 affected seam gates.
@@ -47,3 +47,6 @@ Remaining: original goal/no-ground/calibrated sensing, M191 decision consumers, 
 | Registry | Current count |
 |---|---|
 | Research obligations | **0 active / 18 conditional / 0 unowned** |
+
+Seven current gates pass: [M315](ASSEMBLED_CHARACTER_M315_RESULT.md).
+Next: goal/source/no-ground and calibrated sensing gates.

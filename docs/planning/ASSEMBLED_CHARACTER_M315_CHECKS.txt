@@ -1,0 +1,206 @@
+Plan efd195ee; current0.167 production133043a5. Original64 comparator retained unchanged; current native seams rerun.
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit"]
+
+EXIT 0; 24.820s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledAffectFactorialCarry.test.ts", "-t", "^carry315 factor (declarations|matrix p0)", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledAffectFactorialCarry.test.ts > carry315 factor declarations preserve all32 single-factor edges
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+M315 FACTOR DECLARATIONS PASS32 edges; all other source/model fields and initial bytes fixed.
+
+ ✓ src/test/assembledAffectFactorialCarry.test.ts > carry315 factor declarations preserve all32 single-factor edges 9860ms
+stdout | src/test/assembledAffectFactorialCarry.test.ts > carry315 factor matrix p0
+M315 FACTOR CELL {"cell":{"p":0,"s":0,"v":0,"c":0},"denied":false,"E":"0/1","U":"0/1","H":"0/1","dice":["6","6"],"situation":"0","mode":"1","analytical":["2/9","7/9"]}
+
+stdout | src/test/assembledAffectFactorialCarry.test.ts > carry315 factor matrix p0
+M315 FACTOR CELL {"cell":{"p":0,"s":0,"v":0,"c":1},"denied":false,"E":"0/1","U":"0/1","H":"0/1","dice":["6","6"],"situation":"0","mode":"1","analytical":["2/9","7/9"]}
+
+stdout | src/test/assembledAffectFactorialCarry.test.ts > carry315 factor matrix p0
+M315 FACTOR CELL {"cell":{"p":0,"s":0,"v":1,"c":0},"denied":false,"E":"0/1","U":"0/1","H":"0/1","dice":["6","6"],"situation":"0","mode":"3","analytical":["25/72","47/72"]}
+
+stdout | src/test/assembledAffectFactorialCarry.test.ts > carry315 factor matrix p0
+M315 FACTOR CELL {"cell":{"p":0,"s":0,"v":1,"c":1},"denied":false,"E":"0/1","U":"0/1","H":"0/1","dice":["6","6"],"situation":"0","mode":"3","analytical":["25/72","47/72"]}
+
+stdout | src/test/assembledAffectFactorialCarry.test.ts > carry315 factor matrix p0
+M315 FACTOR CELL {"cell":{"p":0,"s":1,"v":0,"c":0},"denied":false,"E":"0/1","U":"0/1","H":"0/1","dice":["6","6"],"situation":"0","mode":"1","analytical":["2/9","7/9"]}
+
+stdout | src/test/assembledAffectFactorialCarry.test.ts > carry315 factor matrix p0
+M315 FACTOR CELL {"cell":{"p":0,"s":1,"v":0,"c":1},"denied":false,"E":"0/1","U":"0/1","H":"0/1","dice":["6","6"],"situation":"0","mode":"1","analytical":["2/9","7/9"]}
+
+stdout | src/test/assembledAffectFactorialCarry.test.ts > carry315 factor matrix p0
+M315 FACTOR CELL {"cell":{"p":0,"s":1,"v":1,"c":0},"denied":false,"E":"0/1","U":"0/1","H":"0/1","dice":["6","6"],"situation":"0","mode":"3","analytical":["25/72","47/72"]}
+
+stdout | src/test/assembledAffectFactorialCarry.test.ts > carry315 factor matrix p0
+M315 FACTOR CELL {"cell":{"p":0,"s":1,"v":1,"c":1},"denied":false,"E":"0/1","U":"0/1","H":"0/1","dice":["6","6"],"situation":"0","mode":"3","analytical":["25/72","47/72"]}
+M315 FACTOR MATRIX p0 PASS8 complete101 cells/24 original formulas; source, appraisal, concern, reasons, choice and expression/execution live.
+
+ ✓ src/test/assembledAffectFactorialCarry.test.ts > carry315 factor matrix p0 151314ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 7 skipped (9)
+   Start at  09:32:29
+   Duration  228.88s (transform 3.47s, setup 0ms, collect 67.35s, tests 161.17s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 229.445s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledAffectFactorialCarry.test.ts", "-t", "^carry315 factor matrix p1", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledAffectFactorialCarry.test.ts > carry315 factor matrix p1
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledAffectFactorialCarry.test.ts > carry315 factor matrix p1
+M315 FACTOR BODY INTERACTION {"cell":{"p":1,"s":0,"v":0,"c":0},"jointSeverity":"2/5","jointVulnerability":"59/60","consumedConcern":"119/300","compiledModifier":"2"}
+M315 FACTOR CELL {"cell":{"p":1,"s":0,"v":0,"c":0},"denied":false,"E":"0/1","U":"0/1","H":"0/1","dice":["6","6"],"situation":"0","mode":"1","analytical":["2/9","7/9"]}
+
+stdout | src/test/assembledAffectFactorialCarry.test.ts > carry315 factor matrix p1
+M315 FACTOR BODY INTERACTION {"cell":{"p":1,"s":0,"v":0,"c":1},"jointSeverity":"2/5","jointVulnerability":"59/60","consumedConcern":"119/300","compiledModifier":"2"}
+M315 FACTOR CELL {"cell":{"p":1,"s":0,"v":0,"c":1},"denied":false,"E":"0/1","U":"0/1","H":"0/1","dice":["6","6"],"situation":"0","mode":"1","analytical":["2/9","7/9"]}
+
+stdout | src/test/assembledAffectFactorialCarry.test.ts > carry315 factor matrix p1
+M315 FACTOR BODY INTERACTION {"cell":{"p":1,"s":0,"v":1,"c":0},"jointSeverity":"2/5","jointVulnerability":"0/1","consumedConcern":"1/5","compiledModifier":"1"}
+M315 FACTOR CELL {"cell":{"p":1,"s":0,"v":1,"c":0},"denied":false,"E":"0/1","U":"0/1","H":"0/1","dice":["6","6"],"situation":"0","mode":"3","analytical":["25/72","47/72"]}
+
+stdout | src/test/assembledAffectFactorialCarry.test.ts > carry315 factor matrix p1
+M315 FACTOR BODY INTERACTION {"cell":{"p":1,"s":0,"v":1,"c":1},"jointSeverity":"2/5","jointVulnerability":"0/1","consumedConcern":"1/5","compiledModifier":"1"}
+M315 FACTOR CELL {"cell":{"p":1,"s":0,"v":1,"c":1},"denied":false,"E":"0/1","U":"0/1","H":"0/1","dice":["6","6"],"situation":"0","mode":"3","analytical":["25/72","47/72"]}
+
+stdout | src/test/assembledAffectFactorialCarry.test.ts > carry315 factor matrix p1
+M315 FACTOR BODY INTERACTION {"cell":{"p":1,"s":1,"v":0,"c":0},"jointSeverity":"2/5","jointVulnerability":"59/60","consumedConcern":"119/300","compiledModifier":"2"}
+M315 FACTOR CELL {"cell":{"p":1,"s":1,"v":0,"c":0},"denied":false,"E":"199/200","U":"199/200","H":"199/200","dice":["6","6"],"situation":"3","mode":"3","analytical":["47/72","25/72"]}
+
+stdout | src/test/assembledAffectFactorialCarry.test.ts > carry315 factor matrix p1
+M315 FACTOR BODY INTERACTION {"cell":{"p":1,"s":1,"v":0,"c":1},"jointSeverity":"2/5","jointVulnerability":"59/60","consumedConcern":"119/300","compiledModifier":"2"}
+M315 FACTOR CELL {"cell":{"p":1,"s":1,"v":0,"c":1},"denied":false,"E":"199/200","U":"0/1","H":"199/400","dice":["6","6"],"situation":"0","mode":"1","analytical":["2/9","7/9"]}
+
+stdout | src/test/assembledAffectFactorialCarry.test.ts > carry315 factor matrix p1
+M315 FACTOR BODY INTERACTION {"cell":{"p":1,"s":1,"v":1,"c":0},"jointSeverity":"2/5","jointVulnerability":"0/1","consumedConcern":"1/5","compiledModifier":"1"}
+M315 FACTOR CELL {"cell":{"p":1,"s":1,"v":1,"c":0},"denied":false,"E":"119/200","U":"119/200","H":"119/200","dice":["6","6"],"situation":"3","mode":"1","analytical":["7/9","2/9"]}
+
+stdout | src/test/assembledAffectFactorialCarry.test.ts > carry315 factor matrix p1
+M315 FACTOR BODY INTERACTION {"cell":{"p":1,"s":1,"v":1,"c":1},"jointSeverity":"2/5","jointVulnerability":"0/1","consumedConcern":"1/5","compiledModifier":"1"}
+M315 FACTOR CELL {"cell":{"p":1,"s":1,"v":1,"c":1},"denied":false,"E":"119/200","U":"0/1","H":"119/400","dice":["6","6"],"situation":"0","mode":"3","analytical":["25/72","47/72"]}
+M315 FACTOR MATRIX p1 PASS8 complete101 cells/24 original formulas; source, appraisal, concern, reasons, choice and expression/execution live.
+
+ ✓ src/test/assembledAffectFactorialCarry.test.ts > carry315 factor matrix p1 153123ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 8 skipped (9)
+   Start at  09:36:29
+   Duration  219.08s (transform 3.53s, setup 0ms, collect 65.61s, tests 153.12s, environment 0ms, prepare 107ms)
+
+
+EXIT 0; 219.645s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledAffectFactorialCarry.test.ts", "-t", "^carry315 factor controls", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledAffectFactorialCarry.test.ts > carry315 factor controls and every-instant continuation
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledAffectFactorialCarry.test.ts > carry315 factor controls and every-instant continuation
+M315 FACTOR BODY INTERACTION {"cell":{"p":1,"s":1,"v":1,"c":1},"jointSeverity":"2/5","jointVulnerability":"0/1","consumedConcern":"1/5","compiledModifier":"1"}
+M315 FACTOR CELL {"cell":{"p":1,"s":1,"v":1,"c":1},"denied":true,"E":"Unknown","U":"Unknown","H":"Unknown","dice":["6","6"],"situation":"0","mode":"3","analytical":["25/72","47/72"]}
+
+stdout | src/test/assembledAffectFactorialCarry.test.ts > carry315 factor controls and every-instant continuation
+M315 FACTOR BODY INTERACTION {"cell":{"p":1,"s":1,"v":1,"c":1},"jointSeverity":"2/5","jointVulnerability":"0/1","consumedConcern":"1/5","compiledModifier":"1"}
+M315 FACTOR CELL {"cell":{"p":1,"s":1,"v":1,"c":1},"denied":false,"E":"119/200","U":"0/1","H":"119/400","dice":["6","6"],"situation":"0","mode":"3","analytical":["25/72","47/72"]}
+M315 FACTOR CONTROLS PASS unknown control != zero; hidden truth invariant; repeat/restore9 every remaining byte through101.
+
+ ✓ src/test/assembledAffectFactorialCarry.test.ts > carry315 factor controls and every-instant continuation 101893ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 8 skipped (9)
+   Start at  09:40:17
+   Duration  167.21s (transform 3.48s, setup 0ms, collect 64.93s, tests 101.89s, environment 0ms, prepare 104ms)
+
+
+EXIT 0; 167.774s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledRegulatoryStressCarry.test.ts", "-t", "^carry315 stress (admission|native|unknown)", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledRegulatoryStressCarry.test.ts > carry315 stress admission ownership and generated-child rejection
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledRegulatoryStressCarry.test.ts > carry315 stress admission ownership and generated-child rejection
+M315 STRESS ADMISSION PASS version/domain/required anchor/internal-source/foreign owner/forged child rejection.
+
+stdout | src/test/assembledRegulatoryStressCarry.test.ts > carry315 stress native learned affect changes only later physical stress
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+ ✓ src/test/assembledRegulatoryStressCarry.test.ts > carry315 stress admission ownership and generated-child rejection 6279ms
+stdout | src/test/assembledRegulatoryStressCarry.test.ts > carry315 stress native learned affect changes only later physical stress
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledRegulatoryStressCarry.test.ts > carry315 stress native learned affect changes only later physical stress
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledRegulatoryStressCarry.test.ts > carry315 stress native learned affect changes only later physical stress
+M315 STRESS NATIVE PASS identical complete physical455 histories/sensation through10; U199/400 vs0 -> stress249 vs0 at11; NoImpulse retains affect/removes physical effect; full101.
+
+stdout | src/test/assembledRegulatoryStressCarry.test.ts > carry315 stress unknown privacy repeat continuation and physical-publication rollback
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+ ✓ src/test/assembledRegulatoryStressCarry.test.ts > carry315 stress native learned affect changes only later physical stress 89545ms
+stdout | src/test/assembledRegulatoryStressCarry.test.ts > carry315 stress unknown privacy repeat continuation and physical-publication rollback
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledRegulatoryStressCarry.test.ts > carry315 stress unknown privacy repeat continuation and physical-publication rollback
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledRegulatoryStressCarry.test.ts > carry315 stress unknown privacy repeat continuation and physical-publication rollback
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledRegulatoryStressCarry.test.ts > carry315 stress unknown privacy repeat continuation and physical-publication rollback
+M315 STRESS CONTROLS PASS unknown!=zero, hidden diagnostics invariant, reached physical-patch rollback, repeat/public restore10/recovery exact every instant through101.
+
+ ✓ src/test/assembledRegulatoryStressCarry.test.ts > carry315 stress unknown privacy repeat continuation and physical-publication rollback 197419ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 6 skipped (9)
+   Start at  09:43:18
+   Duration  359.70s (transform 3.46s, setup 0ms, collect 66.06s, tests 293.24s, environment 0ms, prepare 105ms)
+
+
+EXIT 0; 360.264s
+
+PASS original M189/M179 bodies preserved after declared receiving/reader/labels/whitespace.
+
+COMMAND ["npm.cmd", "run", "check:boundaries"]
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 3.965s
+
+COMMAND ["npm.cmd", "run", "check:research"]
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 4.150s
+
+COMMAND git diff --cached --check
+EXIT 0; 0.054s
+
+COMMAND npm.cmd run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+EXIT 0; 0.852s
+PASS preservation, document/artifact limits and staged checks. Verification 1010.969s +30s closing = 1040.969s/1800; longest 360.264s/600.
