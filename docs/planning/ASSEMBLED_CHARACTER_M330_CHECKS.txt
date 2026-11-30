@@ -1,0 +1,199 @@
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit"]
+src/test/assembledAlternativesCarry.test.ts(30,48): error TS2345: Argument of type '{ b: { originalBinding: Fixture; s: ({ rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; ... 4 more ...; parameters: Uint8Array; } | ... 25 more ... | { ...; }) & ({ ...; } | ... 25 more ... | { ...; }); d: { ...; } | ... 1 more ... | { ...; }; ...' is not assignable to parameter of type '{ b: { s: { rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; parameterSchemaVersion: string; numericProfileVersion: string; randomAlgorithmVersion: string; content: Uint8Array; parameters: Uint8Array; }; d: { ...; } | ... 1 more ... | { ...; };...'.
+  Types of property 'b' are incompatible.
+    Type '{ originalBinding: Fixture; s: ({ rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; ... 4 more ...; parameters: Uint8Array<...>; } | ... 25 more ... | { ...; }) & ({ ...; } | ... 25 more ... | { ...; }); d: { ...; } | ... 1 more ... | { ...; }; ...' is missing the following properties from type '{ s: { rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; parameterSchemaVersion: string; numericProfileVersion: string; randomAlgorithmVersion: string; content: Uint8Array<...>; parameters: Uint8Array<...>; }; d: { ...; } | ... 1 more ... | { .....': observer, task, actions
+src/test/assembledAlternativesCarry.test.ts(31,49): error TS2345: Argument of type '{ b: { originalBinding: Fixture; s: ({ rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; ... 4 more ...; parameters: Uint8Array; } | ... 25 more ... | { ...; }) & ({ ...; } | ... 25 more ... | { ...; }); d: { ...; } | ... 1 more ... | { ...; }; ...' is not assignable to parameter of type '{ b: { s: { rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; parameterSchemaVersion: string; numericProfileVersion: string; randomAlgorithmVersion: string; content: Uint8Array; parameters: Uint8Array; }; d: { ...; } | ... 1 more ... | { ...; };...'.
+  Types of property 'b' are incompatible.
+    Type '{ originalBinding: Fixture; s: ({ rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; ... 4 more ...; parameters: Uint8Array<...>; } | ... 25 more ... | { ...; }) & ({ ...; } | ... 25 more ... | { ...; }); d: { ...; } | ... 1 more ... | { ...; }; ...' is missing the following properties from type '{ s: { rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; parameterSchemaVersion: string; numericProfileVersion: string; randomAlgorithmVersion: string; content: Uint8Array<...>; parameters: Uint8Array<...>; }; d: { ...; } | ... 1 more ... | { .....': observer, task, actions
+src/test/assembledAlternativesCarry.test.ts(32,65): error TS2345: Argument of type '{ b: { originalBinding: Fixture; s: ({ rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; ... 4 more ...; parameters: Uint8Array; } | ... 25 more ... | { ...; }) & ({ ...; } | ... 25 more ... | { ...; }); d: { ...; } | ... 1 more ... | { ...; }; ...' is not assignable to parameter of type '{ b: { s: { rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; parameterSchemaVersion: string; numericProfileVersion: string; randomAlgorithmVersion: string; content: Uint8Array; parameters: Uint8Array; }; d: { ...; } | ... 1 more ... | { ...; };...'.
+  Types of property 'b' are incompatible.
+    Type '{ originalBinding: Fixture; s: ({ rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; ... 4 more ...; parameters: Uint8Array<...>; } | ... 25 more ... | { ...; }) & ({ ...; } | ... 25 more ... | { ...; }); d: { ...; } | ... 1 more ... | { ...; }; ...' is missing the following properties from type '{ s: { rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; parameterSchemaVersion: string; numericProfileVersion: string; randomAlgorithmVersion: string; content: Uint8Array<...>; parameters: Uint8Array<...>; }; d: { ...; } | ... 1 more ... | { .....': observer, task, actions
+src/test/assembledAlternativesCarry.test.ts(47,22): error TS2345: Argument of type '{ b: { originalBinding: Fixture; s: ({ rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; ... 4 more ...; parameters: Uint8Array; } | ... 25 more ... | { ...; }) & ({ ...; } | ... 25 more ... | { ...; }); d: { ...; } | ... 1 more ... | { ...; }; ...' is not assignable to parameter of type '{ b: { s: { rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; parameterSchemaVersion: string; numericProfileVersion: string; randomAlgorithmVersion: string; content: Uint8Array; parameters: Uint8Array; }; d: { ...; } | ... 1 more ... | { ...; };...'.
+  Types of property 'b' are incompatible.
+    Type '{ originalBinding: Fixture; s: ({ rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; ... 4 more ...; parameters: Uint8Array<...>; } | ... 25 more ... | { ...; }) & ({ ...; } | ... 25 more ... | { ...; }); d: { ...; } | ... 1 more ... | { ...; }; ...' is missing the following properties from type '{ s: { rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; parameterSchemaVersion: string; numericProfileVersion: string; randomAlgorithmVersion: string; content: Uint8Array<...>; parameters: Uint8Array<...>; }; d: { ...; } | ... 1 more ... | { .....': observer, task, actions
+src/test/assembledAlternativesCarry.test.ts(47,68): error TS2345: Argument of type '{ b: { originalBinding: Fixture; s: ({ rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; ... 4 more ...; parameters: Uint8Array; } | ... 25 more ... | { ...; }) & ({ ...; } | ... 25 more ... | { ...; }); d: { ...; } | ... 1 more ... | { ...; }; ...' is not assignable to parameter of type '{ b: { s: { rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; parameterSchemaVersion: string; numericProfileVersion: string; randomAlgorithmVersion: string; content: Uint8Array; parameters: Uint8Array; }; d: { ...; } | ... 1 more ... | { ...; };...'.
+  Types of property 'b' are incompatible.
+    Type '{ originalBinding: Fixture; s: ({ rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; ... 4 more ...; parameters: Uint8Array<...>; } | ... 25 more ... | { ...; }) & ({ ...; } | ... 25 more ... | { ...; }); d: { ...; } | ... 1 more ... | { ...; }; ...' is missing the following properties from type '{ s: { rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; parameterSchemaVersion: string; numericProfileVersion: string; randomAlgorithmVersion: string; content: Uint8Array<...>; parameters: Uint8Array<...>; }; d: { ...; } | ... 1 more ... | { .....': observer, task, actions
+src/test/fixtures/assembledAlternativesCarry.ts(18,37): error TS2345: Argument of type 'T' is not assignable to parameter of type 'Fixture'.
+  Property 'actions' is missing in type '{ s: { rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; parameterSchemaVersion: string; numericProfileVersion: string; randomAlgorithmVersion: string; content: Uint8Array<...>; parameters: Uint8Array<...>; } | ... 25 more ... | { ...; }; d: { ....' but required in type 'Fixture'.
+src/test/fixtures/assembledAlternativesCarry.ts(18,58): error TS2345: Argument of type 'Fixture' is not assignable to parameter of type '{ s: { rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; parameterSchemaVersion: string; numericProfileVersion: string; randomAlgorithmVersion: string; content: Uint8Array<...>; parameters: Uint8Array<...>; } | ... 25 more ... | { ...; }; d: { ....'.
+  Types of property 's' are incompatible.
+    Type '{ registry: Uint8Array<ArrayBufferLike>; rulesVersion: string; registrySchemaVersion: string; }' is not assignable to type '{ rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; parameterSchemaVersion: string; numericProfileVersion: string; randomAlgorithmVersion: string; content: Uint8Array<...>; parameters: Uint8Array<...>; } | ... 25 more ... | { ...; }'.
+      Type '{ registry: Uint8Array<ArrayBufferLike>; rulesVersion: string; registrySchemaVersion: string; }' is missing the following properties from type '{ rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; parameterSchemaVersion: string; numericProfileVersion: string; randomAlgorithmVersion: string; content: Uint8Array<...>; parameters: Uint8Array<...>; }': contentSchemaVersion, parameterSchemaVersion, numericProfileVersion, randomAlgorithmVersion, and 2 more.
+
+EXIT 2; 24.318s
+
+Type-only adapter repair: binding requires original actions as well as model/run data. Preserve the concrete generic fixture type; no native run or scenario change. Current habit trace seam is general-habit/0.1, as selected in habitExecution.ts; the original actual learning-owner fault assertion retains that current version.
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit"]
+
+EXIT 0; 23.770s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledAlternativesCarry.test.ts", "-t", "^carry330 A ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledAlternativesCarry.test.ts > carry330 A diversified
+M330 PASS diversified 1,1,1 1000,1000
+
+ ✓ src/test/assembledAlternativesCarry.test.ts > carry330 A diversified 138849ms
+stdout | src/test/assembledAlternativesCarry.test.ts > carry330 A concentrated
+M330 PASS concentrated -1,-1,-1 1000,
+
+ ✓ src/test/assembledAlternativesCarry.test.ts > carry330 A concentrated 69120ms
+stdout | src/test/assembledAlternativesCarry.test.ts > carry330 A knownFailure
+M330 PASS knownFailure -1,-1,-1 1000,0
+
+ ✓ src/test/assembledAlternativesCarry.test.ts > carry330 A knownFailure 64776ms
+stdout | src/test/assembledAlternativesCarry.test.ts > carry330 A knownAlternative
+M330 PASS knownAlternative 1,1,1 1000,1000
+
+ ✓ src/test/assembledAlternativesCarry.test.ts > carry330 A knownAlternative 73940ms
+
+ Test Files  1 passed (1)
+      Tests  4 passed | 45 skipped (49)
+   Start at  17:18:44
+   Duration  352.53s (transform 3.68s, setup 0ms, collect 5.46s, tests 346.69s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 353.093s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledAlternativesCarry.test.ts", "-t", "^carry330 B ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledAlternativesCarry.test.ts > carry330 B deniedInfo
+M330 PASS deniedInfo -1,-1,-1 1000,
+
+ ✓ src/test/assembledAlternativesCarry.test.ts > carry330 B deniedInfo 126588ms
+stdout | src/test/assembledAlternativesCarry.test.ts > carry330 B absentInfo
+M330 PASS absentInfo -1,-1,-1 1000,
+
+ ✓ src/test/assembledAlternativesCarry.test.ts > carry330 B absentInfo 64155ms
+stdout | src/test/assembledAlternativesCarry.test.ts > carry330 B unavailable
+M330 PASS unavailable -1,-1,-1 1000,1000
+
+ ✓ src/test/assembledAlternativesCarry.test.ts > carry330 B unavailable 64412ms
+stdout | src/test/assembledAlternativesCarry.test.ts > carry330 B noDemand
+M330 PASS noDemand -1,-1,-1 1000,1000
+
+ ✓ src/test/assembledAlternativesCarry.test.ts > carry330 B noDemand 65191ms
+
+ Test Files  1 passed (1)
+      Tests  4 passed | 45 skipped (49)
+   Start at  17:25:08
+   Duration  326.08s (transform 3.60s, setup 0ms, collect 5.35s, tests 320.35s, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 326.636s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledAlternativesCarry.test.ts", "-t", "^carry330 C ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledAlternativesCarry.test.ts > carry330 C withheldLearning
+M330 PASS withheldLearning -1,-1,-1 ,
+
+ ✓ src/test/assembledAlternativesCarry.test.ts > carry330 C withheldLearning 126923ms
+stdout | src/test/assembledAlternativesCarry.test.ts > carry330 C withheldInformation
+M330 PASS withheldInformation -1,-1,-1 ,
+
+ ✓ src/test/assembledAlternativesCarry.test.ts > carry330 C withheldInformation 69419ms
+stdout | src/test/assembledAlternativesCarry.test.ts > carry330 C bothAvailable
+M330 PASS bothAvailable 1,1,1 1000,1000
+
+ ✓ src/test/assembledAlternativesCarry.test.ts > carry330 C bothAvailable 82337ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 46 skipped (49)
+   Start at  17:30:44
+   Duration  284.43s (transform 3.62s, setup 0ms, collect 5.36s, tests 278.68s, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 284.985s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledAlternativesCarry.test.ts", "-t", "^carry330 (rollback|saved) ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledAlternativesCarry.test.ts > carry330 rollback after arbitration and learning
+M230 recovered after-arbitration
+
+stdout | src/test/assembledAlternativesCarry.test.ts > carry330 rollback after arbitration and learning
+M230 recovered after-learning
+
+ ✓ src/test/assembledAlternativesCarry.test.ts > carry330 rollback after arbitration and learning 405398ms
+ ✓ src/test/assembledAlternativesCarry.test.ts > carry330 saved correspondence and full privacy 408ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 47 skipped (49)
+   Start at  17:35:40
+   Duration  411.62s (transform 3.63s, setup 0ms, collect 5.39s, tests 405.81s, environment 0ms, prepare 106ms)
+
+
+EXIT 0; 412.181s
+
+COMMAND ["npm.cmd", "run", "check:boundaries"]
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 3.803s
+
+COMMAND ["npm.cmd", "run", "check:research"]
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.885s
+
+PASS 36 lossless blocks/54382660 decoded bytes; production/formal/control trees unchanged at133043a5.
+EXIT 0; 0.187s
+
+Lossless archive: compressed/decoded SHA, length and exact original bytes verified before index removal; originals restored at exact paths.
+[
+  {
+    "path": "docs/planning/ASSEMBLED_CHARACTER_M249_EVIDENCE.json",
+    "bytes": 2904611,
+    "sha256": "01c52c750cb4aada375b69685676c47622c1e695838dccf5b5fa222a997bf0af",
+    "archive": {
+      "path": "evidence-archives/ASSEMBLED_CHARACTER_M249_EVIDENCE.json.gz",
+      "bytes": 2060687,
+      "sha256": "c92e1c54342bc34fd8b3d372dbedd7e85ba1a399cec1f57df71c2a79cfaf3a35"
+    }
+  },
+  {
+    "path": "docs/planning/ASSEMBLED_CHARACTER_M330_ALTERNATIVES_EVIDENCE.json",
+    "bytes": 2935135,
+    "sha256": "4733e2c5b0cf590c671cfe944bc78354819a9f7d56f1427ab464695eec34b178",
+    "archive": {
+      "path": "evidence-archives/ASSEMBLED_CHARACTER_M330_ALTERNATIVES_EVIDENCE.json.gz",
+      "bytes": 2080050,
+      "sha256": "408c7bf1855d8735af2638c3817e408c6e46c77a97e0d810b437adfa6dfb7f80"
+    }
+  }
+]
+EXIT 0; 0.346s
+
+COMMAND ["node", "--input-type=module", "-e", "import fs from 'node:fs';import {restoreOne} from './scripts/restore-evidence.mjs';const m=JSON.parse(fs.readFileSync('evidence-archives/manifest.json'));for(const e of m.files.filter(e=>/M(249|330)_/.test(e.path)))console.log(await restoreOne(process.cwd(),e,true),e.path);"]
+already verified docs/planning/ASSEMBLED_CHARACTER_M249_EVIDENCE.json
+already verified docs/planning/ASSEMBLED_CHARACTER_M330_ALTERNATIVES_EVIDENCE.json
+
+EXIT 0; 0.141s
+
+COMMAND git diff --cached --check
+EXIT 0; 0.104s
+
+COMMAND npm.cmd run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+EXIT 0; 0.847s
+PASS preservation, document/artifact limits and staged checks. Verification 1434.296s +30s closing = 1464.296s/1800; longest 412.181s/600.
