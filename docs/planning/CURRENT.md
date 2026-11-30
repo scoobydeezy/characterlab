@@ -1,4 +1,4 @@
-# Current work — M293 complete; audit adjustment before further integration
+# Current work — M294 complete; current-version memory checkpoint next
 Perceived success strengthens later action probability in the current0.167 character.
 M293 seeds0..3 passed their bounded full/withheld-outcome comparisons; reinforcement
 acceptance remains open. [Result](ASSEMBLED_CHARACTER_M293_RESULT.md), code133043a5.
@@ -15,24 +15,23 @@ No support for the audit's80% or one-to-two-week estimate; no completion-count p
 [Work-order adjustment](ASSEMBLED_CHARACTER_WORK_ORDER.md#post-m293-audit-adjustment--2026-11-27)
 sets the finite checkpoint, archive policy and clause-specific peer escalation rule.
 
-## Next bounded card — M294 exact-byte archive pilot (not yet executed)
-Capability: preserve completed M261 machine evidence in the existing lossless archive
-path and prove it can be restored at its original path without changed research bytes.
-Scope: ASSEMBLED_CHARACTER_M261_EVIDENCE.json only; no model or acceptance changes.
-Files: existing evidence-archives/manifest.json, one gzip archive, exact .gitignore
-entry, original tracked JSON removal after verification, compact result and this card.
-Pin the original path/hash from the committed blob and receipt; reconcile checkout/Git bytes
-before mutation. No new archiver, broad ignore, raw/archive tracked duplicate or stub.
-Comparison: input versus restored length/SHA-256 and byte equality; manifest lengths
-and compressed hashes agree. Original failures/controls stay readable after restore.
-Checks: targeted gzip round trip (corruption/truncation), existing archive verification
-(manifest/path integrity), clean restore of the pilot (path/bytes), applicable research
-check (restored dependencies), git-size and intended staged diff. One validation job.
-Budget:0 production/test edits;20 new evidence files/5MiB;600s/command,1800s total.
-Measured pilot gzip is about4.18MB; stop/re-plan before exceeding caps. No history rewrite.
-Done: archive, manifest and restored original agree exactly; required checks pass and
-one compact receipt records original/archive hashes, lengths and verification time.
-If byte provenance cannot be established, retain original and report the unresolved gap.
+## M294 complete — exact-byte archive pilot
+[Result](ASSEMBLED_CHARACTER_M294_RESULT.md); predeclared card4f6a5214.
+M261 original5,722,105 bytes -> gzip4,291,157 bytes; byte-identical clean restore passes.
+One manifest entry/exact-path ignore; original remains locally restored and untracked.
+All four archives verify. Failed/superseded M261 evidence and historical hashes preserved.
+Research check exposed the prior plan's missing machine-read obligation table; restored
+its formatting and reran only that check. Failure retained; counts unchanged.
+No production/test/formal edits, simulation reruns or new acceptance claims.
+
+## Next bounded item — current-version memory checkpoint
+Before coding/running, pin M173–M176's complete acceptance map and current receiving
+schema, original fixtures/laws, changed producers/consumers and invalidation risks.
+Write/commit the next bounded card with exact affected tests and comparisons.
+Old tests that explicitly request0.126 do not establish acceptance on0.167.
+One package/validation job;12 production/test files,20 artifacts/5MiB,
+600s/job and1800s total. Split before execution; no scope reduction or automatic replay
+of unchanged controls. No new adapter may supply authored psychological state.
 
 ## Following sequence — no feature breadth between packages
 After the pilot, carry nine accepted families to pinned0.167 production133043a5:
@@ -57,4 +56,6 @@ Autonomous peers require a demonstrated clause-specific need and owner scope rul
 Mechanical file extraction is deferred until assembly acceptance; no cleanup campaign.
 E88/P21/N10/U13=132;21members/15families;9 version-scoped accepted families.
 Final whole-candidate replay and assembly acceptance remain open.
-Research obligations:0 active /18 conditional /0 unowned; no obligation change.
+| Registry | Current count |
+|---|---|
+| Research obligations | **0 active / 18 conditional / 0 unowned** |
