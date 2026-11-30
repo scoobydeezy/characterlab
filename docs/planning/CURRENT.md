@@ -57,3 +57,7 @@ Keep complete physical equality for current risk/absent at every prefix; separat
 compare legacy common1/2 exactly, assert current extra3/4 unchanged from initial and no
 appraisal physical reads. Keep legacy unmodified, all interval/knowledge/status/consumer
 assertions and full101. New explicit projection helper; retry only failed gate.
+
+M316 diagnostic: alias privacy gate found an undeclared455 read after the native
+probe. Keep assertion unchanged; add event/phase/seam/path to its failure message
+and rerun only alias to identify the exact owner. Unknown/denied gate passed.
