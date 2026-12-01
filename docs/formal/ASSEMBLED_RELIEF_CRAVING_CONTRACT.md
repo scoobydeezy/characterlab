@@ -57,3 +57,18 @@ Absence diagnostic remains world-only under its own accepted contract. Broader
 withdrawal sensing/recovery biology is not silently inferred from this composition.
 RO-C3-010 and RO-C3-015 are active for the new source and receiving seam until the
 declared tests discharge those bounded triggers. Other debts retain their conditions.
+
+## Existing Need comparison address admission repair
+Actual accepted Need404/3 nuclei already address task-reason/standing draws using
+the governed definition/embodied-pressure criterion1027 in the legacy task-role
+slot. M370 admits that exact identifier in comparison maps for those two purposes.
+Actor and ordinary task/value referents retain1002 validation; arbitrary1027 is
+rejected. This changes no local address, random algorithm, key mapping or draw.
+The semantic-referent-only rejection is preserved as the diagnosed prior mismatch.
+
+Receiving representation: retain the existing RawWithNeed403/4 grammar and its
+canonical bodyPressure description label. Here its strength is the explicitly
+qualified q*expectedRelief response, with both bodily and learned-report support.
+The relief appraisal/reason trace names that calculation; the label alone never
+claims unconditional q. Existing unconditional Need production is unchanged.
+No new label enum or schema is introduced merely to distinguish trace presentation.

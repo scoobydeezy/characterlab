@@ -17,7 +17,7 @@ export function compileNeedResponses(v:CanonicalValue,plans:readonly Response[])
  if(new Set(result.map(p=>key(p.actionId))).size!==result.length)invalidModel('Need response actions must differ');
  return Object.freeze(result);
 }
-function assessment(e:BodyEvidence|undefined,at:bigint,threshold:Q){
+export function assessment(e:BodyEvidence|undefined,at:bigint,threshold:Q){
  if(e&&(e.settledEvent.dueAt!==at||e.settledEvent.phase!==20n))invalidModel('Need requires current selected evidence');
  if(!e?.sample)return {pressure:undefined,sample:list([]),experience:e?.experience??list([]),selection:e?.selection??list([])};
  if(!e.experience||!e.selection)invalidModel('Need missing settled selection');

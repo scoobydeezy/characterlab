@@ -1,3 +1,5 @@
+import {reliefPath,reliefHistory,type Relief} from './relief';
+import type {TimeLimit} from './timeDomain';
 /** effect-evidence/0.1: body-source adapter, shared belief leaf and episodic payload.
  * No scheduler, save, alternative runtime, latest-sample store or private cognition. */
 import {list,text,unsigned,signed,typedIdentifier,rational,canonicalEncode as enc,type CanonicalValue} from '../substrate/canonicalEncoding';
@@ -42,10 +44,12 @@ export function validateEffectEpisode(v:CanonicalValue,C?:CanonicalValue,p?:Cano
  for(const [field,value]of [[4n,computed.surprise],[5n,computed.raw],[6n,computed.strength]]as const)if(!eq(f(encoding,field),value))fail('encoding arithmetic');
  return a;
 }
-export function withEffectBelief(base:ReturnType<typeof compileCampaign2StateModel>,C:CanonicalValue,d:Effect){
- const path=effectBeliefPath(C,d.proposition),matches=(p:StatePath)=>p.rootStateTypeId===362n&&p.fieldId===2n;
- const check=(p:StatePath,v?:CanonicalValue)=>{if(!eq(statePathValue(p),statePathValue(path)))fail('foreign belief path');if(v)validateEstimate(v);};
- const authority=new StateAuthorityRegistry([{pattern:pattern(path),validateValue:(v:CanonicalValue)=>check(path,v),removalAllowed:false}],[{mutationAuthorityId:BELIEF,patterns:[pattern(path)]}]);
+export function withEffectBelief(base:ReturnType<typeof compileCampaign2StateModel>,C:CanonicalValue,d:Effect,relief?:Relief,timeLimit?:TimeLimit){
+ const reliefTarget=relief?reliefPath(C,relief):undefined;
+ const path=effectBeliefPath(C,d.proposition),matches=(p:StatePath)=>p.rootStateTypeId===362n&&(p.fieldId===2n||!!reliefTarget&&p.fieldId===3n);
+ const check=(p:StatePath,v?:CanonicalValue)=>{if(reliefTarget&&p.fieldId===3n){if(!eq(statePathValue(p),statePathValue(reliefTarget)))fail('foreign relief belief');if(v)reliefHistory(v,C,timeLimit!);return;}if(!eq(statePathValue(p),statePathValue(path)))fail('foreign belief path');if(v)validateEstimate(v);};
+ const beliefPaths=[path,...(reliefTarget?[reliefTarget]:[])];
+ const authority=new StateAuthorityRegistry(beliefPaths.map(path=>({pattern:pattern(path),validateValue:(v:CanonicalValue)=>check(path,v),removalAllowed:false})),[{mutationAuthorityId:BELIEF,patterns:beliefPaths.map(pattern)}]);
  const without=(s:AuthoritativeState)=>new AuthoritativeState(s.entries().filter(e=>!matches(e.path)));
  function validateState(s:AuthoritativeState){base.validateState(without(s));for(const e of s.entries())if(matches(e.path))check(e.path,e.value);}
  return Object.freeze({...base,validateState,validatePath(p:StatePath){if(matches(p))check(p);else base.validatePath(p);},

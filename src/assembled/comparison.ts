@@ -1,3 +1,4 @@
+import {NEED_CRITERION} from './need';
 /** assembled-character-comparison/0.1: experiment input, never psychological evidence. */
 import {text,typedIdentifier,type CanonicalValue} from '../substrate/canonicalEncoding';
 import {ComparisonDrawMap,PurposeComparisonRoleRegistry,type RandomAddress} from '../substrate/random';
@@ -12,7 +13,7 @@ export function comparisonAddress(value:CanonicalValue):RandomAddress {
  const bindings=items(f(v,3n),'list').map(x=>{const b=rec(x,111n);return {subjectRoleId:id(f(b,1n)),subjectId:id(f(b,2n))};});
  if(bindings.length!==roles.length||new Set(bindings.map(b=>key(b.subjectRoleId))).size!==roles.length)invalidModel('comparison subject coverage');
  for(const role of roles){const b=bindings.find(b=>key(b.subjectRoleId)===key(atom(1043,'subject/'+role)));if(!b)invalidModel('comparison subject role');
-  if(role==='action'){if(b.subjectId.namespaceId!==1027n||!txt(b.subjectId.payload).length)invalidModel('comparison action');}else validateSemanticReferent(b.subjectId);
+  if(role==='action'){if(b.subjectId.namespaceId!==1027n||!txt(b.subjectId.payload).length)invalidModel('comparison action');}else if(!(role==='task'&&['purpose/task-reason-face','purpose/task-standing-rounding'].includes(name)&&key(b.subjectId)===key(NEED_CRITERION)))validateSemanticReferent(b.subjectId);
  }
  return {causalRootId:root,purposeId:purpose,subjectBindings:bindings,drawIndex:0n};
 }
