@@ -2,7 +2,7 @@
 Owner2026-12-01 continues through current Family12.14 under bounded self-approval.
 Baseline13507682; production133043a5/rules0.167; historical0.135/M207 preserved.
 
-## Bounded card before code
+## Completed bounded card
 Observable: three actual failed actions and permitted reports become distinct
 retained episodes, consumed by later interference appraisal; hidden blockers remain
 outside cognition. First package: main/hidden and clear/blocked histories through101.
@@ -13,6 +13,10 @@ Current global activation0, D3/L5 and disuse retained; old calibration stays con
 Receiving: reuse M287 schema adapter for55->63 slots/required empty declarations and
 initial physical bindings, then M351 version-only lift to0.167. Preserve all existing
 source operands/parameters/seed; record each registry/S0/source delta, no learned S0.
+Reader repair: use accepted version-aware receivingRecord for current426/2
+expressions; old426/1 helper rejected a live expression. No behavioral assertion changes.
+Admission repair: exclude donor-only recognition knowledge; preserve original S0
+exactly and add only required physical roots455/1600. Record rejected donor entries.
 Do not assume byte equivalence across32 versions. Compare actual episode/outcome,
 report receipt/polarity/permission, original four-law projections, live later appraisal
 and original meaning. Any changed choice/dice must be classified, never same-seed
@@ -31,7 +35,7 @@ Preserve failed/corrected evidence and archive large outputs through existing ma
 Risks: missing declarations, current activation or execution effects, required context
 or physical consumer not live, serialization/time. Diagnose before bounded repair;
 no blind retries, seed search, post-result law tuning or waived assertion.
-Done: these four full current histories pass with original semantic correspondence
+These four full current histories pass with original semantic correspondence
 and current hidden-truth comparison, receipt/result committed. Then stop verification
 and finish remaining13+2 interference,19 agency mapping controls and finite8-clause
 acceptance in bounded packages. No family acceptance from this package alone.
