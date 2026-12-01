@@ -1,7 +1,9 @@
-# Current work — M358: context and direct witness on current agency
+# Current work — M358 complete: current context and witness
 Owner2026-12-01 full current12.14 self-approval; production133043a5/rules0.167.
 M356/M357 retain twelve core interference histories and correction persistence.
-## Bounded card before code
+M358 PASS: [result](ASSEMBLED_CHARACTER_M358_RESULT.md). All context, ownership,
+witness and full continuation checks pass. Next current observer agency.
+## Completed bounded card
 Capabilities: acquired scope remains fixed; goals scale appraisal without changing
 evidence; same-instant acquisition/direct witness commits atomically and restores.
 Port original M204 gates unchanged through M356 receive; one new test path:
