@@ -1,7 +1,9 @@
-# Current work — M361: current skill versus physical prevention
+# Current work — M361 complete: current skill and prevention
 Owner2026-12-01 full current12.14 self-approval; base9ae66f0b.
 Production133043a5/rules0.167 unchanged; current interference/observer gates pass.
-## Bounded card before code
+M361 PASS: [result](ASSEMBLED_CHARACTER_M361_RESULT.md). Four-cell, denied and
+full persistence gates pass. Next lost opportunity and committed delivery.
+## Completed bounded card
 Capabilities: actual acquired competence differs from outside prevention despite
 identical frozen choice; outcome-only/denied knowledge stays bounded; persistence.
 Port original M200 competence gates through M356 receive; one new test:

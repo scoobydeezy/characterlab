@@ -1,0 +1,79 @@
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.284s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledAgencyCompetenceReceiving.test.ts", "-t", "^currentCompetence four real", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledAgencyCompetenceReceiving.test.ts > currentCompetence four real skill and obstruction cells preserve outcome-only privacy
+currentCompetence MATRIX PASS actual practiced K1/2 versus untrained0, common belief1/difficulty1/2; intrinsic T/T/F/F, physical T/F/F/F. Same whole decision/intent/expression/plan and actual draws; all failed outcome-only views identical through101. Original agency projection agrees; failed expressions retained. Draw count 0
+
+ ✓ src/test/assembledAgencyCompetenceReceiving.test.ts > currentCompetence four real skill and obstruction cells preserve outcome-only privacy 394601ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 7 skipped (8)
+   Start at  11:08:12
+   Duration  459.57s (transform 3.44s, setup 0ms, collect 64.46s, tests 394.60s, environment 0ms, prepare 100ms)
+
+
+EXIT 0; 460.090s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledAgencyCompetenceReceiving.test.ts", "-t", "^currentCompetence denied success", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledAgencyCompetenceReceiving.test.ts > currentCompetence denied success and failure do not become observer knowledge
+currentCompetence DENIED PASS actual success versus blocked failure remains absent to both denied stakeholders through101.
+
+ ✓ src/test/assembledAgencyCompetenceReceiving.test.ts > currentCompetence denied success and failure do not become observer knowledge 199178ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 7 skipped (8)
+   Start at  11:16:35
+   Duration  266.20s (transform 3.45s, setup 0ms, collect 66.61s, tests 199.18s, environment 0ms, prepare 100ms)
+
+
+EXIT 0; 266.735s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledAgencyCompetenceReceiving.test.ts", "-t", "^currentCompetence current acquired-skill", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledAgencyCompetenceReceiving.test.ts > currentCompetence current acquired-skill continuation and stakeholder rollback
+currentCompetence CONTINUATION PASS acquired skill repeat12, reached14 evidence rollback, public save12 recovery every later full byte through101.
+
+ ✓ src/test/assembledAgencyCompetenceReceiving.test.ts > currentCompetence current acquired-skill continuation and stakeholder rollback 239816ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 7 skipped (8)
+   Start at  11:22:20
+   Duration  305.19s (transform 3.48s, setup 0ms, collect 64.97s, tests 239.82s, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 305.728s
+
+Preservation/integrity PASS; archives added=['evidence-archives/ASSEMBLED_CHARACTER_M361_EVIDENCE.json.gz']
+EXIT 0; 0.320s
+
+$ node scripts/check-reference-boundary.mjs
+Reference boundary check passed.
+
+EXIT 0; 3.522s
+
+$ node scripts/check-research-obligations.mjs
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.525s
+
+$ git diff --cached --check
+
+EXIT 0; 0.041s
+
+$ node scripts/check-git-file-sizes.mjs
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.342s
+
+PASS types/behavior, preservation, boundaries/research and staged checks. Verification 1064.587s +30s closing = 1094.587s/1800; longest 460.090s/600.
