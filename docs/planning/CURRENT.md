@@ -1,39 +1,18 @@
-# Current work — M350 privacy and full current Family12.7 acceptance
-Finish the last privacy comparison, then decide all eight clauses on the current
-single-character model without broadening the experiment.
-Owner2026-11-30 full Family12.7 self-approval; baseb0a397c5;133043a5/rules0.167.
-## Bounded card — before code
-- Three capabilities/gates: (1) original physically matched hidden-unit control;
-  (2) original embodied interaction/read-owner/semantic proof; (3) finite eight-clause
-  current-version acceptance using completed M341/M342 and M344–349 evidence.
-- Same original M282 control: deniedExecution motor engagement fixed; change only
-  eight private positive-unit bits, through normal original world sources. Same
-  nonsocial tasks, channels, body30/cap100, target3/deadline12, seed7 and laws.
-- One new test port assembledProcrastinationPrivacyCarry.test.ts; same current
-  adapter. No production/formal/frozen edits, new law, tuning or new histories.
-- Require physical3 versus0, received0 both, ALL other state (including skill/body)
-  and ALL outputs equal; exact terminal restore. Preserve original M282 witness.
-- Unequal motor-engagement pair: preserve all nine changed leaves in original
-  procedural/regulatory/body/item/world owners; all remaining epistemic/goal/memory
-  state and full observer projection equal. Enumerate every actual embodied write
-  and owner; direct hidden cognitive reads forbidden. Preserve exact accepted
-  stress-apply52/BODY_OWNER455/2 feedback exception,12 occurrences, not broad exclusion.
-- Original denied-forecast/full-output, false receipt, hidden noncompletion,
-  no goal, cancellation, bad/corrected forecast and all160 classified ticks required.
-- Reuse all71 current original core histories (26 delayed,25 temporal,20 postponement),
-  original controls/persistence/rollback and M341/M342 strategy/intention evidence.
-  Final review verifies all8 pinned IDs and each evidence/dependency/disposition;
-  versioned trace identity and adopted disuse must stay explicit. No successful reruns.
-- Serial checks: two original privacy tests, types, finite review<=120s/command
-  and300s total, payload/source/archive integrity, boundary/research, staged size/diff.
-  Overall<=600s/command and1800s cumulative incl failures/closing; one job.
-- <=12 production/test files (planned1),20 evidence files/5MiB. Small machine data
-  exact-byte; existing archives verified losslessly with compressed/decoded totals.
-- Done iff privacy and every8-clause gate has accepted current disposition, no
-  unresolved defect/law conflict/unclassified difference, original scope/controls kept.
-  Then update existing F-12.7/current rows only and stop; next family12.8 is separate.
-MEC004/011..020/022,EXP004/013 and18 conditional debts retain scope;21/15/132,
-E88/P21/N10/U13 unchanged. No UI, peers, reduction or whole-character acceptance.
+# Current work — Family12.7 accepted on current0.167
+The character retains future goals, switches strategy, postpones or waits, forgets
+intentions and pursues independent goals in one continuing simulation.
+[M350 acceptance](ASSEMBLED_CHARACTER_M350_RESULT.md) closes all8 current clauses.
+Owner2026-11-30 full bounded self-approval; completed2026-12-01. Production133043a5
+and rules/registry0.167 unchanged. All71 original core histories and current controls,
+plus retained M341/M342 strategy/intention receiving, have accepted dispositions.
+Matched hidden truth preserves all cognition/learning/output; real procedural decay
+and prior calibration/sample differences remain explicit. Original evidence preserved.
+Current accepted:12.1 M326;12.2 M335;12.3 M310;12.4 M340;12.5 M318;12.6 M343;12.7 M350.
+Next bounded work: carry Family12.8 from historical0.166/M287 to current0.167,
+then12.14 from0.135/M207. M293 seeds4..7/negative-control reconciliation and final
+whole-candidate replay remain required. No next milestone is active.
+21/15/132;E88/P21/N10/U13;9 historical/seven current accepted families.
+No new law, reduction, autonomous peers, UI or whole-character acceptance.
 | Registry | Current count |
 |---|---|
 | Research obligations | **0 active / 18 conditional / 0 unowned** |

@@ -1,0 +1,57 @@
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.311s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledProcrastinationPrivacyCarry.test.ts", "-t", "^privacy350", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledProcrastinationPrivacyCarry.test.ts > privacy350 physically matched private unit and full continuation 61307ms
+ ✓ src/test/assembledProcrastinationPrivacyCarry.test.ts > privacy350 classify embodied interaction and complete semantic gates 7236ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 11 skipped (13)
+   Start at  00:21:43
+   Duration  134.17s (transform 3.64s, setup 0ms, collect 65.21s, tests 68.54s, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 134.738s
+
+Finite8-clause review: {"status": "accepted current0.167", "production": "133043a5", "date": "2026-12-01", "clauses": [{"id": "BRIEF-12.7-1", "evidence": ["M348", "M349", "M350"], "disposition": "Accepted; original meaning/controls retained, current interactions classified"}, {"id": "BRIEF-12.7-2", "evidence": ["M342", "M347"], "disposition": "Accepted; original meaning/controls retained, current interactions classified"}, {"id": "BRIEF-12.7-3", "evidence": ["M341", "M342"], "disposition": "Accepted; original meaning/controls retained, current interactions classified"}, {"id": "BRIEF-12.7-4", "evidence": ["M341"], "disposition": "Accepted; original meaning/controls retained, current interactions classified"}, {"id": "BRIEF-12.7-5", "evidence": ["M348", "M349", "M350"], "disposition": "Accepted; original meaning/controls retained, current interactions classified"}, {"id": "BRIEF-12.7-6", "evidence": ["M344", "M345"], "disposition": "Accepted; original meaning/controls retained, current interactions classified"}, {"id": "BRIEF-12.7-7", "evidence": ["M342"], "disposition": "Accepted; original meaning/controls retained, current interactions classified"}, {"id": "BRIEF-12.7-8", "evidence": ["M346", "M347"], "disposition": "Accepted; original meaning/controls retained, current interactions classified"}], "sources": [{"path": "docs/planning/ASSEMBLED_CHARACTER_M341_EVIDENCE.json", "sha256": "e4251ba76e344cde6449004ab66c988d673f799a6ad62fbc7550462a91edb17e"}, {"path": "docs/planning/ASSEMBLED_CHARACTER_M342_EVIDENCE.json", "sha256": "656b0536b53ea85184e367593d83d8f0e8ca3c9c47bb66355e6521308120c25b"}, {"path": "docs/planning/ASSEMBLED_CHARACTER_M344_EVIDENCE.json", "sha256": "b2c8b5ae5adfd1671f629a1d78e4f910476fdb9c73bc4d8d1eb022510d45b6e8"}, {"path": "docs/planning/ASSEMBLED_CHARACTER_M345_BENEFIT.json", "sha256": "91bdca5e94f4ad98aea605109c489ce6f1b23cf8ec8326615a4627de0fe6c9be"}, {"path": "docs/planning/ASSEMBLED_CHARACTER_M345_ROLLBACK.json", "sha256": "529b7d5c949aac6187a47a1d0a263714adb5f226ddb548f9aeb6a00157061fc2"}, {"path": "docs/planning/ASSEMBLED_CHARACTER_M345_CORRESPONDENCE.json", "sha256": "be7e0e4d2922f633fa921dadedf2d08acb785bd6deaddb23ff4b2b7841d2326e"}, {"path": "docs/planning/ASSEMBLED_CHARACTER_M346_EVIDENCE.json", "sha256": "e819ed60155e49394a22dfb2b96b1ee91ee3edf7a1db55d6117db8a127d09267"}, {"path": "docs/planning/ASSEMBLED_CHARACTER_M347_EVIDENCE.json", "sha256": "9683ea4f4c14e464e5598add57a720b5df11468cc4fbe623cd892becd2cb6e66"}, {"path": "docs/planning/ASSEMBLED_CHARACTER_M348_EVIDENCE.json", "sha256": "707583563e7869e189680d27b6c22cbd4c8b57f2aea01852628be8fc7b585298"}, {"path": "docs/planning/ASSEMBLED_CHARACTER_M349_EVIDENCE.json", "sha256": "fd373ea1731187783522428dad3fb630c6116318a92df61b6541d7b84c381a94"}], "coreOriginalHistories": 71, "temporalTicks": 200, "postponementTicks": 160, "currentStrategyControlHistories": 12, "currentIntentionHistories": 18, "currentIntentionTicks": 144, "conditionalObligations": 18, "scope": [21, 15, 132], "unresolvedFamilyFindings": 0, "archiveFiles": 12, "compressedBytes": 18829479, "decodedJsonBytes": 30480015, "finalWholeCharacterReplay": "open", "nextFamily": "12.8"}
+EXIT 0; 0.960s
+
+PASS 6 lossless blocks/7638866 decoded bytes; production/formal/control trees unchanged at133043a5.
+EXIT 0; 0.081s
+
+COMMAND ['npm.cmd', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+EXIT 0; 3.939s
+
+COMMAND ['npm.cmd', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+EXIT 0; 3.968s
+
+COMMAND git diff --cached --check
+src/test/assembledProcrastinationPrivacyCarry.test.ts:77: new blank line at EOF.
+EXIT 2; 0.055s
+
+COMMAND git diff --cached --check
+EXIT 0; 0.055s
+
+COMMAND npm.cmd run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+EXIT 0; 0.845s
+PASS preservation, document/artifact limits and staged checks. Verification 168.952s +30s closing = 198.952s/1800; longest 134.738s/600.
