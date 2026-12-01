@@ -1,0 +1,164 @@
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledSkillDisuseCurrent.test.ts", "-t", "^primary351:", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledSkillDisuseCurrent.test.ts > primary351: one character rusts and recovers; unrelated body samples and other procedures do not reset its clock
+M351 primary main [{"at":3,"K":"0/1","success":true,"engaged":true,"procedure":"A"},{"at":4,"K":"1/2","success":true,"engaged":true,"procedure":"A"},{"at":6,"K":"0/1","success":true,"engaged":true,"procedure":"B"},{"at":7,"K":"1/4","success":false,"engaged":true,"procedure":"A"},{"at":8,"K":"3/8","success":false,"engaged":true,"procedure":"A"},{"at":9,"K":"1/2","success":true,"engaged":true,"procedure":"B"},{"at":10,"K":"1/2","success":true,"engaged":true,"procedure":"A"}]
+
+stdout | src/test/assembledSkillDisuseCurrent.test.ts > primary351: one character rusts and recovers; unrelated body samples and other procedures do not reset its clock
+M351 primary dense [{"at":3,"K":"0/1","success":true,"engaged":true,"procedure":"A"},{"at":4,"K":"1/2","success":true,"engaged":true,"procedure":"A"},{"at":6,"K":"0/1","success":true,"engaged":true,"procedure":"B"},{"at":7,"K":"1/4","success":false,"engaged":true,"procedure":"A"},{"at":8,"K":"3/8","success":false,"engaged":true,"procedure":"A"},{"at":9,"K":"1/2","success":true,"engaged":true,"procedure":"B"},{"at":10,"K":"1/2","success":true,"engaged":true,"procedure":"A"}]
+
+stdout | src/test/assembledSkillDisuseCurrent.test.ts > primary351: one character rusts and recovers; unrelated body samples and other procedures do not reset its clock
+M351 primary old [{"at":3,"K":"0/1","success":true,"engaged":true,"procedure":"A"},{"at":4,"K":"1/2","success":true,"engaged":true,"procedure":"A"},{"at":6,"K":"0/1","success":true,"engaged":true,"procedure":"B"},{"at":7,"K":"1/2","success":true,"engaged":true,"procedure":"A"},{"at":8,"K":"5/8","success":true,"engaged":true,"procedure":"A"},{"at":9,"K":"1/2","success":true,"engaged":true,"procedure":"B"},{"at":10,"K":"3/4","success":true,"engaged":true,"procedure":"A"}]
+
+ ✓ src/test/assembledSkillDisuseCurrent.test.ts > primary351: one character rusts and recovers; unrelated body samples and other procedures do not reset its clock 133608ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 8 skipped (9)
+   Start at  06:57:08
+   Duration  198.74s (transform 3.44s, setup 0ms, collect 64.46s, tests 133.61s, environment 0ms, prepare 381ms)
+
+
+EXIT 0; 199.897s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledSkillDisuseCurrent.test.ts", "-t", "^controls351:", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledSkillDisuseCurrent.test.ts > controls351: hidden report, denied practice and explicit interference have distinct effects
+M351 control hidden PASS
+
+stdout | src/test/assembledSkillDisuseCurrent.test.ts > controls351: hidden report, denied practice and explicit interference have distinct effects
+M351 control blocked PASS
+
+stdout | src/test/assembledSkillDisuseCurrent.test.ts > controls351: hidden report, denied practice and explicit interference have distinct effects
+M351 control interference PASS
+
+ ✓ src/test/assembledSkillDisuseCurrent.test.ts > controls351: hidden report, denied practice and explicit interference have distinct effects 110694ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 8 skipped (9)
+   Start at  07:00:46
+   Duration  176.19s (transform 3.48s, setup 0ms, collect 65.13s, tests 110.69s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 176.723s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledSkillDisuseCurrent.test.ts", "-t", "^persistence351:", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledSkillDisuseCurrent.test.ts > persistence351: exact repeat and restore before decay and after recovery; computed-update rollback
+M351 persistence/rollback PASS
+
+ ✓ src/test/assembledSkillDisuseCurrent.test.ts > persistence351: exact repeat and restore before decay and after recovery; computed-update rollback 186830ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 8 skipped (9)
+   Start at  07:03:51
+   Duration  251.89s (transform 3.38s, setup 0ms, collect 64.69s, tests 186.83s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 252.420s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledSkillDisuseCurrent.test.ts", "-t", "^boundaries351:", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledSkillDisuseCurrent.test.ts > boundaries351: version/owner/initial-state guards, old complete bytes and native long-time execution
+M351 boundaries/old bytes/million-time PASS
+
+ ✓ src/test/assembledSkillDisuseCurrent.test.ts > boundaries351: version/owner/initial-state guards, old complete bytes and native long-time execution 53287ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 8 skipped (9)
+   Start at  07:08:13
+   Duration  117.81s (transform 3.38s, setup 0ms, collect 64.18s, tests 53.29s, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 118.337s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledSkillCurrentEvidence.test.ts", "-t", "^correspondence351", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ × src/test/assembledSkillCurrentEvidence.test.ts > correspondence351 current rust against archived0.166 1332ms
+   → expected false to be true // Object.is equality
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledSkillCurrentEvidence.test.ts > correspondence351 current rust against archived0.166
+AssertionError: expected false to be true // Object.is equality
+
+- Expected
++ Received
+
+- true
++ false
+
+ ❯ walk src/test/assembledSkillCurrentEvidence.test.ts:29:143
+     27|      if(k===6n&&hash(enc(f(prior,k)))!==hash(enc(f(current,k)))){
+     28|       const v=f(current,k),old=f(prior,k);expect(typeof v!=='boolean'&…
+     29|       expect(typeof old!=='boolean'&&old.kind==='text'&&/^assembled-ch…
+       |                                                                                                                                               ^
+     30|      }
+     31|      expect(hash(enc(f(current,k))),p+' trace '+i+' field '+k).toBe(ha…
+ ❯ walk src/test/assembledSkillCurrentEvidence.test.ts:36:40
+ ❯ compare src/test/assembledSkillCurrentEvidence.test.ts:38:2
+ ❯ src/test/assembledSkillCurrentEvidence.test.ts:42:63
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed (1)
+   Start at  07:10:21
+   Duration  2.54s (transform 614ms, setup 0ms, collect 906ms, tests 1.33s, environment 0ms, prepare 101ms)
+
+
+EXIT 1; 3.072s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledSkillCurrentEvidence.test.ts", "-t", "^correspondence351", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledSkillCurrentEvidence.test.ts > correspondence351 current rust against archived0.166
+current skill correspondence 351 7 2783
+
+ ✓ src/test/assembledSkillCurrentEvidence.test.ts > correspondence351 current rust against archived0.166 31128ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  07:10:58
+   Duration  32.37s (transform 607ms, setup 0ms, collect 908ms, tests 31.13s, environment 0ms, prepare 100ms)
+
+
+EXIT 0; 32.869s
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.252s
+
+Preservation/integrity PASS; archives added=['evidence-archives/ASSEMBLED_CHARACTER_M285_EVIDENCE.json.gz', 'evidence-archives/ASSEMBLED_CHARACTER_M351_EVIDENCE.json.gz']
+EXIT 0; 0.430s
+
+$ node scripts/check-reference-boundary.mjs
+Reference boundary check passed.
+
+EXIT 0; 3.444s
+
+$ node scripts/check-research-obligations.mjs
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.557s
+
+$ git diff --cached --check
+
+EXIT 0; 0.061s
+
+$ node scripts/check-git-file-sizes.mjs
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.353s
+
+PASS types/behavior, preservation, boundaries/research and staged checks. Verification 815.415s +30s closing = 845.415s/1800; longest 252.420s/600.

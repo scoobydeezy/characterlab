@@ -3,7 +3,7 @@ Owner2026-12-01 delegates full current Family12.8 acceptance under bounded
 self-approval. One character; production133043a5/rules+registry0.167 unchanged.
 Baseline329b1659; historical acceptance0.166/M287/e1ed66cf remains preserved.
 
-## Active bounded card (before code)
+## Completed bounded card
 Observable: competence decays with elapsed disuse and recovers through actual
 practice; confidence, temporary impairment and scene recollection remain distinct.
 Scope: receive all M285 current rust/control histories on0.167, retaining NoRust
@@ -25,7 +25,7 @@ Budget:600s/command,1800s total including failures/closing;20 evidence files/5Mi
 Archive touched >=1MiB evidence losslessly using existing manifest/exact-path ignore.
 Risks: habit event metadata or real access effects, fixture migration, long rational
 arithmetic, test duration. Diagnose within scope; preserve failures; no tuning.
-Done: all gates pass and differences classified, compact result committed; then stop
+M351 passed all gates and preservation checks; result/evidence committed. Stop
 verification. Next bounded packages: original corpus20 histories split0..9/10..19,
 then six skill/four memory/one LONG carry, then finite eight-clause acceptance.
 No clause closure from this package alone; no UI, autonomous peers or new laws.
