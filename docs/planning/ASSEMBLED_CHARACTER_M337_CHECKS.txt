@@ -1,0 +1,134 @@
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.190s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCausalDisclosureCarry.test.ts", "-t", "causal337 primary", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledCausalDisclosureCarry.test.ts > causal337 primary: actual failure explanation changes delivered behavior
+M337 PRIMARY actual failure4 -> explanation1/10 delivered6 -> corrected9/10 delivered8; denied correction stays1/10
+
+ ✓ src/test/assembledCausalDisclosureCarry.test.ts > causal337 primary: actual failure explanation changes delivered behavior 135432ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 14 skipped (15)
+   Start at  19:04:43
+   Duration  141.21s (transform 3.65s, setup 0ms, collect 5.43s, tests 135.43s, environment 0ms, prepare 104ms)
+
+
+EXIT 0; 141.771s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCausalDisclosureCarry.test.ts", "-t", "causal337 boundaries", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledCausalDisclosureCarry.test.ts > causal337 boundaries: unknown, success, current evidence and recipient gates
+M337 BOUNDARIES unknown/not-failure absent; current14 evidence waits140; delivery/access gates preserve private belief
+
+ ✓ src/test/assembledCausalDisclosureCarry.test.ts > causal337 boundaries: unknown, success, current evidence and recipient gates 246678ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 14 skipped (15)
+   Start at  19:07:13
+   Duration  252.56s (transform 3.73s, setup 0ms, collect 5.53s, tests 246.68s, environment 0ms, prepare 105ms)
+
+
+EXIT 0; 253.132s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCausalDisclosureCarry.test.ts", "-t", "causal337 privacy", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledCausalDisclosureCarry.test.ts > causal337 privacy repeat and continuation 239134ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 14 skipped (15)
+   Start at  19:11:37
+   Duration  244.91s (transform 3.63s, setup 0ms, collect 5.38s, tests 239.14s, environment 0ms, prepare 106ms)
+
+
+EXIT 0; 245.479s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCausalDisclosureCarry.test.ts", "-t", "causal337 admission", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledCausalDisclosureCarry.test.ts > causal337 admission and old topic 99652ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 14 skipped (15)
+   Start at  19:15:51
+   Duration  105.42s (transform 3.64s, setup 0ms, collect 5.41s, tests 99.65s, environment 0ms, prepare 108ms)
+
+
+EXIT 0; 105.991s
+
+PASS 33 lossless blocks/28993604 decoded bytes; production/formal/control trees unchanged at133043a5.
+EXIT 0; 0.129s
+
+COMMAND ["npm.cmd", "run", "check:boundaries"]
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.040s
+
+COMMAND ["npm.cmd", "run", "check:research"]
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.897s
+
+Lossless archive: compressed/decoded SHA, length and exact original bytes verified before index removal; originals restored at exact paths.
+[
+  {
+    "path": "docs/planning/ASSEMBLED_CHARACTER_M254_EVIDENCE.json",
+    "bytes": 1639954,
+    "sha256": "7601b0dae153d2a1212db3b154c73b27fb209e431e91c67dcbb1f6d649c2d663",
+    "archive": {
+      "path": "evidence-archives/ASSEMBLED_CHARACTER_M254_EVIDENCE.json.gz",
+      "bytes": 1204356,
+      "sha256": "291862c4f488082859a7610df86db853a028517c8b60866ff78517996cf18189"
+    }
+  },
+  {
+    "path": "docs/planning/ASSEMBLED_CHARACTER_M337_CAUSAL_EVIDENCE.json",
+    "bytes": 1513856,
+    "sha256": "988da8816acdbba64aa523a72d448c444436562b324ab2eb403d83b2f915c360",
+    "archive": {
+      "path": "evidence-archives/ASSEMBLED_CHARACTER_M337_CAUSAL_EVIDENCE.json.gz",
+      "bytes": 1111270,
+      "sha256": "2c88106c1f618afe209937a7837137e1ec847011647bc624007811c5621d3708"
+    }
+  }
+]
+EXIT 0; 0.277s
+
+COMMAND ["node", "--input-type=module", "-e", "import fs from 'node:fs'; import {restoreOne} from './scripts/restore-evidence.mjs';const m=JSON.parse(fs.readFileSync('evidence-archives/manifest.json'));for(const e of m.files.filter(e=>/M(254|337)_/.test(e.path)))console.log(await restoreOne(process.cwd(),e,true),e.path);"]
+already verified docs/planning/ASSEMBLED_CHARACTER_M254_EVIDENCE.json
+already verified docs/planning/ASSEMBLED_CHARACTER_M337_CAUSAL_EVIDENCE.json
+
+EXIT 0; 0.115s
+
+COMMAND git diff --cached --check
+src/test/assembledCausalDisclosureCarry.test.ts:78: new blank line at EOF.
+EXIT 2; 0.082s
+
+COMMAND git diff --cached --check
+EXIT 0; 0.083s
+
+COMMAND npm.cmd run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+EXIT 0; 0.847s
+PASS preservation, document/artifact limits and staged checks. Verification 780.033s +30s closing = 810.033s/1800; longest 253.132s/600.
