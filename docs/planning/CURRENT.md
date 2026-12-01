@@ -1,35 +1,42 @@
-# Current work — M368 complete; full Family 12.9 continues
-Owner 2026-12-01 authorizes full Family 12.9 under bounded self-approval.
-[Result](ASSEMBLED_CHARACTER_M368_RESULT.md); plan 9d19e855 / base7370b13a.
-Model0.167 / production133043a5 unchanged; one model/state/scheduler/save.
-## Completed package
-Maintained control inhibits acquired A and executes ordinary alternative B.
-Loss of maintenance keeps the goal active but raises A probability0 ->55/144;
-a reminder restores inhibition. Learned history is unchanged.
-Hidden/absent board cues preserve the complete permitted stream and shared draws.
-Existing controlEnabled=false keeps the goal maintained while exposing A.
-Full lost-support save9 continuation and independent repeat pass to natural101.
-All17 original resistance controls are explicitly mapped; current M341 load/fatigue,
-M367 cue/retirement and M291 acquisition/correction/reversal remain preserved.
-Immediate adoption, ordinary B versus original idle and MeanHistory are explicit
-receiving differences, not whole-byte or sampled-winner equivalence.
-M330–332 all22 original substitution cases/66 probes/four privacy pairs and M325
-earned tolerance/receiving/privacy/continuation remain current on unchanged source.
-Clauses4/5/7 now supported; E92/P20/N7/U13,21 members/15 families/132 clauses.
-Nine accepted families unchanged. Full Family12.9 still OPEN.
-Two test paths only; no production/formal change. Failed type check preserved.
-## Next
-Acquired absence deficit on the same shared regulatory state. Pin original
-LinearGap/ThresholdGap/FixedReference cases, reference-versus-current-state
-distinction and lawful acquisition before declaring its bounded card.
-Do not turn a world diagnostic into authored cognition or call it craving.
-Then integrate sensed relief-directed craving and complete the original relapse
-and costly-reward comparisons; no Addicted trait, private runtime or state store.
-Preserve all original laws/controls; activate and discharge applicable conditional
-seam obligations before making their new integration claims.
-Limits:3 capabilities/12 production-test paths/20 evidence files/5MiB;
-600s/command,1800 cumulative including failures/closing; one validation at a time.
-No UI/Campaign4/autonomous peers or whole-character acceptance.
+# Current work — M369 active: acquired absence deficit
+Owner 2026-12-01 authorizes full Family12.9 under bounded self-approval.
+Base1ad9aec0; candidate0.167 / production133043a5 stays pinned.
+## Observable capability and scope
+Actual exposure in the continuing character acquires regulatory displacement.
+At equal current physical level, acquired displacement produces a larger absence
+deficit; present support removes that deficit without deleting adaptation.
+This package qualifies the physical assessment, not craving or a cognitive input.
+## Contracts and files
+absence-deficit-component/0.1-candidate; ADAPT automatic ownership; C0 foundation.
+Reference LinearGap (M2 L1 engineering default); ThresholdGap/FixedReference controls.
+Consulted reference ledger: absence port/control retained; no factory imports.
+Two new paths: src/test/fixtures/assembledAbsenceCurrent.ts and
+src/test/assembledAbsenceCurrent.test.ts. No production/formal changes.
+## Scenario and predeclared comparison
+All nine original CASES, all three laws, every acquired prefix0..4.
+Current63-slot source, seed0; no choices/social evidence; body rate0, physical
+level x+s, original R0=50. Exposures2..5 enter normal authored-actual ADAPT ingress.
+No initial D. OtherLeaves retains the original admitted T/S/L=2 physiological
+initial control (not earned learning); all target D is acquired in-run.
+x=50/48 and support0/4 are physical challenge conditions, not belief assignments.
+Require D cumulative counts; R=50+D distinct from level x+s; no support erasure;
+unadapted target reads0; other leaves cannot alter D assessment; ordinary shortfall
+exists without acquisition. Compare original independent integer oracle exactly.
+No absence result is authored into cognition; no claim that this is yet craving.
+## Checks, risks, budget and done
+Types once; native nine cases grouped sequentially; exact save3 continuation for
+acquiredAbsent and otherLeaves; independent acquiredAbsent repeat. Assert legal
+physical initial conditions, live actual ADAPT writes and no hidden-state cognition
+difference at matched permitted exposure evidence. Retain original finite oracle
+and rejected-domain controls; run their pure checks once, no Campaign2 factory.
+Map all original9x3/135prefix checks explicitly; freeze reference/control distinctions.
+Main risk: regulatory reference is not BODY reserve; never alias their states.
+Other risk: current protected learning may differ; classify evidenced differences.
+At most3 capabilities/2 production-test paths/20 evidence files/5MiB.
+600s/job,1800s cumulative including failures/closing; one validation job.
+Done: all gates pass, compact result + existing reconciliation updated, then stop
+verification and continue craving under its own bounded card. No family acceptance.
+No UI/Campaign4/autonomous peers; 21 members/15 families/132 clauses unchanged.
 | Registry | Current count |
 |---|---|
 | Research obligations | **0 active / 18 conditional / 0 unowned** |
