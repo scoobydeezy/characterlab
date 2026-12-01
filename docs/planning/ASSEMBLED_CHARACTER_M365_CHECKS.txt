@@ -1,0 +1,263 @@
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 27.066s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledReinforcementControls.test.ts", "-t", "^reinforcement365 (noDemand|unavailable)$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ × src/test/assembledReinforcementControls.test.ts > reinforcement365 noDemand 1691ms
+   → time
+ × src/test/assembledReinforcementControls.test.ts > reinforcement365 unavailable 1012ms
+   → time
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledReinforcementControls.test.ts > reinforcement365 noDemand
+ FAIL  src/test/assembledReinforcementControls.test.ts > reinforcement365 unavailable
+Error: time
+ ❯ Module.at src/test/fixtures/assembledActionReward.ts:16:80
+     14| import {changeDefinition} from './assembledCharacter';
+     15| export type Options={diverse?:boolean;permitted?:boolean;learn?:boolea…
+     16| const at=(v:CanonicalValue)=>{if(typeof v==='boolean'||v.kind!=='signe…
+       |                                                                                ^
+     17| let base:ReturnType<typeof prior>|undefined;
+     18| export function fixture(o:Options={}){
+ ❯ src/test/fixtures/assembledReinforcementControls.ts:14:34
+ ❯ fixture src/test/fixtures/assembledReinforcementControls.ts:12:53
+ ❯ Module.start src/test/fixtures/assembledReinforcementControls.ts:38:55
+ ❯ begin src/test/assembledReinforcementControls.test.ts:18:54
+ ❯ src/test/assembledReinforcementControls.test.ts:23:16
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 17 skipped (19)
+   Start at  13:29:17
+   Duration  72.08s (transform 3.59s, setup 0ms, collect 69.05s, tests 2.70s, environment 0ms, prepare 103ms)
+
+
+EXIT 1; 72.633s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledReinforcementControls.test.ts", "-t", "^reinforcement365 (noDemand|unavailable)$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledReinforcementControls.test.ts > reinforcement365 noDemand
+M365 NULL PASS noDemand {"means":["500","500"],"choices":[-1,-1,-1,-1,-1],"motives":["0/1","0/1","0/1","0/1","0/1"]}
+
+ ✓ src/test/assembledReinforcementControls.test.ts > reinforcement365 noDemand 73300ms
+ × src/test/assembledReinforcementControls.test.ts > reinforcement365 unavailable 1122ms
+   → expected { kind: 'record', …(2) } to deeply equal { kind: 'record', …(2) }
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledReinforcementControls.test.ts > reinforcement365 unavailable
+AssertionError: expected { kind: 'record', …(2) } to deeply equal { kind: 'record', …(2) }
+
+- Expected
++ Received
+
+  Object {
+    "fields": Map {
+      1n => Object {
+        "kind": "typedIdentifier",
+        "namespaceId": 1002n,
+        "payload": Object {
+          "kind": "typedIdentifier",
+          "namespaceId": 1037n,
+          "payload": Object {
+            "kind": "typedIdentifier",
+            "namespaceId": 1038n,
+            "payload": Object {
+              "kind": "text",
+              "value": "character/bridge-subject",
+            },
+          },
+        },
+      },
+      2n => Object {
+        "kind": "typedIdentifier",
+        "namespaceId": 1002n,
+        "payload": Object {
+          "kind": "typedIdentifier",
+          "namespaceId": 1037n,
+          "payload": Object {
+            "kind": "typedIdentifier",
+            "namespaceId": 1038n,
+            "payload": Object {
+              "kind": "text",
+-             "value": "content/task-a",
++             "value": "content/task-b",
+            },
+          },
+        },
+      },
+    },
+    "kind": "record",
+    "schema": Object {
+      "fields": Array [
+        Object {
+          "id": 1n,
+          "name": "CharacterId",
+          "required": true,
+        },
+        Object {
+          "id": 2n,
+          "name": "TaskReferent",
+          "required": true,
+        },
+      ],
+      "name": "TaskCommitmentKey",
+      "schemaVersion": 1n,
+      "typeId": 371n,
+    },
+  }
+
+ ❯ src/test/fixtures/assembledReinforcementControls.ts:23:94
+     21|   if(controlCase==='unavailable'&&key(a[2])===key(DISPLAY)&&t===8n){
+     22|    moved++;a[0]=signed(7);const p=items(a[3],'list');
+     23|    a[3]=list([p[0],list(items(p[1],'list').map(v=>{const r=[...items(v…
+       |                                                                                              ^
+     24|   }
+     25|   if(controlCase==='failure'&&key(a[2])===key(OPPORTUNITY_SOURCE)&&t>=…
+ ❯ src/test/fixtures/assembledReinforcementControls.ts:23:44
+ ❯ fixture src/test/fixtures/assembledReinforcementControls.ts:12:53
+ ❯ Module.start src/test/fixtures/assembledReinforcementControls.ts:38:55
+ ❯ begin src/test/assembledReinforcementControls.test.ts:18:54
+ ❯ src/test/assembledReinforcementControls.test.ts:23:16
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 1 passed | 17 skipped (19)
+   Start at  13:33:28
+   Duration  154.25s (transform 3.61s, setup 0ms, collect 79.46s, tests 74.42s, environment 0ms, prepare 102ms)
+
+
+EXIT 1; 154.833s
+
+Setup correction before rerun: retain exact tagged comparison header; DISPLAY includes non-common tasks. Set only common-task routes false; move display8 to6 and issued timestamps6 (observation120 is after choice90, so display7 cannot govern choice7). Preserve receipts/count, non-common route availability and practice6. No failed runtime was created. Original gate/laws/seed2 unchanged. noDemand passed and will not rerun.
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledReinforcementControls.test.ts", "-t", "^reinforcement365 (unavailable|unseenTraining|noLearning)$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledReinforcementControls.test.ts > reinforcement365 unavailable
+M365 NULL PASS unavailable {"means":["500","500"],"choices":[-1,-1,-1,-1,-1],"motives":["1/1","1/1","1/1","1/1","1/1"]}
+
+ ✓ src/test/assembledReinforcementControls.test.ts > reinforcement365 unavailable 72868ms
+stdout | src/test/assembledReinforcementControls.test.ts > reinforcement365 unseenTraining
+M365 NULL PASS unseenTraining {"means":["0","0"],"choices":[-1,-1,-1,-1,-1],"motives":["1/1","1/1","1/1","1/1","1/1"]}
+
+ ✓ src/test/assembledReinforcementControls.test.ts > reinforcement365 unseenTraining 79307ms
+stdout | src/test/assembledReinforcementControls.test.ts > reinforcement365 noLearning
+M365 NULL PASS noLearning {"means":[null,null],"choices":[-1,-1,-1,-1,-1],"motives":["1/1","1/1","1/1","1/1","1/1"]}
+
+ ✓ src/test/assembledReinforcementControls.test.ts > reinforcement365 noLearning 68410ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 16 skipped (19)
+   Start at  13:36:47
+   Duration  299.81s (transform 3.63s, setup 0ms, collect 78.85s, tests 220.59s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 300.345s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledReinforcementControls.test.ts", "-t", "^reinforcement365 failure$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ × src/test/assembledReinforcementControls.test.ts > reinforcement365 failure 188730ms
+   → expected 0 to be less than 0
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledReinforcementControls.test.ts > reinforcement365 failure
+AssertionError: expected 0 to be less than 0
+ ❯ src/test/assembledReinforcementControls.test.ts:46:163
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 18 skipped (19)
+   Start at  13:41:54
+   Duration  261.40s (transform 3.64s, setup 0ms, collect 72.29s, tests 188.73s, environment 0ms, prepare 103ms)
+
+
+EXIT 1; 261.944s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledReinforcementControls.test.ts", "-t", "^reinforcement365 saved failure diagnosis$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledReinforcementControls.test.ts > reinforcement365 saved failure diagnosis
+M365 SAVED DIAGNOSIS [{"at":7,"beliefs":["500","500"],"signals":[{"action":0,"role":1,"value":"1/2"},{"action":1,"role":1,"value":"1/2"}],"probabilities":[{"action":0,"value":"1/2"},{"action":1,"value":"1/2"}],"chosen":1,"spans":["4","4"]},{"at":8,"beliefs":["500","333"],"signals":[{"action":0,"role":1,"value":"1/2"},{"action":1,"role":1,"value":"333/1000"}],"probabilities":[{"action":0,"value":"1/2"},{"action":1,"value":"1/2"}],"chosen":0,"spans":["4","4"]},{"at":9,"beliefs":["333","333"],"signals":[{"action":0,"role":1,"value":"333/1000"},{"action":1,"role":1,"value":"333/1000"}],"probabilities":[{"action":0,"value":"1/2"},{"action":1,"value":"1/2"}],"chosen":1,"spans":["4","4","2"]},{"at":10,"beliefs":["333","250"],"signals":[{"action":0,"role":1,"value":"333/1000"},{"action":1,"role":1,"value":"1/4"}],"probabilities":[{"action":0,"value":"1/2"},{"action":1,"value":"1/2"}],"chosen":1,"spans":["4","4"]},{"at":11,"beliefs":["333","200"],"signals":[{"action":0,"role":1,"value":"333/1000"},{"action":1,"role":1,"value":"1/5"}],"probabilities":[{"action":0,"value":"1/2"},{"action":1,"value":"1/2"}],"chosen":1,"spans":["4","4"]}]
+
+ ✓ src/test/assembledReinforcementControls.test.ts > reinforcement365 saved failure diagnosis 21350ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 19 skipped (20)
+   Start at  13:47:04
+   Duration  89.15s (transform 3.53s, setup 0ms, collect 67.46s, tests 21.35s, environment 0ms, prepare 99ms)
+
+
+EXIT 0; 89.679s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledReinforcementControls.test.ts", "-t", "^reinforcement365 failure$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledReinforcementControls.test.ts > reinforcement365 failure
+M365 FAILURE PASS {"first":1,"means":[["500","500"],["500","333"],["333","333"],["333","250"],["333","200"]],"probabilities":[["1/2","1/2"],["1/2","1/2"],["1/2","1/2"],["1/2","1/2"],["1/2","1/2"]],"choices":[1,0,1,1,1]}
+
+ ✓ src/test/assembledReinforcementControls.test.ts > reinforcement365 failure 232484ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 19 skipped (20)
+   Start at  13:49:27
+   Duration  300.40s (transform 3.54s, setup 0ms, collect 67.55s, tests 232.49s, environment 0ms, prepare 100ms)
+
+
+EXIT 0; 300.929s
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+src/test/assembledReinforcementControls.test.ts(65,10): error TS2352: Conversion of type '{ b: { s: { registry: Uint8Array<ArrayBufferLike>; rulesVersion: string; contentSchemaVersion: string; registrySchemaVersion: string; parameterSchemaVersion: string; numericProfileVersion: string; randomAlgorithmVersion: string; content: Uint8Array; parameters: Uint8Array; }; ... 10 more ...; actions: CanonicalValue...' to type '{ b: { s: { rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; parameterSchemaVersion: string; numericProfileVersion: string; randomAlgorithmVersion: string; content: Uint8Array; parameters: Uint8Array; }; d: { ...; } | ... 1 more ... | { ...; };...' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Property 'm' is missing in type '{ b: { s: { registry: Uint8Array<ArrayBufferLike>; rulesVersion: string; contentSchemaVersion: string; registrySchemaVersion: string; parameterSchemaVersion: string; numericProfileVersion: string; randomAlgorithmVersion: string; content: Uint8Array; parameters: Uint8Array; }; ... 10 more ...; actions: CanonicalValue...' but required in type '{ b: { s: { rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; parameterSchemaVersion: string; numericProfileVersion: string; randomAlgorithmVersion: string; content: Uint8Array; parameters: Uint8Array; }; d: { ...; } | ... 1 more ... | { ...; };...'.
+
+EXIT 2; 27.421s
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 27.243s
+
+$ ["python", "-c", "from pathlib import Path\nimport json,subprocess,hashlib\nsha=lambda b:hashlib.sha256(b).hexdigest()\np=Path('docs/planning/ASSEMBLED_CHARACTER_M365_EVIDENCE.json');e=json.loads(p.read_text())\nassert {k for k in e if not k.startswith('failed-')}=={'candidate','production','plan','noDemand','unavailable','unseenTraining','noLearning','failure','failureDiagnostic'},list(e)\nassert len([k for k in e if k.startswith('failed-')])==1\nfor name in ['noDemand','unavailable','unseenTraining','noLearning']:\n r=e[name];assert r['clock']=='101' and len(r['probes'])==5\n assert [v['at'] for v in r['probes']]==[7,8,9,10,11]\n assert all(v['chosen']==-1 and not v['effects'] for v in r['probes'])\n assert r['final']==r['acquired']\nr=e['failure'];assert r['clock']=='101' and r['restored7'] and r['firstExpressionAndDrawsEqual']\nassert r['d4ProbabilityPlateau']\nassert len(r['probes'])==5 and all(v['effects']==[{'action':v['chosen'],'status':'Blocked'}] for v in r['probes'])\nfirst=r['probes'][0]['chosen'];assert r['probes'][1]['beliefs'][first]=='333'\noldp=Path('docs/planning/ASSEMBLED_CHARACTER_M293_EVIDENCE.json');old=json.loads(oldp.read_text())\nfor x in old['preservedOriginalArtifacts']:\n data=subprocess.check_output(['git','show',x['exactBytes'].split('/',1)[1]+':'+x['path']]) if x['exactBytes'].startswith('git/') else Path(x['path']).read_bytes()\n assert sha(data)==x['sha256'],x['path']\nfor name,wanted in old['retainedControls']['gitBlobSha256'].items():\n raw=subprocess.check_output(['git','show',old['retainedControls']['baseline']+':'+name])\n assert sha(raw)==wanted and raw.replace(b'\\r\\n',b'\\n')==Path(name).read_bytes().replace(b'\\r\\n',b'\\n'),name\na=subprocess.check_output(['git','show','b6bc8888:src/test/assembledReinforcementCurrent.test.ts']).decode()\nb=Path('src/test/assembledReinforcementCurrent.test.ts').read_text()\nassert b.replace('export function observed(', 'function observed(')==a\nassert old['0-full']['restored'] and old['repeat']['pass']\npaths=['src/test/assembledReinforcementCurrent.test.ts','src/test/assembledReinforcementControls.test.ts','src/test/fixtures/assembledReinforcementControls.ts']\ne['integrity']={'pass':True,'originalEvidenceSha256':sha(oldp.read_bytes()),'originalArtifacts':len(old['preservedOriginalArtifacts']),'retainedDependencyPins':len(old['retainedControls']['gitBlobSha256']),'originalCohortReaderOnlyExported':True,'retainedSave6AndRepeat':True,'sourceHashesLF':{n:sha(Path(n).read_text().encode()) for n in paths},'setupCorrections':['exact tagged comparison header','mixed-task display; common routes only, display6 after practice before free7'],'scope':'four prerequisite nulls, truthful physical failure and exact save7 continuation; privacy controls pending'}\np.write_text(json.dumps(e,indent=2)+'\\n',encoding='utf-8',newline='\\n')\nprint(json.dumps({'pass':True,'controls':5,'nullOpportunities':20,'failedDeliveryOpportunities':5,'originals':e['integrity']['originalArtifacts'],'dependencies':e['integrity']['retainedDependencyPins']}))\n"]
+{"pass": true, "controls": 5, "nullOpportunities": 20, "failedDeliveryOpportunities": 5, "originals": 17, "dependencies": 11}
+
+EXIT 0; 0.789s
+
+Preservation/integrity PASS; archives added=['evidence-archives/ASSEMBLED_CHARACTER_M365_EVIDENCE.json.gz']
+EXIT 0; 0.294s
+
+$ node scripts/check-reference-boundary.mjs
+Reference boundary check passed.
+
+EXIT 0; 3.447s
+
+$ node scripts/check-research-obligations.mjs
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.558s
+
+$ git diff --cached --check
+
+EXIT 0; 0.042s
+
+$ node scripts/check-git-file-sizes.mjs
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.350s
+
+PASS types/behavior, preservation, boundaries/research and staged checks. Verification 1270.573s +30s closing = 1300.573s/1800; longest 300.929s/600.

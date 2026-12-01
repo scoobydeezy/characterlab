@@ -21,7 +21,7 @@ const pack=(b:Uint8Array)=>({sha256:hash(b),length:b.length,deflateBase64:deflat
 const rational=(v:string)=>{const [n,d]=v.split('/').map(BigInt);return Q.of(n,d);};
 const fraction=(v:string)=>{const q=Q.of(BigInt(v),1000n);return q.numerator+'/'+q.denominator;};
 type X=Awaited<ReturnType<typeof start>>;
-function observed(x:X,n:number){
+export function observed(x:X,n:number){
  const out=items(decode(x.run.snapshot().outputs),'list'),d=out.find(v=>typeof v!=='boolean'&&v.kind==='record'&&v.schema.typeId===409n&&at(f(v,2n))===BigInt(n))!;
  const expression=out.find(v=>typeof v!=='boolean'&&v.kind==='record'&&v.schema.typeId===426n&&at(f(rec(f(rec(f(v,2n),425n),2n),409n),2n))===BigInt(n))!;
  expect(d).toBeDefined();expect(expression).toBeDefined();
