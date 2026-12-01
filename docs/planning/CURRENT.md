@@ -1,34 +1,37 @@
-# Current work — M353: remaining skill histories and complete corpus
+# Current work — M354: skill, scene loss and continuing personal history
 Owner2026-12-01 full current Family12.8 self-approval; production133043a5,
-rules/registry0.167 unchanged. Baseline733dce79; M351 rust and M352 first ten histories passed.
+rules/registry0.167 unchanged. Baseline8abf8ee7; M351–353 rust/corpus passed.
 
-## Completed bounded card
-Observable: practice earns competence independently of reported confidence, and
-actual execution consumes that competence in the one continuing character.
-Scope: M286 distinct native groups10..19, unchanged ordered sources/seed0, registry,
-parameters and initial state. Only accepted0.166->0.167 version tuple changes.
-Scenario: nonsocial A only, body30/rate0, activation0, original attempts shifted+3,
-real hidden-feedback acquisition2/3; D3/Ramp, L5 and PeriodicDisuse H4/half retained.
-All original difficulty/impairment/permission/practice/visibility/report values stay.
-No learned S0, altered calibration or authored outcomes. MEC019/022; RO009/013/016/
-017/019 distinctions remain. Contracts procedural-disuse/0.1 and existing procedures.
-Files: one corpus test port plus existing finite correspondence reader/helper.
-Comparison: original M286 per-attempt liveness, consumed raw skill, actual physical
-outcome, stored anchor/count, separate beliefs, kernel operands, intent/expression/
-plan and terminal restore gates. Compare full archived current/prior saves and traces,
-allow only identities/exact habit seam metadata as M351; classify any other difference.
-Keep all52 original source controls/279 prefixes; original dependencies unchanged
-from e1ed66cf, so no expensive frozen replay. Retain their exact receipt and hashes.
-Checks: sequential10..14,15..19; complete52-to20 coverage/classification reader;
-correspondence for new ten only, types, research/boundaries, preservation, diff/size.
-Retain M352 first-ten records verbatim with hashed receipt; do not rerun passed runs.
-Limits:3 capabilities/12 production-test paths;20 evidence files/5MiB;600s/command,
-1800s total incl failures/closing. Archive touched large evidence losslessly.
-Risks: habit access can change live options, stale evidence grouping, prior law
-classification drift. Diagnose within scope; preserve failures, no acceptance tuning.
-All20 histories and52 mappings pass with classified differences; commit result,
-stop verification, then six skill/four memory/one LONG carry before final acceptance.
-No family/whole-character acceptance, UI, alternate runtime or new law in this card.
+## Bounded card before code
+Capabilities (three): skill/confidence independence across six M119-derived
+profiles; procedural performance after scene loss across four M283 histories;
+BIO/REL/procedure coexistence and continuation in the M152-derived LONG history.
+Receive exact accepted M287/0.166 fixtures on0.167 by version tuple only; preserve
+all63 registry slots, parameters, source bytes, seeds and initial state. Existing
+M287 receiving declarations/migrations stay fixed; no new actor/role/report/practice.
+Scenario: six original trained/untrained/impaired/blocked/hidden skill profiles at
+10/12/14/16/18/20/22; original scene-loss probe7 plus already adopted probe6 before
+rust; LONG actual BIO4/practice6/cooperation8/9 then loss/rust/interference/relearning.
+Body and social declarations remain explicit in the unchanged M287 fixtures;
+no learned S0, latent truth, authored outcomes or per-case reference laws.
+Contracts: current0.167 with procedural-disuse/0.1 H4/half, D3/Ramp, L5, accepted
+memory/recognition/ownership contracts. Consult MEC019/022, EXP011/012 and existing
+RO009/013/016/017/019 dispositions; no reduction or blanket LONG acceptance.
+Files: one carry-test port and existing receiving helper/finite evidence reader.
+Comparison: original per-instant liveness, actual skill/physical consumers, all
+six confidence profiles; same intent/expression/plan pair; lost/retained/untrained
+probe6; original7 failure; exact prefix4 restore; BIO/REL bytes retained within LONG;
+restore9 at every later settled instant through natural completion. Compare all16
+archived saves to0.166, allowing only identities/exact habit metadata as M351.
+Checks: admission with first3 profiles, remaining3, memory4, LONG; correspondence,
+types, preservation/research/boundaries, staged diff/size; one long job at a time.
+Limits:600s/command,1800s total incl failures/closing;12 production/test paths,
+20 evidence files/5MiB. Split before budget exhaustion; archive large evidence.
+Risks: social/habit interaction, stale old declaration, time/scene-loss causality.
+Diagnose within scope and preserve failures; no tuning, mechanism or law amendment.
+Done: all11 histories/admission/current continuation pass with classified differences,
+commit compact result, stop verification; then finite all-eight-clause review M355.
+No UI, autonomous peers, whole-character acceptance or pinned-scope change.
 
 Current accepted:12.1 M326;12.2 M335;12.3 M310;12.4 M340;12.5 M318;12.6 M343;12.7 M350.
 21/15/132;E88/P21/N10/U13;9 historical/seven current accepted families.
