@@ -1,34 +1,33 @@
-# Current work — M351: current procedural rust and recovery
-Owner2026-12-01 delegates full current Family12.8 acceptance under bounded
-self-approval. One character; production133043a5/rules+registry0.167 unchanged.
-Baseline329b1659; historical acceptance0.166/M287/e1ed66cf remains preserved.
+# Current work — M352: first ten current skill corpus histories
+Owner2026-12-01 full current Family12.8 self-approval; production133043a5,
+rules/registry0.167 unchanged. Baseline634c3c0f; M351 rust controls passed.
 
-## Completed bounded card
-Observable: competence decays with elapsed disuse and recovers through actual
-practice; confidence, temporary impairment and scene recollection remain distinct.
-Scope: receive all M285 current rust/control histories on0.167, retaining NoRust
-and old M283 byte controls. Seed0, nonsocialA/B, body30/rate0, activation0,
-H4/half, D3/Ramp and all ordered inputs/parameters/initial bytes stay fixed.
-Contract: ASSEMBLED_PROCEDURAL_DISUSE_V0_166; current general-habit0.167 adds only
-habit access. Read mechanism ledger MEC019/022 and EXP011/012; no reduction.
-Files: one current skill receiving helper and one test port (max3 capabilities,
-12 production/test paths). Preserve original tests/fixtures and all failed evidence.
-Comparison: unchanged M285 liveness/raw competence/execution gates, dense sampling,
-independent procedures, hidden report, denied practice/interference, exact repeat,
-restore4/8 and computed-update rollback; owner/admission, million-time and old bytes.
-Current lift changes only rules/registry versions; all63 registry slots unchanged.
-Compare complete archived old/current saves: identity fields may differ; habit seam
-version is an explicit metadata change. Any other difference requires classification.
-Checks sequential: four test groups, types, source/evidence integrity, research,
-staged diff/size. No frozen reruns except the explicitly retained M283 byte control.
-Budget:600s/command,1800s total including failures/closing;20 evidence files/5MiB.
-Archive touched >=1MiB evidence losslessly using existing manifest/exact-path ignore.
-Risks: habit event metadata or real access effects, fixture migration, long rational
-arithmetic, test duration. Diagnose within scope; preserve failures; no tuning.
-M351 passed all gates and preservation checks; result/evidence committed. Stop
-verification. Next bounded packages: original corpus20 histories split0..9/10..19,
-then six skill/four memory/one LONG carry, then finite eight-clause acceptance.
-No clause closure from this package alone; no UI, autonomous peers or new laws.
+## Bounded card before code
+Observable: practice earns competence independently of reported confidence, and
+actual execution consumes that competence in the one continuing character.
+Scope: M286 distinct native groups0..9, unchanged ordered sources/seed0, registry,
+parameters and initial state. Only accepted0.166->0.167 version tuple changes.
+Scenario: nonsocial A only, body30/rate0, activation0, original attempts shifted+3,
+real hidden-feedback acquisition2/3; D3/Ramp, L5 and PeriodicDisuse H4/half retained.
+All original difficulty/impairment/permission/practice/visibility/report values stay.
+No learned S0, altered calibration or authored outcomes. MEC019/022; RO009/013/016/
+017/019 distinctions remain. Contracts procedural-disuse/0.1 and existing procedures.
+Files: one corpus test port plus existing finite correspondence reader/helper.
+Comparison: original M286 per-attempt liveness, consumed raw skill, actual physical
+outcome, stored anchor/count, separate beliefs, kernel operands, intent/expression/
+plan and terminal restore gates. Compare full archived current/prior saves and traces,
+allow only identities/exact habit seam metadata as M351; classify any other difference.
+Keep all52 original source controls/279 prefixes; original dependencies unchanged
+from e1ed66cf, so no expensive frozen replay. Retain their exact receipt and hashes.
+Checks: sequential0..4,5..9; correspondence, types, research/boundaries, preservation,
+staged diff/size. M353 will complete10..19 and the52-to20 aggregate coverage gate.
+Limits:3 capabilities/12 production-test paths;20 evidence files/5MiB;600s/command,
+1800s total incl failures/closing. Archive touched large evidence losslessly.
+Risks: habit access can change live options, stale evidence grouping, prior law
+classification drift. Diagnose within scope; preserve failures, no acceptance tuning.
+Done: all ten current histories pass with exact correspondence and source receipts;
+commit one result, stop verification, proceed to predeclared second half M353.
+No family/whole-character acceptance, UI, alternate runtime or new law in this card.
 
 Current accepted:12.1 M326;12.2 M335;12.3 M310;12.4 M340;12.5 M318;12.6 M343;12.7 M350.
 21/15/132;E88/P21/N10/U13;9 historical/seven current accepted families.
