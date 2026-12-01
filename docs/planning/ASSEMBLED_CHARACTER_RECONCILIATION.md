@@ -1,5 +1,5 @@
 # Assembled Character — reconciliation and requirement evidence
-Current candidate0.167;feedback TRUE;21 mapped;accepted12.1@0.167,12.2@0.155,12.3@0.167,12.4@0.157,12.5@0.167,12.6@0.159,12.7@0.165,12.8@0.166,12.14@0.135; final replay open.
+Current candidate0.167;feedback TRUE;21 mapped;accepted12.1@0.167,12.2@0.167,12.3@0.167,12.4@0.157,12.5@0.167,12.6@0.159,12.7@0.165,12.8@0.166,12.14@0.135; final replay open.
 ## Adopted decisions (2026-10-25)
 1. **D1 YES:** S1–S4/A1–A3; M2a authorized; control frozen.
 2. **D2 YES WITH CONDITION:** one reference policy; alternatives cannot close a
@@ -27,7 +27,7 @@ F suffixes = BRIEF-<family>-<suffix>; each clause appears once.
 E is version-scoped evidence, not acceptance/current rerun. Cited limits and
 P/N/U remain. Final replay/classification includes E; historical claims do not broaden.
 Evidence index: E88/P21/N10/U13 =132. Not a completion percentage. Mapped members:
-21/21; accepted families:9/15 (12.1@0.167 M326 (0.144 M220);12.2@0.155 M251;12.3@0.167 M310 (0.126 [M176]);12.4@0.157 M257;12.5@0.167 M318 (0.129 [M190]);12.6@0.159 M263;12.7@0.165 M282;12.8@0.166 M287;12.14@0.135 [M207]). Scope unchanged.
+21/21; accepted families:9/15 (12.1@0.167 M326 (0.144 M220);12.2@0.167 M335 (0.155 M251);12.3@0.167 M310 (0.126 [M176]);12.4@0.157 M257;12.5@0.167 M318 (0.129 [M190]);12.6@0.159 M263;12.7@0.165 M282;12.8@0.166 M287;12.14@0.135 [M207]). Scope unchanged.
 [M153] audits15 rows; [M154]–[M156] add bounded memory1/3/6/7/8/10 evidence. Other126 retained.
 Accepted versions above; six other family gates and final candidate replay remain open.
 
@@ -117,7 +117,7 @@ Accepted versions above; six other family gates and final candidate replay remai
 | MAPPED | C-REL — PHEN-REL-001 | [M151](ASSEMBLED_CHARACTER_M151_RESULT.md),0.112. | :3..10 own history/equal estimate, rupture/repair/contact, representation controls; :11/12 tracked. | LatestInteraction; original two-observer controls retained; RO-C3-016. |
 | MAPPED | C-LONG — PHEN-LONG-001 | [M152](ASSEMBLED_CHARACTER_M152_RESULT.md),0.113. | :3..10 acquired BIO/skill/REL, forgetting/loss/relearning and comparisons; :11/12 tracked. | D3/NoRust, capacity retention, attempt-associated loss; broader trajectory/final replay remain. |
 | EQUIVALENT (accepted0.167) | F-12.1 — Embodiment and regulation | [clauses](campaign3-hq012-exit-review-rev1/families.json#/families/0/clauses); [M3], [M10](ASSEMBLED_CHARACTER_M10_RESULT.md), [M38](ASSEMBLED_CHARACTER_M38_RESULT.md), [M39]. [M153]. | E:1,2,3,4,5,6,7,8; P:none; N:none; U:none. | [M326](ASSEMBLED_CHARACTER_M326_RESULT.md) current0.167: M319 reserve8/19 decisions; M322 sleep20/52+inert pair; M323/324/326 intoxication20/55; M325 earned tolerance/reward privacy/zero/rollback. M220 historical0.144 and M117/M39 controls retained with named no-impact proofs. Final replay open. |
-| EQUIVALENT (accepted0.155) | F-12.2 — Need and motivational ownership | [clauses](campaign3-hq012-exit-review-rev1/families.json#/families/1/clauses); [M251](ASSEMBLED_CHARACTER_M251_RESULT.md). | E:1,2,3,4,5,6; P:none; N:none; U:none. | M327–332 Need/priority/acquired/22alternatives current0.167; historical G1 M245/246,G2 M247/248,G3 M249/250 (22 cases). M241–243 bound goal path preserved by complete source disposition/current corroboration. Original alternatives retained; final replay open. |
+| EQUIVALENT (accepted0.167) | F-12.2 — Need and motivational ownership | [clauses](campaign3-hq012-exit-review-rev1/families.json#/families/1/clauses); [M335](ASSEMBLED_CHARACTER_M335_RESULT.md); historical M251/0.155. | E:1,2,3,4,5,6; P:none; N:none; U:none. | M319/M327–334: body/Need/priority/acquired, all22 alternatives and16 goal mappings current; original controls retained. Activation0 interaction classified;66 candidate-origin comparisons agree. Final replay open. |
 | ACCEPTED (pinned family) | F-12.3 — Memory and recognition | [clauses](campaign3-hq012-exit-review-rev1/families.json#/families/2/clauses); [M173]–[M176]; original controls retained. | E:1,2,3,4,5,6,7,8,9,10; P:none; N:none; U:none. | All10 current0.167 clauses/C-MEM pass; memory changes spatial/social appraisal; recovery exact. M310/LIMIT-MEM; other family versions remain scoped. |
 | EQUIVALENT (accepted0.157) | F-12.4 — Belief and causal learning | [clauses](campaign3-hq012-exit-review-rev1/families.json#/families/3/clauses); [M257](ASSEMBLED_CHARACTER_M257_RESULT.md). | E:1..9; P:none; N:none; U:none. | Nine-clause acceptance: native confidence, correction, causal reports, error/context learning and control-to-reason effects. Original comparisons/version carry retained; final replay open. |
 | EQUIVALENT (accepted0.167) | F-12.5 — Affect and appraisal | [clauses](campaign3-hq012-exit-review-rev1/families.json#/families/4/clauses); [M318](ASSEMBLED_CHARACTER_M318_RESULT.md) renews M190 map. | E:1,2,3,4,5,6,7,8; P:none; N:none; U:none. | Original nulls/scalar competitors retained; no universal affect law. |

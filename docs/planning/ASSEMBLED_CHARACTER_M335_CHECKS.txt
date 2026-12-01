@@ -1,0 +1,25 @@
+
+Finite six-clause review
+{"clauses": 6, "alternatives": 22, "goalMappings": 16, "archivedFiles": 10, "machineJsonBytes": 24083429, "compressedBytes": 17062411, "newTestPaths": 10}
+EXIT 0; 1.404s
+
+COMMAND ["npm.cmd", "run", "check:research"]
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.883s
+
+COMMAND git diff --cached --check
+EXIT 0; 0.053s
+
+COMMAND npm.cmd run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+EXIT 0; 0.845s
+PASS preservation, document/artifact limits and staged checks. Verification 6.185s +30s closing = 36.185s/300; longest 3.883s/120.
