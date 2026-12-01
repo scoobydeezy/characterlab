@@ -1,0 +1,99 @@
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.360s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledPerceivedControlCarry.test.ts", "-t", "control339 primary", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledPerceivedControlCarry.test.ts > control339 primary current learned efficacy reaches actual reasons
+M339 PRIMARY lower control1->0 with fixed E119/200: U0->119/200, actual situation0->3 and probability25/72->7/9; current decision/expression/attempt
+
+ ✓ src/test/assembledPerceivedControlCarry.test.ts > control339 primary current learned efficacy reaches actual reasons 100070ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 14 skipped (15)
+   Start at  19:39:06
+   Duration  105.82s (transform 3.63s, setup 0ms, collect 5.40s, tests 100.07s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 106.383s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledPerceivedControlCarry.test.ts", "-t", "control339 unknown", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledPerceivedControlCarry.test.ts > control339 unknown and failed execution remain distinct
+M339 BOUNDARIES unknown control is Unavailable, known zero produces live reasons; failed completion cannot rewrite prior appraisal/grounds/distribution/learned control
+
+ ✓ src/test/assembledPerceivedControlCarry.test.ts > control339 unknown and failed execution remain distinct 99547ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 14 skipped (15)
+   Start at  19:41:02
+   Duration  105.31s (transform 3.64s, setup 0ms, collect 5.43s, tests 99.55s, environment 0ms, prepare 104ms)
+
+
+EXIT 0; 105.873s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledPerceivedControlCarry.test.ts", "-t", "control339 preserved", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledPerceivedControlCarry.test.ts > control339 preserved original composition correspondence
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 14 skipped (15)
+   Start at  19:42:58
+   Duration  5.71s (transform 3.64s, setup 0ms, collect 5.41s, tests 8ms, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 6.289s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledPerceivedControlCarry.test.ts", "-t", "control339 hidden", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledPerceivedControlCarry.test.ts > control339 hidden truth and exact continuation 146324ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 14 skipped (15)
+   Start at  19:43:07
+   Duration  152.27s (transform 3.61s, setup 0ms, collect 5.55s, tests 146.32s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 152.843s
+
+PASS 21 lossless blocks/7939890 decoded bytes; production/formal/control trees unchanged at133043a5.
+EXIT 0; 0.078s
+
+COMMAND ["npm.cmd", "run", "check:boundaries"]
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 3.999s
+
+COMMAND ["npm.cmd", "run", "check:research"]
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.902s
+
+COMMAND git diff --cached --check
+EXIT 0; 0.055s
+
+COMMAND npm.cmd run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+EXIT 0; 0.850s
+PASS preservation, document/artifact limits and staged checks. Verification 404.632s +30s closing = 434.632s/1800; longest 152.843s/600.
