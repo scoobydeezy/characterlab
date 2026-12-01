@@ -1,0 +1,151 @@
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledSkillCarryCurrent.test.ts", "-t", "^(admission354:|skill354_(trained-negative|trained-positive|untrained-positive)$)", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledSkillCarryCurrent.test.ts > admission354: current receiving declarations admit older histories without learned S0
+M354 admitted skill
+
+stdout | src/test/assembledSkillCarryCurrent.test.ts > admission354: current receiving declarations admit older histories without learned S0
+M354 admitted long
+
+stdout | src/test/assembledSkillCarryCurrent.test.ts > admission354: current receiving declarations admit older histories without learned S0
+M354 admitted memory
+
+ ✓ src/test/assembledSkillCarryCurrent.test.ts > admission354: current receiving declarations admit older histories without learned S0 8197ms
+stdout | src/test/assembledSkillCarryCurrent.test.ts > skill354_trained-negative
+M354 skill trained-negative [{"at":10,"K":"0/1","success":false,"engaged":true,"confidence":"0/1","impairment":"060001"},{"at":12,"K":"0/1","success":false,"engaged":true,"confidence":"0/1","impairment":"060001"},{"at":14,"K":"1/2","success":true,"engaged":true,"confidence":"0/1","impairment":"060001"},{"at":16,"K":"1/4","success":false,"engaged":true,"confidence":"0/1","impairment":"060001"},{"at":18,"K":"1/4","success":false,"engaged":true,"confidence":"0/1","impairment":"060001"},{"at":20,"K":"1/8","success":false,"engaged":true,"confidence":"0/1","impairment":"060001"},{"at":22,"K":"1/8","success":false,"engaged":true,"confidence":"0/1","impairment":"060001"}]
+
+ ✓ src/test/assembledSkillCarryCurrent.test.ts > skill354_trained-negative 67321ms
+stdout | src/test/assembledSkillCarryCurrent.test.ts > skill354_trained-positive
+M354 skill trained-positive [{"at":10,"K":"0/1","success":false,"engaged":true,"confidence":"1/1","impairment":"060001"},{"at":12,"K":"0/1","success":false,"engaged":true,"confidence":"1/1","impairment":"060001"},{"at":14,"K":"1/2","success":true,"engaged":true,"confidence":"1/1","impairment":"060001"},{"at":16,"K":"1/4","success":false,"engaged":true,"confidence":"1/1","impairment":"060001"},{"at":18,"K":"1/4","success":false,"engaged":true,"confidence":"1/1","impairment":"060001"},{"at":20,"K":"1/8","success":false,"engaged":true,"confidence":"7/8","impairment":"060001"},{"at":22,"K":"1/8","success":false,"engaged":true,"confidence":"7/8","impairment":"060001"}]
+
+ ✓ src/test/assembledSkillCarryCurrent.test.ts > skill354_trained-positive 62771ms
+stdout | src/test/assembledSkillCarryCurrent.test.ts > skill354_untrained-positive
+M354 skill untrained-positive [{"at":10,"K":"0/1","success":false,"engaged":true,"confidence":"1/1","impairment":"060001"},{"at":12,"K":"0/1","success":false,"engaged":true,"confidence":"1/1","impairment":"060001"},{"at":14,"K":"0/1","success":false,"engaged":true,"confidence":"1/1","impairment":"060001"},{"at":16,"K":"0/1","success":false,"engaged":true,"confidence":"1/1","impairment":"060001"},{"at":18,"K":"0/1","success":false,"engaged":true,"confidence":"1/1","impairment":"060001"},{"at":20,"K":"0/1","success":false,"engaged":true,"confidence":"7/8","impairment":"060001"},{"at":22,"K":"0/1","success":false,"engaged":true,"confidence":"7/8","impairment":"060001"}]
+
+ ✓ src/test/assembledSkillCarryCurrent.test.ts > skill354_untrained-positive 69527ms
+
+ Test Files  1 passed (1)
+      Tests  4 passed | 13 skipped (17)
+   Start at  07:46:58
+   Duration  271.56s (transform 3.43s, setup 0ms, collect 63.38s, tests 207.82s, environment 0ms, prepare 104ms)
+
+
+EXIT 0; 272.092s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledSkillCarryCurrent.test.ts", "-t", "^skill354_(impaired|blocked|hidden)$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledSkillCarryCurrent.test.ts > skill354_impaired
+M354 skill impaired [{"at":10,"K":"0/1","success":false,"engaged":true,"confidence":"0/1","impairment":"060001"},{"at":12,"K":"0/1","success":false,"engaged":true,"confidence":"0/1","impairment":"060001"},{"at":14,"K":"1/2","success":true,"engaged":true,"confidence":"0/1","impairment":"060001"},{"at":16,"K":"1/4","success":false,"engaged":true,"confidence":"0/1","impairment":"060604"},{"at":18,"K":"1/4","success":false,"engaged":true,"confidence":"0/1","impairment":"060001"},{"at":20,"K":"1/8","success":false,"engaged":true,"confidence":"0/1","impairment":"060001"},{"at":22,"K":"1/8","success":false,"engaged":true,"confidence":"0/1","impairment":"060001"}]
+
+ ✓ src/test/assembledSkillCarryCurrent.test.ts > skill354_impaired 68001ms
+stdout | src/test/assembledSkillCarryCurrent.test.ts > skill354_blocked
+M354 skill blocked [{"at":10,"K":"0/1","success":false,"engaged":true,"confidence":"0/1","impairment":"060001"},{"at":12,"K":"0/1","success":false,"engaged":false,"confidence":"0/1","impairment":"060001"},{"at":14,"K":"0/1","success":false,"engaged":true,"confidence":"0/1","impairment":"060001"},{"at":16,"K":"0/1","success":false,"engaged":true,"confidence":"0/1","impairment":"060001"},{"at":18,"K":"0/1","success":false,"engaged":true,"confidence":"0/1","impairment":"060001"},{"at":20,"K":"0/1","success":false,"engaged":true,"confidence":"0/1","impairment":"060001"},{"at":22,"K":"0/1","success":false,"engaged":true,"confidence":"0/1","impairment":"060001"}]
+
+ ✓ src/test/assembledSkillCarryCurrent.test.ts > skill354_blocked 65675ms
+stdout | src/test/assembledSkillCarryCurrent.test.ts > skill354_hidden
+M354 skill hidden [{"at":10,"K":"0/1","success":false,"engaged":true,"confidence":"unknown","impairment":"060001"},{"at":12,"K":"0/1","success":false,"engaged":true,"confidence":"unknown","impairment":"060001"},{"at":14,"K":"1/2","success":true,"engaged":true,"confidence":"unknown","impairment":"060001"},{"at":16,"K":"1/4","success":false,"engaged":true,"confidence":"unknown","impairment":"060001"},{"at":18,"K":"1/4","success":false,"engaged":true,"confidence":"unknown","impairment":"060001"},{"at":20,"K":"1/8","success":false,"engaged":true,"confidence":"unknown","impairment":"060001"},{"at":22,"K":"1/8","success":false,"engaged":true,"confidence":"unknown","impairment":"060001"}]
+
+ ✓ src/test/assembledSkillCarryCurrent.test.ts > skill354_hidden 57553ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 14 skipped (17)
+   Start at  07:51:41
+   Duration  255.39s (transform 3.40s, setup 0ms, collect 63.81s, tests 191.23s, environment 0ms, prepare 99ms)
+
+
+EXIT 0; 255.905s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledSkillCarryCurrent.test.ts", "-t", "^memory354_", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledSkillCarryCurrent.test.ts > memory354_original
+M354 memory original PASS
+
+ ✓ src/test/assembledSkillCarryCurrent.test.ts > memory354_original 15768ms
+stdout | src/test/assembledSkillCarryCurrent.test.ts > memory354_lost
+M354 memory lost PASS
+
+ ✓ src/test/assembledSkillCarryCurrent.test.ts > memory354_lost 38599ms
+stdout | src/test/assembledSkillCarryCurrent.test.ts > memory354_retained
+M354 memory retained PASS
+
+ ✓ src/test/assembledSkillCarryCurrent.test.ts > memory354_retained 25674ms
+stdout | src/test/assembledSkillCarryCurrent.test.ts > memory354_untrained
+M354 memory untrained PASS
+
+ ✓ src/test/assembledSkillCarryCurrent.test.ts > memory354_untrained 18216ms
+
+ Test Files  1 passed (1)
+      Tests  4 passed | 13 skipped (17)
+   Start at  07:56:07
+   Duration  162.93s (transform 3.49s, setup 0ms, collect 64.34s, tests 98.26s, environment 0ms, prepare 100ms)
+
+
+EXIT 0; 163.455s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledSkillCarryCurrent.test.ts", "-t", "^long354:", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledSkillCarryCurrent.test.ts > long354: BIO, procedure and REL coexist while the new rust law changes old recovery timing
+M354 LONG current law differences/unchanged non-target histories PASS
+
+ ✓ src/test/assembledSkillCarryCurrent.test.ts > long354: BIO, procedure and REL coexist while the new rust law changes old recovery timing 176335ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 16 skipped (17)
+   Start at  07:59:27
+   Duration  240.98s (transform 3.36s, setup 0ms, collect 64.26s, tests 176.34s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 241.507s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledSkillCurrentEvidence.test.ts", "-t", "^correspondence354", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledSkillCurrentEvidence.test.ts > correspondence354 current skill memory and personal history
+current skill correspondence 354 13 5877
+
+ ✓ src/test/assembledSkillCurrentEvidence.test.ts > correspondence354 current skill memory and personal history 50703ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 3 skipped (4)
+   Start at  08:03:42
+   Duration  51.94s (transform 606ms, setup 0ms, collect 899ms, tests 50.70s, environment 0ms, prepare 101ms)
+
+
+EXIT 0; 52.441s
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.209s
+
+Preservation/integrity PASS; archives added=['evidence-archives/ASSEMBLED_CHARACTER_M287_EVIDENCE.json.gz', 'evidence-archives/ASSEMBLED_CHARACTER_M354_EVIDENCE.json.gz']
+EXIT 0; 0.628s
+
+$ node scripts/check-reference-boundary.mjs
+Reference boundary check passed.
+
+EXIT 0; 3.434s
+
+$ node scripts/check-research-obligations.mjs
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.510s
+
+$ git diff --cached --check
+
+EXIT 0; 0.080s
+
+$ node scripts/check-git-file-sizes.mjs
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.472s
+
+PASS types/behavior, preservation, boundaries/research and staged checks. Verification 1017.733s +30s closing = 1047.733s/1800; longest 272.092s/600.

@@ -50,3 +50,4 @@ it('correspondence353 remaining ten current corpus histories',()=>{
  for(let i=0;i<10;i++)expect(e.native[i]).toEqual(first.native[i]);
  expect(Object.keys(e.native)).toHaveLength(20);expect(e.original).toEqual(old.original);
 },110000);
+it('correspondence354 current skill memory and personal history',()=>compare(287,354),110000);
