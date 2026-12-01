@@ -1,0 +1,123 @@
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+src/test/assembledHabitResistance.test.ts(44,40): error TS2345: Argument of type '{ b: { name: "absent" | "hidden" | "lost" | "supported"; d: { orderedInputs: Uint8Array<ArrayBufferLike>; initialState: Uint8Array<ArrayBufferLike>; runSeed: Uint8Array<...>; } | ... 7 more ... | { ...; }; ... 7 more ...; actions: CanonicalValue[]; }; m: CharacterModel; r: Readonly<...>; }' is not assignable to parameter of type '{ b: { s: { rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; parameterSchemaVersion: string; numericProfileVersion: string; randomAlgorithmVersion: string; content: Uint8Array; parameters: Uint8Array; }; ... 7 more ...; actions: CanonicalValue[...'.
+  The types of 'b.name' are incompatible between these types.
+    Type '"absent" | "hidden" | "lost" | "supported"' is not assignable to type '"controlled" | "other-cue" | "recent" | "remote"'.
+      Type '"absent"' is not assignable to type '"controlled" | "other-cue" | "recent" | "remote"'.
+src/test/assembledHabitResistance.test.ts(44,116): error TS2345: Argument of type '{ b: { name: "absent" | "hidden" | "lost" | "supported"; d: { orderedInputs: Uint8Array<ArrayBufferLike>; initialState: Uint8Array<ArrayBufferLike>; runSeed: Uint8Array<...>; } | ... 7 more ... | { ...; }; ... 7 more ...; actions: CanonicalValue[]; }; m: CharacterModel; r: Readonly<...>; }' is not assignable to parameter of type '{ b: { s: { rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; parameterSchemaVersion: string; numericProfileVersion: string; randomAlgorithmVersion: string; content: Uint8Array; parameters: Uint8Array; }; ... 7 more ...; actions: CanonicalValue[...'.
+  The types of 'b.name' are incompatible between these types.
+    Type '"absent" | "hidden" | "lost" | "supported"' is not assignable to type '"controlled" | "other-cue" | "recent" | "remote"'.
+      Type '"absent"' is not assignable to type '"controlled" | "other-cue" | "recent" | "remote"'.
+src/test/assembledHabitResistance.test.ts(46,96): error TS2345: Argument of type '{ b: { name: "absent" | "hidden" | "lost" | "supported"; d: { orderedInputs: Uint8Array<ArrayBufferLike>; initialState: Uint8Array<ArrayBufferLike>; runSeed: Uint8Array<...>; } | ... 7 more ... | { ...; }; ... 7 more ...; actions: CanonicalValue[]; }; m: CharacterModel; r: Readonly<...>; }' is not assignable to parameter of type '{ b: { s: { rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; parameterSchemaVersion: string; numericProfileVersion: string; randomAlgorithmVersion: string; content: Uint8Array; parameters: Uint8Array; }; ... 7 more ...; actions: CanonicalValue[...'.
+  The types of 'b.name' are incompatible between these types.
+    Type '"absent" | "hidden" | "lost" | "supported"' is not assignable to type '"controlled" | "other-cue" | "recent" | "remote"'.
+      Type '"absent"' is not assignable to type '"controlled" | "other-cue" | "recent" | "remote"'.
+
+EXIT 2; 25.894s
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.786s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledHabitResistance.test.ts", "-t", "^resistance368 (supported|lost)$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledHabitResistance.test.ts > resistance368 supported
+M368 PASS supported [{"at":9,"maintained":true,"pA":"0/1","choice":1},{"at":10,"maintained":true,"pA":"0/1","choice":1},{"at":11,"maintained":true,"pA":"0/1","choice":1}]
+
+ ✓ src/test/assembledHabitResistance.test.ts > resistance368 supported 90316ms
+stdout | src/test/assembledHabitResistance.test.ts > resistance368 lost
+M368 PASS lost [{"at":9,"maintained":true,"pA":"0/1","choice":1},{"at":10,"maintained":false,"pA":"55/144","choice":1},{"at":11,"maintained":true,"pA":"0/1","choice":1}]
+
+ ✓ src/test/assembledHabitResistance.test.ts > resistance368 lost 203274ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 51 skipped (53)
+   Start at  15:49:49
+   Duration  359.53s (transform 3.83s, setup 0ms, collect 65.54s, tests 293.59s, environment 0ms, prepare 105ms)
+
+
+EXIT 0; 360.083s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledHabitResistance.test.ts", "-t", "^resistance368 (hidden|absent|disabled)$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledHabitResistance.test.ts > resistance368 hidden
+M368 PASS hidden [{"at":9,"maintained":false,"pA":"55/144","choice":1},{"at":10,"maintained":false,"pA":"55/144","choice":1},{"at":11,"maintained":true,"pA":"0/1","choice":1}]
+
+ ✓ src/test/assembledHabitResistance.test.ts > resistance368 hidden 100744ms
+stdout | src/test/assembledHabitResistance.test.ts > resistance368 absent
+M368 PASS absent [{"at":9,"maintained":false,"pA":"55/144","choice":1},{"at":10,"maintained":false,"pA":"55/144","choice":1},{"at":11,"maintained":true,"pA":"0/1","choice":1}]
+
+ ✓ src/test/assembledHabitResistance.test.ts > resistance368 absent 92439ms
+stdout | src/test/assembledHabitResistance.test.ts > resistance368 disabled
+M368 PASS disabled [{"at":9,"maintained":true,"pA":"55/144","choice":1},{"at":10,"maintained":true,"pA":"55/144","choice":1},{"at":11,"maintained":true,"pA":"55/144","choice":0}]
+
+ ✓ src/test/assembledHabitResistance.test.ts > resistance368 disabled 97095ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 51 skipped (54)
+   Start at  15:56:30
+   Duration  356.82s (transform 3.75s, setup 0ms, collect 66.14s, tests 290.28s, environment 0ms, prepare 101ms)
+
+
+EXIT 0; 357.355s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledHabitResistance.test.ts", "-t", "^resistance368 (repeat|comparisons)$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledHabitResistance.test.ts > resistance368 repeat 82044ms
+ ✓ src/test/assembledHabitResistance.test.ts > resistance368 comparisons
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 52 skipped (54)
+   Start at  16:02:54
+   Duration  153.69s (transform 5.38s, setup 0ms, collect 71.18s, tests 82.06s, environment 0ms, prepare 147ms)
+
+
+EXIT 0; 154.452s
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.803s
+
+$ ["python", "-c", "from pathlib import Path\nimport json,subprocess,hashlib\nsha=lambda b:hashlib.sha256(b).hexdigest()\nread=lambda n:json.loads(Path('docs/planning/ASSEMBLED_CHARACTER_'+n+'.json').read_bytes())\ne=read('M368_EVIDENCE')\nassert e['comparison']['pass'] and e['repeat']['pass'] and e['lost']['restored']\nassert e['comparison']['sharedDraws']>0\nnames=['supported','lost','hidden','absent','disabled']\nassert [e['lost']['probes'][i]['pA'] for i in range(3)]==['0/1','55/144','0/1']\nfor n in names:\n assert e[n]['learned']==e['supported']['learned']\n assert all(p['active'] and p['preFilterTarget'] and p['effect']=='Applied' for p in e[n]['probes'])\nassert e['hidden']['observer']['sha256']==e['absent']['observer']['sha256']\nassert all(v['maintained'] and not v['inhibit'] and v['pA']=='55/144' for v in e['disabled']['probes'])\nassert e['disabled']['inputs']==e['supported']['inputs'] and e['disabled']['registry']!=e['supported']['registry']\n# Reuse actual current receiving, not standalone qualification alone.\nwork=read('M341_EVIDENCE');old=read('M291_EVIDENCE');overlap=read('M367_EVIDENCE')\nassert work['_review']['production']=='133043a5'\nassert [v['inhibit'] for v in work['control-rested-gate']['rows']]==[True]*4\nassert [v['inhibit'] for v in work['control-load-gate']['rows']]==[True,False,True,True]\nassert [v['inhibit'] for v in work['control-fatigue-gate']['rows']]==[False,False,True,True]\nassert work['continuation']['fullStateOutputTraceSave']\nassert overlap['comparison']['pass'] and overlap['comparison']['controlled']==['0/1','0/1','55/144']\nassert old['repeat']['pass'] and old['reversed']['restored']\nfor pin in work['_review']['unchangedSources']:\n assert subprocess.check_output(['git','rev-parse','HEAD:'+pin['path']],text=True).strip()==pin['gitBlob']\n# Current original substitution set: no new replay or selected subset.\nparts=[read(n) for n in ['M330_ALTERNATIVES_EVIDENCE','M331_CORRECTIONS_EVIDENCE','M332_OUTCOME_EVIDENCE']]\nmerged={k:v for part in parts for k,v in part.items() if isinstance(v,dict) and 'probes' in v}\naccept=read('M335_EVIDENCE');names22=accept['gates']['substitutionCases']\nassert sorted(merged)==names22 and len(names22)==22\nassert all(len(merged[n]['probes'])==3 for n in names22)\nassert len(accept['gates']['candidateOrigins'])==66 and all(v['sameOriginsAndReasonActions'] for v in accept['gates']['candidateOrigins'])\nassert parts[0]['mapping330']['rollback'] and parts[0]['mapping330']['privacy']\nassert parts[2]['mapping332']['fullPrivacyPairs']==4 and parts[2]['mapping332']['exactFailureContinuation'] and parts[2]['mapping332']['baselineRepeatExact']\nfor n in ['diversified','knownAlternative']:\n assert [p['chosen'] for p in merged[n]['probes']]==[1,1,1]\nfor n in ['concentrated','knownFailure','unavailable','noDemand','withheldLearning','withheldInformation','unseenTraining']:\n assert [p['chosen'] for p in merged[n]['probes']]==[-1,-1,-1]\ntol=read('M325_TOLERANCE_EVIDENCE')\nassert tol['candidate']=='0.167' and tol['continuation']['pass'] and tol['hidden']['pass']\nassert [v['magnitude'] for v in tol['tolerance']['Reciprocal']['effects']]==[2,3,4,5]\nassert [v['potential'] for v in tol['tolerance']['Reciprocal']['effects']]==['40/3','10/1','8/1','20/3']\nassert [v['potential'] for v in tol['tolerance']['Unattenuated']['effects']]==['40/1']*4\n# Every historical resistance run remains an explicitly mapped control.\norig=json.loads(Path('docs/planning/HABIT_RESISTANCE_REPLAY_REV1.json').read_bytes())\nassert orig['status']=='PASS' and orig['models']==7 and orig['reexecutedRuns']==17 and orig['restores']==142\nfor a in orig['artifacts']:\n raw=Path(a['path']).read_bytes();lf=raw.replace(b'\\r\\n',b'\\n')\n assert a['sha256'] in [sha(raw),sha(lf),sha(lf.replace(b'\\n',b'\\r\\n'))],a['path']\nbaseline={'main':'M341 load plus M367 actual alternate choice/retirement; shared capacity and history preserved; current goal reasons differ from original idle',\n'noLoad':'M341 rested and M368 supported',\n'lost':'M368 lost',\n'hidden':'M368 hidden',\n'absent':'M368 absent',\n'hiddenReward':'M325 reward privacy, M330-332 four original privacy pairs, M366 original reinforcement controls',\n'otherCue':'M367 other-cue',\n'noGoal':'M367 recent',\n'negativeBelief':'M291 correction changes expectation only; adopted MeanHistory retains accumulated positive mean unlike original latest Boolean',\n'unseenTraining':'M330/331 unseenTraining; M291 untrained/reversed; M290 missing-history seam'}\nalternatives={2:'NoInhibition: M368 disabled shares supported inputs/seed and maintained goal, but existing controlEnabled=false retains A and positive probability',\n3:'LoadBlind: M341 same acquired history/goal, spare1->0 changes inhibition; neutral load contributes no new motive',\n4:'RetainedEqualsMaintained: M368 retained goal stays active while lost/hidden maintenance fails',\n5:'EraseHistory: M367 withdrawal and M368 support loss preserve complete acquired records',\n6:'NoHistory: M290 captured-input missing-history control and M291 acquisition/reversal'}\nmapping=[]\nfor row in orig['summaries']:\n disposition='Residual reference; '+baseline[row['name']] if row['candidate']==1 and row['law']==1 else 'Linear remains a serious original control; M291 folds actual acquired journal under both laws' if row['law']==2 else alternatives[row['candidate']]\n mapping.append({'candidate':row['candidate'],'law':row['law'],'case':row['name'],'runIdentitySha256':sha(row['runIdentity'].encode()),'disposition':disposition,'freshOriginalRun':False})\nassert len(mapping)==17\ntrees=['src/assembled','src/substrate','src/campaign2','src/campaign3','src/observation','src/semanticBinding','docs/formal','reference']\nassert not subprocess.check_output(['git','diff','133043a5','--',*trees])\nsources=['src/test/fixtures/assembledHabitResistance.ts','src/test/assembledHabitResistance.test.ts']\nretained=['M291_EVIDENCE','M325_TOLERANCE_EVIDENCE','M330_ALTERNATIVES_EVIDENCE','M331_CORRECTIONS_EVIDENCE','M332_OUTCOME_EVIDENCE','M335_EVIDENCE','M341_EVIDENCE','M367_EVIDENCE']\ne['reconciliation']={'pass':True,'production':'133043a5','originalResistanceModels':7,'originalResistanceRuns':mapping,'originalResistanceRestores':142,'currentSubstitutionCases':names22,'currentSubstitutionProbes':66,'currentPrivacyPairs':4,'tolerance':'earned2/3/4/5; Reciprocal vs Unattenuated; current physical and cognitive receiving/continuation/privacy','clausesReady':['12.9-4','12.9-5','12.9-7'],'retainedEvidenceHashes':{n:sha(Path('docs/planning/ASSEMBLED_CHARACTER_'+n+'.json').read_bytes()) for n in retained},'sourceHashesLF':{n:sha(Path(n).read_text().encode()) for n in sources},'nativeResistanceMeaning':'Inhibition removes A while ordinary B remains reasoned; no-choice is never renamed idle. MeanHistory and immediate adoption differences retained.','familyAccepted':False}\nPath('docs/planning/ASSEMBLED_CHARACTER_M368_EVIDENCE.json').write_text(json.dumps(e,indent=2)+'\\n',encoding='utf-8',newline='\\n')\nprint('PASS17 original resistance mappings,22 current substitutions/66 probes,4 privacy pairs,current earned tolerance; no production changes')\n"]
+Traceback (most recent call last):
+  File "<string>", line 31, in <module>
+    assert sorted(merged)==names22 and len(names22)==22
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+EXIT 1; 0.661s
+
+$ ["python", "-c", "from pathlib import Path\nimport json,subprocess,hashlib\nsha=lambda b:hashlib.sha256(b).hexdigest()\nread=lambda n:json.loads(Path('docs/planning/ASSEMBLED_CHARACTER_'+n+'.json').read_bytes())\ne=read('M368_EVIDENCE')\nassert e['comparison']['pass'] and e['repeat']['pass'] and e['lost']['restored']\nassert e['comparison']['sharedDraws']>0\nnames=['supported','lost','hidden','absent','disabled']\nassert [e['lost']['probes'][i]['pA'] for i in range(3)]==['0/1','55/144','0/1']\nfor n in names:\n assert e[n]['learned']==e['supported']['learned']\n assert all(p['active'] and p['preFilterTarget'] and p['effect']=='Applied' for p in e[n]['probes'])\nassert e['hidden']['observer']['sha256']==e['absent']['observer']['sha256']\nassert all(v['maintained'] and not v['inhibit'] and v['pA']=='55/144' for v in e['disabled']['probes'])\nassert e['disabled']['inputs']==e['supported']['inputs'] and e['disabled']['registry']!=e['supported']['registry']\n# Reuse actual current receiving, not standalone qualification alone.\nwork=read('M341_EVIDENCE');old=read('M291_EVIDENCE');overlap=read('M367_EVIDENCE')\nassert work['_review']['production']=='133043a5'\nassert [v['inhibit'] for v in work['control-rested-gate']['rows']]==[True]*4\nassert [v['inhibit'] for v in work['control-load-gate']['rows']]==[True,False,True,True]\nassert [v['inhibit'] for v in work['control-fatigue-gate']['rows']]==[False,False,True,True]\nassert work['continuation']['fullStateOutputTraceSave']\nassert overlap['comparison']['pass'] and overlap['comparison']['controlled']==['0/1','0/1','55/144']\nassert old['repeat']['pass'] and old['reversed']['restored']\nfor pin in work['_review']['unchangedSources']:\n assert subprocess.check_output(['git','rev-parse','HEAD:'+pin['path']],text=True).strip()==pin['gitBlob']\n# Current original substitution set: no new replay or selected subset.\nparts=[read(n) for n in ['M330_ALTERNATIVES_EVIDENCE','M331_CORRECTIONS_EVIDENCE','M332_OUTCOME_EVIDENCE']]\nmerged={k:v for part in parts for k,v in part.items() if isinstance(v,dict) and isinstance(v.get('probes'),list)}\naccept=read('M335_EVIDENCE');names22=accept['gates']['substitutionCases']\nassert sorted(merged)==names22 and len(names22)==22\nassert all(len(merged[n]['probes'])==3 for n in names22)\nassert len(accept['gates']['candidateOrigins'])==66 and all(v['sameOriginsAndReasonActions'] for v in accept['gates']['candidateOrigins'])\nassert parts[0]['mapping330']['rollback'] and parts[0]['mapping330']['privacy']\nassert parts[2]['mapping332']['fullPrivacyPairs']==4 and parts[2]['mapping332']['exactFailureContinuation'] and parts[2]['mapping332']['baselineRepeatExact']\nfor n in ['diversified','knownAlternative']:\n assert [p['chosen'] for p in merged[n]['probes']]==[1,1,1]\nfor n in ['concentrated','knownFailure','unavailable','noDemand','withheldLearning','withheldInformation','unseenTraining']:\n assert [p['chosen'] for p in merged[n]['probes']]==[-1,-1,-1]\ntol=read('M325_TOLERANCE_EVIDENCE')\nassert tol['candidate']=='0.167' and tol['continuation']['pass'] and tol['hidden']['pass']\nassert [v['magnitude'] for v in tol['tolerance']['Reciprocal']['effects']]==[2,3,4,5]\nassert [v['potential'] for v in tol['tolerance']['Reciprocal']['effects']]==['40/3','10/1','8/1','20/3']\nassert [v['potential'] for v in tol['tolerance']['Unattenuated']['effects']]==['40/1']*4\n# Every historical resistance run remains an explicitly mapped control.\norig=json.loads(Path('docs/planning/HABIT_RESISTANCE_REPLAY_REV1.json').read_bytes())\nassert orig['status']=='PASS' and orig['models']==7 and orig['reexecutedRuns']==17 and orig['restores']==142\nfor a in orig['artifacts']:\n raw=Path(a['path']).read_bytes();lf=raw.replace(b'\\r\\n',b'\\n')\n assert a['sha256'] in [sha(raw),sha(lf),sha(lf.replace(b'\\n',b'\\r\\n'))],a['path']\nbaseline={'main':'M341 load plus M367 actual alternate choice/retirement; shared capacity and history preserved; current goal reasons differ from original idle',\n'noLoad':'M341 rested and M368 supported',\n'lost':'M368 lost',\n'hidden':'M368 hidden',\n'absent':'M368 absent',\n'hiddenReward':'M325 reward privacy, M330-332 four original privacy pairs, M366 original reinforcement controls',\n'otherCue':'M367 other-cue',\n'noGoal':'M367 recent',\n'negativeBelief':'M291 correction changes expectation only; adopted MeanHistory retains accumulated positive mean unlike original latest Boolean',\n'unseenTraining':'M330/331 unseenTraining; M291 untrained/reversed; M290 missing-history seam'}\nalternatives={2:'NoInhibition: M368 disabled shares supported inputs/seed and maintained goal, but existing controlEnabled=false retains A and positive probability',\n3:'LoadBlind: M341 same acquired history/goal, spare1->0 changes inhibition; neutral load contributes no new motive',\n4:'RetainedEqualsMaintained: M368 retained goal stays active while lost/hidden maintenance fails',\n5:'EraseHistory: M367 withdrawal and M368 support loss preserve complete acquired records',\n6:'NoHistory: M290 captured-input missing-history control and M291 acquisition/reversal'}\nmapping=[]\nfor row in orig['summaries']:\n disposition='Residual reference; '+baseline[row['name']] if row['candidate']==1 and row['law']==1 else 'Linear remains a serious original control; M291 folds actual acquired journal under both laws' if row['law']==2 else alternatives[row['candidate']]\n mapping.append({'candidate':row['candidate'],'law':row['law'],'case':row['name'],'runIdentitySha256':sha(row['runIdentity'].encode()),'disposition':disposition,'freshOriginalRun':False})\nassert len(mapping)==17\ntrees=['src/assembled','src/substrate','src/campaign2','src/campaign3','src/observation','src/semanticBinding','docs/formal','reference']\nassert not subprocess.check_output(['git','diff','133043a5','--',*trees])\nsources=['src/test/fixtures/assembledHabitResistance.ts','src/test/assembledHabitResistance.test.ts']\nretained=['M291_EVIDENCE','M325_TOLERANCE_EVIDENCE','M330_ALTERNATIVES_EVIDENCE','M331_CORRECTIONS_EVIDENCE','M332_OUTCOME_EVIDENCE','M335_EVIDENCE','M341_EVIDENCE','M367_EVIDENCE']\ne['reconciliation']={'pass':True,'production':'133043a5','originalResistanceModels':7,'originalResistanceRuns':mapping,'originalResistanceRestores':142,'currentSubstitutionCases':names22,'currentSubstitutionProbes':66,'currentPrivacyPairs':4,'tolerance':'earned2/3/4/5; Reciprocal vs Unattenuated; current physical and cognitive receiving/continuation/privacy','clausesReady':['12.9-4','12.9-5','12.9-7'],'retainedEvidenceHashes':{n:sha(Path('docs/planning/ASSEMBLED_CHARACTER_'+n+'.json').read_bytes()) for n in retained},'sourceHashesLF':{n:sha(Path(n).read_text().encode()) for n in sources},'nativeResistanceMeaning':'Inhibition removes A while ordinary B remains reasoned; no-choice is never renamed idle. MeanHistory and immediate adoption differences retained.','familyAccepted':False}\nPath('docs/planning/ASSEMBLED_CHARACTER_M368_EVIDENCE.json').write_text(json.dumps(e,indent=2)+'\\n',encoding='utf-8',newline='\\n')\nprint('PASS17 original resistance mappings,22 current substitutions/66 probes,4 privacy pairs,current earned tolerance; no production changes')\n"]
+PASS17 original resistance mappings,22 current substitutions/66 probes,4 privacy pairs,current earned tolerance; no production changes
+
+EXIT 0; 0.728s
+
+Preservation/integrity PASS; archives added=['evidence-archives/ASSEMBLED_CHARACTER_M291_EVIDENCE.json.gz', 'evidence-archives/ASSEMBLED_CHARACTER_M368_EVIDENCE.json.gz']
+EXIT 0; 0.646s
+
+$ node scripts/check-reference-boundary.mjs
+Reference boundary check passed.
+
+EXIT 0; 3.702s
+
+$ node scripts/check-research-obligations.mjs
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.575s
+
+$ git diff --cached --check
+
+EXIT 0; 0.079s
+
+$ node scripts/check-git-file-sizes.mjs
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.351s
+
+PASS types/behavior, preservation, boundaries/research and staged checks. Verification 957.115s +30s closing = 987.115s/1800; longest 360.083s/600.
