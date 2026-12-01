@@ -1,55 +1,39 @@
-# Current work — M367: habit matters with reward expectation already live
-Owner2026-12-01 continuation under bounded self-approval; base167d1504.
-Candidate0.167/production133043a5 unchanged; one model/state/scheduler/save.
-## Decision and bounded card before code
+# Current work — M367 complete: habit with live reward expectation
+Owner 2026-12-01 continuation under bounded self-approval; base 167d1504.
+Candidate 0.167 / production 133043a5 unchanged; one model/state/scheduler/save.
+[Result](ASSEMBLED_CHARACTER_M367_RESULT.md); plan committed at 7c6c240b.
+## Completed bounded comparison
 Retain adopted L5 MeanHistory/Residual and reward-task learned-or-habit admission.
-M289's precision10/cap16 implication is valid locally, not a habit-owner reduction.
-LatestHistory is a preserved serious alternative, not a repair: its saturation
-removes accumulated feedback strengthening and changes informational substitution.
-Compare its retained original results with current M292/M366 gates; no law change.
-Test whether the accepted general-habit origin path still changes actual decisions
-when the reward task itself remains live and admits both actions from expectation.
-Capabilities: independent habit contribution under that overlap; cue/inhibition
-boundaries with withdrawal; deterministic repeat and exact checkpoint continuation.
-Fixture: reuse M290 recent/remote/other-cue/controlled, fixed seed0, social reward
-task with stand-in evidence1..3, nonsocial taskB target10..10, body10/rate0,
-workspace6, actual A practices4..7, information8 A0/B1000, free9..11.
-Recent perceived gains0,0,0,1000 versus remote1000,0,0,0; equal meanA200/B1000,
-habitA1/2 versus1/16. Both task motives1 at probes (ordinary priority source);
-both routes known available, planned B; no learned S0, no probe reward learning.
-Other-cue removes activation, not stored history. Controlled adopts9, maintains10,
-withdraws11. Recovery8/awake9..11 and other apparatus unchanged.
-Fixed MeanHistory/Residual1/2, precision10/cap16, activation0, D3/Ramp, disuseH4/half.
-Predeclared timed coupling9..11 for reason faces/rounding on governed actor/action/
-task bindings and ties. No setup runs, seed/key search or sampled-winner requirement.
-Require live reward AND other task, actual history-owner reads, both reward candidates
-admitted and identical reward Base200/1000 and1 throughout all free arms.
-Recent alone adds A's other-task origin and ordinary other-goal Base1; remote/
-other-cue add none. Both other-task routes and its planned B must remain live.
-Gate: higher exact native A probability recent than remote at every free probe;
-actual chosen execution Applied; all coupled common draws share raw candidates,
-equal spans share outcomes. Other-cue matches remote receiving probability;
-control removes A9/10, withdrawal restores recent11 without erasing learning.
-Do not claim independent habit necessity within the reward-only origin or compulsion.
-Controlled save8 restores every later state/output/trace/save to natural101;
-independent recent repeat matches complete save8 and terminal.
-Retain M290 reward-quiet controls and M365/M366 privacy through unchanged dependency
-closure; finite original law/domain evidence, source hashes and fixture differences.
-Paths: new fixtures/assembledHabitOverlap.ts and assembledHabitOverlap.test.ts;
-export existing read/step helpers from assembledGeneralHabit.test.ts only.
-No production/formal edits, new knobs, owners, factories, motive or reward law.
-Contracts general-habit0.1/action-reward0.146/reward-experience0.6; L5 unchanged.
-Ledger HABIT/EXP003, MEC001/011..019, CTL009; RO015/010 retained.
-No new cue/source domain, stronger counter-motive, compression or addiction claim.
-Checks: types; anchored four cases/repeat/comparison; finite reconciliation;
-preservation/research/boundary/diff/size. One running validation at a time.
-Limits600s/command,1800s cumulative incl failures/closing;12 paths,20 files/5MiB.
-Retain failures; diagnose/repair within scope. No retuning to force a witness.
-Archive touched large evidence exactly using existing manifest.
-Done: behavioral gate and finite disposition pass; explain reward-only redundancy
-without deleting state or changing laws. Otherwise retain exact blocker, no broadening.
-No new family acceptance or count promotion; E89/P21/N9/U13,21/15/132.
-Remaining12.9 full resistance, substitution coverage, absence/craving/relapse stay open.
+M289's precision 10 / cap 16 implication remains valid within that bounded domain.
+The general-habit path contributes independently while reward already admits A/B:
+equal acquired reward means 200/1000, both task motives 1, actual practice history.
+Recent versus remote history changes A's exact probability from 0 to 55/144 at
+each free probe 9..11, through another task's ordinary origin and reason.
+No habit bonus, new motive, alternate runtime, calibration or production change.
+Other cue removes the effect; inhibition suppresses it at 9/10; withdrawal
+restores 55/144 at 11. Learned history is retained throughout.
+Remote/cue/held controls are Auto with zero draws; no primary matched-roll claim.
+The released control shares four actual draws with recent history.
+Controlled save 8 restores every later state/output/trace/save through natural 101;
+independent recent repeat matches full prefix and terminal bytes.
+Types, four cases, repeat, saved-reader and finite policy/preservation checks pass.
+Retain all failed test assumptions and diagnostics; sources/laws/seed stayed fixed.
+Original M227 alternative laws, M289 domain and M290 witness remain preserved.
+Three test paths only; all production and formal dependencies unchanged.
+Contracts general-habit 0.1 / action-reward 0.146 / reward-experience 0.6 retained.
+Ledger HABIT/EXP003, MEC001/011..019, CTL009; RO015/010 and conditional debts retained.
+No new family/clause acceptance: E89/P21/N9/U13; 21 members / 15 families / 132 clauses.
+## Next bounded item
+Reconcile the full original resistance/control comparison on the current character.
+Declare its card before code, including liveness, actual consumed reasons,
+probability/choice proof and affected epistemic/persistence controls.
+Retain the reward-only overlap as a stated domain limit, not a habit-owner reduction.
+No law swap or new stronger counter-motive/source domain without explicit disposition.
+Broader substitution, absence/craving/relapse and full Family 12.9 remain open.
+Limits remain 3 capabilities / 12 production-test paths / 20 evidence files / 5 MiB,
+600 seconds per command / 1800 cumulative including failures and closing checks.
+One active milestone and one long validation; passing checks end verification.
+No UI or Campaign 4.
 | Registry | Current count |
 |---|---|
 | Research obligations | **0 active / 18 conditional / 0 unowned** |

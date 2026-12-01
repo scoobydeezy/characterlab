@@ -110,3 +110,5 @@ it('retained290: old control exact and promoted reward-only semantic agreement',
  const a=decisions(old.r),c=decisions(fresh.r);expect(c.map(v=>v.probabilities)).toEqual(a.map(v=>v.probabilities));
  put('retained',{oldExact:true,oldTerminal:e.terminal.sha256,old:a,current:c,terminal:pack(fresh.r.save())});
 },560000);
+
+export {brief,through,finish,outputs,rows,projections,fraction};
