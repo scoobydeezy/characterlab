@@ -1,5 +1,5 @@
 # Assembled Character — reconciliation and requirement evidence
-Current candidate0.167;feedback TRUE;21 mapped;accepted12.1@0.167,12.2@0.167,12.3@0.167,12.4@0.167,12.5@0.167,12.6@0.167,12.7@0.167,12.8@0.166,12.14@0.135; final replay open.
+Current candidate0.167;feedback TRUE;21 mapped;accepted12.1@0.167,12.2@0.167,12.3@0.167,12.4@0.167,12.5@0.167,12.6@0.167,12.7@0.167,12.8@0.167,12.14@0.135; final replay open.
 ## Adopted decisions (2026-10-25)
 1. **D1 YES:** S1–S4/A1–A3; M2a authorized; control frozen.
 2. **D2 YES WITH CONDITION:** one reference policy; alternatives cannot close a
