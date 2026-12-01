@@ -11,9 +11,12 @@ import {ExactRational as Q,roundEven} from '../substrate/exactMath';
 import {readFileSync,writeFileSync,existsSync} from 'node:fs';
 // @ts-expect-error Lossless evidence.
 import {deflateRawSync} from 'node:zlib';
-const file='docs/planning/ASSEMBLED_CHARACTER_M293_EVIDENCE.json';
+// @ts-expect-error Evidence package only; never a model selector.
+import {env} from 'node:process';
+const packageName=env.CHARACTER_MEMORY_PACKAGE??'M293';
+const file='docs/planning/ASSEMBLED_CHARACTER_'+packageName+'_EVIDENCE.json';
 const saved=()=>JSON.parse(readFileSync(file,'utf8'));
-const put=(k:string,v:unknown)=>{const e=existsSync(file)?saved():{candidate:'0.167',plan:'73c4f064',remainingSeeds:[4,5,6,7]};expect(e[k]).toBeUndefined();e[k]=v;writeFileSync(file,JSON.stringify(e,null,2)+'\n');};
+const put=(k:string,v:unknown)=>{const e=existsSync(file)?saved():(packageName==='M293'?{candidate:'0.167',plan:'73c4f064',remainingSeeds:[4,5,6,7]}:{candidate:'0.167',production:'133043a5',plan:'8d4b4743',sourcePlan:'73c4f064',cohort:[4,5,6,7]});expect(e[k]).toBeUndefined();e[k]=v;writeFileSync(file,JSON.stringify(e,null,2)+'\n');};
 const pack=(b:Uint8Array)=>({sha256:hash(b),length:b.length,deflateBase64:deflateRawSync(b).toString('base64')});
 const rational=(v:string)=>{const [n,d]=v.split('/').map(BigInt);return Q.of(n,d);};
 const fraction=(v:string)=>{const q=Q.of(BigInt(v),1000n);return q.numerator+'/'+q.denominator;};
@@ -52,7 +55,7 @@ async function arm(seed:number,arm:Arm){
  let done=false;for(let i=0;i<128;i++){const more=await x.run.settleNextInstant();if(restored){expect(await restored.settleNextInstant()).toBe(more);exact(x.run,restored);}if(!more){done=true;break;}}expect(done).toBe(true);expect(x.run.diagnostic()).toBeUndefined();
  const result={registry:hash(x.b.s.registry),initial:hash(x.b.d.initialState),inputs:hash(x.b.d.orderedInputs),header:pack(enc(x.b.header)),seed,arm,acquired,probes,prefix6:seed===0&&arm==='full'?pack(prefix):undefined,restored:!!restored,terminal:pack(x.run.save())};put(seed+'-'+arm,result);return result;
 }
-it.each([0,1,2,3])('pair293_seed%s',async(seed)=>{
+export async function reinforcementPair(seed:number){
  const a=await arm(seed,'full'),b=await arm(seed,'withheld');expect(a.registry).toBe(b.registry);expect(a.initial).toBe(b.initial);
  expect(a.probes[0].resolution).toBe(b.probes[0].resolution);expect(a.probes[0].expression).toBe(b.probes[0].expression);
  expect(fullProbability(a.probes[0].probabilities)).toEqual(['1/2','1/2']);
@@ -65,5 +68,6 @@ it.each([0,1,2,3])('pair293_seed%s',async(seed)=>{
  const choices=a.probes.map(p=>p.chosen),control=b.probes.map(p=>p.chosen),changed=choices.some((v,i)=>v!==control[i]);
  put('pair-'+seed,{shared,firstProbabilityEqual:true,firstResolutionEqual:true,firstExpressionEqual:true,reinforced:first,nextProbability:pa,choices,withheldChoices:control,changed});
  console.info('M293 PAIR PASS',seed,JSON.stringify({shared,pa,choices,control,changed}));
-},560000);
+}
+it.each([0,1,2,3])('pair293_seed%s',reinforcementPair,560000);
 it('repeat293: independent full seed0 prefix and terminal',async()=>{const prior=saved()['0-full'],x=await start(0,'full');await through(x.run,6n);expect(hash(x.run.save())).toBe(prior.prefix6.sha256);await finish(x);expect(hash(x.run.save())).toBe(prior.terminal.sha256);put('repeat',{pass:true,prefix6:prior.prefix6.sha256,terminal:prior.terminal.sha256});},560000);

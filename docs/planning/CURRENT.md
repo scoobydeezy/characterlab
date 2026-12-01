@@ -1,4 +1,4 @@
-# Current work — M364: finish the fixed reinforcement seed cohort
+# Current work — M364 cohort passed; closure pending
 Owner2026-12-01 continuation after M363; base5e1dcebf.
 One shared character; production133043a5/rules0.167 unchanged.
 ## Bounded card before code
@@ -33,7 +33,7 @@ existing lossless manifest/restore path, hash+roundtrip check; no duplicate trac
 Risks: unbound dice, stale state reader, missing motive, feedback learns early or
 withheld arm learns, incomplete run, evidence overwrite. Preserve failures and
 diagnose before targeted rerun; no source/key/seed search or changed acceptance.
-Done: all four pairs and combined0..7 accounting pass, evidence/result committed.
+All four pairs and combined0..7 accounting PASS; preservation/research/boundary/size checks PASS; ready for control receiving.
 Next bounded package reconciles original negative controls before reinforcement
 gate acceptance. No unrelated breadth, UI, autonomous peers or new law/debt closure.
 Scope21/15/132; E88/P21/N10/U13; nine current accepted families unchanged.
