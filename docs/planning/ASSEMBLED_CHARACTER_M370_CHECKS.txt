@@ -1,0 +1,352 @@
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.708s
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 25.638s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCraving.test.ts", "-t", "^craving370 mixed$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ × src/test/assembledCraving.test.ts > craving370 mixed 1876ms
+   → semantic referent requires namespace 1002
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledCraving.test.ts > craving370 mixed
+CanonicalEncodingError: semantic referent requires namespace 1002
+ ❯ Module.validateSemanticReferent src/substrate/referentOrigin.ts:25:41
+     23| export function validateSemanticReferent(value:CanonicalValue):asserts…
+     24|   const referent=id(value);
+     25|   if(referent.namespaceId!==1002n)throw new CanonicalEncodingError('se…
+       |                                         ^
+     26|   validateReferentOrigin(referent.payload);
+     27| }
+ ❯ Module.comparisonAddress src/assembled/comparison.ts:15:132
+ ❯ src/assembled/timedComparison.ts:12:150
+ ❯ canonical src/assembled/timedComparison.ts:12:23
+ ❯ Module.timedComparisonValue src/assembled/timedComparison.ts:16:149
+ ❯ Module.fixture src/test/fixtures/assembledCraving.ts:45:15
+ ❯ src/test/assembledCraving.test.ts:52:22
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 21 skipped (22)
+   Start at  16:55:10
+   Duration  67.09s (transform 3.51s, setup 0ms, collect 64.90s, tests 1.88s, environment 0ms, prepare 104ms)
+
+
+EXIT 1; 67.653s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCraving.test.ts", "-t", "^craving370 mixed$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ × src/test/assembledCraving.test.ts > craving370 mixed 3478ms
+   → identity context missing for opportunity
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledCraving.test.ts > craving370 mixed
+SchedulerContractError: identity context missing for opportunity
+ ❯ Module.invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ Module.compileCharacterInputs src/assembled/inputs.ts:124:74
+ ❯ Module.createCharacterRun src/assembled/character.ts:43:63
+ ❯ Module.start src/test/fixtures/assembledGeneralHabit.ts:36:253
+ ❯ src/test/assembledCraving.test.ts:52:10
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+Serialized Error: { code: 'INVALID_CONFIGURATION', candidateTransitionData: undefined }
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 21 skipped (22)
+   Start at  16:57:58
+   Duration  69.46s (transform 3.46s, setup 0ms, collect 65.65s, tests 3.48s, environment 0ms, prepare 116ms)
+
+
+EXIT 1; 70.007s
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit"]
+
+EXIT 0; 24.691s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCraving.test.ts", "-t", "^craving370 mixed$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ × src/test/assembledCraving.test.ts > craving370 mixed 3476ms
+   → reward: source
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledCraving.test.ts > craving370 mixed
+SchedulerContractError: reward: source
+ ❯ fail src/assembled/rewardExperience.ts:25:37
+     23| export const REWARD_SOURCE=bodyId(1001,'event/assembled-reward-source'…
+     24| const phases=[11n,12n,13n,14n,20n,120n,121n,122n,123n,124n],events=pha…
+     25| const fail=(s:string):never=>{throw new SchedulerContractError('INPUT_…
+       |                                     ^
+     26| const integer=(v:CanonicalValue)=>{const x=uint(v);if(x>1000n)fail('in…
+     27| const time=(v:CanonicalValue)=>{if(typeof v==='boolean'||v.kind!=='sig…
+ ❯ Module.rewardSource src/assembled/rewardExperience.ts:37:409
+ ❯ src/assembled/inputs.ts:197:425
+ ❯ Module.compileCharacterInputs src/assembled/inputs.ts:197:32
+ ❯ Module.createCharacterRun src/assembled/character.ts:43:63
+ ❯ Module.start src/test/fixtures/assembledGeneralHabit.ts:36:253
+ ❯ src/test/assembledCraving.test.ts:52:10
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+Serialized Error: { code: 'INPUT_NOT_ADMITTED', candidateTransitionData: undefined }
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 21 skipped (22)
+   Start at  17:04:27
+   Duration  69.17s (transform 3.45s, setup 0ms, collect 65.37s, tests 3.48s, environment 0ms, prepare 102ms)
+
+
+EXIT 1; 69.726s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCraving.test.ts", "-t", "^craving370 mixed$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ × src/test/assembledCraving.test.ts > craving370 mixed 3729ms
+   → assembled trace requires exact model/run binding
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledCraving.test.ts > craving370 mixed
+SchedulerContractError: assembled trace requires exact model/run binding
+ ❯ Module.compileCharacterTraceBinding src/assembled/traceBinding.ts:37:3256
+
+ ❯ Module.createCharacterRuntime src/assembled/runtime.ts:144:21
+ ❯ Module.createCharacterRun src/assembled/character.ts:43:122
+ ❯ Module.start src/test/fixtures/assembledGeneralHabit.ts:36:253
+ ❯ src/test/assembledCraving.test.ts:52:10
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+Serialized Error: { code: 'INVALID_CONFIGURATION', candidateTransitionData: undefined }
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 21 skipped (22)
+   Start at  17:06:09
+   Duration  70.24s (transform 3.45s, setup 0ms, collect 66.19s, tests 3.73s, environment 0ms, prepare 102ms)
+
+
+EXIT 1; 70.781s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCraving.test.ts", "-t", "^craving370 mixed$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ × src/test/assembledCraving.test.ts > craving370 mixed 9216ms
+   → cognitive record grammar: Need description identity
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledCraving.test.ts > craving370 mixed
+SchedulerContractError: cognitive record grammar: Need description identity
+ ❯ Module.invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ fail src/assembled/codecs.ts:38:36
+ ❯ visit src/assembled/codecs.ts:168:255
+ ❯ validate src/assembled/codecs.ts:181:2
+ ❯ decodeCognitive src/assembled/codecs.ts:188:111
+ ❯ cloneCognitive src/assembled/codecs.ts:189:53
+ ❯ Module.cognitiveRecord src/assembled/codecs.ts:194:9
+ ❯ Object.raw src/assembled/relief.ts:85:17
+ ❯ Object.execute src/assembled/execution.ts:296:36
+ ❯ src/assembled/runtime.ts:304:33
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+Serialized Error: { code: 'INVALID_CONFIGURATION', candidateTransitionData: undefined }
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 21 skipped (22)
+   Start at  17:07:59
+   Duration  74.53s (transform 3.46s, setup 0ms, collect 64.98s, tests 9.22s, environment 0ms, prepare 101ms)
+
+
+EXIT 1; 75.077s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCraving.test.ts", "-t", "^craving370 mixed$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ × src/test/assembledCraving.test.ts > craving370 mixed 9624ms
+   → procedural: execution without current setting
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledCraving.test.ts > craving370 mixed
+SchedulerContractError: procedural: execution without current setting
+ ❯ fail src/assembled/skillExecution.ts:14:37
+
+ ❯ Object.assess src/assembled/skillExecution.ts:33:121
+ ❯ Object.execute src/assembled/body.ts:103:105
+ ❯ src/assembled/runtime.ts:207:23
+ ❯ DeterministicScheduler.#settleNextInstant src/substrate/scheduler.ts:373:26
+ ❯ Object.settleNextInstant src/assembled/character.ts:45:66
+ ❯ src/test/assembledCraving.test.ts:55:298
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+Serialized Error: { code: 'INPUT_NOT_ADMITTED', candidateTransitionData: undefined }
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 22 skipped (23)
+   Start at  17:10:35
+   Duration  75.49s (transform 3.44s, setup 0ms, collect 65.55s, tests 9.63s, environment 0ms, prepare 102ms)
+
+
+EXIT 1; 76.028s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCraving.test.ts", "-t", "^craving370 mixed$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledCraving.test.ts > craving370 mixed
+M370 PASS mixed [{"at":1,"urge":null,"eligible":false,"pA":"0/1"},{"at":2,"urge":null,"eligible":false,"pA":"0/1"},{"at":3,"urge":"1/3","eligible":true,"pA":"1/3"},{"at":4,"urge":"1/6","eligible":true,"pA":"1/2"}] 10
+
+ ✓ src/test/assembledCraving.test.ts > craving370 mixed 99165ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 22 skipped (23)
+   Start at  17:12:29
+   Duration  164.42s (transform 3.44s, setup 0ms, collect 64.88s, tests 99.17s, environment 0ms, prepare 104ms)
+
+
+EXIT 0; 164.950s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCraving.test.ts", "-t", "^craving370 (reliable|ineffective|core comparison)$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledCraving.test.ts > craving370 reliable
+M370 PASS reliable [{"at":1,"urge":null,"eligible":false,"pA":"0/1"},{"at":2,"urge":null,"eligible":false,"pA":"0/1"},{"at":3,"urge":"2/3","eligible":true,"pA":"1/2"},{"at":4,"urge":"1/3","eligible":true,"pA":"1/2"}] 10
+
+ ✓ src/test/assembledCraving.test.ts > craving370 reliable 100271ms
+stdout | src/test/assembledCraving.test.ts > craving370 ineffective
+M370 PASS ineffective [{"at":1,"urge":null,"eligible":false,"pA":"0/1"},{"at":2,"urge":null,"eligible":false,"pA":"0/1"},{"at":3,"urge":"0/1","eligible":false,"pA":"0/1"},{"at":4,"urge":"0/1","eligible":false,"pA":"0/1"}] 10
+
+ ✓ src/test/assembledCraving.test.ts > craving370 ineffective 81557ms
+ × src/test/assembledCraving.test.ts > craving370 core comparison
+   → expected 0 to be greater than 0
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledCraving.test.ts > craving370 core comparison
+AssertionError: expected 0 to be greater than 0
+ ❯ src/test/assembledCraving.test.ts:91:286
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 2 passed | 21 skipped (24)
+   Start at  17:16:01
+   Duration  247.77s (transform 3.45s, setup 0ms, collect 65.57s, tests 181.84s, environment 0ms, prepare 104ms)
+
+
+EXIT 1; 248.328s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCraving.test.ts", "src/test/assembledCravingFinite.test.ts", "-t", "^craving370 (core comparison|repeat and rollback|retained current control|admission and epistemic domains)$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledCraving.test.ts > craving370 repeat and rollback 16888ms
+ ✓ src/test/assembledCraving.test.ts > craving370 retained current control 78658ms
+ ✓ src/test/assembledCraving.test.ts > craving370 core comparison
+ × src/test/assembledCravingFinite.test.ts > craving370 admission and epistemic domains 3431ms
+   → expected [Function] to throw error including 'capacity16' but got 'timed comparison requires declared de…'
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledCravingFinite.test.ts > craving370 admission and epistemic domains
+AssertionError: expected [Function] to throw error including 'capacity16' but got 'timed comparison requires declared de…'
+
+Expected: "capacity16"
+Received: "timed comparison requires declared deliberation"
+
+ ❯ src/test/assembledCravingFinite.test.ts:46:131
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed | 1 passed (2)
+      Tests  1 failed | 3 passed | 27 skipped (31)
+   Start at  17:21:00
+   Duration  226.21s (transform 3.46s, setup 0ms, collect 126.58s, tests 98.98s, environment 0ms, prepare 196ms)
+
+
+EXIT 1; 226.740s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCravingFinite.test.ts", "-t", "^craving370 admission and epistemic domains$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledCravingFinite.test.ts > craving370 admission and epistemic domains 8560ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 6 skipped (7)
+   Start at  17:25:34
+   Duration  73.75s (transform 3.46s, setup 0ms, collect 64.87s, tests 8.56s, environment 0ms, prepare 101ms)
+
+
+EXIT 0; 74.270s
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.580s
+
+$ git diff --cached --check
+
+EXIT 0; 0.045s
+
+$ node scripts/check-git-file-sizes.mjs
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.345s
+
+Preservation/integrity PASS; archives added=[]
+EXIT 0; 0.208s
+
+$ node scripts/check-reference-boundary.mjs
+Reference boundary check passed.
+
+EXIT 0; 3.567s
+
+$ node scripts/check-research-obligations.mjs
+PASS: research obligation references and dispositions {"active":2,"conditional":16,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.487s
+
+$ git diff --cached --check
+
+EXIT 0; 0.060s
+
+$ node scripts/check-git-file-sizes.mjs
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.353s
+
+PASS types/behavior, preservation, boundaries/research and staged checks. Verification 1251.242s +30s closing = 1281.242s/1800; longest 248.328s/600.
