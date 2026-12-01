@@ -1,7 +1,9 @@
-# Current work — M360: repeated agency on the current character
+# Current work — M360 complete: current repeated agency
 Owner2026-12-01 full current12.14 self-approval; basedb4c8b74.
 Production133043a5/rules0.167 unchanged; M356–359 current interference/observer gates pass.
-## Bounded card before code
+M360 PASS: [result](ASSEMBLED_CHARACTER_M360_RESULT.md). Repeated/nonrecipient,
+hidden/admission and full persistence gates pass. Next skill/block factorial.
+## Completed bounded card
 Capabilities: repeated competent blocked attempts retain separate causal episodes;
 A-only later reports preserve all non-A cognition; persistence and reached rollback.
 Port original M199 through M356 receive; one new production/test path:
