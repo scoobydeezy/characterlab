@@ -1,53 +1,37 @@
-# Current work — M362 checks complete; closure pending
-Owner2026-12-01 full current12.14 self-approval; basebf0e8356.
-Production133043a5/rules0.167 unchanged; M356–361 agency/interference gates pass.
-## Bounded card before code
-Capabilities: opportunity lost after frozen choice prevents physical effect while
-prior committed delivery survives later loss; evidence/admission boundaries; persistence.
-Port all five original M200 opportunity gates. Paths: new
-src/test/assembledExecutionOpportunityReceiving.test.ts and
-src/test/fixtures/assembledOpportunityReceiving.ts. No production edits.
-Original nonsocial tasks/body30/cap100/rate10/delivery90@9, importance3/5,
-severity1/2,seed0; actual outcome channel10, available/lost and visible/denied variants.
-Current activation0 and original laws fixed. No cause or learned belief is authored.
-Contracts agency0.3/execution-opportunity0.1/acquisition0.1/current0.167.
-MEC004/015/017/019/022 and all conditional obligations unchanged.
-Explicit self-approved receiving: M356 adds one dormant actuator/procedure for the
-current item domain. Opportunity sources require complete current four-action coverage.
-Append available=true only for that added actuator; preserve every original action/
-availability and all other source fields, ordering/count/parameters/seed. Record
-exact added entries and old/current hashes. Original selected actions must remain
-original throughout; no added actuator may execute. No arbitrary negative input repair.
-Current physical trace uses INTOXICATION_VERSION; source OPPORTUNITY_VERSION and
-intent/expression90 -> world100 -> execution110 remain. Use M359 live capture.
-Current visible outcomes create acquisition-only rows: exact observed-outcome binding,
-absent original scope, no causal sign. Denied outcomes retain absent knowledge.
-Old-model rejection/no-source compatibility use their original55-slot fixtures;
-do not force63-slot current into old schemas. They stay historical controls. M361
-also supplies current no-source competent success. Pass current actionLimit4 to
-current handler/domain controls, preserving the original invalid-input targets.
-Delayed control receiving amendment: saved passing action is protocol-contact-two,
-not the reward action. Keep current reward action delay0 and added row unchanged;
-set delay2 only for original non-reward actions. Require chosen action delay2 in
-both arms, identical complete choice/draws, Queued versus Blocked, and receipt12.
-Retain original all-delayed rejection. No reward association/law/seed/input retuning.
-Predeclare: source-transfer/domain receiving; available/lost full101 with exact
-actual draws/frozen choice and real Applied/Blocked outcome learning; save9/reached
-physical110 fault rollback/repeat/restore all later complete bytes101;
-admission/selected-action/hidden/legacy controls; queued10 delivery12 versus blocked10.
-No delayed receipt is cancelled by later source12; blocked10 never queues.
-Types; each anchored gate once; preservation/research/boundary/diff/size.
-Retain M356–361 unchanged. Save complete current/legacy evidence and all failures.
-Budget600s/command,1800s incl failure/closing;12 paths,20 evidence files/5MiB.
-Risks: incomplete current domain, stale seam or acquisition reader, retroactive
-opportunity, source leakage, replayed committed receipt. Diagnose/repair under
-delegation, retain failed evidence; no tuning, new law or scope reduction.
-Receiving diagnosis after delayed control admission failure: inspect the saved
-passing physical action and current reward constraint once (120s); preserve the
-rejection. Any corrected delayed setup will be declared before its rerun.
-All five behavioral gates and final types PASS; preservation/research/boundary/size checks PASS; ready for finite M363 review. Then finite eight-clause/19 agency/
-13+2 interference acceptance review, with final whole-candidate replay still open.
-21/15/132;E88/P21/N10/U13;9 historical/eight current accepted. No UI/autonomy.
+# Current work — M363: current Family12.14 acceptance
+Owner2026-12-01 full current12.14 under bounded self-approval; base6c933421.
+Production133043a5/model,rules,registry0.167 unchanged. M356–362 behavioral gates pass.
+## Bounded finite review before execution
+Capability: decide full current acceptance of eight clauses using all19 agency
+mappings and13 primary+2 successor interference histories; no new phenomenon.
+Scope fixed21 members/15 families/132 clauses; E88/P21/N10/U13 unchanged.
+Contracts agency-public0.3, interference/acquisition/expectation0.1 and current0.167.
+MEC004/015/017/019/022 and RO010/011/013/014/020 retain their existing dispositions.
+Use M356–362 current receipts and M201/M207 original mapping decisions.
+Compare clause-by-clause behavior/meaning, not full old/current identity equality.
+All current histories keep full calendars; original law alternatives and
+OmniscientCause/SuccessAsIntent counterexamples remain. No final-choice claim
+for appraisal-only gates; competent Auto contrasts are not random coupling.
+Classify donor cognition exclusion, current raw-field receiving, disuse, current
+opportunity coverage and delayed reward-action admission separately; retain failures.
+Check all archive/raw and inner compressed hashes/lengths, current receipt keys,
+successful clocks and reached rollback/repeat/save evidence. Distinguish deliberately
+faulted runs and admission-only stops from completed histories.
+Verify production/formal unchanged since133043a5; frozen factory transitive imports/
+assets unchanged since M2 db0ca7a8. Preserve prior conformance checks; final full
+candidate control replay still required. Hash changed tests/fixtures and original controls.
+Zero production/test edits; only CURRENT, work order, reconciliation, one compact
+result and one finite evidence receipt. Existing archive mechanism only, no framework.
+No simulations or new regression tests. One finite inspection <=120s; total300s
+including preservation/research/boundaries/diff/size/closing;20 files/5MiB.
+Risks: missing inventory, stale version, absent live consumer, unclassified difference,
+archive loss or frozen dependency change. Any real gap blocks affected acceptance;
+diagnose/split within delegated scope rather than narrow the denominator.
+Done: all8/19/13+2 have supported current dispositions, preservation/checks pass,
+existing register says12.14@0.167 and result committed. Nine historical families
+then current; six others and final whole-candidate replay remain open.
+Next only after this task: M293 seeds4..7 and negative-control reconciliation.
+No autonomous peers, UI, reduction, new law/verdict/debt closure or assembly acceptance.
 | Registry | Current count |
 |---|---|
 | Research obligations | **0 active / 18 conditional / 0 unowned** |
