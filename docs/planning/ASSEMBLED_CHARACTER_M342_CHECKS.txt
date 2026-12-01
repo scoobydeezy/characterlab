@@ -1,0 +1,99 @@
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.263s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledIntentionCurrentCarry.test.ts", "-t", "^schedule342 final first nine", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledIntentionCurrentCarry.test.ts > schedule342 final first nine 437444ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 16 skipped (17)
+   Start at  20:57:51
+   Duration  443.25s (transform 3.65s, setup 0ms, collect 5.45s, tests 437.44s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 443.808s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledIntentionCurrentCarry.test.ts", "-t", "^schedule342 final last nine", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledIntentionCurrentCarry.test.ts > schedule342 final last nine 444856ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 16 skipped (17)
+   Start at  21:05:25
+   Duration  450.61s (transform 3.62s, setup 0ms, collect 5.40s, tests 444.86s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 451.176s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledIntentionCurrentCarry.test.ts", "-t", "^schedule342 (continuation|admission|full correspondence|preserved early)", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledIntentionCurrentCarry.test.ts > schedule342 continuation rollback and old version carry 238628ms
+ ✓ src/test/assembledIntentionCurrentCarry.test.ts > schedule342 admission and nonmatching withholding gates 117362ms
+ ✓ src/test/assembledIntentionCurrentCarry.test.ts > schedule342 full correspondence and privacy
+ ✓ src/test/assembledIntentionCurrentCarry.test.ts > schedule342 preserved early counterexample
+
+ Test Files  1 passed (1)
+      Tests  4 passed | 13 skipped (17)
+   Start at  21:13:06
+   Duration  361.84s (transform 3.63s, setup 0ms, collect 5.42s, tests 356.05s, environment 0ms, prepare 104ms)
+
+
+EXIT 0; 362.404s
+
+PASS18histories/144ticks, original hashes and11 unchanged source blobs, privacy, repeat/restore/rollback/admission; boundary/research.
+EXIT 0; 8.938s
+
+PASS 233 lossless blocks/210048454 decoded bytes; production/formal/control trees unchanged at133043a5.
+EXIT 0; 0.560s
+
+Lossless archive: compressed/decoded SHA, length and exact original bytes verified before index removal; originals restored at exact paths.
+[
+  {
+    "path": "docs/planning/ASSEMBLED_CHARACTER_M269_INTENTION_EVIDENCE.json",
+    "bytes": 2834789,
+    "sha256": "3b8f98ad4ec26e3c24bfc39315ad82c58e37ffdded35a0ff69cc150520abc017",
+    "archive": {
+      "path": "evidence-archives/ASSEMBLED_CHARACTER_M269_INTENTION_EVIDENCE.json.gz",
+      "bytes": 2067993,
+      "sha256": "d48c3420f2492f814ec70aa39c4efe6a86ce9143d3d31c1f3f8338362d7a68bf"
+    }
+  },
+  {
+    "path": "docs/planning/ASSEMBLED_CHARACTER_M342_EVIDENCE.json",
+    "bytes": 3320037,
+    "sha256": "656b0536b53ea85184e367593d83d8f0e8ca3c9c47bb66355e6521308120c25b",
+    "archive": {
+      "path": "evidence-archives/ASSEMBLED_CHARACTER_M342_EVIDENCE.json.gz",
+      "bytes": 2429020,
+      "sha256": "0544fb6e67f5f3aaa2a0b7be7e4f7533874e9a659f24039b3a6bfaf09dbef998"
+    }
+  }
+]
+EXIT 0; 0.369s
+
+COMMAND ["node", "--input-type=module", "-e", "import fs from 'node:fs'; import {restoreOne} from './scripts/restore-evidence.mjs'; const names=['M261_EVIDENCE','M269_INTENTION_EVIDENCE','M342_EVIDENCE']; for(const e of JSON.parse(fs.readFileSync('evidence-archives/manifest.json')).files.filter(e=>names.some(n=>e.path.endsWith(n+'.json')))) {await restoreOne(process.cwd(),e,true); console.log('PASS '+e.path);}"]
+PASS docs/planning/ASSEMBLED_CHARACTER_M261_EVIDENCE.json
+PASS docs/planning/ASSEMBLED_CHARACTER_M269_INTENTION_EVIDENCE.json
+PASS docs/planning/ASSEMBLED_CHARACTER_M342_EVIDENCE.json
+
+EXIT 0; 0.220s
+
+COMMAND git diff --cached --check
+EXIT 0; 0.118s
+
+COMMAND npm.cmd run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+EXIT 0; 0.864s
+PASS preservation, document/artifact limits and staged checks. Verification 1292.720s +30s closing = 1322.720s/1800; longest 451.176s/600.
