@@ -1,0 +1,126 @@
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCraving.test.ts", "-t", "^craving370 (unknown|withheld|denied|full)$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledCraving.test.ts > craving370 unknown
+M371 PASS unknown [{"at":1,"urge":null,"eligible":false,"pA":"0/1"},{"at":2,"urge":null,"eligible":false,"pA":"0/1"},{"at":3,"urge":null,"eligible":false,"pA":"0/1"},{"at":4,"urge":null,"eligible":false,"pA":"0/1"}] 10
+
+ ✓ src/test/assembledCraving.test.ts > craving370 unknown 84467ms
+stdout | src/test/assembledCraving.test.ts > craving370 withheld
+M371 PASS withheld [{"at":1,"urge":null,"eligible":false,"pA":"0/1"},{"at":2,"urge":null,"eligible":false,"pA":"0/1"},{"at":3,"urge":null,"eligible":false,"pA":"0/1"},{"at":4,"urge":null,"eligible":false,"pA":"0/1"}] 10
+
+ ✓ src/test/assembledCraving.test.ts > craving370 withheld 80735ms
+stdout | src/test/assembledCraving.test.ts > craving370 denied
+M371 PASS denied [{"at":1,"urge":null,"eligible":false,"pA":"0/1"},{"at":2,"urge":null,"eligible":false,"pA":"0/1"},{"at":3,"urge":null,"eligible":false,"pA":"0/1"},{"at":4,"urge":null,"eligible":false,"pA":"0/1"}] 8
+
+ ✓ src/test/assembledCraving.test.ts > craving370 denied 34630ms
+stdout | src/test/assembledCraving.test.ts > craving370 full
+M371 PASS full [{"at":1,"urge":null,"eligible":false,"pA":"0/1"},{"at":2,"urge":null,"eligible":false,"pA":"0/1"},{"at":3,"urge":"0/1","eligible":false,"pA":"0/1"},{"at":4,"urge":"0/1","eligible":false,"pA":"0/1"}] 10
+
+ ✓ src/test/assembledCraving.test.ts > craving370 full 50277ms
+
+ Test Files  1 passed (1)
+      Tests  4 passed | 20 skipped (24)
+   Start at  17:30:47
+   Duration  314.62s (transform 3.51s, setup 0ms, collect 64.16s, tests 250.11s, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 315.148s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCraving.test.ts", "-t", "^craving370 (noCue|recall|unavailable|restrained)$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledCraving.test.ts > craving370 noCue
+M371 PASS noCue [{"at":1,"urge":null,"eligible":false,"pA":"0/1"},{"at":2,"urge":null,"eligible":false,"pA":"0/1"},{"at":3,"urge":null,"eligible":false,"pA":"0/1"},{"at":4,"urge":null,"eligible":false,"pA":"0/1"}] 10
+
+ ✓ src/test/assembledCraving.test.ts > craving370 noCue 89016ms
+stdout | src/test/assembledCraving.test.ts > craving370 recall
+M371 PASS recall [{"at":1,"urge":null,"eligible":false,"pA":"0/1"},{"at":2,"urge":null,"eligible":false,"pA":"0/1"},{"at":3,"urge":"1/3","eligible":true,"pA":"1/3"},{"at":4,"urge":"1/6","eligible":true,"pA":"1/2"}] 10
+
+ ✓ src/test/assembledCraving.test.ts > craving370 recall 91247ms
+stdout | src/test/assembledCraving.test.ts > craving370 unavailable
+M371 PASS unavailable [{"at":1,"urge":null,"eligible":false,"pA":"0/1"},{"at":2,"urge":null,"eligible":false,"pA":"0/1"},{"at":3,"urge":"1/3","eligible":false,"pA":"0/1"},{"at":4,"urge":"1/6","eligible":false,"pA":"0/1"}] 10
+
+ ✓ src/test/assembledCraving.test.ts > craving370 unavailable 80078ms
+stdout | src/test/assembledCraving.test.ts > craving370 restrained
+M371 PASS restrained [{"at":1,"urge":null,"eligible":false,"pA":"0/1"},{"at":2,"urge":null,"eligible":false,"pA":"0/1"},{"at":3,"urge":"1/3","eligible":false,"pA":"0/1"},{"at":4,"urge":"1/6","eligible":false,"pA":"0/1"}] 10
+
+ ✓ src/test/assembledCraving.test.ts > craving370 restrained 80138ms
+
+ Test Files  1 passed (1)
+      Tests  4 passed | 20 skipped (24)
+   Start at  17:36:47
+   Duration  404.26s (transform 3.40s, setup 0ms, collect 63.41s, tests 340.48s, environment 0ms, prepare 101ms)
+
+
+EXIT 0; 404.785s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCraving.test.ts", "-t", "^craving370 (correction|hidden6|hidden9|falseReports|comparisons)$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledCraving.test.ts > craving370 correction
+M371 PASS correction [{"at":1,"urge":null,"eligible":false,"pA":"0/1"},{"at":2,"urge":null,"eligible":false,"pA":"0/1"},{"at":3,"urge":"1/3","eligible":true,"pA":"1/3"},{"at":4,"urge":"1/9","eligible":true,"pA":"1/2"}] 10
+
+ ✓ src/test/assembledCraving.test.ts > craving370 correction 97266ms
+stdout | src/test/assembledCraving.test.ts > craving370 hidden6
+M371 PASS hidden6 [{"at":1,"urge":null,"eligible":false,"pA":"0/1"},{"at":2,"urge":null,"eligible":false,"pA":"0/1"},{"at":3,"urge":"5/12","eligible":true,"pA":"1/3"},{"at":4,"urge":"1/4","eligible":true,"pA":"1/2"}] 10
+
+ ✓ src/test/assembledCraving.test.ts > craving370 hidden6 89844ms
+stdout | src/test/assembledCraving.test.ts > craving370 hidden9
+M371 PASS hidden9 [{"at":1,"urge":null,"eligible":false,"pA":"0/1"},{"at":2,"urge":null,"eligible":false,"pA":"0/1"},{"at":3,"urge":"5/12","eligible":true,"pA":"1/3"},{"at":4,"urge":"1/4","eligible":true,"pA":"1/2"}] 10
+
+ ✓ src/test/assembledCraving.test.ts > craving370 hidden9 89321ms
+stdout | src/test/assembledCraving.test.ts > craving370 falseReports
+M371 PASS falseReports [{"at":1,"urge":null,"eligible":false,"pA":"0/1"},{"at":2,"urge":null,"eligible":false,"pA":"0/1"},{"at":3,"urge":"1/3","eligible":true,"pA":"1/3"},{"at":4,"urge":"1/6","eligible":true,"pA":"1/2"}] 10
+
+ ✓ src/test/assembledCraving.test.ts > craving370 falseReports 89437ms
+ ✓ src/test/assembledCraving.test.ts > craving370 comparisons
+
+ Test Files  1 passed (1)
+      Tests  5 passed | 19 skipped (24)
+   Start at  17:43:59
+   Duration  429.37s (transform 3.39s, setup 0ms, collect 63.13s, tests 365.88s, environment 0ms, prepare 101ms)
+
+
+EXIT 0; 429.896s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCravingFinite.test.ts", "-t", "^craving370 finite original and native operand matrices$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledCravingFinite.test.ts > craving370 finite original and native operand matrices 1084ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 6 skipped (7)
+   Start at  17:51:41
+   Duration  66.37s (transform 3.48s, setup 0ms, collect 64.97s, tests 1.08s, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 66.895s
+
+Preservation/integrity PASS; archives added=['evidence-archives/ASSEMBLED_CHARACTER_M371_EVIDENCE.json.gz']
+EXIT 0; 0.334s
+
+$ node scripts/check-reference-boundary.mjs
+Reference boundary check passed.
+
+EXIT 0; 3.614s
+
+$ node scripts/check-research-obligations.mjs
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.513s
+
+$ git diff --cached --check
+
+EXIT 0; 0.059s
+
+$ node scripts/check-git-file-sizes.mjs
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.352s
+
+PASS types/behavior, preservation, boundaries/research and staged checks. Verification 1224.596s +30s closing = 1254.596s/1800; longest 429.896s/600.
