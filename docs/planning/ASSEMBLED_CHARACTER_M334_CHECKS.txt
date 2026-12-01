@@ -1,0 +1,106 @@
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit"]
+
+EXIT 0; 24.311s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledGoalRouteCarry.test.ts", "-t", "^goal334 ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledGoalRouteCarry.test.ts > goal334 native main
+M242 main {"row":{"at":2,"goal":1,"route":0,"success":false,"destination":false,"feedback":[],"criterion":[]},"expected":{"at":2,"goal":1,"route":0,"success":false,"destination":false,"feedback":[],"criterion":[]}}
+M242 main {"row":{"at":3,"goal":1,"route":1,"success":false,"destination":false,"feedback":[false],"criterion":[]},"expected":{"at":3,"goal":1,"route":1,"success":false,"destination":false,"feedback":[false],"criterion":[]}}
+M242 main {"row":{"at":4,"goal":1,"route":1,"success":false,"destination":false,"feedback":[false],"criterion":[]},"expected":{"at":4,"goal":1,"route":1,"success":false,"destination":false,"feedback":[false],"criterion":[]}}
+M242 main {"row":{"at":5,"goal":1,"route":2,"success":false,"destination":false,"feedback":[false],"criterion":[]},"expected":{"at":5,"goal":1,"route":2,"success":false,"destination":false,"feedback":[false],"criterion":[]}}
+M242 main {"row":{"at":6,"goal":1,"route":0,"success":false,"destination":false,"feedback":[],"criterion":[]},"expected":{"at":6,"goal":1,"route":0,"success":false,"destination":false,"feedback":[],"criterion":[]}}
+M242 main {"row":{"at":7,"goal":2,"route":2,"success":true,"destination":true,"feedback":[true],"criterion":[true]},"expected":{"at":7,"goal":2,"route":2,"success":true,"destination":true,"feedback":[true],"criterion":[true]}}
+M242 main {"row":{"at":8,"goal":2,"route":0,"success":false,"destination":false,"feedback":[],"criterion":[]},"expected":{"at":8,"goal":2,"route":0,"success":false,"destination":false,"feedback":[],"criterion":[]}}
+
+ ✓ src/test/assembledGoalRouteCarry.test.ts > goal334 native main 96903ms
+stdout | src/test/assembledGoalRouteCarry.test.ts > goal334 native noOutcome
+M242 noOutcome {"row":{"at":2,"goal":1,"route":0,"success":false,"destination":false,"feedback":[],"criterion":[]},"expected":{"at":2,"goal":1,"route":0,"success":false,"destination":false,"feedback":[],"criterion":[]}}
+M242 noOutcome {"row":{"at":3,"goal":1,"route":1,"success":false,"destination":false,"feedback":[],"criterion":[]},"expected":{"at":3,"goal":1,"route":1,"success":false,"destination":false,"feedback":[],"criterion":[]}}
+M242 noOutcome {"row":{"at":4,"goal":1,"route":1,"success":false,"destination":false,"feedback":[],"criterion":[]},"expected":{"at":4,"goal":1,"route":1,"success":false,"destination":false,"feedback":[],"criterion":[]}}
+
+ ✓ src/test/assembledGoalRouteCarry.test.ts > goal334 native noOutcome 12983ms
+stdout | src/test/assembledGoalRouteCarry.test.ts > goal334 native hiddenSuccess
+M242 hiddenSuccess {"row":{"at":2,"goal":1,"route":0,"success":false,"destination":false,"feedback":[],"criterion":[]},"expected":{"at":2,"goal":1,"route":0,"success":false,"destination":false,"feedback":[],"criterion":[]}}
+M242 hiddenSuccess {"row":{"at":3,"goal":1,"route":1,"success":true,"destination":true,"feedback":[],"criterion":[]},"expected":{"at":3,"goal":1,"route":1,"success":true,"destination":true,"feedback":[],"criterion":[]}}
+M242 hiddenSuccess {"row":{"at":4,"goal":1,"route":1,"success":true,"destination":true,"feedback":[],"criterion":[]},"expected":{"at":4,"goal":1,"route":1,"success":true,"destination":true,"feedback":[],"criterion":[]}}
+
+ ✓ src/test/assembledGoalRouteCarry.test.ts > goal334 native hiddenSuccess 13185ms
+stdout | src/test/assembledGoalRouteCarry.test.ts > goal334 native expiry
+M242 expiry {"row":{"at":2,"goal":1,"route":0,"success":false,"destination":false,"feedback":[],"criterion":[]},"expected":{"at":2,"goal":1,"route":0,"success":false,"destination":false,"feedback":[],"criterion":[]}}
+M242 expiry {"row":{"at":3,"goal":1,"route":1,"success":false,"destination":false,"feedback":[false],"criterion":[]},"expected":{"at":3,"goal":1,"route":1,"success":false,"destination":false,"feedback":[false],"criterion":[]}}
+M242 expiry {"row":{"at":4,"goal":1,"route":0,"success":false,"destination":false,"feedback":[],"criterion":[]},"expected":{"at":4,"goal":1,"route":0,"success":false,"destination":false,"feedback":[],"criterion":[]}}
+
+ ✓ src/test/assembledGoalRouteCarry.test.ts > goal334 native expiry 11234ms
+stdout | src/test/assembledGoalRouteCarry.test.ts > goal334 native denied
+M242 denied {"row":{"at":2,"goal":1,"route":0,"success":false,"destination":false,"feedback":[],"criterion":[]},"expected":{"at":2,"goal":1,"route":0,"success":false,"destination":false,"feedback":[],"criterion":[]}}
+M242 denied {"row":{"at":3,"goal":1,"route":0,"success":false,"destination":false,"feedback":[],"criterion":[]},"expected":{"at":3,"goal":1,"route":0,"success":false,"destination":false,"feedback":[],"criterion":[]}}
+M242 denied {"row":{"at":4,"goal":1,"route":0,"success":false,"destination":false,"feedback":[],"criterion":[]},"expected":{"at":4,"goal":1,"route":0,"success":false,"destination":false,"feedback":[],"criterion":[]}}
+M242 denied {"row":{"at":5,"goal":1,"route":2,"success":false,"destination":false,"feedback":[false],"criterion":[]},"expected":{"at":5,"goal":1,"route":2,"success":false,"destination":false,"feedback":[false],"criterion":[]}}
+
+ ✓ src/test/assembledGoalRouteCarry.test.ts > goal334 native denied 12886ms
+stdout | src/test/assembledGoalRouteCarry.test.ts > goal334 native noDisplay
+M242 noDisplay {"row":{"at":2,"goal":1,"route":0,"success":false,"destination":false,"feedback":[],"criterion":[]},"expected":{"at":2,"goal":1,"route":0,"success":false,"destination":false,"feedback":[],"criterion":[]}}
+M242 noDisplay {"row":{"at":3,"goal":1,"route":0,"success":false,"destination":false,"feedback":[],"criterion":[]},"expected":{"at":3,"goal":1,"route":0,"success":false,"destination":false,"feedback":[],"criterion":[]}}
+M242 noDisplay {"row":{"at":4,"goal":1,"route":0,"success":false,"destination":false,"feedback":[],"criterion":[]},"expected":{"at":4,"goal":1,"route":0,"success":false,"destination":false,"feedback":[],"criterion":[]}}
+M242 noDisplay {"row":{"at":5,"goal":1,"route":2,"success":false,"destination":false,"feedback":[false],"criterion":[]},"expected":{"at":5,"goal":1,"route":2,"success":false,"destination":false,"feedback":[false],"criterion":[]}}
+
+ ✓ src/test/assembledGoalRouteCarry.test.ts > goal334 native noDisplay 12880ms
+stdout | src/test/assembledGoalRouteCarry.test.ts > goal334 native duplicate
+M242 duplicate {"row":{"at":2,"goal":1,"route":0,"success":false,"destination":false,"feedback":[],"criterion":[]},"expected":{"at":2,"goal":1,"route":0,"success":false,"destination":false,"feedback":[],"criterion":[]}}
+M242 duplicate {"row":{"at":3,"goal":1,"route":1,"success":false,"destination":false,"feedback":[false],"criterion":[]},"expected":{"at":3,"goal":1,"route":1,"success":false,"destination":false,"feedback":[false],"criterion":[]}}
+M242 duplicate {"row":{"at":4,"goal":1,"route":1,"success":false,"destination":false,"feedback":[false],"criterion":[]},"expected":{"at":4,"goal":1,"route":1,"success":false,"destination":false,"feedback":[false],"criterion":[]}}
+
+ ✓ src/test/assembledGoalRouteCarry.test.ts > goal334 native duplicate 13656ms
+stdout | src/test/assembledGoalRouteCarry.test.ts > goal334 native noAdoption
+M242 noAdoption {"row":{"at":2,"goal":0,"route":0,"success":false,"destination":false,"feedback":[],"criterion":[]},"expected":{"at":2,"goal":0,"route":0,"success":false,"destination":false,"feedback":[],"criterion":[]}}
+M242 noAdoption {"row":{"at":3,"goal":0,"route":0,"success":false,"destination":false,"feedback":[],"criterion":[]},"expected":{"at":3,"goal":0,"route":0,"success":false,"destination":false,"feedback":[],"criterion":[]}}
+M242 noAdoption {"row":{"at":4,"goal":0,"route":0,"success":false,"destination":false,"feedback":[],"criterion":[]},"expected":{"at":4,"goal":0,"route":0,"success":false,"destination":false,"feedback":[],"criterion":[]}}
+
+ ✓ src/test/assembledGoalRouteCarry.test.ts > goal334 native noAdoption 6092ms
+ ✓ src/test/assembledGoalRouteCarry.test.ts > goal334 privacy and preservation 3695ms
+ ✓ src/test/assembledGoalRouteCarry.test.ts > goal334 repeat and continuation 69817ms
+
+ Test Files  1 passed (1)
+      Tests  10 passed | 11 skipped (21)
+   Start at  18:21:11
+   Duration  259.16s (transform 3.67s, setup 0ms, collect 5.47s, tests 253.33s, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 259.724s
+
+PASS 41 lossless blocks/13119842 decoded bytes; production/formal/control trees unchanged at133043a5.
+EXIT 0; 0.095s
+
+COMMAND ["npm.cmd", "run", "check:boundaries"]
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 3.786s
+
+COMMAND ["npm.cmd", "run", "check:research"]
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.875s
+
+COMMAND git diff --cached --check
+EXIT 0; 0.054s
+
+COMMAND npm.cmd run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+EXIT 0; 0.855s
+PASS preservation, document/artifact limits and staged checks. Verification 292.700s +30s closing = 322.700s/1800; longest 259.724s/600.
