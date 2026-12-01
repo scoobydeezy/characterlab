@@ -1,0 +1,100 @@
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledInterferenceReceiving.test.ts", "-t", "^currentInterference (denied report|unobserved opportunity)", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledInterferenceReceiving.test.ts > currentInterference denied report content preserves Unknown
+currentInterference withheld/withheldChanged PASS current0.167 three real failures; live prior-only appraisal; exact unique episode supports; original four-law projections; full101; whole safe state/output/history/presentation/draw privacy
+
+ ✓ src/test/assembledInterferenceReceiving.test.ts > currentInterference denied report content preserves Unknown 164654ms
+stdout | src/test/assembledInterferenceReceiving.test.ts > currentInterference unobserved opportunity leaves reports unbound
+currentInterference noOpportunity PASS current0.167 three real failures; live prior-only appraisal; exact unique episode supports; original four-law projections; full101
+
+ ✓ src/test/assembledInterferenceReceiving.test.ts > currentInterference unobserved opportunity leaves reports unbound 73891ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 12 skipped (14)
+   Start at  09:47:06
+   Duration  303.79s (transform 3.64s, setup 0ms, collect 64.85s, tests 238.55s, environment 0ms, prepare 104ms)
+
+
+EXIT 0; 304.321s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledInterferenceReceiving.test.ts", "-t", "^currentInterference (contrary correction|successor receipts)", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledInterferenceReceiving.test.ts > currentInterference contrary correction changes only later appraisal
+currentInterference correction PASS current0.167 three real failures; live prior-only appraisal; exact unique episode supports; original four-law projections; full101
+
+ ✓ src/test/assembledInterferenceReceiving.test.ts > currentInterference contrary correction changes only later appraisal 84730ms
+stdout | src/test/assembledInterferenceReceiving.test.ts > currentInterference successor receipts preserve three episode weighting
+currentInterference successorDuplicate/successorRepeat PASS current0.167 three real failures; live prior-only appraisal; exact unique episode supports; original four-law projections; full101
+
+ ✓ src/test/assembledInterferenceReceiving.test.ts > currentInterference successor receipts preserve three episode weighting 160485ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 12 skipped (14)
+   Start at  09:52:19
+   Duration  309.94s (transform 3.59s, setup 0ms, collect 64.35s, tests 245.22s, environment 0ms, prepare 101ms)
+
+
+EXIT 0; 310.474s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledInterferenceReceiving.test.ts", "-t", "^currentInterference primary terminal", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledInterferenceReceiving.test.ts > currentInterference primary terminal receipts cannot revise same instant appraisal
+currentInterference duplicate/repeat PASS current0.167 three real failures; live prior-only appraisal; exact unique episode supports; original four-law projections; full101
+
+ ✓ src/test/assembledInterferenceReceiving.test.ts > currentInterference primary terminal receipts cannot revise same instant appraisal 165318ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 13 skipped (14)
+   Start at  09:59:37
+   Duration  230.38s (transform 3.61s, setup 0ms, collect 64.67s, tests 165.32s, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 230.921s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledInterferenceReceiving.test.ts", "-t", "^currentInterference late correction rollback", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledInterferenceReceiving.test.ts > currentInterference late correction rollback and exact continuation preserve acquired episodes
+currentInterference CONTINUATION PASS independent repeat/save15; reached correction16 learning140 rollback; restored every later complete state/output/trace/save/identity/history/presentation byte101.
+
+ ✓ src/test/assembledInterferenceReceiving.test.ts > currentInterference late correction rollback and exact continuation preserve acquired episodes 224752ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 13 skipped (14)
+   Start at  10:03:39
+   Duration  289.98s (transform 3.60s, setup 0ms, collect 64.79s, tests 224.75s, environment 0ms, prepare 110ms)
+
+
+EXIT 0; 290.523s
+
+Preservation/integrity PASS; archives added=['evidence-archives/ASSEMBLED_CHARACTER_M357_EVIDENCE.json.gz']
+EXIT 0; 0.341s
+
+$ node scripts/check-reference-boundary.mjs
+Reference boundary check passed.
+
+EXIT 0; 3.678s
+
+$ node scripts/check-research-obligations.mjs
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.571s
+
+$ git diff --cached --check
+
+EXIT 0; 0.041s
+
+$ node scripts/check-git-file-sizes.mjs
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.345s
+
+PASS types/behavior, preservation, boundaries/research and staged checks. Verification 1144.215s +30s closing = 1174.215s/1800; longest 310.474s/600.

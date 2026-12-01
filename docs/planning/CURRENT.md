@@ -1,8 +1,11 @@
-# Current work — M357: current interference corrections and continuation
+# Current work — M357 complete: current interference corrections
 Owner2026-12-01 full current12.14 self-approval. Base1e6059c0;
 production133043a5/rules0.167 unchanged. M356 four core histories passed.
 
-## Bounded card before execution
+M357 PASS: [result](ASSEMBLED_CHARACTER_M357_RESULT.md). All eight histories and
+reached rollback/exact continuation pass. Next context/goal/witness controls.
+
+## Completed bounded card
 Capabilities: denied/missing evidence remains Unknown; later correction and unique
 receipt grouping change only later appraisal; reached rollback and exact continuation.
 Run remaining M205 histories through the M356 receiving port, without code changes:
