@@ -1,0 +1,153 @@
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+src/test/assembledExecutionOpportunityReceiving.test.ts(29,299): error TS2345: Argument of type '(value: CanonicalValue) => string' is not assignable to parameter of type '(value: readonly CanonicalValue[], index: number, array: (readonly CanonicalValue[])[]) => string'.
+  Types of parameters 'value' and 'value' are incompatible.
+    Type 'readonly CanonicalValue[]' is not assignable to type 'CanonicalValue'.
+      Property 'kind' is missing in type 'readonly CanonicalValue[]' but required in type '{ readonly kind: "map"; readonly entries: readonly (readonly [CanonicalValue, CanonicalValue])[]; }'.
+
+EXIT 2; 25.148s
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.795s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledExecutionOpportunityReceiving.test.ts", "-t", "^currentOpportunity (opportunity transfer|lost opportunity)", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledExecutionOpportunityReceiving.test.ts > currentOpportunity lost opportunity prevents a competent chosen effect and ordinary outcome learning follows
+currentOpportunity CONNECTION PASS same actual decision/intent/expression/plan/attempt/protocol acknowledgement/intrinsic skill; world source100 after frozen choice changes body Applied->Blocked and authentic performance observation/learning1->0; full101.
+
+ ✓ src/test/assembledExecutionOpportunityReceiving.test.ts > currentOpportunity lost opportunity prevents a competent chosen effect and ordinary outcome learning follows 69699ms
+stdout | src/test/assembledExecutionOpportunityReceiving.test.ts > currentOpportunity opportunity transfer preserves every original source
+currentOpportunity SCHEMA PASS original55-slot control and every original source operand/seed/parameter preserved; one explicit inert current actuator coverage entry, current63-slot admission, incomplete old coverage rejects.
+
+ ✓ src/test/assembledExecutionOpportunityReceiving.test.ts > currentOpportunity opportunity transfer preserves every original source 4010ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 8 skipped (10)
+   Start at  11:36:09
+   Duration  140.17s (transform 3.55s, setup 0ms, collect 66.12s, tests 73.71s, environment 0ms, prepare 106ms)
+
+
+EXIT 0; 140.710s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledExecutionOpportunityReceiving.test.ts", "-t", "^currentOpportunity full continuation", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledExecutionOpportunityReceiving.test.ts > currentOpportunity full continuation and reached physical fault preserve atomicity
+currentOpportunity CONTINUATION PASS repeat/public save9/recovery all later complete state/output/trace/save/identity/history/player bytes through101; reached110 lost opportunity fault atomic.
+
+ ✓ src/test/assembledExecutionOpportunityReceiving.test.ts > currentOpportunity full continuation and reached physical fault preserve atomicity 108719ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 9 skipped (10)
+   Start at  11:38:47
+   Duration  174.36s (transform 3.51s, setup 0ms, collect 65.28s, tests 108.72s, environment 0ms, prepare 111ms)
+
+
+EXIT 0; 174.893s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledExecutionOpportunityReceiving.test.ts", "-t", "^currentOpportunity admission privacy", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledExecutionOpportunityReceiving.test.ts > currentOpportunity admission privacy selected-action scope and old-version compatibility
+currentOpportunity BOUNDARIES PASS phase/time/holder/action/coverage/duplicate/dependencies/old version/source authentication reject; nonselected loss and absent source preserve effects; hidden outcome unknown; no actor witness; full101.
+
+ ✓ src/test/assembledExecutionOpportunityReceiving.test.ts > currentOpportunity admission privacy selected-action scope and old-version compatibility 187705ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 9 skipped (10)
+   Start at  11:41:55
+   Duration  252.85s (transform 3.49s, setup 0ms, collect 64.74s, tests 187.71s, environment 0ms, prepare 101ms)
+
+
+EXIT 0; 253.381s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledExecutionOpportunityReceiving.test.ts", "-t", "^currentOpportunity opportunity loss blocks queue", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ × src/test/assembledExecutionOpportunityReceiving.test.ts > currentOpportunity opportunity loss blocks queue creation but not a prior committed delayed receipt 5049ms
+   → reward action/task/habit association
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledExecutionOpportunityReceiving.test.ts > currentOpportunity opportunity loss blocks queue creation but not a prior committed delayed receipt
+SchedulerContractError: reward action/task/habit association
+ ❯ Module.invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ Module.compileCharacterModel src/assembled/model.ts:412:285
+ ❯ Module.prepareCharacterModel src/assembled/character.ts:28:110
+ ❯ Module.create src/test/fixtures/assembledDecisionCurrent.ts:61:85
+ ❯ create src/test/assembledExecutionOpportunityReceiving.test.ts:26:51
+ ❯ src/test/assembledExecutionOpportunityReceiving.test.ts:119:10
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+Serialized Error: { code: 'INVALID_CONFIGURATION', candidateTransitionData: undefined }
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 9 skipped (10)
+   Start at  11:46:16
+   Duration  69.58s (transform 3.49s, setup 0ms, collect 64.22s, tests 5.05s, environment 0ms, prepare 103ms)
+
+
+EXIT 1; 70.123s
+
+$ ["node", "--input-type=module", "-e", "import fs from 'node:fs';import zlib from 'node:zlib';import {createServer} from 'vite';import {ViteNodeServer} from 'vite-node/server';import {ViteNodeRunner} from 'vite-node/client';\nconst server=await createServer({server:{middlewareMode:true}});try{const vs=new ViteNodeServer(server),r=new ViteNodeRunner({root:server.config.root,base:server.config.base,fetchModule:id=>vs.fetchModule(id),resolveId:(id,importer)=>vs.resolveId(id,importer)});const {decodeCognitive}=await r.executeFile('src/assembled/codecs.ts');\nconst path='docs/planning/ASSEMBLED_CHARACTER_M362_EVIDENCE.json',e=JSON.parse(fs.readFileSync(path,'utf8')),k=Object.keys(e).find(k=>k.startsWith('currentOpportunity lost opportunity')&&k.endsWith('-0')),saved=decodeCognitive(new Uint8Array(zlib.inflateRawSync(Buffer.from(e[k].terminal.deflateBase64,'base64')))),os=saved.fields.get(12n).items,effects=os.filter(v=>v?.kind==='list'&&v.items[0]?.value==='assembled-action-body/0.1');const selected=effects.map(v=>({action:v.items[3],status:v.items[5]}));console.log(JSON.stringify({key:k,selected},(_,v)=>typeof v==='bigint'?v.toString():v));e['delay-admission-diagnosis']={failure:'reward action/task/habit association',sourceSave:e[k].terminal.sha256,selected};fs.writeFileSync(path,JSON.stringify(e,(_,v)=>typeof v==='bigint'?v.toString():v,2)+'\\n');}finally{await server.close();}"]
+{"key":"currentOpportunity lost opportunity prevents a competent chosen effect and ordinary outcome learning follows-0","selected":[{"action":{"kind":"typedIdentifier","namespaceId":"1027","payload":{"kind":"text","value":"definition/protocol-contact-two"}},"status":{"kind":"text","value":"Applied"}}]}
+
+EXIT 0; 38.823s
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.663s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledExecutionOpportunityReceiving.test.ts", "-t", "^currentOpportunity opportunity loss blocks queue", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledExecutionOpportunityReceiving.test.ts > currentOpportunity opportunity loss blocks queue creation but not a prior committed delayed receipt
+currentOpportunity DELAY PASS fixed delay2: blocked10 never queues/receives; unblocked10 receipt still arrives12 despite a new opportunity loss12. Same original choice, full101.
+
+ ✓ src/test/assembledExecutionOpportunityReceiving.test.ts > currentOpportunity opportunity loss blocks queue creation but not a prior committed delayed receipt 67297ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 9 skipped (10)
+   Start at  11:51:11
+   Duration  132.71s (transform 3.51s, setup 0ms, collect 65.07s, tests 67.30s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 133.241s
+
+Preservation/integrity PASS; archives added=['evidence-archives/ASSEMBLED_CHARACTER_M362_EVIDENCE.json.gz']
+EXIT 0; 0.263s
+
+$ node scripts/check-reference-boundary.mjs
+Reference boundary check passed.
+
+EXIT 0; 3.525s
+
+$ node scripts/check-research-obligations.mjs
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.484s
+
+$ git diff --cached --check
+
+EXIT 0; 0.041s
+
+$ node scripts/check-git-file-sizes.mjs
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.346s
+
+PASS types/behavior, preservation, boundaries/research and staged checks. Verification 893.436s +30s closing = 923.436s/1800; longest 253.381s/600.
