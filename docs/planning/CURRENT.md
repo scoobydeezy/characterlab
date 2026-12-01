@@ -1,39 +1,38 @@
-# Current work — M357 complete: current interference corrections
-Owner2026-12-01 full current12.14 self-approval. Base1e6059c0;
-production133043a5/rules0.167 unchanged. M356 four core histories passed.
-
-M357 PASS: [result](ASSEMBLED_CHARACTER_M357_RESULT.md). All eight histories and
-reached rollback/exact continuation pass. Next context/goal/witness controls.
-
-## Completed bounded card
-Capabilities: denied/missing evidence remains Unknown; later correction and unique
-receipt grouping change only later appraisal; reached rollback and exact continuation.
-Run remaining M205 histories through the M356 receiving port, without code changes:
-withheld/withheldChanged, noOpportunity, correction, successorDuplicate/Repeat,
-primary duplicate/repeat. Retain main/hidden/clear/blocked evidence without rerun.
-Original1..8 -> native10..17, three taskB/route1 attempts10/12/14; body30/cap100/
-rate10/delivery90@9; importance3/5,severity1/2,K0/difficulty1,no practice, seed0.
-Current activation0, same world/source/parameter bytes and original permissions.
-M356 preserves original S0 knowledge, adding only required physical bindings.
-Contracts agency0.3/interference0.1/acquisition0.1, current0.167; same MEC/RO limits.
-Checks: denied/noOpportunity; correction/successor; primary terminal cases; reached
-correction16 learning rollback with repeat/save15 and every later complete byte101.
-Each keeps original live execution, actual observed outcomes, exact acquisition/
-receipt binding, four-law captured-input comparator and prior-only query assertions.
-Duplicate cannot add a source; a new source cannot become another episode. Terminal
-receipts cannot revise same-instant appraisal. Missing observed outcomes stay unbound.
-Preserve whole safe-state/output/history/presentation/draw privacy for denied contents.
-No new random-choice or cross-version coupling claim. Source/classification unchanged.
-No production/test edit planned; existing M356 types retained (unchanged dependencies).
-Only CURRENT/result/evidence and existing lossless manifest/attributes as needed.
-Budget600s/command,1800s cumulative incl failures/closing;20 files/5MiB,
-3 capabilities/12 production-test paths. Split before exhaustion, no scope reduction.
-Risks: late evidence accidentally reaches earlier query, dedup/episode pooling,
-rollback leaks, stale byte reader. Diagnose only actual failures; preserve originals.
-Done: all eight remaining histories and transaction proof pass, result committed,
-stop verification. Then missing/other context and witness controls precede the
-19 agency mappings and finite eight-clause family acceptance. No UI or autonomy.
-21/15/132;E88/P21/N10/U13;9 historical/eight current accepted families.
+# Current work — M358: context and direct witness on current agency
+Owner2026-12-01 full current12.14 self-approval; production133043a5/rules0.167.
+M356/M357 retain twelve core interference histories and correction persistence.
+## Bounded card before code
+Capabilities: acquired scope remains fixed; goals scale appraisal without changing
+evidence; same-instant acquisition/direct witness commits atomically and restores.
+Port original M204 gates unchanged through M356 receive; one new test path:
+src/test/assembledInterferenceScopeReceiving.test.ts. No production or fixture edit.
+Original nonsocial taskB/route1, attempts10/12/14, reports11/13/15, body30/cap100/
+rate10/delivery90@9, importance3/5,severity1/2,K0/difficulty1,no practice,seed0.
+Current activation0. Only original scope/goal/source variants differ; no new tuning.
+Original source/parameter/seed bytes and initial knowledge exact; existing current
+physical bindings only. Contracts acquisition0.1/agency0.3/current0.167,
+MEC004/015/017/019/022 and all conditional obligations retain their dispositions.
+Predeclared: main/otherContext/goalZero; noContext/hidden/recovery;
+witness acquisition10, repeat/save12, reached acquisition14 rollback and restore101.
+Main is needed as the new goalZero journal control, not a redundant replay.
+Five live prior-only appraisals, three actual failed executions and observed outcomes,
+exact scope/unique supports; captured eight frames versus original four laws.
+NoContext remains Unknown after later context; different acquisition scope is excluded.
+GoalZero has identical journal/expectation but zero goal-scaled appraisal.
+Denied hidden cause preserves complete safe state/output/history/presentation/draws.
+Direct witness and acquisition share one knowledge patch; every later complete
+state/output/trace/save/identity/history/presentation byte matches restored run.
+Negative gates: no causal sign from outcome alone, immutable acquisition,
+foreign owner/path, forged support, malformed context/input, legacy journal boundary.
+Modern receivingRecord replaces old expression reader only; no assertion reduction.
+Checks: types; each of three anchored original tests separately; preservation,
+research, reference boundary, diff/size. Retain completed M356/M357 without rerun.
+Budget600s/command,1800s incl failures/closing;12 paths,20 evidence files/5MiB.
+Risks: stale shape reader, incorrect scope recovery, lost witness patch, rollback.
+Repair diagnosed representation bugs only; preserve failures, no law/scope change.
+Done: all three groups pass through101, raw terminal evidence preserved and result
+committed. Then current observer/physical agency gates and finite eight-clause review.
+21/15/132;E88/P21/N10/U13;9 historical/eight current accepted families. No UI/autonomy.
 | Registry | Current count |
 |---|---|
 | Research obligations | **0 active / 18 conditional / 0 unowned** |
