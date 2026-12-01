@@ -1,0 +1,164 @@
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 25.494s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledWorkspaceControlCarry.test.ts", "-t", "^family341 workspace", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ × src/test/assembledWorkspaceControlCarry.test.ts > family341 workspace capacity distraction protection and reminder 37428ms
+   → expected { …(9) } to deeply equal { …(9) }
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledWorkspaceControlCarry.test.ts > family341 workspace capacity distraction protection and reminder
+AssertionError: expected { …(9) } to deeply equal { …(9) }
+
+- Expected
++ Received
+
+  Object {
+    "delta": "activation0; unchanged61 normalized slots; empty BENEFIT/COUNT; original legacy WORK timing",
+    "initial": "d58eb9e9847c361f8d8c175f45a3a7f78b7a23751dec08ca9084b43c42640c6f",
+-   "inputs": "b4581cf83d3054706fe31e5fbe5bdf44fb0d0ab96b6cfbad35b832510906f1f6",
++   "inputs": "5aead6559d5020caa21bce77a563c849b6933ffc418dce7d83d9e30860ef6855",
+    "parameters": "b0955535cb7e5deedfeb142c17466a5ac83943392f845395636b822320a5a168",
+    "priorRegistry": "a10e50dfff63a5dd8f3a6d101c16cf21795e3871bc8f62a2a63b682851789f04",
+    "priorRules": "rules/assembled-character/0.159-candidate",
+    "registry": "ea5a0e3648bdc8f99dfa6e0f6f8f309cb9b03f224d9f2ec664d94931d94ed55b",
+    "rules": "rules/assembled-character/0.167-candidate",
+    "seed": "66687aadf862bd776c8fc18b8e9f8e20089714856ee233b3902a591d0d5f2925",
+  }
+
+ ❯ store src/test/assembledWorkspaceControlCarry.test.ts:25:23
+     23| const originals=[originalFile,activationFile].map(path=>{const bytes=r…
+     24| const store=(k:string,v:any)=>{v=JSON.parse(JSON.stringify(v,(_k,x)=>t…
+     25|  if(e[k])expect(e[k]).toEqual(v);else{e[k]=v;writeFileSync(file,JSON.s…
+       |                       ^
+     26|  if(k.endsWith('-gate'))for(const prior of originals){expect(prior.dat…
+     27| };
+ ❯ start src/test/assembledWorkspaceControlCarry.test.ts:29:111
+ ❯ src/test/assembledWorkspaceControlCarry.test.ts:43:49
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 14 skipped (15)
+   Start at  20:44:21
+   Duration  102.60s (transform 3.65s, setup 0ms, collect 64.81s, tests 37.43s, environment 0ms, prepare 106ms)
+
+
+EXIT 1; 103.190s
+
+Diagnosed test-only receipt key collision: different distraction inputs legitimately share one registry. Key now includes original inputs and S0 hashes; failed first mapping and snapshot remain. No scenario/law/assertion change. Rerun the failed five-arm gate; other gates not yet run.
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledWorkspaceControlCarry.test.ts", "-t", "^family341 workspace", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledWorkspaceControlCarry.test.ts > family341 workspace capacity distraction protection and reminder
+M341 workspace five arms: selection, live reasons, probability, retained goal, cue and expiry PASS
+
+ ✓ src/test/assembledWorkspaceControlCarry.test.ts > family341 workspace capacity distraction protection and reminder 93415ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 14 skipped (15)
+   Start at  20:46:28
+   Duration  158.89s (transform 3.65s, setup 0ms, collect 65.06s, tests 93.42s, environment 0ms, prepare 107ms)
+
+
+EXIT 0; 159.466s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledWorkspaceControlCarry.test.ts", "-t", "^family341 workspace", "^family341 (acquired|rumination|performance)", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+
+EXIT 1; 31.783s
+Command construction error: remaining-test filter was inserted at the worker flag index. Stopped during collection before any repeated test completed. Original command/output/time retained; correct filter at argument5, all original worker flags restored.
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledWorkspaceControlCarry.test.ts", "-t", "^family341 (acquired|rumination|performance)", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledWorkspaceControlCarry.test.ts > family341 acquired habit fatigue recovery and neutral load
+M341 earned habit/rested/fatigue/recovery/neutral-load PASS
+
+ ✓ src/test/assembledWorkspaceControlCarry.test.ts > family341 acquired habit fatigue recovery and neutral load 88464ms
+stdout | src/test/assembledWorkspaceControlCarry.test.ts > family341 rumination interruption rebound and resolution with exact continuation
+M341 recurrence/interruption/rebound/resolution/full continuation PASS
+
+ ✓ src/test/assembledWorkspaceControlCarry.test.ts > family341 rumination interruption rebound and resolution with exact continuation 91612ms
+stdout | src/test/assembledWorkspaceControlCarry.test.ts > family341 performance monitoring switches actual route
+M341 prior own outcomes -> monitoring -> actual changed route PASS
+
+ ✓ src/test/assembledWorkspaceControlCarry.test.ts > family341 performance monitoring switches actual route 33950ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 12 skipped (15)
+   Start at  20:50:02
+   Duration  280.17s (transform 3.62s, setup 0ms, collect 65.75s, tests 214.03s, environment 0ms, prepare 107ms)
+
+
+EXIT 0; 280.739s
+
+PASS all12 semantic rows, continuation, original hashes and19 unchanged source blobs; boundary/research pass.
+EXIT 0; 9.835s
+
+PASS 120 lossless blocks/81046311 decoded bytes; production/formal/control trees unchanged at133043a5.
+EXIT 0; 0.254s
+
+Lossless archive: compressed/decoded SHA, length and exact original bytes verified before index removal; originals restored at exact paths.
+[
+  {
+    "path": "docs/planning/ASSEMBLED_CHARACTER_M263_EVIDENCE.json",
+    "bytes": 1601541,
+    "sha256": "0376fccee516c469c2ff3c57d2b3ae1f84ac8f712dcc9b71b44914b809ee9c52",
+    "archive": {
+      "path": "evidence-archives/ASSEMBLED_CHARACTER_M263_EVIDENCE.json.gz",
+      "bytes": 1125046,
+      "sha256": "8bcf60e6ea3f87e9e040f9e2c0e54d29b1de7dffd9e15a925298adb98e2a3f6e"
+    }
+  },
+  {
+    "path": "docs/planning/ASSEMBLED_CHARACTER_M269_WORKSPACE_EVIDENCE.json",
+    "bytes": 1243819,
+    "sha256": "e46dd479106eeac36973ed936022a0e4727de8af49abcfe3482e3a94cba49c0b",
+    "archive": {
+      "path": "evidence-archives/ASSEMBLED_CHARACTER_M269_WORKSPACE_EVIDENCE.json.gz",
+      "bytes": 896293,
+      "sha256": "56887d5684779685c93373615257c360333d576c86508fa871b5557f1288b493"
+    }
+  },
+  {
+    "path": "docs/planning/ASSEMBLED_CHARACTER_M341_EVIDENCE.json",
+    "bytes": 1266816,
+    "sha256": "e4251ba76e344cde6449004ab66c988d673f799a6ad62fbc7550462a91edb17e",
+    "archive": {
+      "path": "evidence-archives/ASSEMBLED_CHARACTER_M341_EVIDENCE.json.gz",
+      "bytes": 907207,
+      "sha256": "c3aa35423161244e981e43038d9a114922be6e60eb38d93cdf00e6f28a6d7820"
+    }
+  }
+]
+EXIT 0; 0.412s
+
+COMMAND ["node", "--input-type=module", "-e", "import fs from 'node:fs'; import {restoreOne} from './scripts/restore-evidence.mjs'; const names=['M263_EVIDENCE','M269_WORKSPACE_EVIDENCE','M341_EVIDENCE']; for(const e of JSON.parse(fs.readFileSync('evidence-archives/manifest.json')).files.filter(e=>names.some(n=>e.path.endsWith(n+'.json')))) {await restoreOne(process.cwd(),e,true); console.log('PASS '+e.path);}"]
+PASS docs/planning/ASSEMBLED_CHARACTER_M263_EVIDENCE.json
+PASS docs/planning/ASSEMBLED_CHARACTER_M269_WORKSPACE_EVIDENCE.json
+PASS docs/planning/ASSEMBLED_CHARACTER_M341_EVIDENCE.json
+
+EXIT 0; 0.124s
+
+COMMAND git diff --cached --check
+EXIT 0; 0.099s
+
+COMMAND npm.cmd run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+EXIT 0; 0.854s
+PASS preservation, document/artifact limits and staged checks. Verification 612.250s +30s closing = 642.250s/1800; longest 280.739s/600.
