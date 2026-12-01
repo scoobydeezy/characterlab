@@ -10,9 +10,10 @@ import {canonicalEncode as enc,list} from '../substrate/canonicalEncoding';
 import {dataItems as items,dataRecord as rec,dataField as f} from '../campaign2/canonicalData';
 const hash=(b:Uint8Array)=>createHash('sha256').update(b).digest('hex');
 const path=(n:number)=>'docs/planning/ASSEMBLED_CHARACTER_M'+n+'_EVIDENCE.json';
-function compare(oldNumber:number,newNumber:number){
+function compare(oldNumber:number,newNumber:number,minIndex=0){
  const oldBytes=readFileSync(path(oldNumber)),newBytes=readFileSync(path(newNumber)),old=JSON.parse(oldBytes),now=JSON.parse(newBytes),rows:any[]=[];
  function walk(v:any,b:any,p:string){
+  const group=/^\/native\/(\d+)$/.exec(p);if(group&&Number(group[1])<minIndex)return;
   if(!v||typeof v!=='object')return;
   if(typeof v.deflateBase64==='string'){
    expect(b,'original block '+p).toBeDefined();
@@ -41,3 +42,11 @@ function compare(oldNumber:number,newNumber:number){
 }
 it('correspondence351 current rust against archived0.166',()=>compare(285,351),110000);
 it('correspondence352 first ten current corpus histories',()=>compare(286,352),110000);
+it('correspondence353 remaining ten current corpus histories',()=>{
+ compare(286,353,10);
+ const e=JSON.parse(readFileSync(path(353))),old=JSON.parse(readFileSync(path(286))),firstBytes=readFileSync(path(352)),first=JSON.parse(firstBytes);
+ expect(e.comparisons).toEqual(old.comparisons);expect(e.coverage).toEqual(old.coverage);
+ expect(e.firstHalf.sha256).toBe(hash(firstBytes));
+ for(let i=0;i<10;i++)expect(e.native[i]).toEqual(first.native[i]);
+ expect(Object.keys(e.native)).toHaveLength(20);expect(e.original).toEqual(old.original);
+},110000);

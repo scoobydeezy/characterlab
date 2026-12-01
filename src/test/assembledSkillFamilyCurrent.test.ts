@@ -18,9 +18,9 @@ import {ExactRational as Q} from '../substrate/exactMath';
 import {exact as rational} from '../campaign3/embodiedMath';
 type X=Awaited<ReturnType<typeof start>>;type Run=X['r'];
 const hash=(b:Uint8Array)=>createHash('sha256').update(b).digest('hex'),fraction=(q:Q|undefined)=>q?q.numerator+'/'+q.denominator:'unknown';
-const path='docs/planning/ASSEMBLED_CHARACTER_M352_EVIDENCE.json';
+const path='docs/planning/ASSEMBLED_CHARACTER_M353_EVIDENCE.json';
 const read=()=>existsSync(path)?JSON.parse(readFileSync(path,'utf8')):{};
-function record(index:number,value:unknown){const e=read();e.candidate='0.167';e.plan='4d07fb4d';e.native??={};e.native[index]=value;writeFileSync(path,JSON.stringify(e,null,2)+'\n');}
+function record(index:number,value:unknown){const e=read();e.candidate='0.167';e.plan='aa061d88';e.native??={};e.native[index]=value;writeFileSync(path,JSON.stringify(e,null,2)+'\n');}
 const cached=new WeakMap<ReturnType<Run['snapshot']>,{state:ReturnType<typeof restoreAuthoritativeState>;trace:ReturnType<typeof rec>[]}>();
 function view(r:Run){const s=r.snapshot();let v=cached.get(s);if(!v){v={state:restoreAuthoritativeState(decode(s.state)),trace:items(decode(s.trace),'list').map(t=>rec(t,160n))};cached.set(s,v);}return v;}
 const at=(t:CanonicalValue)=>f(rec(f(rec(t,160n),4n),130n),2n);
@@ -56,10 +56,10 @@ async function replay(index:number){
  await finish(x.r);const save=x.r.save(),restored=cachedMemory(await restorePreparedCharacterRun(x.m,{initialState:x.b.d.initialState,orderedInputs:x.b.d.orderedInputs,save}));
  expect(hash(restored.save())).toBe(hash(save));expect(await restored.settleNextInstant()).toBe(false);
  record(index,{names:x.b.group.names,initial:x.b.group.initial,source:hash(x.b.d.orderedInputs),model:hash(x.b.s.registry),rows,typed,terminal:{sha256:hash(save),length:save.length,deflateBase64:deflateRawSync(save).toString('base64')},restored:true});
- console.info('M352 native',index,x.b.group.names[0],JSON.stringify(rows));
+ console.info('M353 native',index,x.b.group.names[0],JSON.stringify(rows));
 }
-it.each(groups.map((_,i)=>i))('native352_%i',async(index)=>{expect(groups).toHaveLength(20);await replay(index);},560000);
-it('coverage352: all histories and named behavioral distinctions',()=>{
+it.each(groups.map((_,i)=>i))('native353_%i',async(index)=>{expect(groups).toHaveLength(20);await replay(index);},560000);
+it('coverage353: all histories and named behavioral distinctions',()=>{
  const e=read(),n=e.native;expect(Object.keys(n)).toHaveLength(20);expect(e.original.results).toHaveLength(52);
  expect(new Set(Object.values(n).map((v:any)=>v.model)).size).toBe(1);
  expect(Object.values(n).flatMap((v:any)=>v.names).sort()).toEqual(e.original.results.map((v:any)=>v.name).sort());

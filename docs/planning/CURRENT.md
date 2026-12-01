@@ -2,7 +2,7 @@
 Owner2026-12-01 full current Family12.8 self-approval; production133043a5,
 rules/registry0.167 unchanged. Baseline733dce79; M351 rust and M352 first ten histories passed.
 
-## Bounded card before code
+## Completed bounded card
 Observable: practice earns competence independently of reported confidence, and
 actual execution consumes that competence in the one continuing character.
 Scope: M286 distinct native groups10..19, unchanged ordered sources/seed0, registry,
@@ -26,7 +26,7 @@ Limits:3 capabilities/12 production-test paths;20 evidence files/5MiB;600s/comma
 1800s total incl failures/closing. Archive touched large evidence losslessly.
 Risks: habit access can change live options, stale evidence grouping, prior law
 classification drift. Diagnose within scope; preserve failures, no acceptance tuning.
-Done: all20 histories and52 mappings pass with classified differences; commit result,
+All20 histories and52 mappings pass with classified differences; commit result,
 stop verification, then six skill/four memory/one LONG carry before final acceptance.
 No family/whole-character acceptance, UI, alternate runtime or new law in this card.
 

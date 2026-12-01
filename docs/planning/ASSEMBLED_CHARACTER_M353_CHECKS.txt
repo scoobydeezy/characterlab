@@ -1,0 +1,125 @@
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledSkillFamilyCurrent.test.ts", "-t", "^native353_1[0-4]$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledSkillFamilyCurrent.test.ts > native353_10
+M353 native 10 incompetent-confident [{"at":4,"sourceAt":1,"K":"0/1","engaged":true,"success":false,"practice":false,"anchor":"0/1","anchorAt":0,"count":0,"beliefBefore":"unknown","beliefAfter":"1/1","skillBytes":null},{"at":5,"sourceAt":2,"K":"0/1","engaged":true,"success":false,"practice":false,"anchor":"0/1","anchorAt":0,"count":0,"beliefBefore":"1/1","beliefAfter":"1/1","skillBytes":null}]
+
+ ✓ src/test/assembledSkillFamilyCurrent.test.ts > native353_10 50255ms
+stdout | src/test/assembledSkillFamilyCurrent.test.ts > native353_11
+M353 native 11 practice-1 [{"at":4,"sourceAt":1,"K":"0/1","engaged":true,"success":false,"practice":true,"anchor":"1/2","anchorAt":4,"count":1,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"2549cdf9d56c80ec682e1c5f8a6be69871c9275824e30eb83af2243c97e0d57c"},{"at":5,"sourceAt":2,"K":"1/2","engaged":true,"success":true,"practice":true,"anchor":"1/1","anchorAt":5,"count":2,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"5fa1a6e05bdd40881fc70545a51c5825e477cbe04ce1438568d5df3d239f9cc8"},{"at":6,"sourceAt":3,"K":"1/1","engaged":true,"success":true,"practice":false,"anchor":"1/1","anchorAt":5,"count":2,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"5fa1a6e05bdd40881fc70545a51c5825e477cbe04ce1438568d5df3d239f9cc8"}]
+
+ ✓ src/test/assembledSkillFamilyCurrent.test.ts > native353_11 56887ms
+stdout | src/test/assembledSkillFamilyCurrent.test.ts > native353_12
+M353 native 12 impair-law-1 [{"at":4,"sourceAt":1,"K":"1/2","engaged":true,"success":true,"practice":false,"anchor":"1/2","anchorAt":3,"count":1,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"2dbc94b5d0d80c86528c857b4f1fddc1d630354248efb965e3ed329ac03341c6"}]
+
+ ✓ src/test/assembledSkillFamilyCurrent.test.ts > native353_12 36945ms
+stdout | src/test/assembledSkillFamilyCurrent.test.ts > native353_13
+M353 native 13 blocked [{"at":4,"sourceAt":1,"K":"1/2","engaged":false,"success":false,"practice":false,"anchor":"1/2","anchorAt":3,"count":1,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"2dbc94b5d0d80c86528c857b4f1fddc1d630354248efb965e3ed329ac03341c6"},{"at":5,"sourceAt":2,"K":"1/2","engaged":false,"success":false,"practice":false,"anchor":"1/2","anchorAt":3,"count":1,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"2dbc94b5d0d80c86528c857b4f1fddc1d630354248efb965e3ed329ac03341c6"},{"at":6,"sourceAt":3,"K":"1/2","engaged":false,"success":false,"practice":false,"anchor":"1/2","anchorAt":3,"count":1,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"2dbc94b5d0d80c86528c857b4f1fddc1d630354248efb965e3ed329ac03341c6"},{"at":7,"sourceAt":4,"K":"1/4","engaged":false,"success":false,"practice":false,"anchor":"1/2","anchorAt":3,"count":1,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"2dbc94b5d0d80c86528c857b4f1fddc1d630354248efb965e3ed329ac03341c6"},{"at":8,"sourceAt":5,"K":"1/4","engaged":false,"success":false,"practice":false,"anchor":"1/2","anchorAt":3,"count":1,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"2dbc94b5d0d80c86528c857b4f1fddc1d630354248efb965e3ed329ac03341c6"},{"at":9,"sourceAt":6,"K":"1/4","engaged":false,"success":false,"practice":false,"anchor":"1/2","anchorAt":3,"count":1,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"2dbc94b5d0d80c86528c857b4f1fddc1d630354248efb965e3ed329ac03341c6"}]
+
+ ✓ src/test/assembledSkillFamilyCurrent.test.ts > native353_13 88154ms
+stdout | src/test/assembledSkillFamilyCurrent.test.ts > native353_14
+M353 native 14 no-feedback [{"at":4,"sourceAt":1,"K":"1/2","engaged":true,"success":true,"practice":false,"anchor":"1/2","anchorAt":3,"count":1,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"2dbc94b5d0d80c86528c857b4f1fddc1d630354248efb965e3ed329ac03341c6"},{"at":5,"sourceAt":2,"K":"1/2","engaged":true,"success":true,"practice":true,"anchor":"1/1","anchorAt":5,"count":2,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"5fa1a6e05bdd40881fc70545a51c5825e477cbe04ce1438568d5df3d239f9cc8"},{"at":6,"sourceAt":3,"K":"1/1","engaged":true,"success":true,"practice":true,"anchor":"1/1","anchorAt":6,"count":3,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"09e7aa0362d1f6b247985bba7ae3e755d055cdc6b3bf92b9da7ae84f967153a6"},{"at":7,"sourceAt":4,"K":"1/1","engaged":true,"success":false,"practice":false,"anchor":"1/1","anchorAt":6,"count":3,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"09e7aa0362d1f6b247985bba7ae3e755d055cdc6b3bf92b9da7ae84f967153a6"},{"at":8,"sourceAt":5,"K":"1/1","engaged":true,"success":true,"practice":false,"anchor":"1/1","anchorAt":6,"count":3,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"09e7aa0362d1f6b247985bba7ae3e755d055cdc6b3bf92b9da7ae84f967153a6"},{"at":9,"sourceAt":6,"K":"1/1","engaged":true,"success":true,"practice":false,"anchor":"1/1","anchorAt":6,"count":3,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"09e7aa0362d1f6b247985bba7ae3e755d055cdc6b3bf92b9da7ae84f967153a6"}]
+
+ ✓ src/test/assembledSkillFamilyCurrent.test.ts > native353_14 86208ms
+
+ Test Files  1 passed (1)
+      Tests  5 passed | 21 skipped (26)
+   Start at  07:29:30
+   Duration  383.71s (transform 3.44s, setup 0ms, collect 64.89s, tests 318.45s, environment 0ms, prepare 104ms)
+
+
+EXIT 0; 384.262s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledSkillFamilyCurrent.test.ts", "-t", "^native353_1[5-9]$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledSkillFamilyCurrent.test.ts > native353_15
+M353 native 15 saturation [{"at":4,"sourceAt":1,"K":"1/1","engaged":true,"success":true,"practice":true,"anchor":"1/1","anchorAt":4,"count":3,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"62b8d59fdf97f5798a03b6f1479eed393e9e5ae5137ddb923d138b523c225dda"},{"at":5,"sourceAt":2,"K":"1/1","engaged":true,"success":true,"practice":true,"anchor":"1/1","anchorAt":5,"count":4,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"c7f9c755ca50d33c3ab4d7378339fec7206bb963f03eb32d104240ce3f03499f"},{"at":6,"sourceAt":3,"K":"1/1","engaged":true,"success":true,"practice":true,"anchor":"1/1","anchorAt":6,"count":5,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"f572407692db4cf82f50c96c43c389acea0a69a12de0762e90c5c9c62175b66e"},{"at":7,"sourceAt":4,"K":"1/1","engaged":true,"success":true,"practice":true,"anchor":"1/1","anchorAt":7,"count":6,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"d03997daa8753823ec577956c8695e6a9dc6a8481346fe611d3e8618aef63e7d"},{"at":8,"sourceAt":5,"K":"1/1","engaged":true,"success":true,"practice":true,"anchor":"1/1","anchorAt":8,"count":7,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"d70dc29895aaac598ed71dbd8c64f28b0fac226c6f0384f88f21210ccd9f77ec"},{"at":9,"sourceAt":6,"K":"1/1","engaged":true,"success":true,"practice":true,"anchor":"1/1","anchorAt":9,"count":8,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"5852602d7cdf591262eeddb9c7bcb1019c6cbc3877cc7e9a9a4f8b27293e0b60"},{"at":10,"sourceAt":7,"K":"1/1","engaged":true,"success":true,"practice":true,"anchor":"1/1","anchorAt":10,"count":9,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"094f230fdd90e1b99bddde8208e0ce215b136ebd146c2a1bf56cd64a92927182"},{"at":11,"sourceAt":8,"K":"1/1","engaged":true,"success":true,"practice":true,"anchor":"1/1","anchorAt":11,"count":10,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"940cd6712d8ab7ac5e0ed975bfde6c5c8f74f81f7c6b6a6251fcbe2457458740"}]
+
+ ✓ src/test/assembledSkillFamilyCurrent.test.ts > native353_15 108381ms
+stdout | src/test/assembledSkillFamilyCurrent.test.ts > native353_16
+M353 native 16 contradiction-k0.5-p1-e1 [{"at":4,"sourceAt":1,"K":"1/2","engaged":true,"success":true,"practice":false,"anchor":"1/2","anchorAt":3,"count":1,"beliefBefore":"unknown","beliefAfter":"1/1","skillBytes":"2dbc94b5d0d80c86528c857b4f1fddc1d630354248efb965e3ed329ac03341c6"},{"at":5,"sourceAt":2,"K":"1/2","engaged":true,"success":true,"practice":false,"anchor":"1/2","anchorAt":3,"count":1,"beliefBefore":"1/1","beliefAfter":"1/2","skillBytes":"2dbc94b5d0d80c86528c857b4f1fddc1d630354248efb965e3ed329ac03341c6"},{"at":6,"sourceAt":3,"K":"1/2","engaged":true,"success":true,"practice":false,"anchor":"1/2","anchorAt":3,"count":1,"beliefBefore":"1/2","beliefAfter":"1/2","skillBytes":"2dbc94b5d0d80c86528c857b4f1fddc1d630354248efb965e3ed329ac03341c6"}]
+
+ ✓ src/test/assembledSkillFamilyCurrent.test.ts > native353_16 55387ms
+stdout | src/test/assembledSkillFamilyCurrent.test.ts > native353_17
+M353 native 17 threshold-0.4375 [{"at":4,"sourceAt":1,"K":"1/2","engaged":true,"success":true,"practice":false,"anchor":"1/2","anchorAt":3,"count":1,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"2dbc94b5d0d80c86528c857b4f1fddc1d630354248efb965e3ed329ac03341c6"}]
+
+ ✓ src/test/assembledSkillFamilyCurrent.test.ts > native353_17 34218ms
+stdout | src/test/assembledSkillFamilyCurrent.test.ts > native353_18
+M353 native 18 threshold-0.5 [{"at":4,"sourceAt":1,"K":"1/2","engaged":true,"success":true,"practice":false,"anchor":"1/2","anchorAt":3,"count":1,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"2dbc94b5d0d80c86528c857b4f1fddc1d630354248efb965e3ed329ac03341c6"}]
+
+ ✓ src/test/assembledSkillFamilyCurrent.test.ts > native353_18 34111ms
+stdout | src/test/assembledSkillFamilyCurrent.test.ts > native353_19
+M353 native 19 threshold-0.5625 [{"at":4,"sourceAt":1,"K":"1/2","engaged":true,"success":false,"practice":false,"anchor":"1/2","anchorAt":3,"count":1,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"2dbc94b5d0d80c86528c857b4f1fddc1d630354248efb965e3ed329ac03341c6"}]
+
+ ✓ src/test/assembledSkillFamilyCurrent.test.ts > native353_19 33754ms
+
+ Test Files  1 passed (1)
+      Tests  5 passed | 21 skipped (26)
+   Start at  07:36:04
+   Duration  329.98s (transform 3.41s, setup 0ms, collect 63.77s, tests 265.85s, environment 0ms, prepare 100ms)
+
+
+EXIT 0; 330.504s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledSkillFamilyCurrent.test.ts", "-t", "^coverage353:", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledSkillFamilyCurrent.test.ts > coverage353: all histories and named behavioral distinctions 50039ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 25 skipped (26)
+   Start at  07:41:48
+   Duration  113.44s (transform 3.34s, setup 0ms, collect 63.07s, tests 50.04s, environment 0ms, prepare 100ms)
+
+
+EXIT 0; 113.961s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledSkillCurrentEvidence.test.ts", "-t", "^correspondence353", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledSkillCurrentEvidence.test.ts > correspondence353 remaining ten current corpus histories
+current skill correspondence 353 10 4112
+
+ ✓ src/test/assembledSkillCurrentEvidence.test.ts > correspondence353 remaining ten current corpus histories 29952ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 2 skipped (3)
+   Start at  07:43:55
+   Duration  31.17s (transform 595ms, setup 0ms, collect 884ms, tests 29.95s, environment 0ms, prepare 99ms)
+
+
+EXIT 0; 31.661s
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 23.950s
+
+Preservation/integrity PASS; archives added=['evidence-archives/ASSEMBLED_CHARACTER_M353_EVIDENCE.json.gz']
+EXIT 0; 0.476s
+
+$ node scripts/check-reference-boundary.mjs
+Reference boundary check passed.
+
+EXIT 0; 3.420s
+
+$ node scripts/check-research-obligations.mjs
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.405s
+
+$ git diff --cached --check
+
+EXIT 0; 0.043s
+
+$ node scripts/check-git-file-sizes.mjs
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.349s
+
+PASS types/behavior, preservation, boundaries/research and staged checks. Verification 892.031s +30s closing = 922.031s/1800; longest 384.262s/600.
