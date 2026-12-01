@@ -40,3 +40,4 @@ function compare(oldNumber:number,newNumber:number){
  writeFileSync(path(newNumber),JSON.stringify(now,null,2)+'\n');console.info('current skill correspondence',newNumber,rows.length,rows.reduce((n,r)=>n+r.traceRows,0));
 }
 it('correspondence351 current rust against archived0.166',()=>compare(285,351),110000);
+it('correspondence352 first ten current corpus histories',()=>compare(286,352),110000);
