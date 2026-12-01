@@ -1,7 +1,9 @@
-# Current work — M359: current observer knowledge and corrections
+# Current work — M359 complete: current observer knowledge
 Owner2026-12-01 full current12.14 self-approval; base6610f520.
 Production133043a5/rules0.167 unchanged. M356–358 current13+2 interference gates pass.
-## Bounded card before code
+M359 PASS: [result](ASSEMBLED_CHARACTER_M359_RESULT.md). Observer behavior,
+boundaries and exact continuation pass; trace-shape repair/failures retained.
+## Completed bounded card
 Capabilities: own permitted evidence yields distinct observer knowledge; correction/
 duplicate/nonrecipient controls preserve that boundary; exact continuation/rollback.
 Port original M198 through existing M356 receive. Original three nonsocial tasks,
@@ -27,6 +29,13 @@ Persist source identities, complete saves and failed state/output/trace bytes.
 Checks: types; correction+admission; visibility group; full continuation; preservation,
 boundary/research/diff/size. No rerun of unchanged completed M356–358.
 Budget600s/command,1800s incl failure/closing,12 paths,20 evidence files/5MiB.
+Self-approved diagnosis: first correction capture could not directly match current
+reason input to the earlier receiving trace. Admission PASS is retained. Inspect
+the saved failed trace once (no simulation) to bind intervening current stages;
+preserve original failure and exact source/consumer meaning before targeted repair.
+Diagnosis found current need0.1 raw403/4 adds field7 after receiving403/3.
+Bind both projections to the same actual event, compare all six old fields exactly,
+and require field7 empty. Original raw identity/signals and all gates remain.
 Risks: stale capture grammar, target-local identity leakage, stale observer record,
 correction rewriting history or rollback. Diagnose/repair representation failures;
 classify current activation differences explicitly; never retune or weaken original gate.
