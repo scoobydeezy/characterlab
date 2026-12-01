@@ -1,0 +1,986 @@
+{
+  "family": "12.14",
+  "candidate": "0.167",
+  "production": "133043a5",
+  "plan": "514b0f4a",
+  "historicalAcceptance": "08470f45/M207/0.135",
+  "clauses": [
+    "BRIEF-12.14-1",
+    "BRIEF-12.14-2",
+    "BRIEF-12.14-3",
+    "BRIEF-12.14-4",
+    "BRIEF-12.14-5",
+    "BRIEF-12.14-6",
+    "BRIEF-12.14-7",
+    "BRIEF-12.14-8"
+  ],
+  "agencyMappings": [
+    [
+      "main",
+      "M359 correction",
+      "GroupedMean on actual permitted witness/report evidence gives1/2"
+    ],
+    [
+      "main/LastClaim",
+      "M359 correction",
+      "retained alternative on captured supports;0 versus1/2"
+    ],
+    [
+      "main/OutcomeOnly",
+      "M359 correction",
+      "retained comparator omits the permitted causal knowledge"
+    ],
+    [
+      "main/OmniscientCause",
+      "M359 visibility;M360 hidden",
+      "retained boundary counterexample; denied private causes do not affect cognition"
+    ],
+    [
+      "main/SuccessAsIntent",
+      "M361 factorial",
+      "retained history counterexample; failed real expressions remain"
+    ],
+    [
+      "unreceivedReport",
+      "M360 repeated",
+      "A-only report changes A, not B or non-A state/history"
+    ],
+    [
+      "noReport",
+      "M360 repeated",
+      "paired no-report reference preserves occurrence identity without evidence"
+    ],
+    [
+      "blocked",
+      "M359 correction;M360 repeated;M361 factorial",
+      "competent choice prevented;intent retained"
+    ],
+    [
+      "success",
+      "M361 factorial;M362 opportunity",
+      "competent chosen effect succeeds"
+    ],
+    [
+      "incompetent",
+      "M361 factorial",
+      "untrained failure shares outcome-only view with prevention"
+    ],
+    [
+      "otherBlocker",
+      "M359 visibility;M360 hidden",
+      "permitted local view changes;denied view remains identical"
+    ],
+    [
+      "blockedIncompetent",
+      "M361 factorial",
+      "untrained/blocked and trained/blocked observations agree;no necessity inference"
+    ],
+    [
+      "swapped",
+      "M359 visibility",
+      "AUnknown/B1 under swapped cause access"
+    ],
+    [
+      "both",
+      "M359 visibility",
+      "A1/B1 with distinct local identities"
+    ],
+    [
+      "hidden",
+      "M361 denied;M362 privacy",
+      "denied failure leaves observer knowledge absent/Unknown"
+    ],
+    [
+      "hiddenSuccess",
+      "M361 denied;M362 privacy",
+      "denied success also remains Unknown"
+    ],
+    [
+      "correction",
+      "M359 correction;M357 correction",
+      "new evidence changes later causal estimate,not past intent/appraisal"
+    ],
+    [
+      "duplicate",
+      "M359 correction;M360 repeated;M357 duplicate",
+      "same receipt has no extra weight"
+    ],
+    [
+      "repeated",
+      "M360 repeated;M356-358",
+      "distinct actual episodes retained with their own evidence"
+    ]
+  ],
+  "interferenceMappings": [
+    [
+      "main",
+      356,
+      "main"
+    ],
+    [
+      "clear",
+      356,
+      "clear"
+    ],
+    [
+      "blocked",
+      356,
+      "blocked"
+    ],
+    [
+      "hidden",
+      356,
+      "hidden"
+    ],
+    [
+      "withheld",
+      357,
+      "withheld"
+    ],
+    [
+      "withheldChanged",
+      357,
+      "withheldChanged"
+    ],
+    [
+      "noOpportunity",
+      357,
+      "noOpportunity"
+    ],
+    [
+      "noContext",
+      358,
+      "scope-noContext"
+    ],
+    [
+      "otherContext",
+      358,
+      "scope-otherContext"
+    ],
+    [
+      "goalZero",
+      358,
+      "scope-goalZero"
+    ],
+    [
+      "duplicate",
+      357,
+      "duplicate"
+    ],
+    [
+      "repeat",
+      357,
+      "repeat"
+    ],
+    [
+      "correction",
+      357,
+      "correction"
+    ],
+    [
+      "successorDuplicate",
+      357,
+      "successorDuplicate"
+    ],
+    [
+      "successorRepeat",
+      357,
+      "successorRepeat"
+    ]
+  ],
+  "receipts": [
+    {
+      "milestone": 356,
+      "path": "docs/planning/ASSEMBLED_CHARACTER_M356_EVIDENCE.json",
+      "sha256": "b9289418fff72ed713b941b206f6627d9a2381a2dd247c08f66a02d71cb1c2ed",
+      "rawBytes": 996322,
+      "completedTerminals": [
+        "main",
+        "hidden",
+        "clear",
+        "blocked"
+      ],
+      "verificationSeconds": 774.9110000000001,
+      "longestSeconds": 232.952,
+      "checksHashLF": "28e1840f4b7d3fbeecdda4442e31254b19b6802f52335eaca0c07e6c88e3f6f0",
+      "resultHashLF": "b3f7adb87fc7eb51f481d477e83ca7328235404a73064b519196d16c22bf69a3"
+    },
+    {
+      "milestone": 357,
+      "path": "docs/planning/ASSEMBLED_CHARACTER_M357_EVIDENCE.json",
+      "sha256": "9696e1d2a776825146b789830f406c6b94209966957944d72db1b056bf0dc2e6",
+      "rawBytes": 2147536,
+      "completedTerminals": [
+        "withheld",
+        "withheldChanged",
+        "noOpportunity",
+        "correction",
+        "successorDuplicate",
+        "successorRepeat",
+        "duplicate",
+        "repeat",
+        "continuation"
+      ],
+      "verificationSeconds": 1144.2150000000001,
+      "longestSeconds": 310.474,
+      "checksHashLF": "33b0936a8443d779d3c6002943a32b5eb98b7f60cf03c8a83c9a88ae9b491aed",
+      "resultHashLF": "2baad94baf8cc57174d5f8cb13fcb7db09890cec6dd05a1f8050844eba0e5f47"
+    },
+    {
+      "milestone": 358,
+      "path": "docs/planning/ASSEMBLED_CHARACTER_M358_EVIDENCE.json",
+      "sha256": "8463c5a16d5ee7da37389a669d3a29aa100ec76f580cfd5ac211464dbf7cbe1f",
+      "rawBytes": 1707922,
+      "completedTerminals": [
+        "scope-main",
+        "scope-otherContext",
+        "scope-goalZero",
+        "scope-noContext",
+        "scope-hidden",
+        "scope-recovery",
+        "witness-continuation"
+      ],
+      "verificationSeconds": 932.52,
+      "longestSeconds": 314.743,
+      "checksHashLF": "1533b7b1441de55dca02b6121d3724b050095da2c3a6e8086771d3f0b5b3d540",
+      "resultHashLF": "5a98596ab0b35513d54b70dd20312a42aa50a76941c080876de03d9097cb0608"
+    },
+    {
+      "milestone": 359,
+      "path": "docs/planning/ASSEMBLED_CHARACTER_M359_EVIDENCE.json",
+      "sha256": "24eb5cce242f0731586370a5784273d1bf958043992868caef8462f74cffff12",
+      "rawBytes": 1325822,
+      "completedTerminals": [
+        "currentStakeholder correction connects actual own observations to later causal knowledge-0",
+        "currentStakeholder visibility and nonrecipient comparisons preserve own knowledge-0",
+        "currentStakeholder visibility and nonrecipient comparisons preserve own knowledge-1",
+        "currentStakeholder visibility and nonrecipient comparisons preserve own knowledge-2",
+        "currentStakeholder visibility and nonrecipient comparisons preserve own knowledge-3",
+        "currentStakeholder visibility and nonrecipient comparisons preserve own knowledge-4",
+        "currentStakeholder exact continuation and reached learning rollback-1"
+      ],
+      "verificationSeconds": 834.746,
+      "longestSeconds": 238.456,
+      "checksHashLF": "231a369b664ba404ae52c385b6474d9b1f41fd0d7aa1ec6023cbbb223d0363d8",
+      "resultHashLF": "c5793050d281cd187ce9834e47858d5f5eeec34c70925fc153e316a522190fa9"
+    },
+    {
+      "milestone": 360,
+      "path": "docs/planning/ASSEMBLED_CHARACTER_M360_EVIDENCE.json",
+      "sha256": "75892cce7fb41ee3da15f2838b833fae5da96d78bd6767366f2b32e95c8435f1",
+      "rawBytes": 1366317,
+      "completedTerminals": [
+        "currentRepeated hidden repeated blockers preserve all cognition and passive outcomes-0",
+        "currentRepeated hidden repeated blockers preserve all cognition and passive outcomes-1",
+        "currentRepeated repeated execution and later nonrecipient evidence transfer to current candidate-0",
+        "currentRepeated repeated execution and later nonrecipient evidence transfer to current candidate-1",
+        "currentRepeated repeated execution and later nonrecipient evidence transfer to current candidate-2",
+        "currentRepeated repeated knowledge exact continuation and reached second learning rollback-1"
+      ],
+      "verificationSeconds": 865.35,
+      "longestSeconds": 292.858,
+      "checksHashLF": "293c60312b12652444e145293481433d250dfdbcfeb216ea6d040563f5eb2db9",
+      "resultHashLF": "652e3d46eaa01504160a11d4402968e430207d70925a4736ffba4f9ae7a36542"
+    },
+    {
+      "milestone": 361,
+      "path": "docs/planning/ASSEMBLED_CHARACTER_M361_EVIDENCE.json",
+      "sha256": "9ff03ed6e47a2971904d0ac6303e88b83fda8e2137906595f9ffd125c3bf4df6",
+      "rawBytes": 1929850,
+      "completedTerminals": [
+        "currentCompetence four real skill and obstruction cells preserve outcome-only privacy-0",
+        "currentCompetence four real skill and obstruction cells preserve outcome-only privacy-1",
+        "currentCompetence four real skill and obstruction cells preserve outcome-only privacy-2",
+        "currentCompetence four real skill and obstruction cells preserve outcome-only privacy-3",
+        "currentCompetence denied success and failure do not become observer knowledge-0",
+        "currentCompetence denied success and failure do not become observer knowledge-1",
+        "currentCompetence current acquired-skill continuation and stakeholder rollback-1"
+      ],
+      "verificationSeconds": 1064.587,
+      "longestSeconds": 460.09,
+      "checksHashLF": "6552414ffe0e100ff9038ad827d6594cf95e0a730222397f594d70bd1d11d15e",
+      "resultHashLF": "dae00f22944dfb7ba01867aca95d9ed5536a7909f1a6d0e454ead149e5ba06f7"
+    },
+    {
+      "milestone": 362,
+      "path": "docs/planning/ASSEMBLED_CHARACTER_M362_EVIDENCE.json",
+      "sha256": "07b1a8814277464e4750eb3f0f42875ede5870e3115d8433cb6ddf70e58c4c94",
+      "rawBytes": 1218800,
+      "completedTerminals": [
+        "currentOpportunity lost opportunity prevents a competent chosen effect and ordinary outcome learning follows-0",
+        "currentOpportunity lost opportunity prevents a competent chosen effect and ordinary outcome learning follows-1",
+        "currentOpportunity full continuation and reached physical fault preserve atomicity-1",
+        "currentOpportunity admission privacy selected-action scope and old-version compatibility-0",
+        "currentOpportunity admission privacy selected-action scope and old-version compatibility-1",
+        "currentOpportunity admission privacy selected-action scope and old-version compatibility-2",
+        "currentOpportunity admission privacy selected-action scope and old-version compatibility-3",
+        "currentOpportunity opportunity loss blocks queue creation but not a prior committed delayed receipt-0",
+        "currentOpportunity opportunity loss blocks queue creation but not a prior committed delayed receipt-1"
+      ],
+      "verificationSeconds": 893.436,
+      "longestSeconds": 253.381,
+      "checksHashLF": "15d694182eb3dde1ad048fae5e3381ee19caaf31ae4b2c608937361ec15cae19",
+      "resultHashLF": "86dfb25d3255d973da1fc321293c37616701b4a76260598728e87ec7f81aa2b9"
+    }
+  ],
+  "blocks": [
+    {
+      "milestone": 356,
+      "path": "/admission-main/initial",
+      "bytes": 19506,
+      "sha256": "661086e0f5d593b420d5303c1e1c0eabf950253da1ef3daf8b3cc97f8c274779"
+    },
+    {
+      "milestone": 356,
+      "path": "/admission-hidden/initial",
+      "bytes": 19422,
+      "sha256": "8271423da3ffa0bf28179462732b7d5bbc772e14c41772831dd24cb2efd6b093"
+    },
+    {
+      "milestone": 356,
+      "path": "/admission-clear/initial",
+      "bytes": 19422,
+      "sha256": "bb20e95ab9ecb2b7d853c545ce9fb4e503f9f6e8b9e30429939e3cf5d472c46f"
+    },
+    {
+      "milestone": 356,
+      "path": "/admission-blocked/initial",
+      "bytes": 19548,
+      "sha256": "5587179b31a83a23ef91e9ae86caf4a5a69bbaf0786d7b4efcb8732dccabdc66"
+    },
+    {
+      "milestone": 356,
+      "path": "/main/terminal",
+      "bytes": 4195576,
+      "sha256": "6d5588c74bda3feb2cca7795f799a5579f1f445a15acd3497d39cd38dc32349c"
+    },
+    {
+      "milestone": 356,
+      "path": "/hidden/terminal",
+      "bytes": 4195240,
+      "sha256": "83ed9e9480b1337e409ca599d4677084d2393860fdeb91e8baaff0eccbb2696f"
+    },
+    {
+      "milestone": 356,
+      "path": "/clear/terminal",
+      "bytes": 4195240,
+      "sha256": "b8c500cabd68b4074aa4dae1bc7cfdc5facd649728200af459120958efcc1086"
+    },
+    {
+      "milestone": 356,
+      "path": "/blocked/terminal",
+      "bytes": 4195744,
+      "sha256": "26cc406c88f9d31d79aabd28ff7e086845f5514ea126b327066af7b20db8dbcc"
+    },
+    {
+      "milestone": 357,
+      "path": "/withheld/terminal",
+      "bytes": 4139624,
+      "sha256": "b4bfd34667fce13a22510db11833279b78ca157bd1e7816044442f2458a8e1cd"
+    },
+    {
+      "milestone": 357,
+      "path": "/withheldChanged/terminal",
+      "bytes": 4139624,
+      "sha256": "1fa3a0708462722f33d0ca8976e791088c599d6e138d74e5d7ca1970e1f967d9"
+    },
+    {
+      "milestone": 357,
+      "path": "/noOpportunity/terminal",
+      "bytes": 4086820,
+      "sha256": "063714c651bfe07046afb20986dab838106f711a4b8e6ddff244f0fe2ac472c0"
+    },
+    {
+      "milestone": 357,
+      "path": "/correction/terminal",
+      "bytes": 4215452,
+      "sha256": "0410e39f3a7083f0bc5a5b606fdb556d35150471ad6622c2a01293b182f0fc03"
+    },
+    {
+      "milestone": 357,
+      "path": "/successorDuplicate/terminal",
+      "bytes": 4215452,
+      "sha256": "362bda1e21c2c381b59d011cc2983b7ea80ff5a6dbbb534e3a989295b852db13"
+    },
+    {
+      "milestone": 357,
+      "path": "/successorRepeat/terminal",
+      "bytes": 4215452,
+      "sha256": "2fe437c791ac6cce7fa3b069288b1aaef612a4b4131d2f5e004ac2aa932342fe"
+    },
+    {
+      "milestone": 357,
+      "path": "/duplicate/terminal",
+      "bytes": 4214348,
+      "sha256": "196df20f62e3ba57b7558828eac3b39881b5efcfe65cf411444c63b1203888e4"
+    },
+    {
+      "milestone": 357,
+      "path": "/repeat/terminal",
+      "bytes": 4214348,
+      "sha256": "9aede29d545aff53927f8d75e52a7356afefbc63eb1af87afe46599e26352bde"
+    },
+    {
+      "milestone": 357,
+      "path": "/continuation/terminal",
+      "bytes": 4215452,
+      "sha256": "0410e39f3a7083f0bc5a5b606fdb556d35150471ad6622c2a01293b182f0fc03"
+    },
+    {
+      "milestone": 358,
+      "path": "/scope-main/terminal",
+      "bytes": 4195576,
+      "sha256": "6d5588c74bda3feb2cca7795f799a5579f1f445a15acd3497d39cd38dc32349c"
+    },
+    {
+      "milestone": 358,
+      "path": "/scope-otherContext/terminal",
+      "bytes": 4195562,
+      "sha256": "0aa12cf6d26113424def067dc24b4d597869a469feaacfbb722d2f5b0f00d279"
+    },
+    {
+      "milestone": 358,
+      "path": "/scope-goalZero/terminal",
+      "bytes": 4195576,
+      "sha256": "4eb17d16c1eb3a82c4fecf388ee43ac1afe43b55559e1190502a64daecf79930"
+    },
+    {
+      "milestone": 358,
+      "path": "/scope-noContext/terminal",
+      "bytes": 4195520,
+      "sha256": "180f0cf3a89c118a676043d215159e830bd1623fe8a9937f1d798f166c8dd048"
+    },
+    {
+      "milestone": 358,
+      "path": "/scope-hidden/terminal",
+      "bytes": 4195184,
+      "sha256": "45a952cbc6e963723afddbb500337727522ebe6d245e3dcb957e063352d92fb2"
+    },
+    {
+      "milestone": 358,
+      "path": "/scope-recovery/terminal",
+      "bytes": 4195520,
+      "sha256": "cb5b1c7234b10b225eefa527fef26736ad31a9d30ffea9d063ad482fdaf03dd0"
+    },
+    {
+      "milestone": 358,
+      "path": "/witness-continuation/terminal",
+      "bytes": 4219236,
+      "sha256": "9fda8adcc3ee6de2bf7e0718a309848bb0a70346182e8ff5356d5d7b417a23a8"
+    },
+    {
+      "milestone": 359,
+      "path": "/currentStakeholder correction connects actual own observations to later causal knowledge-0-failed-87804d265099/state",
+      "bytes": 20931,
+      "sha256": "8202e96ab21d359e000d8b6e03057ef2398252b7274d89c581956451f397936f"
+    },
+    {
+      "milestone": 359,
+      "path": "/currentStakeholder correction connects actual own observations to later causal knowledge-0-failed-87804d265099/outputs",
+      "bytes": 192771,
+      "sha256": "af5c11152dee46f874cdfb9d57fa50822715484b5576e42a4d2994c186981340"
+    },
+    {
+      "milestone": 359,
+      "path": "/currentStakeholder correction connects actual own observations to later causal knowledge-0-failed-87804d265099/trace",
+      "bytes": 1589462,
+      "sha256": "87804d2650998374f8d61c5a14b5c0e011242c37e3d2239044c7d11fbc3bc82d"
+    },
+    {
+      "milestone": 359,
+      "path": "/currentStakeholder admission ownership and generated provenance reject invalid knowledge-0/terminal",
+      "bytes": 1818105,
+      "sha256": "f4016e839382e8bfdfd454beb37943f48d232a598f2d5746d971eef94a2da730"
+    },
+    {
+      "milestone": 359,
+      "path": "/currentStakeholder correction connects actual own observations to later causal knowledge-0/terminal",
+      "bytes": 1987599,
+      "sha256": "0284ac47fd15e50957f47587fb9a0e519ff738848e7a95ec3748219ba479f8dc"
+    },
+    {
+      "milestone": 359,
+      "path": "/currentStakeholder visibility and nonrecipient comparisons preserve own knowledge-0/terminal",
+      "bytes": 1977677,
+      "sha256": "38bd58856bceed73b281e6bdbf26a6ea95cb61a3d3848d8d8be65efeda9ce7a4"
+    },
+    {
+      "milestone": 359,
+      "path": "/currentStakeholder visibility and nonrecipient comparisons preserve own knowledge-1/terminal",
+      "bytes": 1973145,
+      "sha256": "bc146ef20d7511740714470a6b56dfe024d3bf42de7aba88708b4ab2d31328d4"
+    },
+    {
+      "milestone": 359,
+      "path": "/currentStakeholder visibility and nonrecipient comparisons preserve own knowledge-2/terminal",
+      "bytes": 1973247,
+      "sha256": "2a1a9eac35792bd134efa7343c29b1d06765cb5c700cd531185347e5e6ce0315"
+    },
+    {
+      "milestone": 359,
+      "path": "/currentStakeholder visibility and nonrecipient comparisons preserve own knowledge-3/terminal",
+      "bytes": 1976177,
+      "sha256": "e0b5f263d9710587ec44b484658018147b7ab31649ce809dea134ab687449372"
+    },
+    {
+      "milestone": 359,
+      "path": "/currentStakeholder visibility and nonrecipient comparisons preserve own knowledge-4/terminal",
+      "bytes": 1963885,
+      "sha256": "e599b2d35494a32d3b3460bcb2e3605a94593c6878613d7c64779bcb120a2085"
+    },
+    {
+      "milestone": 359,
+      "path": "/currentStakeholder exact continuation and reached learning rollback-0/state",
+      "bytes": 16623,
+      "sha256": "b974e33343b14cb0f88c6b0cc035ed11b2d3bed018d13fb5a369385930a3afc5"
+    },
+    {
+      "milestone": 359,
+      "path": "/currentStakeholder exact continuation and reached learning rollback-0/outputs",
+      "bytes": 53132,
+      "sha256": "aa86e14f466947318db2266c5c98d6defa334ce60306b5fbe4a48e7ff1ae0209"
+    },
+    {
+      "milestone": 359,
+      "path": "/currentStakeholder exact continuation and reached learning rollback-0/trace",
+      "bytes": 588788,
+      "sha256": "dea7e77141d11af54df069e22b0934fbefb43d36b205c3f59bc05588912d25f9"
+    },
+    {
+      "milestone": 359,
+      "path": "/currentStakeholder exact continuation and reached learning rollback-1/terminal",
+      "bytes": 1987599,
+      "sha256": "0284ac47fd15e50957f47587fb9a0e519ff738848e7a95ec3748219ba479f8dc"
+    },
+    {
+      "milestone": 360,
+      "path": "/currentRepeated hidden repeated blockers preserve all cognition and passive outcomes-0/terminal",
+      "bytes": 3706420,
+      "sha256": "858cbb75674820b5b32201f78eb4ae806457d2a0d734e40888c82e93fce3a2c0"
+    },
+    {
+      "milestone": 360,
+      "path": "/currentRepeated hidden repeated blockers preserve all cognition and passive outcomes-1/terminal",
+      "bytes": 3706372,
+      "sha256": "27b720e88cfb65e5b516b64a340a293aa3c759ed9e959a51cbfd82d96de4096a"
+    },
+    {
+      "milestone": 360,
+      "path": "/currentRepeated repeated execution and later nonrecipient evidence transfer to current candidate-0/terminal",
+      "bytes": 3782526,
+      "sha256": "2fc96ac3f8ae1922890502a6647806830bcc5b6ae78f5c4d449a336688941e53"
+    },
+    {
+      "milestone": 360,
+      "path": "/currentRepeated repeated execution and later nonrecipient evidence transfer to current candidate-1/terminal",
+      "bytes": 3774798,
+      "sha256": "6ed5ffcc69c4da3aa3fa51709b0f0fb885173880b4e6520fb350c55ddd875601"
+    },
+    {
+      "milestone": 360,
+      "path": "/currentRepeated repeated execution and later nonrecipient evidence transfer to current candidate-2/terminal",
+      "bytes": 3769298,
+      "sha256": "988dd12653a12fcffc8bbb556fb90a1c5b30aed333b1b7feb257bf3488125316"
+    },
+    {
+      "milestone": 360,
+      "path": "/currentRepeated repeated knowledge exact continuation and reached second learning rollback-0/state",
+      "bytes": 22105,
+      "sha256": "be572a696846a53786431b961b02be72a63830b4a1e4e2d380af81bd4ae0f923"
+    },
+    {
+      "milestone": 360,
+      "path": "/currentRepeated repeated knowledge exact continuation and reached second learning rollback-0/outputs",
+      "bytes": 210206,
+      "sha256": "2552aa1134b51995b5c22359ad4e75c5fe119b71d1af48d66f4711686009ca3f"
+    },
+    {
+      "milestone": 360,
+      "path": "/currentRepeated repeated knowledge exact continuation and reached second learning rollback-0/trace",
+      "bytes": 1723138,
+      "sha256": "283e48bdfe0afe121d06ee4b00999e810f650be9ee65a72dd528ed6d7608ccc6"
+    },
+    {
+      "milestone": 360,
+      "path": "/currentRepeated repeated knowledge exact continuation and reached second learning rollback-1/terminal",
+      "bytes": 3782526,
+      "sha256": "2fc96ac3f8ae1922890502a6647806830bcc5b6ae78f5c4d449a336688941e53"
+    },
+    {
+      "milestone": 361,
+      "path": "/currentCompetence four real skill and obstruction cells preserve outcome-only privacy-0/terminal",
+      "bytes": 5571839,
+      "sha256": "5083e0ba598e0d975f931463b7ccf81288b75110d6244a8323a1c10a87815cc7"
+    },
+    {
+      "milestone": 361,
+      "path": "/currentCompetence four real skill and obstruction cells preserve outcome-only privacy-1/terminal",
+      "bytes": 5571431,
+      "sha256": "eea8d7b2d473e22672600571c40b7f244414f38d8dae28e46647ed8c4ce7596c"
+    },
+    {
+      "milestone": 361,
+      "path": "/currentCompetence four real skill and obstruction cells preserve outcome-only privacy-2/terminal",
+      "bytes": 5559491,
+      "sha256": "2fe5c8c1740a535a8e6b9a51e52188669fffb079423f77c5a9bf66688f96c162"
+    },
+    {
+      "milestone": 361,
+      "path": "/currentCompetence four real skill and obstruction cells preserve outcome-only privacy-3/terminal",
+      "bytes": 5570293,
+      "sha256": "3ee238bed0e46fde6d545fd04d128e2912088cd4750d20c9a5e87890c09c9add"
+    },
+    {
+      "milestone": 361,
+      "path": "/currentCompetence denied success and failure do not become observer knowledge-0/terminal",
+      "bytes": 5569247,
+      "sha256": "b8050d8488250cd160033ad3fb19c48f76794e7eed230676f41025c8a27498c0"
+    },
+    {
+      "milestone": 361,
+      "path": "/currentCompetence denied success and failure do not become observer knowledge-1/terminal",
+      "bytes": 5568839,
+      "sha256": "c218444e62bda87bd7d4a54183b20a9361c5f5cb62339166d1910f38ab13fd60"
+    },
+    {
+      "milestone": 361,
+      "path": "/currentCompetence current acquired-skill continuation and stakeholder rollback-0/state",
+      "bytes": 18998,
+      "sha256": "229d24f8b7e72d0f796403e3c62a7268b1adf5ed4de989ae8bf4247818b928a7"
+    },
+    {
+      "milestone": 361,
+      "path": "/currentCompetence current acquired-skill continuation and stakeholder rollback-0/outputs",
+      "bytes": 225243,
+      "sha256": "b07286e907b71befd661e8383e98e4d4d268c287197ac35c3bec652123b6e8ca"
+    },
+    {
+      "milestone": 361,
+      "path": "/currentCompetence current acquired-skill continuation and stakeholder rollback-0/trace",
+      "bytes": 1747983,
+      "sha256": "3891a0308e532977eec6b7953c74d9a4d27e863741309b798e56b63b9f7a82df"
+    },
+    {
+      "milestone": 361,
+      "path": "/currentCompetence current acquired-skill continuation and stakeholder rollback-1/terminal",
+      "bytes": 5571431,
+      "sha256": "eea8d7b2d473e22672600571c40b7f244414f38d8dae28e46647ed8c4ce7596c"
+    },
+    {
+      "milestone": 362,
+      "path": "/currentOpportunity lost opportunity prevents a competent chosen effect and ordinary outcome learning follows-0/terminal",
+      "bytes": 1917062,
+      "sha256": "bfb673f190f1123e25c5260519f07f793b0442b7f9811237b6acdfa9ba76ca83"
+    },
+    {
+      "milestone": 362,
+      "path": "/currentOpportunity lost opportunity prevents a competent chosen effect and ordinary outcome learning follows-1/terminal",
+      "bytes": 1915887,
+      "sha256": "cda835ec56e8e27c5b8396c0ccacccfcc314098951250cbf22815563a530cbc3"
+    },
+    {
+      "milestone": 362,
+      "path": "/currentOpportunity full continuation and reached physical fault preserve atomicity-0/state",
+      "bytes": 16623,
+      "sha256": "bf514c9546a72b4d808a5af77eaf5533a8e00d0da19d872a6576707fdbfe94e9"
+    },
+    {
+      "milestone": 362,
+      "path": "/currentOpportunity full continuation and reached physical fault preserve atomicity-0/outputs",
+      "bytes": 53132,
+      "sha256": "073263b532279cd8ab38f0532a0268d0487c876f701ef5b997d28e135a1f2928"
+    },
+    {
+      "milestone": 362,
+      "path": "/currentOpportunity full continuation and reached physical fault preserve atomicity-0/trace",
+      "bytes": 588768,
+      "sha256": "1d8bf89814a353709013fccaf6c1b39fbdcb139cb78d904d25fb63c681d61cb6"
+    },
+    {
+      "milestone": 362,
+      "path": "/currentOpportunity full continuation and reached physical fault preserve atomicity-1/terminal",
+      "bytes": 1915887,
+      "sha256": "cda835ec56e8e27c5b8396c0ccacccfcc314098951250cbf22815563a530cbc3"
+    },
+    {
+      "milestone": 362,
+      "path": "/historical-no-source/older",
+      "bytes": 1787916,
+      "sha256": "3121d6683a738af1018c9562539a7926f61cb9f0fa7fde8231c22a1b0581a79b"
+    },
+    {
+      "milestone": 362,
+      "path": "/historical-no-source/newer",
+      "bytes": 1787917,
+      "sha256": "2ef2c02668caa5e92960ba9e44a2a848a750a8cde74fbb9cccbb4a12ee667af6"
+    },
+    {
+      "milestone": 362,
+      "path": "/currentOpportunity admission privacy selected-action scope and old-version compatibility-0/terminal",
+      "bytes": 1917062,
+      "sha256": "bfb673f190f1123e25c5260519f07f793b0442b7f9811237b6acdfa9ba76ca83"
+    },
+    {
+      "milestone": 362,
+      "path": "/currentOpportunity admission privacy selected-action scope and old-version compatibility-1/terminal",
+      "bytes": 1917062,
+      "sha256": "300f85878e736de8fde8fc7ef9f0b3c6c29a2deab8d78c6a2776f02724e2d112"
+    },
+    {
+      "milestone": 362,
+      "path": "/currentOpportunity admission privacy selected-action scope and old-version compatibility-2/terminal",
+      "bytes": 1904520,
+      "sha256": "6cb9c4d7d91bbbfad3485a674d671d4f12e6e5e9c1cc0edfb66292dd6bd0a4ec"
+    },
+    {
+      "milestone": 362,
+      "path": "/currentOpportunity admission privacy selected-action scope and old-version compatibility-3/terminal",
+      "bytes": 1903345,
+      "sha256": "0d963ba4aa7611cda5e8b8a1cf02b1a6be71ea77e2a2469fc06847346f715f79"
+    },
+    {
+      "milestone": 362,
+      "path": "/currentOpportunity opportunity loss blocks queue creation but not a prior committed delayed receipt-0/terminal",
+      "bytes": 1944800,
+      "sha256": "14501f77b24dcae5a2c00f07bab5fba23620357b480704837904d5080c4ae605"
+    },
+    {
+      "milestone": 362,
+      "path": "/currentOpportunity opportunity loss blocks queue creation but not a prior committed delayed receipt-1/terminal",
+      "bytes": 1917505,
+      "sha256": "7f7d62814925124ac75e49ca0da4ca15898f80b5b67720d4b71e4a339a6fa1de"
+    }
+  ],
+  "integrityBlocks": 71,
+  "integrityDecodedBytes": 188967255,
+  "archives": [
+    {
+      "path": "docs/planning/ASSEMBLED_CHARACTER_M357_EVIDENCE.json",
+      "bytes": 2147536,
+      "sha256": "9696e1d2a776825146b789830f406c6b94209966957944d72db1b056bf0dc2e6",
+      "archive": {
+        "path": "evidence-archives/ASSEMBLED_CHARACTER_M357_EVIDENCE.json.gz",
+        "bytes": 1524030,
+        "sha256": "467b60b719b807329c3aa632808cc24c1b41db43fdf7c879756d2674e77dd056"
+      }
+    },
+    {
+      "path": "docs/planning/ASSEMBLED_CHARACTER_M358_EVIDENCE.json",
+      "bytes": 1707922,
+      "sha256": "8463c5a16d5ee7da37389a669d3a29aa100ec76f580cfd5ac211464dbf7cbe1f",
+      "archive": {
+        "path": "evidence-archives/ASSEMBLED_CHARACTER_M358_EVIDENCE.json.gz",
+        "bytes": 1191439,
+        "sha256": "d30b2c2f13936bac1f7d768b68b9b23d4fa2b389acbf5b6c228ffafdc7e81d8c"
+      }
+    },
+    {
+      "path": "docs/planning/ASSEMBLED_CHARACTER_M359_EVIDENCE.json",
+      "bytes": 1325822,
+      "sha256": "24eb5cce242f0731586370a5784273d1bf958043992868caef8462f74cffff12",
+      "archive": {
+        "path": "evidence-archives/ASSEMBLED_CHARACTER_M359_EVIDENCE.json.gz",
+        "bytes": 760949,
+        "sha256": "42062a351f15db5eb702c9e40f74b1d81c3e50b92b178e3885ebf2aae1d95cea"
+      }
+    },
+    {
+      "path": "docs/planning/ASSEMBLED_CHARACTER_M360_EVIDENCE.json",
+      "bytes": 1366317,
+      "sha256": "75892cce7fb41ee3da15f2838b833fae5da96d78bd6767366f2b32e95c8435f1",
+      "archive": {
+        "path": "evidence-archives/ASSEMBLED_CHARACTER_M360_EVIDENCE.json.gz",
+        "bytes": 1000618,
+        "sha256": "af1195cc190ce2375f7ab5cee69d933bc27fdbf250e6b6ae4bc6e7df42ac9148"
+      }
+    },
+    {
+      "path": "docs/planning/ASSEMBLED_CHARACTER_M361_EVIDENCE.json",
+      "bytes": 1929850,
+      "sha256": "9ff03ed6e47a2971904d0ac6303e88b83fda8e2137906595f9ffd125c3bf4df6",
+      "archive": {
+        "path": "evidence-archives/ASSEMBLED_CHARACTER_M361_EVIDENCE.json.gz",
+        "bytes": 1386754,
+        "sha256": "5e1368857a88afda5b710bc34cda7f51680e12bf8ef493970d2f87101490b478"
+      }
+    },
+    {
+      "path": "docs/planning/ASSEMBLED_CHARACTER_M362_EVIDENCE.json",
+      "bytes": 1218800,
+      "sha256": "07b1a8814277464e4750eb3f0f42875ede5870e3115d8433cb6ddf70e58c4c94",
+      "archive": {
+        "path": "evidence-archives/ASSEMBLED_CHARACTER_M362_EVIDENCE.json.gz",
+        "bytes": 882438,
+        "sha256": "730278580e9ace19819cd7a729ef807f0e9e6fda80575ebf147211e1c1011d15"
+      }
+    }
+  ],
+  "archivedBytes": 6746228,
+  "rawMachineBytes": 10692569,
+  "failedEvidenceRetained": [
+    {
+      "milestone": 359,
+      "key": "currentStakeholder correction connects actual own observations to later causal knowledge-0-failed-87804d265099",
+      "clock": "10"
+    }
+  ],
+  "admissionOnlyStops": [
+    {
+      "milestone": 359,
+      "key": "currentStakeholder admission ownership and generated provenance reject invalid knowledge-0",
+      "clock": "10",
+      "reason": "admission-only check at live evidence"
+    }
+  ],
+  "frozenFactoryClosure": {
+    "baseline": "db0ca7a8",
+    "count": 105,
+    "unchangedGitBlobs": {
+      "docs/formal/CAMPAIGN2_ALLOCATION_TABLE.json": "3d0ff36070d9a0943bc3898b73b107b8fd9f0943",
+      "docs/formal/EMBODIED_RECEIVING_ALLOCATION_TABLE.json": "1dbac4c4b6633898501cfa63bd3c4b087bfa6574",
+      "docs/formal/EMBODIED_RESERVE_ALLOCATION_TABLE.json": "54e8356675cec67db05d56c7e522431cc2b28a46",
+      "docs/formal/MEASUREMENT_EVIDENCE_CARRIAGE_ALLOCATION_TABLE.json": "53e63c5b2a36b42bc595f23c2b154625c8641394",
+      "docs/formal/MEASUREMENT_MEMORY_ALLOCATION_TABLE.json": "7b41b5e34d198b5dfd991c52463638daf60ea7c4",
+      "docs/formal/MEASUREMENT_PREDICTION_ALLOCATION_TABLE.json": "777b8418ae255da179599e8c9967d01ffff8a712",
+      "docs/formal/MEASUREMENT_PREDICTION_CORRECTION_ALLOCATION_TABLE.json": "0833d281f970866f36ee0366bf03923da6a427c6",
+      "docs/formal/MEMORY_WRAPPER_ALLOCATION_TABLE.json": "9f2d268861d77936edcd8bc672d2fba71b387133",
+      "docs/formal/REGULATORY_PROBE_ALLOCATION_TABLE.json": "0f426943fbaae90e95743c62ec4c410ed5185653",
+      "docs/formal/TASK_COGNITIVE_ALLOCATION_TABLE.json": "6b2c3a3d513b2216081a06fdce0607025c832296",
+      "docs/formal/TASK_COMMITMENT_CORRECTION_ALLOCATION_TABLE.json": "9d4be8801589e484750967ba531b77a76dbb45dc",
+      "docs/formal/VAL_ALLOCATION_TABLE.json": "7d25b24eed185c9f6823fb7d723be753a0c0c664",
+      "docs/planning/campaign2-task-cognitive-model/FREEZE.json": "58e98fb49932ea4e0b9a87dae7beffd469255246",
+      "src/campaign2/adaptationDomains.ts": "61ce88bdee1f126a607fd742784b287bf2189f54",
+      "src/campaign2/adaptationEvaluation.ts": "321bd665540789b2a1131b13c9f3d8f2c1f3ae64",
+      "src/campaign2/adaptationRuntime.ts": "2c9c2957ee63f1f1805d96bcafb956daf6843903",
+      "src/campaign2/adaptationTransitions.ts": "9cd9e454ddc5af6d64351f03a1b4b60685797fd8",
+      "src/campaign2/admittedInput.ts": "a2479c0b808504bb378c81f604091c1c6c4810f6",
+      "src/campaign2/bridgeObservation.ts": "924906b84dfdd702a0d6a06174d45ffbee28d9f2",
+      "src/campaign2/canonicalData.ts": "24fd3ff1e1245eb0083a56c0c09f6c314b06fa64",
+      "src/campaign2/codecs.ts": "e53f6fe182c555a52f606eb6a3d1c8da2b06cae4",
+      "src/campaign2/cognitiveArbitration.ts": "1cc3b50efe50f041eddf2b5a1e2dad5644f9ce3b",
+      "src/campaign2/cognitiveChoice.ts": "b88fa06038c765ce44389815af65fae74de0323c",
+      "src/campaign2/cognitiveCodecs.ts": "71550524e5f31d31c73e08bcb0a78afe6d87ba95",
+      "src/campaign2/cognitiveDeclarations.ts": "1dd6e57396858931039e0805d2fc8135f46254ff",
+      "src/campaign2/cognitiveExecution.ts": "e9c014fd6c06972a31ee63c49fc245ff2f2151c4",
+      "src/campaign2/cognitiveFactory.ts": "5693cc78132643ab75884255123a48aafe064c72",
+      "src/campaign2/cognitiveIngress.ts": "cf62bbc6d8c9692d990a8f52fc00c1f47e70e0be",
+      "src/campaign2/cognitiveMath.ts": "01db085da571775a1c68ba0dd802081b72ef761f",
+      "src/campaign2/cognitiveModel.ts": "391fce3fa0a43aa4e3541652da6d3c99c09b2b53",
+      "src/campaign2/cognitiveRuntime.ts": "df0868a93f115beaf4959d26e945eaed8c6ea9ee",
+      "src/campaign2/cognitiveState.ts": "668122cc6bae0b14f0edfb1fa2946515c6eaf17a",
+      "src/campaign2/cognitiveTrace.ts": "81e07d5db4b37e5b636bd976a3fa664f59d7603c",
+      "src/campaign2/cognitiveTransforms.ts": "581e1cec34fbfb277bf9253144eb624ba66a318e",
+      "src/campaign2/consequenceBridge.ts": "d259e747419a8679386a5640c099555670d3899f",
+      "src/campaign2/contentProfile.ts": "9db71be70041f2c7163947362b4ab53ecdf5f035",
+      "src/campaign2/evidExecution.ts": "740e9d37dbee2d2d91b960cf47ac429f1dea72bb",
+      "src/campaign2/factory.ts": "700b1fa445a7099d7c9ea3fe7754de1a454762b8",
+      "src/campaign2/firstModelCandidate.ts": "7ce8a6d8ae6c64e1587bcbee30204a618cb4d78e",
+      "src/campaign2/firstTraceModel.ts": "0d316b75f5c8518583ea8063d00fbee0e732a203",
+      "src/campaign2/identityRoles.ts": "a43f805eea4e1f4507463a0255af36e03342e61e",
+      "src/campaign2/measurementArchive.ts": "db82106b22b3b580dcec5ab1771b301a3eeec752",
+      "src/campaign2/measurementExecution.ts": "e68b50f71d3af5d9eef130fdb84bdd9e16815c93",
+      "src/campaign2/measurementModel.ts": "e6a81c714deda55210cc0e86c4a41ebfbf45808a",
+      "src/campaign2/measurementModelSource.ts": "21f18f103a91315386ae80263762084691228607",
+      "src/campaign2/memoryCodecs.ts": "353f46ef7b48659ac01fd428007b85a804a95534",
+      "src/campaign2/memoryExecution.ts": "1954e956660e0e5bf4325b5a4f1666da2f582887",
+      "src/campaign2/memoryModel.ts": "34330ce39e3b184a13c78b9b4f3a5e52e2a15463",
+      "src/campaign2/memoryModelSource.ts": "3685d529c66dae0d6c6dcf6777601653e7efd8b1",
+      "src/campaign2/modelPackaging.ts": "be6322306cd8b8a4878776d36cba7f2f5f7e7642",
+      "src/campaign2/occurrenceIdentity.ts": "d3256fd8618cc3ab8e62e334df55988dca97e044",
+      "src/campaign2/orderedInputs.ts": "aa3c723abd9919aff77f356b2cffb89c9df3ecd0",
+      "src/campaign2/predictionCodecs.ts": "ed26ce4c74ad0264229c2705cf6c232c13d7de42",
+      "src/campaign2/predictionExecution.ts": "8329158918b2853c85e3800609e7cd819599503f",
+      "src/campaign2/predictionModel.ts": "6dac4046af26f5f0fa51652247c67ce4f9f758a9",
+      "src/campaign2/predictionModelReview.ts": "fd3fed5f16c27d8d0c1398daa787a508ef13eb6d",
+      "src/campaign2/probeCodecs.ts": "1840acf9b84ba689536ab6dde24a9d62ae680386",
+      "src/campaign2/probeExecution.ts": "d6fc1eac676c4c7feb2ecc6a99bd6b106d2d4cf1",
+      "src/campaign2/probeModel.ts": "74c8d0c8068caa79bfaf4a45f628d2ebb813378e",
+      "src/campaign2/probeModelReview.ts": "39244ce1e38b02833414879e3844c45cb4edbcd6",
+      "src/campaign2/probeReadout.ts": "f3582ade98b7c966ea8f6ed746c794c4e77eecf1",
+      "src/campaign2/probeSuccessorReview.ts": "bb42465bac72d45ae879a970f0c7f8ce01d203d8",
+      "src/campaign2/protocolBridge.ts": "029e025c563d68daa817c71343537fb04c2d6ee4",
+      "src/campaign2/protocolObservation.ts": "bc2abf30c0230d5e85da553a2fada75366985d82",
+      "src/campaign2/regulatoryReference.ts": "4da2378aafc44fdb2ef65f8c83149b42c6646b7a",
+      "src/campaign2/stateModel.ts": "4711e894d810ecee887f69e61cff6c2e5189c3cf",
+      "src/campaign2/taskBootstrap.ts": "a1415b860bd3d6e25964c54ad8afe2f749994f69",
+      "src/campaign2/taskCodecs.ts": "127a31c5155c20fffc93c3fcd61cbb68679cde2b",
+      "src/campaign2/taskDeclarations.ts": "a37e0d589c2b8d55610fa92bb9fdf9e85c004a5c",
+      "src/campaign2/taskExecution.ts": "0377e69973a836a449a97a8cb9e2351819052f98",
+      "src/campaign2/taskModel.ts": "d75e1ca5714858e67826d3881b8213db938be325",
+      "src/campaign2/taskModelReview.ts": "c56ef169229f90903867f0be4af6c05f52cbf8d5",
+      "src/campaign2/traceBinding.ts": "123f1e3449cb1f41a04b822586c2c38a6f6b8ed7",
+      "src/campaign2/transitionAdmissionV04.ts": "c2871a4b965da8810726442182bc5fd94a086e10",
+      "src/campaign2/transitionIngressV04.ts": "82f1d844c9055e1c0bbd1fa5b870377ffce145c9",
+      "src/campaign2/valDeclarations.ts": "05238302f892e8bed0b5db5f1962bf1f4ff95a74",
+      "src/campaign3/embodiedCodecs.ts": "86802b00efdabefff39fc2df44ff8ba18e1b0618",
+      "src/campaign3/receivingCodecs.ts": "27eee716972c6da6648debf688c023eafafffb3f",
+      "src/observation/observation.ts": "a07e532e108a7c07a1e5c2e48cd6ceb0d8d257b3",
+      "src/semanticBinding/eventBindings.ts": "800f6442c662945bd60d732f4c8dceaccf7ce0ff",
+      "src/semanticBinding/evidenceProvenance.ts": "e8f6449945d77097bda5a28e02208768c49ff7b6",
+      "src/semanticBinding/perceptualClassification.ts": "adc9ee3b6d3c1cb949826e8a904de30ff7819a3e",
+      "src/semanticBinding/perceptualContinuantFiles.ts": "cfa54be0123f3404c510a62e1722e7871c37efc8",
+      "src/semanticBinding/perceptualEventClassification.ts": "558679881e972b3f40bb8a4ae5b25ad0f8a10fc5",
+      "src/semanticBinding/perceptualEventFiles.ts": "aee49a6ddd36764b0f0554de99d97baf83bbff01",
+      "src/semanticBinding/phaseOrdering.ts": "7c1e4ad4120f954ed3958ac4d13edbe32d37ba83",
+      "src/semanticBinding/recognition.ts": "a3076af261ad790635d2aba3f9c658d9cbbc8550",
+      "src/semanticBinding/semanticCodecs.ts": "37cefdba8cd308cc85859b33194805ec1fbddd2c",
+      "src/semanticBinding/semanticEvidenceCodecs.ts": "4ca1a06d515754d54434a915b7f95c7842427e7d",
+      "src/semanticBinding/semanticSchemaRegistry.ts": "32d2512e5e925a9cf3033d4bcdbef8256af615bf",
+      "src/substrate/canonicalEncoding.ts": "4e95adea1fc4800f04d42bc376ad12bd79ecc2d2",
+      "src/substrate/contentDefinitionId.ts": "d110592427111e5e020ee28f662c83659282f5f8",
+      "src/substrate/contentManifest.ts": "2e2d215fc89a1cdfb29c8bda6be55832b5f3b7f9",
+      "src/substrate/crypto.ts": "f82f8178347b8995e3f709df9ea3ec9b333d0b5d",
+      "src/substrate/exactMath.ts": "0efbeda475cd6f6b844a59cf61a9013f0c79ec87",
+      "src/substrate/identity.ts": "0ae69dd3d8b85c9afa5b25c5dfecec8276cc3f31",
+      "src/substrate/mutationAuthority.ts": "59762e157bf9acab81ebd1dba810c0e69242bfa1",
+      "src/substrate/observationUnitId.ts": "bb906ba415af548f93098db62af317c93b60483b",
+      "src/substrate/persistence.ts": "1c99492d294287c6949952b0a69d931a28adc4cf",
+      "src/substrate/random.ts": "905815166b78b3786122cdaea805fbee93202b32",
+      "src/substrate/referentOrigin.ts": "c06a8ddc2485a681c4b2dd81d7747806d9867c80",
+      "src/substrate/scheduler.ts": "77ab1724fdf9b56c02f85ef6d4676b892c7b3d93",
+      "src/substrate/state.ts": "3b3beffb137f56f126881c3334506b5b4ff0565d",
+      "src/substrate/time.ts": "7bfa84b2fdaef533f993c6495a82c6653f24a1fc",
+      "src/substrate/trace.ts": "5fa4c950f6845e382933471e411dac86a710803e"
+    }
+  },
+  "sourceHashNormalization": "UTF-8 LF",
+  "sourceHashes": {
+    "src/test/assembledAgencyCompetenceReceiving.test.ts": "c7dd6e4b0d1a30b8a44e0bac33caaf76ebaad155f7978d209dde4356a20d461b",
+    "src/test/assembledExecutionOpportunityReceiving.test.ts": "0b828092849eb841144b99528f42f402471aea1a3e6a22a1fb7154747a1e7089",
+    "src/test/assembledInterferenceReceiving.test.ts": "da247c0fba52410bf42518a2be5559e0f94dd0d0e0ed45c163192d38eb755fd1",
+    "src/test/assembledInterferenceScopeReceiving.test.ts": "cec2711e5909ab3c0fe6c37dec340d0131be82ecd88d8a628b8253d708c98bf1",
+    "src/test/assembledRepeatedStakeholderReceiving.test.ts": "6077229322c63cba407314c45d3a47ed5563d7da001f03b50b7d22764fe843c8",
+    "src/test/assembledStakeholderReceiving.test.ts": "b1efa926bf7f96533b4904894aa2ee3fe099aa669c8c42c5d9abb00e913b18a0",
+    "src/test/fixtures/assembledAgencyCapture.ts": "174b89fda8bb6f08cb2ca704c229d8a7a33a468211cc411aadeab5a574270e03",
+    "src/test/fixtures/assembledAgencyReceiving.ts": "57f468dc51091463f89c31c055b53234c6d60122a305ddbff8e923bb69434e61",
+    "src/test/fixtures/assembledOpportunityReceiving.ts": "94908b0532e8a838b441ee1df740d44639a30fc9146f18d516f3cc065b8fc536",
+    "src/test/agencyFixtures.ts": "7c202f4881b599da077f3f1d8a676e8cc3e2ffdf8ead084e54b44bad5d87ee9c",
+    "src/test/interferenceExpectationFixtures.ts": "bdab196b94379feb95465fe058d20290a1a4f3b0e7e306a16d5a05f6b7fedf59",
+    "src/test/interferenceExpectationSuccessorFixtures.ts": "bcbb6fe687080a91e0a1a75be04dd7f3130d3b464f528124c5f8c3cab18e797e",
+    "src/test/assembledStakeholderKnowledge.test.ts": "6916092da6d22ca3c753fff1032c123c6cafa72c10a34f2c2ecf217aba28d60c",
+    "src/test/assembledRepeatedStakeholder.test.ts": "f90708ef72216f8f09d08ec334cb1f287f09722ff4ca5a0bb3a822ba58fbc635",
+    "src/test/assembledAgencyCompetenceCurrent.test.ts": "05725954b8c6ed55c53ecadb0b8a7f9f15a16601761b0d1680d49fc3c4262dec",
+    "src/test/assembledExecutionOpportunityCurrent.test.ts": "d8c87ca2020a7d94fbb90bd79791f5e47502b058931ea6c0548c9ceeb763dc6a",
+    "src/test/assembledInterferenceCompletion.test.ts": "a797ffbc8c092211c36682b18ca05e9792a8de6ee5b03e4fb6c77444ed3f05e2",
+    "src/test/assembledInterferenceAcquisition.test.ts": "625bab4b3a0cf83762d980f3b0d7ae501de6d9cf3397eb2f91cb3d79386e7fa0",
+    "src/test/fixtures/assembledAgencyCurrent.ts": "6c5df566d6b3305b95f276dd71e33d963236dfdbbc66a1c8f53fdcd141acfafe",
+    "src/test/fixtures/assembledStakeholderKnowledge.ts": "17eaa320718c08da333ced2a8704ee3265d4979d16b232fae675b29ed492b3fe",
+    "src/test/fixtures/assembledRepeatedStakeholder.ts": "f0f14331d8e98868c8bc38cde7dce4d03f41ca17a511a5f73525f1d2aa492ad5",
+    "src/test/fixtures/assembledAgencyCompetence.ts": "719c2b0a986f7e0642aa7bf29f79264755c26c3830a648b3f4501988aabaaca8",
+    "src/test/fixtures/assembledExecutionOpportunity.ts": "c08a32a550db2bf417e6da1f28c897d2c2ef8cb23137fefd22ff7f43dff19254",
+    "src/test/fixtures/assembledInterferenceCompletion.ts": "0518cd936a3174d476f0c720785964152501e7dbc7105b4c4723fd6e3aeaff72",
+    "src/test/fixtures/assembledInterferenceAcquisition.ts": "b73f325deec8f959da61ace8c9c08a61dc742114b6d971e539e21e7bfafe0656",
+    "docs/planning/AGENCY_PUBLIC_PLAN_REV3.json": "e716a6f0d9eb34519f0caeab42571bcddfc81046f982356f57d855105cc1c00e",
+    "docs/planning/AGENCY_PUBLIC_RESULT_REV3.json": "93273fd0e7e16c0ae7d787cb120a98c61270cb36f56c32740cd299fb19c4bd0b",
+    "docs/planning/INTERFERENCE_EXPECTATION_SOURCE_PLAN_REV2.json": "34c96ec59782fea0afd774ef6fca42d6ff737cc95e7fb5a7ebf815623d881516",
+    "docs/planning/INTERFERENCE_EXPECTATION_SUCCESSOR_CONTROL.md": "e6137326a89a415b03cee42b3f45b56b3a37bb5cda83798164eb508c972f66b7"
+  },
+  "wholeCandidateReplay": false,
+  "scope": [
+    21,
+    15,
+    132
+  ],
+  "remaining": "M293 seeds4..7 and negative controls; six other families and final whole-candidate replay",
+  "limits": "passive identified apparatus; no autonomy, blame, coercion, source reliability, natural grouping or expectation-driven choice claim"
+}
