@@ -46,3 +46,5 @@ amendment: empty unconditional Need response list; learned relief remains boundA
 Keep body, thresholds, reports4/5, laws, seed and joint ownership/restore gate.
 Assert actual A decision and Applied execution before checking both histories.
 Original failed run and reader/list/BigInt errors retained. No observer filter.
+Corrected run passed actual-A liveness at4; execution reader then indexed an empty
+projection. Guard empty lists; same fixture and assertions. Both failed saves retained.

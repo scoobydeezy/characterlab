@@ -70,7 +70,7 @@ it('family129 joint relief harm owner',async()=>{
   const s=restoreAuthoritativeState(decode(x.r.snapshot().state)),h=harmRows(s.read(hp).value,C,b.actions[0],1000000n),r=reliefHistory(s.read(rp).value,C,1000000n);
   if(n===4||n===5){const os=items(decode(x.r.snapshot().outputs),'list'),decision=rec(os.find(v=>typeof v!=='boolean'&&v.kind==='record'&&v.schema.typeId===409n&&key(f(rec(v,409n),2n))===key(signed(n)))!,409n),status=rec(f(decision,4n),419n);expect(uint(f(status,1n)),'joint acquisition chosen').toBe(3n);expect(f(rec(f(rec(f(status,2n),420n),1n),395n),2n),'joint actual A').toEqual(b.actions[0]);
    const current=items(decode(x.r.snapshot().trace),'list').map(v=>rec(v,160n)).filter(v=>key(f(rec(f(v,4n),130n),2n))===key(signed(n))).flatMap(t=>{const p=f(t,13n);return typeof p!=='boolean'&&p.kind==='list'?p.items:[p];});
-   const effects=current.filter(v=>typeof v!=='boolean'&&v.kind==='list'&&key(v.items[0])===key(text('assembled-action-body/0.1'))).map(v=>items(v,'list'));expect(effects).toHaveLength(1);expect(effects[0][5]).toEqual(text('Applied'));
+   const effects=current.filter(v=>typeof v!=='boolean'&&v.kind==='list'&&v.items.length>0&&key(v.items[0])===key(text('assembled-action-body/0.1'))).map(v=>items(v,'list'));expect(effects).toHaveLength(1);expect(effects[0][5]).toEqual(text('Applied'));
    expect(h).toHaveLength(n-3);expect(r).toHaveLength(n-3);
    expect(r.map(v=>uint(items(items(items(v,'list')[0],'list')[4],'list')[0]))).toEqual(n===4?[1n]:[1n,0n]);
    const mutations=items(decode(x.r.snapshot().trace),'list').map(v=>rec(v,160n)).filter(t=>key(f(rec(f(t,4n),130n),2n))===key(signed(n))).flatMap(t=>items(f(t,17n),'list')).map(v=>rec(v,148n));
