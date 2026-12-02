@@ -8,6 +8,7 @@ import {CONTROL_SOURCE,CONTROL} from '../../assembled/control';
 import {SLEEP_SOURCE} from '../../assembled/sleepControl';
 import {HABIT_SOURCE} from '../../assembled/habit';
 import {OPPORTUNITY_SOURCE} from '../../assembled/externalObstruction';
+import {DISPLAY,STRATEGY} from '../../assembled/strategy';
 import {PROTECTION} from '../../assembled/protectiveIdentity';
 import {PRACTICE_SETTING,sid} from '../../assembled/skill';
 import {timedComparisonValue,type TimedEntry} from '../../assembled/timedComparison';
@@ -16,7 +17,7 @@ import {set} from '../../substrate/canonicalEncoding';
 export const cases=['main','noLoad','withheld','noAcquisition','otherCue','unavailable','noGoal','noBenefit','harmless','failed','trueReports','falseReports','hiddenDenied'] as const;
 export type Case=typeof cases[number];
 export function fixture(name:Case,seed=0){
- const b=prior('main',seed),slots=[...items(decode(b.s.registry),'list')],reward=[...items(slots[57],'list')];reward[0]=text(REWARD_HARM);slots[57]=list(reward);slots[56]=list([text(PROTECTION),b.actions[1],b.other,q(1,1)]);
+ const b=prior('main',seed),slots=[...items(decode(b.s.registry),'list')],reward=[...items(slots[57],'list')];reward[0]=text(REWARD_HARM);if(name==='noBenefit')reward[5]=u(0);slots[57]=list(reward);slots[56]=list([text(PROTECTION),b.actions[1],b.other,q(1,1)]);
  const old=items(decode(b.d.orderedInputs),'list').filter(v=>items(v,'list').length===5),rows=[...old,...[14,15,16].flatMap(t=>old.filter(v=>(items(v,'list')[0] as {value:bigint}).value===13n).map(v=>list([signed(t),...items(v,'list').slice(1)])))].map(v=>{
   const a=[...items(v,'list')],t=Number((a[0] as {value:bigint}).value);
   if(key(a[2])===key(REWARD_SOURCE)){
@@ -31,11 +32,17 @@ export function fixture(name:Case,seed=0){
    if(key(a[2])===key(CONTROL_SOURCE))a[3]=list([text(CONTROL),u(t===9&&name!=='noGoal'?1:0),t===9,true,name!=='noLoad'&&t>=11&&t<=14,true,u(0)]);
    if(key(a[2])===key(PRACTICE_SETTING)){const p=[...items(a[3],'list')];p[5]=false;a[3]=list(p);}
    if(name==='otherCue'&&key(a[2])===key(HABIT_SOURCE)){const p=[...items(a[3],'list')];p[1]=false;a[3]=list(p);}
-   if((name==='failed'||name==='falseReports'||name==='hiddenDenied')&&key(a[2])===key(OPPORTUNITY_SOURCE)){const p=[...items(a[3],'list')];p[2]=set(items(p[2],'set').map(v=>{const r=items(v,'list');return list([r[0],key(r[0])===key(b.actions[0])?false:r[1]]);}));a[3]=list(p);}
+   if((name==='failed'||name==='falseReports'||name==='hiddenDenied'||name==='unavailable')&&key(a[2])===key(OPPORTUNITY_SOURCE)){const p=[...items(a[3],'list')];p[2]=set(items(p[2],'set').map(v=>{const r=items(v,'list');return list([r[0],key(r[0])===key(b.actions[0])?false:r[1]]);}));a[3]=list(p);}
   }
   if(key(a[2])===key(SLEEP_SOURCE)){const p=[...items(a[3],'list')];p[1]=t===8||t===10||t===14;a[3]=list(p);}
   return list(a);
  });
+ if(name==='unavailable'){
+  const definitions=items(slots[0],'set'),routes=items(items(slots[12],'list')[1],'list');
+  const display=()=>list([text(STRATEGY),list(routes.flatMap(v=>{const r=items(v,'list');return r.slice(1).map((instruction,i)=>{const d=definitions.find(x=>typeof x!=='boolean'&&x.kind==='record'&&x.schema.typeId===171n&&key(f(x,1n))===key(instruction))!;const action=f(rec(f(rec(d,171n),4n),389n),1n);return list([r[0],u(i),u(15+i),key(action)!==key(b.actions[0]),u(8),u(101),true]);});}))]);
+  for(let i=rows.length-1;i>=0;i--){const r=items(rows[i],'list');if((r[0] as {value:bigint}).value>=8n&&key(r[2])===key(DISPLAY))rows.splice(i,1);}
+  rows.push(list([signed(8),u(30),DISPLAY,display(),list([])]));
+ }
  const entries:TimedEntry[]=[];for(let t=9;t<=16;t++)for(const purpose of ['task-reason-face','task-standing-rounding','task-decision-tie']){
   const pairs=purpose==='task-decision-tie'?[undefined]:[b.task,b.other].flatMap(task=>b.actions.map(action=>({task,action})));
   for(const pair of pairs){const subjectBindings=[{subjectRoleId:sid(1043,'subject/actor'),subjectId:id(C)},...(pair?[{subjectRoleId:sid(1043,'subject/action'),subjectId:id(pair.action)},{subjectRoleId:sid(1043,'subject/task'),subjectId:id(f(rec(pair.task,371n),2n))}]:[])];entries.push({at:BigInt(t),purposeId:sid(1042,'purpose/'+purpose),subjectBindings,comparisonDrawKey:{keyId:sid(10006,'M378/shared/'+t+'/'+purpose+'/'+key(list(subjectBindings.map(v=>list([v.subjectRoleId,v.subjectId]))))),comparisonRoleId:sid(10005,'assembled/'+purpose)}});}

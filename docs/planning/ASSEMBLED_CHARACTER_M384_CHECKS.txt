@@ -1,0 +1,29 @@
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.635s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCostlyRewardControls.test.ts", "-t", "^costly384 (primary|five)"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledCostlyRewardControls.test.ts (77 tests | 1 failed | 75 skipped) 8764ms
+   ✓ costly384 primary fixture identities unchanged 3293ms
+   × costly384 five control admissions 5470ms
+     → Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledCostlyRewardControls.test.ts > costly384 five control admissions
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 1 passed | 75 skipped (77)
+   Start at  00:22:24
+   Duration  74.13s (transform 3.80s, setup 0ms, collect 64.90s, tests 8.76s, environment 0ms, prepare 127ms)
+
+
+EXIT 1; 74.665s
