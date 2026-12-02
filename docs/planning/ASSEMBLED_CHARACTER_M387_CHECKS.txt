@@ -2,3 +2,42 @@
 $ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
 
 EXIT 0; 25.354s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCostlyRewardControls.test.ts", "-t", "^costly384 control hiddenDenied$|^costly385 control reconciliation and privacy$", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+costly control hiddenDenied 9 1 1 0/1 1/4 1/4
+costly control hiddenDenied 10 1 1 0/1 1/4 1/4
+costly control hiddenDenied 11 0 1 1/1 1/4 1/4
+costly control hiddenDenied 12 0 1 1/1 1/4 1/4
+costly control hiddenDenied 13 0 1 1/1 1/4 1/4
+costly control hiddenDenied 14 0 1 1/1 1/4 1/4
+costly control hiddenDenied 15 1 1 0/1 1/4 1/4
+costly control hiddenDenied 16 1 1 0/1 1/4 1/4
+ ❯ src/test/assembledCostlyRewardControls.test.ts (78 tests | 1 failed | 76 skipped) 192064ms
+   ✓ costly384 control hiddenDenied 192010ms
+   × costly385 control reconciliation and privacy 53ms
+     → expected 'a5229245b5b77fc118c27fbce74222c202bde…' to be '0299a96fe61b66a8ee48bde872e3ca3041c39…' // Object.is equality
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledCostlyRewardControls.test.ts > costly385 control reconciliation and privacy
+AssertionError: expected 'a5229245b5b77fc118c27fbce74222c202bde…' to be '0299a96fe61b66a8ee48bde872e3ca3041c39…' // Object.is equality
+
+Expected: "0299a96fe61b66a8ee48bde872e3ca3041c399dc3b45ee7d84b7236c10a531cb"
+Received: "a5229245b5b77fc118c27fbce74222c202bde833882780dd2cf72727b06eacaa"
+
+ ❯ compare src/test/assembledCostlyRewardControls.test.ts:73:153
+
+ ❯ src/test/assembledCostlyRewardControls.test.ts:74:2
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 1 passed | 76 skipped (78)
+   Start at  09:21:50
+   Duration  258.93s (transform 3.82s, setup 0ms, collect 66.45s, tests 192.06s, environment 0ms, prepare 100ms)
+
+
+EXIT 1; 259.497s

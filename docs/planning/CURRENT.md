@@ -34,3 +34,7 @@ No broad replay, UI/Campaign4, autonomous peers or assembly acceptance.
 | Registry | Current count |
 |---|---|
 | Research obligations | **2 active / 16 conditional / 0 unowned** |
+
+M387 privacy reader failed whole safe-view equality for true/false reports.
+Preserve successful hiddenDenied; inspect first canonical difference from saved bytes.
+One finite diagnostic in existing control test; no simulation rerun/filter change.
