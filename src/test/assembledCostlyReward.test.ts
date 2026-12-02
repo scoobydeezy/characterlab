@@ -16,7 +16,7 @@ import {CONTROL_VIEW} from '../assembled/control';
 import {PROTECTION} from '../assembled/protectiveIdentity';
 import {ACTION_BODY} from '../assembled/actionBody';
 import {READINESS} from '../assembled/sleepControl';
-import {restoreAuthoritativeState} from '../substrate/state';
+import {restoreAuthoritativeState,statePathValue} from '../substrate/state';
 import {createCharacterRun,restorePreparedCharacterRun} from '../assembled/character';
 import {compileTimedComparison} from '../assembled/timedComparison';
 import {comparisonAddress} from '../assembled/comparison';
@@ -144,3 +144,47 @@ it('costly381 decision modes and ordinary reason classification',()=>{
  put('decisionModeClassification',{thetaRoll:fraction(f(arb,1n)),thetaPlayer:fraction(f(arb,2n)),rows,ablations,meaning:'analytical dice probabilities are not effective choice probabilities in Auto; zero actual draws is no paired-random claim'});
  console.info('M381 MODES',JSON.stringify({thetaRoll:fraction(f(arb,1n)),auto:rows.length,ablations:ablations.map(v=>({at:v.at,mode:v.mode,p:v.probabilities}))}));
 });
+
+it('costly383 complete fixed cohort and actual consequences',()=>{
+ const all=saved(),b=fixture('main',0),rows:any[]=[],worldRows:any[]=[];let shared=0,auto=0,roll=0,analyticalChanged=0,effectiveChanged=0,sequenceChanged=0;
+ for(const seed of[0,1,2,3,4,5,6,7]){
+  const arms=['main','noLoad','withheld'].map(name=>({name,e:all[name==='main'&&seed===0?'main-0-final':name+'-'+seed]}));
+  for(const {name,e} of arms){
+   expect(e).toBeDefined();expect(e.seed).toBe(seed);for(const k of['initial','registry','header'])expect(e[k]).toBe(arms[0].e[k]);
+   expect(e.input).toBe(all[name==='main'?'main-0-final':name+'-0'].input);
+   expect(e.prefixes).toHaveLength(34);expect(e.prefixes.at(-1)).toMatchObject({at:101,more:false,save:e.terminal.sha256});expect(e.probes).toHaveLength(8);
+   const terminal=rec(decode(unpack(e.terminal)),132n),trace=items(f(terminal,11n),'list').map(v=>rec(v,160n));let previous=e.acquired,costly=0;
+   const effective:string[]=[],modes:number[]=[];
+   for(const p of e.probes){
+    expect(p.before).toEqual(previous);expect(p.goal).toBe(true);expect(p.maintained).toBe(true);
+    const ts=trace.filter(t=>(f(rec(f(t,4n),130n),2n) as {value:bigint}).value===BigInt(p.at));
+    const protect=ts.find(t=>key(f(t,5n))===key(sid(1036,'seam/assembled-protective-meaning')))!;
+    const read=items(f(protect,11n),'list').map(v=>rec(v,147n)).find(v=>key(f(v,2n))===key(statePathValue(harmPath(C,b.actions[0]))))!;
+    expect(read).toBeDefined();expect(f(read,3n)).toBe(true);
+    const prior=harmRows(f(read,4n),C,b.actions[0],1000000n),mean=harmEstimate(prior)!;expect(mean.numerator+'/'+mean.denominator).toBe(p.before.mean);expect(prior).toHaveLength(p.before.harm.length);
+    for(const v of prior)expect((items(v,'list')[2] as {value:bigint}).value).toBeLessThan(BigInt(p.at));
+    expect(p.signals.filter((v:any)=>v.label==='protectiveGoal').map((v:any)=>v.strength)).toEqual([p.before.mean]);
+    const d=rec(decode(unpack(p.decision)),409n),data=rec(f(rec(f(d,4n),419n),2n),420n),mode=Number(uint(f(data,8n))),actual=mode===1?(p.choice===0?'1/1':'0/1'):p.pA;
+    if(mode===1){auto++;expect(p.draws).toHaveLength(0);expect(items(f(data,9n),'list')).toHaveLength(0);}else{roll++;expect(p.draws.length).toBeGreaterThan(0);}
+    expect(ts.flatMap(t=>items(f(t,14n),'list'))).toHaveLength(p.draws.length);if(p.decisionMode!==undefined){expect(p.decisionMode).toBe(mode);expect(p.effectivePA).toBe(actual);}modes.push(mode);effective.push(actual);
+    const physical=ts.filter(t=>key(f(t,5n))===key(sid(1036,'seam/assembled-reward-experience'))).flatMap(t=>items(f(t,13n),'list')).filter(v=>tag(v,'assembled-reward-experience/0.1/physical')&&items(v,'list').length===6).map(v=>items(v,'list'));
+    expect(physical).toHaveLength(p.choice===0?1:0);if(p.choice===0){expect(physical[0][3]).toEqual(b.actions[0]);expect(physical[0][4]).toBe(true);expect(physical[0][5]).toBe(true);costly++;}
+    if(p.choice===0&&name==='main'){expect(p.after.harm).toHaveLength(p.before.harm.length+1);expect(p.after.harm.at(-1)).toMatchObject({at:String(p.at),harm:true});const sample=items(decode(unpack(p.harmSample)),'list');expect(p.after.harm.at(-1).observation).toBe(key(sample[1]));}
+    else expect(p.after).toEqual(p.before);
+    expect(p.after.mean).toBe(fraction(q(p.after.harm.filter((v:any)=>v.harm).length,p.after.harm.length)));
+    if(name==='noLoad'||p.at<11||p.at>14){expect(p.choice).toBe(1);expect(p.held).toBe(true);}else expect(p.held).toBe(false);
+    worldRows.push({name,seed,at:p.at,choice:p.choice,actualApplied:physical.length>0,actualHarm:physical.length>0,prior:p.before.mean,after:p.after.mean});
+    previous=p.after;
+   }
+   rows.push({name,seed,sequence:e.probes.map((p:any)=>'AB'[p.choice]).join(''),costly,finalMean:previous.mean,modes,effective,analytical:e.probes.map((p:any)=>p.pA),terminal:e.terminal.sha256});
+  }
+  const main=arms[0].e,withheld=arms[2].e;for(let i=0;i<8;i++){
+   const a=main.probes[i],c=withheld.probes[i];for(const d of a.draws){const peer=c.draws.find((v:any)=>v.key===d.key);if(peer){shared++;expect(peer.firstCandidate).toBe(d.firstCandidate);if(peer.span===d.span)expect(peer.result).toBe(d.result);}}
+  }
+  const m=rows.find(r=>r.name==='main'&&r.seed===seed),w=rows.find(r=>r.name==='withheld'&&r.seed===seed);
+  if(m.analytical.join()!==w.analytical.join())analyticalChanged++;if(m.effective.join()!==w.effective.join())effectiveChanged++;if(m.sequence!==w.sequence)sequenceChanged++;
+ }
+ const repeated=rows.filter(r=>r.name==='main'&&r.costly>=2);expect(repeated.length).toBeGreaterThan(0);expect(rows).toHaveLength(24);expect(worldRows).toHaveLength(192);
+ put('completeCohort',{pass:true,rows,worldRows,auto,roll,sharedRawCandidates:shared,analyticalChangedSeeds:analyticalChanged,effectiveChangedSeeds:effectiveChanged,sequenceChangedSeeds:sequenceChanged,repeatedCostlySeeds:repeated.map(v=>v.seed),completeNativeRuns:24,wholeSavePrefixes:24*34,decisionModeMeaning:'Auto is deterministic; analytical dice probabilities are conditional calculations, not effective choice probabilities'});
+ console.info('M383 COHORT',JSON.stringify({runs:rows.length,auto,roll,shared,analyticalChanged,effectiveChanged,sequenceChanged,repeated:repeated.length}));
+},560000);
