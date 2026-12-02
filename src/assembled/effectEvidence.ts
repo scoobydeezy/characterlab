@@ -1,3 +1,4 @@
+import {harmPath,harmRows} from './harm';
 import {reliefPath,reliefHistory,type Relief} from './relief';
 import type {TimeLimit} from './timeDomain';
 /** effect-evidence/0.1: body-source adapter, shared belief leaf and episodic payload.
@@ -44,11 +45,11 @@ export function validateEffectEpisode(v:CanonicalValue,C?:CanonicalValue,p?:Cano
  for(const [field,value]of [[4n,computed.surprise],[5n,computed.raw],[6n,computed.strength]]as const)if(!eq(f(encoding,field),value))fail('encoding arithmetic');
  return a;
 }
-export function withEffectBelief(base:ReturnType<typeof compileCampaign2StateModel>,C:CanonicalValue,d:Effect,relief?:Relief,timeLimit?:TimeLimit){
- const reliefTarget=relief?reliefPath(C,relief):undefined;
- const path=effectBeliefPath(C,d.proposition),matches=(p:StatePath)=>p.rootStateTypeId===362n&&(p.fieldId===2n||!!reliefTarget&&p.fieldId===3n);
- const check=(p:StatePath,v?:CanonicalValue)=>{if(reliefTarget&&p.fieldId===3n){if(!eq(statePathValue(p),statePathValue(reliefTarget)))fail('foreign relief belief');if(v)reliefHistory(v,C,timeLimit!);return;}if(!eq(statePathValue(p),statePathValue(path)))fail('foreign belief path');if(v)validateEstimate(v);};
- const beliefPaths=[path,...(reliefTarget?[reliefTarget]:[])];
+export function withEffectBelief(base:ReturnType<typeof compileCampaign2StateModel>,C:CanonicalValue,d:Effect,relief?:Relief,timeLimit?:TimeLimit,harmAction?:CanonicalValue){
+ const reliefTarget=relief?reliefPath(C,relief):undefined,harmTarget=harmAction?harmPath(C,harmAction):undefined;
+ const path=effectBeliefPath(C,d.proposition),matches=(p:StatePath)=>p.rootStateTypeId===362n&&(p.fieldId===2n||!!reliefTarget&&p.fieldId===3n||!!harmTarget&&p.fieldId===4n);
+ const check=(p:StatePath,v?:CanonicalValue)=>{if(harmTarget&&p.fieldId===4n){if(!eq(statePathValue(p),statePathValue(harmTarget)))fail('foreign harm belief');if(v)harmRows(v,C,harmAction!,timeLimit!);return;}if(reliefTarget&&p.fieldId===3n){if(!eq(statePathValue(p),statePathValue(reliefTarget)))fail('foreign relief belief');if(v)reliefHistory(v,C,timeLimit!);return;}if(!eq(statePathValue(p),statePathValue(path)))fail('foreign belief path');if(v)validateEstimate(v);};
+ const beliefPaths=[path,...(reliefTarget?[reliefTarget]:[]),...(harmTarget?[harmTarget]:[])];
  const authority=new StateAuthorityRegistry(beliefPaths.map(path=>({pattern:pattern(path),validateValue:(v:CanonicalValue)=>check(path,v),removalAllowed:false})),[{mutationAuthorityId:BELIEF,patterns:beliefPaths.map(pattern)}]);
  const without=(s:AuthoritativeState)=>new AuthoritativeState(s.entries().filter(e=>!matches(e.path)));
  function validateState(s:AuthoritativeState){base.validateState(without(s));for(const e of s.entries())if(matches(e.path))check(e.path,e.value);}
@@ -57,7 +58,7 @@ export function withEffectBelief(base:ReturnType<typeof compileCampaign2StateMod
   read(s:AuthoritativeState,p:StatePath){if(!matches(p))return base.read(without(s),p);check(p);const x=s.read(p);if(x.presence)check(p,x.value!);return x;},
   applyPatch(s:AuthoritativeState,patch:StatePatch,owner:Parameters<typeof base.applyPatch>[2],scope?:Parameters<typeof base.applyPatch>[3]){
    const local=patch.operations.filter(o=>matches(o.path));if(local.length&&local.length!==patch.operations.length)fail('mixed belief patch');
-   if(local.length){for(const o of local){check(o.path,o.kind==='set'?o.newValue:undefined);if(scope&&(!scope.writableRoots.includes(362n)||!scope.targetPaths.some(p=>eq(statePathValue(p),statePathValue(o.path)))))fail('belief write scope');}const result=applyStatePatch(s,patch,owner,authority);validateState(result.state);return result;}
+   if(local.length){for(const o of local){if(o.path.fieldId===4n){if(o.kind!=='set')fail('harm removal');const prior=harmRows(s.read(o.path).value,C,harmAction!,timeLimit!),next=harmRows(o.kind==='set'?o.newValue:undefined,C,harmAction!,timeLimit!);if(next.length!==prior.length+1||!eq(list(prior),list(next.slice(0,prior.length))))fail('harm append only');}check(o.path,o.kind==='set'?o.newValue:undefined);if(scope&&(!scope.writableRoots.includes(362n)||!scope.targetPaths.some(p=>eq(statePathValue(p),statePathValue(o.path)))))fail('belief write scope');}const result=applyStatePatch(s,patch,owner,authority);validateState(result.state);return result;}
    const result=base.applyPatch(without(s),patch,owner,scope),state=new AuthoritativeState([...result.state.entries(),...s.entries().filter(e=>matches(e.path))]);validateState(state);return {...result,state};
   }});
 }

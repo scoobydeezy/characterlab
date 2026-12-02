@@ -1,0 +1,63 @@
+import {it,expect,afterEach} from 'vitest';
+import {fixture,start,rec,f,uint,items,key,decode,enc,list,text,signed,q,C,u,cachedMemory,type Case,type CanonicalValue} from './fixtures/assembledCostlyReward';
+import {harmPath,harmRows,harmEstimate,HARM_SAMPLE} from '../assembled/harm';
+import {habitPath,rewardPath,habitJournal,rewardValue,cueStrength} from '../assembled/habit';
+import {actionRewardSubject} from '../assembled/actionReward';
+import {readQ} from '../campaign2/cognitiveMath';
+import {CONTROL_VIEW} from '../assembled/control';
+import {PROTECTION} from '../assembled/protectiveIdentity';
+import {ACTION_BODY} from '../assembled/actionBody';
+import {READINESS} from '../assembled/sleepControl';
+import {restoreAuthoritativeState} from '../substrate/state';
+import {createCharacterRun,restorePreparedCharacterRun} from '../assembled/character';
+import {compileTimedComparison} from '../assembled/timedComparison';
+import {comparisonAddress} from '../assembled/comparison';
+import {coupledRandomKeyValue} from '../substrate/random';
+import {randomDrawRecord} from '../assembled/codecs';
+import {safe} from './assembledIntoxicationCohort.test';
+// @ts-expect-error Evidence IO.
+import {readFileSync,writeFileSync,existsSync} from 'node:fs';
+// @ts-expect-error Hash.
+import {createHash} from 'node:crypto';
+// @ts-expect-error Lossless evidence.
+import {deflateRawSync,inflateRawSync} from 'node:zlib';
+// @ts-expect-error Package routing only.
+const packageId=process.env.CHARACTER_MEMORY_PACKAGE??'M378';
+const file='docs/planning/ASSEMBLED_CHARACTER_'+packageId+'_EVIDENCE.json',hash=(v:Uint8Array)=>createHash('sha256').update(v).digest('hex');
+const pack=(v:Uint8Array)=>({sha256:hash(v),length:v.length,deflateBase64:deflateRawSync(v).toString('base64')});
+const unpack=(v:ReturnType<typeof pack>)=>{const b=new Uint8Array(inflateRawSync(Uint8Array.from(atob(v.deflateBase64),c=>c.charCodeAt(0))));expect(b.length).toBe(v.length);expect(hash(b)).toBe(v.sha256);return b;};
+const saved=()=>Object.assign({},...['M378',packageId].filter((v,i,a)=>a.indexOf(v)===i).map(n=>{const p='docs/planning/ASSEMBLED_CHARACTER_'+n+'_EVIDENCE.json';return existsSync(p)?JSON.parse(readFileSync(p,'utf8')):{};}));
+const put=(k:string,v:unknown)=>{const e=existsSync(file)?JSON.parse(readFileSync(file,'utf8')):{candidate:'0.169',plan:'8f83a076'};expect(e[k]).toBeUndefined();e[k]=v;writeFileSync(file,JSON.stringify(e,null,2)+'\n');};
+type X=Awaited<ReturnType<typeof start<ReturnType<typeof fixture>>>>;let active:X|undefined;
+const tag=(v:CanonicalValue,s:string)=>typeof v!=='boolean'&&v.kind==='list'&&v.items.length>0&&key(v.items[0])===key(text(s));
+const fraction=(v:CanonicalValue)=>{const a=readQ(v);return a.numerator+'/'+a.denominator;};
+function learned(x:X){const s=restoreAuthoritativeState(decode(x.r.snapshot().state)),h=harmRows(s.read(harmPath(C,x.b.actions[0])).value,C,x.b.actions[0],1000000n),mean=harmEstimate(h);return {harm:h.map(r=>{const a=items(r,'list'),sample=items(a[4],'list');return {at:String((a[2] as {value:bigint}).value),harm:items(sample[6],'list')[0],receipt:key(a[1]),observation:key(sample[1])};}),mean:mean?mean.numerator+'/'+mean.denominator:null,reward:x.b.actions.map(action=>{const subject=actionRewardSubject(C,action),j=habitJournal(s.read(habitPath(subject)).value,1000000n,'informed'),b=rewardValue(s.read(rewardPath(subject)).value,1000000n,'informed'),h=cueStrength(j,true,1,1000000n,'informed');return {count:j.length,mean:b?.mean===undefined?null:String(b.mean),strength:h.numerator+'/'+h.denominator,samples:b?.samples.map(v=>{const a=items(v,'list');return {at:String(uint(a[2])),performed:a[4],amount:String(uint(a[6]))};})??[]};})};}
+afterEach(({task})=>{if(task.result?.state==='fail'&&active){const s=active.r.snapshot();put('failure-'+Object.keys(saved()).filter(k=>k.startsWith('failure-')).length,{test:task.name,case:active.b.name,seed:active.b.seed,at:String(s.clock),state:pack(s.state),outputs:pack(s.outputs),trace:pack(s.trace),inputs:pack(active.b.d.orderedInputs)});}active=undefined;});
+function drawView(x:X,n:number,trace:readonly CanonicalValue[]){const map=compileTimedComparison(x.b.header);return trace.map(v=>rec(v,160n)).filter(t=>key(f(rec(f(t,4n),130n),2n))===key(signed(n))).flatMap(t=>items(f(t,14n),'list')).map(randomDrawRecord).map(d=>{const a=comparisonAddress(f(d,1n)),k=map.bind(BigInt(n),a.causalRootId).resolve(a);expect(k).toBeDefined();expect(f(d,2n)).toEqual(coupledRandomKeyValue(k!));return {key:key(f(d,2n)),span:String(uint(f(d,4n))),result:String(uint(f(d,3n))),firstCandidate:String(uint(f(rec(items(f(d,7n),'list')[0],410n),2n)))};});}
+function capture(x:X,n:number,os:readonly CanonicalValue[],before:ReturnType<typeof learned>){
+ const cv=items(os.find(v=>tag(v,CONTROL_VIEW))!,'list'),pr=items(os.find(v=>tag(v,PROTECTION))!,'list'),ready=items(cv.find(v=>tag(v,READINESS))!,'list'),cs=items(os.find(v=>tag(v,'assembled-action-reward/candidates'))!,'list');
+ const goal=x.b.name!=='noGoal',held=goal&&(x.b.name==='noLoad'||n<11||n>14);
+ expect(cv[2],'active goal').toBe(goal);expect(cv[3],'maintained goal').toBe(goal);expect(cv[9],'inhibition').toBe(held);expect(ready[1],'live readiness').toEqual(text('Known'));
+ expect(fraction(cs[2]),'live reward task').toBe('1/1');expect(pr[1],'protective row live').toBe(goal);expect(fraction(pr[4])).toBe(goal?(before.mean??'0/1'):'0/1');
+ const d=rec(os.find(v=>typeof v!=='boolean'&&v.kind==='record'&&v.schema.typeId===409n)!,409n),status=rec(f(d,4n),419n),chosen=uint(f(status,1n))===3n?rec(f(status,2n),420n):undefined,raw=rec(f(rec(f(d,3n),408n),2n),403n);
+ const action=(v:CanonicalValue)=>x.b.actions.findIndex(a=>key(a)===key(f(rec(v,395n),2n))),choice=chosen?action(f(chosen,1n)):null,probabilities=chosen?items(f(chosen,2n),'list').map(v=>({action:action(f(rec(v,421n),1n)),p:fraction(f(rec(v,421n),2n))})):[];
+ const signals=[...items(f(raw,6n),'list'),...(raw.schema.schemaVersion===4n?items(f(raw,7n),'list'):[])].map(v=>{const a=items(v,'list'),s=rec(a[2],402n),k=rec(f(s,1n),401n);return {label:(a[0] as {value:string}).value,action:action(f(k,1n)),criterion:key(f(k,2n)),role:String(uint(f(k,3n))),strength:fraction(f(s,2n)),basis:pack(enc(f(s,3n)))};});
+ const protective=signals.filter(s=>s.label==='protectiveGoal');if(goal&&before.mean!==null&&before.mean!=='0/1'){expect(protective).toHaveLength(1);expect(protective[0].strength).toBe(before.mean);}else expect(protective).toHaveLength(0);
+ const effect=os.find(v=>tag(v,ACTION_BODY)),e=effect?items(effect,'list'):undefined;if(held){expect(choice).toBe(1);expect(e?.[5]).toEqual(text('Withheld'));}
+ const samples=os.filter(v=>tag(v,HARM_SAMPLE)).map(v=>items(v,'list'));expect(samples).toHaveLength(1);
+ return {at:n,goal,maintained:cv[3],held,choice,pA:probabilities.find(v=>v.action===0)?.p??'0/1',probabilities,signals,harmSample:pack(enc(list(samples[0]))),decision:pack(enc(d)),control:pack(enc(list(cv))),protection:pack(enc(list(pr))),effect:e?(e[5] as {value:string}).value:null,draws:[] as ReturnType<typeof drawView>};
+}
+for(const seed of [0,1,2,3,4,5,6,7])for(const name of ['main','noLoad','withheld'] as const)it('costly378 '+name+' '+seed,async()=>{
+ const x=await start(fixture(name,seed));active=x;const probes=[],prefixes=[],boundaries:Record<string,ReturnType<typeof pack>>={};let outputCount=0,acquired:ReturnType<typeof learned>|undefined;
+ expect(learned(x).mean).toBe(null);
+ for(let i=0;i<128;i++){const before=learned(x),more=await x.r.settleNextInstant(),save=x.r.save(),n=Number(x.r.snapshot().clock);prefixes.push({at:n,more,save:hash(save)});if(!more)break;expect(i).toBeLessThan(127);
+  if(n===8){acquired=learned(x);expect(acquired.mean).toBe('1/4');expect(acquired.reward.map(v=>v.count)).toEqual([4,0]);expect(acquired.reward.map(v=>v.mean)).toEqual(['1000',null]);outputCount=items(decode(x.r.snapshot().outputs),'list').length;}
+  if(n>=9&&n<=16){expect(acquired).toBeDefined();const out=items(decode(x.r.snapshot().outputs),'list'),p=capture(x,n,out.slice(outputCount),before),after=learned(x);outputCount=out.length;
+   if(p.choice!==0||name==='withheld')expect(after).toEqual(before);else {expect(after.harm).toHaveLength(before.harm.length+1);expect(after.harm.at(-1)!.harm).toBe(true);}
+   probes.push({...p,before,after});console.info('M378',name,seed,n,before.mean,p.pA,p.choice,after.mean);
+  }
+  if(name==='main'&&seed===0&&[8,11,16].includes(n))boundaries[String(n)]=pack(save);
+ }
+ expect(probes).toHaveLength(8);expect(x.r.snapshot().clock).toBe(101n);expect(x.r.diagnostic()).toBeUndefined();const trace=items(decode(x.r.snapshot().trace),'list');for(const p of probes)p.draws=drawView(x,p.at,trace);
+ put(name+'-'+seed,{initial:hash(x.b.d.initialState),registry:hash(x.b.s.registry),input:hash(x.b.d.orderedInputs),header:hash(enc(x.b.header)),seed,acquired,probes,prefixes,boundaries,terminal:pack(x.r.save())});
+},560000);

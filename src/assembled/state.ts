@@ -128,7 +128,7 @@ export async function compileCharacterState(model:Awaited<ReturnType<typeof comp
  const recognized=model.recognition?withRecognitionState(related,model.recognition,!!model.encoding,model.positionEnabled):related;
  const identityRegistration=rec(f(rows.find(v=>key(f(v,1n))===key(typedIdentifier(1009,text('TaskIdentityApplicationTransition'))))!,4n),450n);
  const qualified=model.eligibilityEnabled?withQualifiedIdentityState(recognized,identityKey,id(f(rec(f(identityRegistration,6n),322n),2n)),model.timeLimit,model.protection?r(412,[C,PROTECTION_CHANNEL],2):undefined):recognized;
- const believed=model.effectEvidence?withEffectBelief(qualified,C,model.effectEvidence,model.relief,model.timeLimit):qualified;
+ const believed=model.effectEvidence?withEffectBelief(qualified,C,model.effectEvidence,model.relief,model.timeLimit,model.body?.reward?.harm?model.body.reward.action:undefined):qualified;
  const associated=model.affectMemory?.learned?withAssociationState(believed,C,model.affectMemory.learned):believed;
  const maintainedState=model.workMaintenance?withWorkMaintenanceState(associated,C,model.workMaintenance,tasks.length,model.timeLimit):associated;
  const itemState=model.itemWorld?withItemWorldState(maintainedState,model.itemWorld):maintainedState;
