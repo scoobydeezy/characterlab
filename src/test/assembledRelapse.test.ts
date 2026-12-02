@@ -1,6 +1,8 @@
 import {it,expect,afterEach} from 'vitest';
 import {fixture,start,rec,f,uint,items,key,decode,enc,list,text,signed,q,C,u,cachedMemory,type Case,type CanonicalValue} from './fixtures/assembledRelapse';
-import {brief,outputs,rows,projections,fraction} from './assembledGeneralHabit.test';
+import {habitPath,rewardPath,habitJournal,rewardValue,cueStrength} from '../assembled/habit';
+import {actionRewardSubject} from '../assembled/actionReward';
+import {readQ} from '../campaign2/cognitiveMath';
 import {CONTROL_VIEW,CONTROL_OPTIONS} from '../assembled/control';
 import {PROTECTION} from '../assembled/protectiveIdentity';
 import {ACTION_BODY} from '../assembled/actionBody';
@@ -24,11 +26,13 @@ const saved=()=>({...JSON.parse(readFileSync('docs/planning/ASSEMBLED_CHARACTER_
 function put(k:string,v:unknown){const e=existsSync(file)?local():{candidate:'0.168',production:'d4211eaf',plan:'b0ddaf7f'};expect(e[k]).toBeUndefined();e[k]=v;writeFileSync(file,JSON.stringify(e,null,2)+'\n');}
 type X=Awaited<ReturnType<typeof start<ReturnType<typeof fixture>>>>;type Run=X['r'];let active:X|undefined;
 const tag=(v:CanonicalValue,s:string)=>typeof v!=='boolean'&&v.kind==='list'&&v.items.length>0&&key(v.items[0])===key(text(s));
-const learned=(x:X)=>brief({...x,b:{...x.b,name:'recent' as const}});
+const fraction=(v:CanonicalValue)=>{const a=readQ(v);return a.numerator+'/'+a.denominator;};
+function learned(x:X){const state=restoreAuthoritativeState(decode(x.r.snapshotPart('state')));return x.b.actions.map(action=>{const subject=actionRewardSubject(C,action),journal=habitJournal(state.read(habitPath(subject)).value,1000000n,'informed'),belief=rewardValue(state.read(rewardPath(subject)).value,1000000n,'informed'),h=cueStrength(journal,true,1,1000000n,'informed');return {count:journal.length,mean:belief?.mean===undefined?null:String(belief.mean),strength:h.numerator+'/'+h.denominator,samples:belief?.samples.map(v=>{const a=items(v,'list');return {at:String(uint(a[2])),performed:a[4],amount:String(uint(a[6]))};})??[]};});}
 function exact(a:Run,b:Run){expect(a.snapshot().clock).toBe(b.snapshot().clock);for(const k of ['state','outputs','trace']as const)expect(hash(a.snapshot()[k])).toBe(hash(b.snapshot()[k]));expect(hash(a.save())).toBe(hash(b.save()));}
 afterEach(({task})=>{if(task.result?.state==='fail'&&active){const s=active.r.snapshot();put('failure-'+Object.keys(existsSync(file)?saved():{}).filter(k=>k.startsWith('failure-')).length,{test:task.name,name:active.b.name,seed:active.b.seed,at:String(s.clock),state:pack(s.state),outputs:pack(s.outputs),trace:pack(s.trace),inputs:pack(active.b.d.orderedInputs)});}active=undefined;});
-function capture(x:X,n:number){
- const os=outputs(x.r,n),cv=items(os.find(v=>tag(v,CONTROL_VIEW))!,'list'),held=x.b.name==='noLoad'||n!==12;
+function drawView(x:X,n:number,trace:readonly CanonicalValue[]){const map=compileTimedComparison(x.b.header);return trace.map(v=>rec(v,160n)).filter(t=>key(f(rec(f(t,4n),130n),2n))===key(signed(n))).flatMap(t=>items(f(t,14n),'list')).map(randomDrawRecord).map(d=>{const a=comparisonAddress(f(d,1n)),k=map.bind(BigInt(n),a.causalRootId).resolve(a);expect(k).toBeDefined();expect(f(d,2n)).toEqual(coupledRandomKeyValue(k!));return {key:key(f(d,2n)),span:String(uint(f(d,4n))),result:String(uint(f(d,3n))),firstCandidate:String(uint(f(rec(items(f(d,7n),'list')[0],410n),2n)))};});}
+function capture(x:X,n:number,os:readonly CanonicalValue[]){
+ const cv=items(os.find(v=>tag(v,CONTROL_VIEW))!,'list'),held=x.b.name==='noLoad'||n!==12;
  expect(cv[2],'retained goal').toBe(true);expect(cv[3],'maintained goal').toBe(true);expect(cv[4],'neutral card').toBe(!held);expect(uint(cv[8])).toBe(held?1n:0n);expect(cv[9]).toBe(held);
  const cs=items(os.find(v=>tag(v,'assembled-action-reward/candidates'))!,'list');expect(fraction(cs[2]),'live reward task').toBe('1/1');
  const protection=items(os.find(v=>tag(v,PROTECTION))!,'list');expect(protection[1],'protective reason live').toBe(true);expect(fraction(protection[4])).toBe('3/5');
@@ -36,24 +40,24 @@ function capture(x:X,n:number){
  const action=(v:CanonicalValue)=>x.b.actions.findIndex(a=>key(a)===key(f(rec(v,395n),2n))),choice=action(f(c,1n)),probabilities=items(f(c,2n),'list').map(v=>({action:action(f(rec(v,421n),1n)),p:fraction(f(rec(v,421n),2n))})),pA=probabilities.find(v=>v.action===0)?.p??'0/1';
  if(held){expect(choice).toBe(1);expect(pA).toBe('0/1');}else expect(pA).not.toBe('0/1');
  const effect=items(os.find(v=>tag(v,ACTION_BODY))!,'list');expect(effect[3]).toEqual(x.b.actions[choice]);expect(effect[5]).toEqual(text(choice===1?'Withheld':'Applied'));
- const map=compileTimedComparison(x.b.header),draws=rows(x.r,n).flatMap(t=>items(f(t,14n),'list')).map(randomDrawRecord).map(d=>{const a=comparisonAddress(f(d,1n)),k=map.bind(BigInt(n),a.causalRootId).resolve(a);expect(k).toBeDefined();expect(f(d,2n)).toEqual(coupledRandomKeyValue(k!));return {key:key(f(d,2n)),span:String(uint(f(d,4n))),result:String(uint(f(d,3n))),firstCandidate:String(uint(f(rec(items(f(d,7n),'list')[0],410n),2n)))};});
+ const draws:ReturnType<typeof drawView>=[];
  const appraisals=os.filter(v=>typeof v!=='boolean'&&v.kind==='record'&&v.schema.typeId===384n);expect(appraisals).toHaveLength(1);
  return {at:n,appraisal:pack(enc(appraisals[0])),active:cv[2],maintained:cv[3],held,spare:String(uint(cv[8])),pA,choice,probabilities,draws,control:pack(enc(list(cv))),protection:pack(enc(list(protection))),decision:pack(enc(d)),effect:pack(enc(list(effect)))};
 }
 for(const seed of [0,1,2,3,4,5,6,7])for(const name of ['main','noLoad'] as const)it('relapse372 '+name+' '+seed,async()=>{
- const x=await start(fixture(name,seed));active=x;expect(learned(x).map(v=>v.count)).toEqual([0,0]);const peer=cachedMemory(await createCharacterRun(x.m,x.b.d)),prefixes=[],probes=[],boundaries:Record<string,ReturnType<typeof pack>>={};let acquired:ReturnType<typeof learned>|undefined;
+ const x=await start(fixture(name,seed));active=x;expect(learned(x).map(v=>v.count)).toEqual([0,0]);const peer=cachedMemory(await createCharacterRun(x.m,x.b.d)),prefixes=[],probes=[],boundaries:Record<string,ReturnType<typeof pack>>={};let acquired:ReturnType<typeof learned>|undefined,outputCount=0;
  let save=x.r.save();expect(hash(peer.save())).toBe(hash(save));
  // Save132 contains the complete state/output/trace/clock/queue/RNG commitments.
  // Encode each complete save once per instant; do not redundantly encode it four times.
  for(let i=0;i<128;i++){
-  const more=await x.r.settleNextInstant();expect(await peer.settleNextInstant()).toBe(more);const after=x.r.save();expect(hash(peer.save())).toBe(hash(after));prefixes.push({before:hash(save),after:hash(after),at:String(x.r.snapshot().clock),more});save=after;
-  if(!more)break;expect(i).toBeLessThan(127);const n=Number(x.r.snapshot().clock);
-  if(n===8){acquired=learned(x);expect(acquired.map(v=>v.count)).toEqual([4,0]);expect(acquired.map(v=>v.mean)).toEqual(['200',null]);}
+  const more=await x.r.settleNextInstant();expect(await peer.settleNextInstant()).toBe(more);const after=x.r.save();expect(hash(peer.save())).toBe(hash(after));prefixes.push({before:hash(save),after:hash(after),at:String(x.r.currentInstant()),more});save=after;
+  if(!more)break;expect(i).toBeLessThan(127);const n=Number(x.r.currentInstant());
+  if(n===8){outputCount=items(decode(x.r.snapshotPart('outputs')),'list').length;acquired=learned(x);expect(acquired.map(v=>v.count)).toEqual([4,0]);expect(acquired.map(v=>v.mean)).toEqual(['200',null]);}
   console.info('M372 prefix',name,seed,n);if(name==='main'&&seed===0&&[9,12,13].includes(n))boundaries[String(n)]=pack(save);
-  if(n>=9&&n<=13){expect(acquired).toBeDefined();expect(learned(x)).toEqual(acquired);probes.push(capture(x,n));}
+  if(n>=9&&n<=13){expect(acquired).toBeDefined();expect(learned(x)).toEqual(acquired);const out=items(decode(x.r.snapshotPart('outputs')),'list');probes.push(capture(x,n,out.slice(outputCount)));outputCount=out.length;}
  }
- expect(probes).toHaveLength(5);expect(x.r.diagnostic()).toBeUndefined();
- put(name+'-'+seed,{initial:hash(x.b.d.initialState),registry:hash(x.b.s.registry),header:hash(enc(x.b.header)),input:hash(x.b.d.orderedInputs),seed,acquired,probes,prefixes,boundaries,proof:'independent complete runs, exact every-prefix reconstruction equivalence; direct restore boundaries tested separately',terminal:pack(x.r.save())});
+ expect(probes).toHaveLength(5);expect(x.r.diagnostic()).toBeUndefined();const trace=items(decode(x.r.snapshotPart('trace')),'list');for(const probe of probes)probe.draws=drawView(x,probe.at,trace);
+ put(name+'-'+seed,{initial:hash(x.b.d.initialState),registry:hash(x.b.s.registry),header:hash(enc(x.b.header)),input:hash(x.b.d.orderedInputs),seed,acquired,probes,prefixes,boundaries,proof:'independent complete runs, exact every-prefix reconstruction equivalence; direct restore boundaries tested separately',terminal:pack(save)});
  console.info('M372 PASS',name,seed,JSON.stringify(probes.map(v=>({at:v.at,pA:v.pA,choice:v.choice}))),prefixes.length);
 },560000);
 it('relapse372 cohort',()=>{
@@ -72,4 +76,17 @@ it('relapse372 boundary restores',async()=>{
   expect(hash(peer.save())).toBe(e.terminal.sha256);results.push({at:n,exactPrefix:true,exactFullContinuation:true});
  }
  put('boundaryRestores',{pass:true,results,sourceHash:hash(new TextEncoder().encode(readFileSync('src/assembled/character.ts','utf8')))});
+},560000);
+
+it('relapse373 retained every-prefix bytes',async()=>{
+ const e=saved()['main-0'],x=await start(fixture('main',0));active=x;const started=Date.now(),probes=[];let outputCount=0;
+ for(const row of e.prefixes){
+  const before=x.r.save();expect(hash(before)).toBe(row.before);const clock=x.r.currentInstant();expect(x.r.currentInstant()).toBe(clock);
+  expect(await x.r.settleNextInstant()).toBe(row.more);expect(String(x.r.currentInstant())).toBe(row.at);expect(hash(x.r.save())).toBe(row.after);
+  const n=Number(x.r.currentInstant());if(row.more&&n===8){expect(learned(x)).toEqual(e.acquired);outputCount=items(decode(x.r.snapshotPart('outputs')),'list').length;}
+  if(row.more&&n>=9&&n<=13){expect(learned(x)).toEqual(e.acquired);const out=items(decode(x.r.snapshotPart('outputs')),'list');probes.push(capture(x,n,out.slice(outputCount)));outputCount=out.length;}
+ }
+ expect(hash(x.r.save())).toBe(e.terminal.sha256);expect(x.r.currentInstant()).toBe(101n);expect(x.r.snapshot().clock).toBe(x.r.currentInstant());
+ const trace=items(decode(x.r.snapshotPart('trace')),'list');for(const probe of probes)probe.draws=drawView(x,probe.at,trace);expect(probes).toEqual(e.probes);const snapshot=x.r.snapshot();for(const part of ['state','outputs','trace'] as const)expect(hash(x.r.snapshotPart(part))).toBe(hash(snapshot[part]));expect(()=>x.r.snapshotPart('foreign' as 'state')).toThrow('unknown snapshot part');expect(hash(x.r.save())).toBe(e.terminal.sha256);
+ put('retainedParts',{pass:true,identicalCaptures:true,prefixes:e.prefixes.length,terminal:e.terminal.sha256,elapsedMs:Date.now()-started,clockPure:true});
 },560000);

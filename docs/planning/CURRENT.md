@@ -20,7 +20,10 @@ no native alternative factory/variant or change to the original comparator.
 Measured M372 pair469s test time; original all-prefix restore timed out because
 restore reconstructs from S0. Independent complete runs still compare every prefix.
 Avoid repeated serialization and decoding: add currentInstant() to the existing
-public run, returning runtime.snapshot().clock as a read-only primitive. No stored
+public run, returning runtime.snapshot().clock as a read-only primitive. Add
+snapshotPart(state|outputs|trace), serializing only an already public snapshot part.
+Retained prefix/control comparison first passed in205.646s; remaining state reads
+still serialized unused outputs/trace, justifying this further narrow read repair. No stored
 state, scheduling, RNG, model/schema/version or save-format change.
 In the test, read learned state without decoding the full trace; slice current
 native outputs and inspect actual draw trace once at terminal. Full Save132 equality
@@ -50,3 +53,13 @@ E94/P20/N5/U13=132, nine0.167 family acceptances unchanged.
 | Registry | Current count |
 |---|---|
 | Research obligations | **0 active / 18 conditional / 0 unowned** |
+
+Measured selective-read retained check141.691s versus140.312s before: no demonstrated
+runtime gain. Stop optimization here. M373 checks seed1 pair, direct boundaries and
+original31 if budget permits; remaining fixed seeds continue as bounded packages.
+No scenario, seed, law, checkpoint or actual-return criterion is removed.
+
+Self-disposition: selective public readers preserve bytes but show no material speed
+benefit. Preserve the experiment in Git, then remove both public read methods after
+the in-flight seed1 batch. Keep only tested observation-helper changes. Final runtime
+returns to d4211eaf byte identity; no extra public API is retained without benefit.
