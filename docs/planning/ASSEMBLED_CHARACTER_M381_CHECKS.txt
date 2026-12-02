@@ -140,3 +140,49 @@ SchedulerContractError: cognitive record grammar: unsupported receiving record v
 
 
 EXIT 1; 68.029s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCostlyReward.test.ts", "-t", "^costly381 decision modes"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledCostlyReward.test.ts > costly381 decision modes and ordinary reason classification
+M381 MODES {"thetaRoll":"1/2","auto":96,"ablations":[{"at":11,"mode":"QuietRoll","p":["2/3","1/3"]},{"at":13,"mode":"QuietRoll","p":["2/3","1/3"]}]}
+
+ ✓ src/test/assembledCostlyReward.test.ts (36 tests | 35 skipped) 3387ms
+   ✓ costly381 decision modes and ordinary reason classification 3386ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 35 skipped (36)
+   Start at  23:21:59
+   Duration  68.82s (transform 3.50s, setup 0ms, collect 65.01s, tests 3.39s, environment 0ms, prepare 127ms)
+
+
+EXIT 0; 69.363s
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.939s
+
+Preservation/integrity PASS; archives added=['evidence-archives/ASSEMBLED_CHARACTER_M381_EVIDENCE.json.gz']
+EXIT 0; 0.504s
+
+$ node scripts/check-reference-boundary.mjs
+Reference boundary check passed.
+
+EXIT 0; 3.559s
+
+$ node scripts/check-research-obligations.mjs
+PASS: research obligation references and dispositions {"active":2,"conditional":16,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.501s
+
+$ git diff --cached --check
+
+EXIT 0; 0.046s
+
+$ node scripts/check-git-file-sizes.mjs
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.332s
+
+PASS types/behavior, preservation, boundaries/research and staged checks. Verification 1468.518s +30s closing = 1498.518s/1800; longest 454.396s/600.

@@ -112,8 +112,8 @@ it('costly379 actual harm and ordering records',()=>{
 });
 
 it('costly381 decision modes and ordinary reason classification',()=>{
- const all=saved(),b=fixture('main',0),definitions=items(items(decode(b.s.registry),'list')[0],'set').map(v=>rec(v,171n));
- const definition=(name:string)=>f(definitions.find(v=>key(f(v,1n))===key(sid(1027,'definition/'+name)))!,4n);
+ const all=saved(),b=fixture('main',0),definitions=items(items(decode(b.s.registry),'list')[0],'set');
+ const definition=(name:string)=>f(rec(definitions.find(v=>typeof v!=='boolean'&&v.kind==='record'&&v.schema.typeId===171n&&key(f(v,1n))===key(sid(1027,'definition/'+name)))!,171n),4n);
  const dice=definition('task-reason-dice'),arb=rec(definition('task-arbitration'),440n);
  const analyze=(raw:CanonicalValue,nuclei:readonly CanonicalValue[])=>{
   const candidates=items(f(rec(f(rec(raw,403n),2n),398n),3n),'list').map(v=>f(rec(v,397n),1n));
