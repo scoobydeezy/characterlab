@@ -27,3 +27,97 @@ If this is a long-running test, pass a timeout value as the last argument or con
 
 
 EXIT 1; 74.665s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCostlyRewardControls.test.ts", "-t", "^costly384 (five control admissions|control (noAcquisition|otherCue))$"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledCostlyRewardControls.test.ts > costly384 control noAcquisition
+costly control noAcquisition 9 1 1 0/1 null null
+costly control noAcquisition 10 1 1 0/1 null null
+costly control noAcquisition 11 1 1 0/1 null null
+costly control noAcquisition 12 1 1 0/1 null null
+costly control noAcquisition 13 1 1 0/1 null null
+costly control noAcquisition 14 1 1 0/1 null null
+costly control noAcquisition 15 1 1 0/1 null null
+costly control noAcquisition 16 1 1 0/1 null null
+
+stdout | src/test/assembledCostlyRewardControls.test.ts > costly384 control otherCue
+costly control otherCue 9 1 1 0/1 1/4 1/4
+costly control otherCue 10 1 1 0/1 1/4 1/4
+costly control otherCue 11 1 1 0/1 1/4 1/4
+costly control otherCue 12 1 1 0/1 1/4 1/4
+costly control otherCue 13 1 1 0/1 1/4 1/4
+costly control otherCue 14 1 1 0/1 1/4 1/4
+costly control otherCue 15 1 1 0/1 1/4 1/4
+costly control otherCue 16 1 1 0/1 1/4 1/4
+
+ ✓ src/test/assembledCostlyRewardControls.test.ts (77 tests | 74 skipped) 350570ms
+   ✓ costly384 five control admissions 7833ms
+   ✓ costly384 control noAcquisition 172285ms
+   ✓ costly384 control otherCue 170452ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 74 skipped (77)
+   Start at  00:24:16
+   Duration  415.83s (transform 3.75s, setup 0ms, collect 64.73s, tests 350.57s, environment 0ms, prepare 128ms)
+
+
+EXIT 0; 416.352s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCostlyRewardControls.test.ts", "-t", "^costly384 control (unavailable|noGoal)$"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledCostlyRewardControls.test.ts > costly384 control unavailable
+costly control unavailable 9 1 1 0/1 1/4 1/4
+costly control unavailable 10 1 1 0/1 1/4 1/4
+costly control unavailable 11 1 1 0/1 1/4 1/4
+costly control unavailable 12 1 1 0/1 1/4 1/4
+costly control unavailable 13 1 1 0/1 1/4 1/4
+costly control unavailable 14 1 1 0/1 1/4 1/4
+costly control unavailable 15 1 1 0/1 1/4 1/4
+costly control unavailable 16 1 1 0/1 1/4 1/4
+
+stdout | src/test/assembledCostlyRewardControls.test.ts > costly384 control noGoal
+costly control noGoal 9 0 1 1/1 1/4 2/5
+costly control noGoal 10 0 1 1/1 2/5 1/2
+costly control noGoal 11 0 1 1/1 1/2 4/7
+costly control noGoal 12 0 1 1/1 4/7 5/8
+costly control noGoal 13 0 1 1/1 5/8 2/3
+costly control noGoal 14 0 1 1/1 2/3 7/10
+
+ ❯ src/test/assembledCostlyRewardControls.test.ts (77 tests | 1 failed | 75 skipped) 288164ms
+   ✓ costly384 control unavailable 178335ms
+   × costly384 control noGoal 109828ms
+     → magnitude lies outside its declared lattice domain
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledCostlyRewardControls.test.ts > costly384 control noGoal
+SchedulerContractError: magnitude lies outside its declared lattice domain
+ ❯ Object.validateMagnitude src/campaign2/adaptationDomains.ts:97:73
+     95|       }else{
+     96|         const maximum=spec!.value===297n?scales.get(spec!.name):spec!.…
+     97|         if(magnitude<0n||(maximum!==undefined&&magnitude>maximum))thro…
+       |                                                                         ^
+     98|       }
+     99|     },
+ ❯ src/campaign2/adaptationEvaluation.ts:95:23
+ ❯ executeNext src/campaign2/adaptationEvaluation.ts:81:47
+ ❯ Object.execute src/campaign2/adaptationEvaluation.ts:125:32
+ ❯ Object.execute src/assembled/runtime.ts:457:32
+ ❯ Object.execute src/assembled/runtime.ts:484:529
+ ❯ Object.execute src/assembled/runtime.ts:501:278
+ ❯ Object.execute src/assembled/runtime.ts:513:96
+ ❯ Object.execute src/assembled/runtime.ts:521:294
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 1 passed | 75 skipped (77)
+   Start at  00:31:25
+   Duration  355.53s (transform 3.84s, setup 0ms, collect 66.86s, tests 288.16s, environment 0ms, prepare 123ms)
+
+
+EXIT 1; 356.079s

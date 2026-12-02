@@ -24,7 +24,7 @@ it('costly384 primary fixture identities unchanged',()=>{
  const e=saved();for(const name of ['main','noLoad','withheld'] as const)for(const seed of[6,7]){const b=fixture(name,seed),old=e[name+'-'+seed];expect(hash(b.s.registry)).toBe(old.registry);expect(hash(b.d.initialState)).toBe(old.initial);expect(hash(b.d.orderedInputs)).toBe(old.input);expect(hash(enc(b.header))).toBe(old.header);}
  put('primaryIdentities',{pass:true,records:6});
 });
-it('costly384 five control admissions',async()=>{for(const name of ['noAcquisition','otherCue','unavailable','noGoal','noBenefit'] as const){const x=await start(fixture(name,7));expect(x.r.snapshot().clock).toBe(0n);}put('admissions',{pass:true,cases:5});});
+it('costly384 five control admissions',async()=>{for(const name of ['noAcquisition','otherCue','unavailable','noGoal','noBenefit'] as const){const x=await start(fixture(name,7));expect(x.r.snapshot().clock).toBe(0n);}put('admissions',{pass:true,cases:5});},100000);
 it.each(cases.filter(n=>!['main','noLoad','withheld'].includes(n)))('costly384 control %s',async(name)=>{
  const x=await start(fixture(name,7));active=x;expect(learned(x).mean).toBe(null);
  const probes=[],prefixes=[];let acquired:ReturnType<typeof learned>|undefined,outputCount=0;
@@ -71,4 +71,4 @@ it('costly385 control reconciliation and privacy',()=>{
  expect(e.failed.probes.some((p:any)=>p.choice===0)).toBe(true);expect(e.failed.probes.at(-1).after.reward[0].mean).not.toBe('1000');
  expect(e.noGoal.probes.every((p:any)=>!p.goal&&!p.held&&p.signals.every((s:any)=>s.label!=='protectiveGoal'))).toBe(true);
  put('controlsComplete',{pass:true,cases:cases.filter(n=>!['main','noLoad','withheld'].includes(n)),equalReportsDespitePhysicalDifference:true,deniedHiddenTruthEqual:true,unknownSeparateFromKnownZero:true,realFailureUpdates:true,absentGoalNotCostlyConflict:true,otherCuePositiveBeliefStillEligible:true});
-});
+},100000);

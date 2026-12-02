@@ -29,3 +29,6 @@ No UI/Campaign4/autonomous peers or whole-assembly acceptance.
 | Registry | Current count |
 |---|---|
 | Research obligations | **2 active / 16 conditional / 0 unowned** |
+
+Admission harness default5s timed out; set explicit100s within unchanged600s command
+and1800s cumulative cap. Primary identities passed; do not rerun that check.
