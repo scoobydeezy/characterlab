@@ -1,16 +1,35 @@
-# Current work — M377 relapse accepted; costly reward next
+# Current work — M378 learned harm reaches protective choice
 Owner2026-12-01 delegates full Family12.9 completion under bounded self-approval.
-[M377 result](ASSEMBLED_CHARACTER_M377_RESULT.md); production d4211eaf/0.168 unchanged.
-Clause10 COMPLETE: all16 fixed native pairs,448 full-save comparisons, original31/279,
-native restores9/12/13 and all ten receiving controls/classifications pass.
-Hidden-card and hidden-outcome pairs preserve complete existing safe views/draws.
-Reader failure preserved/repaired; production, laws, sources and seeds unchanged.
-Family12.9 E1..8(0.167),9/10(0.168),N11. E95/P20/N4/U13=132.
-Next M378: versioned shared harm-learning/protective-reason integration for costly
-reward, followed by full original/native comparisons and current-family carry.
-Write bounded card and receiving contract before code. No substitute runtime.
-Other family0.167 pins unchanged; no UI/autonomous peers.
-
+One active core package; all11 clauses/original comparisons remain mandatory.
+## Bounded card (before implementation)
+Capability: actual adverse outcome -> permitted C1 -> shared BELIEF -> later
+protective reason and actual decision; distinct from reward/habit/physical state.
+Scope BRIEF-12.9-11; E1..8(0.167),9/10(0.168) retained, not silently promoted.
+Contract ASSEMBLED_LEARNED_HARM_CONTRACT.md; original costly reward MeanHistory.
+Production base d4211eaf; new0.169 with64 slots and optional reward0.7.
+Paths: harm,rewardExperience,habitExecution,protectiveIdentity,effectEvidence,state,
+model,execution,traceBinding; tests assembledCostlyReward,assembledHarm and
+fixtures/assembledCostlyReward (12 production/test). No other implementation paths.
+Comparison: original training mapped to4..7, benefit1000, one harm7; goal9,
+spare9/10 and15/16, neutral card11..14. Fixed seeds0..7 main/noLoad/withheld.
+M378 core seed0 native producer/consumer with finite domain/ownership/history
+controls and types. Subsequent bounded packages complete full cohorts/originals/
+privacy/restore and current-version carry before clause11/family acceptance.
+Never drop a comparison to fit. No separate breadth between packages.
+Liveness: known prior harm/maintained goal/B candidate and live A task before claim.
+Scenario: A social with normal person evidence1..3; B nonsocial; body10/rate0;
+workspace6; common rest10/14; no authored belief, no training information8.
+Risks/checks: unknown-vs-zero/false evidence, B0 delayed learning, authenticated
+attempt, C1 support, append-only BELIEF authority, S0 rejection, actual reason
+strength and execution; exact repeat/restore/privacy in following fixed packages.
+Old producer/consumer branches retain byte checks; frozen C2 dependency unchanged.
+Budgets:600s/command,1800s cumulative incl failures, one long job;20 files/5MiB;
+12 production/test files, no new framework; split before cap without scope reduction.
+Done core: seed0 live connection passes plus domain/ownership/types; otherwise
+record defect and repair under self-approval. Full costly acceptance remains open.
+Next immediately: remaining original/native tests, then current Family12.9 carry.
+RO010/015 ACTIVE for new harm receiving; no global necessity/reduction claim.
+No UI/Campaign4/autonomous peers.
 | Registry | Current count |
 |---|---|
-| Research obligations | **0 active / 18 conditional / 0 unowned** |
+| Research obligations | **2 active / 16 conditional / 0 unowned** |
