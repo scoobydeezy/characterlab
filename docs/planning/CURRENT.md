@@ -1,39 +1,36 @@
-# Current work — M386 resume and finish costly controls
-Owner delegates full Family12.9 completion under bounded self-approval.
-M385's interrupted timeout is preserved, not counted as a pass. This package
-resumes its unchanged amended comparison with a fresh1800s budget.
-Production/formal279aef153/rules0.169; no source edits planned.
-Six full seed7 cases: noGoal, harmless, failed, trueReports, falseReports, hiddenDenied.
-NoGoal adopts9, withholds9/10, retires11 through ordinary CONTROL; absent11..16.
-Require matched main7 initial histories/reasons/choices, no protection/inhibition
-after11, changed recovery choices15/16, and exact save14/full restored suffix.
-This is M385's declared replacement, not another comparison amendment.
-All cases: A social/B nonsocial, person1..3, body10/rate0, workspace6, practice4..7,
-rest8/10/14, load11..14, eight probes9..16, all settlements to natural101.
-Harmless is observed zero harm; failed execution provides later perceived zero.
-True/false report pair has equal perceived benefit/harm but distinct actual outcome.
-HiddenDenied shares withheld7's permitted evidence despite blocked actual A.
-Liveness, actual prior protective reason, mode/effective vs analytical probability,
-physical consequences and admitted histories/draws all recorded. B/denied/no attempt
-cannot teach harmless A. No new safe-view filter or world-to-belief injection.
-Checks: six fixed runs, at most2/command; ten-control saved reconciliation plus
-whole existing safe-view equality for both privacy pairs. Preserve every failure.
-M384 four passing controls, M38324-run cohort, M37950/650 originals/repeat/restore/
-rollback and M385 final types retained on byte-identical production/test sources.
-Then preservation/boundary/research/size;600s/command,1800s total,20 files/5MiB.
-One active job; inspect process/log after interruption before any restart.
-Done: complete ten native controls/classify differences; then current-family
-carry and shared relief/harm BELIEF composition with exact continuation.
-E95/P20/N4/U13,21/15/132 unchanged; RO010/015 receiving triggers remain active.
-No UI/Campaign4/autonomous peers or assembly acceptance.
+# Current work — M387 costly privacy and current Family12.9 carry
+Owner delegates full Family12.9 under bounded self-approval.
+M386 completed five controls; original command cap and complete recovered noGoal receipt retained.
+Production/formal279aef153; model/rules/registry0.169, no production changes.
+Capabilities (2): complete costly privacy/control reconciliation; carry existing
+habit/craving/relapse to current version with exact within-version continuation.
+Files: assembledCostlyRewardControls.test.ts (saved M386 routing only),
+assembledFamily129Current.test.ts (new bounded comparison); no runtime edits.
+First run remaining seed7 hiddenDenied through natural101; all34 saved prefixes.
+Then ten-control reader requires all originals, no new safe-view filters;
+true/false equal admitted reports but unequal world, withheld7/hiddenDenied equal
+permitted cognition despite distinct actual outcomes. Compare existing whole safe bytes.
+M384/M386 passing controls and M379 original6/50/650/repeat/restore/rollback retained.
+Carry: original M290 recent, M370 mixed, M372 main0; assert original fixture source,
+registry and initial hashes, then only promote rules/registry to0.169 (append empty
+relief slot to63-slot old registry). Preserve source/history/laws/seed unchanged.
+Compare full old/current Save132 at8/2/9 and terminal; normalize ONLY Save132 and
+Trace160 fields2/3 model/run identities. State, outputs, events, queue, allocators,
+random keys, read/write/support/seam metadata must remain exact. Any other difference
+is a failure to diagnose/classify, never silently strip. Direct restore at8/2/9;
+every later complete save exact,128-settlement cap fails; no prefix truncation.
+Scenario declarations inherited explicitly: habit socialA/nonsocialB, body10/rate0,
+practice4..7/free9..11; craving nonsocial directNeed/body100 cap, initial10/rate0,
+reports1/2 then sensed3/4, refill20 after3; relapse A social/B withhold, body10/rate0,
+practice4..7, maintainedgoal9..13, load12, fixedseed0. Ordinary perception only.
+Risks: old optional paths accidentally activating, version gates changing behavior,
+hidden truth leakage and replay/reconstruction differences.
+Commands one worker,600s each/1800s cumulative,20 evidence/5MiB,2 test paths.
+Run hidden+reader; types; three current carries separately; required preservation,
+boundaries/research/size. Split before limit; retain complete passing receipts.
+Done: privacy+three exact version carries pass, or recorded checkpoint if budget.
+Next only joint relief/harm BELIEF composition and finite full-family acceptance.
+No broad replay, UI/Campaign4, autonomous peers or assembly acceptance.
 | Registry | Current count |
 |---|---|
 | Research obligations | **2 active / 16 conditional / 0 unowned** |
-
-M386 command1 hit600s while advancing the next control. Its noGoal receipt was
-written after all34 prefixes/8 probes/20 exact restored suffixes passed; recover it,
-do not rerun. Harmless has no complete receipt and must run. This package finishes
-harmless/failed/trueReports/falseReports in two bounded commands; hiddenDenied plus
-full ten-control privacy reader move to next package before1800s. No criterion waived.
-Use one Vitest worker and direct console output, as retained M379 does. The compound
-fresh-run+restore made the first pair too large; no production performance defect found.
