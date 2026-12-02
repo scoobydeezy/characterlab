@@ -57,3 +57,117 @@ $ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCostlyRew
 
 
 EXIT 0; 69.222s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCostlyRewardControls.test.ts", "-t", "^costly384 control falseReports$|^costly385 control reconciliation and privacy$", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+costly control falseReports 9 1 1 0/1 1/4 1/4
+costly control falseReports 10 1 1 0/1 1/4 1/4
+costly control falseReports 11 0 1 1/1 1/4 2/5
+costly control falseReports 12 0 1 1/1 2/5 1/2
+costly control falseReports 13 0 1 1/1 1/2 4/7
+costly control falseReports 14 0 1 1/1 4/7 5/8
+costly control falseReports 15 1 1 0/1 5/8 5/8
+costly control falseReports 16 1 1 0/1 5/8 5/8
+ ✓ src/test/assembledCostlyRewardControls.test.ts (79 tests | 77 skipped) 198480ms
+   ✓ costly384 control falseReports 192162ms
+   ✓ costly385 control reconciliation and privacy 6317ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 77 skipped (79)
+   Start at  09:28:50
+   Duration  264.29s (transform 3.81s, setup 0ms, collect 65.40s, tests 198.48s, environment 0ms, prepare 101ms)
+
+
+EXIT 0; 264.837s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledFamily129Current.test.ts", "-t", "^family129 current habit$", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ↓ src/test/assembledFamily129Current.test.ts (8 tests | 8 skipped)
+
+ Test Files  1 skipped (1)
+      Tests  8 skipped (8)
+   Start at  09:33:24
+   Duration  65.08s (transform 3.53s, setup 0ms, collect 64.77s, tests 0ms, environment 0ms, prepare 100ms)
+
+
+EXIT 0; 65.604s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledFamily129Current.test.ts", "-t", "^family129 current habit$", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+CURRENT FAMILY129 habit 24 16
+ ✓ src/test/assembledFamily129Current.test.ts (8 tests | 7 skipped) 197112ms
+   ✓ family129 current habit 197111ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 7 skipped (8)
+   Start at  09:35:01
+   Duration  262.76s (transform 3.54s, setup 0ms, collect 65.27s, tests 197.11s, environment 0ms, prepare 99ms)
+
+
+EXIT 0; 263.282s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledFamily129Current.test.ts", "-t", "^family129 current craving$", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+CURRENT FAMILY129 craving 10 8
+ ✓ src/test/assembledFamily129Current.test.ts (8 tests | 7 skipped) 19960ms
+   ✓ family129 current craving 19959ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 7 skipped (8)
+   Start at  09:39:34
+   Duration  84.12s (transform 3.50s, setup 0ms, collect 63.84s, tests 19.96s, environment 0ms, prepare 98ms)
+
+
+EXIT 0; 84.642s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledFamily129Current.test.ts", "-t", "^family129 current relapse$", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+CURRENT FAMILY129 relapse 28 19
+ ✓ src/test/assembledFamily129Current.test.ts (8 tests | 7 skipped) 245189ms
+   ✓ family129 current relapse 245188ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 7 skipped (8)
+   Start at  09:41:18
+   Duration  310.33s (transform 3.49s, setup 0ms, collect 64.74s, tests 245.19s, environment 0ms, prepare 98ms)
+
+
+EXIT 0; 310.855s
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 26.945s
+
+Preservation/integrity PASS
+EXIT 0; 0.605s
+
+$ node scripts/check-reference-boundary.mjs
+Reference boundary check passed.
+
+EXIT 0; 6.692s
+
+$ node scripts/check-research-obligations.mjs
+PASS: research obligation references and dispositions {"active":2,"conditional":16,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 5.423s
+
+$ git diff --cached --check
+
+EXIT 0; 0.044s
+
+$ node scripts/check-git-file-sizes.mjs
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.487s
+
+PASS declared checks/retained controls, preservation, boundaries/research and staged checks. Verification 1383.489s +30s closing = 1413.489s/1800; longest 310.855s/600.

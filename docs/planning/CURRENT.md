@@ -45,3 +45,5 @@ also to B, so permitted evidence was not equal. Self-approved setup amendment:
 falseReports bias1000 only11..14 (the fixed Auto-A opportunities),0 at B times.
 Preserve original M386 falseReports and M387 diagnosis; rerun ONLY corrected arm.
 No filters/production/laws/seeds change. Add fixture path (3 test paths total).
+M387 first carry command selected zero tests; not a pass. Use explicit case names
+in place of framework-formatted object interpolation; cases/assertions unchanged.

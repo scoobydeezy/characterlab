@@ -29,7 +29,7 @@ const cases=[
  {name:'craving',make:()=>craving('mixed'),milestone:'M370',key:'mixed',input:'inputs',at:2,checkpoint:(e:any)=>e.save2},
  {name:'relapse',make:()=>relapse('main',0),milestone:'M372',key:'main-0',input:'input',at:9,checkpoint:(e:any)=>e.boundaries['9']}
 ];
-it.each(cases)('family129 current $name',async c=>{
+for(const c of cases)it('family129 current '+c.name,async()=>{
  const old=JSON.parse(readFileSync('docs/planning/ASSEMBLED_CHARACTER_'+c.milestone+'_EVIDENCE.json','utf8'))[c.key],b=c.make();
  expect(hash(b.s.registry)).toBe(old.registry);expect(hash(b.d.initialState)).toBe(old.initial);expect(hash(b.d.orderedInputs)).toBe(old[c.input]);
  const x=await start(promote(b));active=x;let peer:typeof x.r|undefined,boundary:ReturnType<typeof pack>|undefined,suffix=0;const prefixes=[];
