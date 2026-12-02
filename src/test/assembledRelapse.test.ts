@@ -22,7 +22,7 @@ import {deflateRawSync,inflateRawSync} from 'node:zlib';
 const packageId=process.env.CHARACTER_MEMORY_PACKAGE??'M372';
 const file='docs/planning/ASSEMBLED_CHARACTER_'+packageId+'_EVIDENCE.json',hash=(v:Uint8Array)=>createHash('sha256').update(v).digest('hex'),pack=(v:Uint8Array)=>({sha256:hash(v),length:v.length,deflateBase64:deflateRawSync(v).toString('base64')});
 const local=()=>JSON.parse(readFileSync(file,'utf8'));
-const saved=()=>Object.assign({},...['M372','M373',packageId].filter((v,i,a)=>a.indexOf(v)===i).map(n=>{const p='docs/planning/ASSEMBLED_CHARACTER_'+n+'_EVIDENCE.json';return existsSync(p)?JSON.parse(readFileSync(p,'utf8')):{};}));
+const saved=()=>Object.assign({},...['M372','M373','M374','M375','M376',packageId].filter((v,i,a)=>a.indexOf(v)===i).map(n=>{const p='docs/planning/ASSEMBLED_CHARACTER_'+n+'_EVIDENCE.json';return existsSync(p)?JSON.parse(readFileSync(p,'utf8')):{};}));
 function put(k:string,v:unknown){const e=existsSync(file)?local():{candidate:'0.168',production:'d4211eaf',plan:'b0ddaf7f'};expect(e[k]).toBeUndefined();e[k]=v;writeFileSync(file,JSON.stringify(e,null,2)+'\n');}
 type X=Awaited<ReturnType<typeof start<ReturnType<typeof fixture>>>>;type Run=X['r'];let active:X|undefined;
 const tag=(v:CanonicalValue,s:string)=>typeof v!=='boolean'&&v.kind==='list'&&v.items.length>0&&key(v.items[0])===key(text(s));
