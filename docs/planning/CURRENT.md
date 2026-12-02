@@ -38,3 +38,11 @@ No UI/Campaign4/autonomous peers/publishing or whole-character acceptance.
 
 M388 first joint case failed: no harm receipt at4. Preserve complete saved failure;
 inspect actual decision/execution/learning from saved bytes before amendment.
+
+M388 saved diagnosis: BODY10 is pressure5/6 (not full); declaring B as unconditional
+Need creates a B bodily reason. At4 actual QuietRoll picks B; no A attempt/receipt.
+This is a source/consumer interaction, not lost BELIEF data. Self-approved fixture
+amendment: empty unconditional Need response list; learned relief remains boundA.
+Keep body, thresholds, reports4/5, laws, seed and joint ownership/restore gate.
+Assert actual A decision and Applied execution before checking both histories.
+Original failed run and reader/list/BigInt errors retained. No observer filter.

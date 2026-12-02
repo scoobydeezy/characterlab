@@ -83,8 +83,9 @@ it('family129 joint relief harm owner',async()=>{
 
 it('family129 joint saved diagnosis',()=>{
  const e=JSON.parse(readFileSync(file,'utf8')),s=rec(decode(unpack(e['failure-family129 joint relief harm owner'].terminal)),132n),outputs=items(f(s,12n),'list'),trace=items(f(s,11n),'list').map(v=>rec(v,160n)).filter(v=>key(f(rec(f(v,4n),130n),2n))===key(signed(4)));
- const projection=trace.flatMap(t=>items(f(t,13n),'list')).filter(v=>typeof v!=='boolean'&&(v.kind==='record'&&[384n,409n].includes(v.schema.typeId)||v.kind==='list'&&typeof v.items[0]!=='boolean'&&v.items[0]?.kind==='text'&&['assembled-action-reward/candidates','assembled-action-body/0.1','assembled-relief-craving/0.1/appraisal','assembled-numeric-reward/0.3'].includes(v.items[0].value)));
- put('jointDiagnosis',{at4:pack(enc(list(projection)))});
+ const projection=trace.flatMap(t=>{const p=f(t,13n);return typeof p!=='boolean'&&p.kind==='list'?p.items:[p];}).filter(v=>typeof v!=='boolean'&&(v.kind==='record'&&[384n,409n].includes(v.schema.typeId)||v.kind==='list'&&typeof v.items[0]!=='boolean'&&v.items[0]?.kind==='text'&&['assembled-action-reward/candidates','assembled-action-body/0.1','assembled-relief-craving/0.1/appraisal','assembled-numeric-reward/0.3'].includes(v.items[0].value)));
+ const tiny=(v:CanonicalValue,depth=4):unknown=>{if(typeof v==='boolean')return v;if(depth===0)return v.kind;if(v.kind==='record')return {type:String(v.schema.typeId),fields:Object.fromEntries([...v.fields].map(([k,x])=>[String(k),tiny(x,depth-1)]))};if(v.kind==='list'||v.kind==='set')return v.items.map(x=>tiny(x,depth-1));if(v.kind==='typedIdentifier')return tiny(v.payload,depth-1);return JSON.parse(JSON.stringify(v,(_k,v)=>typeof v==='bigint'?String(v):v));};
+ put('jointDiagnosisSummary',projection.map(v=>typeof v!=='boolean'&&v.kind==='record'&&v.schema.typeId===409n?{decision:tiny(f(rec(v,409n),4n),12)}:tiny(v,5)));
  const json=(v:unknown)=>JSON.parse(JSON.stringify(v,(_k,v)=>typeof v==='bigint'?String(v):v instanceof Map?[...v]:v));
- console.info('JOINT DIAG',JSON.stringify(json(projection)).slice(0,24000));
+ console.info('Saved compact joint diagnosis');
 },100000);
