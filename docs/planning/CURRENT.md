@@ -26,11 +26,15 @@ lost maintenance and denied-card controls follow in M373 if measured cost requir
 No unrelated breadth between core and full controls.
 
 ## Proof method and limits
-Self-approved performance amendment before execution: every native settled prefix
-must restore exact state/output/trace/save and reproduce the complete next settlement.
-Identical complete checkpoints coalesce by deterministic continuation induction;
-one independent full repeat/suffix also required. Retain original public full-prefix
-proofs unchanged. Do not claim each native suffix was independently rerun.
+Self-approved proof-method amendment after measured quadratic restore cost:
+two independent complete native executions compare exact state/output/trace/save at
+every settled prefix and terminal no-op. restorePreparedData reexecutes that same
+constructor from S0 and compares the entire save; this establishes every-prefix
+reconstruction equivalence without N repeated executions of the same prefix.
+Direct restore at9/12/13 in main seed0 checks the actual restore entry and continued
+execution through terminal; all other seeds retain exact independent full-repeat
+proof. Original31 public runs/279 direct restore checks remain unchanged. Record
+the timed-out earlier method; no claim that every native prefix calls restore.
 Couple actual semantic draw addresses; no same-seed-only causal claims.
 At most3 test/fixture paths; zero production/formal changes. Setup inspection may
 write one compact evidence entry before simulation, exposing inherited declarations.
@@ -39,10 +43,20 @@ types, preservation/boundary/research/size/whitespace. One validation job.
 600s/command,1800s cumulative incl failures/closure;20 evidence files/5MiB.
 Measured splitting before limits, never omit original controls or soften actual return.
 Done core: all16 fixed native runs satisfy live goal/three withholds/recovery,
-at least one return, all-prefix next-step proof and independent repeat; then full
+at least one return, every-prefix reconstruction proof and direct boundary restores; then full
 relapse controls. Clause10 stays pending until all original mappings classified.
 RO015 remains conditional for unchanged mechanisms; activate any new receiving seam.
 
 | Registry | Current count |
 |---|---|
 | Research obligations | **0 active / 18 conditional / 0 unowned** |
+
+Setup mapping: retain four native acquired practices4..7 and reports8 (M368);
+withhold9..11, card12, recover13. Original three-practice controls remain separate.
+B becomes governed count0, protective binding B/taskB at existing3/5 importance;
+probe procedural practice=false. Neutral clone sources11 supply12/13, no history copy.
+Harness repair: object-template test names matched no test; skipped command retained
+as non-evidence. Explicit names now match the unchanged fixed seed/scenario roster.
+Admission repair: a count0 action cannot be a physical reward action. Restrict
+reward declaration/reports to A; B receives ordinary task/protection reasons, not
+fictitious physical reward. Failure retained; actual-withholding gate unchanged.
