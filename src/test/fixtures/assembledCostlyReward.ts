@@ -4,7 +4,7 @@
 import {walk} from './campaign2Cognitive';
 import {replace} from './assembledCharacter';
 import {fixture as prior,start,rec,f,uint,items,key,decode,enc,list,text,signed,q,C,u,cachedMemory,type CanonicalValue} from './assembledRelapse';
-import {PHYSICAL_DOMAIN_RULES,PHYSICAL_DOMAIN_REGISTRY,HARM_RULES,HARM_REGISTRY} from '../../assembled/model';
+import {HARM_RULES,HARM_REGISTRY} from '../../assembled/model';
 import {REWARD_SOURCE,REWARD_HARM} from '../../assembled/rewardExperience';
 import {CONTROL_SOURCE,CONTROL} from '../../assembled/control';
 import {SLEEP_SOURCE} from '../../assembled/sleepControl';
@@ -60,7 +60,7 @@ export function fixture(name:Case,seed=0){
   for(const pair of pairs){const subjectBindings=[{subjectRoleId:sid(1043,'subject/actor'),subjectId:id(C)},...(pair?[{subjectRoleId:sid(1043,'subject/action'),subjectId:id(pair.action)},{subjectRoleId:sid(1043,'subject/task'),subjectId:id(f(rec(pair.task,371n),2n))}]:[])];entries.push({at:BigInt(t),purposeId:sid(1042,'purpose/'+purpose),subjectBindings,comparisonDrawKey:{keyId:sid(10006,'M378/shared/'+t+'/'+purpose+'/'+key(list(subjectBindings.map(v=>list([v.subjectRoleId,v.subjectId]))))),comparisonRoleId:sid(10005,'assembled/'+purpose)}});}
  }
  const header=timedComparisonValue(entries);
- return {...b,name,seed,header,s:{...b.s,rulesVersion:name==='noGoal'?PHYSICAL_DOMAIN_RULES:HARM_RULES,registrySchemaVersion:name==='noGoal'?PHYSICAL_DOMAIN_REGISTRY:HARM_REGISTRY,registry:enc(list(slots))},d:{...b.d,orderedInputs:enc(list([header,...rows])),runSeed:new Uint8Array(32).fill(seed)}};
+ return {...b,name,seed,header,s:{...b.s,rulesVersion:HARM_RULES,registrySchemaVersion:HARM_REGISTRY,registry:enc(list(slots))},d:{...b.d,orderedInputs:enc(list([header,...rows])),runSeed:new Uint8Array(32).fill(seed)}};
 }
 export {start,rec,f,uint,items,key,decode,enc,list,text,signed,q,C,u,cachedMemory};
 export type {CanonicalValue};
