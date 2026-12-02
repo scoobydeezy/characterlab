@@ -7,8 +7,8 @@ the one BELIEF authority/state and survive continuation without losing either le
 One test path: assembledFamily129Current.test.ts (append joint native check).
 Use existing costly main0 unchanged except normal relief sources4/5 and binding:
 same actionA instruction, distinct relief proposition, Need's unconditional response
-list keepsB only to avoid duplicate A origin. Relief reports1 then0 enter C1, not S0.
-A social/B nonsocial; person1..3; body10/rate0/full pressure; practice4..7,
+list is empty; only learned relief supplies a direct Need origin. Relief reports1 then0 enter C1, not S0.
+A social/B nonsocial; person1..3; body10/rate0/pressure5/6; practice4..7,
 rest8/10/14, goal9, load11..14, fixedseed0; all original costly source rows retained.
 This is a composition/ownership comparison, not a positive craving/choice contrast:
 positive sensed-pressure->relief->decision is already M370/371 and M387 current.

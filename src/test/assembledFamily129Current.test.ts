@@ -19,7 +19,7 @@ const hash=(v:Uint8Array)=>createHash('sha256').update(v).digest('hex'),pack=(v:
 const unpack=(v:ReturnType<typeof pack>)=>{const b=new Uint8Array(inflateRawSync(Uint8Array.from(atob(v.deflateBase64),c=>c.charCodeAt(0))));expect(hash(b)).toBe(v.sha256);expect(b.length).toBe(v.length);return b;};
 function put(k:string,v:unknown){const e=existsSync(file)?JSON.parse(readFileSync(file,'utf8')):{candidate:'0.169',production:'279aef153'};expect(e[k]).toBeUndefined();e[k]=v;writeFileSync(file,JSON.stringify(e,null,2)+'\n');}
 type B=Pick<ReturnType<typeof habit>,'s'|'d'>;type X=Awaited<ReturnType<typeof start<B>>>;let active:X|undefined;
-afterEach(({task})=>{if(task.result?.state==='fail'&&active)put('failure-'+task.name,{terminal:pack(active.r.save()),inputs:pack(active.b.d.orderedInputs)});active=undefined;});
+afterEach(({task})=>{if(task.result?.state==='fail'&&active)put('failure-'+task.name+'-'+Object.keys(existsSync(file)?JSON.parse(readFileSync(file,'utf8')):{}).filter(k=>k.startsWith('failure-')).length,{terminal:pack(active.r.save()),inputs:pack(active.b.d.orderedInputs)});active=undefined;});
 function promote(b:B):B{const slots=[...items(decode(b.s.registry),'list')];if(slots.length===63)slots.push(list([text(RELIEF),list([])]));expect(slots).toHaveLength(64);return {...b,s:{...b.s,rulesVersion:HARM_RULES,registrySchemaVersion:HARM_REGISTRY,registry:enc(list(slots))}};}
 // Cross-version correspondence erases only model/run identities at Save132 and Trace160.
 // Every other field, including all causal paths, queue, random keys, state and outputs, remains.
@@ -55,7 +55,7 @@ function jointFixture(){
  const routes=items(items(slots[12],'list')[1],'list').flatMap(v=>items(v,'list').slice(1));
  const instructions=b.actions.map(action=>routes.find(instruction=>{const row=entries.find(v=>key(f(v,1n))===key(instruction))!;return key(f(rec(f(row,4n),389n),1n))===key(action);})!);
  const binding={action:b.actions[0],instruction:instructions[0],proposition:sid(1027,'definition/relief-outcome')};
- slots[58]=list([text(NEED_RESPONSES),list([instructions[1]])]);slots[63]=list([text(RELIEF),list([list([binding.instruction,binding.proposition])])]);
+ slots[58]=list([text(NEED_RESPONSES),list([])]);slots[63]=list([text(RELIEF),list([list([binding.instruction,binding.proposition])])]);
  const rows=[...items(decode(b.d.orderedInputs),'list'),...[4,5].map(t=>list([signed(t),u(10),RELIEF_SOURCE,list([text(RELIEF),true,list([u(t===4?1:0)]),true,false,true,false,true]),list([])]))];
  return {...b,binding,s:{...b.s,registry:enc(list(slots))},d:{...b.d,orderedInputs:enc(list(rows))}};
 }
@@ -68,7 +68,10 @@ it('family129 joint relief harm owner',async()=>{
   if(peer){expect(await peer.settleNextInstant()).toBe(more);expect(hash(peer.save())).toBe(hash(save));suffix++;}
   prefixes.push({at:n,more,save:hash(save)});if(!more)break;expect(i).toBeLessThan(127);
   const s=restoreAuthoritativeState(decode(x.r.snapshot().state)),h=harmRows(s.read(hp).value,C,b.actions[0],1000000n),r=reliefHistory(s.read(rp).value,C,1000000n);
-  if(n===4||n===5){expect(h).toHaveLength(n-3);expect(r).toHaveLength(n-3);
+  if(n===4||n===5){const os=items(decode(x.r.snapshot().outputs),'list'),decision=rec(os.find(v=>typeof v!=='boolean'&&v.kind==='record'&&v.schema.typeId===409n&&key(f(rec(v,409n),2n))===key(signed(n)))!,409n),status=rec(f(decision,4n),419n);expect(uint(f(status,1n)),'joint acquisition chosen').toBe(3n);expect(f(rec(f(rec(f(status,2n),420n),1n),395n),2n),'joint actual A').toEqual(b.actions[0]);
+   const current=items(decode(x.r.snapshot().trace),'list').map(v=>rec(v,160n)).filter(v=>key(f(rec(f(v,4n),130n),2n))===key(signed(n))).flatMap(t=>{const p=f(t,13n);return typeof p!=='boolean'&&p.kind==='list'?p.items:[p];});
+   const effects=current.filter(v=>typeof v!=='boolean'&&v.kind==='list'&&key(v.items[0])===key(text('assembled-action-body/0.1'))).map(v=>items(v,'list'));expect(effects).toHaveLength(1);expect(effects[0][5]).toEqual(text('Applied'));
+   expect(h).toHaveLength(n-3);expect(r).toHaveLength(n-3);
    expect(r.map(v=>uint(items(items(items(v,'list')[0],'list')[4],'list')[0]))).toEqual(n===4?[1n]:[1n,0n]);
    const mutations=items(decode(x.r.snapshot().trace),'list').map(v=>rec(v,160n)).filter(t=>key(f(rec(f(t,4n),130n),2n))===key(signed(n))).flatMap(t=>items(f(t,17n),'list')).map(v=>rec(v,148n));
    for(const path of [hp,rp]){const a=mutations.filter(v=>key(f(v,1n))===key(statePathValue(path)));expect(a).toHaveLength(1);expect(f(a[0],6n)).toEqual(HARM_OWNER);}
