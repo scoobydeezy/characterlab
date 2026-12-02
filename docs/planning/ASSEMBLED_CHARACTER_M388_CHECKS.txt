@@ -168,3 +168,49 @@ TypeError: Cannot read properties of undefined (reading 'kind')
 
 
 EXIT 1; 80.948s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledFamily129Current.test.ts", "-t", "^family129 joint relief harm owner$", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledFamily129Current.test.ts (10 tests | 9 skipped) 338935ms
+   ✓ family129 joint relief harm owner 338934ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 9 skipped (10)
+   Start at  10:01:24
+   Duration  403.44s (transform 3.47s, setup 0ms, collect 64.07s, tests 338.93s, environment 0ms, prepare 100ms)
+
+
+EXIT 0; 403.989s
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.637s
+
+Finite family integrity and acceptance: 27 artifacts, 3636 nested blocks, 1015935820 decoded bytes (multiplicity); 996885878 unique decoded bytes; raw 60576976; archived 36964628 bytes. PASS
+EXIT 0; 3.192s
+
+Preservation/integrity PASS
+EXIT 0; 0.200s
+
+$ node scripts/check-reference-boundary.mjs
+Reference boundary check passed.
+
+EXIT 0; 3.571s
+
+$ node scripts/check-research-obligations.mjs
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4446}
+
+EXIT 0; 3.432s
+
+$ git diff --cached --check
+
+EXIT 0; 0.062s
+
+$ node scripts/check-git-file-sizes.mjs
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.339s
+
+PASS declared checks/retained controls, preservation, boundaries/research and staged checks. Verification 921.994s +30s closing = 951.994s/1800; longest 403.989s/600.
