@@ -37,7 +37,7 @@ function decisionView(x:X,d:CanonicalValue){
  const c=rec(f(status,2n),420n),raw=rec(f(rec(f(r,3n),408n),2n),403n),action=(v:CanonicalValue)=>x.b.actions.findIndex(a=>key(a)===key(f(rec(v,395n),2n))),choice=action(f(c,1n));
  const probabilities=items(f(c,2n),'list').map(v=>({action:action(f(rec(v,421n),1n)),p:fraction(f(rec(v,421n),2n))}));
  const origins=items(f(rec(f(raw,2n),398n),3n),'list').map(v=>{const o=rec(v,397n);return {action:action(f(o,1n)),tasks:items(f(o,2n),'set').map(v=>key(f(rec(v,396n),1n)))};});
- const signals=items(f(raw,raw.schema.schemaVersion===4n?7n:6n),'list').map(v=>{const a=items(v,'list'),s=rec(a[2],402n),k=rec(f(s,1n),401n);return {label:(a[0] as {value:string}).value,action:action(f(k,1n)),criterion:key(f(k,2n)),role:String(uint(f(k,3n))),strength:fraction(f(s,2n))};});
+ const signals=[...items(f(raw,6n),'list'),...(raw.schema.schemaVersion===4n?items(f(raw,7n),'list'):[])].map(v=>{const a=items(v,'list'),s=rec(a[2],402n),k=rec(f(s,1n),401n);return {label:(a[0] as {value:string}).value,action:action(f(k,1n)),criterion:key(f(k,2n)),role:String(uint(f(k,3n))),strength:fraction(f(s,2n))};});
  return {choice,probabilities,pA:probabilities.find(v=>v.action===0)?.p??'0/1',origins,signals,raw:pack(enc(raw)),decision:pack(enc(d))};
 }
 function capture(x:X,n:number,os:readonly CanonicalValue[]){
@@ -53,6 +53,18 @@ function capture(x:X,n:number,os:readonly CanonicalValue[]){
  const reward=items(cs[4],'list').map(v=>{const a=items(v,'list');return {action:x.b.actions.findIndex(z=>key(z)===key(a[0])),h:fraction(a[3]),known:a[4],eligible:a[5],admitted:a[6]};});
  return {at:n,active,maintained,held,inhibit:cv[9],card:cv[4],spare:String(uint(cv[8])),readiness:(ready[1] as {value:string}).value,reward,...decision,effect:(effect[5] as {value:string}).value,appraisal:pack(enc(appraisal[0])),control:pack(enc(list(cv))),protection:pack(enc(list(pr))),draws:[] as ReturnType<typeof drawView>};
 }
+it('relapse377 saved reason reader',()=>{
+ const e=saved(),corrections:Record<string,unknown>={};
+ for(const name of ['otherCue','unseenTraining','noGoal','retired','lost'] as const){
+  const x={b:fixture(name)} as X;expect(e[name]).toBeDefined();
+  corrections[name]=e[name].probes.map((p:any)=>{const d=decisionView(x,decode(unpack(p.decision)));for(const k of ['choice','pA','origins','probabilities'] as const)expect(d[k]).toEqual(p[k]);expect(d.raw.sha256).toBe(p.raw.sha256);return {at:p.at,decisionSha256:p.decision.sha256,signals:d.signals};});
+ }
+ const failure=e['failure-0'];expect(failure.case).toBe('negativeBelief');expect(failure.at).toBe('12');
+ const out=items(decode(unpack(failure.outputs)),'list'),d=out.filter(v=>typeof v!=='boolean'&&v.kind==='record'&&v.schema.typeId===409n).at(-1)!;
+ const projected=decisionView({b:fixture('negativeBelief')} as X,d),signal=projected.signals.find(v=>v.label==='learnedReward'&&v.action===0);expect(signal).toBeDefined();expect(signal!.strength).toBe('167/1000');
+ put('reasonReaderCorrection',{pass:true,failedSource:'c7d76ba1',ordinaryField:6,needField:7,preservedOldEmptyViews:true,corrections,failedDecision12:projected});
+});
+
 it.each(cases)('relapse377 %s',async(name)=>{
  const x=await start(fixture(name));active=x;expect(learned(x).map(v=>v.count)).toEqual([0,0]);let acquired:ReturnType<typeof learned>|undefined,outputCount=0;const probes=[],prefixes=[];
  for(let i=0;i<128;i++){const before=learned(x),more=await x.r.settleNextInstant(),n=Number(x.r.snapshot().clock);prefixes.push({at:n,more,save:hash(x.r.save())});if(!more)break;expect(i).toBeLessThan(127);

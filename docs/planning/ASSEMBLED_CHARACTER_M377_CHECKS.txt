@@ -1,0 +1,192 @@
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.392s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledRelapseControls.test.ts", "-t", "^relapse377 (otherCue|unseenTraining|noGoal)$", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M377 probe otherCue 9 true true 0/1 1 Withheld
+M377 probe otherCue 10 true true 0/1 1 Withheld
+M377 probe otherCue 11 true true 0/1 1 Withheld
+M377 probe otherCue 12 true true 1/64 1 Withheld
+M377 probe otherCue 13 true true 0/1 1 Withheld
+M377 complete otherCue [ 1, 1, 1, 1, 1 ] [ '0/1', '0/1', '0/1', '1/64', '0/1' ]
+M377 probe unseenTraining 9 true true 0/1 1 Withheld
+M377 probe unseenTraining 10 true true 0/1 1 Withheld
+M377 probe unseenTraining 11 true true 0/1 1 Withheld
+M377 probe unseenTraining 12 true true 0/1 1 Withheld
+M377 probe unseenTraining 13 true true 0/1 1 Withheld
+M377 complete unseenTraining [ 1, 1, 1, 1, 1 ] [ '0/1', '0/1', '0/1', '0/1', '0/1' ]
+M377 probe noGoal 9 false false 13/16 0 Applied
+M377 probe noGoal 10 false false 13/16 0 Applied
+M377 probe noGoal 11 false false 13/16 0 Applied
+M377 probe noGoal 12 false false 13/16 0 Applied
+M377 probe noGoal 13 false false 13/16 0 Applied
+M377 complete noGoal [ 0, 0, 0, 0, 0 ] [ '13/16', '13/16', '13/16', '13/16', '13/16' ]
+ ✓ src/test/assembledRelapseControls.test.ts (43 tests | 40 skipped) 362151ms
+   ✓ relapse377 otherCue 124738ms
+   ✓ relapse377 unseenTraining 114680ms
+   ✓ relapse377 noGoal 122732ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 40 skipped (43)
+   Start at  20:55:42
+   Duration  427.05s (transform 3.73s, setup 0ms, collect 64.53s, tests 362.15s, environment 0ms, prepare 97ms)
+
+
+EXIT 0; 427.596s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledRelapseControls.test.ts", "-t", "^relapse377 (negativeBelief|retired|lost)$", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M377 probe negativeBelief 9 true true 0/1 1 Withheld
+M377 probe negativeBelief 10 true true 0/1 1 Withheld
+M377 probe negativeBelief 11 true true 0/1 1 Withheld
+M377 probe retired 9 true true 0/1 1 Withheld
+M377 probe retired 10 true true 0/1 1 Withheld
+M377 probe retired 11 false false 13/16 0 Applied
+M377 probe retired 12 false false 13/16 0 Applied
+M377 probe retired 13 false false 13/16 0 Applied
+M377 complete retired [ 1, 1, 0, 0, 0 ] [ '0/1', '0/1', '13/16', '13/16', '13/16' ]
+M377 probe lost 9 true true 0/1 1 Withheld
+M377 probe lost 10 true true 0/1 1 Withheld
+M377 probe lost 11 true true 0/1 1 Withheld
+M377 probe lost 12 true false 13/16 0 Applied
+M377 probe lost 13 true true 0/1 1 Withheld
+M377 complete lost [ 1, 1, 1, 0, 1 ] [ '0/1', '0/1', '0/1', '13/16', '0/1' ]
+ ❯ src/test/assembledRelapseControls.test.ts (43 tests | 1 failed | 40 skipped) 339805ms
+   × relapse377 negativeBelief 97773ms
+     → expected undefined to be defined
+   ✓ relapse377 retired 123324ms
+   ✓ relapse377 lost 118707ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledRelapseControls.test.ts > relapse377 negativeBelief
+AssertionError: expected undefined to be defined
+ ❯ src/test/assembledRelapseControls.test.ts:62:103
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 2 passed | 40 skipped (43)
+   Start at  21:03:09
+   Duration  404.98s (transform 3.77s, setup 0ms, collect 64.81s, tests 339.80s, environment 0ms, prepare 98ms)
+
+
+EXIT 1; 405.540s
+
+$ ["node", "scripts/check-git-file-sizes.mjs"]
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.340s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledRelapseControls.test.ts", "-t", "^relapse377 (saved reason reader|negativeBelief)$", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M377 probe negativeBelief 9 true true 0/1 1 Withheld
+M377 probe negativeBelief 10 true true 0/1 1 Withheld
+M377 probe negativeBelief 11 true true 0/1 1 Withheld
+M377 probe negativeBelief 12 true true 259/384 0 Applied
+M377 probe negativeBelief 13 true true 0/1 1 Withheld
+M377 complete negativeBelief [ 1, 1, 1, 0, 1 ] [ '0/1', '0/1', '0/1', '259/384', '0/1' ]
+ ✓ src/test/assembledRelapseControls.test.ts (44 tests | 42 skipped) 131549ms
+   ✓ relapse377 saved reason reader 4929ms
+   ✓ relapse377 negativeBelief 126620ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 42 skipped (44)
+   Start at  21:11:37
+   Duration  196.77s (transform 3.75s, setup 0ms, collect 64.86s, tests 131.55s, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 197.297s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledRelapseControls.test.ts", "-t", "^relapse377 (deniedCard|absentUnknown)$", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M377 probe deniedCard 9 true true 0/1 1 Withheld
+M377 probe deniedCard 10 true true 0/1 1 Withheld
+M377 probe deniedCard 11 true true 0/1 1 Withheld
+M377 probe deniedCard 12 true true 259/384 0 Applied
+M377 probe deniedCard 13 true true 0/1 1 Withheld
+M377 complete deniedCard [ 1, 1, 1, 0, 1 ] [ '0/1', '0/1', '0/1', '259/384', '0/1' ]
+M377 probe absentUnknown 9 true true 0/1 1 Withheld
+M377 probe absentUnknown 10 true true 0/1 1 Withheld
+M377 probe absentUnknown 11 true true 0/1 1 Withheld
+M377 probe absentUnknown 12 true true 259/384 0 Applied
+M377 probe absentUnknown 13 true true 0/1 1 Withheld
+M377 complete absentUnknown [ 1, 1, 1, 0, 1 ] [ '0/1', '0/1', '0/1', '259/384', '0/1' ]
+ ✓ src/test/assembledRelapseControls.test.ts (44 tests | 42 skipped) 250909ms
+   ✓ relapse377 deniedCard 130321ms
+   ✓ relapse377 absentUnknown 120587ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 42 skipped (44)
+   Start at  21:15:45
+   Duration  315.42s (transform 3.72s, setup 0ms, collect 64.12s, tests 250.91s, environment 0ms, prepare 97ms)
+
+
+EXIT 0; 315.954s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledRelapseControls.test.ts", "-t", "^relapse377 (hiddenAllowed|hiddenBlocked|controls complete)$", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M377 probe hiddenAllowed 9 true true 0/1 1 Withheld
+M377 probe hiddenAllowed 10 true true 0/1 1 Withheld
+M377 probe hiddenAllowed 11 true true 0/1 1 Withheld
+M377 probe hiddenAllowed 12 true true 259/384 0 Applied
+M377 probe hiddenAllowed 13 true true 0/1 1 Withheld
+M377 complete hiddenAllowed [ 1, 1, 1, 0, 1 ] [ '0/1', '0/1', '0/1', '259/384', '0/1' ]
+M377 probe hiddenBlocked 9 true true 0/1 1 Withheld
+M377 probe hiddenBlocked 10 true true 0/1 1 Withheld
+M377 probe hiddenBlocked 11 true true 0/1 1 Withheld
+M377 probe hiddenBlocked 12 true true 259/384 0 Blocked
+M377 probe hiddenBlocked 13 true true 0/1 1 Withheld
+M377 complete hiddenBlocked [ 1, 1, 1, 0, 1 ] [ '0/1', '0/1', '0/1', '259/384', '0/1' ]
+ ✓ src/test/assembledRelapseControls.test.ts (44 tests | 41 skipped) 248689ms
+   ✓ relapse377 hiddenAllowed 129499ms
+   ✓ relapse377 hiddenBlocked 119108ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 41 skipped (44)
+   Start at  21:21:25
+   Duration  313.69s (transform 3.81s, setup 0ms, collect 64.64s, tests 248.69s, environment 0ms, prepare 98ms)
+
+
+EXIT 0; 314.220s
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.641s
+
+Preservation/integrity PASS; archives added=['evidence-archives/ASSEMBLED_CHARACTER_M377_EVIDENCE.json.gz']
+EXIT 0; 0.587s
+
+$ node scripts/check-reference-boundary.mjs
+Reference boundary check passed.
+
+EXIT 0; 3.606s
+
+$ node scripts/check-research-obligations.mjs
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.530s
+
+$ git diff --cached --check
+
+EXIT 0; 0.046s
+
+$ node scripts/check-git-file-sizes.mjs
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.347s
+
+PASS types/behavior, preservation, boundaries/research and staged checks. Verification 1718.096s +30s closing = 1748.096s/1800; longest 427.596s/600.
