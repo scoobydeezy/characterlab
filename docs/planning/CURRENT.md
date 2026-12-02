@@ -1,49 +1,37 @@
-# Current work — M387 costly privacy and current Family12.9 carry
-Owner delegates full Family12.9 under bounded self-approval.
-M386 completed five controls; original command cap and complete recovered noGoal receipt retained.
-Production/formal279aef153; model/rules/registry0.169, no production changes.
-Capabilities (2): complete costly privacy/control reconciliation; carry existing
-habit/craving/relapse to current version with exact within-version continuation.
-Files: assembledCostlyRewardControls.test.ts (saved M386 routing only),
-assembledFamily129Current.test.ts (new bounded comparison); no runtime edits.
-First run remaining seed7 hiddenDenied through natural101; all34 saved prefixes.
-Then ten-control reader requires all originals, no new safe-view filters;
-true/false equal admitted reports but unequal world, withheld7/hiddenDenied equal
-permitted cognition despite distinct actual outcomes. Compare existing whole safe bytes.
-M384/M386 passing controls and M379 original6/50/650/repeat/restore/rollback retained.
-Carry: original M290 recent, M370 mixed, M372 main0; assert original fixture source,
-registry and initial hashes, then only promote rules/registry to0.169 (append empty
-relief slot to63-slot old registry). Preserve source/history/laws/seed unchanged.
-Compare full old/current Save132 at8/2/9 and terminal; normalize ONLY Save132 and
-Trace160 fields2/3 model/run identities. State, outputs, events, queue, allocators,
-random keys, read/write/support/seam metadata must remain exact. Any other difference
-is a failure to diagnose/classify, never silently strip. Direct restore at8/2/9;
-every later complete save exact,128-settlement cap fails; no prefix truncation.
-Scenario declarations inherited explicitly: habit socialA/nonsocialB, body10/rate0,
-practice4..7/free9..11; craving nonsocial directNeed/body100 cap, initial10/rate0,
-reports1/2 then sensed3/4, refill20 after3; relapse A social/B withhold, body10/rate0,
-practice4..7, maintainedgoal9..13, load12, fixedseed0. Ordinary perception only.
-Risks: old optional paths accidentally activating, version gates changing behavior,
-hidden truth leakage and replay/reconstruction differences.
-Commands one worker,600s each/1800s cumulative,20 evidence/5MiB,2 test paths.
-Run hidden+reader; types; three current carries separately; required preservation,
-boundaries/research/size. Split before limit; retain complete passing receipts.
-Done: privacy+three exact version carries pass, or recorded checkpoint if budget.
-Next only joint relief/harm BELIEF composition and finite full-family acceptance.
-No broad replay, UI/Campaign4, autonomous peers or assembly acceptance.
+# Current work — M388 joint learning and full Family12.9 acceptance
+Owner delegates full current Family12.9 under bounded self-approval.
+M387 costly ten-control privacy and three exact current-version carries complete.
+Production/formal279aef153, rules/registry0.169; no production edits.
+One observable capability: relief and harmful-consequence learning coexist in
+the one BELIEF authority/state and survive continuation without losing either leaf.
+One test path: assembledFamily129Current.test.ts (append joint native check).
+Use existing costly main0 unchanged except normal relief sources4/5 and binding:
+same actionA instruction, distinct relief proposition, Need's unconditional response
+list keepsB only to avoid duplicate A origin. Relief reports1 then0 enter C1, not S0.
+A social/B nonsocial; person1..3; body10/rate0/full pressure; practice4..7,
+rest8/10/14, goal9, load11..14, fixedseed0; all original costly source rows retained.
+This is a composition/ownership comparison, not a positive craving/choice contrast:
+positive sensed-pressure->relief->decision is already M370/371 and M387 current.
+At4/5 both authentic harm362/4 and relief362/3 histories length1/2. Exact report
+sequence1/0; distinct paths, same sole BELIEF mutation authority proved from trace.
+At terminal101 relief history2 persists alongside later harm writes. No alias,
+secondary store, factory or authored learned state. Direct save4 restored run:
+every subsequent settled whole Save132 equal,128-step cap fails, no truncation.
+Risk: simultaneous components overwrite/alias each other's shared-owner leaves or
+lose them on replay restore. Existing separate rollback/scope/domain controls from
+M370/M378/M379 retained on unchanged production; no redundant full original rerun.
+Checks: types; one native+restore command; finite evidence/11-clause reconciliation,
+full source/dependency no-impact check, archive nested payloads/raw SHA roundtrip,
+boundary/research/git-size.600s/command,1800s cumulative,20 artifacts/5MiB.
+Final finite review <=120s/command; no simulations after passing declared gates.
+Then update only existing reconciliation/work-order/obligation records: E1..11@0.169
+for F12.9, E96/P20/N3/U13=132, ten accepted families; others stay0.167.
+Discharge bounded RO010/015 receiving triggers toCONDITIONAL, preserving broader
+reopen conditions/controls and historical dispositions. No global debt closure.
+One compact result names all11 clauses, original comparisons, classified differences,
+Auto vs analytical dice, retained failed fixtures/timeouts and actual package limits.
+Original denominators21/15/132 and final whole-current-candidate replay stay required.
+No UI/Campaign4/autonomous peers/publishing or whole-character acceptance.
 | Registry | Current count |
 |---|---|
 | Research obligations | **2 active / 16 conditional / 0 unowned** |
-
-M387 privacy reader failed whole safe-view equality for true/false reports.
-Preserve successful hiddenDenied; inspect first canonical difference from saved bytes.
-One finite diagnostic in existing control test; no simulation rerun/filter change.
-
-Diagnosis:12 differing rows are consequence/receipt/numeric views at B9/10/15/16.
-Decision history/presentation already equal; falseReports sensor bias1000 was applied
-also to B, so permitted evidence was not equal. Self-approved setup amendment:
-falseReports bias1000 only11..14 (the fixed Auto-A opportunities),0 at B times.
-Preserve original M386 falseReports and M387 diagnosis; rerun ONLY corrected arm.
-No filters/production/laws/seeds change. Add fixture path (3 test paths total).
-M387 first carry command selected zero tests; not a pass. Use explicit case names
-in place of framework-formatted object interpolation; cases/assertions unchanged.
