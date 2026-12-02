@@ -1,3 +1,7 @@
+import {sid} from '../assembled/skill';
+import {record} from '../substrate/canonicalEncoding';
+import {timeDomainVersion} from '../assembled/timeDomain';
+import {PROTECTION_HARM_VERSION} from '../assembled/protectiveIdentity';
 import {it,expect,afterEach} from 'vitest';
 import {fixture,start,rec,f,uint,items,key,decode,enc,list,text,signed,q,C,u,cachedMemory,type Case,type CanonicalValue} from './fixtures/assembledCostlyReward';
 import {harmPath,harmRows,harmEstimate,HARM_SAMPLE} from '../assembled/harm';
@@ -14,7 +18,6 @@ import {compileTimedComparison} from '../assembled/timedComparison';
 import {comparisonAddress} from '../assembled/comparison';
 import {coupledRandomKeyValue} from '../substrate/random';
 import {randomDrawRecord} from '../assembled/codecs';
-import {safe} from './assembledIntoxicationCohort.test';
 // @ts-expect-error Evidence IO.
 import {readFileSync,writeFileSync,existsSync} from 'node:fs';
 // @ts-expect-error Hash.
@@ -59,5 +62,11 @@ for(const seed of [0,1,2,3,4,5,6,7])for(const name of ['main','noLoad','withheld
   if(name==='main'&&seed===0&&[8,11,16].includes(n))boundaries[String(n)]=pack(save);
  }
  expect(probes).toHaveLength(8);expect(x.r.snapshot().clock).toBe(101n);expect(x.r.diagnostic()).toBeUndefined();const trace=items(decode(x.r.snapshot().trace),'list');for(const p of probes)p.draws=drawView(x,p.at,trace);
- put(name+'-'+seed,{initial:hash(x.b.d.initialState),registry:hash(x.b.s.registry),input:hash(x.b.d.orderedInputs),header:hash(enc(x.b.header)),seed,acquired,probes,prefixes,boundaries,terminal:pack(x.r.save())});
+ let resultKey=name+'-'+seed;
+ if(packageId==='M378'&&name==='main'&&seed===0&&saved()['main-0']){
+  const old=rec(decode(unpack(saved()['main-0'].terminal)),132n),traces=items(f(old,11n),'list').map(v=>{const t=rec(v,160n);return t;});
+  let changed=0;const normalized=traces.map(t=>{if(key(f(t,5n))!==key(sid(1036,'seam/assembled-protective-meaning')))return t;changed++;return record(t.schema,new Map([...t.fields].map(([n,v])=>[n,n===6n?text(timeDomainVersion(PROTECTION_HARM_VERSION,1000000n)):v])));});
+  expect(changed).toBeGreaterThan(0);const corrected=record(old.schema,new Map([...old.fields].map(([n,v])=>[n,n===11n?list(normalized):v])));expect(hash(enc(corrected))).toBe(hash(x.r.save()));resultKey+='-final';
+ }
+ put(resultKey,{initial:hash(x.b.d.initialState),registry:hash(x.b.s.registry),input:hash(x.b.d.orderedInputs),header:hash(enc(x.b.header)),seed,acquired,probes,prefixes,boundaries,terminal:pack(x.r.save())});
 },560000);

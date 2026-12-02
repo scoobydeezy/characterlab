@@ -1,3 +1,4 @@
+export const PROTECTION_HARM_VERSION='assembled-learned-harm/0.1-candidate';
 import {harmPath,harmRows,harmEstimate} from './harm';
 /** Maintained protective meaning joins the one reason/identity path. */
 import {list,set,map,text,unsigned as u,type CanonicalValue} from '../substrate/canonicalEncoding';

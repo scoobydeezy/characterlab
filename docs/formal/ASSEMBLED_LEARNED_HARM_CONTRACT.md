@@ -28,7 +28,8 @@ BELIEF authority writes362/4 from B0; sample and frozen experience support retai
 Mean=sum(harm)/count exactly; empty is Unknown, observed false is KnownZero.
 No authored initial estimate or net benefit-minus-harm.
 Protective reason = maintained active goal importance * prior learned mean harm(A).
-Existing identity meaning follows the same protective reason; no new identity law.
+Protective trace names assembled-learned-harm/0.1-candidate; physical diagnostic
+uses the existing world-only reward physical tag. Existing identity meaning follows the same protective reason; no new identity law.
 Unknown or zero yields no positive protective signal; report distinguishes both.
 Ordinary appraisal/reasons may coexist and affect dice; classify interactions rather
 than silently removing them to reproduce a standalone trajectory.
@@ -39,7 +40,7 @@ Preserve original6 models/50 trajectories/650 prefixes and all controls. Native
 four actual A practices4..7 acquire benefit1000 and harms false,false,false,true.
 Goal9/reminder9, free9..16, card11..14, recovery15/16; main/noLoad/withheld seeds0..7.
 A social, B nonsocial; inherited permitted person1..3; body10/rate0, capacity6;
-common rest10/14; training/evidence and physical channels explicit. No A0 information8.
+common rest8/10/14; training/evidence and physical channels explicit. No A0 information8.
 Couple existing semantic task face/rounding/tie draws; retain every null.
 Require live protective appraisal, actual prior harm read and reason consumption;
 at least one seed repeats costly A under load then withholds with maintained goal.

@@ -37,7 +37,7 @@ it('harm378 domains ownership and consumed prior evidence',async()=>{
  expect(sm.read(s2,p).value).toEqual(second);expect(()=>sm.applyPatch(empty,patch(undefined,first),sid(1025,'authority/body'),scope)).toThrow();
  expect(()=>sm.applyPatch(empty,patch(undefined,first),HARM_OWNER,{writableRoots:[362n],targetPaths:[]})).toThrow();
  expect(()=>sm.applyPatch(s1,patch(first,first),HARM_OWNER,scope)).toThrow();expect(()=>sm.applyPatch(s1,patch(first,learned),HARM_OWNER,scope)).toThrow();
- expect(()=>sm.applyPatch(s2,{operations:[{kind:'remove',path:p,expected:{presence:true,value:second}}]},HARM_OWNER,scope)).toThrow();
+ expect(()=>sm.applyPatch(s2,{operations:[{kind:'remove',path:p,expectedOldValue:second}]},HARM_OWNER,scope)).toThrow();
  expect(()=>sm.validatePath(harmPath(C,b.actions[1]))).toThrow();
  const handle=await prepareCharacterModel(b.s),badInitial=enc(new AuthoritativeState([...empty.entries(),{path:p,value:first}]).canonicalValue());await expect(createCharacterRun(handle,{...b.d,initialState:badInitial})).rejects.toThrow('initial learned');
  const slots=items(decode(b.s.registry),'list'),declaration=compileReward(slots[57],true,true,true,true,true,true),source=items(items(decode(b.d.orderedInputs),'list').filter(v=>items(v,'list').length===5).find(v=>key(items(v,'list')[2])===key(REWARD_SOURCE))!,'list')[3],src=items(source,'list');
@@ -46,11 +46,11 @@ it('harm378 domains ownership and consumed prior evidence',async()=>{
  const terminal=rec(decode(unpack(core.terminal)),132n),trace=items(f(terminal,11n),'list').map(v=>rec(v,160n)),at=(t:CanonicalValue)=>Number((f(rec(f(rec(t,160n),4n),130n),2n) as {value:bigint}).value);
  let consumed=0,writes=0;
  for(const probe of core.probes){const ts=trace.filter(t=>at(t)===probe.at),protect=ts.find(t=>key(f(t,5n))===key(sid(1036,'seam/assembled-protective-meaning')));expect(protect).toBeDefined();
-  const reads=items(f(protect!,11n),'list').map(v=>rec(v,152n));const read=reads.find(v=>key(f(v,2n))===key(statePathValue(p)));expect(read).toBeDefined();consumed++;
+  const reads=items(f(protect!,11n),'list').map(v=>rec(v,147n));const read=reads.find(v=>key(f(v,2n))===key(statePathValue(p)));expect(read).toBeDefined();consumed++;
   // Full retained source rows determine exact prior mean, already compared to the emitted reason.
   expect(probe.signals.filter((v:any)=>v.label==='protectiveGoal').map((v:any)=>v.strength)).toEqual([probe.before.mean]);
  }
- for(const t of trace){const patchValue=rec(f(t,16n),154n);if(key(patchValue).includes(key(statePathValue(p))))writes++;}
+ for(const t of trace){const patchValue=rec(f(t,16n),144n);if(key(patchValue).includes(key(statePathValue(p))))writes++;}
  expect(consumed).toBe(8);expect(writes).toBeGreaterThanOrEqual(4);
  e.harmSafety={pass:true,finite,malformed:bad.length,unknownDistinct:true,legitimateAuthority:true,scope:true,appendOnly:true,initialLearnedRejected:true,oldVersionRejected:true,actualPriorRead:consumed,writes};
  writeFileSync(file,JSON.stringify(e,null,2)+'\n');

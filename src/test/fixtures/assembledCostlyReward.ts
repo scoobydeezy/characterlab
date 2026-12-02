@@ -33,7 +33,7 @@ export function fixture(name:Case,seed=0){
    if(name==='otherCue'&&key(a[2])===key(HABIT_SOURCE)){const p=[...items(a[3],'list')];p[1]=false;a[3]=list(p);}
    if((name==='failed'||name==='falseReports'||name==='hiddenDenied')&&key(a[2])===key(OPPORTUNITY_SOURCE)){const p=[...items(a[3],'list')];p[2]=set(items(p[2],'set').map(v=>{const r=items(v,'list');return list([r[0],key(r[0])===key(b.actions[0])?false:r[1]]);}));a[3]=list(p);}
   }
-  if(key(a[2])===key(SLEEP_SOURCE)){const p=[...items(a[3],'list')];p[1]=t===10||t===14;a[3]=list(p);}
+  if(key(a[2])===key(SLEEP_SOURCE)){const p=[...items(a[3],'list')];p[1]=t===8||t===10||t===14;a[3]=list(p);}
   return list(a);
  });
  const entries:TimedEntry[]=[];for(let t=9;t<=16;t++)for(const purpose of ['task-reason-face','task-standing-rounding','task-decision-tie']){
