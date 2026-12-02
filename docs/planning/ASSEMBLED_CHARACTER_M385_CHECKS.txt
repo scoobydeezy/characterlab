@@ -1,0 +1,10 @@
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+src/test/assembledPhysicalDomain.test.ts(29,146): error TS2345: Argument of type 'Uint8Array<ArrayBuffer>' is not assignable to parameter of type 'CanonicalValue'.
+  Property 'kind' is missing in type 'Uint8Array<ArrayBuffer>' but required in type '{ readonly kind: "map"; readonly entries: readonly (readonly [CanonicalValue, CanonicalValue])[]; }'.
+
+EXIT 2; 24.396s
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.263s
