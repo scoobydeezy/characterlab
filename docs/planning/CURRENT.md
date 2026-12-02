@@ -35,3 +35,6 @@ No UI/Campaign4/autonomous peers/publishing or whole-character acceptance.
 | Registry | Current count |
 |---|---|
 | Research obligations | **2 active / 16 conditional / 0 unowned** |
+
+M388 first joint case failed: no harm receipt at4. Preserve complete saved failure;
+inspect actual decision/execution/learning from saved bytes before amendment.

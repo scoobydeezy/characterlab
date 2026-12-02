@@ -2,3 +2,40 @@
 $ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
 
 EXIT 0; 24.890s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledFamily129Current.test.ts", "-t", "^family129 joint relief harm owner$", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledFamily129Current.test.ts (9 tests | 1 failed | 8 skipped) 16214ms
+   × family129 joint relief harm owner 16213ms
+     → expected [] to have a length of 1 but got +0
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledFamily129Current.test.ts > family129 joint relief harm owner
+AssertionError: expected [] to have a length of 1 but got +0
+
+- Expected
++ Received
+
+- 1
++ 0
+
+ ❯ src/test/assembledFamily129Current.test.ts:71:30
+     69|   prefixes.push({at:n,more,save:hash(save)});if(!more)break;expect(i).…
+     70|   const s=restoreAuthoritativeState(decode(x.r.snapshot().state)),h=ha…
+     71|   if(n===4||n===5){expect(h).toHaveLength(n-3);expect(r).toHaveLength(…
+       |                              ^
+     72|    expect(r.map(v=>uint(items(items(items(v,'list')[0],'list')[4],'lis…
+     73|    const mutations=items(decode(x.r.snapshot().trace),'list').map(v=>r…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 8 skipped (9)
+   Start at  09:48:53
+   Duration  80.04s (transform 3.49s, setup 0ms, collect 63.49s, tests 16.21s, environment 0ms, prepare 99ms)
+
+
+EXIT 1; 80.604s
