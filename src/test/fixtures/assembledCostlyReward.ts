@@ -25,7 +25,7 @@ export function fixture(name:Case,seed=0){
    p[0]=text(REWARD_HARM);p[1]=!denied;p[2]=list([signed(-1000),signed(name==='noBenefit'||name==='falseReports'&&t>=9?-1000:0)]);
    p[3]=true;p[5]=list([]);p.push(t>=7&&name!=='harmless'&&!(name==='falseReports'&&t>=9)&&!(name==='hiddenDenied'&&t>=9),u((name==='trueReports'||name==='falseReports')&&t>=9?1:0));
    // Equal admitted benefit reports despite distinct physical outcomes use ordinary sensor bias.
-   if(name==='falseReports'&&t>=9)p[2]=list([signed(-1000),signed(1000)]);
+   if(name==='falseReports'&&t>=9)p[2]=list([signed(-1000),signed(t>=11&&t<=14?1000:0)]);
    a[3]=list(p);
   }
   if(t>=9&&t<=16){
