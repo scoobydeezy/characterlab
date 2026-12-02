@@ -80,3 +80,11 @@ it('family129 joint relief harm owner',async()=>{
  const state=restoreAuthoritativeState(decode(x.r.snapshot().state));expect(reliefHistory(state.read(rp).value,C,1000000n)).toHaveLength(2);expect(harmRows(state.read(hp).value,C,b.actions[0],1000000n).length).toBeGreaterThanOrEqual(4);
  put('joint',{registry:pack(b.s.registry),initial:pack(b.d.initialState),inputs:pack(b.d.orderedInputs),joint,boundary,prefixes,exactRestoredSuffixes:suffix,terminal:pack(x.r.save())});
 },560000);
+
+it('family129 joint saved diagnosis',()=>{
+ const e=JSON.parse(readFileSync(file,'utf8')),s=rec(decode(unpack(e['failure-family129 joint relief harm owner'].terminal)),132n),outputs=items(f(s,12n),'list'),trace=items(f(s,11n),'list').map(v=>rec(v,160n)).filter(v=>key(f(rec(f(v,4n),130n),2n))===key(signed(4)));
+ const projection=trace.flatMap(t=>items(f(t,13n),'list')).filter(v=>typeof v!=='boolean'&&(v.kind==='record'&&[384n,409n].includes(v.schema.typeId)||v.kind==='list'&&typeof v.items[0]!=='boolean'&&v.items[0]?.kind==='text'&&['assembled-action-reward/candidates','assembled-action-body/0.1','assembled-relief-craving/0.1/appraisal','assembled-numeric-reward/0.3'].includes(v.items[0].value)));
+ put('jointDiagnosis',{at4:pack(enc(list(projection)))});
+ const json=(v:unknown)=>JSON.parse(JSON.stringify(v,(_k,v)=>typeof v==='bigint'?String(v):v instanceof Map?[...v]:v));
+ console.info('JOINT DIAG',JSON.stringify(json(projection)).slice(0,24000));
+},100000);

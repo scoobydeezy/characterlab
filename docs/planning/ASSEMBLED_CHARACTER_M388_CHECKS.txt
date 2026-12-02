@@ -39,3 +39,36 @@ AssertionError: expected [] to have a length of 1 but got +0
 
 
 EXIT 1; 80.604s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledFamily129Current.test.ts", "-t", "^family129 joint saved diagnosis$", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledFamily129Current.test.ts (10 tests | 1 failed | 9 skipped) 575ms
+   × family129 joint saved diagnosis 574ms
+     → requires list
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledFamily129Current.test.ts > family129 joint saved diagnosis
+SchedulerContractError: requires list
+ ❯ invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ Module.dataItems src/campaign2/canonicalData.ts:23:50
+ ❯ src/test/assembledFamily129Current.test.ts:86:36
+ ❯ src/test/assembledFamily129Current.test.ts:86:25
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 9 skipped (10)
+   Start at  09:51:08
+   Duration  74.15s (transform 3.80s, setup 0ms, collect 73.19s, tests 575ms, environment 0ms, prepare 106ms)
+
+
+EXIT 1; 74.730s
