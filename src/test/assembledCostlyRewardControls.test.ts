@@ -4,6 +4,7 @@ import {learned,capture,drawView} from './assembledCostlyReward.test';
 import {safe} from './assembledIntoxicationCohort.test';
 import {decisionHistoryView,decisionPresentationView} from '../assembled/decisionView';
 import {restoreAuthoritativeState} from '../substrate/state';
+import {record} from '../substrate/canonicalEncoding';
 import {sid} from '../assembled/skill';
 // @ts-expect-error Evidence IO.
 import {readFileSync,writeFileSync,existsSync} from 'node:fs';
@@ -31,7 +32,7 @@ it.each(cases.filter(n=>!['main','noLoad','withheld'].includes(n)))('costly384 c
  const probes=[],prefixes=[];let acquired:ReturnType<typeof learned>|undefined,outputCount=0;
  for(let i=0;i<128;i++){
   const before=learned(x),more=await x.r.settleNextInstant(),n=Number(x.r.snapshot().clock);prefixes.push({at:n,more,save:hash(x.r.save())});if(!more)break;expect(i).toBeLessThan(127);
-  if(n===8){acquired=learned(x);expect(acquired.harm).toHaveLength(name==='noAcquisition'?0:4);expect(acquired.mean).toBe(name==='noAcquisition'?null:name==='harmless'?'0/1':'1/4');expect(acquired.reward[0].mean).toBe(name==='noAcquisition'?null:name==='noBenefit'?'0':'1000');expect(acquired.reward[0].count).toBe(['noAcquisition','noBenefit'].includes(name)?0:4);outputCount=items(decode(x.r.snapshot().outputs),'list').length;}
+  if(n===8){acquired=learned(x);expect(acquired.harm).toHaveLength(name==='noAcquisition'?0:4);expect(acquired.mean).toBe(name==='noAcquisition'?null:name==='harmless'?'0/1':'1/4');expect(acquired.reward[0].mean).toBe(name==='noAcquisition'?null:name==='noBenefit'?'0':'1000');expect(acquired.reward[0].count).toBe(name==='noAcquisition'?0:4);outputCount=items(decode(x.r.snapshot().outputs),'list').length;}
   if(n>=9&&n<=16){
    expect(acquired).toBeDefined();const out=items(decode(x.r.snapshot().outputs),'list'),os=out.slice(outputCount),p=capture(x,n,os,before),after=learned(x);outputCount=out.length;
    const cs=items(os.find(v=>tag(v,'assembled-action-reward/candidates'))!,'list'),rows=items(cs[4],'list'),a=items(rows.find(v=>key(items(v,'list')[0])===key(x.b.actions[0]))!,'list');
@@ -43,6 +44,7 @@ it.each(cases.filter(n=>!['main','noLoad','withheld'].includes(n)))('costly384 c
    if(p.choice!==0||name==='hiddenDenied')expect(after).toEqual(before);
    else {expect(after.harm).toHaveLength(before.harm.length+1);expect(after.harm.at(-1)!.at).toBe(String(n));expect(after.harm.at(-1)!.harm).toBe(!['harmless','failed'].includes(name));}
    const harm=items(decode(unpack(p.harmSample)),'list');expect(items(harm[6],'list')).toEqual(p.choice===0&&name!=='hiddenDenied'?[!['harmless','failed'].includes(name)]:[]);
+   if(name==='noGoal'&&n===14){const old=saved()['failure-0'],snap=x.r.snapshot();expect(hash(snap.state)).toBe(old.state.sha256);expect(hash(snap.outputs)).toBe(old.outputs.sha256);const normal=(bytes:Uint8Array)=>enc(list(items(decode(bytes),'list').map(v=>{const t=rec(v,160n);return record(t.schema,new Map([...t.fields].map(([n,v])=>[n,n===2n||n===3n?list([]):v])));})));expect(hash(normal(snap.trace))).toBe(hash(normal(unpack(old.trace))));}
    probes.push({...p,candidate,before,after});console.info('costly control',name,n,p.choice,p.decisionMode,p.effectivePA,before.mean,after.mean);
   }
  }
