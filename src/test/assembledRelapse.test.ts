@@ -19,10 +19,10 @@ import {createHash} from 'node:crypto';
 // @ts-expect-error Lossless evidence.
 import {deflateRawSync,inflateRawSync} from 'node:zlib';
 // @ts-expect-error Bounded verification package routing only.
-const packageId=process.env.CHARACTER_MEMORY_PACKAGE==='M373'?'M373':'M372';
+const packageId=process.env.CHARACTER_MEMORY_PACKAGE??'M372';
 const file='docs/planning/ASSEMBLED_CHARACTER_'+packageId+'_EVIDENCE.json',hash=(v:Uint8Array)=>createHash('sha256').update(v).digest('hex'),pack=(v:Uint8Array)=>({sha256:hash(v),length:v.length,deflateBase64:deflateRawSync(v).toString('base64')});
 const local=()=>JSON.parse(readFileSync(file,'utf8'));
-const saved=()=>({...JSON.parse(readFileSync('docs/planning/ASSEMBLED_CHARACTER_M372_EVIDENCE.json','utf8')),...(packageId==='M373'&&existsSync(file)?local():{})});
+const saved=()=>Object.assign({},...['M372','M373',packageId].filter((v,i,a)=>a.indexOf(v)===i).map(n=>{const p='docs/planning/ASSEMBLED_CHARACTER_'+n+'_EVIDENCE.json';return existsSync(p)?JSON.parse(readFileSync(p,'utf8')):{};}));
 function put(k:string,v:unknown){const e=existsSync(file)?local():{candidate:'0.168',production:'d4211eaf',plan:'b0ddaf7f'};expect(e[k]).toBeUndefined();e[k]=v;writeFileSync(file,JSON.stringify(e,null,2)+'\n');}
 type X=Awaited<ReturnType<typeof start<ReturnType<typeof fixture>>>>;type Run=X['r'];let active:X|undefined;
 const tag=(v:CanonicalValue,s:string)=>typeof v!=='boolean'&&v.kind==='list'&&v.items.length>0&&key(v.items[0])===key(text(s));
@@ -66,16 +66,16 @@ it('relapse372 cohort',()=>{
 });
 it('relapse372 repeat',async()=>{const x=await start(fixture('main',0));while(await x.r.settleNextInstant());expect(hash(x.r.save())).toBe(saved()['main-0'].terminal.sha256);put('repeat',{pass:true,terminal:hash(x.r.save())});},560000);
 
-it('relapse372 boundary restores',async()=>{
+it.each([9,12,13])('relapse372 boundary restore %i',async(n)=>{
  const e=saved()['main-0'],b=fixture('main',0),x=await start(b),results=[];
- for(const n of [9,12,13]){
+ {
   const raw=new Uint8Array(inflateRawSync(Uint8Array.from(atob(e.boundaries[String(n)].deflateBase64),(c:string)=>c.charCodeAt(0))));expect(hash(raw)).toBe(e.boundaries[String(n)].sha256);
   const peer=cachedMemory(await restorePreparedCharacterRun(x.m,{initialState:b.d.initialState,orderedInputs:b.d.orderedInputs,save:raw}));expect(hash(peer.save())).toBe(hash(raw));
   let i=e.prefixes.findIndex((v:any)=>v.more&&v.at===String(n))+1;expect(i).toBeGreaterThan(0);
   for(;i<e.prefixes.length;i++){const row=e.prefixes[i];expect(hash(peer.save())).toBe(row.before);expect(await peer.settleNextInstant()).toBe(row.more);expect(hash(peer.save())).toBe(row.after);}
   expect(hash(peer.save())).toBe(e.terminal.sha256);results.push({at:n,exactPrefix:true,exactFullContinuation:true});
  }
- put('boundaryRestores',{pass:true,results,sourceHash:hash(new TextEncoder().encode(readFileSync('src/assembled/character.ts','utf8')))});
+ put('boundaryRestore-'+n,{pass:true,results,sourceHash:hash(new TextEncoder().encode(readFileSync('src/assembled/character.ts','utf8')))});
 },560000);
 
 it('relapse373 retained every-prefix bytes',async()=>{
