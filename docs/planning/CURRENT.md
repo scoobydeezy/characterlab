@@ -29,3 +29,11 @@ No UI/Campaign4/autonomous peers or assembly acceptance.
 | Registry | Current count |
 |---|---|
 | Research obligations | **2 active / 16 conditional / 0 unowned** |
+
+M386 command1 hit600s while advancing the next control. Its noGoal receipt was
+written after all34 prefixes/8 probes/20 exact restored suffixes passed; recover it,
+do not rerun. Harmless has no complete receipt and must run. This package finishes
+harmless/failed/trueReports/falseReports in two bounded commands; hiddenDenied plus
+full ten-control privacy reader move to next package before1800s. No criterion waived.
+Use one Vitest worker and direct console output, as retained M379 does. The compound
+fresh-run+restore made the first pair too large; no production performance defect found.
