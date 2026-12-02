@@ -1,7 +1,9 @@
 import * as traceProducer from '../substrate/trace';
 import {fixture as oldFixture} from './fixtures/assembledRelapse';
 import {sid} from '../assembled/skill';
-import {record} from '../substrate/canonicalEncoding';
+import {record,set} from '../substrate/canonicalEncoding';
+import {compileDescribedReasons} from '../assembled/reasons';
+import {analyzeOptions} from '../assembled/configurationMath';
 import {timeDomainVersion} from '../assembled/timeDomain';
 import {PROTECTION_HARM_VERSION} from '../assembled/protectiveIdentity';
 import {it,expect,afterEach,vi} from 'vitest';
@@ -9,7 +11,7 @@ import {fixture,start,rec,f,uint,items,key,decode,enc,list,text,signed,q,C,u,cac
 import {harmPath,harmRows,harmEstimate,HARM_SAMPLE} from '../assembled/harm';
 import {habitPath,rewardPath,habitJournal,rewardValue,cueStrength} from '../assembled/habit';
 import {actionRewardSubject} from '../assembled/actionReward';
-import {readQ} from '../campaign2/cognitiveMath';
+import {readQ,ZERO,ONE,absolute,convolve,expectation,readDistribution} from '../campaign2/cognitiveMath';
 import {CONTROL_VIEW} from '../assembled/control';
 import {PROTECTION} from '../assembled/protectiveIdentity';
 import {ACTION_BODY} from '../assembled/actionBody';
@@ -50,7 +52,8 @@ function capture(x:X,n:number,os:readonly CanonicalValue[],before:ReturnType<typ
  const protective=signals.filter(s=>s.label==='protectiveGoal');if(goal&&before.mean!==null&&before.mean!=='0/1'){expect(protective).toHaveLength(1);expect(protective[0].strength).toBe(before.mean);}else expect(protective).toHaveLength(0);
  const effect=os.find(v=>tag(v,ACTION_BODY)),e=effect?items(effect,'list'):undefined;if(held){expect(choice).toBe(1);expect(e?.[5]).toEqual(text('Withheld'));}
  const samples=os.filter(v=>tag(v,HARM_SAMPLE)).map(v=>items(v,'list'));expect(samples).toHaveLength(1);
- return {at:n,goal,maintained:cv[3],held,choice,pA:probabilities.find(v=>v.action===0)?.p??'0/1',probabilities,signals,harmSample:pack(enc(list(samples[0]))),decision:pack(enc(d)),control:pack(enc(list(cv))),protection:pack(enc(list(pr))),effect:e?(e[5] as {value:string}).value:null,draws:[] as ReturnType<typeof drawView>};
+ const decisionMode=chosen?Number(uint(f(chosen,8n))):0,effectivePA=decisionMode===1?(choice===0?'1/1':'0/1'):probabilities.find(v=>v.action===0)?.p??'0/1';
+ return {decisionMode,effectivePA,at:n,goal,maintained:cv[3],held,choice,pA:probabilities.find(v=>v.action===0)?.p??'0/1',probabilities,signals,harmSample:pack(enc(list(samples[0]))),decision:pack(enc(d)),control:pack(enc(list(cv))),protection:pack(enc(list(pr))),effect:e?(e[5] as {value:string}).value:null,draws:[] as ReturnType<typeof drawView>};
 }
 for(const seed of [0,1,2,3,4,5,6,7])for(const name of ['main','noLoad','withheld'] as const)it('costly378 '+name+' '+seed,async()=>{
  const x=await start(fixture(name,seed));active=x;const probes=[],prefixes=[],boundaries:Record<string,ReturnType<typeof pack>>={};let outputCount=0,acquired:ReturnType<typeof learned>|undefined;
@@ -106,4 +109,38 @@ it('costly379 actual harm and ordering records',()=>{
  }
  expect(world.filter(v=>v.actualApplied&&v.actualHarm)).toHaveLength(4);put('actualWorld',{pass:true,rows:world,diagnosticIsWorldOutput:true});
  function xAction(p:ReturnType<typeof pack>){const d=rec(decode(unpack(p)),409n),s=rec(f(d,4n),419n),c=rec(f(s,2n),420n);return f(rec(f(c,1n),395n),2n);}
+});
+
+it('costly381 decision modes and ordinary reason classification',()=>{
+ const all=saved(),b=fixture('main',0),definitions=items(items(decode(b.s.registry),'list')[0],'set').map(v=>rec(v,171n));
+ const definition=(name:string)=>f(definitions.find(v=>key(f(v,1n))===key(sid(1027,'definition/'+name)))!,4n);
+ const dice=definition('task-reason-dice'),arb=rec(definition('task-arbitration'),440n);
+ const analyze=(raw:CanonicalValue,nuclei:readonly CanonicalValue[])=>{
+  const candidates=items(f(rec(f(rec(raw,403n),2n),398n),3n),'list').map(v=>f(rec(v,397n),1n));
+  const options=candidates.map(candidate=>{let distribution=new Map([[0n,ONE]]),reasonMass=ZERO;
+   for(const v of nuclei.filter(v=>key(f(rec(f(rec(v,407n),1n),404n),1n))===key(candidate))){const d=readDistribution(f(rec(v,407n),7n));distribution=convolve(distribution,d);reasonMass=reasonMass.add(absolute(expectation(d)));}
+   return {key:candidate,distribution,reasonMass};});
+  return analyzeOptions(options,readQ(f(arb,1n)),readQ(f(arb,2n)),3);
+ };
+ const rows:any[]=[];for(const seed of[0,1,2,3])for(const name of['main','noLoad','withheld']){
+  const v=all[name==='main'&&seed===0?'main-0-final':name+'-'+seed];expect(v).toBeDefined();
+  for(const p of v.probes){const decision=rec(decode(unpack(p.decision)),409n),context=rec(f(decision,3n),408n),raw=rec(f(context,2n),403n),data=rec(f(rec(f(decision,4n),419n),2n),420n);
+   const compiled=compileDescribedReasons(raw,dice,3,'SourceCoverage',true,true);expect(key(list(compiled.nuclei))).toBe(key(f(context,3n)));
+   const a=analyze(raw,compiled.nuclei),mode=Number(uint(f(data,8n))),expectedMode={Auto:1,QuietRoll:2,PlayerFacingRoll:3}[a.mode];
+   expect(mode).toBe(expectedMode);expect(a.probabilities.map(v=>v.probability.numerator+'/'+v.probability.denominator)).toEqual(items(f(data,2n),'list').map(v=>fraction(f(rec(v,421n),2n))));
+   if(mode===1){expect(items(f(data,9n),'list')).toHaveLength(0);expect(p.draws).toHaveLength(0);expect(key(f(data,1n))).toBe(key(a.ranked[0].key));}else expect(p.draws.length).toBeGreaterThan(0);
+   rows.push({name,seed,at:p.at,mode:a.mode,analyticalPA:p.pA,effectivePA:mode===1?(p.choice===0?'1/1':'0/1'):p.pA,choice:p.choice,actualDraws:p.draws.length,contest:fraction(f(data,4n))});
+  }
+ }
+ const ablations=[];for(const n of[11,13]){
+  const p=all['main-0-final'].probes.find((v:any)=>v.at===n),d=rec(decode(unpack(p.decision)),409n),context=rec(f(d,3n),408n),raw=rec(f(context,2n),403n);
+  const keep=(field:bigint)=>items(f(raw,field),'list').filter(v=>key(items(v,'list')[0])!==key(text('primary'))),task=keep(6n),need=raw.schema.schemaVersion===4n?keep(7n):[];
+  expect(task.map(v=>items(v,'list')[0])).toContainEqual(text('learnedReward'));expect(task.map(v=>items(v,'list')[0])).toContainEqual(text('protectiveGoal'));
+  const changed=record(raw.schema,new Map([...raw.fields].map(([k,v])=>[k,k===3n?set(task.filter(v=>key(items(v,'list')[1])===key(sid(1040,'Commitment'))).map(v=>items(v,'list')[2])):k===5n?set(task.filter(v=>key(items(v,'list')[1])===key(sid(1040,'Value'))).map(v=>items(v,'list')[2])):k===6n?list(task):k===7n?list(need):v])));
+  const c=compileDescribedReasons(changed,dice,3,'SourceCoverage',true,true),a=analyze(changed,c.nuclei);
+  ablations.push({at:n,removed:'primary descriptions only; captured learnedReward/protectiveGoal unchanged',input:pack(enc(changed)),nuclei:pack(enc(list(c.nuclei))),mode:a.mode,probabilities:a.probabilities.map(v=>v.probability.numerator+'/'+v.probability.denominator),contest:a.contest.numerator+'/'+a.contest.denominator});
+ }
+ expect(rows).toHaveLength(96);expect(rows.every(v=>v.mode==='Auto'&&v.actualDraws===0)).toBe(true);
+ put('decisionModeClassification',{thetaRoll:fraction(f(arb,1n)),thetaPlayer:fraction(f(arb,2n)),rows,ablations,meaning:'analytical dice probabilities are not effective choice probabilities in Auto; zero actual draws is no paired-random claim'});
+ console.info('M381 MODES',JSON.stringify({thetaRoll:fraction(f(arb,1n)),auto:rows.length,ablations:ablations.map(v=>({at:v.at,mode:v.mode,p:v.probabilities}))}));
 });
