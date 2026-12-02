@@ -6,6 +6,7 @@ import {RELIEF_RULES,RELIEF_REGISTRY} from '../../assembled/model';
 import {RELIEF} from '../../assembled/relief';
 import {CONTROL,CONTROL_SOURCE} from '../../assembled/control';
 import {PRACTICE_SETTING,sid} from '../../assembled/skill';
+import {SLEEP_SOURCE} from '../../assembled/sleepControl';
 import {REWARD_SOURCE} from '../../assembled/rewardExperience';
 import {PROTECTION} from '../../assembled/protectiveIdentity';
 import {replace} from './assembledCharacter';
@@ -25,6 +26,7 @@ export function fixture(name:Case,seed=0){
  const rows=[...source,...[12,13].flatMap(t=>source.filter(v=>(items(v,'list')[0] as {value:bigint}).value===11n).map(v=>list([signed(t),...items(v,'list').slice(1)])))].map(v=>{
   const a=[...items(v,'list')],t=Number((a[0] as {value:bigint}).value);
   if(key(a[2])===key(REWARD_SOURCE)){const p=[...items(a[3],'list')];p[5]=list(items(p[5],'list').filter(v=>key(items(v,'list')[0])===key(b.actions[0])));a[3]=list(p);}
+  if(t===11&&key(a[2])===key(SLEEP_SOURCE)){const p=[...items(a[3],'list')];p[1]=true;a[3]=list(p);}
   if(t>=9&&t<=13){
    if(key(a[2])===key(CONTROL_SOURCE))a[3]=list([text(CONTROL),u(t===9?1:0),t===9,true,name==='main'&&t===12,true,u(0)]);
    if(key(a[2])===key(PRACTICE_SETTING)){const p=[...items(a[3],'list')];p[5]=false;a[3]=list(p);}

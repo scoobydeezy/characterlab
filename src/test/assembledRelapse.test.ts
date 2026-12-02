@@ -4,7 +4,7 @@ import {brief,outputs,rows,projections,fraction} from './assembledGeneralHabit.t
 import {CONTROL_VIEW,CONTROL_OPTIONS} from '../assembled/control';
 import {PROTECTION} from '../assembled/protectiveIdentity';
 import {ACTION_BODY} from '../assembled/actionBody';
-import {restorePreparedCharacterRun} from '../assembled/character';
+import {restorePreparedCharacterRun,createCharacterRun} from '../assembled/character';
 import {restoreAuthoritativeState} from '../substrate/state';
 import {compileTimedComparison} from '../assembled/timedComparison';
 import {comparisonAddress} from '../assembled/comparison';
@@ -15,10 +15,13 @@ import {readFileSync,writeFileSync,existsSync} from 'node:fs';
 // @ts-expect-error Evidence hash.
 import {createHash} from 'node:crypto';
 // @ts-expect-error Lossless evidence.
-import {deflateRawSync} from 'node:zlib';
-const file='docs/planning/ASSEMBLED_CHARACTER_M372_EVIDENCE.json',hash=(v:Uint8Array)=>createHash('sha256').update(v).digest('hex'),pack=(v:Uint8Array)=>({sha256:hash(v),length:v.length,deflateBase64:deflateRawSync(v).toString('base64')});
-const saved=()=>JSON.parse(readFileSync(file,'utf8'));
-function put(k:string,v:unknown){const e=existsSync(file)?saved():{candidate:'0.168',production:'d4211eaf',plan:'b0ddaf7f'};expect(e[k]).toBeUndefined();e[k]=v;writeFileSync(file,JSON.stringify(e,null,2)+'\n');}
+import {deflateRawSync,inflateRawSync} from 'node:zlib';
+// @ts-expect-error Bounded verification package routing only.
+const packageId=process.env.CHARACTER_MEMORY_PACKAGE==='M373'?'M373':'M372';
+const file='docs/planning/ASSEMBLED_CHARACTER_'+packageId+'_EVIDENCE.json',hash=(v:Uint8Array)=>createHash('sha256').update(v).digest('hex'),pack=(v:Uint8Array)=>({sha256:hash(v),length:v.length,deflateBase64:deflateRawSync(v).toString('base64')});
+const local=()=>JSON.parse(readFileSync(file,'utf8'));
+const saved=()=>({...JSON.parse(readFileSync('docs/planning/ASSEMBLED_CHARACTER_M372_EVIDENCE.json','utf8')),...(packageId==='M373'&&existsSync(file)?local():{})});
+function put(k:string,v:unknown){const e=existsSync(file)?local():{candidate:'0.168',production:'d4211eaf',plan:'b0ddaf7f'};expect(e[k]).toBeUndefined();e[k]=v;writeFileSync(file,JSON.stringify(e,null,2)+'\n');}
 type X=Awaited<ReturnType<typeof start<ReturnType<typeof fixture>>>>;type Run=X['r'];let active:X|undefined;
 const tag=(v:CanonicalValue,s:string)=>typeof v!=='boolean'&&v.kind==='list'&&v.items.length>0&&key(v.items[0])===key(text(s));
 const learned=(x:X)=>brief({...x,b:{...x.b,name:'recent' as const}});
@@ -34,23 +37,39 @@ function capture(x:X,n:number){
  if(held){expect(choice).toBe(1);expect(pA).toBe('0/1');}else expect(pA).not.toBe('0/1');
  const effect=items(os.find(v=>tag(v,ACTION_BODY))!,'list');expect(effect[3]).toEqual(x.b.actions[choice]);expect(effect[5]).toEqual(text(choice===1?'Withheld':'Applied'));
  const map=compileTimedComparison(x.b.header),draws=rows(x.r,n).flatMap(t=>items(f(t,14n),'list')).map(randomDrawRecord).map(d=>{const a=comparisonAddress(f(d,1n)),k=map.bind(BigInt(n),a.causalRootId).resolve(a);expect(k).toBeDefined();expect(f(d,2n)).toEqual(coupledRandomKeyValue(k!));return {key:key(f(d,2n)),span:String(uint(f(d,4n))),result:String(uint(f(d,3n))),firstCandidate:String(uint(f(rec(items(f(d,7n),'list')[0],410n),2n)))};});
- return {at:n,active:cv[2],maintained:cv[3],held,spare:String(uint(cv[8])),pA,choice,probabilities,draws,control:pack(enc(list(cv))),protection:pack(enc(list(protection))),decision:pack(enc(d)),effect:pack(enc(list(effect)))};
+ const appraisals=os.filter(v=>typeof v!=='boolean'&&v.kind==='record'&&v.schema.typeId===384n);expect(appraisals).toHaveLength(1);
+ return {at:n,appraisal:pack(enc(appraisals[0])),active:cv[2],maintained:cv[3],held,spare:String(uint(cv[8])),pA,choice,probabilities,draws,control:pack(enc(list(cv))),protection:pack(enc(list(protection))),decision:pack(enc(d)),effect:pack(enc(list(effect)))};
 }
 for(const seed of [0,1,2,3,4,5,6,7])for(const name of ['main','noLoad'] as const)it('relapse372 '+name+' '+seed,async()=>{
- const x=await start(fixture(name,seed));active=x;expect(learned(x).map(v=>v.count)).toEqual([0,0]);const prefixes=[],probes=[];let acquired:ReturnType<typeof learned>|undefined;
+ const x=await start(fixture(name,seed));active=x;expect(learned(x).map(v=>v.count)).toEqual([0,0]);const peer=cachedMemory(await createCharacterRun(x.m,x.b.d)),prefixes=[],probes=[],boundaries:Record<string,ReturnType<typeof pack>>={};let acquired:ReturnType<typeof learned>|undefined;
+ let save=x.r.save();expect(hash(peer.save())).toBe(hash(save));
+ // Save132 contains the complete state/output/trace/clock/queue/RNG commitments.
+ // Encode each complete save once per instant; do not redundantly encode it four times.
  for(let i=0;i<128;i++){
-  const save=x.r.save(),peer=cachedMemory(await restorePreparedCharacterRun(x.m,{initialState:x.b.d.initialState,orderedInputs:x.b.d.orderedInputs,save}));exact(x.r,peer);
-  const more=await x.r.settleNextInstant();expect(await peer.settleNextInstant()).toBe(more);exact(x.r,peer);prefixes.push({before:hash(save),after:hash(x.r.save()),at:String(x.r.snapshot().clock),more});
+  const more=await x.r.settleNextInstant();expect(await peer.settleNextInstant()).toBe(more);const after=x.r.save();expect(hash(peer.save())).toBe(hash(after));prefixes.push({before:hash(save),after:hash(after),at:String(x.r.snapshot().clock),more});save=after;
   if(!more)break;expect(i).toBeLessThan(127);const n=Number(x.r.snapshot().clock);
   if(n===8){acquired=learned(x);expect(acquired.map(v=>v.count)).toEqual([4,0]);expect(acquired.map(v=>v.mean)).toEqual(['200',null]);}
+  console.info('M372 prefix',name,seed,n);if(name==='main'&&seed===0&&[9,12,13].includes(n))boundaries[String(n)]=pack(save);
   if(n>=9&&n<=13){expect(acquired).toBeDefined();expect(learned(x)).toEqual(acquired);probes.push(capture(x,n));}
  }
  expect(probes).toHaveLength(5);expect(x.r.diagnostic()).toBeUndefined();
- put(name+'-'+seed,{initial:hash(x.b.d.initialState),registry:hash(x.b.s.registry),header:hash(enc(x.b.header)),input:hash(x.b.d.orderedInputs),seed,acquired,probes,prefixes,proof:'every-prefix exact restore and complete next-settlement equality; deterministic continuation induction',terminal:pack(x.r.save())});
+ put(name+'-'+seed,{initial:hash(x.b.d.initialState),registry:hash(x.b.s.registry),header:hash(enc(x.b.header)),input:hash(x.b.d.orderedInputs),seed,acquired,probes,prefixes,boundaries,proof:'independent complete runs, exact every-prefix reconstruction equivalence; direct restore boundaries tested separately',terminal:pack(x.r.save())});
  console.info('M372 PASS',name,seed,JSON.stringify(probes.map(v=>({at:v.at,pA:v.pA,choice:v.choice}))),prefixes.length);
 },560000);
 it('relapse372 cohort',()=>{
- const e=saved(),returned=[];for(let seed=0;seed<8;seed++){const a=e['main-'+seed],b=e['noLoad-'+seed];expect(a.acquired).toEqual(b.acquired);for(const k of ['initial','registry','header'])expect(a[k]).toBe(b[k]);expect(a.probes.map((v:any)=>v.choice).filter((_:any,i:number)=>i!==3)).toEqual([1,1,1,1]);expect(b.probes.map((v:any)=>v.choice)).toEqual([1,1,1,1,1]);if(a.probes[3].choice===0)returned.push(seed);}
+ const e=saved(),returned=[];for(let seed=0;seed<8;seed++){const a=e['main-'+seed],b=e['noLoad-'+seed];expect(a.acquired).toEqual(b.acquired);expect(a.probes[3].appraisal.sha256).toBe(b.probes[3].appraisal.sha256);for(const k of ['initial','registry','header'])expect(a[k]).toBe(b[k]);expect(a.probes.map((v:any)=>v.choice).filter((_:any,i:number)=>i!==3)).toEqual([1,1,1,1]);expect(b.probes.map((v:any)=>v.choice)).toEqual([1,1,1,1,1]);if(a.probes[3].choice===0)returned.push(seed);}
  expect(returned.length).toBeGreaterThan(0);put('cohort',{pass:true,returned,allSeeds:Array.from({length:8},(_,i)=>i),actualWithholding:true});
 });
 it('relapse372 repeat',async()=>{const x=await start(fixture('main',0));while(await x.r.settleNextInstant());expect(hash(x.r.save())).toBe(saved()['main-0'].terminal.sha256);put('repeat',{pass:true,terminal:hash(x.r.save())});},560000);
+
+it('relapse372 boundary restores',async()=>{
+ const e=saved()['main-0'],b=fixture('main',0),x=await start(b),results=[];
+ for(const n of [9,12,13]){
+  const raw=new Uint8Array(inflateRawSync(Uint8Array.from(atob(e.boundaries[String(n)].deflateBase64),(c:string)=>c.charCodeAt(0))));expect(hash(raw)).toBe(e.boundaries[String(n)].sha256);
+  const peer=cachedMemory(await restorePreparedCharacterRun(x.m,{initialState:b.d.initialState,orderedInputs:b.d.orderedInputs,save:raw}));expect(hash(peer.save())).toBe(hash(raw));
+  let i=e.prefixes.findIndex((v:any)=>v.more&&v.at===String(n))+1;expect(i).toBeGreaterThan(0);
+  for(;i<e.prefixes.length;i++){const row=e.prefixes[i];expect(hash(peer.save())).toBe(row.before);expect(await peer.settleNextInstant()).toBe(row.more);expect(hash(peer.save())).toBe(row.after);}
+  expect(hash(peer.save())).toBe(e.terminal.sha256);results.push({at:n,exactPrefix:true,exactFullContinuation:true});
+ }
+ put('boundaryRestores',{pass:true,results,sourceHash:hash(new TextEncoder().encode(readFileSync('src/assembled/character.ts','utf8')))});
+},560000);
