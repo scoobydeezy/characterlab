@@ -1,8 +1,6 @@
 /** Costly reward: actual practice4..7; separate perceived benefit/harm; free9..16.
  * A social (normal person evidence1..3), B nonsocial/withhold. Body10/rate0,
  * workspace6, common rest10/14. Fixed laws/seeds; no authored learning. */
-import {walk} from './campaign2Cognitive';
-import {replace} from './assembledCharacter';
 import {fixture as prior,start,rec,f,uint,items,key,decode,enc,list,text,signed,q,C,u,cachedMemory,type CanonicalValue} from './assembledRelapse';
 import {HARM_RULES,HARM_REGISTRY} from '../../assembled/model';
 import {REWARD_SOURCE,REWARD_HARM} from '../../assembled/rewardExperience';
@@ -20,16 +18,6 @@ export const cases=['main','noLoad','withheld','noAcquisition','otherCue','unava
 export type Case=typeof cases[number];
 export function fixture(name:Case,seed=0){
  const b=prior('main',seed),slots=[...items(decode(b.s.registry),'list')],reward=[...items(slots[57],'list')];reward[0]=text(REWARD_HARM);if(name==='noBenefit')reward[5]=u(0);slots[57]=list(reward);slots[56]=list([text(PROTECTION),b.actions[1],b.other,q(1,1)]);
- if(name==='noGoal'){
-  let tolerance=0,load=0;
-  const widened=walk(list(slots),v=>{
-   if(typeof v==='boolean'||v.kind!=='record'||v.schema.typeId!==171n)return v;
-   if(key(f(v,1n))===key(sid(1032,'leaf/tolerance'))){const d=rec(f(v,4n),290n),domain=rec(f(d,1n),291n);if(uint(f(domain,2n))!==10n)throw Error('original tolerance capacity');tolerance++;return replace(v,4n,replace(d,1n,replace(domain,2n,u(12))));}
-   if(key(f(v,2n))===key(sid(1023,'registry/load-domain'))){const d=rec(f(v,4n),287n),cap=rec(f(d,2n),288n);if(uint(f(cap,1n))!==2n||uint(f(cap,2n))!==10n)throw Error('original load capacity');load++;return replace(v,4n,replace(d,2n,replace(cap,2n,u(12))));}
-   return v;
-  });
-  if(tolerance!==1||load!==1)throw Error('finite domain declarations');slots.splice(0,slots.length,...items(widened,'list'));
- }
  const old=items(decode(b.d.orderedInputs),'list').filter(v=>items(v,'list').length===5),rows=[...old,...[14,15,16].flatMap(t=>old.filter(v=>(items(v,'list')[0] as {value:bigint}).value===13n).map(v=>list([signed(t),...items(v,'list').slice(1)])))].map(v=>{
   const a=[...items(v,'list')],t=Number((a[0] as {value:bigint}).value);
   if(key(a[2])===key(REWARD_SOURCE)){
@@ -41,7 +29,7 @@ export function fixture(name:Case,seed=0){
    a[3]=list(p);
   }
   if(t>=9&&t<=16){
-   if(key(a[2])===key(CONTROL_SOURCE))a[3]=list([text(CONTROL),u(t===9&&name!=='noGoal'?1:0),t===9,true,name!=='noLoad'&&t>=11&&t<=14,true,u(0)]);
+   if(key(a[2])===key(CONTROL_SOURCE))a[3]=list([text(CONTROL),u(name==='noGoal'&&t===11?2:t===9?1:0),t===9,true,name!=='noLoad'&&t>=11&&t<=14,true,u(0)]);
    if(key(a[2])===key(PRACTICE_SETTING)){const p=[...items(a[3],'list')];p[5]=false;a[3]=list(p);}
    if(name==='otherCue'&&key(a[2])===key(HABIT_SOURCE)){const p=[...items(a[3],'list')];p[1]=false;a[3]=list(p);}
    if((name==='failed'||name==='falseReports'||name==='hiddenDenied'||name==='unavailable')&&key(a[2])===key(OPPORTUNITY_SOURCE)){const p=[...items(a[3],'list')];p[2]=set(items(p[2],'set').map(v=>{const r=items(v,'list');return list([r[0],key(r[0])===key(b.actions[0])?false:r[1]]);}));a[3]=list(p);}

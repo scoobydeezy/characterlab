@@ -43,7 +43,7 @@ afterEach(({task})=>{if(task.result?.state==='fail'&&active){const s=active.r.sn
 export function drawView(x:X,n:number,trace:readonly CanonicalValue[]){const map=compileTimedComparison(x.b.header);return trace.map(v=>rec(v,160n)).filter(t=>key(f(rec(f(t,4n),130n),2n))===key(signed(n))).flatMap(t=>items(f(t,14n),'list')).map(randomDrawRecord).map(d=>{const a=comparisonAddress(f(d,1n)),k=map.bind(BigInt(n),a.causalRootId).resolve(a);expect(k).toBeDefined();expect(f(d,2n)).toEqual(coupledRandomKeyValue(k!));return {key:key(f(d,2n)),span:String(uint(f(d,4n))),result:String(uint(f(d,3n))),firstCandidate:String(uint(f(rec(items(f(d,7n),'list')[0],410n),2n)))};});}
 export function capture(x:X,n:number,os:readonly CanonicalValue[],before:ReturnType<typeof learned>){
  const cv=items(os.find(v=>tag(v,CONTROL_VIEW))!,'list'),pr=items(os.find(v=>tag(v,PROTECTION))!,'list'),ready=items(cv.find(v=>tag(v,READINESS))!,'list'),cs=items(os.find(v=>tag(v,'assembled-action-reward/candidates'))!,'list');
- const goal=x.b.name!=='noGoal',held=goal&&(x.b.name==='noLoad'||n<11||n>14);
+ const goal=x.b.name!=='noGoal'||n<11,held=goal&&(x.b.name==='noLoad'||n<11||n>14);
  expect(cv[2],'active goal').toBe(goal);expect(cv[3],'maintained goal').toBe(goal);expect(cv[9],'inhibition').toBe(held);expect(ready[1],'live readiness').toEqual(text('Known'));
  expect(fraction(cs[2]),'live reward task').toBe('1/1');expect(pr[1],'protective row live').toBe(goal);expect(fraction(pr[4])).toBe(goal?(before.mean??'0/1'):'0/1');
  const d=rec(os.find(v=>typeof v!=='boolean'&&v.kind==='record'&&v.schema.typeId===409n)!,409n),status=rec(f(d,4n),419n),chosen=uint(f(status,1n))===3n?rec(f(status,2n),420n):undefined,raw=rec(f(rec(f(d,3n),408n),2n),403n);

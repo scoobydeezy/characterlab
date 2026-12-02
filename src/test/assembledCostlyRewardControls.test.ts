@@ -3,6 +3,8 @@ import {fixture,start,cases,rec,f,uint,items,key,decode,enc,list,text,q,C,type C
 import {learned,capture,drawView} from './assembledCostlyReward.test';
 import {safe} from './assembledIntoxicationCohort.test';
 import {decisionHistoryView,decisionPresentationView} from '../assembled/decisionView';
+import {restorePreparedCharacterRun} from '../assembled/character';
+import {cachedMemory} from './fixtures/assembledCostlyReward';
 import {restoreAuthoritativeState} from '../substrate/state';
 import {record} from '../substrate/canonicalEncoding';
 import {sid} from '../assembled/skill';
@@ -29,9 +31,9 @@ it('costly384 primary fixture identities unchanged',()=>{
 it('costly384 five control admissions',async()=>{for(const name of ['noAcquisition','otherCue','unavailable','noGoal','noBenefit'] as const){const x=await start(fixture(name,7));expect(x.r.snapshot().clock).toBe(0n);}put('admissions',{pass:true,cases:5});},100000);
 it.each(cases.filter(n=>!['main','noLoad','withheld'].includes(n)))('costly384 control %s',async(name)=>{
  const x=await start(fixture(name,7));active=x;expect(learned(x).mean).toBe(null);
- const probes=[],prefixes=[];let acquired:ReturnType<typeof learned>|undefined,outputCount=0;
+ const probes=[],prefixes=[];let peer:typeof x.r|undefined,restoredSuffixes=0;let acquired:ReturnType<typeof learned>|undefined,outputCount=0;
  for(let i=0;i<128;i++){
-  const before=learned(x),more=await x.r.settleNextInstant(),n=Number(x.r.snapshot().clock);prefixes.push({at:n,more,save:hash(x.r.save())});if(!more)break;expect(i).toBeLessThan(127);
+  const before=learned(x),more=await x.r.settleNextInstant(),n=Number(x.r.snapshot().clock);if(peer){expect(await peer.settleNextInstant()).toBe(more);expect(hash(peer.save())).toBe(hash(x.r.save()));restoredSuffixes++;}prefixes.push({at:n,more,save:hash(x.r.save())});if(!more)break;expect(i).toBeLessThan(127);
   if(n===8){acquired=learned(x);expect(acquired.harm).toHaveLength(name==='noAcquisition'?0:4);expect(acquired.mean).toBe(name==='noAcquisition'?null:name==='harmless'?'0/1':'1/4');expect(acquired.reward[0].mean).toBe(name==='noAcquisition'?null:name==='noBenefit'?'0':'1000');expect(acquired.reward[0].count).toBe(name==='noAcquisition'?0:4);outputCount=items(decode(x.r.snapshot().outputs),'list').length;}
   if(n>=9&&n<=16){
    expect(acquired).toBeDefined();const out=items(decode(x.r.snapshot().outputs),'list'),os=out.slice(outputCount),p=capture(x,n,os,before),after=learned(x);outputCount=out.length;
@@ -44,7 +46,11 @@ it.each(cases.filter(n=>!['main','noLoad','withheld'].includes(n)))('costly384 c
    if(p.choice!==0||name==='hiddenDenied')expect(after).toEqual(before);
    else {expect(after.harm).toHaveLength(before.harm.length+1);expect(after.harm.at(-1)!.at).toBe(String(n));expect(after.harm.at(-1)!.harm).toBe(!['harmless','failed'].includes(name));}
    const harm=items(decode(unpack(p.harmSample)),'list');expect(items(harm[6],'list')).toEqual(p.choice===0&&name!=='hiddenDenied'?[!['harmless','failed'].includes(name)]:[]);
-   if(name==='noGoal'&&n===14){const old=saved()['failure-0'],snap=x.r.snapshot();expect(hash(snap.state)).toBe(old.state.sha256);expect(hash(snap.outputs)).toBe(old.outputs.sha256);const normal=(bytes:Uint8Array)=>enc(list(items(decode(bytes),'list').map(v=>{const t=rec(v,160n);return record(t.schema,new Map([...t.fields].map(([n,v])=>[n,n===2n||n===3n?list([]):v])));})));expect(hash(normal(snap.trace))).toBe(hash(normal(unpack(old.trace))));}
+   if(name==='noGoal'){
+    if(n<11){const old=saved()['main-7'].probes.find((p:any)=>p.at===n);expect(before).toEqual(old.before);expect(after).toEqual(old.after);for(const k of ['goal','maintained','held','choice','pA','signals']as const)expect(p[k]).toEqual(old[k]);}
+    else {expect(p.goal).toBe(false);expect(p.held).toBe(false);expect(p.signals.some(v=>v.label==='protectiveGoal')).toBe(false);if(n>=15)expect(p.choice).toBe(0);}
+    if(n===14){const save=x.r.save();peer=cachedMemory(await restorePreparedCharacterRun(x.m,{initialState:x.b.d.initialState,orderedInputs:x.b.d.orderedInputs,save}));expect(hash(peer.save())).toBe(hash(save));}
+   }
    probes.push({...p,candidate,before,after});console.info('costly control',name,n,p.choice,p.decisionMode,p.effectivePA,before.mean,after.mean);
   }
  }
@@ -59,7 +65,8 @@ it.each(cases.filter(n=>!['main','noLoad','withheld'].includes(n)))('costly384 c
   return {at:p.at,choice:p.choice,applied,harm};
  });
  const observer=['trueReports','falseReports','hiddenDenied'].includes(name)?pack(safe(x.r,items(decode(x.r.snapshot().outputs),'list'))):undefined;
- put(name,{registry:hash(x.b.s.registry),initial:hash(x.b.d.initialState),input:hash(x.b.d.orderedInputs),header:hash(enc(x.b.header)),seed:7,acquired,probes,prefixes,world,safe:observer,terminal:pack(x.r.save())});
+ if(name==='noGoal')expect(restoredSuffixes).toBeGreaterThan(0);
+ put(name,{restoredSuffixes,registry:hash(x.b.s.registry),initial:hash(x.b.d.initialState),input:hash(x.b.d.orderedInputs),header:hash(enc(x.b.header)),seed:7,acquired,probes,prefixes,world,safe:observer,terminal:pack(x.r.save())});
 },560000);
 it('costly385 control reconciliation and privacy',()=>{
  const e=saved();for(const name of cases.filter(n=>!['main','noLoad','withheld'].includes(n)))expect(e[name]).toBeDefined();
@@ -72,7 +79,7 @@ it('costly385 control reconciliation and privacy',()=>{
  expect(e.hiddenDenied.world.every((v:any)=>!v.applied&&!v.harm)).toBe(true);
  expect(e.harmless.probes.every((p:any)=>p.before.mean==='0/1'&&p.after.mean==='0/1')).toBe(true);
  expect(e.failed.probes.some((p:any)=>p.choice===0)).toBe(true);expect(e.failed.probes.at(-1).after.reward[0].mean).not.toBe('1000');
- expect(e.noGoal.probes.every((p:any)=>!p.goal&&!p.held&&p.signals.every((s:any)=>s.label!=='protectiveGoal'))).toBe(true);
+ expect(e.noGoal.probes.slice(2).every((p:any)=>!p.goal&&!p.held&&p.signals.every((s:any)=>s.label!=='protectiveGoal'))).toBe(true);
  put('controlsComplete',{pass:true,cases:cases.filter(n=>!['main','noLoad','withheld'].includes(n)),equalReportsDespitePhysicalDifference:true,deniedHiddenTruthEqual:true,unknownSeparateFromKnownZero:true,realFailureUpdates:true,absentGoalNotCostlyConflict:true,otherCuePositiveBeliefStillEligible:true});
 },100000);
 

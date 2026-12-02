@@ -8,3 +8,40 @@ EXIT 2; 24.396s
 $ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
 
 EXIT 0; 24.263s
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.367s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCostlyRewardControls.test.ts", "-t", "^costly384 control noGoal$"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledCostlyRewardControls.test.ts > costly384 control noGoal
+costly control noGoal 9 1 1 0/1 1/4 1/4
+costly control noGoal 10 1 1 0/1 1/4 1/4
+costly control noGoal 11 0 1 1/1 1/4 2/5
+costly control noGoal 12 0 1 1/1 2/5 1/2
+costly control noGoal 13 0 1 1/1 1/2 4/7
+
+ ❯ src/test/assembledCostlyRewardControls.test.ts (78 tests | 1 failed | 77 skipped) 28000521ms
+   × costly384 control noGoal 28000520ms
+     → Test timed out in 560000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledCostlyRewardControls.test.ts > costly384 control noGoal
+Error: Test timed out in 560000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 77 skipped (78)
+   Start at  01:00:45
+   Duration  28066.60s (transform 3.97s, setup 0ms, collect 65.44s, tests 28000.52s, environment 0ms, prepare 126ms)
+
+
+EXIT 1; 28067.139s
+
+Interrupted checkpoint: bytes verified, production/formal unchanged, staged size/whitespace pass. Preservation overhead 0.568s; prior wall budget exceeded, no pass.
