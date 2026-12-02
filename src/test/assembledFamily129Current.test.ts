@@ -42,3 +42,41 @@ for(const c of cases)it('family129 current '+c.name,async()=>{
  put('carry-'+c.name,{source:c.milestone+'/'+c.key,oldRegistry:old.registry,currentRegistry:hash(x.b.s.registry),initial:old.initial,input:old[c.input],boundary,prefixes,exactRestoredSuffixes:suffix,correspondence:'only Save132/Trace160 model+run identity',terminal:pack(x.r.save())});
  console.info('CURRENT FAMILY129',c.name,prefixes.length,suffix);
 },560000);
+
+import {fixture as costly} from './fixtures/assembledCostlyReward';
+import {RELIEF_SOURCE,reliefPath,reliefHistory,RELIEF_OWNER} from '../assembled/relief';
+import {harmPath,harmRows,HARM_OWNER} from '../assembled/harm';
+import {NEED_RESPONSES} from '../assembled/need';
+import {sid} from '../assembled/skill';
+import {restoreAuthoritativeState,statePathValue} from '../substrate/state';
+import {C,key,signed,u,uint} from './fixtures/assembledGeneralHabit';
+function jointFixture(){
+ const b=costly('main',0),slots=[...items(decode(b.s.registry),'list')],entries=items(slots[0],'set').filter(v=>typeof v!=='boolean'&&v.kind==='record'&&v.schema.typeId===171n).map(v=>rec(v,171n));
+ const routes=items(items(slots[12],'list')[1],'list').flatMap(v=>items(v,'list').slice(1));
+ const instructions=b.actions.map(action=>routes.find(instruction=>{const row=entries.find(v=>key(f(v,1n))===key(instruction))!;return key(f(rec(f(row,4n),389n),1n))===key(action);})!);
+ const binding={action:b.actions[0],instruction:instructions[0],proposition:sid(1027,'definition/relief-outcome')};
+ slots[58]=list([text(NEED_RESPONSES),list([instructions[1]])]);slots[63]=list([text(RELIEF),list([list([binding.instruction,binding.proposition])])]);
+ const rows=[...items(decode(b.d.orderedInputs),'list'),...[4,5].map(t=>list([signed(t),u(10),RELIEF_SOURCE,list([text(RELIEF),true,list([u(t===4?1:0)]),true,false,true,false,true]),list([])]))];
+ return {...b,binding,s:{...b.s,registry:enc(list(slots))},d:{...b.d,orderedInputs:enc(list(rows))}};
+}
+it('family129 joint relief harm owner',async()=>{
+ const b=jointFixture(),x=await start(b);active=x;expect(RELIEF_OWNER).toEqual(HARM_OWNER);
+ const hp=harmPath(C,b.actions[0]),rp=reliefPath(C,b.binding);expect(key(statePathValue(hp))).not.toBe(key(statePathValue(rp)));
+ let boundary:ReturnType<typeof pack>|undefined,peer:typeof x.r|undefined,suffix=0;const prefixes=[],joint=[];
+ for(let i=0;i<128;i++){
+  const more=await x.r.settleNextInstant(),save=x.r.save(),n=Number(x.r.snapshot().clock);
+  if(peer){expect(await peer.settleNextInstant()).toBe(more);expect(hash(peer.save())).toBe(hash(save));suffix++;}
+  prefixes.push({at:n,more,save:hash(save)});if(!more)break;expect(i).toBeLessThan(127);
+  const s=restoreAuthoritativeState(decode(x.r.snapshot().state)),h=harmRows(s.read(hp).value,C,b.actions[0],1000000n),r=reliefHistory(s.read(rp).value,C,1000000n);
+  if(n===4||n===5){expect(h).toHaveLength(n-3);expect(r).toHaveLength(n-3);
+   expect(r.map(v=>uint(items(items(items(v,'list')[0],'list')[4],'list')[0]))).toEqual(n===4?[1n]:[1n,0n]);
+   const mutations=items(decode(x.r.snapshot().trace),'list').map(v=>rec(v,160n)).filter(t=>key(f(rec(f(t,4n),130n),2n))===key(signed(n))).flatMap(t=>items(f(t,17n),'list')).map(v=>rec(v,148n));
+   for(const path of [hp,rp]){const a=mutations.filter(v=>key(f(v,1n))===key(statePathValue(path)));expect(a).toHaveLength(1);expect(f(a[0],6n)).toEqual(HARM_OWNER);}
+   joint.push({at:n,harm:h.length,relief:r.length,state:pack(x.r.snapshot().state)});
+  }
+  if(n===4){boundary=pack(save);peer=cachedMemory(await restorePreparedCharacterRun(x.m,{initialState:b.d.initialState,orderedInputs:b.d.orderedInputs,save}));expect(hash(peer.save())).toBe(hash(save));}
+ }
+ expect(x.r.snapshot().clock).toBe(101n);expect(x.r.diagnostic()).toBeUndefined();expect(joint).toHaveLength(2);expect(suffix).toBeGreaterThan(0);
+ const state=restoreAuthoritativeState(decode(x.r.snapshot().state));expect(reliefHistory(state.read(rp).value,C,1000000n)).toHaveLength(2);expect(harmRows(state.read(hp).value,C,b.actions[0],1000000n).length).toBeGreaterThanOrEqual(4);
+ put('joint',{registry:pack(b.s.registry),initial:pack(b.d.initialState),inputs:pack(b.d.orderedInputs),joint,boundary,prefixes,exactRestoredSuffixes:suffix,terminal:pack(x.r.save())});
+},560000);
