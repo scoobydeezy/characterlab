@@ -99,7 +99,7 @@ it('costly379 actual harm and ordering records',()=>{
  const e=saved()['main-0-final'],terminal=rec(decode(unpack(e.terminal)),132n),trace=items(f(terminal,11n),'list').map(v=>rec(v,160n)),world=[];
  for(const p of e.probes){
   const ts=trace.filter(t=>(f(rec(f(t,4n),130n),2n) as {value:bigint}).value===BigInt(p.at));
-  const physical=ts.flatMap(t=>items(f(t,13n),'list')).filter(v=>tag(v,'assembled-reward-experience/0.1/physical')&&items(v,'list').length===6).map(v=>items(v,'list'));
+  const physical=ts.filter(t=>key(f(t,5n))===key(sid(1036,'seam/assembled-reward-experience'))).flatMap(t=>items(f(t,13n),'list')).filter(v=>tag(v,'assembled-reward-experience/0.1/physical')&&items(v,'list').length===6).map(v=>items(v,'list'));
   expect(physical).toHaveLength(p.choice===0?1:0);
   if(p.choice===0){expect(physical[0][3]).toEqual(xAction(p.decision));expect(physical[0][4]).toBe(true);expect(physical[0][5]).toBe(true);}
   world.push({at:p.at,choice:p.choice,actualApplied:physical.length>0&&physical[0][4]===true,actualHarm:physical.length>0&&physical[0][5]===true,prior:p.before.mean,after:p.after.mean});
