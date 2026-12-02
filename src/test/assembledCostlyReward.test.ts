@@ -1,8 +1,10 @@
+import * as traceProducer from '../substrate/trace';
+import {fixture as oldFixture} from './fixtures/assembledRelapse';
 import {sid} from '../assembled/skill';
 import {record} from '../substrate/canonicalEncoding';
 import {timeDomainVersion} from '../assembled/timeDomain';
 import {PROTECTION_HARM_VERSION} from '../assembled/protectiveIdentity';
-import {it,expect,afterEach} from 'vitest';
+import {it,expect,afterEach,vi} from 'vitest';
 import {fixture,start,rec,f,uint,items,key,decode,enc,list,text,signed,q,C,u,cachedMemory,type Case,type CanonicalValue} from './fixtures/assembledCostlyReward';
 import {harmPath,harmRows,harmEstimate,HARM_SAMPLE} from '../assembled/harm';
 import {habitPath,rewardPath,habitJournal,rewardValue,cueStrength} from '../assembled/habit';
@@ -70,3 +72,38 @@ for(const seed of [0,1,2,3,4,5,6,7])for(const name of ['main','noLoad','withheld
  }
  put(resultKey,{initial:hash(x.b.d.initialState),registry:hash(x.b.s.registry),input:hash(x.b.d.orderedInputs),header:hash(enc(x.b.header)),seed,acquired,probes,prefixes,boundaries,terminal:pack(x.r.save())});
 },560000);
+
+it.each([8,11,16])('costly379 boundary restore %i',async(n)=>{
+ const e=saved()['main-0-final'],b=fixture('main',0),x=await start(b),bytes=unpack(e.boundaries[String(n)]),peer=cachedMemory(await restorePreparedCharacterRun(x.m,{initialState:b.d.initialState,orderedInputs:b.d.orderedInputs,save:bytes}));
+ expect(hash(peer.save())).toBe(hash(bytes));let i=e.prefixes.findIndex((v:any)=>v.more&&v.at===n)+1;expect(i).toBeGreaterThan(0);let checks=0;
+ for(;i<e.prefixes.length;i++){const p=e.prefixes[i];expect(await peer.settleNextInstant()).toBe(p.more);expect(Number(peer.snapshot().clock)).toBe(p.at);expect(hash(peer.save())).toBe(p.save);checks++;}
+ expect(hash(peer.save())).toBe(e.terminal.sha256);put('restore-'+n,{pass:true,checkpoint:hash(bytes),suffixes:checks,terminal:hash(peer.save())});
+},560000);
+it('costly379 rollback and snapshot isolation',async()=>{
+ const x=await start(fixture('main',0)),r=await createCharacterRun(x.m,x.b.d);
+ const first=r.snapshot(),originalState=hash(first.state);first.state[0]^=255;expect(hash(r.snapshot().state)).toBe(originalState);
+ while(r.snapshot().clock<3n)expect(await r.settleNextInstant()).toBe(true);
+ const before=r.snapshot(),save=r.save(),original=traceProducer.traceRecordValue;let hit=false;
+ const spy=vi.spyOn(traceProducer,'traceRecordValue').mockImplementation(v=>{const out=original(v);if(v.statePatch.operations.some(o=>o.path.rootStateTypeId===362n&&o.path.fieldId===4n)){hit=true;throw Error('M379 after harm patch');}return out;});
+ try{await expect(r.settleNextInstant()).rejects.toThrow('M379 after harm patch');expect(hit).toBe(true);for(const k of ['state','outputs','trace']as const)expect(hash(r.snapshot()[k])).toBe(hash(before[k]));expect(r.snapshot().clock).toBe(before.clock);expect(()=>r.save()).toThrow('only an active quiescent run');}finally{spy.mockRestore();}
+ const peer=cachedMemory(await restorePreparedCharacterRun(x.m,{initialState:x.b.d.initialState,orderedInputs:x.b.d.orderedInputs,save})),e=saved()['main-0-final'];let i=e.prefixes.findIndex((v:any)=>v.more&&v.at===3)+1;
+ for(;i<e.prefixes.length;i++){const p=e.prefixes[i];expect(await peer.settleNextInstant()).toBe(p.more);expect(hash(peer.save())).toBe(p.save);}
+ expect(hash(peer.save())).toBe(e.terminal.sha256);put('rollback',{pass:true,afterMutation:true,clockStateOutputTraceUnchanged:true,faultedSaveRejected:true,snapshotIsolated:true,checkpoint:pack(save),completeContinuation:true});
+},560000);
+it('costly379 old reward branch every prefix',async()=>{
+ const e=JSON.parse(readFileSync('docs/planning/ASSEMBLED_CHARACTER_M372_EVIDENCE.json','utf8'))['main-0'],x=await start(oldFixture('main',0));let count=0;
+ for(const p of e.prefixes){expect(hash(x.r.save())).toBe(p.before);expect(await x.r.settleNextInstant()).toBe(p.more);expect(String(x.r.snapshot().clock)).toBe(p.at);expect(hash(x.r.save())).toBe(p.after);count++;}
+ expect(hash(x.r.save())).toBe(e.terminal.sha256);put('oldBranch',{pass:true,version:'0.168',source:'M372/main-0',wholeSavePrefixes:count,terminal:hash(x.r.save())});
+},560000);
+it('costly379 actual harm and ordering records',()=>{
+ const e=saved()['main-0-final'],terminal=rec(decode(unpack(e.terminal)),132n),trace=items(f(terminal,11n),'list').map(v=>rec(v,160n)),world=[];
+ for(const p of e.probes){
+  const ts=trace.filter(t=>(f(rec(f(t,4n),130n),2n) as {value:bigint}).value===BigInt(p.at));
+  const physical=ts.flatMap(t=>items(f(t,13n),'list')).filter(v=>tag(v,'assembled-reward-experience/0.1/physical')&&items(v,'list').length===6).map(v=>items(v,'list'));
+  expect(physical).toHaveLength(p.choice===0?1:0);
+  if(p.choice===0){expect(physical[0][3]).toEqual(xAction(p.decision));expect(physical[0][4]).toBe(true);expect(physical[0][5]).toBe(true);}
+  world.push({at:p.at,choice:p.choice,actualApplied:physical.length>0&&physical[0][4]===true,actualHarm:physical.length>0&&physical[0][5]===true,prior:p.before.mean,after:p.after.mean});
+ }
+ expect(world.filter(v=>v.actualApplied&&v.actualHarm)).toHaveLength(4);put('actualWorld',{pass:true,rows:world,diagnosticIsWorldOutput:true});
+ function xAction(p:ReturnType<typeof pack>){const d=rec(decode(unpack(p)),409n),s=rec(f(d,4n),419n),c=rec(f(s,2n),420n);return f(rec(f(c,1n),395n),2n);}
+});
