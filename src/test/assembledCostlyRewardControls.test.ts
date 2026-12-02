@@ -3,6 +3,7 @@ import {fixture,start,cases,rec,f,uint,items,key,decode,enc,list,text,q,C,type C
 import {learned,capture,drawView} from './assembledCostlyReward.test';
 import {safe} from './assembledIntoxicationCohort.test';
 import {decisionHistoryView,decisionPresentationView} from '../assembled/decisionView';
+import {restoreAuthoritativeState} from '../substrate/state';
 import {sid} from '../assembled/skill';
 // @ts-expect-error Evidence IO.
 import {readFileSync,writeFileSync,existsSync} from 'node:fs';
@@ -71,4 +72,15 @@ it('costly385 control reconciliation and privacy',()=>{
  expect(e.failed.probes.some((p:any)=>p.choice===0)).toBe(true);expect(e.failed.probes.at(-1).after.reward[0].mean).not.toBe('1000');
  expect(e.noGoal.probes.every((p:any)=>!p.goal&&!p.held&&p.signals.every((s:any)=>s.label!=='protectiveGoal'))).toBe(true);
  put('controlsComplete',{pass:true,cases:cases.filter(n=>!['main','noLoad','withheld'].includes(n)),equalReportsDespitePhysicalDifference:true,deniedHiddenTruthEqual:true,unknownSeparateFromKnownZero:true,realFailureUpdates:true,absentGoalNotCostlyConflict:true,otherCuePositiveBeliefStillEligible:true});
+},100000);
+
+it('costly384 failed domain diagnosis',()=>{
+ const e=saved(),failed=e['failure-0'];expect(failed.name).toBe('noGoal');expect(failed.at).toBe('14');
+ const b=fixture('noGoal',7),root=decode(unpack(failed.state)),defs:CanonicalValue[]=[];
+ function walk(v:CanonicalValue){if(typeof v==='boolean')return;if(v.kind==='record'){if([287n,290n].includes(v.schema.typeId))defs.push(v);for(const c of v.fields.values())walk(c);}else if(v.kind==='list'||v.kind==='set')v.items.forEach(walk);else if(v.kind==='map')v.entries.forEach(([k,v])=>{walk(k);walk(v);});}
+ walk(decode(b.s.registry));
+ const state=restoreAuthoritativeState(root).entries().filter(e=>e.path.rootStateTypeId===302n);
+ const json=(v:unknown)=>JSON.parse(JSON.stringify(v,(_k,v)=>typeof v==='bigint'?String(v):v instanceof Map?[...v]:v));
+ put('domainDiagnosis',{state:state.map(e=>json(e)),definitions:defs.map(json),failure:'noGoal at next15; full failed snapshot retained'});
+ console.info('DOMAIN',JSON.stringify({state:state.map(e=>json(e)),definitions:defs.map(json)}));
 },100000);
