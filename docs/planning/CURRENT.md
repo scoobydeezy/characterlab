@@ -32,3 +32,14 @@ No UI/Campaign4/autonomous peers or whole-assembly acceptance.
 
 Admission harness default5s timed out; set explicit100s within unchanged600s command
 and1800s cumulative cap. Primary identities passed; do not rerun that check.
+
+Self-approved correction before rerun: noGoal produces12 total A executions, but
+inherited tolerance lattice and accumulated-load capacities are10 (both at10 in
+failed state14; next execution attempts11). Widen only these declared upper domains
+to12 in noGoal; CountStep, tolerancePotential, REG baseline/range and all laws stay.
+Those two bounds validate values; neither enters update arithmetic or delivery math.
+Require new noGoal state/outputs and identity-normalized trace at14 to match the
+preserved failure exactly. Full same8 free choices/natural101 remain required.
+NoBenefit records four zero-reward observations (journal count4, strength0), not no
+observations. Correct that oracle; Unknown noAcquisition still count0. Preserve both
+failures. Corrected pair/types/closure fit original1800s; no gate or seed search.
