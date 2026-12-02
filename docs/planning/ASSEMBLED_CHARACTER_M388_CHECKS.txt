@@ -134,3 +134,37 @@ EXIT 0; 65.274s
 $ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
 
 EXIT 0; 25.506s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledFamily129Current.test.ts", "-t", "^family129 joint relief harm owner$", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledFamily129Current.test.ts (10 tests | 1 failed | 9 skipped) 16753ms
+   × family129 joint relief harm owner 16753ms
+     → Cannot read properties of undefined (reading 'kind')
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledFamily129Current.test.ts > family129 joint relief harm owner
+TypeError: Cannot read properties of undefined (reading 'kind')
+ ❯ encodeValue src/substrate/canonicalEncoding.ts:136:17
+    134|   if (value === true) return output.push(Tag.True), undefined;
+    135| 
+    136|   switch (value.kind) {
+       |                 ^
+    137|     case 'unsigned':
+    138|       output.push(Tag.Unsigned, ...encodeUnsigned(value.value));
+ ❯ Module.canonicalEncode src/substrate/canonicalEncoding.ts:101:3
+ ❯ Module.dataKey src/campaign2/canonicalData.ts:6:57
+ ❯ src/test/assembledFamily129Current.test.ts:73:75
+ ❯ src/test/assembledFamily129Current.test.ts:73:26
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 9 skipped (10)
+   Start at  09:59:34
+   Duration  80.39s (transform 3.48s, setup 0ms, collect 63.30s, tests 16.75s, environment 0ms, prepare 102ms)
+
+
+EXIT 1; 80.948s
