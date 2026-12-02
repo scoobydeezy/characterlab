@@ -38,3 +38,10 @@ No broad replay, UI/Campaign4, autonomous peers or assembly acceptance.
 M387 privacy reader failed whole safe-view equality for true/false reports.
 Preserve successful hiddenDenied; inspect first canonical difference from saved bytes.
 One finite diagnostic in existing control test; no simulation rerun/filter change.
+
+Diagnosis:12 differing rows are consequence/receipt/numeric views at B9/10/15/16.
+Decision history/presentation already equal; falseReports sensor bias1000 was applied
+also to B, so permitted evidence was not equal. Self-approved setup amendment:
+falseReports bias1000 only11..14 (the fixed Auto-A opportunities),0 at B times.
+Preserve original M386 falseReports and M387 diagnosis; rerun ONLY corrected arm.
+No filters/production/laws/seeds change. Add fixture path (3 test paths total).

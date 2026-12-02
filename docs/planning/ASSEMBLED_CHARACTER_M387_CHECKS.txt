@@ -41,3 +41,19 @@ Received: "a5229245b5b77fc118c27fbce74222c202bde833882780dd2cf72727b06eacaa"
 
 
 EXIT 1; 259.497s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCostlyRewardControls.test.ts", "-t", "^costly387 privacy diagnosis$", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+[{"difference":{"structuralField":"safe[0][464][4][0]","oldValue":{"kind":"unsigned","value":"0"},"newValue":{"kind":"unsigned","value":"1000"}},"counts":[1059,1059],"differences":[{"index":464,"left":{"kind":"text","value":"assembled-reward-experience/0.7/consequence"},"difference":{"structuralField":"output[4][0]","oldValue":{"kind":"unsigned","value":"0"},"newValue":{"kind":"unsigned","value":"1000"}}},{"index":467,"left":{"kind":"text","value":"assembled-reward-experience/0.3/receipt"},"difference":{"structuralField":"output[4][4][0]","oldValue":{"kind":"unsigned","value":"0"},"newValue":{"kind":"unsigned","value":"1000"}}},{"index":468,"left":{"kind":"text","value":"assembled-numeric-reward/0.3"},"difference":{"structuralField":"output[1][4][4][0]","oldValue":{"kind":"unsigned","value":"0"},"newValue":{"kind":"unsigned","value":"1000"}}},{"index":542,"left":{"kind":"text","value":"assembled-reward-experience/0.7/consequence"},"difference":{"structuralField":"output[4][0]","oldValue":{"kind":"unsigned","value":"0"},"newValue":{"kind":"unsigned","value":"1000"}}},{"index":545,"left":{"kind":"text","value":"assembled-reward-experience/0.3/receipt"},"difference":{"structuralField":"output[4][4][0]","oldValue":{"kind":"unsigned","value":"0"},"newValue":{"kind":"unsigned","value":"1000"}}},{"index":546,"left":{"kind":"text","value":"assembled-numeric-reward/0.3"},"difference":{"structuralField":"output[1][4][4][0]","oldValue":{"kind":"unsigned","value":"0"},"newValue":{"kind":"unsigned","value":"1000"}}},{"index":932,"left":{"kind":"text","value":"assembled-reward-experience/0.7/consequence"},"difference":{"structuralField":"output[4][0]","oldValue":{"kind":"unsigned","value":"0"},"newValue":{"kind":"unsigned","value":"1000"}}},{"index":935,"left":{"kind":"text","value":"assembled-reward-experience/0.3/receipt"},"difference":{"structuralField":"output[4][4][0]","oldValue":{"kind":"unsigned","value":"0"},"newValue":{"kind":"unsigned","value":"1000"}}},{"index":936,"left":{"kind":"text","value":"assembled-numeric-reward/0.3"},"difference":{"structuralField":"output[1][4][4][0]","oldValue":{"kind":"unsigned","value":"0"},"newValue":{"kind":"unsigned","value":"1000"}}},{"index":1010,"left":{"kind":"text","value":"assembled-reward-experience/0.7/consequence"},"difference":{"structuralField":"output[4][0]","oldValue":{"kind":"unsigned","value":"0"},"newValue":{"kind":"unsigned","value":"1000"}}},{"index":1013,"left":{"kind":"text","value":"assembled-reward-experience/0.3/receipt"},"difference":{"structuralField":"output[4][4][0]","oldValue":{"kind":"unsigned","value":"0"},"newValue":{"kind":"unsigned","value":"1000"}}},{"index":1014,"left":{"kind":"text","value":"assembled-numeric-reward/0.3"},"difference":{"structuralField":"output[1][4][4][0]","oldValue":{"kind":"unsigned","value":"0"},"newValue":{"kind":"unsigned","value":"1000"}}}],"viewEqual":[false,true,true]}]
+ ✓ src/test/assembledCostlyRewardControls.test.ts (79 tests | 78 skipped) 2912ms
+   ✓ costly387 privacy diagnosis 2911ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 78 skipped (79)
+   Start at  09:26:57
+   Duration  68.69s (transform 3.80s, setup 0ms, collect 65.44s, tests 2.91s, environment 0ms, prepare 99ms)
+
+
+EXIT 0; 69.222s

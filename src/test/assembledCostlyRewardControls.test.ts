@@ -93,3 +93,16 @@ it('costly384 failed domain diagnosis',()=>{
  put('domainDiagnosis',{state:state.map(e=>json(e)),definitions:defs.map(json),failure:'noGoal at next15; full failed snapshot retained'});
  console.info('DOMAIN',JSON.stringify({state:state.map(e=>json(e)),definitions:defs.map(json)}));
 },100000);
+
+import {findCanonicalValueDivergence} from '../substrate/trace';
+it('costly387 privacy diagnosis',()=>{
+ const e=saved(),diagnostics=[];
+ for(const [a,b]of[[e.trueReports,e.falseReports]]){
+  const left=decode(unpack(a.safe)),right=decode(unpack(b.safe)),difference=findCanonicalValueDivergence(left,right,'safe');
+  const json=(v:unknown)=>JSON.parse(JSON.stringify(v,(_k,v)=>typeof v==='bigint'?String(v):v instanceof Map?[...v]:v));
+  const ls=items(left,'list'),rs=items(right,'list'),out=items(ls[0],'list'),other=items(rs[0],'list');
+  const diffRows=out.flatMap((v,i)=>key(v)===key(other[i])?[]:[{index:i,left:typeof v==='boolean'?v:v.kind==='list'?items(v,'list')[0]:v.kind==='record'?String(v.schema.typeId):v.kind,difference:findCanonicalValueDivergence(v,other[i],'output')}]);
+  diagnostics.push(json({difference,counts:[out.length,other.length],differences:diffRows,viewEqual:ls.map((v,i)=>key(v)===key(rs[i]))}));
+ }
+ put('privacyDiagnosis',diagnostics);console.info(JSON.stringify(diagnostics));
+},100000);
