@@ -36,4 +36,7 @@ Then current cross-context identity, persistence, adaptation/recovery and full
 eight-clause family gate. E112/P15/N2/U3=132;12/15 accepted families unchanged.
 | Registry | Current count |
 |---|---|
-| Research obligations | **3 active / 15 conditional / 0 unowned** |
+| Research obligations | **0 active / 18 conditional / 0 unowned** |
+
+M400 PASS on fbfa9178; see ASSEMBLED_CHARACTER_M400_RESULT.md.
+Family12.12 is not yet accepted.
