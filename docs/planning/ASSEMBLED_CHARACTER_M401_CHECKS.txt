@@ -1,0 +1,33 @@
+
+COMMAND npx vitest run src/test/assembledIdentityHistory.test.ts -t "identity401 history 0"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledIdentityHistory.test.ts', '-t', 'identity401 history 0']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledIdentityHistory.test.ts (77 tests | 1 failed | 76 skipped) 144923ms
+   × identity401 history 0 144922ms
+     → expected 101n to be 8n // Object.is equality
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledIdentityHistory.test.ts > identity401 history 0
+AssertionError: expected 101n to be 8n // Object.is equality
+
+- Expected
++ Received
+
+- 8n
++ 101n
+
+ ❯ src/test/assembledIdentityHistory.test.ts:45:21
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 76 skipped (77)
+   Start at  16:01:23
+   Duration  211.01s (transform 3.73s, setup 0ms, collect 65.55s, tests 144.92s, environment 0ms, prepare 162ms)
+
+
+EXIT 1; 211.58s
