@@ -46,3 +46,13 @@ then continue remaining Family12.11 qualification without unrelated breadth.
 | Registry | Current count |
 |---|---|
 | Research obligations | **2 active / 16 conditional / 0 unowned** |
+
+Prequalification review: each incident role cites only its consumed latest/anchoring
+observations, not all incident history or unrelated willingness. First main receipt
+predates that provenance correction and is retained; rerun it once on the final basis.
+
+Receiving review: retain the joint correction and add cause-only/intent-only reports
+at instant3, keeping all other inputs/laws fixed. These isolate each new role before
+family closure; no new seed or calibration. Original budget and pass criteria remain.
+Add fresh-clock bootstrap negatives for each learned own/person leaf; whole acquired
+snapshot rejection alone could hide an owner-bootstrap hole behind a clock mismatch.
