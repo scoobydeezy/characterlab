@@ -20,7 +20,7 @@ import type {createCausalExecution} from './causalAttribution';
 import {receivingRecord as rec} from './codecs';
 import {VALUE_RECEIVING,VALUE_PROVENANCE,valueMotive,valueRaw,valueReasons} from './valueReceiving';
 import type {createValuesExecution} from './values';
-import {FORMATION_UPDATE,FORMATION_VERSION,FORMATION_OWNER,formationPath,formationValue,appendFormation,formationSignals} from './formation';
+import {FORMATION_UPDATE,FORMATION_VERSION,FORMATION_OWNER,formationPath,formationValue,appendFormation,formationSignals,finalFormationSignals,FINAL_FORMATION_VERSION} from './formation';
 import {createSelfBeliefExecution,SELF_CONTEXT} from './selfBelief';
 import {ELIGIBILITY,IDENTITY_VERSION,IDENTITY_CONTEXT,frozenIdentityExpression,qualifyIdentity,qualifyChannels,qualificationChannels,qualificationParts,journalPath,identityJournal} from './identityEligibility';
 import {pattern,phasePath,phaseValue} from './skill';
@@ -282,7 +282,7 @@ export function createCognitiveExecution(model:Model,component:State,inputs:Awai
     for(const n of items(f(req,1n),'list').map(u)){if(typeof C==='boolean'||C.kind!=='record')fail('identity subject path');C=f(C,n);}
     const d=rec(definition('task-reason-source'),436n),result=rawSignalOutput(occurrence,event.payload,!model.formationEnabled&&f(d,1n)===true,readQ(f(d,2n)),()=>read({rootStateTypeId:template.rootStateTypeId,fieldId:template.fieldId,selectors:[{kind:'mapKey',key:r(412,[C,f(req,2n)])}]},f(req,4n)).value);
     output=result.output;quantizationOperations=result.quantizationOperations;
-    if(model.formationEnabled){const path=formationPath(C),prior=component.stateModel.read(state,path),readRecord:ActualReadRecord={accessorId:atom(1028,'accessor/formation-reasons'),path,presence:prior.presence,value:prior.value,derivedSources:[]},raw=output,result=formationSignals(raw,prior.value,f(d,1n)===true,timeLimit);output=result.output;formationResult={report:result.report,trace:()=>formationTrace(event,list([result.output,result.report]),list([raw,prior.value??list([])]),[readRecord])};extraOutputs.push(result.report);}
+    if(model.formationEnabled&&!model.finalFormation){const path=formationPath(C),prior=component.stateModel.read(state,path),readRecord:ActualReadRecord={accessorId:atom(1028,'accessor/formation-reasons'),path,presence:prior.presence,value:prior.value,derivedSources:[]},raw=output,result=formationSignals(raw,prior.value,f(d,1n)===true,timeLimit);output=result.output;formationResult={report:result.report,trace:()=>formationTrace(event,list([result.output,result.report]),list([raw,prior.value??list([])]),[readRecord])};extraOutputs.push(result.report);}
 
     if(model.body){if(!joint)fail('raw signals require generated joint appraisal');output=jointSignalSupport(output,joint!);jointInput=list([event.payload,joint!]);}
     if(model.reappraisal?.threat){affectRaw=reappraisal!.raw(event,output);output=affectRaw.output;}
@@ -296,6 +296,7 @@ export function createCognitiveExecution(model:Model,component:State,inputs:Awai
     if(relief){reliefResult=relief.raw(event,output);output=reliefResult.output;extraOutputs.push(reliefResult.report);}
     selfRaw=self?.raw(event,output);if(selfRaw){output=selfRaw.output;extraOutputs.push(selfRaw.report);}
      if(benefit){benefitResult=benefit.raw(event,state,output);output=benefitResult.output;extraOutputs.push(benefitResult.report);}
+    if(model.finalFormation&&model.formationEnabled){const path=formationPath(C),prior=component.stateModel.read(state,path),readRecord:ActualReadRecord={accessorId:atom(1028,'accessor/formation-reasons'),path,presence:prior.presence,value:prior.value,derivedSources:[]},raw=output,result=finalFormationSignals(raw,prior.value,f(d,1n)===true,timeLimit);output=result.output;formationResult={report:result.report,trace:()=>{const t=rec(formationTrace(event,list([result.output,result.report]),list([raw,prior.value??list([])]),[readRecord]),160n);return record(t.schema,new Map([...t.fields].map(([n,v])=>[n,n===6n?text(timeDomainVersion(FINAL_FORMATION_VERSION,timeLimit)):v])));}};extraOutputs.push(result.report);}
    }else if(i===6){
     if(model.reasonDescriptions){const compiled=compileDescribedReasons(event.payload,definition('task-reason-dice'),model.taskLimit,model.sourceCoverage?'SourceCoverage':'Jaccard',model.contextReasons,model.standingRounding);output=r(408,[occurrence,event.payload,list(compiled.nuclei)]);sourceCompilation=compiled.report;extraOutputs.push(compiled.report);}
     else output=r(408,[occurrence,event.payload,list((model.valueReceiving?valueReasons(event.payload,definition('task-reason-dice'),3):model.habit?compileAssembledReasons(items(f(rec(event.payload,403n),3n),'set'),definition('task-reason-dice'),model.configurationEnabled?3:2):compileReasonNuclei(items(f(rec(event.payload,403n),3n),'set'),definition('task-reason-dice'))))]);
