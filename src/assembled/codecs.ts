@@ -224,6 +224,6 @@ export function validateCharacterRecordRoles(content:{recordRole:(type:bigint,fi
 
 /** Strict reader for already admitted predecessor and receiving records. */
 export function receivingRecord(value:CanonicalValue,typeId:bigint):RecordValue {
- if(!isRecord(value)||value.schema.typeId!==typeId||!(value.schema.schemaVersion===1n||[372n,...contextTypes,...protectiveTypes,403n,404n].includes(typeId)&&value.schema.schemaVersion===2n||[372n,401n,403n,404n,407n,422n].includes(typeId)&&value.schema.schemaVersion===3n||[372n,403n].includes(typeId)&&value.schema.schemaVersion===4n))return fail('unsupported receiving record version');
+ if(!isRecord(value)||value.schema.typeId!==typeId||!(value.schema.schemaVersion===1n||[372n,...contextTypes,...protectiveTypes,399n,403n,404n].includes(typeId)&&value.schema.schemaVersion===2n||[372n,399n,401n,403n,404n,407n,422n].includes(typeId)&&value.schema.schemaVersion===3n||[372n,403n].includes(typeId)&&value.schema.schemaVersion===4n))return fail('unsupported receiving record version');
  return value;
 }

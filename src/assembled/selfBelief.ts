@@ -1,4 +1,4 @@
-import {cognitiveRecord as record} from './codecs';
+import {cognitiveRecord as record,receivingRecord as rec} from './codecs';
 import {LEGACY_TIME_LIMIT,assertTimeLimit,timeDomainVersion,type TimeLimit} from './timeDomain';
 /** Permitted self report -> existing knowledge owner -> strictly later appraisal. */
 import {record as canonicalRecord,map,set,list,text,signed,unsigned,type CanonicalValue} from '../substrate/canonicalEncoding';
@@ -7,10 +7,9 @@ import {type ScheduledEvent,SchedulerContractError} from '../substrate/scheduler
 import {scheduledEventValue} from '../substrate/persistence';
 import {traceRecordValue} from '../substrate/trace';
 import {ExactRational as Q} from '../substrate/exactMath';
-import {dataRecord as rec,dataField as f, dataItems as items,dataText as txt,dataUnsigned as uint,dataKey as key,dataIdentity as id,invalidModel} from '../campaign2/canonicalData';
+import {dataField as f, dataItems as items,dataText as txt,dataUnsigned as uint,dataKey as key,dataIdentity as id,invalidModel} from '../campaign2/canonicalData';
 import {readQ,qValue} from '../campaign2/cognitiveMath';
 import {compareAffectFactors} from '../campaign3/affectFactorComparison';
-import {rawSignalOutput} from '../campaign2/cognitiveTransforms';
 import {importancePath,importanceValue} from './priority';
 import {qualificationParts} from './identityEligibility';
 import {sid,pattern} from './skill';
@@ -50,7 +49,7 @@ export function createSelfBeliefExecution(C:CanonicalValue,stateModel:ReturnType
  if(!active||!appraised||motivated||e.phase!==60n||e.dueAt!==at)fail('motive lifecycle');motivated=true;
  const context=selfContext(setting!.payload,true),p=importancePath(motiveTask),prior=stateModel.read(s,p),I=prior.value?importanceValue(prior.value,true,timeLimit).I:undefined;
  const old=rec(value,394n),selected=items(f(rec(f(rec(f(rec(f(old,2n),388n),2n),384n),2n),381n),4n),'list').some(v=>key(f(rec(v,379n),1n))===key(motiveTask)),strength=I&&app!.adverse?I.multiply(app!.adverse):undefined;
- const output=!context.active?value:record(394,[f(old,1n),f(old,2n),list([...items(f(old,3n),'list').filter(v=>key(f(rec(v,393n),1n))!==key(motiveTask)),...(selected&&strength&&strength.compare(Q.of(0n))>0?[record(393,[motiveTask,qValue(strength)])]:[])])]);
+ const output=corrected||!context.active?value:record(394,[f(old,1n),f(old,2n),list([...items(f(old,3n),'list').filter(v=>key(f(rec(v,393n),1n))!==key(motiveTask)),...(selected&&strength&&strength.compare(Q.of(0n))>0?[record(393,[motiveTask,qValue(strength)])]:[])])]);
  const report=list([text(SELF_MOTIVE),unsigned(at),motiveTask,context.active,selected,list(I?[qValue(I)]:[]),list(app!.adverse?[qValue(app!.adverse)]:[]),list(strength?[qValue(strength)]:[])]);
  unadapted=value;motiveReport=report;replaced=context.active;sourceStrength=strength;importanceSupport=prior.value?importanceValue(prior.value,true,timeLimit).support:undefined;
  const readRecord:ActualReadRecord={accessorId:sid(1028,'accessor/self-motive-importance'),path:p,presence:prior.presence,value:prior.value,derivedSources:[]};
@@ -60,13 +59,19 @@ export function createSelfBeliefExecution(C:CanonicalValue,stateModel:ReturnType
  raw(e:ScheduledEvent,value:CanonicalValue){
  if(!corrected||!replaced)return undefined;
  if(!active||!motivated||rawDone||!unadapted||e.dueAt!==at||e.phase!==80n)fail('raw lifecycle');rawDone=true;
- const old=rec(value,403n),options=rec(f(old,2n),398n),ordinaryOptions=canonicalRecord(options.schema,new Map([...options.fields].map(([n,v])=>[n,n===2n?unadapted!:v]))),ordinary=rec(rawSignalOutput(f(old,1n),ordinaryOptions,false,Q.of(1n),()=>undefined).output,403n);
- const atoms=[...(importanceSupport?[record(399,[unsigned(3),importanceSupport],2)]:[]),...priorHistory.map(o=>record(399,[unsigned(4),o],3))];
- const signals=items(f(old,3n),'set').map(v=>{const r=rec(v,402n),k=rec(f(r,1n),401n);if(uint(f(k,3n))!==1n||key(f(k,2n))!==key(motiveTask!))return v;
- if(!sourceStrength||!importanceSupport||!priorHistory.length||!readQ(f(r,2n)).equals(sourceStrength))fail('self source strength/support association');
- return record(402,[f(r,1n),f(r,2n),record(400,[map(atoms.map(a=>[a,qValue(Q.of(1n))]))])]);});
- const output=canonicalRecord(old.schema,new Map([...old.fields].map(([n,v])=>[n,n===3n?set(signals):n===4n?f(ordinary,4n):v])));
- const report=list([text(SELF_MOTIVE+'/source'),unsigned(at),motiveTask!,list(priorHistory),list(atoms),f(old,4n),f(ordinary,4n)]);
+ const old=rec(value,403n),options=rec(f(old,2n),398n);
+ if(key(f(options,2n))!==key(unadapted!))fail('ordinary motive carrier association');
+ const row=items(f(rec(unadapted!,394n),3n),'list').find(v=>key(f(rec(v,393n),1n))===key(motiveTask!)),ordinary=row?readQ(f(rec(row,393n),2n)):Q.of(0n),factor=sourceStrength&&ordinary.numerator?sourceStrength.divide(ordinary):Q.of(0n);
+ if(factor.numerator<0n||factor.numerator&&(!importanceSupport||!priorHistory.length))fail('self source strength/support association');
+ const atoms=[...(importanceSupport?[record(399,[unsigned(3),importanceSupport],2)]:[]),...priorHistory.map(o=>record(399,[unsigned(4),o],3))],changes=new Map<string,CanonicalValue|undefined>(),pairs:CanonicalValue[]=[];
+ const signals=items(f(old,3n),'set').flatMap(v=>{const r=rec(v,402n),k=rec(f(r,1n),401n);if(uint(f(k,3n))!==1n||key(f(k,2n))!==key(motiveTask!))return [v];
+ const strength=readQ(f(r,2n)).multiply(factor),basis=f(rec(f(r,3n),400n),1n);if(typeof basis==='boolean'||basis.kind!=='map')return fail('ordinary motive basis');
+ const merged=new Map(basis.entries.map(([a,w])=>[key(a),[a,w] as readonly [CanonicalValue,CanonicalValue]]));for(const a of atoms)merged.set(key(a),[a,qValue(Q.of(1n))]);
+ const result=strength.numerator?record(402,[f(r,1n),qValue(strength),record(400,[map([...merged.values()])])]):undefined;changes.set(key(v),result);pairs.push(list([v,result??list([])]));return result?[result]:[];
+ });
+ const descriptions=items(f(old,6n),'list').flatMap(v=>{const a=items(v,'list'),k=key(a[2]);if(!changes.has(k))return [v];const next=changes.get(k);return next?[list([a[0],a[1],next])]:[];});
+ const output=canonicalRecord(old.schema,new Map([...old.fields].map(([n,v])=>[n,n===3n?set(signals):n===6n?list(descriptions):v])));
+ const report=list([text(SELF_MOTIVE+'/source'),unsigned(at),motiveTask!,list(priorHistory),list(atoms),f(old,4n),f(old,4n),qValue(ordinary),list(sourceStrength?[qValue(sourceStrength)]:[]),qValue(factor),list(pairs)]);
  return {output,report,trace:()=>trace(e,list([value,unadapted!,appReport!,motiveReport!]),list([output,report]))};
  },
  decision(e:ScheduledEvent,resolution:CanonicalValue){if(!active||!appraised||decisionChosen!==undefined||e.dueAt!==at||e.phase!==80n||key(e.eventTypeId)!==key(sid(1001,'event/task-arbitration')))fail('decision lifecycle');const result=rec(resolution,409n),time=f(result,2n),status=uint(f(rec(f(result,4n),419n),1n));if(typeof time==='boolean'||time.kind!=='signed'||time.value!==at||![1n,2n,3n].includes(status))fail('decision association');decisionChosen=status===3n;},

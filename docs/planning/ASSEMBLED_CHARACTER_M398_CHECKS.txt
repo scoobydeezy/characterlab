@@ -93,3 +93,162 @@ AssertionError: expected undefined to be defined
 
 
 EXIT 1; 384.776s
+
+DIAGNOSED REPAIR: receivingRecord admits399/2 and399/3; self receiving moved after all ordinary raw producers so reward reconstruction cannot discard its support or redefine unfiltered meaning. First full cohort and failed gates preserved at f5e04818. Corrected seed2 uses fresh evidence keys. No laws/seeds/calibration changed.
+
+COMMAND npx vitest run src/test/assembledSelfProvenance.test.ts -t "identity398 corrected cohort 2|identity398 source grammar"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledSelfProvenance.test.ts', '-t', 'identity398 corrected cohort 2|identity398 source grammar']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledSelfProvenance.test.ts (84 tests | 3 failed | 81 skipped) 54638ms
+   × identity398 corrected cohort 2 full 28413ms
+     → requires 403/1
+   × identity398 corrected cohort 2 partial 26221ms
+     → requires 403/1
+   × identity398 source grammar and duplicate support 3ms
+     → Cannot read properties of undefined (reading 'decisions')
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 3 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledSelfProvenance.test.ts > identity398 corrected cohort 2 full
+ FAIL  src/test/assembledSelfProvenance.test.ts > identity398 corrected cohort 2 partial
+SchedulerContractError: requires 403/1
+ ❯ invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ Module.dataRecord src/campaign2/canonicalData.ts:9:117
+ ❯ Object.raw src/assembled/selfBelief.ts:62:12
+ ❯ Object.execute src/assembled/execution.ts:297:19
+ ❯ src/assembled/runtime.ts:307:33
+ ❯ DeterministicScheduler.#settleNextInstant src/substrate/scheduler.ts:373:26
+ ❯ Object.settleNextInstant src/assembled/character.ts:45:66
+ ❯ finish src/test/assembledSelfProvenance.test.ts:26:71
+ ❯ cohort src/test/assembledSelfProvenance.test.ts:92:118
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/3]⎯
+
+ FAIL  src/test/assembledSelfProvenance.test.ts > identity398 source grammar and duplicate support
+TypeError: Cannot read properties of undefined (reading 'decisions')
+ ❯ src/test/assembledSelfProvenance.test.ts:123:106
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/3]⎯
+
+ Test Files  1 failed (1)
+      Tests  3 failed | 81 skipped (84)
+   Start at  14:56:24
+   Duration  120.13s (transform 3.64s, setup 0ms, collect 65.07s, tests 54.64s, environment 0ms, prepare 123ms)
+
+
+EXIT 1; 120.681s
+
+REPAIR: final receiving must read current403/4 through the assembled receiving codec, not the inherited403/1-only data reader. No law, comparison, source or seed change. Both failed diagnostic arms remain.
+
+COMMAND npx vitest run src/test/assembledSelfProvenance.test.ts -t "identity398 corrected cohort 2|identity398 source grammar"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledSelfProvenance.test.ts', '-t', 'identity398 corrected cohort 2|identity398 source grammar']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledSelfProvenance.test.ts (84 tests | 81 skipped) 86162ms
+   ✓ identity398 corrected cohort 2 full 43172ms
+   ✓ identity398 corrected cohort 2 partial 41157ms
+   ✓ identity398 source grammar and duplicate support 1832ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 81 skipped (84)
+   Start at  14:59:49
+   Duration  152.09s (transform 3.63s, setup 0ms, collect 65.48s, tests 86.16s, environment 0ms, prepare 122ms)
+
+
+EXIT 0; 152.625s
+
+PRESERVATION target updated before execution: inject failure at actual final self-source phase80/probe4 after retained history3, matching the repaired receiving location. Earlier M397 phase60 rollback remains preserved.
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.046s
+
+COMMAND npx vitest run src/test/assembledSelfProvenance.test.ts -t "identity398 native|identity398 consumer gate|identity398 original Mean|identity398 corrected cause gate"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledSelfProvenance.test.ts', '-t', 'identity398 native|identity398 consumer gate|identity398 original Mean|identity398 corrected cause gate']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledSelfProvenance.test.ts (85 tests | 75 skipped) 278067ms
+   ✓ identity398 native positive 42490ms
+   ✓ identity398 native negative 40745ms
+   ✓ identity398 native inactive 40671ms
+   ✓ identity398 native unknown 40031ms
+   ✓ identity398 native hidden 40251ms
+   ✓ identity398 native pressure 35665ms
+   ✓ identity398 native trivial 35940ms
+   ✓ identity398 consumer gate 1853ms
+   ✓ identity398 original Mean and isolation 350ms
+
+ Test Files  1 passed (1)
+      Tests  10 passed | 75 skipped (85)
+   Start at  15:05:19
+   Duration  342.76s (transform 3.71s, setup 0ms, collect 64.25s, tests 278.07s, environment 0ms, prepare 123ms)
+
+
+EXIT 0; 343.292s
+
+COMMAND npx vitest run src/test/assembledSelfProvenance.test.ts -t "identity398 preservation|identity398 old declaration carry"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledSelfProvenance.test.ts', '-t', 'identity398 preservation|identity398 old declaration carry']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledSelfProvenance.test.ts (85 tests | 83 skipped) 167207ms
+   ✓ identity398 preservation 119268ms
+   ✓ identity398 old declaration carry 47939ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 83 skipped (85)
+   Start at  15:14:58
+   Duration  231.67s (transform 3.62s, setup 0ms, collect 64.00s, tests 167.21s, environment 0ms, prepare 127ms)
+
+
+EXIT 0; 232.199s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 26.141s
+
+COMMAND artifact integrity and lossless archival
+EXIT 0; 0.074s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":3,"conditional":15,"closed":4,"unowned":0,"verdicts":103,"reports":4456}
+
+EXIT 0; 3.813s
+
+COMMAND npm run check:boundaries
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 3.908s
+
+COMMAND npm run check:git-size
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.839s

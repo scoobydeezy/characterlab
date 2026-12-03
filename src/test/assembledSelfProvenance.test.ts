@@ -51,8 +51,8 @@ it('identity398 preservation',async()=>{
  const e=JSON.parse(readFileSync(file,'utf8')),x=await start(fixture());active=x;let restored:typeof x.r|undefined,continuations=0;
  for(let n=0;n<40;n++){const more=await x.r.settleNextInstant();if(restored){expect(await restored.settleNextInstant()).toBe(more);expect(hash(restored.save())).toBe(hash(x.r.save()));continuations++;}if(!more)break;expect(n).toBeLessThan(39);if(x.r.snapshot().clock===2n){restored=cachedMemory(await restorePreparedCharacterRun(x.m,{initialState:x.b.d.initialState,orderedInputs:x.b.d.orderedInputs,save:x.r.save()}));expect(hash(restored.save())).toBe(hash(x.r.save()));}}
  expect(hash(x.r.save())).toBe(e.positive.terminal.sha256);expect(continuations).toBeGreaterThan(0);
- const y=await start(fixture());active=y;await y.r.settleNextInstant();const before=y.r.snapshot(),original=traceProducer.traceRecordValue;let hit=false;
- const spy=vi.spyOn(traceProducer,'traceRecordValue').mockImplementation(v=>{const out=original(v);if(v.event.phase===60n&&typeof v.outputProjection!=='boolean'&&v.outputProjection.kind==='list'&&tag(items(v.outputProjection,'list')[1]??list([]))===SELF_MOTIVE){hit=true;throw Error('M398 motive rollback');}return out;});
+ const y=await start(fixture());active=y;while(y.r.snapshot().clock<3n)await y.r.settleNextInstant();const before=y.r.snapshot(),original=traceProducer.traceRecordValue;let hit=false;
+ const spy=vi.spyOn(traceProducer,'traceRecordValue').mockImplementation(v=>{const out=original(v);if(v.event.phase===80n&&typeof v.outputProjection!=='boolean'&&v.outputProjection.kind==='list'&&tag(items(v.outputProjection,'list')[1]??list([]))===SELF_MOTIVE+'/source'){hit=true;throw Error('M398 motive rollback');}return out;});
  try{await expect(y.r.settleNextInstant()).rejects.toThrow('M398 motive rollback');expect(hit).toBe(true);for(const k of ['state','outputs','trace']as const)expect(hash(y.r.snapshot()[k])).toBe(hash(before[k]));}finally{spy.mockRestore();}
  const b=fixture(),slots=[...items(decode(b.s.registry),'list')];slots[23]=list([text(SELF_MOTIVE),C]);await expect(prepareCharacterModel({...b.s,registry:enc(list(slots))})).rejects.toThrow();
  put('preservation',{pass:true,repeat:true,continuations,rollback:true,invalidTask:true});
@@ -87,7 +87,7 @@ it('identity398 old declaration carry',async()=>{
  put('carry',{pass:true,oldRules:REL_VALENCE_RULES,oldRegistry:REL_VALENCE_REGISTRY,unchangedStateOutputsAndNormalizedTrace:true});
 },560000);
 
-for(let seed=0;seed<8;seed++)for(const partial of [false,true])it('identity398 cohort '+seed+' '+(partial?'partial':'full'),async()=>{
+async function cohort(seed:number,partial:boolean,prefix='cohort-'){
  const b=fixture(),rows=items(decode(b.d.orderedInputs),'list').map(v=>{const a=[...items(v,'list')];if(partial&&key(a[2])===key(SELF_CONTEXT)){const p=[...items(a[3],'list')];p[1]=(a[0]as {value:bigint}).value===3n;a[3]=list(p);}return list(a);});
  const x=await start({...b,d:{...b.d,runSeed:new Uint8Array(32).fill(seed),orderedInputs:enc(list(rows))}});active=x;await finish(x);
  const snap=x.r.snapshot(),out=items(decode(snap.outputs),'list'),state=restoreAuthoritativeState(decode(snap.state)),belief=selfBelief(state.read(selfPath(C)).value,C,1000000n),app=out.filter(v=>tag(v)===SELF_APPRAISAL),motive=out.filter(v=>tag(v)===SELF_MOTIVE);
@@ -97,8 +97,10 @@ for(let seed=0;seed<8;seed++)for(const partial of [false,true])it('identity398 c
  const acquired=enc(list(state.entries().filter(x=>x.path.rootStateTypeId===415n||x.path.rootStateTypeId===1503n).map(x=>x.value)));
  const decisions=out.filter(v=>typeof v!=='boolean'&&v.kind==='record'&&v.schema.typeId===409n),pre=enc(list(decisions.filter(v=>(f(rec(v,409n),2n)as {value:bigint}).value<4n)));
  expect(x.r.diagnostic()).toBeUndefined();
- put('cohort-'+seed+'-'+(partial?'partial':'full'),{pass:true,seed,partial,known:true,mean:belief.mean!.numerator+'/'+belief.mean!.denominator,count:belief.history.length,self:pack(enc(list(app))),motives:pack(enc(list(motive))),sources:pack(enc(list(out.filter(v=>tag(v)===SELF_MOTIVE+'/source')))),live:pack(enc(live)),decisions:pack(enc(list(decisions))),acquired:pack(acquired),before:pack(pre),state:pack(snap.state),terminal:{sha256:hash(x.r.save())}});
-},560000);
+ put(prefix+seed+'-'+(partial?'partial':'full'),{pass:true,seed,partial,known:true,mean:belief.mean!.numerator+'/'+belief.mean!.denominator,count:belief.history.length,self:pack(enc(list(app))),motives:pack(enc(list(motive))),sources:pack(enc(list(out.filter(v=>tag(v)===SELF_MOTIVE+'/source')))),live:pack(enc(live)),decisions:pack(enc(list(decisions))),acquired:pack(acquired),before:pack(pre),state:pack(snap.state),terminal:{sha256:hash(x.r.save())}});
+}
+for(let seed=0;seed<8;seed++)for(const partial of [false,true])it('identity398 cohort '+seed+' '+(partial?'partial':'full'),()=>cohort(seed,partial),560000);
+for(const partial of [false,true])it('identity398 corrected cohort 2 '+(partial?'partial':'full'),()=>cohort(2,partial,'corrected-cohort-'),560000);
 it('identity398 belief cause gate',()=>{
  const e=JSON.parse(readFileSync(file,'utf8')),pairs:unknown[]=[];let changes=0;
  const probability=(v:CanonicalValue)=>{const r=rec(v,409n),d=rec(f(r,4n),419n);expect(uint(f(d,1n))).toBe(3n);const c=rec(f(d,2n),420n),mode=uint(f(c,8n));return list(items(f(c,2n),'list').map(v=>{const r=rec(v,421n);return list([f(rec(f(r,1n),395n),2n),mode===1n?q(key(f(r,1n))===key(f(c,1n))?1:0,1):f(r,2n)]);}));};
@@ -118,7 +120,7 @@ import {cognitiveRecord as cr,validateCharacterRecordRoles,decodeCognitive} from
 import {compileDescribedReasons} from '../assembled/reasons';
 import {definition as diceDefinition} from './fixtures/assembledReasonCorrespondence';
 it('identity398 source grammar and duplicate support',()=>{
- const e=JSON.parse(readFileSync(file,'utf8')),decision=items(decode(unpack(e['cohort-2-full'].decisions)),'list').find(v=>key(f(rec(v,409n),2n))===key(signed(4)))!,compiled=rec(f(rec(decision,409n),3n),408n),raw=rec(f(compiled,2n),403n);
+ const e=JSON.parse(readFileSync(file,'utf8')),decision=items(decode(unpack(e['corrected-cohort-2-full'].decisions)),'list').find(v=>key(f(rec(v,409n),2n))===key(signed(4)))!,compiled=rec(f(rec(decision,409n),3n),408n),raw=rec(f(compiled,2n),403n);
  const descriptions=items(f(raw,6n),'list'),self=descriptions.find(d=>{const signal=rec(items(d,'list')[2],402n),basis=f(rec(f(signal,3n),400n),1n);return typeof basis!=='boolean'&&basis.kind==='map'&&basis.entries.some(([a])=>rec(a,399n).schema.schemaVersion===3n);})!;
  expect(self).toBeDefined();const entry=items(self,'list'),extra=list([text('restatedSelf'),entry[1],entry[2]]),duplicate=record(raw.schema,new Map([...raw.fields].map(([n,v])=>[n,n===6n?list([...descriptions,extra]):v])));
  const dice=diceDefinition(fixture().s),a=compileDescribedReasons(raw,dice,5,'SourceCoverage',true,true),b=compileDescribedReasons(duplicate,dice,5,'SourceCoverage',true,true);
@@ -133,4 +135,13 @@ it('identity398 source grammar and duplicate support',()=>{
  expect(()=>validateCharacterRecordRoles(content,enc(atom),true,true,true,true,true,true,true,true,true,true,false)).toThrow('self evidence requires successor');
  expect(()=>validateCharacterRecordRoles(content,enc(atom),true,true,true,true,true,true,true,true,true,true,true)).not.toThrow();
  put('sourceControls',{pass:true,actualCompiledNuclei:true,restatementAddsNoWeight:true,malformedAndForeignEvidenceRejected:true,oldModelsRejectNewAtom:true});
+});
+
+it('identity398 corrected cause gate',()=>{
+ const e=JSON.parse(readFileSync(file,'utf8')),a=e['corrected-cohort-2-full'],b=e['corrected-cohort-2-partial'];
+ expect([a.mean,b.mean]).toEqual(['0/1','-1/1']);expect(a.acquired.sha256).toBe(b.acquired.sha256);expect(a.before.sha256).toBe(b.before.sha256);
+ const source=(x:typeof a)=>items(items(decode(unpack(x.sources)),'list').at(-1)!,'list'),sa=source(a),sb=source(b);expect(key(sa[6])).toBe(key(sb[6]));expect(key(sa[9])).not.toBe(key(sb[9]));
+ const probabilities=(x:typeof a)=>{const d=items(decode(unpack(x.decisions)),'list').find(v=>key(f(rec(v,409n),2n))===key(signed(4)))!,r=rec(f(rec(d,409n),4n),419n);expect(uint(f(r,1n))).toBe(3n);const c=rec(f(r,2n),420n);expect([2n,3n]).toContain(uint(f(c,8n)));return f(c,2n);};
+ expect(key(probabilities(a))).not.toBe(key(probabilities(b)));
+ put('correctedCause',{pass:true,seed:2,means:[a.mean,b.mean],probabilities:[pack(enc(probabilities(a))),pack(enc(probabilities(b)))],earlierDecisionsAndAcquiredOwnersEqual:true,unfilteredMeaningEqual:true,fullCohortStillRequiresM399:true});
 });
