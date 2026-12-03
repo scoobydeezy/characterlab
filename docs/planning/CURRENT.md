@@ -1,40 +1,49 @@
-# Current work — M403 complete / cross-context meaning next
-Continue full Family12.12 under self-approval. [M403 PASS](ASSEMBLED_CHARACTER_M403_RESULT.md),
-production4ebe6204/rules0.180. M401 failures/results remain preserved at0842b8d0.
-## Capability
-An established self-belief can survive one contrary act; later authentic biography
-can reverse acquired disposition, whose prior value participates in current reasons.
-## Scope/contracts/files
-Same M401 fixed seeds0..7, complete opportunity3 frame repeated through8;
-original opportunities1/2, later scheduled settlements through101 retained.
-Body10/rate0, A/B nonsocial; self motive inactive; self and both observers Actual.
-Significance1 at1..7 and0 at8; pressure0/instructionfalse; no authored choices.
-Only upgrade profile to0.180. No laws, routes, goals, source history or calibration change.
-One focused test; existing formation/eligibility/self-belief contracts and MEC014..019/022.
-No production changes, breadth or cross-context claim; original controls remain.
-## Predeclared comparisons
-All eight seeds, unfiltered. At every settled prefix verify immutable415 journal,
-actual qualification/contribution, exact event-time Ramp1503 refold and Mean1000/5.
-Each comparison first asserts live task appraisals and actual chosen resolution.
-Prior self appraisal and disposition receiving must consume prior retained values.
-Require at least one established Mean retaining sign after one contrary observation,
-and at least one later disposition sign reversal from authentic accepted biography.
-Keep all nulls; no seed search, retuning or authored Learn/Probe psychology.
-Seed0 repeats exactly across restore-at3 through every remaining settlement and exhaustion.
-M401 seed0 is a preserved old-version control, not forced byte equality after repair.
-M402 supplies exact receiving/coupled consumer, hidden/private, rollback and zero-P gates.
-## Budget/checks
-<=3 capabilities; one test (hard cap12 production/test); <=20 evidence files/5MiB raw.
-One job; <=600s/command, <=1800s total including types/boundary/research/artifact/size.
-Four batches of two seeds, first with seed0 restore; split before a limit if needed.
-Check original history/kernel controls only where this test changes an invalidating path.
-## Done
-PASS only after all8 retained trajectories, persistence/reversal and continuation gates.
-Then native cross-context meaning plus the complete eight-clause/original comparison
-reconciliation remain before Family12.12 acceptance. Enacted refusal-cost learning
-also remains: M30 supplied pressure does not replace that M15/U2 connection.
-No UI or whole-candidate acceptance.
-E112/P15/N2/U3=132;12/15 version-scoped families accepted.
+# Current work — M404 / admitted cross-context undertaking meaning
+Continue full Family12.12 under self-approval. [M403 PASS](ASSEMBLED_CHARACTER_M403_RESULT.md)
+at f630727b; production4ebe6204/rules0.180. No family acceptance yet.
+## Observable connection
+An explicitly accepted undertaking gives the current choice its governed meaning;
+qualified history from prior contexts supplies the SAME disposition at a new context.
+Meaning comes from admitted expected effects; actual failure cannot rewrite expression.
+## Contracts/files
+Write ASSEMBLED_UNDERTAKING_MEANING_CONTRACT.md before implementation; successor0.181.
+Generic meaning adapter, identityEligibility, model, inputs, execution, traceBinding;
+up to two test/fixture files. No new owner, state store, scheduler, runtime or UI.
+MEC014..019/022, M15/L6/U2; SharedMeaning/Threshold/Ramp fixed, alternatives retained.
+## Source scenario and correspondence
+One continuing holder; normal body10/rate0; nonsocial tasks, importance1/urgency1;
+reference dice/laws and age inputs retained. Initial1/2 are insignificant setup.
+Custody3/7, Disclosure5/9 acquire; held-out Appointment11 is insignificant probe.
+All later scheduled settlements retained (settle cap64 is failure, not truncation).
+Existing contact-one moves a parcel to beneficiary; contact-two delivers an actual
+learned person claim through the shared communication path; third existing action
+moves the actor's declared physical carrier to meeting place. Preserve other effects.
+Entrust/reset parcel via existing world source at2/6. No autonomous partner.
+Keep original inputs except explicit calendar/domain/communication/meaning mappings;
+A/B deadlines20, third task active11/deadline20; third task has the same admitted
+4..6 criterion as A/B. All actual candidates/background goals remain in comparisons.
+Controlled expected fulfillment maps each candidate to1 or0; unavailable meaning or
+unaccepted undertaking gives no channel. Disclosure reverses the first-pair direction.
+This is explicit source content, not learned universal trait or natural recognition.
+## Predeclared gate and bounded split
+Full cross-context gate keeps seeds0..7, every original comparator and source control.
+M404 implements and checks primary seeds0/1, kernel/admission and source correspondence,
+repeat/restore at first acquisition, rollback and undeclared-content0.180 carry.
+M405 continues seeds2..7 and unknown/absent acceptance/reversal/hidden truth/failed
+transport/execution/private-evidence/recipient-access controls on the SAME code/fixture.
+No seed replacement. M404 cannot alone close the cross-context or family gate.
+Before behavior assert live compared appraisals, actual choice, prior-history read,
+unchanged unadapted meaning under feedback and frozen old qualification bytes.
+Original SharedMeaning/SeparateContext/NoFeedback/Graded/Frequency/Refold retained;
+exact captured-input decision analysis may prove probability change under fixed dice.
+## Budget/done
+<=3 capabilities, <=12 production/test files, <=20 evidence files/5MiB raw;
+<=600s/command and1800s total, one job. Types/boundary/research/artifacts/Git size.
+PASS is only the stated implemented connection and two-seed/preservation checks;
+full eight-seed/negative-control gate remains M405. Split before limits, no extensions.
+Enacted refusal consequence -> observed cost -> reasons/qualification remains after
+cross-context; then original/eight-clause full12.12 reconciliation. No supplied-pressure shortcut.
+E112/P15/N2/U3=132;12/15 version-scoped families; final whole-candidate replay due.
 | Registry | Current count |
 |---|---|
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
