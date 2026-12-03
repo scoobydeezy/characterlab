@@ -1,22 +1,32 @@
-# Current work — Family12.9 complete on0.169
-The continuing character acquires habits, learns benefit/harm separately, resists
-or returns to learned actions under changing control, and uses perceived relief
-in later decisions. All11 pinned clauses accepted within their original limits.
-[M388 result](ASSEMBLED_CHARACTER_M388_RESULT.md), production/formal279aef153.
-M387 complete current habit/craving/relapse correspondence and both whole-view
-privacy comparisons pass; M388 simultaneous BELIEF relief/harm histories and
-every later save4 continuation pass. One model/state/scheduler; no authored trait.
-All original controls, alternative laws, nulls, failed fixtures and timeouts remain.
-M3850.170 proposal was withdrawn; fixed tolerance domain0..10 unchanged.
-M385 interrupted budget failure and M386 capped command are not passed budgets.
-M387 bias correction affected only test reports; no law/seed/projection changes.
-E96/P20/N3/U13=132; ten accepted families. F12.9@0.169; other nine pins stay0.167.
-Final whole-current-candidate21-member replay remains open; no assembly acceptance.
-Family12.9 verification ends here. Remaining families12.10/11/12/13/15 and final
-replay await the next scoped direction; no new integration started automatically.
-No UI/Workbench/Campaign4, autonomous peers, reductions or publishing.
-RO010/015 bounded receiving triggers discharged toCONDITIONAL; wider reopen
-conditions and all historical verdict/obligation scopes remain unchanged.
-| Registry | Current count |
-|---|---|
-| Research obligations | **0 active / 18 conditional / 0 unowned** |
+# Current work — M389 / Family12.10 social cognition
+Owner2026-12-03 authorizes full12.10 completion under bounded self-approval.
+One continuing character; one model/state/scheduler. No autonomous peers or UI.
+Prior Family12.9 accepted at M388/0.169; ten family pins remain unchanged.
+## M389 bounded card — conduct and current intention
+Capability: distinguish a learned disposition from a fallible current-intention
+cue, and consume the appropriate estimate in the existing task appraisal.
+Scope: one controlled participant, main character's observer-local person model;
+normal perceived evidence, existing PERSON_OWNER810, no authored learned S0.
+Contracts: PERSONSTATE_PUBLIC_CONTRACT0.2; FND1–6; P3-006/MEC001/002/006.
+Split is an engineering reference default, no superiority verdict. Preserve
+Pooled, HistoryOnly, CueOnly and Oracle controls in their frozen source.
+New optional assembled0.171 contract preserves the withdrawn0.170 proposal.
+Files <=12 production/test: personInference, personInferenceExecution, social,
+socialExecution, model, state, inputs, runtime, traceBinding, fixture, two tests.
+Comparison: fixed seed0/body10, two mapped social tasks, ordinary current channels;
+true completed conduct then false current-intent cue: disposition1/current0.
+Mixed completed conduct yields1/2; failed/denied conduct adds no sample;
+missing current cue is Unknown, never prior cue or neutral1/2.
+Liveness: assert the bound appraisal estimate is present before comparing it.
+Hidden actual intent with equal visible evidence leaves all later own projections
+unchanged. Original target decision/intent sequencing remains a later mapping
+obligation; a controlled participant receipt alone cannot close the whole family.
+Checks: fixed native comparison, kernel correspondence, missing/access/ownership,
+restore/rollback, types; affected boundaries/research/git-size before commit.
+One validation job; <=600s command, <=1800s cumulative;20 evidence files/5MiB.
+Done: connected native split-impression comparison and controls pass, result
+records remaining requirements; then next bounded package toward all8 clauses.
+No breadth beyond12.10; preserve all failed/corrected evidence and comparison laws.
+Remaining: fear/context, inferred goal, attributed knowledge/communication,
+hearsay, current observer carry, original comparison and joint acceptance gates.
+Research obligations:0 active/18 conditional/0 unowned; scopes unchanged.
