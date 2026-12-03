@@ -51,3 +51,19 @@ fresh-clock learned-state rejection and old0.175 whole-save carry.
 P3-007/008/009/012; MEC004/008..010/012..016/022;017..020 remain unreduced.
 RO014/016 active until full family review; broader007/017/019/020 conditional.
 No autonomous partners, natural-language claims, UI or assembly acceptance.
+
+## Mixed claim/appearance receiving amendment before repair
+M154 deliberately charges one event slot when a full claim episode already retains
+its C1 appearance. Its earlier query read only dedicated appearance imprints.
+For the new valence-enabled declaration, familiarity also reads retained full social
+claim episodes through the same346 authority. Registered/actual reads contain the
+unchanged whole stored episode, never a synthetic authoritative state value.
+A transient comparison projection uses its original acquisition, observation,
+experience, perceived focal binding and actual retained classifications.
+No new memory is written and capacity/significance/use/fragmentation laws are unchanged.
+Dedicated imprints and full episodes cannot count the same observation twice.
+Recollection can cite these actual retained details; absent stored sensory fidelity
+stays unknown. No vividness or general full-claim attrition claim follows.
+Older declarations retain earlier read domains/bytes. Current original-control,
+no-double-encoding, privacy, real source-reference and exact continuation checks
+must qualify this new query. RO007/017 reopen only for this bounded receiving seam.

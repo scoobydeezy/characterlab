@@ -46,8 +46,20 @@ Then current attachment/grief and complete ten-clause review, without unrelated 
 11/15 accepted pins and E103/P19/N2/U8 remain until full family acceptance.
 | Registry | Current count |
 |---|---|
-| Research obligations | **2 active / 16 conditional / 0 unowned** |
+| Research obligations | **4 active / 14 conditional / 0 unowned** |
 
 Entrust baseline has no permitted safety cue; threat/calm supply the isolated comfort
 contrast with unchanged entrust/approach role declarations. Contact scene uses the
 valence role; all scenes compute the same fixed reference laws in one runtime.
+
+Diagnosed neutral failure: M154 intentionally avoids double encoding full claim plus
+appearance, but familiarity reads only appearance imprints. The full retained claim
+already has the five permitted C1 facets; this is a receiving gap, not absent evidence.
+Amend before repair: current valence admission reads a transient appearance projection
+of the existing full claim episode, retaining actual state-read provenance and its
+original acquisition/source IDs. No duplicate slot, stored copy, fragmentation change
+or invented fidelity. Older declarations remain exact. Add memory.ts/runtime.ts;
+10 production+1 test files, budgets unchanged. RO007/017 current query triggers active.
+Appearance-only and cross-target probes occur at eligible source2 (source3 inherited
+MissingRole). Other-target probe is nonparticipating and has no outcome opportunity.
+Retain the unchanged neutral failed receipt; repair that exact scene first.
