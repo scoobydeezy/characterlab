@@ -1,4 +1,4 @@
-# Current work — M395 / familiarity, liking and reliance
+# Current work — M395 complete / Family12.11 continues
 Owner delegates full Family12.11 completion under bounded self-approval.
 M393/M394 supply distinct lenses and linked incident appraisal; full family open.
 ## Bounded card
@@ -46,7 +46,7 @@ Then current attachment/grief and complete ten-clause review, without unrelated 
 11/15 accepted pins and E103/P19/N2/U8 remain until full family acceptance.
 | Registry | Current count |
 |---|---|
-| Research obligations | **4 active / 14 conditional / 0 unowned** |
+| Research obligations | **2 active / 16 conditional / 0 unowned** |
 
 Entrust baseline has no permitted safety cue; threat/calm supply the isolated comfort
 contrast with unchanged entrust/approach role declarations. Contact scene uses the
@@ -63,3 +63,8 @@ or invented fidelity. Older declarations remain exact. Add memory.ts/runtime.ts;
 Appearance-only and cross-target probes occur at eligible source2 (source3 inherited
 MissingRole). Other-target probe is nonparticipating and has no outcome opportunity.
 Retain the unchanged neutral failed receipt; repair that exact scene first.
+Repair attempt caught a parameter attached to the state wrapper instead of execution;
+move it to the execution signature. Diagnostic preserved; no law/fixture change.
+The13-case batch reached600s after12 completed receipts; only calm was unfinished.
+Retain the timeout; run calm and final preservation gates without rerunning passes.
+M395 passed; result records all gates, repairs and exact scope. Next M396 family gate.
