@@ -1,0 +1,56 @@
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 26.631s
+
+COMMAND npx vitest run src/test/assembledRelationshipDimensions.test.ts -t "relationship393 native main$" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledRelationshipDimensions.test.ts', '-t', 'relationship393 native main$', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledRelationshipDimensions.test.ts (14 tests | 1 failed | 13 skipped) 10050ms
+   × relationship393 native main 10049ms
+     → SourceRecordIds must be duplicate-free
+     → only an active quiescent run can produce a continuation save
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledRelationshipDimensions.test.ts > relationship393 native main
+SchedulerContractError: SourceRecordIds must be duplicate-free
+ ❯ fail src/substrate/scheduler.ts:667:9
+    665| 
+    666| function fail(code: SchedulerFailureCode, message: string): never {
+    667|   throw new SchedulerContractError(code, message);
+       |         ^
+    668| }
+    669| 
+ ❯ DeterministicScheduler.#settleNextInstant src/substrate/scheduler.ts:425:11
+ ❯ Object.settleNextInstant src/assembled/character.ts:45:66
+ ❯ src/test/assembledRelationshipDimensions.test.ts:40:35
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  src/test/assembledRelationshipDimensions.test.ts > relationship393 native main
+SaveContractError: only an active quiescent run can produce a continuation save
+ ❯ saveFail src/substrate/persistence.ts:267:9
+    265| 
+    266| function saveFail(message: string): never {
+    267|   throw new SaveContractError(message);
+       |         ^
+    268| }
+    269| 
+ ❯ Module.createCanonicalSave src/substrate/persistence.ts:91:46
+ ❯ Object.save src/assembled/runtime.ts:609:14
+ ❯ Object.save src/assembled/character.ts:48:20
+ ❯ src/test/assembledRelationshipDimensions.test.ts:35:266
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 13 skipped (14)
+   Start at  11:31:45
+   Duration  75.45s (transform 3.66s, setup 0ms, collect 65.09s, tests 10.05s, environment 0ms, prepare 102ms)
+
+
+EXIT 1; 76.025s

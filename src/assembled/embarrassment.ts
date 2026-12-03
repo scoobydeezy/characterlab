@@ -21,7 +21,7 @@ export function evaluationTuple(v:CanonicalValue){const a=items(v,'list');requir
 export function compileEmbarrassment(v:CanonicalValue,targets:readonly CanonicalValue[],strategy:Strategy){const a=items(v,'list');require(a.length===4&&txt(a[0])===EMBARRASSMENT,'declaration');require(targets.some(t=>key(t)===key(a[1]))&&strategy.some(t=>key(t.task)===key(a[2]))&&strategy.some(t=>t.plans.some(p=>key(p.actionId)===key(a[3]))),'references');return {target:a[1],task:a[2],action:a[3]};}
 export function evaluationFold(rows:readonly CanonicalValue[]){
  const groups:[{value:boolean;source:CanonicalValue}[],{value:boolean;source:CanonicalValue}[],{value:boolean;source:CanonicalValue}[]]=[[],[],[]];
- for(const row of rows){const a=items(row,'list');if(a.length!==10)continue;for(const [i,value]of evaluationTuple(a[9]).entries())if(value!==undefined)groups[i].push({value,source:a[0]});}
+ for(const row of rows){const a=items(row,'list');if(a.length<10)continue;for(const [i,value]of evaluationTuple(a[9]).entries())if(value!==undefined)groups[i].push({value,source:a[0]});}
  const mismatch=groups[0].at(-1)?.value,seen=groups[1].at(-1)?.value,judgment=groups[2].length?Q.of(BigInt(groups[2].filter(x=>x.value).length),BigInt(groups[2].length)):undefined;
  const likelihood=mismatch===undefined||seen===undefined||judgment===undefined?undefined:mismatch&&seen?judgment:ZERO;
  const sources=[...new Map([...(groups[0].slice(-1)),...(groups[1].slice(-1)),...groups[2]].map(x=>[key(x.source),x.source])).values()];

@@ -50,3 +50,12 @@ record exact unfinished family comparisons and immediately continue next bounded
 | Registry | Current count |
 |---|---|
 | Research obligations | **2 active / 16 conditional / 0 unowned** |
+
+Package receiving boundary: the initial native task pair exercises affection and
+respect. Trust/comfort selective values remain required here; their full native
+entrust/approach consumers join the reliance package before family acceptance.
+This splits task-context qualification, not the four-lens law or final clause scope.
+
+First native run stopped on duplicate trace source IDs: the same admitted encounter
+supports both history and a lens. Preserve this failure, union the trace provenance
+once (not psychological evidence), and rerun the same main comparison.
