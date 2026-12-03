@@ -29,4 +29,7 @@ and the full eight-clause Family12.12 gate. No breadth before this gate.
 E112/P15/N2/U3=132;12/15 accepted families; final whole-candidate replay remains.
 | Registry | Current count |
 |---|---|
-| Research obligations | **3 active / 15 conditional / 0 unowned** |
+| Research obligations | **0 active / 18 conditional / 0 unowned** |
+
+M399 full fixed-cohort gate PASS:3/8 probability changes, five nulls retained.
+Family12.12 remains open; see ASSEMBLED_CHARACTER_M399_RESULT.md.

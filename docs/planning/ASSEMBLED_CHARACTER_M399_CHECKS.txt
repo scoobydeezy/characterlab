@@ -1,0 +1,81 @@
+
+COMMAND npx vitest run src/test/assembledSelfCohort.test.ts -t "identity399 cohort [0-3]"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledSelfCohort.test.ts', '-t', 'identity399 cohort [0-3]']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledSelfCohort.test.ts (70 tests | 62 skipped) 324010ms
+   ✓ identity399 cohort 0 full 43187ms
+   ✓ identity399 cohort 0 partial 40810ms
+   ✓ identity399 cohort 1 full 40413ms
+   ✓ identity399 cohort 1 partial 39777ms
+   ✓ identity399 cohort 2 full 39976ms
+   ✓ identity399 cohort 2 partial 39961ms
+   ✓ identity399 cohort 3 full 39908ms
+   ✓ identity399 cohort 3 partial 39978ms
+
+ Test Files  1 passed (1)
+      Tests  8 passed | 62 skipped (70)
+   Start at  15:21:50
+   Duration  389.95s (transform 3.68s, setup 0ms, collect 65.49s, tests 324.01s, environment 0ms, prepare 133ms)
+
+
+EXIT 0; 390.499s
+
+COMMAND npx vitest run src/test/assembledSelfCohort.test.ts -t "identity399 cohort [4-7]|identity399 belief cause gate"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledSelfCohort.test.ts', '-t', 'identity399 cohort [4-7]|identity399 belief cause gate']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledSelfCohort.test.ts (70 tests | 61 skipped) 320172ms
+   ✓ identity399 cohort 4 full 42059ms
+   ✓ identity399 cohort 4 partial 39824ms
+   ✓ identity399 cohort 5 full 39858ms
+   ✓ identity399 cohort 5 partial 39436ms
+   ✓ identity399 cohort 6 full 39588ms
+   ✓ identity399 cohort 6 partial 39755ms
+   ✓ identity399 cohort 7 full 39843ms
+   ✓ identity399 cohort 7 partial 39567ms
+
+ Test Files  1 passed (1)
+      Tests  9 passed | 61 skipped (70)
+   Start at  15:28:29
+   Duration  384.44s (transform 3.67s, setup 0ms, collect 63.82s, tests 320.17s, environment 0ms, prepare 126ms)
+
+
+EXIT 0; 384.974s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.09s
+
+COMMAND npm run check:boundaries
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.075s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4457}
+
+EXIT 0; 3.763s
+
+COMMAND npm run check:git-size
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.772s
