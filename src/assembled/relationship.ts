@@ -25,6 +25,7 @@ export function compileRelationship(v:CanonicalValue,target:CanonicalValue,strat
  const bindings=rows.map(x=>{require(x.length===(dimensions?3:2)&&targets.some(t=>key(t)===key(x[0]))&&strategy.some(t=>t.plans.some(p=>key(p.actionId)===key(x[1]))),'person/contact action');const lenses=dimensions?items(x[2],'list').map(v=>{const a=items(v,'list');require(a.length===2&&['affection','respect','trust','comfort'].includes(txt(a[0]))&&strategy.some(t=>t.plans.some(p=>key(p.actionId)===key(a[1]))),'lens/action');return {lens:txt(a[0]) as RelationshipLens,action:a[1]};}):[];require(new Set(lenses.map(v=>v.lens)).size===lenses.length&&new Set(lenses.map(v=>key(v.action))).size===lenses.length,'duplicate lens/action');return {target:x[0],action:x[1],lenses};});
  require(bindings.length===targets.length&&new Set(bindings.map(b=>key(b.target))).size===targets.length,'person mapping');
  require(new Set(bindings.map(b=>key(b.action))).size===bindings.length,'duplicate contact action');
+ const roleActions=bindings.flatMap(b=>b.lenses.map(l=>key(l.action)));require(new Set(roleActions).size===roleActions.length,'lens action spans targets');
  if(multiple)bindings.sort((a,b)=>key(a.target)<key(b.target)?-1:1);
  return {...bindings[0],bindings,multiple,dimensions};
 }

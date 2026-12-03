@@ -54,3 +54,142 @@ SaveContractError: only an active quiescent run can produce a continuation save
 
 
 EXIT 1; 76.025s
+
+COMMAND npx vitest run src/test/assembledRelationshipDimensions.test.ts -t "relationship393 native main$" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledRelationshipDimensions.test.ts', '-t', 'relationship393 native main$', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledRelationshipDimensions.test.ts (14 tests | 13 skipped) 92223ms
+   ✓ relationship393 native main 92222ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 13 skipped (14)
+   Start at  11:34:19
+   Duration  157.20s (transform 3.54s, setup 0ms, collect 64.63s, tests 92.22s, environment 0ms, prepare 99ms)
+
+
+EXIT 0; 157.732s
+
+COMMAND npx vitest run src/test/assembledRelationshipDimensions.test.ts -t "relationship393 (native (giftGone|taskGood|broken|calm|witness|denied|hidden|noCue)|original)" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledRelationshipDimensions.test.ts', '-t', 'relationship393 (native (giftGone|taskGood|broken|calm|witness|denied|hidden|noCue)|original)', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledRelationshipDimensions.test.ts (16 tests | 1 failed | 6 skipped) 361339ms
+   ✓ relationship393 native giftGone 48662ms
+   ✓ relationship393 native taskGood 43741ms
+   ✓ relationship393 native broken 43107ms
+   ✓ relationship393 native calm 43191ms
+   ✓ relationship393 native witness 42969ms
+   ✓ relationship393 native denied 42699ms
+   ✓ relationship393 native hidden 43275ms
+   ✓ relationship393 native noCue 43072ms
+   ✓ relationship393 original dimension programs 10616ms
+   × relationship393 original finite two-observation law 5ms
+     → REL_DIMENSIONS_CODEC: id:1177
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledRelationshipDimensions.test.ts > relationship393 original finite two-observation law
+Error: REL_DIMENSIONS_CODEC: id:1177
+ ❯ fail src/campaign3/relDimensionsCodecs.ts:10:39
+      8| const added:RecordSchema[]=allocation.records.map(d=>({typeId:BigInt(d…
+      9| const schemas=[...controlSupportedSchemas(),...added],registry=new Rec…
+     10| const fail=(why:string):never=>{throw Error('REL_DIMENSIONS_CODEC: '+w…
+       |                                       ^
+     11| function envelope(v:CanonicalValue):CanonicalValue {
+     12|  if(typeof v==='boolean')return v;
+ ❯ typed src/campaign3/relDimensionsCodecs.ts:46:99
+ ❯ validate src/campaign3/relDimensionsCodecs.ts:61:98
+ ❯ decodeRelDimensions src/campaign3/relDimensionsCodecs.ts:64:115
+ ❯ Module.relDimensionsRecord src/campaign3/relDimensionsCodecs.ts:66:135
+ ❯ src/test/assembledRelationshipDimensions.test.ts:84:111
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 9 passed | 6 skipped (16)
+   Start at  11:37:35
+   Duration  425.94s (transform 3.60s, setup 0ms, collect 64.25s, tests 361.34s, environment 0ms, prepare 99ms)
+
+
+EXIT 1; 426.484s
+
+COMMAND npx vitest run src/test/assembledRelationshipDimensions.test.ts -t "relationship393 (native (otherTarget|deniedChanged)|original finite|selective|preservation)" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledRelationshipDimensions.test.ts', '-t', 'relationship393 (native (otherTarget|deniedChanged)|original finite|selective|preservation)', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledRelationshipDimensions.test.ts (20 tests | 1 failed | 15 skipped) 98181ms
+   ✓ relationship393 native otherTarget 47285ms
+   ✓ relationship393 native deniedChanged 42839ms
+   ✓ relationship393 original finite two-observation law 1918ms
+   × relationship393 preservation rollback admission 6063ms
+     → promise resolved "true" instead of rejecting
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledRelationshipDimensions.test.ts > relationship393 preservation rollback admission
+AssertionError: promise resolved "true" instead of rejecting
+
+- Expected: 
+[Error: rejected promise]
+
++ Received: 
+true
+
+ ❯ src/test/assembledRelationshipDimensions.test.ts:112:42
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 4 passed | 15 skipped (20)
+   Start at  11:45:28
+   Duration  163.33s (transform 3.58s, setup 0ms, collect 64.80s, tests 98.18s, environment 0ms, prepare 100ms)
+
+
+EXIT 1; 163.868s
+
+COMMAND npx vitest run src/test/assembledRelationshipDimensions.test.ts -t "relationship393 (preservation|cross-target)" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledRelationshipDimensions.test.ts', '-t', 'relationship393 (preservation|cross-target)', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledRelationshipDimensions.test.ts (21 tests | 19 skipped) 93773ms
+   ✓ relationship393 preservation rollback admission 91694ms
+   ✓ relationship393 cross-target role admission 2078ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 19 skipped (21)
+   Start at  11:51:46
+   Duration  159.06s (transform 3.58s, setup 0ms, collect 64.92s, tests 93.77s, environment 0ms, prepare 101ms)
+
+
+EXIT 0; 159.599s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.162s
+
+COMMAND npm run check:boundaries
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.048s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":2,"conditional":16,"closed":4,"unowned":0,"verdicts":103,"reports":4451}
+
+EXIT 0; 3.993s

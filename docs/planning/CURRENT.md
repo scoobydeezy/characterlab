@@ -56,6 +56,18 @@ respect. Trust/comfort selective values remain required here; their full native
 entrust/approach consumers join the reliance package before family acceptance.
 This splits task-context qualification, not the four-lens law or final clause scope.
 
+Rollback hook corrected to include the admitted time-domain suffix; failure retained.
 First native run stopped on duplicate trace source IDs: the same admitted encounter
 supports both history and a lens. Preserve this failure, union the trace provenance
 once (not psychological evidence), and rerun the same main comparison.
+
+Finite-law test initially used untyped control IDs; the original codec rejected
+namespace1177 before calculation. Correct only those test IDs; native9 cases and
+15 original programs already passed. Denied-payload/other-target native controls
+complete the predeclared isolation gates. Evidence-only cap6MiB (projected5.4MiB
+including two remaining full views);20-file/time/source limits unchanged.
+
+Admission review: each lens action must identify one target across the declaration,
+matching existing contact-action specificity. Reject cross-target reuse rather than
+adding both people’s evidence to one unqualified action. Existing test bindings are
+already unique; no receiving law or accepted trajectory changes.

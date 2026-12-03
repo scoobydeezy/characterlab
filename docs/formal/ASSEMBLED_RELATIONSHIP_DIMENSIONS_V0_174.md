@@ -9,7 +9,8 @@ Registry retains65 slots. Slot20 may use assembled-relationship-dimensions/0.1
 instead of the older relationship-people tag. Each row is
 [target, existingContactAction, [[lensName, existingAction],...]].
 Lens names affection/respect/trust/comfort; one role per action per target,
-one action per lens; target/action references governed by existing declarations.
+one action per lens; lens actions are unique across targets so no unqualified
+action pools different people’s histories. Target/action references remain governed.
 Empty role lists are allowed on other declared people. Older slot20 tags preserve
 old source/state grammar exactly, including when run under0.174.
 
