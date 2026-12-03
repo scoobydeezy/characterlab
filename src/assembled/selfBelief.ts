@@ -1,7 +1,7 @@
 import {cognitiveRecord as record} from './codecs';
 import {LEGACY_TIME_LIMIT,assertTimeLimit,timeDomainVersion,type TimeLimit} from './timeDomain';
 /** Permitted self report -> existing knowledge owner -> strictly later appraisal. */
-import {list,text,signed,unsigned,type CanonicalValue} from '../substrate/canonicalEncoding';
+import {record as canonicalRecord,map,set,list,text,signed,unsigned,type CanonicalValue} from '../substrate/canonicalEncoding';
 import {type AuthoritativeState,type StatePath,type StatePatch,type ActualReadRecord} from '../substrate/state';
 import {type ScheduledEvent,SchedulerContractError} from '../substrate/scheduler';
 import {scheduledEventValue} from '../substrate/persistence';
@@ -10,6 +10,7 @@ import {ExactRational as Q} from '../substrate/exactMath';
 import {dataRecord as rec,dataField as f, dataItems as items,dataText as txt,dataUnsigned as uint,dataKey as key,dataIdentity as id,invalidModel} from '../campaign2/canonicalData';
 import {readQ,qValue} from '../campaign2/cognitiveMath';
 import {compareAffectFactors} from '../campaign3/affectFactorComparison';
+import {rawSignalOutput} from '../campaign2/cognitiveTransforms';
 import {importancePath,importanceValue} from './priority';
 import {qualificationParts} from './identityEligibility';
 import {sid,pattern} from './skill';
@@ -31,17 +32,19 @@ export function appendSelf(prior:CanonicalValue|undefined,observation:CanonicalV
 export function appraiseSelf(mean:Q|undefined,goal:bigint){require(goal===1n||goal===-1n,'appraisal goal');if(mean===undefined)return {adverse:undefined as Q|undefined,affect:[] as Q[]};require(mean.compare(Q.of(-1n))>=0&&mean.compare(Q.of(1n))<=0,'estimate domain');const p=Q.of(1n).add(mean).divide(Q.of(2n)),adverse=goal===1n?Q.of(1n).subtract(p):p,affect=compareAffectFactors({likelihood:adverse,severity:Q.of(1n),vulnerability:Q.of(1n),control:Q.of(0n)},'SplitExposure');return {adverse:adverse as Q|undefined,affect:affect.status==='Known'?[...affect.coordinates]:[]};}
 /** Source capability only; the learner below accepts the resulting safe value. */
 export function projectSelf(qualification:CanonicalValue,visible:boolean,C:CanonicalValue,timeLimit:TimeLimit=LEGACY_TIME_LIMIT){assertTimeLimit(timeLimit);const q=qualificationParts(qualification,timeLimit);require(key(q.subject)===key(C),'source subject');if(!visible||!q.accepted)return undefined;const c=readQ(q.contribution);return list([text(SELF_OBS),C,C,text('positive-task-fidelity'),unsigned(q.at.value),signed(c.numerator>0n?1:-1)]);}
-export function createSelfBeliefExecution(C:CanonicalValue,stateModel:ReturnType<typeof compileCampaign2StateModel>,originals:readonly ScheduledEvent[],model:CanonicalValue,run:CanonicalValue,timeLimit:TimeLimit=LEGACY_TIME_LIMIT,motiveTask?:CanonicalValue){assertTimeLimit(timeLimit);
+export function createSelfBeliefExecution(C:CanonicalValue,stateModel:ReturnType<typeof compileCampaign2StateModel>,originals:readonly ScheduledEvent[],model:CanonicalValue,run:CanonicalValue,timeLimit:TimeLimit=LEGACY_TIME_LIMIT,motiveTask?:CanonicalValue,provenance=false){assertTimeLimit(timeLimit);
+ const corrected=provenance&&!!motiveTask;
+ let unadapted:CanonicalValue|undefined,motiveReport:CanonicalValue|undefined,priorHistory:readonly CanonicalValue[]=[],importanceSupport:CanonicalValue|undefined,replaced=false,sourceStrength:Q|undefined,rawDone=false;
  let app:ReturnType<typeof appraiseSelf>|undefined,appReport:CanonicalValue|undefined,motivated=false;
  const path=selfPath(C),fp=(e:ScheduledEvent)=>key(scheduledEventValue(e));let decisionChosen:boolean|undefined;let active=false,at=0n,setting:ScheduledEvent|undefined,qualified:ScheduledEvent|undefined,qualification:CanonicalValue|undefined,safe:CanonicalValue|undefined,appraised=false,prepared=false,admitted:string|undefined;
  const fail=(s:string):never=>{throw new SchedulerContractError('INPUT_NOT_ADMITTED','self belief '+s);};
  const read=(s:AuthoritativeState)=>{const v=stateModel.read(s,path);return {...v,record:{accessorId:sid(1028,'accessor/self-belief'),path,presence:v.presence,value:v.value,derivedSources:[]} as ActualReadRecord};};
- const trace=(event:ScheduledEvent,input:CanonicalValue,output:CanonicalValue,reads:readonly ActualReadRecord[]=[],patch:StatePatch={operations:[]},diffs:ReturnType<typeof stateModel.applyPatch>['diffs']=[])=>traceRecordValue({traceSchemaVersion:'trace/0.2-candidate',modelIdentity:model,runIdentity:run,event,seamId:sid(1036,'seam/assembled-self-belief'),seamVersion:timeDomainVersion(SELF_VERSION,timeLimit),recordKind:event.eventTypeId,subjectIds:[id(C)],sourceRecordIds:[],registeredReadDomain:reads.map(r=>pattern(r.path)),actualReadRecords:reads,inputProjection:input,outputProjection:output,randomDrawRecords:[],quantizationOperations:[],statePatch:patch,structuralMutationDiffs:diffs,emittedEvents:[],invariantResults:[]});
+ const trace=(event:ScheduledEvent,input:CanonicalValue,output:CanonicalValue,reads:readonly ActualReadRecord[]=[],patch:StatePatch={operations:[]},diffs:ReturnType<typeof stateModel.applyPatch>['diffs']=[])=>traceRecordValue({traceSchemaVersion:'trace/0.2-candidate',modelIdentity:model,runIdentity:run,event,seamId:sid(1036,'seam/assembled-self-belief'),seamVersion:timeDomainVersion(corrected?'assembled-self-motivation/0.2-candidate':SELF_VERSION,timeLimit),recordKind:event.eventTypeId,subjectIds:[id(C)],sourceRecordIds:[],registeredReadDomain:reads.map(r=>pattern(r.path)),actualReadRecords:reads,inputProjection:input,outputProjection:output,randomDrawRecords:[],quantizationOperations:[],statePatch:patch,structuralMutationDiffs:diffs,emittedEvents:[],invariantResults:[]});
  return Object.freeze({
- begin(instant:bigint){app=undefined;appReport=undefined;motivated=false;decisionChosen=undefined;if(active)fail('already active');active=true;at=instant;setting=undefined;qualified=undefined;qualification=undefined;safe=undefined;appraised=false;prepared=false;admitted=undefined;},
+ begin(instant:bigint){unadapted=undefined;motiveReport=undefined;priorHistory=[];importanceSupport=undefined;replaced=false;sourceStrength=undefined;rawDone=false;app=undefined;appReport=undefined;motivated=false;decisionChosen=undefined;if(active)fail('already active');active=true;at=instant;setting=undefined;qualified=undefined;qualification=undefined;safe=undefined;appraised=false;prepared=false;admitted=undefined;},
  close(){decisionChosen=undefined;active=false;setting=undefined;qualified=undefined;qualification=undefined;safe=undefined;},
  context(e:ScheduledEvent){if(!active||setting||e.dueAt!==at||e.phase!==30n||!originals.some(x=>fp(x)===fp(e)))fail('unbound context');selfContext(e.payload,!!motiveTask);setting=structuredClone(e);return trace(e,e.payload,list([]));},
- appraise(e:ScheduledEvent,s:AuthoritativeState){if(!active||!setting||appraised||e.dueAt!==at||e.phase!==50n)fail('appraisal lifecycle');appraised=true;const prior=read(s),b=selfBelief(prior.value,C,timeLimit);if(b.history.some(o=>selfEvidence(o,C,timeLimit).ticket>=at))fail('same-instant belief');const goal=selfContext(setting!.payload,!!motiveTask).goal,a=appraiseSelf(b.mean,goal),report=list([text(SELF_APPRAISAL),C,unsigned(at),signed(goal),b.mean?qValue(b.mean):list([]),unsigned(b.history.length),a.adverse?qValue(a.adverse):list([]),list(a.affect.map(qValue))]);app=a;appReport=report;return {report,trace:()=>trace(e,list([signed(goal),prior.value??list([])]),report,[prior.record])};},
+ appraise(e:ScheduledEvent,s:AuthoritativeState){if(!active||!setting||appraised||e.dueAt!==at||e.phase!==50n)fail('appraisal lifecycle');appraised=true;const prior=read(s),b=selfBelief(prior.value,C,timeLimit);if(b.history.some(o=>selfEvidence(o,C,timeLimit).ticket>=at))fail('same-instant belief');const goal=selfContext(setting!.payload,!!motiveTask).goal,a=appraiseSelf(b.mean,goal),report=list([text(SELF_APPRAISAL),C,unsigned(at),signed(goal),b.mean?qValue(b.mean):list([]),unsigned(b.history.length),a.adverse?qValue(a.adverse):list([]),list(a.affect.map(qValue))]);app=a;appReport=report;priorHistory=b.history;return {report,trace:()=>trace(e,list([signed(goal),prior.value??list([])]),report,[prior.record])};},
  motive(e:ScheduledEvent,s:AuthoritativeState,value:CanonicalValue){
  if(!motiveTask)return undefined;
  if(!active||!appraised||motivated||e.phase!==60n||e.dueAt!==at)fail('motive lifecycle');motivated=true;
@@ -49,8 +52,22 @@ export function createSelfBeliefExecution(C:CanonicalValue,stateModel:ReturnType
  const old=rec(value,394n),selected=items(f(rec(f(rec(f(rec(f(old,2n),388n),2n),384n),2n),381n),4n),'list').some(v=>key(f(rec(v,379n),1n))===key(motiveTask)),strength=I&&app!.adverse?I.multiply(app!.adverse):undefined;
  const output=!context.active?value:record(394,[f(old,1n),f(old,2n),list([...items(f(old,3n),'list').filter(v=>key(f(rec(v,393n),1n))!==key(motiveTask)),...(selected&&strength&&strength.compare(Q.of(0n))>0?[record(393,[motiveTask,qValue(strength)])]:[])])]);
  const report=list([text(SELF_MOTIVE),unsigned(at),motiveTask,context.active,selected,list(I?[qValue(I)]:[]),list(app!.adverse?[qValue(app!.adverse)]:[]),list(strength?[qValue(strength)]:[])]);
+ unadapted=value;motiveReport=report;replaced=context.active;sourceStrength=strength;importanceSupport=prior.value?importanceValue(prior.value,true,timeLimit).support:undefined;
  const readRecord:ActualReadRecord={accessorId:sid(1028,'accessor/self-motive-importance'),path:p,presence:prior.presence,value:prior.value,derivedSources:[]};
  return {output,report,trace:()=>trace(e,list([value,appReport!,prior.value??list([])]),list([output,report]),[readRecord])};
+ },
+ replacedTask:()=>corrected&&replaced?motiveTask:undefined,
+ raw(e:ScheduledEvent,value:CanonicalValue){
+ if(!corrected||!replaced)return undefined;
+ if(!active||!motivated||rawDone||!unadapted||e.dueAt!==at||e.phase!==80n)fail('raw lifecycle');rawDone=true;
+ const old=rec(value,403n),options=rec(f(old,2n),398n),ordinaryOptions=canonicalRecord(options.schema,new Map([...options.fields].map(([n,v])=>[n,n===2n?unadapted!:v]))),ordinary=rec(rawSignalOutput(f(old,1n),ordinaryOptions,false,Q.of(1n),()=>undefined).output,403n);
+ const atoms=[...(importanceSupport?[record(399,[unsigned(3),importanceSupport],2)]:[]),...priorHistory.map(o=>record(399,[unsigned(4),o],3))];
+ const signals=items(f(old,3n),'set').map(v=>{const r=rec(v,402n),k=rec(f(r,1n),401n);if(uint(f(k,3n))!==1n||key(f(k,2n))!==key(motiveTask!))return v;
+ if(!sourceStrength||!importanceSupport||!priorHistory.length||!readQ(f(r,2n)).equals(sourceStrength))fail('self source strength/support association');
+ return record(402,[f(r,1n),f(r,2n),record(400,[map(atoms.map(a=>[a,qValue(Q.of(1n))]))])]);});
+ const output=canonicalRecord(old.schema,new Map([...old.fields].map(([n,v])=>[n,n===3n?set(signals):n===4n?f(ordinary,4n):v])));
+ const report=list([text(SELF_MOTIVE+'/source'),unsigned(at),motiveTask!,list(priorHistory),list(atoms),f(old,4n),f(ordinary,4n)]);
+ return {output,report,trace:()=>trace(e,list([value,unadapted!,appReport!,motiveReport!]),list([output,report]))};
  },
  decision(e:ScheduledEvent,resolution:CanonicalValue){if(!active||!appraised||decisionChosen!==undefined||e.dueAt!==at||e.phase!==80n||key(e.eventTypeId)!==key(sid(1001,'event/task-arbitration')))fail('decision lifecycle');const result=rec(resolution,409n),time=f(result,2n),status=uint(f(rec(f(result,4n),419n),1n));if(typeof time==='boolean'||time.kind!=='signed'||time.value!==at||![1n,2n,3n].includes(status))fail('decision association');decisionChosen=status===3n;},
  project(e:ScheduledEvent,q:CanonicalValue){if(!active||!setting||decisionChosen!==true||qualified||e.dueAt!==at||e.phase!==130n)fail('projection lifecycle');qualified=structuredClone(e);qualification=q;safe=projectSelf(q,selfContext(setting!.payload,!!motiveTask).visible,C,timeLimit);return {report:safe,trace:()=>trace(e,list([q,setting!.payload]),list(safe?[safe]:[]))};},

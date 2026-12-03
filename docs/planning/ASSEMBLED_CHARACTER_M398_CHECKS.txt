@@ -1,0 +1,95 @@
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.227s
+
+COMMAND npx vitest run src/test/assembledSelfProvenance.test.ts -t "identity398 cohort 2 full"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledSelfProvenance.test.ts', '-t', 'identity398 cohort 2 full']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledSelfProvenance.test.ts (81 tests | 80 skipped) 42718ms
+   ✓ identity398 cohort 2 full 42718ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 80 skipped (81)
+   Start at  14:32:57
+   Duration  107.58s (transform 3.73s, setup 0ms, collect 64.40s, tests 42.72s, environment 0ms, prepare 133ms)
+
+
+EXIT 0; 108.122s
+
+COMMAND npx vitest run src/test/assembledSelfProvenance.test.ts -t "identity398 cohort ([013] |2 partial)"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledSelfProvenance.test.ts', '-t', 'identity398 cohort ([013] |2 partial)']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledSelfProvenance.test.ts (81 tests | 74 skipped) 281521ms
+   ✓ identity398 cohort 0 full 42143ms
+   ✓ identity398 cohort 0 partial 39759ms
+   ✓ identity398 cohort 1 full 39979ms
+   ✓ identity398 cohort 1 partial 39674ms
+   ✓ identity398 cohort 2 partial 39922ms
+   ✓ identity398 cohort 3 full 40064ms
+   ✓ identity398 cohort 3 partial 39979ms
+
+ Test Files  1 passed (1)
+      Tests  7 passed | 74 skipped (81)
+   Start at  14:35:21
+   Duration  346.19s (transform 3.79s, setup 0ms, collect 64.22s, tests 281.52s, environment 0ms, prepare 121ms)
+
+
+EXIT 0; 346.716s
+
+COMMAND npx vitest run src/test/assembledSelfProvenance.test.ts -t "identity398 cohort [4-7] |identity398 belief cause gate|identity398 source grammar"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledSelfProvenance.test.ts', '-t', 'identity398 cohort [4-7] |identity398 belief cause gate|identity398 source grammar']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledSelfProvenance.test.ts (82 tests | 2 failed | 72 skipped) 319793ms
+   ✓ identity398 cohort 4 full 41992ms
+   ✓ identity398 cohort 4 partial 39770ms
+   ✓ identity398 cohort 5 full 39964ms
+   ✓ identity398 cohort 5 partial 39597ms
+   ✓ identity398 cohort 6 full 39668ms
+   ✓ identity398 cohort 6 partial 39569ms
+   ✓ identity398 cohort 7 full 39662ms
+   ✓ identity398 cohort 7 partial 39542ms
+   × identity398 belief cause gate 8ms
+     → cognitive record grammar: unsupported receiving record version
+   × identity398 source grammar and duplicate support 20ms
+     → expected undefined to be defined
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledSelfProvenance.test.ts > identity398 belief cause gate
+SchedulerContractError: cognitive record grammar: unsupported receiving record version
+ ❯ Module.invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ fail src/assembled/codecs.ts:39:36
+ ❯ Module.receivingRecord src/assembled/codecs.ts:227:344
+ ❯ src/test/assembledSelfProvenance.test.ts:108:74
+ ❯ src/test/assembledSelfProvenance.test.ts:108:67
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  src/test/assembledSelfProvenance.test.ts > identity398 source grammar and duplicate support
+AssertionError: expected undefined to be defined
+ ❯ src/test/assembledSelfProvenance.test.ts:123:15
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 8 passed | 72 skipped (82)
+   Start at  14:41:25
+   Duration  384.23s (transform 3.65s, setup 0ms, collect 64.00s, tests 319.79s, environment 0ms, prepare 129ms)
+
+
+EXIT 1; 384.776s

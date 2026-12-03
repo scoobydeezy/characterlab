@@ -126,14 +126,14 @@ import {PRIORITY_MOTIVE,PRIORITY_OBS} from './priority';
 import {HORIZON_EVAL,forecastValue} from './horizon';
 /** Cite only observations already consumed by the authenticated priority producer.
  * The reappraisal-replaced task has a different causal producer and is excluded. */
-export function prioritySourceBasis(value:CanonicalValue,report:CanonicalValue|undefined,excludedTask?:CanonicalValue){
+export function prioritySourceBasis(value:CanonicalValue,report:CanonicalValue|undefined,excludedTask?:CanonicalValue,replacedSelfTask?:CanonicalValue){
  if(!report)return value;
  const raw=receivingRecord(value,403n),p=items(report,'list');
  if(p.length!==3||txt(p[0])!==PRIORITY_MOTIVE)reject('generated priority report required');
  const rows=items(p[2],'list').map(v=>items(v,'list'));
  const signals=items(f(raw,3n),'set').map(value=>{
   const signal=rec(value,402n),source=rec(f(signal,1n),401n),task=f(source,2n);
-  if(uint(f(source,3n))!==1n||excludedTask&&key(task)===key(excludedTask))return value;
+  if(uint(f(source,3n))!==1n||excludedTask&&key(task)===key(excludedTask)||replacedSelfTask&&key(task)===key(replacedSelfTask))return value;
   const row=rows.find(v=>key(v[0])===key(task));if(!row)return value;
   if(key(row[3])!==key(f(signal,2n)))reject('priority source strength association');
   const observation=items(row[4],'list'),supports:CanonicalValue[]=[];
