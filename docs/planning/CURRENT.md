@@ -38,10 +38,14 @@ Then cross-context expression and full original/current eight-clause acceptance.
 E112/P15/N2/U3=132;12/15 accepted families unchanged.
 | Registry | Current count |
 |---|---|
-| Research obligations | **0 active / 18 conditional / 0 unowned** |
+| Research obligations | **1 active / 17 conditional / 0 unowned** |
 
 M401 setup correction: repeated opportunity3 retains scheduled settlement101.
 Keep all instants; change only terminal expectation8->101. Failure retained.
 Combine seed0 acquisition and exact restore-at3 continuation in one test; compare
 its terminal state/outputs with the preserved failed run. No source/law change.
 Split remaining cohort/checks before1800s if projected verification cannot fit.
+
+M401 INCOMPLETE: early formation/final expression meaning mismatch found.
+Seed0 persistence/restore pass; seeds1..7 deferred to repaired production.
+See ASSEMBLED_CHARACTER_M401_RESULT.md; no history/family acceptance.

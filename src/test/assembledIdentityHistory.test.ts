@@ -25,9 +25,9 @@ export function fixture(seed=0){
 type X=Awaited<ReturnType<typeof start<ReturnType<typeof fixture>>>>;let active:Pick<X,'r'>|undefined;
 afterEach(({task})=>{if(task.result?.state==='fail'&&active){const j=existsSync(file)?JSON.parse(readFileSync(file,'utf8')):{};put('failure-'+Object.keys(j).filter(k=>k.startsWith('failure-')).length,{test:task.name,errors:task.result.errors,state:pack(active.r.snapshot().state),outputs:pack(active.r.snapshot().outputs),diagnostic:active.r.diagnostic()?pack(active.r.diagnostic()!):null});}active=undefined;});
 for(let seed=0;seed<8;seed++)it('identity401 history '+seed,async()=>{
- const x=await start(fixture(seed));active=x;let previous:CanonicalValue[]=[],priorP=ZERO,priorMean:ReturnType<typeof selfBelief>['mean'];const rows:unknown[]=[];
+ const x=await start(fixture(seed));active=x;let restored:typeof x.r|undefined,continuations=0;let previous:CanonicalValue[]=[],priorP=ZERO,priorMean:ReturnType<typeof selfBelief>['mean'];const rows:unknown[]=[];
  for(let n=0;n<40;n++){
-  const more=await x.r.settleNextInstant();if(!more)break;expect(n).toBeLessThan(39);
+  const more=await x.r.settleNextInstant();if(restored){expect(await restored.settleNextInstant()).toBe(more);expect(hash(restored.save())).toBe(hash(x.r.save()));continuations++;}if(!more)break;expect(n).toBeLessThan(39);if(seed===0&&x.r.snapshot().clock===3n)restored=cachedMemory(await restorePreparedCharacterRun(x.m,{initialState:x.b.d.initialState,orderedInputs:x.b.d.orderedInputs,save:x.r.save()}));
   const snap=x.r.snapshot(),state=restoreAuthoritativeState(decode(snap.state)),formed=formationValue(state.read(formationPath(C)).value,1000000n),b=selfBelief(state.read(selfPath(C)).value,C,1000000n),out=items(decode(snap.outputs),'list'),journals=state.entries().filter(e=>e.path.rootStateTypeId===415n&&e.path.fieldId===2n).map(e=>identityJournal(e.value));
   const journal=journals.find(j=>j.length&&key(qualificationParts(j[0],1000000n).channel)===key({kind:'typedIdentifier',namespaceId:1041n,payload:text('CommitmentFidelity')}))??[];
   expect(journal.length).toBe(formed.entries.length);for(let i=0;i<previous.length;i++)expect(key(journal[i])).toBe(key(previous[i]));
@@ -42,8 +42,9 @@ for(let seed=0;seed<8;seed++)it('identity401 history '+seed,async()=>{
   previous=journal;priorP=formed.P;priorMean=b.mean;
  }
  const snap=x.r.snapshot(),state=restoreAuthoritativeState(decode(snap.state)),b=selfBelief(state.read(selfPath(C)).value,C,1000000n);
- expect(snap.clock).toBe(8n);expect(b.history.length).toBeGreaterThan(0);expect(x.r.diagnostic()).toBeUndefined();
- put('seed'+seed,{pass:true,seed,rows,history:pack(enc(list(b.history))),journal:pack(enc(list(previous))),state:pack(snap.state),outputs:pack(snap.outputs),terminal:seed===0?pack(x.r.save()):{sha256:hash(x.r.save())}});
+ expect(snap.clock).toBe(101n);expect(b.history.length).toBeGreaterThan(0);expect(x.r.diagnostic()).toBeUndefined();
+ if(seed===0){expect(continuations).toBeGreaterThan(0);const old=JSON.parse(readFileSync(file,'utf8'))['failure-0'];expect(hash(snap.state)).toBe(old.state.sha256);expect(hash(snap.outputs)).toBe(old.outputs.sha256);}
+ put('seed'+seed,{pass:true,seed,continuations,rows,history:pack(enc(list(b.history))),journal:pack(enc(list(previous))),state:pack(snap.state),outputs:pack(snap.outputs),terminal:seed===0?pack(x.r.save()):{sha256:hash(x.r.save())}});
 },560000);
 it('identity401 persistence and reversal gate',()=>{
  const e=JSON.parse(readFileSync(file,'utf8')),persistence:unknown[]=[],reversals:unknown[]=[];
@@ -53,8 +54,3 @@ it('identity401 persistence and reversal gate',()=>{
  expect(persistence.length,'one contrary act retains established self-belief').toBeGreaterThan(0);expect(reversals.length,'later actual biography reverses disposition').toBeGreaterThan(0);
  put('historyGate',{pass:true,persistence,reversals,allEightFixedSeeds:true,actualPriorAppraisalAndFormationConsumption:true});
 });
-it('identity401 exact continuation',async()=>{
- const e=JSON.parse(readFileSync(file,'utf8')),x=await start(fixture());active=x;let restored:typeof x.r|undefined,steps=0;
- for(let n=0;n<40;n++){const more=await x.r.settleNextInstant();if(restored){expect(await restored.settleNextInstant()).toBe(more);expect(hash(restored.save())).toBe(hash(x.r.save()));steps++;}if(!more)break;expect(n).toBeLessThan(39);if(x.r.snapshot().clock===3n)restored=cachedMemory(await restorePreparedCharacterRun(x.m,{initialState:x.b.d.initialState,orderedInputs:x.b.d.orderedInputs,save:x.r.save()}));}
- expect(hash(x.r.save())).toBe(e.seed0.terminal.sha256);expect(steps).toBeGreaterThan(0);put('preservation',{pass:true,repeat:true,steps});
-},560000);

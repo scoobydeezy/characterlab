@@ -31,3 +31,44 @@ AssertionError: expected 101n to be 8n // Object.is equality
 
 
 EXIT 1; 211.58s
+
+COMMAND npx vitest run src/test/assembledIdentityHistory.test.ts -t "identity401 history 0"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledIdentityHistory.test.ts', '-t', 'identity401 history 0']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledIdentityHistory.test.ts (76 tests | 75 skipped) 307205ms
+   ✓ identity401 history 0 307204ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 75 skipped (76)
+   Start at  16:06:20
+   Duration  374.26s (transform 3.74s, setup 0ms, collect 66.54s, tests 307.21s, environment 0ms, prepare 133ms)
+
+
+EXIT 0; 374.801s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.817s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4459}
+
+EXIT 0; 3.763s
+
+COMMAND npm run check:git-size
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.781s
