@@ -1,35 +1,39 @@
-# Current work — M399 / self-concept fixed-cohort qualification
-Continue Family12.12 under delegated full completion/self-approval.
-M398 repair/preservation checkpoint5b9fc54e; family acceptance remains open.
-## Capability, scope and contracts
-Qualify the repaired self-belief -> current motive -> actual decision connection.
-Production pinned5b9fc54e, rules/registry0.178, self-motivation/0.2.
-No production changes planned; one focused test file. No new state/runtime/law.
-MEC014/018, P3-009 and formal ASSEMBLED_SELF_MOTIVATION_CONTRACT.md apply.
-## Predeclared comparison
-Same M397/M398 sixteen arms: seeds0..7, full self evidence vs only instant3.
-Goal+1 active only at probe4; actual voluntary acquisition at2/3.
-A/B tasks nonsocial, body10/rate0, existing routes and normal perception.
-Both current self/task appraisals live; same earlier decisions/dice and415/1503.
-Require at least one mean difference -> motive difference -> actual exact
-probability difference, with same current goal, laws and unfiltered meaning.
-Verify genuine own-evidence atoms and adopted importance support in every arm.
-All nulls retained; no seed search, post-result tuning or sampled-win claim.
-## Checks and limits
-Two batches of eight arms then pure full-cohort gate; <=600s per command.
-<=1800s cumulative, one job, <=12 production/test files, <=20 evidence/5MiB.
-Types, boundaries/research, artifact integrity and staged size.
-M398 seven native controls, source grammar/duplicate support, exact repeat/
-restore/rollback and old0.176 carry retained: production is byte-unchanged.
-No redundant reruns absent a new failure or change.
+# Current work — M400 / observer-specific identity belief
+Family12.12 completion remains authorized. M399 self-motivation gate passed.
+## Observable capability
+Two passive observers may disagree with the focal self-concept from their own
+permitted reports, and correct a mistaken view after later actual evidence.
+No autonomous partners, new owner, scheduler, stand-alone factory or UI.
+## Contracts and files
+ASSEMBLED_OBSERVER_IDENTITY_CONTRACT.md0.179 written first.
+selfBelief, model, inputs, execution, performance, state, character, traceBinding;
+one observer test (nine production/test files maximum planned, hard cap12).
+Extend1000/5 holder keys under existing knowledge authority; old self key preserved.
+Original Identity Belief contract, MEC015..019/022, EXP011/012/P3-009 retained.
+RO009/010/014 activated for this source/consumer boundary; other debts conditional.
+## Comparison
+Current M398 four-opportunity nonsocial A/B fixture, body10/rate0, seed0.
+Self actual, observer1 Opposite, observer2 Neutral; goal+1, self motive inactive.
+Require self1 vs observer-1 and known0; Absent observer remains unknown.
+Correction switches observer1 to Actual at3, yielding changed later appraisal
+without rewriting its earlier report. Goal-only change at4 leaves history fixed.
+Self visibility/private-hidden variations leave observer safe views equal.
+Blind observers seed0 vs2 stay unknown despite different actual source biography.
+Pressure/trivial controls yield no evidence. Every positive appraisal must be live.
+Current self-active/no-observer carry matches0.178 state/output and trace apart
+from model/run IDs. Mean/appraisal original kernels and rejected alternatives
+checked on the admitted safe histories; no current production factory dispatch.
+## Checks and budgets
+Exact repeat, restore at2 and remaining continuation, rollback at common140.
+Foreign holder/target, malformed context, unauthorized observer and admission
+negatives; no same-instant learning consumption; old source atoms remain focal.
+<=3 capabilities, <=12 production/test files, <=20 evidence files/5MiB.
+One job, <=600s/command, <=1800s cumulative; split before limits, no extensions.
+Types, boundaries/research, source/artifact integrity, staged size.
 ## Done
-PASS only after all16 arms and strict cause/source gate pass on pinned code.
-Then continue observer disagreement, cross-context persistence/adaptation/recovery
-and the full eight-clause Family12.12 gate. No breadth before this gate.
-E112/P15/N2/U3=132;12/15 accepted families; final whole-candidate replay remains.
+PASS when native disagreement/correction and all boundary/preservation gates pass.
+Then current cross-context identity, persistence, adaptation/recovery and full
+eight-clause family gate. E112/P15/N2/U3=132;12/15 accepted families unchanged.
 | Registry | Current count |
 |---|---|
-| Research obligations | **0 active / 18 conditional / 0 unowned** |
-
-M399 full fixed-cohort gate PASS:3/8 probability changes, five nulls retained.
-Family12.12 remains open; see ASSEMBLED_CHARACTER_M399_RESULT.md.
+| Research obligations | **3 active / 15 conditional / 0 unowned** |
