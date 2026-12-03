@@ -1,70 +1,57 @@
-# Current work — M395 complete / Family12.11 continues
+# Current work — M396 / complete Family12.11
 Owner delegates full Family12.11 completion under bounded self-approval.
-M393/M394 supply distinct lenses and linked incident appraisal; full family open.
+M393–395 qualify lenses, incident correction, familiarity/valence and reliance.
 ## Bounded card
-Three capabilities: (1) familiar appearance independent of own experienced valence,
-(2) commitment history changes ordinary entrust-role choices,
-(3) current comfort affects its own role independently of trust.
-No new state owner, memory store, scheduler, RNG, factory or autonomous target.
-Existing episodic346 appearance memories and C1 PartialMax familiarity are reused.
-Existing own848/1 journal carries perceived outcome units. Source110/C1/127/140,
-subsequent raw80 receiving, current cue10. No direct belief writes.
-Fixed laws: FamiliarValence Split, mean((benefit-harm)/2), trust commitment mean,
-comfort1-current threat. All prior relationship/attachment/incident laws unchanged.
-Engineering defaults, no superiority verdict or member-specific law/tuning.
-## Contract and files
-Successor0.176 optional slot20 valence tag; earlier declarations remain unchanged.
-Add optional outcome units to own detail only, same owner/journal/cap.
-All source world units stay privileged; participation and opportunity/access required.
-Valence-only role raw signed valence through unchanged consolidated reasons.
-Declare ordinary content action roles, never choose a psychological pipeline.
-<=12 production/test files; relationship/execution,socialExecution,encounter,model,
-state,inputs,traceBinding and one focused fixture/test, attachment only if needed.
-Consult P3-007/008/009/012, MEC004/008..010/012..016/022; preserve017..020.
-## Predeclared comparisons
-Body10/rate0, seed0, normal A/B tasks with equal importance/urgency1, garden later.
-Contact scene: repeated matching perceived features with neutral0/0, beneficial2/0,
-adverse0/2 outcomes. Same familiarity, different own valence and actual choice law.
-Partial/changed appearance cannot change valence; other recognized target can look
-familiar without owning the original person's outcome history. Witness/absent
-opportunity/denied/hidden controls; no fabricated likeness or identity from familiarity.
-Entrust/approach scene: fulfilled then failed commitment versus reversed history,
-fixed current threat; new irrelevant observation must preserve opportunity mean.
-Change only current perceived threat for the comfort consumer. Full original
-RELIANCE_HISTORY and FAMILIAR_VALENCE programs mapped to real admitted operators.
-All variants are preserved controls; same Split/reference laws in both content scenes.
-Actual appraisals/reasons live before every behavioral gate; use production
-distributions or automatic choices, never diagnostic Auto fractions as dice.
-Whole later-view hidden/denied privacy, exact repeat/continuation, owned rollback,
-malformed/foreign/bootstrap rejection, current0.175 whole-save carry.
-## Budgets and completion
-One job;600s/command,1800s cumulative;20 evidence files/5MiB; split before limits.
-Card/formal committed before code. Types,boundaries,research,index-size; frozen
-source/archive preservation. No broad unaffected regression or verifier expansion.
-Done: three declared connections and original correspondences/preservation pass.
-Then current attachment/grief and complete ten-clause review, without unrelated work.
-11/15 accepted pins and E103/P19/N2/U8 remain until full family acceptance.
+Three capabilities: dependence history creates attachment; fallible future-contact
+belief separates grief from reunion; all ten family clauses coexist on current0.176.
+One character/model/state/scheduler/trace/save. No production change planned.
+Existing own848/1 and person810/1 journals, C1 recognition and episodic346.
+Reference laws fixed: LatestInteraction, SplitLenses, LinkedLatest, LinkedViolation,
+FamiliarValenceSplit, DependenceHistory and HistoryAndFuture; no tuning/variants.
+Consult P3-007/008/009/012 and MEC004/008..010/012..016/022;017..020 unreduced.
+RO014/016 active until full family review; other debts retain scoped conditions.
+## Contracts and scope
+Rules/registry0.176 and REL_VALENCE declaration in every new native scenario.
+Earlier0.174/175 grammar is historical carry only. All current operators coexist.
+<=3 test files, zero production edits unless diagnosed/versioned before repair.
+Same ordinary contact/reunion A and keepsake B; lens roles bind content actions,
+never substitute a runtime or change reference laws.
+All16 original ATTACHMENT and22 GRIEF programs run unchanged; compare admitted
+history/future/bond/missing/loss/reunion at every prefix and both observers.
+Original expected-support/current-utility fields remain explicit comparator operands;
+no claim that current body/task motives numerically equal the fixed-base probe.
+All original model variants, Goal2, oracle/no-learning and failed controls preserved.
+## Predeclared native scenes
+Body10/rate0, seed0, equal A/B importance/urgency1; garden begins later.
+Three ordinary recognized social encounters at1..3; repeat source2's eligible
+perceptual role at3 so report correction is perceived, not written into belief.
+Support opportunities1/2 give units2 and successful resolution under demand.
+Compare unable-unaided versus equally beneficial self-sufficient experience,
+one support, absent future report, permanent0/temporary2/uncertain1 future report2,
+perceived correction3, foreign-target correction3, missing cue, practical substitute.
+Current absence with alternative true/demand false isolates retained attachment.
+Own participation/access and C1 binding required; no learned bootstrap.
+Hidden/denied changes retain complete later safe views.
+Current affection/respect contrast and incident cause/intent2x2 use the same
+full0.176 declaration with normal role bindings, neutral support/future channels.
+These are current coherence checks, not another law or per-member configuration.
+Every behavioral comparison first checks live appraisal and ordinary reasons.
+Use actual decision probabilities/Auto outcomes, not unmatched sampled winners.
+## Preservation / completion
+Main exact repeat and prefix2 restore through all successors/quiescence.
+Current owned rollback, malformed/foreign and fresh-clock learned-state rejection.
+M395 unchanged production witnesses remain valid; current full-tag lens/incident
+receiving closes the impact from its new full-claim appearance query.
+Ten-clause table must cite current receiving, original correspondence, controls,
+classified phase/representation/interaction differences and remaining scope limits.
+Only after all pass: Family12.11@0.176 accepted; update exact132-clause totals,
+12/15 version-scoped families, and discharge bounded RO014/016 triggers.
+Final21-member candidate replay and remaining families stay open. No UI/Campaign4.
+## Budgets
+One job,600s/command and1800s cumulative; native cohorts <=8 cases per command.
+20 evidence files/5MiB; split before limits; retain failed/corrected evidence.
+Types,boundaries,research,index-size; verify payloads and original source preservation.
+Commit card before tests. Passing gates end verification, no broad reruns.
 | Registry | Current count |
 |---|---|
 | Research obligations | **2 active / 16 conditional / 0 unowned** |
-
-Entrust baseline has no permitted safety cue; threat/calm supply the isolated comfort
-contrast with unchanged entrust/approach role declarations. Contact scene uses the
-valence role; all scenes compute the same fixed reference laws in one runtime.
-
-Diagnosed neutral failure: M154 intentionally avoids double encoding full claim plus
-appearance, but familiarity reads only appearance imprints. The full retained claim
-already has the five permitted C1 facets; this is a receiving gap, not absent evidence.
-Amend before repair: current valence admission reads a transient appearance projection
-of the existing full claim episode, retaining actual state-read provenance and its
-original acquisition/source IDs. No duplicate slot, stored copy, fragmentation change
-or invented fidelity. Older declarations remain exact. Add memory.ts/runtime.ts;
-10 production+1 test files, budgets unchanged. RO007/017 current query triggers active.
-Appearance-only and cross-target probes occur at eligible source2 (source3 inherited
-MissingRole). Other-target probe is nonparticipating and has no outcome opportunity.
-Retain the unchanged neutral failed receipt; repair that exact scene first.
-Repair attempt caught a parameter attached to the state wrapper instead of execution;
-move it to the execution signature. Diagnostic preserved; no law/fixture change.
-The13-case batch reached600s after12 completed receipts; only calm was unfinished.
-Retain the timeout; run calm and final preservation gates without rerunning passes.
-M395 passed; result records all gates, repairs and exact scope. Next M396 family gate.
