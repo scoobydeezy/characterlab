@@ -54,3 +54,13 @@ probability change; unmatched sampled winners cannot establish causality.
 Neither this package nor the full cross-context gate alone accepts Family12.12.
 The separately retained enacted-coercion source connection and full eight-clause
 reconciliation remain. RO009/010/013/014/017/019/020/021 retain broader limits.
+
+## Admission amendment before revised fixture — M404
+The inherited third action is mental reappraisal, not physical attendance. Preserve
+it and the zero-request withholding action. Successor0.181 admits up to five actions
+through the existing parameterized admission/actuator/procedure/arbitration boundaries;
+old versions retain four. The native fixture adds one physical attendance action and
+its instruction/procedure. The third task offers attendance and existing reappraisal;
+A/B retain their existing routes. No new factory, owner, law or state family.
+The failed physical-move admission is retained as evidence that mental execution cannot
+be silently relabeled. Budget and full cross-context/family gates remain unchanged.

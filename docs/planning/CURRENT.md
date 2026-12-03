@@ -16,10 +16,10 @@ reference dice/laws and age inputs retained. Initial1/2 are insignificant setup.
 Custody3/7, Disclosure5/9 acquire; held-out Appointment11 is insignificant probe.
 All later scheduled settlements retained (settle cap64 is failure, not truncation).
 Existing contact-one moves a parcel to beneficiary; contact-two delivers an actual
-learned person claim through the shared communication path; third existing action
+learned person claim through the shared communication path; new physical attendance action
 moves the actor's declared physical carrier to meeting place. Preserve other effects.
 Entrust/reset parcel via existing world source at2/6. No autonomous partner.
-Keep original inputs except explicit calendar/domain/communication/meaning mappings;
+Keep original inputs except declared calendar/domain/communication/meaning mappings;
 A/B deadlines20, third task active11/deadline20; third task has the same admitted
 4..6 criterion as A/B. All actual candidates/background goals remain in comparisons.
 Controlled expected fulfillment maps each candidate to1 or0; unavailable meaning or
@@ -36,6 +36,9 @@ Before behavior assert live compared appraisals, actual choice, prior-history re
 unchanged unadapted meaning under feedback and frozen old qualification bytes.
 Original SharedMeaning/SeparateContext/NoFeedback/Graded/Frequency/Refold retained;
 exact captured-input decision analysis may prove probability change under fixed dice.
+Fixture corrections retained: action-body coverage is a set; third action is mental.
+Self-amendment: allow five actions in0.181; add physical attendance, retain mental
+reappraisal/withholding. Third task plans attendance/reappraisal; other tasks unchanged.
 ## Budget/done
 <=3 capabilities, <=12 production/test files, <=20 evidence files/5MiB raw;
 <=600s/command and1800s total, one job. Types/boundary/research/artifacts/Git size.
