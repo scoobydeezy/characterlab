@@ -1,46 +1,52 @@
-# Current work — Family12.10 complete
-The character now keeps uncertain, revisable models of disposition, intention,
-wrongdoing, goals, reputation and another person's knowledge. Those models feed
-ordinary appraisal and actual communication. Two passive observers can independently
-misunderstand and correct their models of the continuing character.
-
-Owner2026-12-03 delegated full12.10 under bounded self-approval. Completed M392,
-production d2c8f783, rules/registry0.173; no production change during qualification.
-[M392 result](ASSEMBLED_CHARACTER_M392_RESULT.md) records all eight clause decisions,
-original model/case correspondence, timing adaptations and preserved alternatives.
-M389–391 supplied the native receiving; M392 finished persistence, contested privacy,
-current observer carry and goal-only appraisal. No active implementation package.
-
-Acceptance:11/15 families, E103/P19/N2/U8=132;21/21 members mapped.
-Nine older family pins remain0.167, Family12.9 remains0.169, Family12.10 is0.173.
-These are version-scoped acceptances, not a complete current-candidate replay.
-Full21-member/fifteen-family final-candidate replay and classification remain open.
-
-Next recommended integration: Family12.11 relationships and attachment, preserving
-own relationship history versus person belief and the original qualified controls.
-No next package started; consult its exact clauses/mappings before a bounded card.
-Families12.12,12.13 and12.15 also remain open.
-
-One shared model/state/scheduler/trace/save; no Campaign3 factories in production.
-Keep Campaign0 foundations and Campaign1 evidence boundaries; frozen controls remain.
-Reference laws are engineering defaults, not superiority verdicts or reductions.
-Source trust/correlation, natural mental-state recognition, deeper recursion and
-autonomous peers are not implied by this finite controlled-participant acceptance.
-No UI, Campaign4, publishing or whole-assembly acceptance.
-
-RO014's current12.10 trigger returns CONDITIONAL, not CLOSED. Broader debts remain.
+# Current work — M393 / distinct relational appraisals
+Owner delegates full Family12.11 completion under continuing bounded self-approval.
+Baseline abce0142; production d2c8f783/0.173. Full family is NOT accepted yet.
+## Bounded card
+Observable capabilities: (1) affection/respect/trust/comfort remain independent,
+(2) acquired relational evidence changes ordinary native standing/reasons,
+(3) own participation/person evidence stay separate under recognition and privacy.
+Clauses12.11-1/2/3 and dependency for9; later correction, betrayal, familiarity,
+attachment/loss carry, specificity and final ten-clause reconciliation remain required.
+Do not stop at this package or add unrelated breadth.
+Reference SplitLenses from REL_DIMENSIONS_PUBLIC_CONTRACT0.1, fixed before code:
+min(own assistance/4,1); mean task successes; mean own fulfilled opportunities;
+one minus current perceived threat. Engineering default/no superiority verdict.
+Keep SingleScore, PersonOnly, NoRetention, TruthOracle and modifier-disabled controls.
+Existing LatestInteraction/DependenceHistory/HistoryAndFuture laws remain unchanged.
+Port under new0.174 admission; old declarations retain exact previous behavior.
+Extend existing848/1 relationship and810/1 person journals, not parallel stores.
+Rich encounter110->C1/recognition127->owned140 appends safe detail fields.
+Current safety uses the existing permitted cue10; no hidden world input to cognition.
+Only acquired task opportunities inform respect; witnesses acquire no own assistance
+or commitments. Missing opportunities remain unknown, not adverse samples.
+Four declared action roles consume their corresponding lens at existing raw80:
+2*lens-1 with actual observation provenance, bounded once by existing reasons.
+No standalone factories, alternate scheduler, stored derived lens, new RNG or UI.
+## Predeclared comparisons
+Current native body10/rate0, seed0, ordinary tasks, goal importance/urgency1.
+Two recognized incident observations: gift2, task failure, fulfilled commitment;
+current threat true -> affection1/respect0/trust1/comfort0.
+Gift-only0, task-only success, fulfillment-only failure and threat-only false
+must selectively change the corresponding lens and eligible reason contribution.
+Witness/denied/unknown and target controls preserve owner and missingness distinctions.
+Actual offered alternatives/reasons must be live before consumer comparisons;
+use exact captured production distributions if sampled choices coincide.
+Hidden truth changes alone must preserve complete later observer-safe state/output/trace.
+Original finite kernel and fixture comparisons remain controls, not native coverage.
+Repeat, restore an acquired prefix/all later saves, injected shared140 rollback,
+malformed/foreign/learned-S0 negatives, empty-declaration0.173 whole-save carry.
+## Files / budgets / failure risks
+<=12 production/test files: relationship,relationshipExecution,social,socialExecution,
+encounter,attachment,embarrassment,model,state,inputs,traceBinding and one focused test.
+Formal0.174 contract and this committed card precede code. No other source edits.
+One job;600s/command,1800s cumulative;20 evidence files/5MiB; split before limits.
+Risks: old row lengths, duplicate receipt semantics, lost embarrassment/attachment
+operands, source leakage, overlap of provenance and standing saturation.
+Checks: focused native/pure/original controls; types,boundaries,research,index-size;
+exact archives and frozen dependency preservation. No unaffected full-suite rerun.
+Done: declared native connection and owner/privacy/persistence gates pass;
+record exact unfinished family comparisons and immediately continue next bounded package.
+11/15 accepted pins and E103/P19/N2/U8 unchanged until whole-family review.
 | Registry | Current count |
 |---|---|
-| Research obligations | **0 active / 18 conditional / 0 unowned** |
-
-M392:6 test/fixture files; no production/formal edits; one validation job at a time,
-600s per command/1800s cumulative cap, no extension;20 files/5MiB evidence cap.
-Exact repeats/restores, atomic rollback, whole-view privacy including7 actual draws,
-source admission, all72 original reference programs/317 prefixes/two observers,
-ten native observer controls and opposite-goal native appraisal pass.
-These72 are original control runs/operator correspondence, not72 assembled replays.
-Types/boundaries/research/index-size and archive checks are in M392_CHECKS.txt.
-The hidden-commitment setup failure, correction and dependent failure are preserved.
-M391's prior budget split, evidence-only8MiB amendment and all earlier failures remain.
-M392 observer JSON is losslessly archived in the existing manifest; original paths/
-hashes remain. Run evidence:restore after cloning before research/replay.
+| Research obligations | **2 active / 16 conditional / 0 unowned** |
