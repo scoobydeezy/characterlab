@@ -1,0 +1,39 @@
+# Assembled self-concept motivation — M397
+Version: assembled-character0.177 / assembled-self-motivation/0.1-candidate.
+Owner2026-12-03 delegated full Family12.12 completion and local comparison repairs.
+Architecture15.1–15.5 permits self-concept influence while preserving earned
+identity, belief and acquired disposition. This is an engineering integration
+default, not a superiority verdict or a new psychological qualification law.
+
+Registry slot23 retains [assembled-self-belief/0.1] for inert compatibility.
+Successor declaration [assembled-self-motivation/0.1, task] binds exactly one
+admitted task to an identity-affirmation goal. It cannot also be a reappraisal
+or social-inference task; those own their existing motive calculations.
+Successor SELF_CONTEXT is [assembled-self-motivation/0.1, visible, goal, active],
+where visible/active are booleans and goal is +/-1. Old declarations accept only
+old contexts. The active flag declares a current goal, not a learning/probe mode.
+
+Learning remains actual accepted qualification -> permitted signed self report
+-> Mean at knowledge owner1000/5 in common140. No authored initial self belief.
+Phase50 appraises strictly earlier history: p=(1+mean)/2; adverse=1-p for goal+1,
+p for goal-1. Unknown stays unknown. Existing SplitExposure output unchanged.
+Phase60, only for an active successor goal and its selected task, replace the
+ordinary task motive with adopted importance I times adverse. A known satisfied
+goal legitimately gives zero; unknown evidence supplies no self-concept motive.
+Inactive context leaves ordinary task motivation unchanged. Other tasks remain
+unchanged. Importance comes from existing373/3 with an actual read declaration.
+Normal raw meaning, reason compilation, arbitration and execution consume this
+motive. There is no extra standing bonus, second reason, private415 lookup or
+disposition1503 lookup in the self-concept consumer. Actual appraised self history
+and actual importance support are disclosed in the trace. Disposition/identity
+continue their existing separate receiving paths; controls isolate the new goal.
+
+The existing current-goal replacement convention is retained from reappraisal:
+no selected task or unknown/zero strength yields no motive row for that task.
+Full current task appraisal and known self appraisal are liveness prerequisites
+for a claimed positive comparison. Unknown/inactive cases are negative controls.
+No schema/state owner change, current-lane learning, RNG change, alternate runtime,
+law tuning or historical control mutation. Original Mean/Latest/NoLearning/
+StandingAlias/PrivateOracle comparisons and failed scenarios remain preserved.
+RO009/010 are activated only for the named new consumer; broader claims remain
+conditional. Family acceptance requires the remaining12.12 clauses independently.

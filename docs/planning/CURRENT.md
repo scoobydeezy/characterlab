@@ -1,38 +1,44 @@
-# Current work — Family12.11 accepted / M396 complete
-Family12.11 relationships and attachment is accepted on assembled0.176.
-All ten pinned clauses have current shared-character receiving evidence.
-Owner delegated completion under bounded self-approval; no law selector changed.
-Production08fa06e4; M396 adds one test file and no production/formal code.
-[Result](ASSEMBLED_CHARACTER_M396_RESULT.md) records the clause table and scope.
-## What now works
-Distinct affection/respect/trust/comfort; familiarity independent of liking;
-prior promise/failure/intent/control and later attribution correction;
-reliance after commitment history; meaningful dependence, grief and reunion.
-Own848/1, person810/1 and episodic346 remain shared owners in one runtime.
-M395 repaired familiarity reading retained full claim appearance without a second
-memory slot or invented fidelity. M396 verifies all new lenses on the full tag.
-Twenty native scenarios,38 unchanged attachment/grief programs/288 prefixes,
-whole safe-view privacy, target isolation, exact repeat/restore/rollback pass.
-M393–395 supply the remaining original comparisons and preserved counterexamples.
-Fixed reference laws; ordinary content roles/evidence vary, never psychology routes.
-## Acceptance and limits
-E112/P15/N2/U3 =132;12/15 families accepted at recorded versions.
-Current12.11@0.176 joins12.9@0.169,12.10@0.173 and the earlier0.167 family pins.
-The21 corpus members/15 families/132 clauses remain unchanged.
-Families12.12,12.13,12.15 and final whole-candidate21-member replay remain open.
-Controlled reports/passive participants do not qualify autonomous social partners.
-RO014/016 bounded triggers return CONDITIONAL; broader debts remain.
-No whole-assembly acceptance, reduction, UI or Campaign4 authorization follows.
-## Next direction
-Family12.12 identity and disposition; prepare its bounded card before implementation.
-Keep the same single-model/state/scheduler boundaries and self-approval discipline.
-No speculative audits, browser qualification, verifier chains or new framework.
-## Verification and preservation
-M396: <=3 capabilities;1 test file;3 substantive JSON receipts/2,319,701 bytes
-plus artifact index; no1800s verification or600s command-budget extension.
-Types, boundary/research/index-size and lossless artifact checks recorded in result.
-M393–395 archives and original sources preserved; large receipts restore through
-the existing manifest. Passing checks end verification.
-| Registry | Current count |
-|---|---|
-| Research obligations | **0 active / 18 conditional / 0 unowned** |
+# Current work — M397 / Family12.12 identity motivation
+Family12.11 remains accepted at0.176; Family12.12 is in progress.
+Owner2026-12-03 authorizes full12.12 completion under bounded self-approval.
+## Capability and boundary
+M397 connects learned self-belief to an explicit current identity goal through
+ordinary task motivation, reasons and arbitration. No new identity accumulator.
+Architecture15: earned identity415, self-belief1000/5, disposition1503 stay separate.
+Targets BRIEF-12.12-5; remaining seven clauses require their full family gate.
+One model/state/scheduler; no UI, autonomous peers or corpus reduction.
+## Contract and files
+Before code: ASSEMBLED_SELF_MOTIVATION_CONTRACT.md, rules/registry0.177.
+Production: selfBelief.ts, model.ts, inputs.ts, execution.ts, traceBinding.ts.
+Tests: assembledSelfMotivation.test.ts (one file; <=12 total).
+Old0.176 and older SELF declarations preserve their behavior.
+Existing Mean/SplitExposure, Threshold/SharedMeaning and Ramp laws unchanged.
+MEC004/012..019/022, P3-009/010 and EXP011/012 remain port/control/corpus.
+RO009/010 triggered for this bounded new consumer; original controls retained.
+## Predeclared comparison
+Full0.176 neutral relationship fixture upgraded to0.177; fixed seed0 initially,
+then fixed0..7 if required to expose ordinary unresolved choices (no seed search).
+Tasks A/B remain nonsocial; existing live perception/body declarations retained.
+Actual significant voluntary expressions at opportunities1..3 feed self learning;
+probe4 is insignificant. No authored belief, trait or contribution.
+At probe compare active goal+1 versus-1 with identical acquired history.
+Also active versus inactive goal and absent self reports; unknown is not zero.
+The task bound to the goal is A; importance remains its actually adopted value.
+Known live self and task appraisal precede any positive behavioral comparison.
+Capture actual motive/reasons/decision; exact production arbitration enumeration
+may establish probability change without requiring changed sampled winner.
+No acquisition feedback from the new goal; it activates only at probe4.
+## Checks and risks
+Native acquisition/consumer, inactive/unknown, hidden-truth, repeat/restore,
+rollback and invalid admission; original identity-belief appraisal controls.
+Old0.176 carry checks semantic no-impact; no frozen dependency edits.
+Types, boundary, research and git-size; only affected checks, one job at a time.
+<=600s/command, <=1800s cumulative; <=20 evidence files/5MiB.
+Split subsequent observer/cross-context/current-family qualification before limits.
+Failures retained; amendments recorded before rerun; no calibration/seed tuning.
+## Done
+PASS only with live learned belief changing actual motivation and decision odds,
+unknown/privacy/continuation controls and exact original-kernel comparisons.
+A package pass does not accept12.12; continue bounded packages to all eight clauses.
+Current denominator E112/P15/N2/U3=132;12/15 version-scoped families accepted.
+Final21-member whole-candidate replay remains required.
