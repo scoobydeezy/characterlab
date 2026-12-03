@@ -37,3 +37,29 @@ law tuning or historical control mutation. Original Mean/Latest/NoLearning/
 StandingAlias/PrivateOracle comparisons and failed scenarios remain preserved.
 RO009/010 are activated only for the named new consumer; broader claims remain
 conditional. Family acceptance requires the remaining12.12 clauses independently.
+
+## Successor0.178 — M398, source and unfiltered-meaning repair
+The0.177 candidate was not accepted: mixed self beliefs exposed an ordinary-priority
+provenance assumption. Preserve its failures and code checkpoint3d63649a.
+Rules/registry0.178 uses self-motivation/0.2; exact Mean and I*adverse unchanged.
+The replaced task is excluded from ordinary-priority provenance only while its
+self goal is active. Other tasks retain the existing strength-association checks.
+Its motive-generating signals carry the actual adopted importance receipt399/2
+and each actually consumed safe self observation as399/3, all with weight1.
+399/3 has fields1=unsigned4,2=the complete admitted six-field SELF_OBS value.
+It is not an ObservationRef237, qualification atom, minted occurrence or private
+standing identifier. Source coverage/repeated-description laws remain unchanged.
+Authentic producer association, selected-task and exact strength are checked.
+The trace discloses original/current motive, safe prior history, importance and raw
+before/after values. Decoding this atom never grants learning/source authority.
+
+Keep the ordinary pre-self motive output in the current instant's transaction.
+At raw generation, recover unfiltered meaning using that output and the actual
+current candidate options through the unchanged rawSignalOutput pure kernel.
+The actual role1 strength remains self-derived. Formation, expression and later
+qualification receive the unfiltered meaning; self pressure cannot relabel what a
+choice meant. No history rewriting, new state, scheduler or RNG. If another owner
+has removed a candidate, the actual current options still govern the projection.
+An inactive self goal leaves both ordinary sources and meaning unchanged.
+Old0.176 remains an exact inert carry;0.177 remains the recorded unaccepted
+candidate. No frozen historical model, source or accepted comparison is altered.
