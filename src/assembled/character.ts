@@ -1,10 +1,12 @@
+import {selfPath,selfBelief,SELF_APPRAISAL,IDENTITY_VIEW} from './selfBelief';
+import {qValue} from '../campaign2/cognitiveMath';
 // assembled-character-model/0.1-candidate: bounded successor of cognitiveFactory at db0ca7a8.
 /** task-cognitive-model-profile/0.1-candidate: data-only public boundary.
  * Restore executes the complete accepted prefix and retains that replay's private
  * associations and RNG ledger. Neither can be supplied by callers or decoded from
  * psychological records as an alternative authority.
  */
-import {canonicalEncode as enc,list} from '../substrate/canonicalEncoding';
+import {canonicalEncode as enc,list,text,signed,type CanonicalValue} from '../substrate/canonicalEncoding';
 import {restoreRunIdentity} from '../substrate/identity';
 import {SaveContractError} from '../substrate/persistence';
 import {failureDiagnosticValue} from '../substrate/trace';
@@ -43,6 +45,9 @@ export async function createCharacterRun(handle:CharacterModel,input:{initialSta
  const state=component.initialState(data.initialState),inputs=await compileCharacterInputs(model,component,data),runtime=createCharacterRuntime(model,component,inputs,state);
  let committedTraceCount=0;
  const run=Object.freeze({async settleNextInstant(){const result=await runtime.settleNextInstant();if(result===undefined)return false;committedTraceCount+=result.traceContributions.length;return true;},snapshot(){const s=runtime.snapshot();return Object.freeze({clock:s.clock,status:s.status,state:enc(s.state.canonicalValue()),outputs:enc(list(s.outputs)),trace:enc(list(s.committedTrace))});},
+  identityBeliefView(holder:CanonicalValue){const C=component.tasks[0].character;if(!model.selfBeliefEnabled||![C,...model.identityObservers].some(h=>key(h)===key(holder)))invalidModel('unknown identity belief holder');
+   const s=runtime.snapshot(),b=selfBelief(component.stateModel.read(s.state,selfPath(C,holder)).value,C,model.timeLimit,holder),app=s.outputs.filter(v=>typeof v!=='boolean'&&v.kind==='list'&&v.items.length===8&&typeof v.items[0]!=='boolean'&&v.items[0].kind==='text'&&v.items[0].value===SELF_APPRAISAL&&key(v.items[1])===key(holder)).at(-1);
+   return enc(list([text(IDENTITY_VIEW),holder,C,signed(s.clock),list(b.history),b.mean?qValue(b.mean):list([]),app??list([])]));},
   decisionHistory(){const s=runtime.snapshot();return enc(decisionHistoryView(s.outputs,s.committedTrace));},
   decisionPresentation(){return enc(decisionPresentationView(runtime.snapshot().outputs));},
   save:()=>runtime.save(model.modelIdentity,inputs.runIdentity),runIdentity:()=>inputs.runIdentity.canonicalBytes.slice(),diagnostic(){const d=runtime.diagnostic();return d?enc(failureDiagnosticValue(inputs.runIdentity.value,d)):undefined;}});
