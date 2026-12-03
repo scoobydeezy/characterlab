@@ -1,5 +1,5 @@
-# Current work — M403 / longer identity history on repaired receiving
-Continue full Family12.12 under self-approval. [M402 PASS](ASSEMBLED_CHARACTER_M402_RESULT.md),
+# Current work — M403 complete / cross-context meaning next
+Continue full Family12.12 under self-approval. [M403 PASS](ASSEMBLED_CHARACTER_M403_RESULT.md),
 production4ebe6204/rules0.180. M401 failures/results remain preserved at0842b8d0.
 ## Capability
 An established self-belief can survive one contrary act; later authentic biography
@@ -31,7 +31,9 @@ Check original history/kernel controls only where this test changes an invalidat
 ## Done
 PASS only after all8 retained trajectories, persistence/reversal and continuation gates.
 Then native cross-context meaning plus the complete eight-clause/original comparison
-reconciliation remain before Family12.12 acceptance. No UI or whole-candidate acceptance.
+reconciliation remain before Family12.12 acceptance. Enacted refusal-cost learning
+also remains: M30 supplied pressure does not replace that M15/U2 connection.
+No UI or whole-candidate acceptance.
 E112/P15/N2/U3=132;12/15 version-scoped families accepted.
 | Registry | Current count |
 |---|---|

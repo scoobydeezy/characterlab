@@ -1,0 +1,107 @@
+
+COMMAND npx vitest run src/test/assembledIdentityHistoryCurrent.test.ts -t "identity403 history [01]$" --bail 1
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledIdentityHistoryCurrent.test.ts', '-t', 'identity403 history [01]$', '--bail', '1']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledIdentityHistoryCurrent.test.ts (76 tests | 74 skipped) 411637ms
+   ✓ identity403 history 0 283635ms
+   ✓ identity403 history 1 128001ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 74 skipped (76)
+   Start at  16:53:58
+   Duration  476.49s (transform 3.72s, setup 0ms, collect 64.33s, tests 411.64s, environment 0ms, prepare 122ms)
+
+
+EXIT 0; 477.233s
+
+COMMAND npx vitest run src/test/assembledIdentityHistoryCurrent.test.ts -t "identity403 history [23]$" --bail 1
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledIdentityHistoryCurrent.test.ts', '-t', 'identity403 history [23]$', '--bail', '1']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledIdentityHistoryCurrent.test.ts (76 tests | 74 skipped) 276389ms
+   ✓ identity403 history 2 144167ms
+   ✓ identity403 history 3 132221ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 74 skipped (76)
+   Start at  17:02:05
+   Duration  341.64s (transform 3.64s, setup 0ms, collect 64.75s, tests 276.39s, environment 0ms, prepare 126ms)
+
+
+EXIT 0; 342.179s
+
+COMMAND npx vitest run src/test/assembledIdentityHistoryCurrent.test.ts -t "identity403 history [45]$" --bail 1
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledIdentityHistoryCurrent.test.ts', '-t', 'identity403 history [45]$', '--bail', '1']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledIdentityHistoryCurrent.test.ts (76 tests | 74 skipped) 273806ms
+   ✓ identity403 history 4 138804ms
+   ✓ identity403 history 5 135000ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 74 skipped (76)
+   Start at  17:08:03
+   Duration  339.33s (transform 3.74s, setup 0ms, collect 64.79s, tests 273.81s, environment 0ms, prepare 335ms)
+
+
+EXIT 0; 340.337s
+
+COMMAND npx vitest run src/test/assembledIdentityHistoryCurrent.test.ts -t "identity403 history [67]$|identity403 persistence and reversal gate" --bail 1
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledIdentityHistoryCurrent.test.ts', '-t', 'identity403 history [67]$|identity403 persistence and reversal gate', '--bail', '1']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledIdentityHistoryCurrent.test.ts (76 tests | 73 skipped) 282677ms
+   ✓ identity403 history 6 145057ms
+   ✓ identity403 history 7 137605ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 73 skipped (76)
+   Start at  17:18:04
+   Duration  349.04s (transform 3.67s, setup 0ms, collect 65.86s, tests 282.68s, environment 0ms, prepare 122ms)
+
+
+EXIT 0; 349.565s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 26.161s
+
+COMMAND verify M403 all nested payloads and exact gzip archive round-trip
+PASS 337 payloads; 1690705 raw bytes; 21455096 decoded; archive 1061795 bytes
+EXIT 0; 0.106s
+
+COMMAND npm run check:boundaries
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.413s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4461}
+
+EXIT 0; 3.9s
+
+COMMAND npm run check:git-size
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.772s
