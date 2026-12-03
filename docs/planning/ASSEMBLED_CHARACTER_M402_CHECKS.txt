@@ -1,0 +1,193 @@
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 26.885s
+
+COMMAND npx vitest run src/test/assembledFinalFormation.test.ts -t "identity402 actual raw regression|identity402 cohort [0-3] "
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledFinalFormation.test.ts', '-t', 'identity402 actual raw regression|identity402 cohort [0-3] ']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+
+EXIT 1; 33.721s
+
+Stopped initial collection after33.721s: test review caught missing extended-time version suffix and unsupported Q.negate helper before native execution. Replaced with exact suffix and ZERO.subtract; no scenario/production change.
+
+COMMAND npx vitest run src/test/assembledFinalFormation.test.ts -t "identity402 actual raw regression|identity402 cohort [0-3] " --bail 1
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledFinalFormation.test.ts', '-t', 'identity402 actual raw regression|identity402 cohort [0-3] ', '--bail', '1']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledFinalFormation.test.ts (71 tests | 62 skipped) 351613ms
+   ✓ identity402 cohort 0 full 46360ms
+   ✓ identity402 cohort 0 partial 44444ms
+   ✓ identity402 cohort 1 full 44121ms
+   ✓ identity402 cohort 1 partial 43081ms
+   ✓ identity402 cohort 2 full 43225ms
+   ✓ identity402 cohort 2 partial 43369ms
+   ✓ identity402 cohort 3 full 43272ms
+   ✓ identity402 cohort 3 partial 42893ms
+   ✓ identity402 actual raw regression 846ms
+
+ Test Files  1 passed (1)
+      Tests  9 passed | 62 skipped (71)
+   Start at  16:21:59
+   Duration  420.21s (transform 3.97s, setup 0ms, collect 68.01s, tests 351.61s, environment 0ms, prepare 175ms)
+
+
+EXIT 0; 420.772s
+
+COMMAND npx vitest run src/test/assembledFinalFormation.test.ts -t "identity402 cohort [4-7] |identity402 belief cause gate" --bail 1
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledFinalFormation.test.ts', '-t', 'identity402 cohort [4-7] |identity402 belief cause gate', '--bail', '1']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledFinalFormation.test.ts (71 tests | 62 skipped) 338894ms
+   ✓ identity402 cohort 4 full 44729ms
+   ✓ identity402 cohort 4 partial 41928ms
+   ✓ identity402 cohort 5 full 42367ms
+   ✓ identity402 cohort 5 partial 41609ms
+   ✓ identity402 cohort 6 full 42045ms
+   ✓ identity402 cohort 6 partial 42315ms
+   ✓ identity402 cohort 7 full 41860ms
+   ✓ identity402 cohort 7 partial 41789ms
+
+ Test Files  1 passed (1)
+      Tests  9 passed | 62 skipped (71)
+   Start at  16:29:18
+   Duration  404.23s (transform 3.70s, setup 0ms, collect 64.88s, tests 338.89s, environment 0ms, prepare 121ms)
+
+
+EXIT 0; 404.753s
+
+COMMAND npx vitest run src/test/assembledFinalFormationObserver.test.ts -t "identity402observer native |identity402observer isolation|identity402observer mixed" --bail 1
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledFinalFormationObserver.test.ts', '-t', 'identity402observer native |identity402observer isolation|identity402observer mixed', '--bail', '1']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledFinalFormationObserver.test.ts (63 tests | 1 failed | 55 skipped) 50673ms
+   × identity402observer native main 50668ms
+     → expected '00' to be '0700' // Object.is equality
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledFinalFormationObserver.test.ts > identity402observer native main
+AssertionError: expected '00' to be '0700' // Object.is equality
+
+Expected: "0700"
+Received: "00"
+
+ ❯ src/test/assembledFinalFormationObserver.test.ts:42:703
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 55 skipped (63)
+   Start at  16:36:14
+   Duration  116.20s (transform 3.77s, setup 0ms, collect 65.07s, tests 50.67s, environment 0ms, prepare 128ms)
+
+
+EXIT 1; 116.763s
+
+Observer failure-0 is a test representation error: absent ActualReadRecord.value is false; the diagnostic input uses empty list. Correct assertion checks absence explicitly, compares bytes only when present. No production/scenario/comparison change.
+
+COMMAND npx vitest run src/test/assembledFinalFormationObserver.test.ts -t "identity402observer native |identity402observer isolation|identity402observer mixed" --bail 1
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledFinalFormationObserver.test.ts', '-t', 'identity402observer native |identity402observer isolation|identity402observer mixed', '--bail', '1']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledFinalFormationObserver.test.ts (63 tests | 55 skipped) 281648ms
+   ✓ identity402observer native main 50394ms
+   ✓ identity402observer native private 46239ms
+   ✓ identity402observer native hidden 46591ms
+   ✓ identity402observer native correct 46397ms
+   ✓ identity402observer native blind0 45696ms
+   ✓ identity402observer native blind2 45510ms
+   ✓ identity402observer mixed standing preservation 811ms
+
+ Test Files  1 passed (1)
+      Tests  8 passed | 55 skipped (63)
+   Start at  16:38:31
+   Duration  347.00s (transform 3.63s, setup 0ms, collect 64.90s, tests 281.65s, environment 0ms, prepare 125ms)
+
+
+EXIT 0; 347.53s
+
+Zero-P carry projection clarification before execution: final-meaning alignments deliberately change even with strength0; compare non-formation outputs/trace and preserve both excluded formation diagnostic report sets. This applies the predeclared diagnostic exclusion, not a new semantic waiver.
+
+COMMAND npx vitest run src/test/assembledFinalFormationObserver.test.ts -t "identity402observer preservation|identity402observer zero formation carry" --bail 1
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledFinalFormationObserver.test.ts', '-t', 'identity402observer preservation|identity402observer zero formation carry', '--bail', '1']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledFinalFormationObserver.test.ts (63 tests | 61 skipped) 187931ms
+   ✓ identity402observer preservation 111937ms
+   ✓ identity402observer zero formation carry 75993ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 61 skipped (63)
+   Start at  16:44:52
+   Duration  252.99s (transform 3.73s, setup 0ms, collect 64.59s, tests 187.93s, environment 0ms, prepare 122ms)
+
+
+EXIT 0; 253.52s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+src/test/assembledFinalFormation.test.ts(34,44): error TS2345: Argument of type 'readonly CanonicalValue[]' is not assignable to parameter of type 'CanonicalValue[]'.
+  The type 'readonly CanonicalValue[]' is 'readonly' and cannot be assigned to the mutable type 'CanonicalValue[]'.
+
+EXIT 2; 24.977s
+
+COMMAND npm run check:git-size
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.778s
+
+Types found a test-only mutable-array annotation on a read-only snapshot. Marked checkReceiving outputs readonly; no executable expression or runtime evidence changed.
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 24.786s
+
+COMMAND verify M402 artifact lengths/SHA-256 and all nested deflate payloads
+PASS 417 payloads; 919852 raw bytes; 9654934 decoded bytes
+EXIT 0; 0.03s
+
+COMMAND npm run check:boundaries
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 3.946s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4460}
+
+EXIT 0; 3.88s
+
+COMMAND npm run check:git-size
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.769s

@@ -1,5 +1,6 @@
-# Current work — M402 / final-meaning disposition receiving
-Continue full Family12.12 under self-approval. M401 is incomplete at0842b8d0.
+# Current work — M402 completed / longer-history gate next
+Continue full Family12.12 under self-approval. [M402 PASS](ASSEMBLED_CHARACTER_M402_RESULT.md) on0.180/4ebe6204.
+M401 remains preserved incomplete; M403 resumes its fixed history cohort.
 ## Capability
 Disposition feedback and the frozen expression use the same final unadapted meaning.
 Retain every other owner/source; add the focal formation contribution exactly once.
