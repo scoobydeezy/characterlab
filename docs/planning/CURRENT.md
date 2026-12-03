@@ -1,42 +1,40 @@
-# Current work — M389 complete / Family12.10 continues
+# Current work — M390 / Family12.10 continues
 Owner2026-12-03 authorizes full12.10 completion under bounded self-approval.
-One continuing character; one model/state/scheduler. No autonomous peers or UI.
-Prior Family12.9 accepted at M388/0.169; ten family pins remain unchanged.
-[M389 result](ASSEMBLED_CHARACTER_M389_RESULT.md): native and preservation gates pass.
-## M389 bounded card — conduct and current intention
-Capability: distinguish a learned disposition from a fallible current-intention
-cue, and consume the appropriate estimate in the existing task appraisal.
-Scope: one controlled participant, main character's observer-local person model;
-normal perceived evidence, existing PERSON_OWNER810, no authored learned S0.
-Contracts: PERSONSTATE_PUBLIC_CONTRACT0.2; FND1–6; P3-006/MEC001/002/006.
-Split is an engineering reference default, no superiority verdict. Preserve
-Pooled, HistoryOnly, CueOnly and Oracle controls in their frozen source.
-New optional assembled0.171 contract preserves the withdrawn0.170 proposal.
-Files <=12 production/test: personInference, personInferenceExecution, social,
-socialExecution, model, state, inputs, runtime, traceBinding, fixture, test.
-Self-approved repair: preserve the existing per-task report interface and actual
-observation supports. Restore ordinary goal/prediction sources omitted by the
-first fixture; the initial estimate-only pass is retained, not a behavioral pass.
-Require a live native task appraisal before acceptance.11 production/test files.
-Comparison: fixed seed0/body10, two mapped social tasks, ordinary current channels;
-true completed conduct then false current-intent cue: disposition1/current0.
-Mixed completed conduct yields1/2; failed/denied conduct adds no sample;
-missing current cue is Unknown, never prior cue or neutral1/2.
-Liveness: assert a live native task appraisal, not only a derived estimate.
-Hidden actual intent with equal visible evidence leaves all later own projections
-unchanged. Original target decision/intent sequencing remains a later mapping
-obligation; a controlled participant receipt alone cannot close the whole family.
-Checks: fixed native comparison, kernel correspondence, missing/access/ownership,
-restore/rollback, types; affected boundaries/research/git-size before commit.
-Privacy projection repair: event type is ScheduledEvent130/5, not event sequence4;
-original failed projection retained. Recheck saved bytes, do not rerun scenarios.
-One validation job; <=600s command, <=1800s cumulative;20 evidence files/5MiB.
-Done: connected native split-impression comparison and controls pass, result
-records remaining requirements; then next bounded package toward all8 clauses.
-No breadth beyond12.10; preserve all failed/corrected evidence and comparison laws.
-Remaining: fear/context, inferred goal, attributed knowledge/communication,
-hearsay, current observer carry, original comparison and joint acceptance gates.
-RO014 is active for the remaining Family12.10 receiving work.
+M389 complete64e3c5f4: split disposition/current intent reaches live appraisal;
+189 exact vectors, privacy, continuation, rollback and empty-binding carry pass.
+Ten family pins and E96/P20/N3/U13 remain unchanged; no whole12.10 claim.
+## M390 bounded card — three inferences in one person model
+Capabilities: nervousness/context -> wrongdoing belief; observed route/outcome ->
+inferred standing goal; named hearsay versus direct observation -> person belief.
+Extend the same PERSON_OWNER810/2 journal, same perception/learning/appraisal path.
+All three calculations coexist; no profile registry or alternate runtime dispatch.
+Contracts: FEAR_GUILT_PUBLIC_CONTRACT0.1, PERSON_GOAL_PUBLIC_CONTRACT0.1,
+HEARSAY_PUBLIC_CONTRACT0.1; P3-006/007/009; FND1–6. New assembled0.172 successor.
+Reference defaults: ContextOdds, RouteAndOutcome, DirectPriority; engineering
+choices, no superiority verdict. Preserve all original laws/controls and scopes.
+Controlled participants remain external stimuli, not autonomous characters.
+Their private facts never enter the observer journal. Fear display derives from
+private perceived threat; route derives from one fixed desired destination plus
+current route availability; automatic testimony derives from speaker observations.
+Explicit controlled-source timing differences remain for final original mapping.
+Files <=12: personInference, personInferenceExecution, socialExecution, model,
+inputs, traceBinding, fixture and tests; state owner/scheduler topology unchanged.
+Scenario: original ordinary goals/prediction/body10/rate0; social task A consumes
+one declared proposition, other tasks retain explicit meanings. Seed0 fixed.
+Four requests; live native appraisal asserted before comparison. No final-choice
+claim where the original contract stops at appraisal.
+Comparisons: nervous alone3/4 -> animal context3/8 -> no possession3/28;
+route absent Unknown, common hub1/2, failed direct attempt3/4, completion9/10;
+misclassified route1/4 then correction; false hearsay corrected by direct evidence;
+repeated visible speaker/ticket cannot add weight or replace later unique evidence.
+Controls: finite original-kernel equality, missing versus known zero/neutral,
+private-only/equal-evidence pairs and complete later observer projections, source
+admission, live appraisal/causal support, save/restore and shared-owner rollback.
+One job;600s/command,1800s cumulative;20 evidence files/5MiB; <=3 capabilities.
+Done: all three connected calculations and declared controls pass, remaining
+original corpus/timing and attributed-knowledge gates named in one compact result.
+Then continue toward full12.10; no additional families, UI, reductions or publishing.
+RO014 active; wider trust, recursive minds and autonomous peers remain excluded.
 | Registry | Current count |
 |---|---|
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
