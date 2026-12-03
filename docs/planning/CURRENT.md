@@ -1,48 +1,42 @@
-# Current work — M390 complete / Family12.10 continues
-Owner2026-12-03 authorizes full12.10 completion under bounded self-approval.
-M389 complete64e3c5f4: split disposition/current intent reaches live appraisal;
-189 exact vectors, privacy, continuation, rollback and empty-binding carry pass.
-Ten family pins and E96/P20/N3/U13 remain unchanged; no whole12.10 claim.
-[M390 result](ASSEMBLED_CHARACTER_M390_RESULT.md): eight native cases and all
-controls pass; next is attributed knowledge with actual communication.
-## M390 bounded card — three inferences in one person model
-Capabilities: nervousness/context -> wrongdoing belief; observed route/outcome ->
-inferred standing goal; named hearsay versus direct observation -> person belief.
-Extend the same PERSON_OWNER810/2 journal, same perception/learning/appraisal path.
-All three calculations coexist; no profile registry or alternate runtime dispatch.
-Contracts: FEAR_GUILT_PUBLIC_CONTRACT0.1, PERSON_GOAL_PUBLIC_CONTRACT0.1,
-HEARSAY_PUBLIC_CONTRACT0.1; P3-006/007/009; FND1–6. New assembled0.172 successor.
-Reference defaults: ContextOdds, RouteAndOutcome, DirectPriority; engineering
-choices, no superiority verdict. Preserve all original laws/controls and scopes.
-Controlled participants remain external stimuli, not autonomous characters.
-Their private facts never enter the observer journal. Fear display derives from
-private perceived threat; route derives from one fixed desired destination plus
-current route availability; automatic testimony derives from speaker observations.
-Explicit controlled-source timing differences remain for final original mapping.
-Files <=12: personInference, personInferenceExecution, socialExecution, model,
-inputs, traceBinding, fixture and tests; state owner/scheduler topology unchanged.
-Scenario: original ordinary goals/prediction/body10/rate0; social task A consumes
-one declared proposition, other tasks retain explicit meanings. Seed0 fixed.
-Four requests; first installs goals and has no native row. Comparisons start at2;
-live native appraisal asserted before every known-value comparison. No final-choice
-claim where the original contract stops at appraisal.
-Comparisons: nervous alone3/4 -> animal context3/8 -> no possession3/28;
-route absent Unknown, common hub1/2, failed direct attempt3/4, completion9/10;
-misclassified route1/4 then correction; false hearsay corrected by direct evidence;
-repeated visible speaker/ticket cannot add weight or replace later unique evidence.
-Controls: finite original-kernel equality, missing versus known zero/neutral,
-private-only/equal-evidence pairs and complete later observer projections, source
-admission, live appraisal/causal support, save/restore and shared-owner rollback.
+# Current work — M391 / Family12.10 continues
+Owner2026-12-03 authorizes full12.10 under bounded self-approval.
+M390 complete54c9de14: context/goal/hearsay native appraisal,1134 exact vectors,
+privacy, continuation, rollback and0.171 carry pass. Ten family pins unchanged.
+## M391 bounded card — knowing what another person knows
+Capability: perceived attribution of another person's knowledge changes an actual
+explain/defer choice while own knowledge and target actual evidence stay fixed.
+Contract: ATTRIBUTED_PUBLIC_CONTRACT0.1 (LatestReport reference), FND1–6,
+Architecture9; successor0.173. Engineering default, no superiority verdict.
+Own acquired proposition remains in existing KNOWLEDGE_OWNER1072/1; attributed
+status remains in existing PERSON_OWNER810/2. No extra owner/store/scheduler.
+C1 admitted source ->140 owned learning ->later native task appraisal/reasons ->
+ordinary arbitration/intent/expression/attempt ->existing communication delivery.
+No recursive simulation, authored character belief or Campaign3 factory dispatch.
+Configuration binds one proposition, controlled person and existing explain/defer
+tasks/action. Unknown own knowledge cannot assert; unknown attribution differs
+from known ignorance; successful speech alone cannot update the speaker's attribution.
+Scenario: body10/rate0, seed0, ordinary equal-importance communication goals with
+equal native task exposure; other goals not active during the comparison.
+The source supplies own fallible evidence, target-private observation/access and a
+permitted fallible report0absent/1ignorant/2believesFalse/3believesTrue.
+Original law: own unknown ->defer; target agrees ->defer; target ignorant/contrary
+->explain; attribution unknown ->both relevant. No law or activation retuning.
+Primary pair: own true, target privately false in both; report3 versus2. Actual
+live appraisal and reason liveness required before the actual communication gate.
+Correction3,3,2 preserves earlier intent and changes later explanation.
+Controls: own unknown/false, unknown versus ignorant, denied/failed delivery,
+private target/truth equal-evidence views, no automatic inferred delivery,
+exact finite original relevance, continuation, owner rollback, predecessor carry.
+For stochastic comparisons use fixed-address coupling or exact production reason
+probabilities; do not infer causation from independently sampled winners.
+Files <=12: personInference, personInferenceExecution, communication,
+communicationExecution, model, state, traceBinding, fixture and test(s).
 One job;600s/command,1800s cumulative;20 evidence files/5MiB; <=3 capabilities.
-Done: all three connected calculations and declared controls pass, remaining
-original corpus/timing and attributed-knowledge gates named in one compact result.
-Then continue toward full12.10; no additional families, UI, reductions or publishing.
-RO014 active; wider trust, recursive minds and autonomous peers remain excluded.
+Done: actual native communication consumer and declared controls pass. Original
+complete case/model correspondence and current observer carry follow before full
+12.10 acceptance; no clause waiver, broader family or UI.
+Self-approved repairs must diagnose the cause, retain failed receipts and leave
+the required comparison intact; split at a limit instead of weakening the gate.
 | Registry | Current count |
 |---|---|
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
-
-M390 repair: first failed native gate assumed an instant1 task row; that instant
-installs ordinary goals. Saved failure retained; only the assertion timing changes.
-The second failure used the opaque prepared model as a decoded configuration in
-the test-only history check. Use explicit admitted fixture identities; source unchanged.
