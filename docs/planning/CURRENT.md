@@ -1,51 +1,35 @@
-# Current work — M401 / continuing identity and disposition history
-Family12.12 remains authorized under bounded self-approval.
-M400 observer connection PASS on fbfa9178; full family acceptance is still open.
-## Observable capability
-Current self-belief can persist through one contrary act; later actual biography
-can weaken/reverse acquired disposition while preserving constitution and old acts.
-This package tests existing mechanisms, not another law or historical runtime.
-## Scope and sources
-Production fbfa9178 / rules0.179; no production/formal changes planned.
-One history fixture/test file, at most two if the fixture merits separation.
-M400 full declaration, self motive inactive, observers Actual; normal perception,
-body10/rate0, nonsocial A/B tasks and unchanged routes/calibration.
-Keep original opportunities1/2, repeat the complete admitted opportunity3 frame
-at3..8. Significant voluntary acquisition2..7;8 is a nonlearning probe.
-No authored choices, self beliefs, qualification contributions or disposition.
-Fixed seeds0..7, all retained; no seed search or post-result retuning.
-This is a longer-history comparison amendment under existing owner delegation,
-not evidence of cross-context meaning. That requirement remains separately open.
-MEC014..019/022, EXP011/012, P3-009/010; identity/self/formation contracts unchanged.
-## Comparisons and checks
-For every authentic accepted expression, verify sign, source decision, exact Mean
-and event-time Ramp refold, immutable prefix and frozen constitution/content.
-Require a native prefix with established self-belief retaining its sign after
-one opposite observation, and a native acquired P reversal after later biography.
-Require actual subsequent appraisal/formation-reason consumption; no stand-in state.
-Compare current kernels with original Mean/Latest and Plastic/Leaky/Refold/Joint
-controls as applicable; retain the original disposition law difference explicitly.
-Exact repeat/restore of seed0 after acquisition3 with remaining continuation.
-M400 rollback/foreign/unknown/trivial/pressure controls retained: no source change.
-Types, boundaries/research, integrity and staged size. Split rather than trim a gate.
-## Limits and done
+# Current work — M402 / final-meaning disposition receiving
+Continue full Family12.12 under self-approval. M401 is incomplete at0842b8d0.
+## Capability
+Disposition feedback and the frozen expression use the same final unadapted meaning.
+Retain every other owner/source; add the focal formation contribution exactly once.
+## Contract/files
+ASSEMBLED_CHARACTER_FORMATION_CONTRACT.md successor0.180 written before code.
+formation, execution, model, traceBinding; up to two focused tests (hard cap12).
+MEC014..019/022, P3-009/010 and original Development/Disposition controls retained.
+No new owner/schema/scheduler, new law, constant, feature breadth or cross-context claim.
+## Comparisons
+First pure actual-raw regression from M401: old +/-11/513 differs from final
++/-535/2041. New strength must be prior P times the actual frozen-map alignment;
+all preexisting sources/descriptions/meaning preserved, no duplicate early feedback.
+Rerun the unchanged16-arm M399 cohort (seeds0..7, goal+1, full vs instant3 evidence).
+Both appraisals live, earlier decisions/dice and acquired state equal within pairs;
+require at least one mean -> motive -> actual probability difference; keep nulls.
+Native observer main/private/hidden/correct/blind0/blind2 from M400, unchanged
+controlled channels, nonsocial tasks, body10/rate0 and fixed seed0/2.
+Exact repeat/restore and late receiving rollback; zero-P0.179 semantic carry,
+excluding only disclosed formation diagnostics/placement and model/run identities.
+Native traces must show final meaning equality and actual1503 consumption.
+## Limits/checks
 <=3 capabilities, <=12 production/test files, <=20 evidence files/5MiB.
-One job; <=600s per command, <=1800s cumulative. Batch up to four native runs.
-PASS only after native persistence/reversal and real receiving gates pass.
-Nulls/failures remain; if the fixed cohort lacks a required witness, record the
-specific missing comparison and diagnose under delegated amendments.
-Then cross-context expression and full original/current eight-clause acceptance.
-E112/P15/N2/U3=132;12/15 accepted families unchanged.
+One job, <=600s/command, <=1800s total; split before limits, no extensions.
+Types, boundary/research, artifacts, staged size; failures/comparators retained.
+M400 Mean/observer grammar and common140 ownership unchanged; retain those checks.
+## Done
+PASS only after repaired receiving, fixed self cohort and observer/preservation gates.
+M403 then completes the SAME fixed0..7 longer-history gate from M401 on final code.
+Cross-context identity and full original/eight-clause family acceptance remain open.
+E112/P15/N2/U3=132;12/15 version-scoped families accepted; no UI or reduction.
 | Registry | Current count |
 |---|---|
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
-
-M401 setup correction: repeated opportunity3 retains scheduled settlement101.
-Keep all instants; change only terminal expectation8->101. Failure retained.
-Combine seed0 acquisition and exact restore-at3 continuation in one test; compare
-its terminal state/outputs with the preserved failed run. No source/law change.
-Split remaining cohort/checks before1800s if projected verification cannot fit.
-
-M401 INCOMPLETE: early formation/final expression meaning mismatch found.
-Seed0 persistence/restore pass; seeds1..7 deferred to repaired production.
-See ASSEMBLED_CHARACTER_M401_RESULT.md; no history/family acceptance.

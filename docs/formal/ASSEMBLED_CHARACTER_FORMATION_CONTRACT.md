@@ -101,3 +101,35 @@ The mistaken prose said clipping; corrected above to x/(1+abs(x)). Keep the orig
 failed assertion in M32_CHECKS. The choiceAlignment correspondence, production law,
 input/seed roster and required later-standing difference are unchanged. Native
 opposing-direction controls remain distinct in scale; no full native replay parity.
+
+## Successor0.180 — final unadapted meaning before disposition receiving
+M401 preserved a current integration defect: reward raw reconstruction changes
+non-standing meaning after early formation had used it. See0842b8d0 and its exact
+receivingFinding. This amendment precedes implementation; old0.179 remains frozen
+as a versioned control. No change to Ramp, P, choiceAlignment, source coverage,
+constitution, learning qualification, histories or self-belief Mean is authorized.
+
+On rules/registry0.180, defer the existing focal CommitmentFidelity formation
+projection until the END of phase80 raw construction, after all ordinary motive,
+reward, Need, benefit, relief and self-motive receiving. Final raw403 field4 is the
+unadapted meaning used by the upcoming frozen expression. Other owners' standing
+sources remain independent and excluded from that map under existing contracts.
+Use the SAME formationSignals kernel on that final candidate/origin/meaning
+projection, with an empty source set, to obtain only this owner's contributions.
+Append those role3 signals and their ordinary primary/Commitment descriptions to
+the actual raw. Preserve every preexisting signal/description, schema field and
+meaning byte. No reconstructed past expression or private-state evidence is used.
+Genuine qualification supports and one1503 prior read remain; no second identity
+fold or duplicate early contribution. Zero/disabled P emits nothing.
+Trace uses assembled-character-formation/0.2-candidate and discloses actual final
+unadapted raw, prior1503, received raw and directions. Its later order is explicit.
+Other owners (including Protection) keep their own history, labels and supports.
+The runtime, common140 formation authority and full-save transaction are unchanged.
+
+The corrected model changes future probabilities wherever early/final meaning
+differed; classify these as repaired receiving, not equality to0.179. Old examples
+and failures remain. With P zero, non-formation state/output and normalized trace
+must remain equal; changed formation diagnostics/placement are disclosed.
+Current fixed self/observer consumers and longer history require affected replay.
+No blanket current-version acceptance of earlier families follows: final whole-
+candidate replay and existing version-scoped acceptance rules still apply.
