@@ -1,4 +1,4 @@
-# Current work — M397 / Family12.12 identity motivation
+# Current work — M397 incomplete / repair next
 Family12.11 remains accepted at0.176; Family12.12 is in progress.
 Owner2026-12-03 authorizes full12.12 completion under bounded self-approval.
 ## Capability and boundary
@@ -18,7 +18,9 @@ RO009/010 triggered for this bounded new consumer; original controls retained.
 ## Predeclared comparison
 Full0.176 neutral relationship fixture upgraded to0.177; fixed seed0 initially,
 then fixed0..7 if required to expose ordinary unresolved choices (no seed search).
-Tasks A/B remain nonsocial; existing live perception/body declarations retained.
+Setup correction before execution: inherited A/B were social explanation tasks.
+Remove their social bindings/person-knowledge topic and person-inference declaration;
+retain ordinary task routes, perceptions/body, and neutral relationship context.
 Actual significant voluntary expressions at opportunities1..3 feed self learning;
 probe4 is insignificant. No authored belief, trait or contribution.
 At probe compare active goal+1 versus-1 with identical acquired history.
@@ -28,6 +30,13 @@ Known live self and task appraisal precede any positive behavioral comparison.
 Capture actual motive/reasons/decision; exact production arbitration enumeration
 may establish probability change without requiring changed sampled winner.
 No acquisition feedback from the new goal; it activates only at probe4.
+## Bounded comparison amendment before execution
+Goal-only contrast proves consumption but not belief-caused choice differences.
+Use fixed0..7 cohort: same goal+1/probe4, all actual reports versus only instant3
+visible; acquisition goal inactive. Both probe beliefs must be known.
+Require identical acquired identity/disposition and earlier decisions/dice,
+then at least one differing mean -> motive -> exact choice distribution.
+No seeds, laws, parameters, history outcomes or acceptance criteria are tuned.
 ## Checks and risks
 Native acquisition/consumer, inactive/unknown, hidden-truth, repeat/restore,
 rollback and invalid admission; original identity-belief appraisal controls.
@@ -42,3 +51,9 @@ unknown/privacy/continuation controls and exact original-kernel comparisons.
 A package pass does not accept12.12; continue bounded packages to all eight clauses.
 Current denominator E112/P15/N2/U3=132;12/15 version-scoped families accepted.
 Final21-member whole-candidate replay remains required.
+
+M397 checkpoint: reason-source provenance defect on seeds2/3 full arms.
+See ASSEMBLED_CHARACTER_M397_RESULT.md. No family acceptance; next M398
+continues the same connection with a bounded source/meaning repair card.
+
+Research obligations: **2 active / 16 conditional / 0 unowned**.
