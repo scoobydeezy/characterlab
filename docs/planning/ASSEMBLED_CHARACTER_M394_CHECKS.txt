@@ -1,0 +1,21 @@
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.283s
+
+COMMAND npx vitest run src/test/assembledRelationshipIncidents.test.ts -t "relationship394 native main$" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledRelationshipIncidents.test.ts', '-t', 'relationship394 native main$', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledRelationshipIncidents.test.ts (19 tests | 18 skipped) 91601ms
+   ✓ relationship394 native main 91600ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 18 skipped (19)
+   Start at  12:01:05
+   Duration  156.76s (transform 3.54s, setup 0ms, collect 64.80s, tests 91.60s, environment 0ms, prepare 100ms)
+
+
+EXIT 0; 157.288s
