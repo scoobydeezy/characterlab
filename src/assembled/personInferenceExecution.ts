@@ -12,21 +12,21 @@ import type {compileCampaign2StateModel} from '../campaign2/stateModel';
 import {BODY_OBSERVER} from './body';
 import {sid,pattern} from './skill';
 import {PERSON_OWNER} from './social';
-import {PERSON_INFERENCE as P,PERSON_INFERENCE_VERSION,PERSON_SOURCE,personSource,personInferencePath,personInferenceHistory,personEstimates,optionalEstimate,type PersonInference} from './personInference';
+import {PERSON_INFERENCE_RICH,richPersonProjection,PERSON_INFERENCE as P,PERSON_INFERENCE_VERSION,PERSON_SOURCE,personSource,personInferencePath,personInferenceHistory,personEstimates,optionalEstimate,type PersonInference} from './personInference';
 import type {TimeLimit} from './timeDomain';
 const phases=[11n,12n,13n,14n,20n,130n,140n],events=['tracking','binding','classification','freeze','access','evidence','learn'].map(n=>sid(1001,'event/assembled-person-'+n));
 const eq=(a:CanonicalValue,b:CanonicalValue)=>key(a)===key(b),fp=(e:ScheduledEvent)=>key(scheduledEventValue(e));
 const fail=(s:string):never=>{throw new SchedulerContractError('INPUT_NOT_ADMITTED','person inference: '+s);};
 export function createPersonInference(C:CanonicalValue,d:PersonInference,stateModel:ReturnType<typeof compileCampaign2StateModel>,originals:readonly ScheduledEvent[],model:CanonicalValue,run:CanonicalValue,timeLimit:TimeLimit){
- const path=personInferencePath(C,d.target);let active=false,at=0n,unbound=0,current:CanonicalValue|undefined;
+ const label=d.rich?PERSON_INFERENCE_RICH:P,version=label+'-candidate',path=personInferencePath(C,d.target);let active=false,at=0n,unbound=0,current:CanonicalValue|undefined;
  const used=new Set<bigint>(),pending=new Set<string>();let reservations:ExperienceReservation[]=[],staged:StagedSemanticExperience[]=[];
  const read=(state:AuthoritativeState)=>{const v=stateModel.read(state,path);return {...v,record:{accessorId:sid(1028,'accessor/person-inference'),path,presence:v.presence,value:v.value,derivedSources:[]} as ActualReadRecord};};
- const trace=(event:ScheduledEvent,outputs:readonly CanonicalValue[],input:CanonicalValue,reads:readonly ActualReadRecord[]=[],patch:StatePatch={operations:[]},diffs:ReturnType<typeof stateModel.applyPatch>['diffs']=[],children:readonly ScheduledEvent[]=[])=>traceRecordValue({traceSchemaVersion:'trace/0.2-candidate',modelIdentity:model,runIdentity:run,event,seamId:sid(1036,'seam/assembled-person-inference'),seamVersion:PERSON_INFERENCE_VERSION,recordKind:event.eventTypeId,subjectIds:[id(C),id(d.target)],sourceRecordIds:[],registeredReadDomain:reads.map(v=>pattern(v.path)),actualReadRecords:reads,inputProjection:input,outputProjection:list(outputs),randomDrawRecords:[],quantizationOperations:[],statePatch:patch,structuralMutationDiffs:diffs,emittedEvents:children,invariantResults:[]});
+ const trace=(event:ScheduledEvent,outputs:readonly CanonicalValue[],input:CanonicalValue,reads:readonly ActualReadRecord[]=[],patch:StatePatch={operations:[]},diffs:ReturnType<typeof stateModel.applyPatch>['diffs']=[],children:readonly ScheduledEvent[]=[])=>traceRecordValue({traceSchemaVersion:'trace/0.2-candidate',modelIdentity:model,runIdentity:run,event,seamId:sid(1036,'seam/assembled-person-inference'),seamVersion:version,recordKind:event.eventTypeId,subjectIds:[id(C),id(d.target)],sourceRecordIds:[],registeredReadDomain:reads.map(v=>pattern(v.path)),actualReadRecords:reads,inputProjection:input,outputProjection:list(outputs),randomDrawRecords:[],quantizationOperations:[],statePatch:patch,structuralMutationDiffs:diffs,emittedEvents:children,invariantResults:[]});
  function bindFor(parent:ScheduledEvent,emissions:EventEmission[]){unbound++;let bound=false;return (children:readonly ScheduledEvent[])=>{if(!active||bound||children.length!==emissions.length)fail('child lifecycle');for(const [i,e] of children.entries()){const expected={...emissions[i],eventId:e.eventId,eventSequence:e.eventSequence,causalParentEventIds:[parent.eventId]};if(e.eventSequence<=parent.eventSequence||fp(e)!==fp(expected)||pending.has(fp(e)))fail('child association');pending.add(fp(e));}bound=true;unbound--;};}
  const emit=(e:ScheduledEvent,i:number,payload:CanonicalValue):EventEmission=>({dueAt:e.dueAt,phase:phases[i],eventTypeId:events[i],payload,dependencies:list([])});
  const admit=(e:ScheduledEvent)=>{if(!active||e.dueAt!==at||!pending.delete(fp(e)))fail('unbound child');};
  return {
-  eventTypes:()=>[PERSON_SOURCE,...events],isLearning:(e:ScheduledEvent)=>eq(e.eventTypeId,events[6]),
+  version,eventTypes:()=>[PERSON_SOURCE,...events],isLearning:(e:ScheduledEvent)=>eq(e.eventTypeId,events[6]),
   begin(t:bigint){if(active)fail('already active');active=true;at=t;unbound=0;used.clear();pending.clear();reservations=[];staged=[];current=undefined;},
   close(){active=false;at=0n;unbound=0;used.clear();pending.clear();reservations=[];staged=[];current=undefined;},
   prepareCommit(){if(!active||unbound||pending.size||originals.some(e=>e.dueAt===at&&!used.has(e.eventId)))fail('unfinished instant');validateSuccessfulExperienceSettlement(reservations,staged);},
@@ -34,35 +34,43 @@ export function createPersonInference(C:CanonicalValue,d:PersonInference,stateMo
    if(!active||event.dueAt!==at||event.phase!==50n)fail('appraisal phase');
    const prior=read(state),rows=personInferenceHistory(prior.value,C,d,timeLimit),estimates=personEstimates(rows,current),likelihoods=new Map<string,Q|undefined>();
    for(const t of d.tasks){const p=estimates[t.factor];likelihoods.set(key(t.task),p===undefined?undefined:t.desired?Q.of(1n).subtract(p):p);}
-   const report=list([text(P+'/appraisal'),u(at),C,d.target,optionalEstimate(estimates.disposition),optionalEstimate(estimates.intention),list(d.tasks.map(t=>list([t.task,text(t.factor),t.desired,optionalEstimate(likelihoods.get(key(t.task)))]))),prior.value??list([]),current??list([])]);
-   const supports=(factor:string)=>factor==='intention'?(current&&items(items(current,'list')[6],'list').length?[current]:[]):rows.map(v=>items(v,'list')[0]).filter(v=>items(items(v,'list')[5],'list').length);
-   const rendered=['disposition','intention'].map(factor=>{const tasks=d.tasks.filter(t=>t.factor===factor);return list([text(P+'/factor'),signed(at),d.target,list(supports(factor).map(v=>list([items(v,'list')[1],v]))),optionalEstimate(estimates[factor as 'disposition'|'intention']),list(tasks.map(t=>list([t.task,t.desired,optionalEstimate(likelihoods.get(key(t.task)))]))),report]);});
-   const sources=[...new Map([...supports('disposition'),...supports('intention')].map(v=>[key(items(v,'list')[1]),items(v,'list')[1]])).values()];
+   const report=list([text(label+'/appraisal'),u(at),C,d.target,optionalEstimate(estimates.disposition),optionalEstimate(estimates.intention),list(d.tasks.map(t=>list([t.task,text(t.factor),t.desired,optionalEstimate(likelihoods.get(key(t.task)))]))),prior.value??list([]),current??list([]),...(d.rich?[...['wrongdoing','goal','reputation','direct','hearsay','wrongdoingOdds','goalOdds'].map(k=>optionalEstimate(estimates[k as keyof typeof estimates]))]:[])]);
+   const supports=(factor:string)=>{
+    if(factor==='intention')return current&&items(items(current,'list')[6],'list').length?[current]:[];
+    const observations=rows.map(v=>items(v,'list')[0]);if(factor==='disposition')return observations.filter(v=>items(items(v,'list')[5],'list').length);
+    const fields=factor==='wrongdoing'?[7,8,9]:factor==='goal'?[10,11]:[12,13],chosen=new Map<number,CanonicalValue>(),seen=new Set<string>();
+    for(const v of observations){const a=items(v,'list');for(const field of fields){const xs=items(a[field],'list');if(!xs.length)continue;if(field===13){const k=key(list(xs.slice(0,2)));if(seen.has(k))continue;seen.add(k);}chosen.set(field,v);}}
+    if(factor==='reputation')return chosen.has(12)?[chosen.get(12)!]:chosen.has(13)?[chosen.get(13)!]:[];
+    return [...new Map([...chosen.values()].map(v=>[key(v),v])).values()];
+   };
+   const factors=d.rich?['disposition','intention','wrongdoing','goal','reputation']:['disposition','intention'];
+   const rendered=factors.map(factor=>{const tasks=d.tasks.filter(t=>t.factor===factor);return list([text(label+'/factor'),signed(at),d.target,list(supports(factor).map(v=>list([items(v,'list')[1],v]))),optionalEstimate(estimates[factor as 'disposition'|'intention'|'wrongdoing'|'goal'|'reputation']),list(tasks.map(t=>list([t.task,t.desired,optionalEstimate(likelihoods.get(key(t.task)))]))),report]);});
+   const sources=[...new Map(factors.flatMap(supports).map(v=>[key(items(v,'list')[1]),items(v,'list')[1]])).values()];
    return {report,rendered,sources,likelihoods,reads:[prior.record],trace:()=>trace(event,[report],list([prior.value??list([]),current??list([])]),[prior.record])};
   },
   execute(context:EventHandlerContext<AuthoritativeState>){
    const {event:e,state}=context,source=eq(e.eventTypeId,PERSON_SOURCE),index=events.findIndex(t=>eq(t,e.eventTypeId));let outputs:CanonicalValue[]=[],emissions:EventEmission[]=[],reads:ActualReadRecord[]=[];
    if(source){
     if(!active||e.dueAt!==at||e.phase!==10n||used.has(e.eventId)||!originals.some(o=>fp(o)===fp(e)))fail('source authentication');used.add(e.eventId);
-    const s=personSource(e.payload),observerPath={rootStateTypeId:268n,fieldId:1n,selectors:[{kind:'mapKey' as const,key:BODY_OBSERVER}]},roster=stateModel.read(state,observerPath);if(!roster.presence||!eq(f(rec(roster.value!,267n),1n),C))fail('observer binding');
+    const s=personSource(e.payload,d),observerPath={rootStateTypeId:268n,fieldId:1n,selectors:[{kind:'mapKey' as const,key:BODY_OBSERVER}]},roster=stateModel.read(state,observerPath);if(!roster.presence||!eq(f(rec(roster.value!,267n),1n),C))fail('observer binding');
     reads.push({accessorId:sid(1028,'accessor/person-inference'),path:observerPath,presence:true,value:roster.value,derivedSources:[]});
-    const obs=typedIdentifier(1115,u(context.allocateRuntimeId())),sample=list([text(P+'/observation'),obs,C,d.target,u(at),list(s.executed&&s.conductAccess?[s.actualIntent]:[]),list(s.cue)]),reservation=admitObservationLane({observerId:txt(BODY_OBSERVER.payload),lane:'Current',dueAt:at,emitsCharacterAccessibleEvidence:true},()=>context.allocateRuntimeId()).reservation!;reservations.push(reservation);outputs=[sample];emissions=[emit(e,0,list([sample,u(reservation.experienceId)]))];
+    const obs=typedIdentifier(1115,u(context.allocateRuntimeId())),sample=list([text(label+'/observation'),obs,C,d.target,u(at),list(s.executed&&s.conductAccess?[s.actualIntent]:[]),list(s.cue),...(d.rich?richPersonProjection(e,originals,d).channels:[])]),reservation=admitObservationLane({observerId:txt(BODY_OBSERVER.payload),lane:'Current',dueAt:at,emitsCharacterAccessibleEvidence:true},()=>context.allocateRuntimeId()).reservation!;reservations.push(reservation);outputs=[sample];emissions=[emit(e,0,list([sample,u(reservation.experienceId)]))];
    }else{
     admit(e);if(index<0||index===6||e.phase!==phases[index])fail('event phase');
     if(index<3)emissions=[emit(e,index+1,e.payload)];
     else if(index===3){const a=items(e.payload,'list'),sample=items(a[0],'list'),reservation=reservations.find(v=>v.experienceId===uint(a[1]));if(!reservation)fail('reservation');
      const frozen=freezeAndStageSemanticExperience(reservation!,{experienceId:reservation!.experienceId,observerId:txt(BODY_OBSERVER.payload),occurredAt:at,perceptualEventReferentIds:[],perceivedBindings:[],perceptualClassifications:[],perceptualEventClassifications:[],supportingObservationIds:[{observerId:txt(BODY_OBSERVER.payload),observationId:uint(id(sample[1]).payload)}],transformationVersion:'semantic-binding/0.1-candidate#SEM-001H'},14n);staged.push(frozen);
      const experience=preRecognitionSemanticExperienceValue(frozen.experience);outputs=[experience];emissions=[emit(e,4,list([a[0],experience])),emit(e,5,list([a[0],experience]))];
-    }else if(index===4){if(current)fail('duplicate current evidence');current=items(e.payload,'list')[0];outputs=[list([text(P+'/access'),current])];}
-    else{outputs=[list([text(P+'/evidence'),e.payload])];emissions=[emit(e,6,e.payload)];}
+    }else if(index===4){if(current)fail('duplicate current evidence');current=items(e.payload,'list')[0];outputs=[list([text(label+'/access'),current])];}
+    else{outputs=[list([text(label+'/evidence'),e.payload])];emissions=[emit(e,6,e.payload)];}
    }
    const bind=bindFor(e,emissions);return {nextState:state,outputs,emittedEvents:emissions,traceContributions:[],traceFactory(children:readonly ScheduledEvent[]){bind(children);return [trace(e,outputs,e.payload,reads,undefined,undefined,children)];}};
   },
   prepare(es:readonly ScheduledEvent[],B0:AuthoritativeState){
    if(es.length!==1||!pending.has(fp(es[0]))||es[0].dueAt!==at||es[0].phase!==140n)fail('learning target');
-   const event=es[0],prior=read(B0),rows=personInferenceHistory(prior.value,C,d,timeLimit),next=list([text(P),list([...rows,event.payload])]);personInferenceHistory(next,C,d,timeLimit);
+   const event=es[0],prior=read(B0),rows=personInferenceHistory(prior.value,C,d,timeLimit),next=list([text(label),list([...rows,event.payload])]);personInferenceHistory(next,C,d,timeLimit);
    const patch:StatePatch={operations:[{kind:'set',path,expected:prior.presence?{presence:true,value:prior.value!}:{presence:false},newValue:next}]};
-   let executed=false,finished=false,traceRows:CanonicalValue[]=[];const report=list([text(P+'/learn'),u(at),next]);
+   let executed=false,finished=false,traceRows:CanonicalValue[]=[];const report=list([text(label+'/learn'),u(at),next]);
    return {execute(context:EventHandlerContext<AuthoritativeState>){if(executed||fp(context.event)!==fp(event))fail('learning association');admit(context.event);executed=true;return {nextState:B0,outputs:[report],emittedEvents:[],traceContributions:[]};},
     finish(state:AuthoritativeState){if(!executed||finished)fail('learning completion');finished=true;const applied=stateModel.applyPatch(state,patch,PERSON_OWNER,{writableRoots:[810n],targetPaths:[path]});traceRows=[trace(event,[report],event.payload,[prior.record],patch,applied.diffs)];return applied.state;},
     traces(){if(!finished)fail('trace before completion');return traceRows;}
