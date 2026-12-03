@@ -1,0 +1,38 @@
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.289s
+
+COMMAND npx vitest run src/test/assembledRelationshipValence.test.ts -t "relationship395 native neutral$" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledRelationshipValence.test.ts', '-t', 'relationship395 native neutral$', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledRelationshipValence.test.ts (19 tests | 1 failed | 18 skipped) 91117ms
+   × relationship395 native neutral 91116ms
+     → familiar despite outcome value: expected false to be true // Object.is equality
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledRelationshipValence.test.ts > relationship395 native neutral
+AssertionError: familiar despite outcome value: expected false to be true // Object.is equality
+
+- Expected
++ Received
+
+- true
++ false
+
+ ❯ src/test/assembledRelationshipValence.test.ts:57:318
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 18 skipped (19)
+   Start at  12:30:43
+   Duration  157.08s (transform 3.75s, setup 0ms, collect 65.60s, tests 91.12s, environment 0ms, prepare 104ms)
+
+
+EXIT 1; 157.632s

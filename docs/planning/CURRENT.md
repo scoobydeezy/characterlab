@@ -47,3 +47,7 @@ Then current attachment/grief and complete ten-clause review, without unrelated 
 | Registry | Current count |
 |---|---|
 | Research obligations | **2 active / 16 conditional / 0 unowned** |
+
+Entrust baseline has no permitted safety cue; threat/calm supply the isolated comfort
+contrast with unchanged entrust/approach role declarations. Contact scene uses the
+valence role; all scenes compute the same fixed reference laws in one runtime.
