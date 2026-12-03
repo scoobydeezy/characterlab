@@ -1,0 +1,116 @@
+import {it,expect,afterEach,vi} from 'vitest';
+import {fixture as prior} from './assembledRelationshipValence.test';
+import {start,rec,f,uint,items,key,decode,enc,list,text,signed,q,C,u,cachedMemory,type CanonicalValue} from './fixtures/assembledAttributedKnowledge';
+import {REL,REL_VALENCE,REL_INCIDENTS,REL_DIMENSIONS,relationshipPath,relationshipHistory} from '../assembled/relationship';
+import {SOCIAL_SOURCE,personPath,personHistory} from '../assembled/social';
+import {ATTACHMENT,ATTACHMENT_CUE,LOSS,attachmentFold,lossFold,returnSource,supportSource} from '../assembled/attachment';
+import {restoreAuthoritativeState,AuthoritativeState} from '../substrate/state';
+import {restorePreparedCharacterRun,prepareCharacterModel,createCharacterRun} from '../assembled/character';
+import {record,typedIdentifier} from '../substrate/canonicalEncoding';
+import * as traceProducer from '../substrate/trace';
+// @ts-expect-error evidence IO.
+import {readFileSync,writeFileSync,existsSync} from 'node:fs';
+// @ts-expect-error evidence compression.
+import {deflateRawSync,inflateRawSync} from 'node:zlib';
+// @ts-expect-error evidence hash.
+import {createHash} from 'node:crypto';
+const file='docs/planning/ASSEMBLED_CHARACTER_M396_EVIDENCE.json',hash=(b:Uint8Array)=>createHash('sha256').update(b).digest('hex'),pack=(b:Uint8Array)=>({sha256:hash(b),length:b.length,deflateBase64:deflateRawSync(b).toString('base64')}),unpack=(v:{deflateBase64:string})=>inflateRawSync(Uint8Array.from(atob(v.deflateBase64),c=>c.charCodeAt(0)));
+const put=(k:string,v:unknown)=>{const j=existsSync(file)?JSON.parse(readFileSync(file,'utf8')):{};expect(j[k]).toBeUndefined();j[k]=v;writeFileSync(file,JSON.stringify(j,null,2)+'\n');};
+const modes=['main','temporary','uncertain','selfSufficient','one','noReport','corrected','hidden','denied','deniedChanged','otherTarget','practical','missingCue','lensNeutral','affection','respect','incidentBoth','incidentNeither','incidentCause','incidentIntent']as const;
+type Mode=typeof modes[number];
+function fixture(mode:Mode='main'){
+ const b=prior('neutral'),lens=['lensNeutral','affection','respect'].includes(mode),incident=mode.startsWith('incident'),support=!lens&&!incident,denied=mode.startsWith('denied'),slots=[...items(decode(b.s.registry),'list')],decl=items(slots[20],'list');
+ slots[20]=list([text(REL_VALENCE),list(items(decl[1],'list').map(v=>{const a=items(v,'list');return list([...a.slice(0,2),list(key(a[0])===key(b.target)?lens?[list([text('affection'),b.actionA]),list([text('respect'),b.actionB])]:incident?[list([text('caution'),b.actionA]),list([text('betrayal'),b.actionB])]:[]:[])]);}))]);
+ const original=items(decode(b.d.orderedInputs),'list'),source2=items(items(original.find(v=>key(items(v,'list')[2])===key(SOCIAL_SOURCE)&&key(items(v,'list')[0])===key(signed(2)))!,'list')[3],'list');
+ const rows=original.map(v=>{const a=[...items(v,'list')],t=Number((a[0]as {value:bigint}).value);
+  if(key(a[2])===key(SOCIAL_SOURCE)){
+   const p=[...items(a[3],'list')],s=[...items(p[1],'list')];s[5]=!denied;p[1]=list(s);if(t===3)p[7]=source2[7];
+   p[6]=list([text(REL),u(3),true,true,u(3)]);
+   if(mode==='otherTarget'&&t===3){p[2]=b.otherTarget;p[5]=list(items(p[5],'list').map(v=>{const r=[...items(v,'list')];r[1]=text('appearance/plain');return list(r);}));}
+   p[8]=list([support&&t<=2&&!(mode==='one'&&t===2),u(mode==='deniedChanged'?0:2),true,true,!['selfSufficient','deniedChanged'].includes(mode),true,mode==='hidden']);
+   const report=support&&mode!=='noReport'&&(t===2||(t===3&&['corrected','otherTarget'].includes(mode))),future=mode==='temporary'||mode==='deniedChanged'||t===3&&['corrected','otherTarget'].includes(mode)?2:mode==='uncertain'?1:0;
+   p[9]=list([report,u(future),true,u(mode==='hidden'?2:0)]);
+   const d=[...items(p[11],'list')];d[0]=u(mode==='hidden'?2:0);d[3]=u(mode==='affection'?2:0);d[4]=true;d[5]=mode==='respect';d[6]=false;
+   if(incident){const opt=(v:boolean|undefined)=>list(v===undefined?[]:[v]);d[9]=list([false,false,false,false,false,list([u(1)]),opt(t===2?true:undefined),opt(t>=2?!(t===3&&['incidentBoth','incidentCause'].includes(mode)):undefined),opt(t===1?true:undefined),opt(t===2?true:undefined),opt(t>=2?!(t===3&&['incidentBoth','incidentIntent'].includes(mode)):undefined),opt(t>=2?true:undefined),opt(t===1?true:undefined),true]);}
+   p[11]=list(d);a[3]=list(p);
+  }
+  if(key(a[2])===key(ATTACHMENT_CUE))a[3]=list([text(ATTACHMENT),b.target,false,mode!=='practical',mode==='practical',mode!=='missingCue',mode==='hidden',list([false,false,false,incident?list([u(1)]):list([])])]);
+  return list(a);
+ });
+ return {...b,mode,lens,incident,support,s:{...b.s,registry:enc(list(slots))},d:{...b.d,orderedInputs:enc(list(rows))}};
+}
+const tag=(v:CanonicalValue)=>typeof v!=='boolean'&&v.kind==='list'&&v.items.length&&typeof v.items[0]!=='boolean'&&v.items[0].kind==='text'?v.items[0].value:undefined,frac=(v:{numerator:bigint;denominator:bigint}|undefined)=>v?v.numerator+'/'+v.denominator:'unknown',optional=(v:CanonicalValue)=>{const a=items(v,'list');return a.length?frac(a[0]as {numerator:bigint;denominator:bigint}):'unknown';};
+const normalize=(v:CanonicalValue)=>{const r=rec(v,160n);return record(r.schema,new Map([...r.fields].map(([n,v])=>[n,n===2n||n===3n?text('identity-only'):v])));};
+type X=Awaited<ReturnType<typeof start<ReturnType<typeof fixture>>>>;let active:Pick<X,'r'>|undefined;
+afterEach(({task})=>{if(task.result?.state==='fail'&&active){const j=existsSync(file)?JSON.parse(readFileSync(file,'utf8')):{};put('failure-'+Object.keys(j).filter(k=>k.startsWith('failure-')).length,{test:task.name,errors:task.result.errors,diagnostic:active.r.diagnostic()?pack(active.r.diagnostic()!):null,state:pack(active.r.snapshot().state),outputs:pack(active.r.snapshot().outputs),trace:pack(active.r.snapshot().trace)});}active=undefined;});
+function safe(x:Pick<X,'r'>){const snap=x.r.snapshot(),ts=items(decode(snap.trace),'list').filter(v=>{const e=f(rec(f(rec(v,160n),4n),130n),5n);return ![SOCIAL_SOURCE,ATTACHMENT_CUE].some(t=>key(t)===key(e));});return enc(list([decode(snap.state),decode(snap.outputs),list(ts.map(normalize))]));}
+for(const mode of modes)it('relationship396 native '+mode,async()=>{
+ const x=await start(fixture(mode));active=x;let restored:typeof x.r|undefined,continuation=0;const samples:Record<string,unknown>[]=[];
+ for(let n=0;n<40;n++){const more=await x.r.settleNextInstant();if(restored){expect(await restored.settleNextInstant()).toBe(more);expect(hash(restored.save())).toBe(hash(x.r.save()));continuation++;}if(!more)break;expect(n).toBeLessThan(39);const snap=x.r.snapshot(),at=snap.clock;
+  if(at>=2n&&at<=4n){const out=items(decode(snap.outputs),'list'),reports=out.filter(v=>tag(v)==='assembled-relationship-people/0.1/appraisal').at(-1)!,row=items(reports,'list').slice(1).find(v=>key(items(v,'list')[2])===key(x.b.target))!,a=items(row,'list'),loss=items(a.find(v=>tag(v)===LOSS+'/appraisal')!,'list'),dimensions=items(a.find(v=>tag(v)===REL_DIMENSIONS+'/appraisal')!,'list'),incident=items(a.find(v=>tag(v)===REL_INCIDENTS+'/appraisal')!,'list');
+   samples.push({at:String(at),loss:Object.fromEntries(['bond','missing','future','loss','reunion'].map((k,i)=>[k,optional(loss[i+1])])),dimensions:Object.fromEntries(dimensions.slice(1).map(v=>{const a=items(v,'list');return[(a[0]as {value:string}).value,optional(a[1])];})),incident:Object.fromEntries(incident.slice(2,-1).map(v=>{const a=items(v,'list');return[(a[0]as {value:string}).value,optional(a[1])];}))});
+  }
+  if(mode==='main'&&at===2n){restored=cachedMemory(await restorePreparedCharacterRun(x.m,{initialState:x.b.d.initialState,orderedInputs:x.b.d.orderedInputs,save:x.r.save()}));expect(hash(restored.save())).toBe(hash(x.r.save()));}
+ }
+ const snap=x.r.snapshot(),out=items(decode(snap.outputs),'list'),appraisals=out.filter(v=>tag(v)==='assembled-body-appraisal/0.1').slice(1),reasons=out.filter(v=>typeof v!=='boolean'&&v.kind==='record'&&v.schema.typeId===408n).slice(1);
+ expect(appraisals).toHaveLength(3);expect(reasons).toHaveLength(3);for(const a of appraisals)for(const task of[x.b.task,x.b.other])expect(items(items(a,'list')[4],'list').some(v=>items(v,'list').length===5&&key(items(v,'list')[0])===key(task)),'live appraisal').toBe(true);for(const r of reasons)expect(items(f(rec(r,408n),3n),'list').length,'live reasons').toBeGreaterThan(0);
+ const a3=samples[1].loss as Record<string,string>,a4=samples[2].loss as Record<string,string>;
+ if(x.b.support){expect(a3.bond).toBe(mode==='selfSufficient'||mode.startsWith('denied')?'0/1':mode==='one'?'1/2':'1/1');expect(a3.future).toBe(mode==='noReport'||mode.startsWith('denied')?'unknown':mode==='temporary'?'1/1':mode==='uncertain'?'1/2':'0/1');if(mode==='corrected')expect([a4.loss,a4.reunion]).toEqual(['0/1','1/1']);if(mode==='missingCue')expect(a3.loss).toBe('unknown');}
+ if(x.b.lens){const d=samples[1].dimensions as Record<string,string>;expect(d.affection).toBe(mode==='affection'?'1/1':'0/1');expect(d.respect).toBe(mode==='respect'?'1/1':'0/1');}
+ if(x.b.incident){const d=samples[2].incident as Record<string,string>;expect(d.caution).toBe(['incidentBoth','incidentCause'].includes(mode)?'0/1':'1/1');expect(d.betrayal).toBe(['incidentBoth','incidentIntent'].includes(mode)?'0/1':'1/1');}
+ expect(x.r.diagnostic()).toBeUndefined();const view=safe(x);put(mode,{pass:true,samples,continuation,inputs:hash(x.b.d.orderedInputs),safe:['main','hidden','denied','deniedChanged'].includes(mode)?pack(view):{sha256:hash(view)},outputs:pack(snap.outputs),state:pack(snap.state),decisions:pack(enc(list(out.filter(v=>typeof v!=='boolean'&&v.kind==='record'&&v.schema.typeId===409n)))),reasons:pack(enc(list(reasons))),terminal:mode==='main'?pack(x.r.save()):{sha256:hash(x.r.save())}});
+},560000);
+
+import * as AttachmentModel from '../campaign3/attachmentModel';
+import * as GriefModel from '../campaign3/griefModel';
+import * as AttachmentFixtures from './attachmentFixtures';
+import * as GriefFixtures from './griefFixtures';
+import {createAttachmentRuntime} from '../campaign3/attachmentRuntime';
+import {createGriefRuntime} from '../campaign3/griefRuntime';
+function compareOriginal(app:CanonicalValue,grief:boolean){
+ const a=rec(app,grief?1287n:1259n),own=items(f(rec(f(a,5n),grief?1282n:1254n),1n),'list').map(v=>{
+  const o=rec(v,grief?1280n:1252n),support=list([6,7,8,9].map(k=>items(f(o,BigInt(k)),'list')[0]));
+  return list([f(o,1n),f(o,2n),f(o,3n),f(o,4n),true,f(o,5n),u(3),support,list([u(0),false,false,list([]),list([]),list([]),list([]),list([])])]);
+ }),person=items(f(rec(f(a,6n),grief?1283n:1255n),1n),'list').map(v=>{const o=rec(v,grief?1280n:1252n);return list([f(o,1n),f(o,2n),f(o,3n),f(o,4n),u(1),u(1),list([]),list([true]),grief?f(o,10n):list([]),list([list([]),list([]),list([])]),list([false,false,list([]),list([]),list([]),list([]),list([])])]);}),c=rec(f(a,7n),grief?1281n:1253n),cue=list([text(ATTACHMENT+'/cue'),f(c,1n),f(c,2n),f(c,3n),u((f(c,4n)as {value:bigint}).value),list(items(f(c,5n),'list').length?[5,6,7].map(k=>items(f(c,BigInt(k)),'list')[0]):[]),list([]),list([])]),attachment=attachmentFold(own,cue);
+ expect(frac(attachment.bond)).toBe(optional(f(a,8n)));expect(frac(attachment.missing)).toBe(optional(f(a,grief?13n:10n)));
+ if(grief){const loss=lossFold(attachment,person);expect([loss.loss,loss.reunion,loss.future].map(frac)).toEqual([10,11,12].map(k=>optional(f(a,BigInt(k)))));}
+ return {bond:frac(attachment.bond),missing:frac(attachment.missing),expectedSupportComparator:optional(f(a,9n)),currentUtilityComparator:optional(f(a,grief?14n:11n))};
+}
+for(const grief of [false,true])it('relationship396 original '+(grief?'grief':'attachment')+' programs',async()=>{
+ const m=grief?await GriefModel.compileGriefModel(GriefModel.griefRecipe()):await AttachmentModel.compileAttachmentModel(AttachmentModel.attachmentRecipe()),fixtures=grief?GriefFixtures:AttachmentFixtures,receipt:Record<string,unknown>={};
+ for(const [name,frames]of Object.entries(fixtures.cases())){
+  const inputs=grief?await GriefModel.compileGriefInputs(m as Awaited<ReturnType<typeof GriefModel.compileGriefModel>>,fixtures.initialState,fixtures.ordered(frames as GriefFixtures.Row[]),fixtures.seed):await AttachmentModel.compileAttachmentInputs(m as Awaited<ReturnType<typeof AttachmentModel.compileAttachmentModel>>,fixtures.initialState,fixtures.ordered(frames as GriefFixtures.Row[]),fixtures.seed);
+  const r=grief?createGriefRuntime(m as Awaited<ReturnType<typeof GriefModel.compileGriefModel>>,inputs):createAttachmentRuntime(m as Awaited<ReturnType<typeof AttachmentModel.compileAttachmentModel>>,inputs),prefixes:unknown[]=[];
+  for(let n=0;n<frames.length;n++){expect(await r.settle()).toBeDefined();const apps=r.snapshot().outputs.filter(v=>typeof v!=='boolean'&&v.kind==='record'&&v.schema.typeId===(grief?1287n:1259n)&&key(f(v,2n))===key(signed(n+1)));expect(apps).toHaveLength(2);const correspondence=apps.map(a=>compareOriginal(a,grief));prefixes.push({at:n+1,appraisals:pack(enc(list(apps))),correspondence,save:hash(r.save())});}
+  expect(await r.settle()).toBeUndefined();receipt[name]={pass:true,input:hash(fixtures.ordered(frames as GriefFixtures.Row[])),prefixes};
+ }
+ const path='docs/planning/ASSEMBLED_CHARACTER_M396_ORIGINAL_'+(grief?'GRIEF':'ATTACHMENT')+'.json';expect(existsSync(path)).toBe(false);writeFileSync(path,JSON.stringify(receipt,null,2)+'\n');
+},560000);
+it('relationship396 receiving privacy and current coherence',()=>{
+ const e=JSON.parse(readFileSync(file,'utf8'));
+ expect(e.main.safe.sha256).toBe(e.hidden.safe.sha256);expect(e.denied.safe.sha256).toBe(e.deniedChanged.safe.sha256);
+ const decision=(name:string,at:number)=>{const row=items(decode(unpack(e[name].decisions)),'list').map(v=>rec(v,409n)).find(v=>key(f(v,2n))===key(signed(at)))!,d=rec(f(row,4n),419n);expect(uint(f(d,1n))).toBe(3n);const c=rec(f(d,2n),420n),mode=uint(f(c,8n));expect([1n,2n,3n]).toContain(mode);const probabilities=list(items(f(c,2n),'list').map(v=>{const r=rec(v,421n);return list([f(rec(f(r,1n),395n),2n),mode===1n?q(key(f(r,1n))===key(f(c,1n))?1:0,1):f(r,2n)]);}));return {mode:String(mode),probabilities:pack(enc(probabilities)),key:key(probabilities),record:pack(enc(c))};};
+ const rows=Object.fromEntries(modes.map(n=>[n,decision(n,n.startsWith('incident')||n==='corrected'?4:3)]));
+ expect(rows.main.key).not.toBe(rows.selfSufficient.key);expect(rows.main.key).not.toBe(rows.temporary.key);
+ expect(decision('main',4).key).not.toBe(rows.corrected.key);expect(rows.main.key).toBe(rows.practical.key);
+ expect(rows.lensNeutral.key).not.toBe(rows.affection.key);expect(rows.lensNeutral.key).not.toBe(rows.respect.key);
+ expect(rows.incidentNeither.key).not.toBe(rows.incidentCause.key);expect(rows.incidentBoth.key).not.toBe(rows.incidentCause.key);
+ const history=(n:string)=>relationshipHistory(restoreAuthoritativeState(decode(unpack(e[n].state))).read(relationshipPath(C,fixture().target)).value);
+ expect(key(list(history('main')))).toBe(key(list(history('corrected'))));
+ const personEvidence=(n:string)=>list(personHistory(restoreAuthoritativeState(decode(unpack(e[n].state))).read(personPath(C,fixture().target)).value).map(v=>list(items(v,'list').slice(1))));
+ expect(key(personEvidence('main'))).toBe(key(personEvidence('selfSufficient')));
+ const b=fixture(),state=restoreAuthoritativeState(decode(unpack(e.otherTarget.state))),other=attachmentFold(relationshipHistory(state.read(relationshipPath(C,b.otherTarget)).value),undefined);
+ expect(frac(other.bond)).toBe('0/1');expect(frac(lossFold(other,personHistory(state.read(personPath(C,b.otherTarget)).value)).future)).toBe('1/1');expect(e.otherTarget.samples[2].loss.future).toBe('0/1');
+ put('receiving',{pass:true,decisions:rows,dependenceVersusBenefit:true,equalPersonEvidenceApartFromObservationIds:true,lossVersusReunion:true,correctedFuturePreservesOwnHistory:true,practicalSubstituteDoesNotEraseLoss:true,currentAffectionRespectAndIncidentConsumers:true,otherTargetDoesNotReviseFirst:true,wholeViewHiddenAndDenied:true});
+});
+it('relationship396 preservation and admission',async()=>{
+ for(const root of [848n,810n]){const x=await start(fixture());active=x;const before=x.r.snapshot(),original=traceProducer.traceRecordValue;let hit=false;const spy=vi.spyOn(traceProducer,'traceRecordValue').mockImplementation(v=>{const out=original(v);if(v.statePatch.operations.some(o=>o.path.rootStateTypeId===root)){hit=true;throw Error('M396 rollback');}return out;});
+  try{await expect(x.r.settleNextInstant()).rejects.toThrow('M396 rollback');expect(hit).toBe(true);for(const k of ['state','outputs','trace']as const)expect(hash(x.r.snapshot()[k])).toBe(hash(before[k]));}finally{spy.mockRestore();}
+ }
+ const x=await start(fixture());active=x;for(let n=0;n<40;n++){if(!await x.r.settleNextInstant())break;expect(n).toBeLessThan(39);}const e=JSON.parse(readFileSync(file,'utf8'));expect(hash(x.r.save())).toBe(e.main.terminal.sha256);
+ const initial=restoreAuthoritativeState(decode(x.b.d.initialState)),learned=restoreAuthoritativeState(decode(x.r.snapshot().state));
+ for(const path of [relationshipPath(C,x.b.target),personPath(C,x.b.target)]){const value=learned.read(path).value!;expect(value).toBeDefined();await expect(createCharacterRun(x.m,{...x.b.d,initialState:enc(new AuthoritativeState([...initial.entries(),{path,value}]).canonicalValue())})).rejects.toThrow();}
+ expect(()=>returnSource(list([true,u(3),true,u(0)]))).toThrow();expect(()=>supportSource(list([true,u(3),true,true,true,true,false]))).toThrow();
+ const rows=items(decode(x.b.d.orderedInputs),'list').map(v=>{const a=[...items(v,'list')];if(key(a[2])===key(SOCIAL_SOURCE)){const p=[...items(a[3],'list')],s=[...items(p[8],'list')];s[1]=u(3);p[8]=list(s);a[3]=list(p);}return list(a);});await expect(createCharacterRun(x.m,{...x.b.d,orderedInputs:enc(list(rows))})).rejects.toThrow();
+ put('preservation',{pass:true,ownAndPersonWholeInstantRollback:true,independentRepeat:true,exactContinuation:e.main.continuation,learnedFreshClockLeavesRejected:true,malformedSupportAndFutureRejected:true});
+},560000);

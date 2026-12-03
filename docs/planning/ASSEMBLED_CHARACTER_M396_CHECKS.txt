@@ -1,0 +1,136 @@
+
+COMMAND npm run check:git-size
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.793s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.975s
+
+COMMAND npx vitest run src/test/assembledRelationshipAcceptance.test.ts -t "relationship396 native (main|temporary|uncertain|selfSufficient|one|noReport|corrected)$" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledRelationshipAcceptance.test.ts', '-t', 'relationship396 native (main|temporary|uncertain|selfSufficient|one|noReport|corrected)$', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledRelationshipAcceptance.test.ts (45 tests | 38 skipped) 380482ms
+   ✓ relationship396 native main 99949ms
+   ✓ relationship396 native temporary 47305ms
+   ✓ relationship396 native uncertain 47935ms
+   ✓ relationship396 native selfSufficient 45750ms
+   ✓ relationship396 native one 45924ms
+   ✓ relationship396 native noReport 45493ms
+   ✓ relationship396 native corrected 48125ms
+
+ Test Files  1 passed (1)
+      Tests  7 passed | 38 skipped (45)
+   Start at  13:10:07
+   Duration  446.61s (transform 3.77s, setup 0ms, collect 65.74s, tests 380.48s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 447.15s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 26.214s
+
+COMMAND npx vitest run src/test/assembledRelationshipAcceptance.test.ts -t "relationship396 native (hidden|denied|deniedChanged|otherTarget|practical|missingCue|lensNeutral)$" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledRelationshipAcceptance.test.ts', '-t', 'relationship396 native (hidden|denied|deniedChanged|otherTarget|practical|missingCue|lensNeutral)$', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledRelationshipAcceptance.test.ts (49 tests | 42 skipped) 307560ms
+   ✓ relationship396 native hidden 52218ms
+   ✓ relationship396 native denied 34657ms
+   ✓ relationship396 native deniedChanged 33367ms
+   ✓ relationship396 native otherTarget 46936ms
+   ✓ relationship396 native practical 46782ms
+   ✓ relationship396 native missingCue 45714ms
+   ✓ relationship396 native lensNeutral 47885ms
+
+ Test Files  1 passed (1)
+      Tests  7 passed | 42 skipped (49)
+   Start at  13:19:01
+   Duration  374.23s (transform 3.79s, setup 0ms, collect 66.31s, tests 307.56s, environment 0ms, prepare 100ms)
+
+
+EXIT 0; 374.772s
+
+COMMAND npx vitest run src/test/assembledRelationshipAcceptance.test.ts -t "relationship396 (native (affection|respect|incidentBoth|incidentNeither|incidentCause|incidentIntent)$|original|receiving|preservation)" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledRelationshipAcceptance.test.ts', '-t', 'relationship396 (native (affection|respect|incidentBoth|incidentNeither|incidentCause|incidentIntent)$|original|receiving|preservation)', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledRelationshipAcceptance.test.ts (49 tests | 39 skipped) 374397ms
+   ✓ relationship396 native affection 52194ms
+   ✓ relationship396 native respect 46877ms
+   ✓ relationship396 native incidentBoth 47876ms
+   ✓ relationship396 native incidentNeither 46901ms
+   ✓ relationship396 native incidentCause 46788ms
+   ✓ relationship396 native incidentIntent 47185ms
+   ✓ relationship396 original attachment programs 9605ms
+   ✓ relationship396 original grief programs 16044ms
+   ✓ relationship396 receiving privacy and current coherence 9496ms
+   ✓ relationship396 preservation and admission 51429ms
+
+ Test Files  1 passed (1)
+      Tests  10 passed | 39 skipped (49)
+   Start at  13:26:01
+   Duration  440.90s (transform 3.79s, setup 0ms, collect 66.15s, tests 374.40s, environment 0ms, prepare 98ms)
+
+
+EXIT 0; 441.437s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.764s
+
+COMMAND canonical payloads, archive roundtrips, unchanged production/frozen source
+{"pass": true, "files": 3, "rawBytes": 2319701, "payloads": 413, "decodedBytes": 37925022, "productionAndFrozenSourceUnchanged": true, "priorArchivesVerified": ["docs/planning/ASSEMBLED_CHARACTER_M393_EVIDENCE.json", "docs/planning/ASSEMBLED_CHARACTER_M394_EVIDENCE.json", "docs/planning/ASSEMBLED_CHARACTER_M395_EVIDENCE.json"], "archives": [{"path": "docs/planning/ASSEMBLED_CHARACTER_M396_EVIDENCE.json", "bytes": 2043321, "sha256": "882fb542e3a4f9fd3610600e6febafc976c6052c8f512f52b79f6e14f805c14e", "archive": {"path": "evidence-archives/ASSEMBLED_CHARACTER_M396_EVIDENCE.json.gz", "bytes": 1476251, "sha256": "7dc59037a96506bfc15c2683a5e6398d5fe769e18d9512ef138e1b9125088d1c"}}]}
+EXIT 0; 3.648s
+
+COMMAND npm run check:boundaries
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.012s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4454}
+
+EXIT 0; 3.754s
+
+COMMAND initial family ledger status-label parser
+FAIL: accepted count11; parser recognized EQUIVALENT (accepted...) but omitted the existing ACCEPTED (pinned family) memory row. Clause counts112/15/2/3 and document caps already passed.
+EXIT 1; 0.321s
+
+COMMAND corrected family ledger counts and document caps
+{"familyRows": 15, "counts": {"E": 112, "P": 15, "N": 2, "U": 3}, "total": 132, "acceptedFamilies": 12, "registerCRLFBytes": 65267, "documentCaps": true}
+EXIT 0; 0.009s
+
+COMMAND npm run check:git-size
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.78s
