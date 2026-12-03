@@ -2,7 +2,7 @@
 M391,2026-12-03; successor of0.172. Earlier version semantics remain accepted controls.
 One optional0.3 person-inference declaration extends the same65-slot registry:
 [assembled-person-inference/0.3, [[target, taskMappings, destination, speaker,
- proposition]]]. Existing factors coexist with explain and defer; those two factors
+ proposition, recipient]]]. Existing factors coexist with explain and defer; those two factors
 must each bind exactly one existing task of the same controlled person. Both have
 desired=false: their value represents the relevance of acting, not target truth.
 The existing communication topic is [assembled-person-knowledge/0.1,target,proposition].
@@ -27,7 +27,9 @@ unknown own knowledge ->[0,1]; absent target attribution ->[1,1]; matching attri
 belief ->[0,1]; known ignorance or contrary attributed belief ->[1,0].
 This is the unchanged ATTRIBUTED0.1 law with pressure1. The two values feed ordinary
 task appraisal, motivation, reasons and arbitration; they never directly choose
-an action or replace the common decision machinery. Other task factors coexist.
+an action or replace the common decision machinery. At60 each declared motive
+is multiplied by its relevance; zero relevance removes only that motive. This
+preserves the original relevance law despite independent ordinary goal importance. Other task factors coexist.
 Trace reads disclose both owned operands and supporting observations.
 
 Existing communication freezes the own learned claim only when ordinary arbitration
@@ -42,3 +44,10 @@ instant private target changes cannot affect the pending focal decision.
 No recursive minds, learned source trust, autonomous partners or truth transfer.
 All original variants, privacy, failed-intent and actual communication controls
 remain. RO014 stays active until final bounded Family12.10 reconciliation.
+
+Controlled target: the declaration names one existing communication recipient.
+At source10 a private adapter folds that target’s permitted private observations
+and actual prior received messages in time order (receipt follows private evidence
+at equal past time). This is target-local controlled state, not autonomous cognition.
+The derived target status and its read provenance occur only in the privileged source
+trace; never in the focal sample, appraisal or reason operands. No new store exists.
