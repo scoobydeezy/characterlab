@@ -40,3 +40,8 @@ No family/whole-assembly acceptance, UI, reduction or Campaign4 from this packag
 | Registry | Current count |
 |---|---|
 | Research obligations | **3 active / 15 conditional / 0 unowned** |
+
+M398 correction: final receiving after reward/practice rebuilds, preserving
+its ordinary constraints and final unfiltered meaning. Recheck seed2 under fresh
+key; full16-arm/current-control qualification moves to M399 if budget requires.
+Prior cohort and failed grammar/source gates retained; no acceptance yet.

@@ -63,3 +63,32 @@ has removed a candidate, the actual current options still govern the projection.
 An inactive self goal leaves both ordinary sources and meaning unchanged.
 Old0.176 remains an exact inert carry;0.177 remains the recorded unaccepted
 candidate. No frozen historical model, source or accepted comparison is altered.
+
+## M398 diagnosed receiving-order correction
+The complete cohort exposed two integration defects: receivingRecord did not admit
+the new399/3 schema, and the existing reward/practice handler reconstructed the
+task base after early self receiving, dropping its genuine support and recalculating
+meaning. Retain all first-cohort receipts and both failed gates.
+
+Correction before rerun: phase60 computes self strength I*adverse but carries the
+ordinary394 motive forward unchanged on0.178. At the END of shared raw preparation,
+after reward/protection/Need/benefit/count/relief, self receiving scales the actual
+ordinary motive-generating signals for its task by
+  self strength / that task's ordinary394 strength.
+Unknown or zero self strength gives zero. An absent/zero ordinary motive cannot
+create a new base. Thus downstream reward scaling and other legitimate constraints
+are retained. Genuine independent descriptions not present in the ordinary raw
+signal set are untouched; aliases of those actual signals change together.
+Retain their actual support (e.g. learned reward receipts), add adopted importance
+and safe self evidence, and leave the final unfiltered meaning map unchanged.
+No extra base, standing bonus, second pipeline or reconstruction of authoritative
+history. This replaces the early rawSignalOutput counter-projection proposed above.
+The actual motive report, incoming ordinary raw, transformed raw and factor are
+traced. Ordinary priority provenance is skipped only for this replaced task:
+its urgency was algebraically canceled, while importance has its genuine receipt.
+Other tasks keep the strict priority-strength check.
+
+First recheck the original failing seed2 full arm under a fresh receipt key, source
+duplication/grammar, preservation and types. Full current requalification remains
+mandatory; split its all16 arms and controls into M399 if the remaining M398 budget
+cannot contain them. This is no family/milestone pass or budget extension.
