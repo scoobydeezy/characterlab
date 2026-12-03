@@ -1,42 +1,41 @@
-# Current work — M400 / observer-specific identity belief
-Family12.12 completion remains authorized. M399 self-motivation gate passed.
+# Current work — M401 / continuing identity and disposition history
+Family12.12 remains authorized under bounded self-approval.
+M400 observer connection PASS on fbfa9178; full family acceptance is still open.
 ## Observable capability
-Two passive observers may disagree with the focal self-concept from their own
-permitted reports, and correct a mistaken view after later actual evidence.
-No autonomous partners, new owner, scheduler, stand-alone factory or UI.
-## Contracts and files
-ASSEMBLED_OBSERVER_IDENTITY_CONTRACT.md0.179 written first.
-selfBelief, model, inputs, execution, performance, state, character, traceBinding;
-one observer test (nine production/test files maximum planned, hard cap12).
-Extend1000/5 holder keys under existing knowledge authority; old self key preserved.
-Original Identity Belief contract, MEC015..019/022, EXP011/012/P3-009 retained.
-RO009/010/014 activated for this source/consumer boundary; other debts conditional.
-## Comparison
-Current M398 four-opportunity nonsocial A/B fixture, body10/rate0, seed0.
-Self actual, observer1 Opposite, observer2 Neutral; goal+1, self motive inactive.
-Require self1 vs observer-1 and known0; Absent observer remains unknown.
-Correction switches observer1 to Actual at3, yielding changed later appraisal
-without rewriting its earlier report. Goal-only change at4 leaves history fixed.
-Self visibility/private-hidden variations leave observer safe views equal.
-Blind observers seed0 vs2 stay unknown despite different actual source biography.
-Pressure/trivial controls yield no evidence. Every positive appraisal must be live.
-Current self-active/no-observer carry matches0.178 state/output and trace apart
-from model/run IDs. Mean/appraisal original kernels and rejected alternatives
-checked on the admitted safe histories; no current production factory dispatch.
-## Checks and budgets
-Exact repeat, restore at2 and remaining continuation, rollback at common140.
-Foreign holder/target, malformed context, unauthorized observer and admission
-negatives; no same-instant learning consumption; old source atoms remain focal.
+Current self-belief can persist through one contrary act; later actual biography
+can weaken/reverse acquired disposition while preserving constitution and old acts.
+This package tests existing mechanisms, not another law or historical runtime.
+## Scope and sources
+Production fbfa9178 / rules0.179; no production/formal changes planned.
+One history fixture/test file, at most two if the fixture merits separation.
+M400 full declaration, self motive inactive, observers Actual; normal perception,
+body10/rate0, nonsocial A/B tasks and unchanged routes/calibration.
+Keep original opportunities1/2, repeat the complete admitted opportunity3 frame
+at3..8. Significant voluntary acquisition2..7;8 is a nonlearning probe.
+No authored choices, self beliefs, qualification contributions or disposition.
+Fixed seeds0..7, all retained; no seed search or post-result retuning.
+This is a longer-history comparison amendment under existing owner delegation,
+not evidence of cross-context meaning. That requirement remains separately open.
+MEC014..019/022, EXP011/012, P3-009/010; identity/self/formation contracts unchanged.
+## Comparisons and checks
+For every authentic accepted expression, verify sign, source decision, exact Mean
+and event-time Ramp refold, immutable prefix and frozen constitution/content.
+Require a native prefix with established self-belief retaining its sign after
+one opposite observation, and a native acquired P reversal after later biography.
+Require actual subsequent appraisal/formation-reason consumption; no stand-in state.
+Compare current kernels with original Mean/Latest and Plastic/Leaky/Refold/Joint
+controls as applicable; retain the original disposition law difference explicitly.
+Exact repeat/restore of seed0 after acquisition3 with remaining continuation.
+M400 rollback/foreign/unknown/trivial/pressure controls retained: no source change.
+Types, boundaries/research, integrity and staged size. Split rather than trim a gate.
+## Limits and done
 <=3 capabilities, <=12 production/test files, <=20 evidence files/5MiB.
-One job, <=600s/command, <=1800s cumulative; split before limits, no extensions.
-Types, boundaries/research, source/artifact integrity, staged size.
-## Done
-PASS when native disagreement/correction and all boundary/preservation gates pass.
-Then current cross-context identity, persistence, adaptation/recovery and full
-eight-clause family gate. E112/P15/N2/U3=132;12/15 accepted families unchanged.
+One job; <=600s per command, <=1800s cumulative. Batch up to four native runs.
+PASS only after native persistence/reversal and real receiving gates pass.
+Nulls/failures remain; if the fixed cohort lacks a required witness, record the
+specific missing comparison and diagnose under delegated amendments.
+Then cross-context expression and full original/current eight-clause acceptance.
+E112/P15/N2/U3=132;12/15 accepted families unchanged.
 | Registry | Current count |
 |---|---|
 | Research obligations | **0 active / 18 conditional / 0 unowned** |
-
-M400 PASS on fbfa9178; see ASSEMBLED_CHARACTER_M400_RESULT.md.
-Family12.12 is not yet accepted.
