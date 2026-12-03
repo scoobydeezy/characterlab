@@ -1,8 +1,8 @@
 import {it,expect,afterEach,vi} from 'vitest';
 import {fixture,start,rec,f,uint,items,key,decode,enc,list,text,C,q,cachedMemory,type Case,type CanonicalValue} from './fixtures/assembledAttributedKnowledge';
-import {PERSON_INFERENCE_KNOWLEDGE as P,PERSON_SOURCE,controlledTargetKnowledge} from '../assembled/personInference';
+import {PERSON_INFERENCE_KNOWLEDGE as P,PERSON_SOURCE,controlledTargetKnowledge,validatePersonSources} from '../assembled/personInference';
 import {FROZEN,SIGNAL,PROBE,RECEIVED,COMM_SOURCE,knowledgePath,communicationClaim,history} from '../assembled/communication';
-import {restorePreparedCharacterRun,createCharacterRun} from '../assembled/character';
+import {restorePreparedCharacterRun,createCharacterRun,prepareCharacterModel} from '../assembled/character';
 import {fixture as priorFixture} from './fixtures/assembledPersonInferenceRich';
 import {ATTRIBUTED_KNOWLEDGE_RULES,ATTRIBUTED_KNOWLEDGE_REGISTRY} from '../assembled/model';
 import {record} from '../substrate/canonicalEncoding';
@@ -17,10 +17,11 @@ import {createHash} from 'node:crypto';
 // @ts-expect-error Evidence compression.
 import {deflateRawSync,inflateRawSync} from 'node:zlib';
 const file='docs/planning/ASSEMBLED_CHARACTER_M391_EVIDENCE.json',hash=(v:Uint8Array)=>createHash('sha256').update(v).digest('hex'),pack=(v:Uint8Array)=>({sha256:hash(v),length:v.length,deflateBase64:deflateRawSync(v).toString('base64')});
-const put=(k:string,v:unknown)=>{const e=existsSync(file)?JSON.parse(readFileSync(file,'utf8')):{};expect(e[k]).toBeUndefined();e[k]=v;writeFileSync(file,JSON.stringify(e,null,2)+'\n');};
+const follow='docs/planning/ASSEMBLED_CHARACTER_M392_EVIDENCE.json';
+const put=(k:string,v:unknown,target=file)=>{const e=existsSync(target)?JSON.parse(readFileSync(target,'utf8')):{};expect(e[k]).toBeUndefined();e[k]=v;writeFileSync(target,JSON.stringify(e,null,2)+'\n');};
 const tag=(v:CanonicalValue)=>typeof v!=='boolean'&&v.kind==='list'&&v.items.length&&typeof v.items[0]!=='boolean'&&v.items[0].kind==='text'?v.items[0].value:undefined;
 type X=Awaited<ReturnType<typeof start<ReturnType<typeof fixture>>>>;let active:X|undefined;
-afterEach(({task})=>{if(task.result?.state==='fail'&&active){const e=existsSync(file)?JSON.parse(readFileSync(file,'utf8')):{};put('failure-'+Object.keys(e).filter(k=>k.startsWith('failure-')).length,{test:task.name,errors:task.result.errors,diagnostic:active.r.diagnostic()?pack(active.r.diagnostic()!):null,state:pack(active.r.snapshot().state),outputs:pack(active.r.snapshot().outputs),trace:pack(active.r.snapshot().trace)});}active=undefined;});
+afterEach(({task})=>{if(task.result?.state==='fail'&&active){const e=existsSync(follow)?JSON.parse(readFileSync(follow,'utf8')):{};put('failure-'+Object.keys(e).filter(k=>k.startsWith('failure-')).length,{test:task.name,errors:task.result.errors,diagnostic:active.r.diagnostic()?pack(active.r.diagnostic()!):null,state:pack(active.r.snapshot().state),outputs:pack(active.r.snapshot().outputs),trace:pack(active.r.snapshot().trace)},follow);}active=undefined;});
 for(const name of ['main','changed']as Case[])it('person391 primary '+name,async()=>{
  const b=fixture(name),x=await start(b);active=x;let save2:Uint8Array|undefined;
  for(let i=0;i<40;i++){if(!await x.r.settleNextInstant())break;expect(i).toBeLessThan(39);if(x.r.snapshot().clock===2n)save2=x.r.save();}
@@ -46,14 +47,14 @@ function focalView(x:X){
  return ![PERSON_SOURCE,COMM_SOURCE].some(v=>key(v)===key(event))&&!(key(seam)===key(sid(1036,'seam/assembled-communication'))&&[40n,110n,120n,140n].includes(phase));});
  return enc(list([visibleState.canonicalValue(),list(visibleOutputs),list(visibleTrace.map(normalizedTrace))]));
 }
-for(const name of ['unknown','ignorance','ownUnknown','ownFalse','failed','denied','hiddenTruth','hiddenTarget','changedFailed','targetAbsent','deniedOwnChange','noNewReport']as Case[])it('person391 control '+name,async()=>{
+for(const name of ['unknown','ignorance','ownUnknown','ownFalse','failed','denied','hiddenTruth','hiddenTarget','changedFailed','targetAbsent','deniedOwnChange','noNewReport','unknownHiddenTruth','unknownHiddenTarget']as Case[])it('person391 control '+name,async()=>{
  const b=fixture(name),x=await start(b);active=x;
  for(let i=0;i<40;i++){if(!await x.r.settleNextInstant())break;expect(i).toBeLessThan(39);}
  const out=items(decode(x.r.snapshot().outputs),'list'),expressions=out.filter(v=>tag(v)===FROZEN).map(v=>items(v,'list')),comm=items(items(decode(b.s.registry),'list')[18],'list'),actions=expressions.map(v=>key(v[3])===key(comm[1])?'explain':'defer');
  const native=out.filter(v=>tag(v)==='assembled-body-appraisal/0.1').slice(1);expect(native).toHaveLength(3);for(const a of native)for(const task of[b.task,b.other])expect(items(items(a,'list')[4],'list').some(v=>items(v,'list').length===5&&key(items(v,'list')[0])===key(task)),'live appraisal').toBe(true);
  const reasons=out.filter(v=>typeof v!=='boolean'&&v.kind==='record'&&v.schema.typeId===408n).slice(1);expect(reasons).toHaveLength(3);for(const r of reasons)expect(items(f(rec(r,408n),3n),'list').length,'live reasons').toBeGreaterThan(0);
  expect(expressions).toHaveLength(3);
- const expected=name==='unknown'?undefined:['ignorance','changedFailed'].includes(name)?['explain','explain','explain']:['ownUnknown','deniedOwnChange','noNewReport'].includes(name)?['defer','defer','defer']:name==='ownFalse'?['explain','explain','defer']:['defer','defer','explain'];
+ const expected=name.startsWith('unknown')?undefined:['ignorance','changedFailed'].includes(name)?['explain','explain','explain']:['ownUnknown','deniedOwnChange','noNewReport'].includes(name)?['defer','defer','defer']:name==='ownFalse'?['explain','explain','defer']:['defer','defer','explain'];
  if(expected)expect(actions).toEqual(expected);
  for(const [i,e]of expressions.entries())expect(e[4]).toEqual(list(actions[i]==='explain'?[name!=='ownFalse']:[]));
  const state=restoreAuthoritativeState(decode(x.r.snapshot().state)),own=state.read(knowledgePath(C)).value,recipient=items(comm[2],'list')[0],received=history(state.read(knowledgePath(recipient)).value);
@@ -62,7 +63,7 @@ for(const name of ['unknown','ignorance','ownUnknown','ownFalse','failed','denie
  const d={target:b.target,tasks:[],rich:{destination:1n,speaker:b.speaker},knowledge:{proposition:b.proposition,topic:comm[3],recipient}},sources=items(decode(b.d.orderedInputs),'list').filter(v=>key(items(v,'list')[2])===key(PERSON_SOURCE)).map(v=>{const a=items(v,'list');return {dueAt:simInstant((a[0]as {value:bigint}).value),payload:a[3]};});
  const target=controlledTargetKnowledge(sources,d,5n,received),ts=items(decode(x.r.snapshot().trace),'list').map(v=>rec(v,160n));
  expect(x.r.diagnostic()).toBeUndefined();
- put(name,{pass:true,actions,own:pack(enc(own??list([]))),target:pack(enc(target)),focal:pack(focalView(x)),terminal:pack(x.r.save()),draws:ts.flatMap(t=>items(f(t,14n),'list')).length});
+ put(name,{pass:true,actions,own:pack(enc(own??list([]))),target:pack(enc(target)),focal:pack(focalView(x)),terminal:pack(x.r.save()),draws:ts.flatMap(t=>items(f(t,14n),'list')).length},name.startsWith('unknownHidden')?follow:file);
 },560000);
 it('person391 privacy and probability',async()=>{
  const e=JSON.parse(readFileSync(file,'utf8')),base=e.failed.focal.sha256;
@@ -77,7 +78,7 @@ it('person391 privacy and probability',async()=>{
  expect(key(list(probs('unknown')))).not.toBe(key(list(probs('ignorance'))));
  put('privacy',{pass:true,wholeLaterFocalView:true,fixedActualTargetAndOwnKnowledge:true,unknownVersusIgnoranceActualDistributions:true,unknownDraws:e.unknown.draws});
 });
-it('person391 persistence rollback and predecessor',async()=>{
+it('person392 persistence rollback and predecessor',async()=>{
  const e=JSON.parse(readFileSync(file,'utf8')),a=await start(fixture('main'));active=a;
  const before=a.r.snapshot();let hit=false;const original=traceProducer.traceRecordValue,spy=vi.spyOn(traceProducer,'traceRecordValue').mockImplementation(v=>{const r=original(v);if(v.seamVersion===P+'-candidate'&&v.statePatch.operations.some(o=>o.path.rootStateTypeId===1072n)){hit=true;throw Error('M391 own rollback');}return r;});
  try{await expect(a.r.settleNextInstant()).rejects.toThrow('M391 own rollback');expect(hit).toBe(true);for(const k of['state','outputs','trace']as const)expect(hash(a.r.snapshot()[k])).toBe(hash(before[k]));}finally{spy.mockRestore();}
@@ -90,5 +91,19 @@ it('person391 persistence rollback and predecessor',async()=>{
  for(let i=0;i<40;i++){if(!await c.r.settleNextInstant())break;expect(i).toBeLessThan(39);}
  const norm=(bytes:Uint8Array)=>{const s=rec(decode(bytes),132n);return enc(record(s.schema,new Map([...s.fields].map(([n,v])=>[n,n===2n||n===3n?text('identity-only'):n===11n?list(items(v,'list').map(normalizedTrace)):v]))));};
  const prior=JSON.parse(readFileSync('docs/planning/ASSEMBLED_CHARACTER_M390_EVIDENCE.json','utf8')).hearsay;expect(hash(norm(c.r.save()))).toBe(hash(norm(unpack(prior.terminal))));
- put('persistence',{pass:true,rollbackAfterBothOwners:true,repeatAndRestoreEverySuccessor:n,forgedS0:true,prior0172WholeSave:true,priorTerminal:prior.terminal.sha256,currentTerminal:hash(c.r.save())});
+ put('persistence',{pass:true,rollbackAfterBothOwners:true,repeatAndRestoreEverySuccessor:n,forgedS0:true,prior0172WholeSave:true,priorTerminal:prior.terminal.sha256,currentTerminal:hash(c.r.save())},follow);
 },560000);
+
+it('person392 contested privacy',()=>{
+ const old=JSON.parse(readFileSync(file,'utf8')),now=JSON.parse(readFileSync(follow,'utf8'));
+ expect(old.unknown.draws).toBeGreaterThan(0);
+ for(const n of ['unknownHiddenTruth','unknownHiddenTarget']){expect(now[n].focal.sha256).toBe(old.unknown.focal.sha256);expect(now[n].draws).toBe(old.unknown.draws);}
+ put('contestedPrivacy',{pass:true,wholeLaterFocalStateOutputsTrace:true,actualDraws:old.unknown.draws,fixedSeed:0,original:old.unknown.focal.sha256},follow);
+});
+it('person392 admission',async()=>{
+ const b=fixture('main'),slots=[...items(decode(b.s.registry),'list')],decl=items(slots[64],'list'),row=[...items(items(decl[1],'list')[0],'list')];row[5]=sid(1000,'observer/assembled-communication/foreign');slots[64]=list([decl[0],list([list(row)])]);
+ await expect(prepareCharacterModel({...b.s,registry:enc(list(slots))})).rejects.toThrow('person knowledge target recipient');
+ const source=items(decode(b.d.orderedInputs),'list').find(v=>key(items(v,'list')[2])===key(PERSON_SOURCE))!,comm=items(items(decode(b.s.registry),'list')[18],'list'),d={target:b.target,tasks:[],rich:{destination:1n,speaker:b.speaker},knowledge:{proposition:b.proposition,topic:comm[3],recipient:items(comm[2],'list')[0]}};
+ expect(()=>validatePersonSources(Array.from({length:17},(_,i)=>({dueAt:simInstant(BigInt(i+1)),payload:items(source,'list')[3]})),d)).toThrow('own knowledge capacity16');
+ put('admission',{pass:true,foreignRecipient:true,ownObservationCapacity16:true},follow);
+});

@@ -12,7 +12,7 @@ import {DISPLAY} from '../../assembled/strategy';
 import {semanticReferentFromAuthoredContent as ref} from '../../substrate/referentOrigin';
 import {typedIdentifier as tid} from '../../substrate/canonicalEncoding';
 import {changeDefinition} from './assembledCharacter';
-export type Case='main'|'changed'|'unknown'|'ignorance'|'ownUnknown'|'ownFalse'|'failed'|'denied'|'hiddenTruth'|'hiddenTarget'|'changedFailed'|'targetAbsent'|'deniedOwnChange'|'noNewReport';
+export type Case='main'|'changed'|'unknown'|'ignorance'|'ownUnknown'|'ownFalse'|'failed'|'denied'|'hiddenTruth'|'hiddenTarget'|'changedFailed'|'targetAbsent'|'deniedOwnChange'|'noNewReport'|'unknownHiddenTruth'|'unknownHiddenTarget';
 export function fixture(name:Case='main'){
  const b=prior('fear'),slots=[...items(decode(b.s.registry),'list')],proposition=ref(tid(1038,text('content/person391-incident'))),comm=items(slots[18],'list'),routes=items(slots[12],'list');
  const declaration=list([text(P),list([list([b.target,list([list([b.task,text('explain'),false]),list([b.other,text('defer'),false])]),u(1),b.speaker,proposition,items(comm[2],'list')[0]])])]);slots[64]=declaration;
@@ -23,8 +23,8 @@ export function fixture(name:Case='main'){
  const rows=items(decode(b.d.orderedInputs),'list').map(v=>{
   const a=[...items(v,'list')],t=Number((a[0]as {value:bigint}).value);
   if(key(a[2])===key(PERSON_SOURCE)){
-   const report=name==='unknown'?0:name==='ignorance'?1:['changed','changedFailed'].includes(name)?2:name==='noNewReport'?(t===1?3:0):t<3?3:2;
-   a[3]=list([text(P),true,false,false,list([]),false,list([]),list([]),list([]),list([name!=='hiddenTruth',list([!['ownFalse','deniedOwnChange'].includes(name)]),!['ownUnknown','deniedOwnChange'].includes(name),list([name==='hiddenTarget']),name!=='targetAbsent',u(report)])]);
+   const report=name.startsWith('unknown')?0:name==='ignorance'?1:['changed','changedFailed'].includes(name)?2:name==='noNewReport'?(t===1?3:0):t<3?3:2;
+   a[3]=list([text(P),true,false,false,list([]),false,list([]),list([]),list([]),list([!['hiddenTruth','unknownHiddenTruth'].includes(name),list([!['ownFalse','deniedOwnChange'].includes(name)]),!['ownUnknown','deniedOwnChange'].includes(name),list([['hiddenTarget','unknownHiddenTarget'].includes(name)]),name!=='targetAbsent',u(report)])]);
   }
   if(key(a[2])===key(PRIORITY_DISPLAY)){const p=items(a[3],'list');a[3]=list([p[0],list(items(p[1],'list').filter(v=>[b.task,b.other].some(t=>key(t)===key(items(v,'list')[0]))).map(v=>{const r=[...items(v,'list')];r[3]=list([q(1,1)]);return list(r);}))]);}
   if(key(a[2])===key(DISPLAY)){const p=items(a[3],'list');a[3]=list([p[0],list(items(p[1],'list').map(v=>{const r=[...items(v,'list')];if([b.task,b.other].some(t=>key(t)===key(r[0])))r[3]=uint(r[1])===0n;return list(r);}))]);}

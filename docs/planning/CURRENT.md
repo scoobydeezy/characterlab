@@ -1,42 +1,46 @@
-# Current work — M392 / finish Family12.10 qualification
-Owner2026-12-03 delegates full12.10 under bounded self-approval.
-Baseline: M391d2c8f783 production/formal0.173; M38964e3c5f4/M39054c9de14.
-M391 primary+12 controls/1023 vectors pass; persistence gate explicitly unfinished.
-## M392 bounded card — complete the original gates
-Observable claims: (1) the same acquired attribution/communication survives exact
-continuation and private changes even with contested draws; (2) original person-
-inference cases retain their admitted operands and accepted law semantics;
-(3) two passive observers retain independent models in the current shared character.
-No new psychology, law, calibration, state or runtime. Keep original controls.
-Contracts: original PERSONSTATE0.2, FEAR_GUILT0.1, PERSON_GOAL0.1,
-HEARSAY0.1, ATTRIBUTED0.1, SOCIAL witness0.111; assembled0.171–0.173; FND1–6.
-Before claiming correspondence, enumerate original fixture cases/models and classify
-timing/source/consumer adaptations. Compare actual original admitted evidence
-prefixes with the successor fold, not final choices alone. Preserve alternative
-laws/Oracles and original public control tests; no easiest-case substitution.
-Run the prepared M391 rollback, repeat, save2/every-successor and0.172 whole-save
-carry unchanged. Write new evidence separately; M391 archive is immutable.
-Contested privacy: original unknown-attribution scenario vs hidden truth/target,
-same laws/body/goals/cues/seed; full later focal state/output/trace and actual dice.
-Require native liveness and compare exact production distributions, not uncoupled
-winner counts. Add recipient-binding/source-capacity admission negatives.
-Observer carry: use the existing SOCIAL witness/source/owner in current0.173,
-original misleading expression and selective corrections2/3/5/probe6; body10,
-seed0, ordinary tasks; same actual Open commitment, unequal permitted access.
-Preserve missing/duplicate/false/denied/swapped/both and private commitment controls.
-Current producer/consumer and sole-owner traces must agree with original semantics.
-No autonomous peers. Simultaneous810/1 observer and810/2 focal attribution coexist.
-Full original mapping/timing and all eight clauses remain required; split explicitly
-if a new defect/budget prevents them, without calling Family12.10 complete.
-Files <=12: existing attributed fixture/tests and <=6 focused correspondence/
-observer test/fixture files; production only for a specifically diagnosed defect.
-One job;600s/command,1800s cumulative;20 evidence files/5MiB default.
-Predeclare larger output only if measured receipts require it; never discard failures.
-Checks: affected native/pure/public controls, source preservation, types,
-boundaries/research/index-size, exact archive hashes. No unaffected full-suite rerun.
-Done: all named pending conformance checks and original mappings pass/classify;
-then explicit eight-clause reconciliation determines full12.10 acceptance.
-10 existing family pins and E96/P20/N3/U13 unchanged until that final decision.
+# Current work — Family12.10 complete
+The character now keeps uncertain, revisable models of disposition, intention,
+wrongdoing, goals, reputation and another person's knowledge. Those models feed
+ordinary appraisal and actual communication. Two passive observers can independently
+misunderstand and correct their models of the continuing character.
+
+Owner2026-12-03 delegated full12.10 under bounded self-approval. Completed M392,
+production d2c8f783, rules/registry0.173; no production change during qualification.
+[M392 result](ASSEMBLED_CHARACTER_M392_RESULT.md) records all eight clause decisions,
+original model/case correspondence, timing adaptations and preserved alternatives.
+M389–391 supplied the native receiving; M392 finished persistence, contested privacy,
+current observer carry and goal-only appraisal. No active implementation package.
+
+Acceptance:11/15 families, E103/P19/N2/U8=132;21/21 members mapped.
+Nine older family pins remain0.167, Family12.9 remains0.169, Family12.10 is0.173.
+These are version-scoped acceptances, not a complete current-candidate replay.
+Full21-member/fifteen-family final-candidate replay and classification remain open.
+
+Next recommended integration: Family12.11 relationships and attachment, preserving
+own relationship history versus person belief and the original qualified controls.
+No next package started; consult its exact clauses/mappings before a bounded card.
+Families12.12,12.13 and12.15 also remain open.
+
+One shared model/state/scheduler/trace/save; no Campaign3 factories in production.
+Keep Campaign0 foundations and Campaign1 evidence boundaries; frozen controls remain.
+Reference laws are engineering defaults, not superiority verdicts or reductions.
+Source trust/correlation, natural mental-state recognition, deeper recursion and
+autonomous peers are not implied by this finite controlled-participant acceptance.
+No UI, Campaign4, publishing or whole-assembly acceptance.
+
+RO014's current12.10 trigger returns CONDITIONAL, not CLOSED. Broader debts remain.
 | Registry | Current count |
 |---|---|
-| Research obligations | **1 active / 17 conditional / 0 unowned** |
+| Research obligations | **0 active / 18 conditional / 0 unowned** |
+
+M392:6 test/fixture files; no production/formal edits; one validation job at a time,
+600s per command/1800s cumulative cap, no extension;20 files/5MiB evidence cap.
+Exact repeats/restores, atomic rollback, whole-view privacy including7 actual draws,
+source admission, all72 original reference programs/317 prefixes/two observers,
+ten native observer controls and opposite-goal native appraisal pass.
+These72 are original control runs/operator correspondence, not72 assembled replays.
+Types/boundaries/research/index-size and archive checks are in M392_CHECKS.txt.
+The hidden-commitment setup failure, correction and dependent failure are preserved.
+M391's prior budget split, evidence-only8MiB amendment and all earlier failures remain.
+M392 observer JSON is losslessly archived in the existing manifest; original paths/
+hashes remain. Run evidence:restore after cloning before research/replay.
