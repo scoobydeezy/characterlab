@@ -19,7 +19,8 @@ entry byte; refold actual accepted contributions with their actual development p
 Read real prior1503 and actual meaning/formation traces, preserving other raw fields.
 For three probe-only cases: identical acquired journal/formation and all earlier choices
 against M404 seed0; prior P remains stored. Missing probe meaning has zero channel/
-standing directions, not zeroed history. Reversal negates actual alignments and standing;
+standing directions, not zeroed history. Reversal complements fulfillment; alignment is
+existing bounded(own - sum(others)), not assumed negation with three candidates;
 sameContextProbe maps custody at11 but consumes all four prior qualifications.
 For opposite acquisition, first changed choice at3 has zero prior P: preserve its
 actual choice/authorship and reverse its contribution. Later feedback may change choices;
@@ -28,6 +29,12 @@ For oneContrary, preserve the first three acquisition entries; inspect actual ch
 meaning at9 and its resulting choice/contribution. No demanded sampled winner.
 Native probe probability comparisons use captured actual distributions and production
 receiving. No seed replacement, post-result tuning or context-local reference switching.
+## Self-approved comparison correction
+All five native runs passed. Captured gate failed its reversal-negation assumption:
+original two options allowed negation; current three give attendance -2/3 and others0
+versus +1/2,-1/2,-1/2. Preserve failure-0. Verify complemented meaning and the exact
+existing alignment law/standing, with unchanged P/history and actual probabilities.
+No production, source, seed, law or acceptance-scope change; rerun captured gate only.
 ## Verification and limits
 <=3 capabilities,12 production/test files (planned1),20 evidence files/5MiB raw;
 600s/command,1800s cumulative, one job. Batch two full native cases per command plus
