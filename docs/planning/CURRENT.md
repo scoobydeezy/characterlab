@@ -1,51 +1,44 @@
-# Current work — M424 complete / final acceptance continues
+# Current work — M425 / final-candidate LEARN replay
 Full assembly acceptance delegated2026-12-04 under bounded self-approval.
 Candidate063bdd726b79bf751d5606ef90334f5343e5854c; rules/registry0.186.
-M422 foundations/frozen controls PASS; M423 DET final replay PASS b299e221.
+M422 foundations/frozen controls PASS; DET/EPI final replay PASS (2/21).
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
-## Observable capability / scope
-Current character learns only permitted evidence: unequal hidden saturated delivery
-must yield equal safe observation, belief, encoding, appraisal and continuation.
-Replay all PHEN-EPI-001 keys:2..9 mapped by M114; :10/11 standing. Two capabilities:
-epistemic separation and legitimate learning/encoding authority with atomic rollback.
-No production/law changes. At most2 test files: one fixture-only receiving wrapper;
-existing finalCandidate helper only if a diagnosed receiving defect requires repair.
-Original assembledEffectEvidence.test.ts and epiPublic.test.ts remain unchanged.
-Ledger MEC003/MEC006, P3-001 and RET014: observation versus truth stays distinct;
-original exact/lattice leakage alternatives remain controls, never substitute runtimes.
-Use accepted EPI math,0.186 shared owner/phase/save and M423 receiving helper.
-Same seed0, nonsocial tasks, inherited normal social/body channels and original inputs.
-Informative prior1@1, denied94@2, permitted delivery10/80@9; body0/capacity100/rate0.
-Retain established40, fresh/unknown, zero, denied, point and capacity0 contrasts.
-No newly authored psychological S0: preserve original entries; only physical additions.
+## Capability / scope / reference
+Current character must avoid false confidence from repeated saturated observations,
+then learn a genuinely informative result and consume it later in ordinary appraisal.
+Replay PHEN-LEARN-001 keys:2..9 mapped M116; :10/11 standing. One capability:
+evidence-sensitive belief updates across complete short/long histories.
+No production/law change. At most2 test files: one fixture-only receiving wrapper;
+finalCandidate helper only for a diagnosed receiving repair. Original M116 untouched.
+Ledger MEC003/MEC006/P3-001: observation, belief and encoding remain distinct.
+Gated exact reference semantics; all3 original learning laws and both numeric policies
+remain explicit comparison controls, never alternate native runtimes or closure laws.
+Same adopted0.186 receiving as M423/424; original S0 preserved, physical additions only.
 
-## Predeclared comparisons / liveness / risks
-Run all five original M114 gates on actual65-slot0.186: informative pair plus whole
-continuation, five control profiles, authority/retention/reached rollback, original
-exact/lattice leakage controls, permitted64 versus65/denied80 source admission.
-All original sample/encoding/belief/consumer liveness and exact assertions remain.
-Original16 EPI public tests also run, including every phase rollback and save binding.
-Cross-arm differences permit only declared truth/run-identity projections; no hidden
-receipt in cognition, foreign owner writes, fabricated evidence or relaxed equality.
-Risks: receiving changes epistemic inputs, new owner sees truth, belief/episode alias,
-unknown treated as zero, stale restore, unsupported source count, shared-stage rollback.
-Any failed gate remains recorded; diagnose before repair, classify real law interactions.
-No seed search, shortened history, altered original assertions or alternative law.
+## Scenario and predeclared comparisons
+Nonsocial tasks; normal body/visual channels, original blocked execution/outcome
+reports; seed0; no authored posterior. Reserve100/capacity100/rate10 with deliveries
+1..6 (10 versus hidden80), later42@11: first bound learns1/10/precision2;
+next five preserve the whole leaf; point21/50 gives13/50/precision4 read at12.
+Two long histories start reserve0:25 actual point deliveries40 or5 at1,5,...97.
+Denied top-up98, lower bound1/10@99, ordinary consumer100: compatible2/5 precision50
+must stay exact; inconsistent1/20 precision50 becomes27/520 precision52.
+Keep all observations, all support identities, complete continuation101 and64-settle cap.
+Third gate covers unknown, positive/zero and denied profiles unchanged.
+Use all three M116 tests unchanged through fixture receiving; actual900/905 records,
+current906 consumer liveness, full safe-state/trace pair and repeat/restore equality.
+Every original source-law/numeric correspondence and14 original public controls stay.
+Risks: duplicate confidence, censoring interpreted as point, hidden leakage, invented
+prior, late read missing, support mismatch, source-capacity or persistence failure.
+No new seeds, profile tuning, truncated histories or relaxed liveness/byte assertions.
 
-## Budget / completion
-Commit card before code; types, three serial native commands (informative; profile
-controls; remaining three gates),16 original controls, boundary/research/preservation/
-document/size.600s/check,1800s cumulative;one job;20 evidence files/5MiB.
-M422 frozen sources unchanged: retain its complete control result.
-Done: all five current gates and16 originals pass, all EPI mappings classified and
-production pin preserved. Then LEARN;20 current final members initially remain.
-All21 members/15 families/132 clauses/nine final conditions retained; no UI/Campaign4.
-
-Original-control coverage correction: M422 covered random/scheduler/persistence,
-but not M115's phenDeterminism.test.ts. Include that unchanged original test beside
-epiPublic here, so the final original DET/EPI control comparison set is explicit.
-No new mechanism or acceptance criterion; no rerun of passing current DET gates.
-
-PASS:5 current gates/16 EPI originals plus omitted original DET control.
-[Result](ASSEMBLED_CHARACTER_M424_RESULT.md); final replay2/21. Next LEARN.
+## Checks / budget / done
+Commit before code. Three serial native commands, full learnPublic controls, types,
+boundary/research/preservation/document/size.600s/check,1800s cumulative;one job;
+20 evidence files/5MiB. Original long gate285s; run separately with unchanged cap.
+Preserve failures, diagnose/amend under delegated scope; split before package limits.
+Done: all original native gates/current correspondences and public controls pass,
+all LEARN keys classified on0.186; source and accepted laws remain pinned.
+Then ADAPT/SEM and remaining corpus dependencies; all21/15/132 and nine final gates
+remain. M422 frozen-control result retained; no UI, Campaign4 or new feature breadth.
