@@ -44,3 +44,13 @@ all calendars finish101. Native encoded8/9 must be live before comparing retenti
 at30; compact-fold/destructive-slot/episodic-only diagnostics use actual records.
 Only current admission/declared global disuse correspondence; no history/law tuning.
 One new test file within the existing2-file ceiling; same600/1800s/5MiB budgets.
+
+M436 classified difference/amendment before code: original encodedEpisodes finishes
+101 but retains both encounters at30. Accepted MEMORY_KINDS0.124/retention0.7
+separates body/event budgets: body samples cannot evict event episodes. Keep this
+full null as evidence, verify its event-capacity2 declaration and surviving paths.
+One counterpart keeps all original sources/seed/laws and initial event capacity2,
+then schedules admitted event capacity0 at10, leaving diagnostic/body capacities
+unchanged. Encounters must be live at9, then gone at30 while BIO/REL remain exact;
+the actual owned retention trace must account for removal. No private state edit,
+extra contrast, altered ranking, acquisition or shortened calendar. Same budgets.
