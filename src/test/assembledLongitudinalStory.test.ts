@@ -22,8 +22,8 @@ import {deflateRawSync,inflateRawSync} from 'node:zlib';
 import {Buffer} from 'node:buffer';
 // @ts-expect-error hashing.
 import {createHash} from 'node:crypto';
-const file='docs/planning/ASSEMBLED_CHARACTER_M420_EVIDENCE.json',hash=(b:Uint8Array)=>createHash('sha256').update(b).digest('hex'),pack=(b:Uint8Array)=>({sha256:hash(b),length:b.length,deflateBase64:deflateRawSync(b).toString('base64')});
-const read=()=>existsSync(file)?JSON.parse(readFileSync(file,'utf8')):{},put=(k:string,v:unknown)=>{const j=read();expect(j[k]).toBeUndefined();j[k]=v;writeFileSync(file,JSON.stringify(j,null,2)+'\n');},append=(k:string,v:unknown)=>put(k+'-'+Object.keys(read()).filter(n=>n.startsWith(k+'-')).length,v);
+const file='docs/planning/ASSEMBLED_CHARACTER_M421_EVIDENCE.json',hash=(b:Uint8Array)=>createHash('sha256').update(b).digest('hex'),pack=(b:Uint8Array)=>({sha256:hash(b),length:b.length,deflateBase64:deflateRawSync(b).toString('base64')});
+const own=()=>existsSync(file)?JSON.parse(readFileSync(file,'utf8')):{},read=()=>({...JSON.parse(readFileSync('docs/planning/ASSEMBLED_CHARACTER_M420_EVIDENCE.json','utf8')),...own()}),put=(k:string,v:unknown)=>{const j=own();expect(j[k]).toBeUndefined();j[k]=v;writeFileSync(file,JSON.stringify(j,null,2)+'\n');},append=(k:string,v:unknown)=>put(k+'-'+Object.keys(own()).filter(n=>n.startsWith(k+'-')).length,v);
 type X=Awaited<ReturnType<typeof start<ReturnType<typeof fixture>>>>;let active:X|undefined;
 const frac=(v:{numerator:bigint;denominator:bigint})=>v.numerator+'/'+v.denominator;
 const state=(x:X)=>restoreAuthoritativeState(decode(x.r.snapshot().state));

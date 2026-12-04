@@ -1,0 +1,76 @@
+
+COMMAND npx vitest run src/test/assembledLongitudinalStory.test.ts -t "longitudinal420 (denied|hidden)" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledLongitudinalStory.test.ts', '-t', 'longitudinal420 (denied|hidden)', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledLongitudinalStory.test.ts (11 tests | 9 skipped) 282647ms
+   ✓ longitudinal420 denied 144692ms
+   ✓ longitudinal420 hidden 137954ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 9 skipped (11)
+   Start at  04:02:30
+   Duration  347.96s (transform 3.58s, setup 0ms, collect 64.91s, tests 282.65s, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 348.481s
+
+COMMAND npx vitest run src/test/assembledLongitudinalStory.test.ts -t "longitudinal420 continuation" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledLongitudinalStory.test.ts', '-t', 'longitudinal420 continuation', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledLongitudinalStory.test.ts (11 tests | 10 skipped) 286449ms
+   ✓ longitudinal420 continuation 286448ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 10 skipped (11)
+   Start at  04:08:28
+   Duration  350.58s (transform 3.54s, setup 0ms, collect 63.69s, tests 286.45s, environment 0ms, prepare 99ms)
+
+
+EXIT 0; 351.105s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.758s
+
+ARTIFACT CHECK: native gates; canonical payload hashes/lengths; frozen predecessors and baseline; raw budget; exact gzip round-trip PASS
+EXIT 0; 4.784s
+
+COMMAND npm run check:boundaries
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.041s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4479}
+
+EXIT 0; 3.756s
+
+INPUT CONTRAST: same registry/initial state; exactly10 reward-permission differences at4/6/30/32/34/36/38/40/42/44 PASS
+EXIT 0; 0.4s
+DOCUMENT LIMITS AND DIFF CHECK: CURRENT/work-order/register and clean whitespace PASS
+EXIT 0; 0.6s
+
+COMMAND npm run check:git-size
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.767s

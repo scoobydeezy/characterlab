@@ -1,41 +1,31 @@
-# Current work — M421 / longitudinal family acceptance
-Owner2026-12-04 delegates full12.15 self-approval. M419/M420 preserve prior failures.
-One active package. No UI, autonomous peers, new mechanisms or alternate pipelines.
-
-## Observable capability / scenario
-Complete the comparison, privacy and continuation gates split from M420 before
-its runtime/evidence limits. Same candidate0.186 and exact final M420 source.
-Social A/B, unknown third task; body10/rate0; seed0; no learned starting state.
-BIO4, practice6/34/38/40/42/44; cooperation8/9; memory pressure and skill loss30.
-Perceived appearance8/9; retained-detail39 and summary reconstruction43.
-Route display45 is learned before the probe46; A quiet, B live.
-Reward permission through44 is the only primary/denied difference; normal46.
-Current reference laws, difficulty3/8, timed comparison keys and all gates fixed.
-
-## Scope / files / comparison
-No production edits planned. At most2 existing fixture/test files for evidence routing
-or diagnosed test-reader corrections. Reuse exact M420 primary and its full trace.
-1. Denied history: same acquired BIO/REL and early actuals, no learned reward/habit;
-live B appraisal/motive/reasons; different exact p(actionA) at46. Every matched
-draw has equal key/span/result; no unpaired-dice winner claim.
-2. Hidden truth: admitted evidence unchanged; full final authoritative state equals
-the primary. Both histories retain skill recovery and summary reconstruction.
-3. Restore39: every remaining full save byte-equal to uninterrupted continuation;
-terminal matches M420 primary, full queue through101;128-settlement failure cap.
-Require all same M420 skill, memory, BIO/REL and liveness assertions in both arms.
-No new contrast, tuning or acceptance relaxation.
-
-## Checks / budgets / done
-One long validation job;600s/check,1800s cumulative;20 evidence files/5MiB raw.
-Run denied+hidden together, continuation separately; types after test routing edits;
-boundaries, research, frozen-baseline preservation, evidence hashes/archive and size.
-M420 four capacity/consumer regressions and direct domain binding remain applicable:
-no production change. M419 original36 comparators remain frozen controls.
-Preserve every failure and self-approved correction; split before any limit.
-Done when all gates pass and C-LONG/F12.15 classify every original requirement and
-all12 clauses with exact evidence. All15 family scopes may then be accepted;
-the final whole-candidate21-member replay remains mandatory and separate.
-RO009 stays active;013/016/017 conditional scope and019 distinction remain.
-No lifelong/unbounded biography, new law qualification or reduction claim.
-
+# Current work — Family12.15 accepted; final candidate replay next
+Owner2026-12-04 authorized full12.15 under self-approval.
+M419/M420/M421 complete. No active validation job.
+Production063bdd726b79bf751d5606ef90334f5343e5854c; rules/registry0.186.
+Result: [M421](ASSEMBLED_CHARACTER_M421_RESULT.md).
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
+
+## Accepted outcome
+One continuing history joins all12 longitudinal ingredients. Acquired reward/habit
+history changes later p(actionA) from0 to7/9 while a different goal is live.
+Earlier actual attempts match; every actual shared draw matches. Two shared draws
+occur at4; the acceptance proof is exact probability, not a probe winner cohort.
+Skill recovers through actual practice; lost detail is reconstructed from two
+own observations; BIO/REL remain distinct. Hidden truth leaves state identical.
+Restore39 matches20 later/terminal full saves and the primary end at101.
+
+M419 repaired independent relationship/disposition description identity collision.
+M420 bound declared adaptation capacities to runtime validation and extended the
+same Reciprocal/Unattenuated consumer formulas; Linear retains0..10.
+Five failed snapshots, original nulls and all corrected checks remain preserved.
+M421 changed no production/source/law. No package exceeded its budget.
+
+## Denominator and next work
+15/15 family scopes accepted; E132/P0/N0/U0=132. Earlier scopes retain named versions.
+The21 corpus members remain pinned. Family acceptance is not final assembly acceptance.
+Next bounded card must pin the final candidate and complete the whole-candidate
+21-member replay, carrying every original comparison and classifying differences.
+Use existing tests/evidence and named semantic no-impact proofs; no new verifier
+chain, audit framework, broader mechanism or UI work.
+RO009 stays active; all other dispositions and reopen conditions remain.
+UI, Campaign4, autonomous peers and architectural reduction remain unauthorized.
