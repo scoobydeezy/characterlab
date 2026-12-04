@@ -1,50 +1,47 @@
-# Current work — M425 complete / final acceptance continues
+# Current work — M426 / final-candidate ADAPT replay
 Full assembly acceptance delegated2026-12-04 under bounded self-approval.
 Candidate063bdd726b79bf751d5606ef90334f5343e5854c; rules/registry0.186.
-M422 foundations/frozen controls PASS; DET/EPI final replay PASS (2/21).
+Foundations/frozen controls PASS M422; DET/EPI/LEARN final PASS (3/21).
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
-## Capability / scope / reference
-Current character must avoid false confidence from repeated saturated observations,
-then learn a genuinely informative result and consume it later in ordinary appraisal.
-Replay PHEN-LEARN-001 keys:2..9 mapped M116; :10/11 standing. One capability:
-evidence-sensitive belief updates across complete short/long histories.
-No production/law change. At most2 test files: one fixture-only receiving wrapper;
-finalCandidate helper only for a diagnosed receiving repair. Original M116 untouched.
-Ledger MEC003/MEC006/P3-001: observation, belief and encoding remain distinct.
-Gated exact reference semantics; all3 original learning laws and both numeric policies
-remain explicit comparison controls, never alternate native runtimes or closure laws.
-Same adopted0.186 receiving as M423/424; original S0 preserved, physical additions only.
+## Capability / scope / authority
+One real cause must independently feed physical adaptation and permitted learning;
+hidden exposure alone must not change protected learning. Later permitted sensing
+may reveal it and enter real memory. Preserve normal recognition/action adaptation.
+Replay C-ADAPT:3..16, :17 contracts, :18/19 standing from M147. Two capabilities.
+Ledger SUB008/009, MEC003, EXP002/008, CTL001/008 retained; RET006/014 prohibited.
+Keep the accepted four-rule parent domain, source0.109/common140 contracts and
+final0.186 capacities/consumer. No law, production, scope or selector change planned.
+At most4 test files: AdaptBoundary fixture/controls, new final wrapper, receiving
+helper only if a diagnosed grammar defect. Extract retained147's inline source
+construction into the same fixture file; original bytes/expectations stay equivalent.
+Wrapper then receives BOTH ordinary and retained sources through finalCandidate.
+Do not mock production APIs or version constants; all native runs must use0.186.
 
-## Scenario and predeclared comparisons
-Nonsocial tasks; normal body/visual channels, original blocked execution/outcome
-reports; seed0; no authored posterior. Reserve100/capacity100/rate10 with deliveries
-1..6 (10 versus hidden80), later42@11: first bound learns1/10/precision2;
-next five preserve the whole leaf; point21/50 gives13/50/precision4 read at12.
-Two long histories start reserve0:25 actual point deliveries40 or5 at1,5,...97.
-Denied top-up98, lower bound1/10@99, ordinary consumer100: compatible2/5 precision50
-must stay exact; inconsistent1/20 precision50 becomes27/520 precision52.
-Keep all observations, all support identities, complete continuation101 and64-settle cap.
-Third gate covers unknown, positive/zero and denied profiles unchanged.
-Use all three M116 tests unchanged through fixture receiving; actual900/905 records,
-current906 consumer liveness, full safe-state/trace pair and repeat/restore equality.
-Every original source-law/numeric correspondence and19 original public controls stay.
-Risks: duplicate confidence, censoring interpreted as point, hidden leakage, invented
-prior, late read missing, support mismatch, source-capacity or persistence failure.
-No new seeds, profile tuning, truncated histories or relaxed liveness/byte assertions.
+## Scenarios / comparisons
+Main pair: original canonical regulatory baseline/body10, seed0, actual count0/1
+at2, fixed permitted pulse, optional diagnostic4, full queued memory/recall history.
+Same source manifests except count; four live rules, same parent/topology, no dice.
+All-state/all-output protection defaults cover future owners too; originals retained.
+Run every original pair147/closure147/outcomes147/route147/collision147/rollback147/
+retained147/first147 assertion on current model. Exact repeat/save2/save4 and complete
+continuation remain; never stop at final action or a partial queue.
+Retained social case: original two social tasks/third unknown, body10, seed0,
+visible/hidden contradiction, choice4; actual person appraisal/intent/plan/attempt/
+outcome and protocol adaptation required. Original odds1 versus47/72 stay as control.
+If current adopted laws change those odds, retain failure and derive/classify the
+exact current comparison before any amendment; require a live nonzero behavioral
+contrast, not merely two passing simulations. No law/seed tuning or authored belief.
+Risks: hidden truth crosses owners, protection narrowed, shared parent confused with
+shared authority, phase leakage, lost atomic rollback or accidentally old-model run.
 
 ## Checks / budget / done
-Commit before code. Three serial native commands, full learnPublic controls, types,
-boundary/research/preservation/document/size.600s/check,1800s cumulative;one job;
-20 evidence files/5MiB. Original long gate285s; run separately with unchanged cap.
-Preserve failures, diagnose/amend under delegated scope; split before package limits.
-Done: all original native gates/current correspondences and public controls pass,
-all LEARN keys classified on0.186; source and accepted laws remain pinned.
-Then ADAPT/SEM and remaining corpus dependencies; all21/15/132 and nine final gates
-remain. M422 frozen-control result retained; no UI, Campaign4 or new feature breadth.
-
-Planning count corrected from14 to19 against the original M116 receipt; full
-learnPublic.test.ts was always selected, so no vector selection or scope changed.
-
-PASS:3 native gates/36 correspondences/19 originals; no failure.
-[Result](ASSEMBLED_CHARACTER_M425_RESULT.md); final replay3/21.
+Commit before code. Native pair/retained separately from other guards; original52
+ADAPT tests in eight M147 control files plus ADAPT9b and exact-removal AD-E8.
+Retain M146 hidden-exposure controls and original retained147 after source extraction.
+Types/boundary/research/preservation/document/size; one job;600s/check/1800s total;
+20 evidence files/5MiB. Four test files, no planned production change.
+Split before limits; retain failures/diagnoses; no weakened original gate.
+Done: all current ADAPT comparisons classified/passing, originals preserved, candidate
+pin held. Then SEM and remaining dependencies; all21/15/132/nine final gates remain.
+No UI/Campaign4/alternative runtime/general physiology or broader procedural claim.
