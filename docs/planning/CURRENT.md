@@ -1,4 +1,5 @@
-# Current work — M410 / requalify live cross-context transfer
+# Current work — M410 complete; enacted coercion next
+[M410 result](ASSEMBLED_CHARACTER_M410_RESULT.md): corrected eight-seed transfer PASS.
 Full Family12.12 remains authorized under self-approval. [M409](ASSEMBLED_CHARACTER_M409_RESULT.md)
 passes actual attendance/privacy; productionf06b4b5c/rules0.181 remains unchanged.
 ## Observable capability
@@ -41,3 +42,7 @@ PASS only all eight native runs, actual appointment consumption/probability gate
 preservation checks pass. Then enacted refusal-cost learning and full eight-clause12.12
 reconciliation; no family or final replay acceptance from this package alone.
 E112/P15/N2/U3=132;12/15 version-scoped families; RO009 active/17 conditional.
+
+| Registry | Current count |
+|---|---|
+| Research obligations | **1 active / 17 conditional / 0 unowned** |
