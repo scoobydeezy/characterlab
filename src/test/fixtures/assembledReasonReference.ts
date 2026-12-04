@@ -4,7 +4,8 @@ import {expect} from 'vitest';
 import {record,typedIdentifier,type CanonicalValue} from '../../substrate/canonicalEncoding';
 import {prepareCharacterModel,createCharacterRun} from '../../assembled/character';
 import {REASON_REFERENCE_RULES,REASON_REFERENCE_REGISTRY} from '../../assembled/model';
-import {compileDescribedReasons,REASON_REFERENCE_VERSION} from '../../assembled/reasons';
+import {compileDescribedReasons,REASON_REFERENCE_VERSION,POSITIVE_ACTIVATION_VERSION} from '../../assembled/reasons';
+import {NEED} from '../../assembled/need';
 import {REASON_PRODUCED} from '../../assembled/reasonEvidence';
 import {PRIORITY_DISPLAY} from '../../assembled/priority';
 import {reasonRaw} from '../../campaign3/reasonMath';
@@ -30,13 +31,14 @@ export function standingProbe(pressure=false,hidden=false){
   }return list(row);
  });expect(changed).toBe(1);return promote({...b,d:{...b.d,orderedInputs:enc(list(rows))}});
 }
-export function capture(run:Parameters<typeof snap>[0],source:{registry:Uint8Array},at=10n){
- const p=decision(run,at),compiled=compileDescribedReasons(p.raw,definition(source),3,'SourceCoverage',true);
+export function capture(run:Parameters<typeof snap>[0],source:{registry:Uint8Array;rulesVersion?:string},at=10n){
+ const current=source.rulesVersion==='rules/assembled-character/0.186-candidate',p=decision(run,at),compiled=compileDescribedReasons(p.raw,definition(source),3,'SourceCoverage',true,current);
+ if(current){expect(p.raw.schema.schemaVersion).toBe(4n);expect(items(f(p.raw,7n),'list'),'no omitted Need ground').toHaveLength(0);}
  expect(compiled.nuclei).toEqual(p.ns);expect(items(compiled.report,'list')[3]).toEqual(text('SourceCoverage'));
  const all=items(decode(snap(run).outputs),'list'),traces=items(decode(snap(run).trace),'list').map(v=>rec(v,160n));
  const report=all.find(v=>typeof v!=='boolean'&&v.kind==='list'&&key(v.items[0])===key(text(REASON_PRODUCED))&&key(v.items[1])===key(signed(at)))!;
  expect(report).toBeDefined();const rows=items(report,'list'),frozen=items(rows[2],'list'),samples=items(frozen[2],'list'),produced=items(rows[3],'list'),rejected=items(rows[4],'list');
- for(const output of [p.raw,list([p.context,compiled.report]),p.d])expect(traces.some(t=>key(f(t,6n))===key(text(REASON_REFERENCE_VERSION))&&key(f(t,13n))===key(output)),'versioned raw/compile/decision trace').toBe(true);
+ for(const output of [p.raw,list([p.context,compiled.report]),p.d])expect(traces.some(t=>(current?[REASON_REFERENCE_VERSION,POSITIVE_ACTIVATION_VERSION,NEED]:[REASON_REFERENCE_VERSION]).some(version=>key(f(t,6n))===key(text(version)))&&key(f(t,13n))===key(output)),'versioned raw/compile/decision trace').toBe(true);
  expect(traces.some(t=>key(f(t,12n))===key(p.raw)&&key(f(t,13n))===key(list([p.context,compiled.report])))).toBe(true);
  return {...p,compiled,groups:items(items(compiled.report,'list')[1],'list').map(v=>items(v,'list')),report,frozen,samples,produced,rejected};
 }
