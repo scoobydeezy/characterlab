@@ -1,35 +1,45 @@
-# Current work — Family12.13 accepted / M418 complete
-The continuing character can disclose, conceal or lie, reassure while distressed,
-and learn observer-specific meanings/cues with later correction and private-state limits.
-Owner2026-12-04 full-family self-approval completed within bounded packages.
-
-| Item | Current result |
-|---|---|
-| Production | a177fcd0; rules/registry0.184; communication channels0.1 |
-| Family12.13 | All nine clauses accepted; M416–M418 |
-| Accepted families | 14/15; prior families retain their recorded version pins |
-| Pinned denominator | 21 members /15 families /132 clauses; E120/P10/N0/U2 |
+# Current work — M419 / current longitudinal receiving
+Owner2026-12-04 delegates full Family12.15 completion under bounded self-approval,
+including diagnosed repairs/comparison amendments; all twelve clauses and scope stay.
+Current productiona177fcd0/rules0.184.14/15 families; E120/P10/N0/U2=132.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
-| Remaining | Family12.15 and final whole-candidate21-member replay/classification |
 
-## Evidence and boundaries
-[M418 result](ASSEMBLED_CHARACTER_M418_RESULT.md), [M417](ASSEMBLED_CHARACTER_M417_RESULT.md),
-[M416](ASSEMBLED_CHARACTER_M416_RESULT.md), existing reconciliation register and baseline.
-One runtime/state/scheduler/save; one existing communication owner. No new factory.
-Both perceived routes available: prior reward reports change chosen communicative
-purpose. Equal reports yield two contenders at exact1/2, with recorded draws.
-Current affect produces graded cues independently of statement/semantic delivery;
-known zero differs from absent/denied display. Each observer interprets only its input.
-M417 preserves misunderstanding then corrects it through later actual evidence.
-Original43 programs/154 prefixes/308 receiver comparisons and127 public tests pass.
-Native gates, privacy/ownership, reached rollback and exact continuation pass.
-No extension; each package stays under1800s/600s and5MiB raw. Failed/corrected
-setups and original comparisons retained; large evidence archived losslessly.
+## Scope / observable capability
+Carry the complete M152 longitudinal history onto the current shared character:
+(1) acquired biography, procedural learning and personal relationship coexist;
+(2) current disuse/interference/relearning affects actual later execution;
+(3) original longitudinal/routine controls and relevant source differences preserved.
+This is the first bounded package, not whole12.15 acceptance.
+Combined routines, memory/consolidation, goals, habit/expectation, personal loss and
+biographical divergence must then be joined and checked in one continuing history.
+No LONG owner, factory, per-phenomenon law selection or separate source runtime.
 
-## Next authorized planning boundary
-Family12.15 longitudinal personhood is the remaining family. Before implementation,
-write one bounded card against all twelve clauses and the existing LONG mappings.
-Reuse the continuing owners, reference laws and original full histories; no longitudinal
-super-store, alternate factory or per-phenomenon reference selector.
-Final whole-candidate replay remains separate and required for assembly acceptance.
-No UI, Campaign4, autonomous peers, reduction or overall assembly acceptance.
+## Authority / files / comparison
+Brief12.15 clauses1..12; C-LONG:3..12 and M19 in existing reconciliation.
+Ledger EXP011/012, MEC001..010/012..020/022 retain port/control/corpus dispositions.
+Accepted D3/Ramp, PeriodicDisuse H4/half, SignificanceFirst, shared learning140,
+SourceCoverage/current dice; original NoRust/linear/expiry laws remain controls.
+Use unchanged complete M152 main source, seed0, body10/rate0, social A/B,
+BIO4, practice6, own encounters8/9, memory pressure10..13, loss30,
+probes32/36 and practice34; continue through original exhaustion101.
+Port only current admission/physical roots via existing SkillCarry helper; empty
+optional relief/person-inference declarations, no learned S0 or extra stimuli.
+Capture checkpoints4/9/30/36 and terminal; require live producers before claims.
+Expected current difference: disuse between6 and30 reduces K before quarter loss;
+one late1/8 practice need not restore the original3/8 execution threshold.
+Never relabel the resulting failure as successful relearning.
+Compare actual gain/anchor/effective competence, executed outcomes and retained
+non-target biography/relationship bytes; retain original current-null evidence.
+Original8 LONG public tests plus existing routine/goal/personal-loss component controls
+test alternatives; these remain reference controls, never production delegates.
+Two new fixture/test files (at most4 if needed); no production change planned.
+
+## Checks / budget / done
+Native full-history carry, hidden-truth companion, original-input continuation;
+types, affected original controls, boundary/research, preservation and Git size.
+600s per command,1800s cumulative; one validation job;20 evidence files/5MiB raw.
+No truncation, authored learning, seed search or arbitrary new law. Record diagnosed
+setup corrections before execution and retain failures. Split before limits.
+PASS when current carry and changed-law outcomes have explicit causal correspondence,
+original controls remain, and exact continuation/privacy hold. Full family stays open
+until the combined twelve-ingredient trajectory and genuine biography specificity pass.
