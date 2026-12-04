@@ -1,4 +1,4 @@
-# Current work — M424 / final-candidate EPI replay
+# Current work — M424 complete / final acceptance continues
 Full assembly acceptance delegated2026-12-04 under bounded self-approval.
 Candidate063bdd726b79bf751d5606ef90334f5343e5854c; rules/registry0.186.
 M422 foundations/frozen controls PASS; M423 DET final replay PASS b299e221.
@@ -41,3 +41,11 @@ M422 frozen sources unchanged: retain its complete control result.
 Done: all five current gates and16 originals pass, all EPI mappings classified and
 production pin preserved. Then LEARN;20 current final members initially remain.
 All21 members/15 families/132 clauses/nine final conditions retained; no UI/Campaign4.
+
+Original-control coverage correction: M422 covered random/scheduler/persistence,
+but not M115's phenDeterminism.test.ts. Include that unchanged original test beside
+epiPublic here, so the final original DET/EPI control comparison set is explicit.
+No new mechanism or acceptance criterion; no rerun of passing current DET gates.
+
+PASS:5 current gates/16 EPI originals plus omitted original DET control.
+[Result](ASSEMBLED_CHARACTER_M424_RESULT.md); final replay2/21. Next LEARN.
