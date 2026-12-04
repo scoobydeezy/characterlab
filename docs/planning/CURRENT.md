@@ -1,53 +1,45 @@
-# Current work — M405 complete / native controls next
+# Current work — M406 / native undertaking exclusion controls
 Continue full Family12.12 under self-approval. [M405 PASS](ASSEMBLED_CHARACTER_M405_RESULT.md)
-productionf06b4b5c/rules0.181; full fixed cohort passes. No family acceptance yet.
+at4d0711df; unchanged productionf06b4b5c/rules0.181. No family acceptance yet.
 ## Observable comparison
-Complete seeds2..7 of the SAME native custody/disclosure/appointment scenario.
-Combine with preserved M404 seeds0/1; no seed replacement or new psychological setting.
-Actual prior qualified history must reach held-out appointment through shared1503.
-Probability changes use exact production analysis on captured inputs; genuine zero
-histories/null probabilities remain results, never prompts to retune the fixture.
-## Scope and files
-One test helper extension in assembledUndertakingMeaning.test.ts: select this package's
-output file/cohort only; preserve M404 test behavior and reuse the SAME fixture.
-Only diagnosed admission repair below; no new owners, factories or scenario selectors.
-Original crossContextIdentity, crossContextDomains, crossContextReceiving tests remain
-unchanged controls; execute them within budget and classify their source/receiving laws.
-MEC014..019/022, M15/L6/U2 and original accepted0.1 contracts retained.
-## Scenario and gate
-One holder, body10/rate0, nonsocial goals importance1/urgency1, five admitted actions;
-mental reappraisal/withholding retained alongside physical attendance. No autonomous peer.
-Initial1/2 insignificant; Custody3/7, Disclosure5/9 acquisitions; Appointment11 probe.
-Same opportunity sources, task criteria/calendar, source mappings and seeds as M404.
-All later scheduled settlements through101 retained; cap64 is failure, not truncation.
-Before comparing: actual chosen resolution, live task appraisals, actual appointment
-candidate, exact meaning/other-source preservation and genuine prior-history read.
-Verify immutable past qualifications; number of accepted records follows actual
-Threshold/authorship, not an authored count. Compare captured production probabilities
-with focal standing absent; preserve any roll-category change and all null cases.
-All eight trajectories remain required; per-arm probability change is not required.
-Original K1 vs Ramp, probe-only vs ongoing feedback, and disjoint standalone actions
-vs shared current competing actions are explicit correspondence/interaction limits.
-No claim of full source/control acceptance follows from the eight-seed gate alone.
-## Bounded repair amendment before code
-Reject nested undertaking/experiment wrappers in the base-context position; the
-contract already requires the old four-field eligibility context. One admission-file
-edit plus a focused malformed-source test. All cohort sources already have the exact
-old base shape; the additional rejection cannot change their output/trace path.
-Retain M404 and in-flight M405 evidence at their original production pins; subsequent
-checks pin the repaired code. No law, valid source or scenario changes.
-## Verification and budget
-<=3 capabilities, <=12 source/test files (planned3), <=20 evidence files/5MiB raw;
-<=600s/command,1800s total, one job. Batch two native seeds/command; types, boundary,
-research, canonical/hash/archive and staged-size checks. No repeated passed controls.
-M404 already proves repeat, restore-at3/all20 continuations, late80 rollback and exact
-undeclared0.180 carry; unchanged production/fixture/initial state invalidate none.
-PASS: full fixed cohort classified plus original executable control tests and guards.
-Stop verification on pass. Split BEFORE limits, with missing controls explicit.
-Next M406: native unknown/unaccepted/reversed/hidden/transport/execution/private/access
-controls and an attendance execution witness via ordinary plan availability; keep
-primary cohort unchanged. Then enacted refusal consequence -> observed cost -> later
-reasons/qualification, followed by eight-clause full12.12 reconciliation.
+Real choices under trivial/partial significance, pressure, withheld evidence,
+unknown meaning or absent acceptance must not become earned identity/disposition.
+Ordinary choice and existing world/communication effects continue; no authored belief.
+## Scope and contracts
+One new test file, reuse the unchanged assembledUndertakingMeaning fixture.
+Map the six original crossContextIdentityFixtures cases to the existing native source
+opportunities3/5/7/9/11; initial1/2 remain insignificant setup. No production edits.
+Threshold, SharedMeaning, Ramp and Mean remain fixed; original Graded/Frequency and
+all26 old component controls passed M405 and remain explicit alternatives.
+MEC014..019/022, M15/L6/U2, undertaking0.1 and eligibility/protection contracts.
+## Scenario and predeclared gate
+Fixed seed0, body10/rate0, nonsocial goals importance1/urgency1 and existing five actions.
+Preserve all calendar, goal, domain, communication and execution inputs from M404.
+Original cases: trivial significance0; partial1/4; pressured1; withheld false only
+for CommitmentFidelity (Protection permission retained); absentMeaning availability
+false; unaccepted acceptance false. Apply original case frames, never psychological
+state writes. Probe11 remains the original insignificant appointment probe.
+Every compared opportunity must have live task appraisals and an actual chosen
+resolution. Expected acquisition statuses at3/5/7/9 respectively: Insignificant,
+Insignificant, Constrained, ExperimentWithheld, NoEligibleChannel, NoEligibleChannel.
+Assert zero acquired CommitmentFidelity journal/formation and unknown self/observer
+identity belief at EVERY settled instant; preserve ordinary state/outcomes in evidence.
+Read actual qualification channels, not a reconstructed sign or imagined choice.
+All scheduled settlement through101 retained; cap64 is failure, not truncation.
+Positive native comparison remains the fixed M404 seed0 with four earned expressions.
+No sampled-choice comparison across unmatched dice; this gate concerns eligibility.
+## Verification and limits
+<=3 capabilities, <=12 production/test files (planned1),20 evidence files/5MiB raw;
+<=600s/command,1800s cumulative, one job. Batch two full native cases per command.
+Types, boundary/research, payload/hash/archive and staged-size checks. No extensions.
+M404 repeat/restore/rollback and M405 valid-source preservation remain: production,
+state/schema, scheduler, RNG and fixture producers unchanged. Source exclusions are
+new cases on already-qualified public admission/qualification paths.
+PASS: all six full native cases and live/exclusion gates pass with original failures
+retained if any. Stop verification on pass; do not claim all cross-context controls.
+Next: opposite/contrary/probe-interpretation/context controls, then physical/privacy
+controls including actual attendance via ordinary plan availability. Enacted refusal
+consequence -> observed cost -> reasons/qualification and eight-clause closure follow.
 E112/P15/N2/U3=132;12/15 version-scoped families; final whole-candidate replay due.
 | Registry | Current count |
 |---|---|
