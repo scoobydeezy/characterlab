@@ -1,47 +1,42 @@
-# Current work — M422 complete / final acceptance continues
-Owner2026-12-04 authorizes full assembled-character acceptance under continuing
-self-approval, diagnosed repair and comparison-amendment rules. Scope unchanged.
-Candidate063bdd726b79bf751d5606ef90334f5343e5854c, rules/registry0.186.
-15/15 family scopes and132 clauses are version-scoped; final gate is still open.
+# Current work — M423 / final-candidate DET replay
+Owner2026-12-04 delegates full assembly acceptance under bounded self-approval.
+Candidate063bdd726b79bf751d5606ef90334f5343e5854c; rules/registry0.186.
+M422 foundations/frozen controls PASS at880628f3; final corpus replay remains open.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
-## Outcome / scope / risks
-Completed final foundation/control package:165 C0/C1 tests and16 C2 controls PASS.
-[Result](ASSEMBLED_CHARACTER_M422_RESULT.md). Required unchanged C0/C1 vectors
-and all three original C2 exact-byte/repeat/restore controls. This proves preserved
-foundations/control isolation, not current corpus-member coverage.
-No production/test changes planned. At most3 operational capabilities:
-foundation conformance, frozen control equivalence, pinned final-candidate boundary.
-No new framework, browser, model dispatcher, laws, source copies or UI.
-Six foundation verdicts and five scaffold conditions remain standing constraints.
-Reused semantics: cenc/1, addressed RNG, exact time, atomic ordered settlement,
-sole state authority, immutable trace, governed content, permitted evidence and SEM lanes.
-Concrete risks: shared-dependency damage, persistence/rollback, unsafe evidence,
-changed control behavior or silently counting an old-model test as current replay.
+## Capability / scope / contracts
+Prove current shared randomness, complete continuation and reached-failure atomicity
+against every PHEN-DET-001 comparison mapped at M115; keys:2..9, :10/11 standing.
+One capability, no production/law change. Ledger SUB003/004/008/009 retained PORT;
+sequential bad RNG remains diagnostic CONTROL, never a production alternative.
+Reused substrate/0.2, addressed SHA256/128, accepted0.186 admission/phase/save.
+At most2 test files: fixture receiving helper and determinism replay wrapper.
+Original M115 tests/scenarios/assertions unchanged; wrapper adapts only the fixture.
+Use existing M287 promote for admitted schemas/default owners and activation0,
+then explicit empty relief/person-inference declarations; final65 slots and0.186.
+The complete ordered source, seed and prior state survive except documented schema
+receiving edits/physical owner initialization already established by M287/M419.
+Do not import another runtime, mock production entry or author psychological state.
+Scenario: nonsocial M106 tasks, body0/capacity100/rate0; permitted effect1@1,
+denied94@2 and permitted10@9; seed0; original choices10/12 and terminal101.
 
-## Predeclared checks
-C0: canonicalEncoding/identity/random/time/scheduler/state/trace/persistence/
-contentGovernance; existing full test files, no selected vectors trimmed.
-C1: observation/observationIntegration/sem001AcceptanceGate/phenSem001Integration/
-semanticPhaseOrdering/semanticPhaseRollbackCause/semanticStateAuthority/
-semanticNegativeControls/evidenceProvenance; full existing files.
-C2: assembledCharacter and campaign2CognitiveFactory; original baseline/deadline/
-equal-criteria sources, every settled full-byte boundary, repeat and both restores.
-Retain the original safety caps and assertions. No source or expected-output edits.
-Compare preserved source/baseline hashes and assembled structural entry; applicable
-research/boundary/size checks. Current0.186 M419–421 native joins remain scoped evidence.
+## Predeclared comparison / risks
+Reuse all three M115 gates: unrelated same-oracle insertion vs baseline/repeat/
+restored9; fixed public effective-key A/B intervention first divergence at10/80;
+full no-draw continuation and two identical actual-fault rollbacks.
+All original byte assertions, draw/address/word comparisons, sequential negative
+control, diagnostic equality, terminal101 and32-settle cap retained.
+Current laws may change draw counts or behavior; classify evidence rather than
+restore old laws or force a winner. Liveness remains original actual-draw requirement.
+No new seeds, hand-coded expected psychology, truncation or weaker acceptance.
+Risks: schema incompatibility, changed consumer ordering, silent old-version replay,
+model/run commitments, duplicated draws, partial rollback and hidden setup changes.
 
-## Budget / completion / sequence
-One job,600s per command,1800s cumulative;20 evidence files/5MiB; no runtime edits.
-Split C0/C1/C2 into serial commands. Binary done: all declared checks pass, candidate
-and controls pinned, required final replay still explicitly open in the same register.
-A failure is preserved and diagnosed before targeted repair/replay.
-Next: current-candidate corpus replay in dependency order, using existing fixture
-receiving adapters and original assertions; each package declares exact member keys.
-All21 remain: ADAPT,DET,EPI,SEM,LEARN,MEM,REASON,DECISION,BIO,COMMIT,ATTN,BODY,
-BELIEF,AFFECT,WORK,SKILL,SOCIAL,MULTI,HABIT,REL,LONG. Reuse unchanged final-candidate
-proofs with exact provenance; changed-member/superseded-version passage is insufficient.
-M421 supplies the final LONG joined history; original LONG controls remain required.
-Finish by reconciling all132 clauses and the nine work-order conditions on the final
-candidate, with no unresolved defect/law conflict/unclassified baseline difference.
-Repairs repin and identify invalidated checks; no unrelated feature work.
+## Checks / budget / done
+Commit this card first. Types, three test names in separate serial commands,
+boundary/research/preservation/document/size checks. M422 frozen controls unchanged.
+One job;600s/check,1800s cumulative;20 evidence files/5MiB;2 test files.
+Split before limits; preserve any failed comparison and diagnose before repair.
+Done: all DET keys classified on actual0.186, full tests pass and source pin holds.
+Then EPI/LEARN followed by remaining corpus dependencies; no UI/Campaign4.
+21 members/15 families/132 clauses and nine final conditions remain unchanged.
