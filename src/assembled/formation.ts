@@ -29,11 +29,13 @@ export function formationSignals(raw:CanonicalValue,prior:CanonicalValue|undefin
 
 /** Successor receiving: other owners finish meaning before this independent standing source. */
 export const FINAL_FORMATION_VERSION='assembled-character-formation/0.2-candidate';
-export function finalFormationSignals(raw:CanonicalValue,prior:CanonicalValue|undefined,enabled=true,timeLimit:TimeLimit=LEGACY_TIME_LIMIT){
+export function finalFormationSignals(raw:CanonicalValue,prior:CanonicalValue|undefined,enabled=true,timeLimit:TimeLimit=LEGACY_TIME_LIMIT,distinctStanding=false){
  const source=receivingRecord(raw,403n),thin=r(403,[f(source,1n),f(source,2n),set([]),f(source,4n)]),result=formationSignals(thin,prior,enabled,timeLimit),added=items(f(rec(result.output,403n),3n),'set'),fields=new Map(source.fields);
  fields.set(3n,set([...items(f(source,3n),'set'),...added]));
- if(source.schema.schemaVersion>=3n){const descriptions=[...items(f(source,6n),'list'),...added.map(signal=>list([text('primary'),typedIdentifier(1040,text('Commitment')),signal]))];
+ if(source.schema.schemaVersion>=3n){
   const identity=(v:CanonicalValue)=>{const a=items(v,'list');return key(list([a[0],a[1],f(rec(a[2],402n),1n)]));};
+  const existing=items(f(source,6n),'list'),used=new Set(existing.map(identity));
+  const descriptions=[...existing,...added.map(signal=>{const ordinary=list([text('primary'),typedIdentifier(1040,text('Commitment')),signal]);return distinctStanding&&used.has(identity(ordinary))?list([text('dispositionalStanding'),typedIdentifier(1040,text('Commitment')),signal]):ordinary;})];
   descriptions.sort((a,b)=>identity(a)<identity(b)?-1:identity(a)>identity(b)?1:0);fields.set(6n,list(descriptions));
  }
  return {output:record(source.schema,fields),report:result.report};
