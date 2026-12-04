@@ -22,9 +22,12 @@ model.ts, state.ts, inputs.ts, runtime.ts, traceBinding.ts (8);
 one fixture and one test (10/12). No frozen Campaign0..3 edits.
 ## Native comparison declared before execution
 One continuing character, body10/rate0, ordinary nonsocial communication goals;
-same fixed source/seed0, actual recognized person reports for Boolean topic, existing
+Boolean witness body10; affect witness retains M311 body51/rate1 and full source history.
+Same fixed source/seed0, actual recognized person reports for Boolean topic, existing
 reappraisal source/goal for distress. Equal task importance/urgency1; normal planner
 availability exposes inform/contrary or disclose/reassure actions; no injected choices.
+Self-approved scenario clarification: M311 affect source1..9, live communication10/26,
+probe27; normal availability/urgency and physical execution enabled for the consumer.
 First bounded witnesses: belief-relative contrary delivery and distinct receiver
 conventions; private distress with chosen reassurance and cue-only other recipient;
 same actual expression with semantic delivery blocked while cue remains available.
