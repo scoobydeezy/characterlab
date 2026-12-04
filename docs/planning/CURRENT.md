@@ -33,3 +33,14 @@ Done: BIO and LONG keys/comparisons accepted with exact continuation and no open
 member-specific defect; otherwise retain the specific gap and repair it within scope.
 No denominator or final-gate change: all21 members/15 families/132 clauses/nine
 conditions required. Continue independently; no UI/Campaign4/autonomous peers.
+
+M436 review amendment before code: M419–421 carry the current combined behavior,
+but M152's isolated-family/full-storage comparison is older. Re-run original
+main/bioOnly/skillOnly/relOnly/encodedEpisodes on0.186, same seed0/body10/rate0,
+two social tasks/third unknown, permitted reports1..3, BIO4, practice6, own
+encounters8/9, capacity2/pressure10..13, loss30/practice34/probes36/deadline60.
+Compare acquisition9 BIO bytes and actual draws, skill and REL projections;
+all calendars finish101. Native encoded8/9 must be live before comparing retention
+at30; compact-fold/destructive-slot/episodic-only diagnostics use actual records.
+Only current admission/declared global disuse correspondence; no history/law tuning.
+One new test file within the existing2-file ceiling; same600/1800s/5MiB budgets.
