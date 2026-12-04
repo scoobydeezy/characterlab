@@ -11,7 +11,7 @@ import {CONTEXT_REASON_RULES,CONTEXT_REASON_REGISTRY} from '../../assembled/mode
 import {IDENTITY_CONTEXT,identityJournal,journalPath,qualificationParts} from '../../assembled/identityEligibility';
 import {VALUES_CONTEXT} from '../../assembled/values';
 import {PRIORITY_DISPLAY} from '../../assembled/priority';
-import {FORMATION_VERSION,formationPath,formationValue,formationSignals} from '../../assembled/formation';
+import {FORMATION_VERSION,FINAL_FORMATION_VERSION,formationPath,formationValue,formationSignals} from '../../assembled/formation';
 import {prepareCharacterModel,createCharacterRun} from '../../assembled/character';
 import {changeDefinition} from './assembledCharacter';
 import {taskA} from './assembledDecisionRegimes';
@@ -45,10 +45,10 @@ export const standing=(raw:CanonicalValue)=>items(f(rec(raw,403n),3n),'set').fil
 export const withoutStanding=(raw:CanonicalValue)=>set(items(f(rec(raw,403n),3n),'set').filter(v=>uint(f(rec(f(rec(v,402n),1n),401n),3n))!==3n));
 export function capture(run:Parameters<typeof snap>[0],at=12n,streams?:{outputs:CanonicalValue;trace:CanonicalValue}){
  const p=priorCapture(run,at,streams?.outputs),traces=items(streams?.trace??decode(snap(run).trace),'list').map(v=>rec(v,160n));
- const trace=traces.find(t=>txt(f(t,6n))===FORMATION_VERSION&&key(f(rec(f(t,4n),130n),2n))===key(signed(at))&&uint(f(rec(f(t,4n),130n),3n))===80n)!;expect(trace).toBeDefined();
+ const trace=traces.find(t=>[FORMATION_VERSION,FINAL_FORMATION_VERSION+'+time-domain/0.1-candidate'].includes(txt(f(t,6n)))&&key(f(rec(f(t,4n),130n),2n))===key(signed(at))&&uint(f(rec(f(t,4n),130n),3n))===80n)!;expect(trace).toBeDefined();
  const input=items(f(trace,12n),'list'),out=items(f(trace,13n),'list'),meaning=f(rec(input[0],403n),4n);
  if(typeof meaning==='boolean'||meaning.kind!=='map')throw Error('meaning');
- return {...p,trace,input,source:out[0],report:out[1],semantics:new Map(meaning.entries.map(([k,v])=>[key(k),readQ(v)])),traces};
+ return {...p,finalFormation:txt(f(trace,6n))===FINAL_FORMATION_VERSION+'+time-domain/0.1-candidate',trace,input,source:out[0],report:out[1],semantics:new Map(meaning.entries.map(([k,v])=>[key(k),readQ(v)])),traces};
 }
 export function correspondence(p:{raw:CanonicalValue;ns:readonly CanonicalValue[]},source:{registry:Uint8Array}){
  const rows=items(f(rec(p.raw,403n),6n),'list').filter(v=>!readQ(f(rec(items(v,'list')[2],402n),2n)).equals(ZERO)).map(v=>{

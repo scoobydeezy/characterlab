@@ -4,7 +4,7 @@ import {replace} from './assembledBiographyHistory';
 import {map,set} from '../../substrate/canonicalEncoding';
 import {cognitiveRecord as r} from '../../assembled/codecs';
 import {compileDescribedReasons} from '../../assembled/reasons';
-import {appendFormation,formationValue,formationSignals} from '../../assembled/formation';
+import {appendFormation,formationValue,formationSignals,finalFormationSignals} from '../../assembled/formation';
 import {analyzeOptions} from '../../assembled/configurationMath';
 import {convolve,expectation,absolute,readDistribution,ONE,qValue} from '../../campaign2/cognitiveMath';
 import {dataIdentity as id,dataText as txt} from '../../campaign2/canonicalData';
@@ -30,7 +30,7 @@ export function altered(p:ReturnType<typeof live>,strength:(signal:CanonicalValu
  return rec(replace(replace(p.raw,3n,set(items(f(p.raw,3n),'set').map(change))),6n,list(items(f(p.raw,6n),'list').map(v=>{const d=items(v,'list');return list([d[0],d[1],change(d[2])]);}))),403n);
 }
 export function alternatives(run:Run,p:ReturnType<typeof live>,source:ReturnType<typeof fixture>['s'],at:bigint,reversedAt=26n){
- const before=prefix(run,at);expect(formationValue(before.value)).toEqual(formationValue(p.input[1]));expect(formationSignals(p.input[0],before.value).output).toEqual(p.source);
+ const before=prefix(run,at);expect(formationValue(before.value)).toEqual(formationValue(p.input[1]));if(p.finalFormation){expect(items(f(p.raw,7n),'list'),'no omitted Need lane').toHaveLength(0);expect(key(finalFormationSignals(p.input[0],before.value,true,1000000n,true).output)).toBe(key(p.source));}else expect(formationSignals(p.input[0],before.value).output).toEqual(p.source);
  const absent=ablation(p,source),wrong=at===reversedAt?reinterpret(run,p):before.P;
  return laws.map(law=>{
   const raw=law==='DisplayOnly'||law==='HistoryOnly'?absent.raw:law==='AuthoredTrait'?altered(p,s=>action(f(rec(f(rec(s,402n),1n),401n),1n))==='A'?Q.of(1n,2n):Q.of(-1n,2n),true):law==='RecomputedHistory'&&at===reversedAt?altered(p,s=>readQ(f(rec(s,402n),2n)).multiply(wrong).divide(before.P)):p.raw;
