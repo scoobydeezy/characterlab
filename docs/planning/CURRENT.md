@@ -29,6 +29,10 @@ speaker's known claim switches before4. Require live reasons and actual choice,
 perceived glyph, own meaning, immutable history and strictly later probe means.
 No authored assertion/meaning, no seed or calibration search.
 
+Self-approved diagnosed setup repair: inherited threat mapping made communication
+task A concern Unavailable; habits supplied only two messages. Preserve both failures.
+Map the unused threat declaration to task B; A remains an ordinary communication task.
+No laws, reports, conventions, seeds, priorities or final gate change.
 ## Checks / budget / done
 Admission/types; exact full-prefix source/port correspondence and original suites;
 native correction + privacy companion; boundary/research and artifact/hash checks.
