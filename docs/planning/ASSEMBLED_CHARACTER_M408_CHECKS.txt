@@ -1,0 +1,200 @@
+
+COMMAND npx vitest run src/test/assembledUndertakingDomains.test.ts -t "identity408 (hidden|failedDelivery)$" --bail 1
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledUndertakingDomains.test.ts', '-t', 'identity408 (hidden|failedDelivery)$', '--bail', '1']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledUndertakingDomains.test.ts (77 tests | 1 failed | 75 skipped) 119213ms
+   × identity408 hidden 119211ms
+     → expected [ false ] to deeply equal [ true ]
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledUndertakingDomains.test.ts > identity408 hidden
+AssertionError: expected [ false ] to deeply equal [ true ]
+
+- Expected
++ Received
+
+  Array [
+-   true,
++   false,
+  ]
+
+ ❯ src/test/assembledUndertakingDomains.test.ts:52:89
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 75 skipped (77)
+   Start at  19:22:10
+   Duration  184.73s (transform 3.73s, setup 0ms, collect 65.00s, tests 119.21s, environment 0ms, prepare 133ms)
+
+
+EXIT 1; 185.305s
+
+COMMAND npx vitest run src/test/assembledUndertakingDomains.test.ts -t "identity408 (hidden|failedDelivery)$" --bail 1
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledUndertakingDomains.test.ts', '-t', 'identity408 (hidden|failedDelivery)$', '--bail', '1']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledUndertakingDomains.test.ts (77 tests | 75 skipped) 232223ms
+   ✓ identity408 hidden 120339ms
+   ✓ identity408 failedDelivery 111882ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 75 skipped (77)
+   Start at  19:26:49
+   Duration  298.70s (transform 3.76s, setup 0ms, collect 65.96s, tests 232.22s, environment 0ms, prepare 126ms)
+
+
+EXIT 0; 299.234s
+
+COMMAND npx vitest run src/test/assembledUndertakingDomains.test.ts -t "identity408 (deniedExecution|correctDisplay)$" --bail 1
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledUndertakingDomains.test.ts', '-t', 'identity408 (deniedExecution|correctDisplay)$', '--bail', '1']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledUndertakingDomains.test.ts (77 tests | 1 failed | 75 skipped) 16181ms
+   × identity408 deniedExecution 16178ms
+     → expected [ { kind: 'list', items: [ …(5) ] } ] to have a length of +0 but got 1
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledUndertakingDomains.test.ts > identity408 deniedExecution
+AssertionError: expected [ { kind: 'list', items: [ …(5) ] } ] to have a length of +0 but got 1
+
+- Expected
++ Received
+
+- 0
++ 1
+
+ ❯ src/test/assembledUndertakingDomains.test.ts:47:126
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 75 skipped (77)
+   Start at  19:31:56
+   Duration  82.48s (transform 3.72s, setup 0ms, collect 65.87s, tests 16.18s, environment 0ms, prepare 128ms)
+
+
+EXIT 1; 83.025s
+
+COMMAND npx vitest run src/test/assembledUndertakingDomains.test.ts -t "identity408 (deniedExecution|correctDisplay|noPrivateEvidence)$" --bail 1
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledUndertakingDomains.test.ts', '-t', 'identity408 (deniedExecution|correctDisplay|noPrivateEvidence)$', '--bail', '1']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledUndertakingDomains.test.ts (77 tests | 74 skipped) 314392ms
+   ✓ identity408 deniedExecution 115333ms
+   ✓ identity408 correctDisplay 114664ms
+   ✓ identity408 noPrivateEvidence 84394ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 74 skipped (77)
+   Start at  19:34:17
+   Duration  380.64s (transform 3.72s, setup 0ms, collect 65.74s, tests 314.39s, environment 0ms, prepare 121ms)
+
+
+EXIT 0; 381.18s
+
+COMMAND npx vitest run src/test/assembledUndertakingDomains.test.ts -t "identity408 (noRecipients|otherRecipient|attendance|attendanceDenied|captured privacy and execution gate)$" --bail 1
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledUndertakingDomains.test.ts', '-t', 'identity408 (noRecipients|otherRecipient|attendance|attendanceDenied|captured privacy and execution gate)$', '--bail', '1']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledUndertakingDomains.test.ts (77 tests | 1 failed | 72 skipped) 235495ms
+   ✓ identity408 noRecipients 122259ms
+   ✓ identity408 otherRecipient 110757ms
+   × identity408 attendance 2477ms
+     → strategy receipt conflict
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledUndertakingDomains.test.ts > identity408 attendance
+SchedulerContractError: strategy receipt conflict
+ ❯ Module.invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ require src/assembled/strategy.ts:16:44
+ ❯ Module.validateDisplayHistory src/assembled/strategy.ts:25:506
+ ❯ Module.compileCharacterInputs src/assembled/inputs.ts:97:20
+ ❯ Module.createCharacterRun src/assembled/character.ts:45:63
+ ❯ Module.start src/test/fixtures/assembledUndertakingMeaning.ts:49:226
+ ❯ src/test/assembledUndertakingDomains.test.ts:44:26
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 2 passed | 72 skipped (77)
+   Start at  19:40:51
+   Duration  303.48s (transform 3.81s, setup 0ms, collect 67.51s, tests 235.49s, environment 0ms, prepare 130ms)
+
+
+EXIT 1; 304.058s
+
+COMMAND npx vitest run src/test/assembledUndertakingDomains.test.ts -t "identity408 (attendance|attendanceDenied|captured privacy and execution gate)$" --bail 1
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledUndertakingDomains.test.ts', '-t', 'identity408 (attendance|attendanceDenied|captured privacy and execution gate)$', '--bail', '1']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledUndertakingDomains.test.ts (77 tests | 1 failed | 74 skipped) 119898ms
+   × identity408 attendance 119895ms
+     → expected '0b8308051f646566696e6974696f6e2f70726…' to be '0b8308051d646566696e6974696f6e2f756e6…' // Object.is equality
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledUndertakingDomains.test.ts > identity408 attendance
+AssertionError: expected '0b8308051f646566696e6974696f6e2f70726…' to be '0b8308051d646566696e6974696f6e2f756e6…' // Object.is equality
+
+Expected: "0b8308051d646566696e6974696f6e2f756e64657274616b696e672d617474656e64"
+Received: "0b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e65"
+
+ ❯ src/test/assembledUndertakingDomains.test.ts:57:241
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 74 skipped (77)
+   Start at  19:46:47
+   Duration  186.92s (transform 3.80s, setup 0ms, collect 66.52s, tests 119.90s, environment 0ms, prepare 133ms)
+
+
+EXIT 1; 187.48s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 26.162s
+
+ARTIFACT CHECK: receipts, canonical payload lengths/hashes, decoded bytes, raw budget and exact gzip round-trip PASS.
+EXIT 0; 6.216s
+
+COMMAND npm run check:boundaries
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.171s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4466}
+
+EXIT 0; 3.749s
