@@ -1,63 +1,53 @@
-# Current work — M426 complete / final acceptance continues
+# Current work — M427 / final-candidate SEM replay
 Full assembly acceptance delegated2026-12-04 under bounded self-approval.
 Candidate063bdd726b79bf751d5606ef90334f5343e5854c; rules/registry0.186.
-Foundations/frozen controls PASS M422; DET/EPI/LEARN final PASS (3/21).
+Foundations/frozen controls PASS M422; ADAPT/DET/EPI/LEARN final PASS (4/21).
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
-## Capability / scope / authority
-One real cause must independently feed physical adaptation and permitted learning;
-hidden exposure alone must not change protected learning. Later permitted sensing
-may reveal it and enter real memory. Preserve normal recognition/action adaptation.
-Replay C-ADAPT:3..16, :17 contracts, :18/19 standing from M147. Two capabilities.
-Ledger SUB008/009, MEC003, EXP002/008, CTL001/008 retained; RET006/014 prohibited.
-Keep the accepted four-rule parent domain, source0.109/common140 contracts and
-final0.186 capacities/consumer. No law, production, scope or selector change planned.
-At most4 test files: AdaptBoundary fixture/controls, new final wrapper, receiving
-helper only if a diagnosed grammar defect. Extract retained147's inline source
-construction into the same fixture file; original bytes/expectations stay equivalent.
-Wrapper then receives BOTH ordinary and retained sources through finalCandidate.
-Do not mock production APIs or version constants; all native runs must use0.186.
+## Capability / scope / contracts
+Current perception must preserve evidence and identity histories while recognition
+withdraws, changes, corrects or retires, and those differences must reach actual choice.
+Both perception lanes, lawful knowledge replacement, safe sources and atomic restore
+remain required. Replay C-SEM:2..11 mapped M145; :12/13 standing. Three capabilities:
+recognition-driven behavior, shared-lane/lifecycle continuity, epistemic authority.
+SEM001J/semantic-binding0.1 and current sensory/carrier observation semantics retained.
+Ledger EXP/P3 perception distinctions and C1 observation boundary remain requirements;
+no hidden truth, placeholder belief, alternative recognition factory or new law.
+At most4 test files: new wrapper; original SemanticFinal test diagnostic selector;
+final receiving helper/fixture only for diagnosed grammar correspondence repairs.
 
-## Scenarios / comparisons
-Main pair: original canonical regulatory baseline/body10, seed0, actual count0/1
-at2, fixed permitted pulse, optional diagnostic4, full queued memory/recall history.
-Same source manifests except count; four live rules, same parent/topology, no dice.
-All-state/all-output protection defaults cover future owners too; originals retained.
-Run every original pair147/closure147/outcomes147/route147/collision147/rollback147/
-retained147/first147 assertion on current model. Exact repeat/save2/save4 and complete
-continuation remain; never stop at final action or a partial queue.
-Retained social case: original two social tasks/third unknown, body10, seed0,
-visible/hidden contradiction, choice4; actual person appraisal/intent/plan/attempt/
-outcome and protocol adaptation required. Original odds1 versus47/72 stay as control.
-If current adopted laws change those odds, retain failure and derive/classify the
-exact current comparison before any amendment; require a live nonzero behavioral
-contrast, not merely two passing simulations. No law/seed tuning or authored belief.
-Risks: hidden truth crosses owners, protection narrowed, shared parent confused with
-shared authority, phase leakage, lost atomic rollback or accidentally old-model run.
+## Scenario / predeclared comparison
+Use all10 original M145 gates through three fixture constructors (history/lanes/
+lifecycle), each received to65-slot0.186. Same seed0/body10/goals+urgency1, two social
+tasks/third unknown; positive1/negative2/voice3/choice4, recall21 and optional current2.
+Original S0 knowledge preserved; final helper adds no name or adaptation knowledge.
+Primary/history/lifecycle: permitted contradiction withdraws, no cue persists,
+unique replacement/correction preserves old report recipients; exact live choice
+probability/intent/plan/attempt/outcome assertions remain. All queues finish.
+Lanes: same-instant current-to-consequence recognition use, append-only correction,
+distinct experiences/files and actual phase130 safe read remain exact.
+Continuation/retirement/privacy/files/knowledge/contracts: full repeat/restores,
+reached rollback, immutable frozen operands, unknown knowledge, source/authority/
+cutoff/sentinel/foreign/late/duplicate rejection remain. No shortened fixture.
+
+## Necessary diagnostic receiving and risks
+M145 trace reader selects only the old carrier version. Current socialExecution
+uses the sensory-observation version under vivid recognition. Select the SAME
+registered social seam identity and require an explicit old-carrier/current-sensory
+version (including accepted time-domain suffix), rather than silently finding no rows.
+All event/phase/output/read/causal assertions remain; this does not mock runtime.
+Possible current-lane source grammar differences require exact value/permission
+correspondence, never new knowledge, changed polarity or new contrast.
+Risks: old-version replay, shifted attribution, stale/future file reuse, truth leakage,
+false safe-view equality, missing live consumer or weakening assertion on new output.
+Retain any failure; classify/repair within delegated scope, preserve original gates.
 
 ## Checks / budget / done
-Commit before code. Native pair/retained separately from other guards; original52
-ADAPT tests in eight M147 control files plus ADAPT9b and exact-removal AD-E8.
-Retain M146 hidden-exposure controls and original retained147 after source extraction.
-Types/boundary/research/preservation/document/size; one job;600s/check/1800s total;
-20 evidence files/5MiB. Four test files, no planned production change.
-Split before limits; retain failures/diagnoses; no weakened original gate.
-Done: all current ADAPT comparisons classified/passing, originals preserved, candidate
-pin held. Then SEM and remaining dependencies; all21/15/132/nine final gates remain.
-No UI/Campaign4/alternative runtime/general physiology or broader procedural claim.
-
-Receiving repair: pair147 rejected before simulation because M287 adds302 adaptation
-entries absent from its canonical S0. Exclude these template entries, as with243/2
-name knowledge; retain every original entry. Physical-addition predicate and final
-S0 construction unchanged; only omitted-entry assertion/diagnostics broaden to302/1..4.
-Prior DET/EPI/LEARN and passed retained147 outputs are unaffected: no source or runtime
-path changed. Keep failed receipt; rerun pair only, then still-pending guards.
-
-Closure control repair: its old50-slot negative-source builder truncated the current
-65-slot registry, so admission rejected slot count before the intended protection
-error. Preserve slots50 onward while weakening only49. Old50-slot bytes unchanged;
-original protection-error assertion retained. Nine other guards passed; rerun only
-closure147. No production/model/scenario or passed gate is changed.
-
-PASS:12 native cases/52 original controls/8 historical comparisons.
-[Result](ASSEMBLED_CHARACTER_M426_RESULT.md); final replay4/21. Next SEM.
+Commit first. Three serial native groups: primary/histories/lanes/lifecycle;
+continuation/retirement/privacy/files; knowledge/contracts. Original52 SEM controls
+from M145 (recognition, state, schema, codecs); M422 lane/authority tests retained.
+Types/boundary/research/preservation/document/size.600s/check,1800s cumulative;one job;
+20 evidence files/5MiB. Original group times259/313s; retain all vectors/checkpoints.
+Done: all10 current gates and original comparisons pass/classify on0.186, source pin
+held. Then memory/attention/body and remaining members; all21/15/132/nine final gates
+remain. No UI/Campaign4, autonomous peer dependency or broader knowledge-acquisition claim.
