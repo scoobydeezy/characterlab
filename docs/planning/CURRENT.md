@@ -1,4 +1,4 @@
-# Current work — M422 / final acceptance foundations and frozen controls
+# Current work — M422 complete / final acceptance continues
 Owner2026-12-04 authorizes full assembled-character acceptance under continuing
 self-approval, diagnosed repair and comparison-amendment rules. Scope unchanged.
 Candidate063bdd726b79bf751d5606ef90334f5343e5854c, rules/registry0.186.
@@ -6,7 +6,8 @@ Candidate063bdd726b79bf751d5606ef90334f5343e5854c, rules/registry0.186.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
 ## Outcome / scope / risks
-Begin final whole-candidate acceptance with the required unchanged C0/C1 vectors
+Completed final foundation/control package:165 C0/C1 tests and16 C2 controls PASS.
+[Result](ASSEMBLED_CHARACTER_M422_RESULT.md). Required unchanged C0/C1 vectors
 and all three original C2 exact-byte/repeat/restore controls. This proves preserved
 foundations/control isolation, not current corpus-member coverage.
 No production/test changes planned. At most3 operational capabilities:

@@ -1,5 +1,5 @@
 # Assembled Character — reconciliation and requirement evidence
-Current candidate0.184;feedback TRUE;21 mapped;accepted12.1@0.167,12.2@0.167,12.3@0.167,12.4@0.167,12.5@0.167,12.6@0.167,12.7@0.167,12.8@0.167,12.9@0.169,12.10@0.173,12.11@0.176,12.12@0.183,12.13@0.184,12.14@0.167; final replay open.
+Current candidate0.186/063bdd72;feedback TRUE;21 mapped;15/15 family scopes accepted at versions below. M422 final foundations/controls PASS; final replay open.
 ## Adopted decisions (2026-10-25)
 1. **D1 YES:** S1–S4/A1–A3; M2a authorized; control frozen.
 2. **D2 YES WITH CONDITION:** one reference policy; alternatives cannot close a
@@ -29,7 +29,7 @@ P/N/U remain. Final replay/classification includes E; historical claims do not b
 Evidence index: E132/P0/N0/U0 =132. Not a completion percentage. Mapped members:
 21/21; accepted families:15/15 (12.1@0.167 M326 (0.144 M220);12.2@0.167 M335 (0.155 M251);12.3@0.167 M310 (0.126 [M176]);12.4@0.167 M340 (0.157 M257);12.5@0.167 M318 (0.129 [M190]);12.6@0.167 M343 (0.159 M263);12.7@0.167 M350 (0.165 M282);12.8@0.167 M355 (0.166 M287);12.9@0.169 M388;12.10@0.173 M392;12.11@0.176 M396;12.12@0.183 M415;12.13@0.184 M418;12.14@0.167 M363 (0.135 [M207]);12.15@0.186 M421). Final whole-candidate replay pending.
 [M153] audits15 rows; [M154]–[M156] add bounded memory1/3/6/7/8/10 evidence. Other126 retained.
-Accepted versions above; three other family gates and final candidate replay remain open.
+All15 family scopes accepted above; final0.186 whole-candidate replay remains open.
 
 | Classification | ID / area or decision | Existing sources / authority | Shared ownership / proposed disposition | Required comparison, risk or unresolved gate |
 |---|---|---|---|---|
