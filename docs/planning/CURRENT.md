@@ -35,6 +35,10 @@ Map the unused threat declaration to task B; A remains an ordinary communication
 Admission correctly rejected B because its unused second route was the reappraisal
 action. Give that unavailable route the existing ordinary A instruction instead.
 No laws, reports, conventions, seeds, priorities or final gate change.
+Self-approved second setup repair: instant4 inherited an A-only practice trial,
+while the perceived available route was B. Remove that trial instruction (empty
+practice list) at4; retain its reward history and all failed evidence. This restores
+normal learned-reward choice, with unchanged laws, seed, reports and correction gate.
 ## Checks / budget / done
 Admission/types; exact full-prefix source/port correspondence and original suites;
 native correction + privacy companion; boundary/research and artifact/hash checks.
