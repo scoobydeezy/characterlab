@@ -30,8 +30,7 @@ Require actual later summary-supported recollection, no guessed-detail credit,
 and visible episodic loss while BIO/REL persist. No second memory/summary store.
 All source changes are explicit; never treat this extended story as unchanged M152.
 ## Files / checks / budgets / done
-At most4 fixture/test files and4 production files under the admission amendment;
-split before12.
+At most4 fixture/test and5 production files; split before12.
 Use existing character entry, scheduler, owners, traces and save. New tests retain
 failure snapshots and original M419 null. One validation job,600s per command,
 1800s cumulative;20 evidence files/5MiB raw; full queue,128-settlement failure cap.
@@ -40,9 +39,9 @@ targeted types, boundaries, research, preserved baseline/controls and Git size.
 Reuse M419 original36 controls and collision regression: arithmetic is unchanged.
 Self-approve diagnosed setup fixes with evidence and record before rerun; no seed
 search, silent law change or diluted liveness/behavior/recovery/consolidation gate.
-Done when all12 ingredients have native causal witnesses in this continuing story,
-history variation changes later probability, and privacy/continuation pass.
-Reconcile LONG differences/clauses before acceptance; split remaining obligations.
+M420 closes repaired primary/capacity proof; M421 carries unchanged denied/hidden/
+continuation gates and all12-clause acceptance. No gate waived or budget extended.
+Failures exceed2MiB; split verification before limits.
 ## Pre-run setup amendment
 The first source was rejected before execution: display46 reused an earlier receipt
 identity with new meaning. Allocate new receipt IDs (+8) and issuedAt46.
@@ -68,13 +67,14 @@ map by instant/purpose/subject before running, with no outcome/key search.
 The0.185 fixed-topology gate also rejects explicit capacity32. Version0.186 opens
 only leaf/tolerance domain scale and load/fixture-load maximum to positive unsigned
 capacities1..1000000; source values remain committed/executed. Keep load unit10,
-update rules, REG reference and all other topology exact. Four production files:
-configurationTopology/model/traceBinding/state. Test bounds, types and unrelated changes;
+update rules, REG reference and all other topology exact. Five production files:
+configurationTopology/model/traceBinding/state/tolerance. Test bounds, types and unrelated changes;
 old0.185 remains a rejection control. Same native gates/budget, no new law.
 Failure-1: admitted32 still executed inherited10. Bind the existing domain compiler
 to the two committed scalar rows in the unchanged core domain topology; runtime/ingress/restore
 consumers share that domain object. No frozen source edit. Native counters must
 reach11..12 and respect32; earlier failed snapshots remain.
 
-Failure-2: display46 learns at140 after decision40; move display/issuedAt to45
-in both arms. Preserve null probe46. Trace dice411/2 uses its raw schema reader.
+Failure-2: move display46 to45 before planning; preserve null and read dice411/2.
+Failure-3: tolerance consumer rejects11. Extend Reciprocal/Unattenuated to declared
+capacity; Linear retains10. Check old-domain equivalence and new bounds first.

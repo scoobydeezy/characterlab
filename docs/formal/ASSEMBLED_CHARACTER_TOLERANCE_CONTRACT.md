@@ -64,3 +64,14 @@ sample7 upper30/50 and task-b modifiers2/1. The positive modifier gate, laws,
 reserve10, delay2, seed0 and semantic coupling remain fixed. Existing80 controls
 retain their inputs and validity. This authorizes a fixture correction, not a law
 change, closure of corpus clauses or erasure of the original failed assertion.
+
+## M420 successor0.186 — declared magnitude extent
+Failure-3 reaches11 under admitted capacity32, then the old consumer rejects it.
+For0.186, use the committed tolerance capacity1..1000000. Reciprocal remains
+d/(1+t); Unattenuated remains d; dose remains0..10 after body-unit conversion.
+Linear retains t0..10 and configurations declaring larger tolerance capacity with
+Linear are rejected. There is no clamp, saturation, new learning or normalization
+by capacity. Old versions and all old-domain results retain exact semantics.
+The successor uses the old kernel throughout0..10, checks extended operands, then
+evaluates the same reciprocal expression above10. Actual reads/owners stay exact;
+model0.186 binds this contract amendment. Preserve the original challenge failure.
