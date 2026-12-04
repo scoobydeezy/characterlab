@@ -10,7 +10,7 @@ histories/null probabilities remain results, never prompts to retune the fixture
 ## Scope and files
 One test helper extension in assembledUndertakingMeaning.test.ts: select this package's
 output file/cohort only; preserve M404 test behavior and reuse the SAME fixture.
-No production edits, admission changes, new owners, factories or scenario selectors.
+Only diagnosed admission repair below; no new owners, factories or scenario selectors.
 Original crossContextIdentity, crossContextDomains, crossContextReceiving tests remain
 unchanged controls; execute them within budget and classify their source/receiving laws.
 MEC014..019/022, M15/L6/U2 and original accepted0.1 contracts retained.
@@ -29,8 +29,15 @@ All eight trajectories remain required; per-arm probability change is not requir
 Original K1 vs Ramp, probe-only vs ongoing feedback, and disjoint standalone actions
 vs shared current competing actions are explicit correspondence/interaction limits.
 No claim of full source/control acceptance follows from the eight-seed gate alone.
+## Bounded repair amendment before code
+Reject nested undertaking/experiment wrappers in the base-context position; the
+contract already requires the old four-field eligibility context. One admission-file
+edit plus a focused malformed-source test. All cohort sources already have the exact
+old base shape; the additional rejection cannot change their output/trace path.
+Retain M404 and in-flight M405 evidence at their original production pins; subsequent
+checks pin the repaired code. No law, valid source or scenario changes.
 ## Verification and budget
-<=3 capabilities, <=12 source/test files (planned1), <=20 evidence files/5MiB raw;
+<=3 capabilities, <=12 source/test files (planned3), <=20 evidence files/5MiB raw;
 <=600s/command,1800s total, one job. Batch two native seeds/command; types, boundary,
 research, canonical/hash/archive and staged-size checks. No repeated passed controls.
 M404 already proves repeat, restore-at3/all20 continuations, late80 rollback and exact
