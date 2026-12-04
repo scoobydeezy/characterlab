@@ -1,0 +1,122 @@
+
+COMMAND npx vitest run src/test/assembledUndertakingInterpretation.test.ts -t "identity407 (opposite|oneContrary)$"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledUndertakingInterpretation.test.ts', '-t', 'identity407 (opposite|oneContrary)$']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledUndertakingInterpretation.test.ts (73 tests | 71 skipped) 227216ms
+   ✓ identity407 opposite 119116ms
+   ✓ identity407 oneContrary 108099ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 71 skipped (73)
+   Start at  19:02:27
+   Duration  292.46s (transform 3.74s, setup 0ms, collect 64.74s, tests 227.22s, environment 0ms, prepare 117ms)
+
+
+EXIT 0; 292.996s
+
+COMMAND npx vitest run src/test/assembledUndertakingInterpretation.test.ts -t "identity407 (noProbeMeaning|reversedProbe)$"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledUndertakingInterpretation.test.ts', '-t', 'identity407 (noProbeMeaning|reversedProbe)$']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledUndertakingInterpretation.test.ts (73 tests | 71 skipped) 228866ms
+   ✓ identity407 noProbeMeaning 119082ms
+   ✓ identity407 reversedProbe 109782ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 71 skipped (73)
+   Start at  19:07:35
+   Duration  293.86s (transform 3.71s, setup 0ms, collect 64.50s, tests 228.87s, environment 0ms, prepare 118ms)
+
+
+EXIT 0; 294.385s
+
+COMMAND npx vitest run src/test/assembledUndertakingInterpretation.test.ts -t "identity407 (sameContextProbe|captured interpretation gate)$"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledUndertakingInterpretation.test.ts', '-t', 'identity407 (sameContextProbe|captured interpretation gate)$']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledUndertakingInterpretation.test.ts (73 tests | 1 failed | 71 skipped) 156156ms
+   ✓ identity407 sameContextProbe 120204ms
+   × identity407 captured interpretation gate 35951ms
+     → expected ExactRational{ numerator: -1n, …(1) } to deeply equal ExactRational{ numerator: 0n, …(1) }
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledUndertakingInterpretation.test.ts > identity407 captured interpretation gate
+AssertionError: expected ExactRational{ numerator: -1n, …(1) } to deeply equal ExactRational{ numerator: 0n, …(1) }
+
+- Expected
++ Received
+
+  ExactRational {
+-   "denominator": 1n,
+-   "numerator": 0n,
++   "denominator": 6n,
++   "numerator": -1n,
+  }
+
+ ❯ src/test/assembledUndertakingInterpretation.test.ts:58:212
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 1 passed | 71 skipped (73)
+   Start at  19:12:36
+   Duration  222.05s (transform 3.75s, setup 0ms, collect 65.41s, tests 156.16s, environment 0ms, prepare 125ms)
+
+
+EXIT 1; 222.593s
+
+COMMAND npx vitest run src/test/assembledUndertakingInterpretation.test.ts -t "identity407 captured interpretation gate"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledUndertakingInterpretation.test.ts', '-t', 'identity407 captured interpretation gate']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledUndertakingInterpretation.test.ts (73 tests | 72 skipped) 44925ms
+   ✓ identity407 captured interpretation gate 44924ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 72 skipped (73)
+   Start at  19:17:19
+   Duration  112.36s (transform 3.77s, setup 0ms, collect 66.97s, tests 44.92s, environment 0ms, prepare 136ms)
+
+
+EXIT 0; 112.904s
+
+COMMAND npx tsc --noEmit -p tsconfig.app.json
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit', '-p', 'tsconfig.app.json']
+error TS5058: The specified path does not exist: 'tsconfig.app.json'.
+
+EXIT 1; 0.088s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 27.247s
+
+ARTIFACT CHECK: receipts, canonical payload lengths/hashes, decoded bytes, raw budget and exact gzip round-trip PASS.
+EXIT 0; 4.715s
+
+COMMAND npm run check:boundaries
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.186s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4465}
+
+EXIT 0; 4.132s

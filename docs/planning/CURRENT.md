@@ -1,5 +1,5 @@
-# Current work — M407 / native interpretation and receiving controls
-Continue full Family12.12 under self-approval. [M406 PASS](ASSEMBLED_CHARACTER_M406_RESULT.md)
+# Current work — M407 PASS / native interpretation and receiving controls
+Continue full Family12.12 under self-approval. [M407 PASS](ASSEMBLED_CHARACTER_M407_RESULT.md)
 ateb0e6057; unchanged productionf06b4b5c/rules0.181. No family acceptance yet.
 ## Observable comparison
 Current undertaking interpretation redirects or removes the shared learned standing
