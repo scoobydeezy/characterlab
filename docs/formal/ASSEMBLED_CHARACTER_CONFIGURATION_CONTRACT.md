@@ -118,6 +118,8 @@ of unrelated topology changes, then complete native longitudinal/privacy/restore
 
 M420 wiring correction: failure-1 proves admission alone retained inherited10.
 For0.186, compile the existing domain evaluator from committed successor domain
-rows and structural/content declarations, retaining the same REG reference.
+rows for those two capacities in the unchanged core topology/structural/content
+declarations, retaining the same REG reference. The task topology is not an ADAPT
+topology: an initial attempt correctly failed its version check; preserve that check.
 Install it in the one base component shared by runtime, ingress and persistence;
 old versions keep the prior object. No arithmetic, rule or schema changes.

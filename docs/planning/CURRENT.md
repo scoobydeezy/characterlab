@@ -2,7 +2,6 @@
 Owner2026-12-04 delegates full Family12.15 self-approval. M419 closed9a225bf2.
 Production95df5d93/rules0.185;14/15 families,E120/P10/N0/U2=132.
 One active package; no UI, autonomous peers or alternate psychological pipelines.
-
 ## Observable capability and declared scenario
 Join (1) developmental skill loss/recovery, (2) episodic consolidation/reconstruction,
 and (3) acquired habit-supported routine resumption under retained goals in the same
@@ -12,7 +11,6 @@ third task remains unknown. Body10/rate0, seed0, no learned starting state.
 Current D3/Ramp, PeriodicDisuse H4/half, SignificanceFirst, ModalFill, current
 habit/SourceCoverage/dice are fixed. Versioned admission/wiring repair below; no law change.
 Ledger EXP011/012 and MEC001..010/012..020/022 retain established dispositions.
-
 ## Predeclared comparison / source extension
 Keep complete M419 history through101, including original failed recovery36.
 Add ordinary phase4 practice38/40/42/44 and probe46; difficulty3/8 unchanged.
@@ -27,11 +25,10 @@ and changed exact decision probability under unchanged laws (no unmatched-dice
 winner attribution). Same post-history environment; preserve any deterministic
 winner observations separately. Hidden truth cannot change cognition.
 Add known ordinary perceived person appearance detail at8/9, Actor role,
-matching unknown detail at35/39. Only true observations credit existing346 summary.
+matching unknown detail at35/39/43. Only true observations credit existing346 summary.
 Require actual later summary-supported recollection, no guessed-detail credit,
 and visible episodic loss while BIO/REL persist. No second memory/summary store.
 All source changes are explicit; never treat this extended story as unchanged M152.
-
 ## Files / checks / budgets / done
 At most4 fixture/test files and4 production files under the admission amendment;
 split before12.
@@ -45,9 +42,7 @@ Self-approve diagnosed setup fixes with evidence and record before rerun; no see
 search, silent law change or diluted liveness/behavior/recovery/consolidation gate.
 Done when all12 ingredients have native causal witnesses in this continuing story,
 history variation changes later probability, and privacy/continuation pass.
-Then reconcile original LONG differences and clause coverage before family acceptance;
-split any genuinely remaining obligation into the next bounded package.
-
+Reconcile LONG differences/clauses before acceptance; split remaining obligations.
 ## Pre-run setup amendment
 The first source was rejected before execution: display46 reused an earlier receipt
 identity with new meaning. Allocate new receipt IDs (+8) and issuedAt46.
@@ -58,7 +53,6 @@ Procedural practice remains only6/34/38/40/42/44. At46 no instructed practice,
 reward task A is quiet; habit may offer its acquired route to live task B only.
 Primary/control differ solely in reward observation permission through44. Preserve
 all liveness, probability, recovery and consolidation gates. No production change.
-
 ## Diagnosed longer-horizon amendment
 Preserved failure-0 reaches44 with physical ADAPT tolerance/load counters10; the
 inherited declared bounds10 reject the next legitimate increment. Declare capacity32
@@ -70,7 +64,6 @@ that older social episode has been replaced. Require reconstructed summary at43
 and exactly the same two original observation credits. No guessed detail is learned.
 Use fixed timed comparison keys for every scheduled choice in all arms, seed0;
 map by instant/purpose/subject before running, with no outcome/key search.
-
 ## Admission repair amendment
 The0.185 fixed-topology gate also rejects explicit capacity32. Version0.186 opens
 only leaf/tolerance domain scale and load/fixture-load maximum to positive unsigned
@@ -78,8 +71,10 @@ capacities1..1000000; source values remain committed/executed. Keep load unit10,
 update rules, REG reference and all other topology exact. Four production files:
 configurationTopology/model/traceBinding/state. Test bounds, types and unrelated changes;
 old0.185 remains a rejection control. Same native gates/budget, no new law.
-
 Failure-1: admitted32 still executed inherited10. Bind the existing domain compiler
-to actual committed domain rows in successor state.ts; all runtime/ingress/restore
+to the two committed scalar rows in the unchanged core domain topology; runtime/ingress/restore
 consumers share that domain object. No frozen source edit. Native counters must
 reach11..12 and respect32; earlier failed snapshots remain.
+
+Failure-2: display46 learns at140 after decision40; move display/issuedAt to45
+in both arms. Preserve null probe46. Trace dice411/2 uses its raw schema reader.
