@@ -46,3 +46,14 @@ Done when all12 ingredients have native causal witnesses in this continuing stor
 history variation changes later probability, and privacy/continuation pass.
 Then reconcile original LONG differences and clause coverage before family acceptance;
 split any genuinely remaining obligation into the next bounded package.
+
+## Pre-run setup amendment
+The first source was rejected before execution: display46 reused an earlier receipt
+identity with new meaning. Allocate new receipt IDs (+8) and issuedAt46.
+Use current action-indexed reward0.3 with one action (existing accepted contract),
+not the predecessor single-action receiving path. An explicit instructed practice
+request4..44 supplies initial action access; it does not author success or learning.
+Procedural practice remains only6/34/38/40/42/44. At46 no instructed practice,
+reward task A is quiet; habit may offer its acquired route to live task B only.
+Primary/control differ solely in reward observation permission through44. Preserve
+all liveness, probability, recovery and consolidation gates. No production change.

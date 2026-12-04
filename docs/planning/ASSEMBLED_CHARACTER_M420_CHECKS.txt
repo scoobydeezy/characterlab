@@ -1,0 +1,42 @@
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 26.471s
+
+COMMAND npx vitest run src/test/assembledLongitudinalStory.test.ts -t "longitudinal420 primary" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledLongitudinalStory.test.ts', '-t', 'longitudinal420 primary', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledLongitudinalStory.test.ts (9 tests | 1 failed | 8 skipped) 2628ms
+   × longitudinal420 primary 2627ms
+     → strategy receipt conflict
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledLongitudinalStory.test.ts > longitudinal420 primary
+SchedulerContractError: strategy receipt conflict
+ ❯ Module.invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ require src/assembled/strategy.ts:16:44
+ ❯ Module.validateDisplayHistory src/assembled/strategy.ts:25:506
+ ❯ Module.compileCharacterInputs src/assembled/inputs.ts:99:20
+ ❯ Module.createCharacterRun src/assembled/character.ts:45:63
+ ❯ Module.start src/test/fixtures/assembledSkillCarry.ts:46:202
+ ❯ src/test/assembledLongitudinalStory.test.ts:45:10
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 8 skipped (9)
+   Start at  03:09:41
+   Duration  69.01s (transform 3.57s, setup 0ms, collect 66.07s, tests 2.63s, environment 0ms, prepare 104ms)
+
+
+EXIT 1; 69.56s
