@@ -314,6 +314,7 @@ export function createCharacterRuntime(model:Awaited<ReturnType<typeof compileCh
    if(model.attemptReceipt&&effect){const actual=selectedBodyEffect(result.output,component.tasks[0].character,model.actionBody!);if(!actual.withheld)receiptAttempts.push({action:actual.action,event:structuredClone(context.event),outcome:structuredClone(result.output)});}
    const stressPlan=stress?.observe(context.event,result.additionalOutputs);
    const rehearsalPlan=episodes?.observeRehearsal(context.event,result.additionalOutputs),reportedPlan=reportedMeaning?.observe(context.event,result.additionalOutputs);
+   communication?.captureAppraisal(context.event,result.additionalOutputs);
    const expression=typeof result.output!=='boolean'&&result.output.kind==='record'&&result.output.schema.typeId===426n?communication?.expression(context.event,context.state,result.output):undefined;
    const reliefAppraisal=relief&&context.event.phase===50n&&txt(context.event.eventTypeId.payload)==='event/task-appraisal'?relief.appraise(context.event,context.state,body?.evidence()):undefined;
    const effectProbe=effects&&context.event.phase===50n&&txt(context.event.eventTypeId.payload)==='event/task-appraisal'?effects.probe(context):undefined;
