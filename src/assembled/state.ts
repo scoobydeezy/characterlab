@@ -1,3 +1,4 @@
+import {withCoercionState,coercionStockPath} from './coercion';
 import {withCountedState} from './countedGoal';
 import {withBenefitState} from './delayedBenefit';
 import {memoryBound} from './intentionMemory';
@@ -133,7 +134,8 @@ export async function compileCharacterState(model:Awaited<ReturnType<typeof comp
  const maintainedState=model.workMaintenance?withWorkMaintenanceState(associated,C,model.workMaintenance,tasks.length,model.timeLimit):associated;
  const itemState=model.itemWorld?withItemWorldState(maintainedState,model.itemWorld):maintainedState;
  const benefitState=model.benefit?withBenefitState(itemState,model.benefit):itemState;
- const ownedState=model.counted.length?withCountedState(benefitState,model.counted):benefitState;
+ const countedState=model.counted.length?withCountedState(benefitState,model.counted):benefitState;
+ const ownedState=model.coercion?withCoercionState(countedState,C,model.coercion,model.timeLimit):countedState;
  const stateModel=model.extendedTime?Object.freeze({...ownedState,restoreState(bytes:Uint8Array){const s=restoreAuthoritativeState(decodeSuccessor(bytes));ownedState.validateState(s);return s;}}):ownedState;
  function initialState(bytes:Uint8Array){
   const state=stateModel.restoreState(bytes);
@@ -165,6 +167,7 @@ export async function compileCharacterState(model:Awaited<ReturnType<typeof comp
    if(e.path.rootStateTypeId===373n&&e.path.fieldId===1n&&u(f(statusRecord(e.value,372n),1n))!==1n)invalidModel('initial tasks must be Open');
   }
   if(model.body?.reward?.reportObserver){const binding=state.read({rootStateTypeId:268n,fieldId:1n,selectors:[{kind:'mapKey',key:model.body.reward.reportObserver}]});if(!binding.presence||key(f(rec(binding.value!,267n),1n))!==key(C))invalidModel('report observer must bind holder');}
+  if(model.coercion&&u(state.read(coercionStockPath(model.coercion)).value!)!==4000n)invalidModel('initial refusal reserve must be4000');
   prior.base.domains.validateStatic(state);prior.base.domains.validateReferences(state,0n);return state;
  }
  return Object.freeze({stateModel,initialState,tasks,identityKey,identityK,prior,definition,

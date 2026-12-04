@@ -39,6 +39,11 @@ coverage follow directly; no unrelated breadth between packages.
 PASS only after the native causal connection, qualification, exact probability effect,
 preservation and boundary checks pass; missing trials stay missing. Diagnosed setup/code
 repairs self-approved before rerun, failures retained; no blind tuning or seed search.
+Setup repair: renamed task content also requires its derived referent and initial plan;
+the rejected admissions are retained. Removed opportunity11 also removes its required
+context records (identity/self/values/causal/interference), with no law or scenario contrast change.
+Rollback check uses restore from the pre-failure save: failed scheduler handles are
+terminal by existing contract. Failed direct-retry test retained; no runtime change.
 Full12.12 remains open until cohort/controls and eight-clause reconciliation complete.
 E112/P15/N2/U3=132;12/15 version-scoped families; final whole-candidate replay pending.
 | Registry | Current count |
