@@ -1,0 +1,176 @@
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 26.48s
+
+COMMAND npx vitest run src/test/assembledCommunicationCompletion.test.ts -t "communication418 purpose" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledCommunicationCompletion.test.ts', '-t', 'communication418 purpose', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledCommunicationCompletion.test.ts (15 tests | 2 failed | 10 skipped) 114111ms
+   ✓ communication418 purpose truth 37878ms
+   ✓ communication418 purpose contrary 35508ms
+   ✓ communication418 purpose contested 36571ms
+   × communication418 purpose disclose 2266ms
+     → reward action/task/habit association
+   × communication418 purpose withhold 1886ms
+     → reward action/task/habit association
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledCommunicationCompletion.test.ts > communication418 purpose disclose
+ FAIL  src/test/assembledCommunicationCompletion.test.ts > communication418 purpose withhold
+SchedulerContractError: reward action/task/habit association
+ ❯ Module.invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ Module.compileCharacterModel src/assembled/model.ts:433:285
+ ❯ Module.prepareCharacterModel src/assembled/character.ts:30:110
+ ❯ Module.start src/test/fixtures/assembledGeneralHabit.ts:36:218
+ ❯ src/test/assembledCommunicationCompletion.test.ts:30:10
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 3 passed | 10 skipped (15)
+   Start at  01:57:05
+   Duration  180.75s (transform 3.71s, setup 0ms, collect 66.30s, tests 114.11s, environment 0ms, prepare 102ms)
+
+
+EXIT 1; 181.299s
+
+COMMAND npx vitest run src/test/assembledCommunicationCompletion.test.ts -t "communication418 purpose (disclose|withhold)" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledCommunicationCompletion.test.ts', '-t', 'communication418 purpose (disclose|withhold)', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledCommunicationCompletion.test.ts (15 tests | 2 failed | 13 skipped) 9242ms
+   × communication418 purpose disclose 5646ms
+     → execution opportunity complete action coverage
+   × communication418 purpose withhold 3595ms
+     → execution opportunity complete action coverage
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledCommunicationCompletion.test.ts > communication418 purpose disclose
+ FAIL  src/test/assembledCommunicationCompletion.test.ts > communication418 purpose withhold
+SchedulerContractError: execution opportunity complete action coverage
+ ❯ Module.invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ Module.opportunitySource src/assembled/externalObstruction.ts:36:79
+ ❯ src/assembled/inputs.ts:196:507
+ ❯ Module.compileCharacterInputs src/assembled/inputs.ts:196:42
+ ❯ Module.createCharacterRun src/assembled/character.ts:45:63
+ ❯ Module.start src/test/fixtures/assembledGeneralHabit.ts:36:253
+ ❯ src/test/assembledCommunicationCompletion.test.ts:31:10
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 13 skipped (15)
+   Start at  02:02:48
+   Duration  74.15s (transform 3.58s, setup 0ms, collect 64.60s, tests 9.24s, environment 0ms, prepare 98ms)
+
+
+EXIT 1; 74.695s
+
+COMMAND npx vitest run src/test/assembledCommunicationCompletion.test.ts -t "communication418 purpose (disclose|withhold)" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledCommunicationCompletion.test.ts', '-t', 'communication418 purpose (disclose|withhold)', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledCommunicationCompletion.test.ts (15 tests | 13 skipped) 78923ms
+   ✓ communication418 purpose disclose 40850ms
+   ✓ communication418 purpose withhold 38072ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 13 skipped (15)
+   Start at  02:04:52
+   Duration  143.42s (transform 3.57s, setup 0ms, collect 64.17s, tests 78.92s, environment 0ms, prepare 101ms)
+
+
+EXIT 0; 143.942s
+
+COMMAND npx vitest run src/test/assembledCommunicationCompletion.test.ts -t "communication418 (display|affect continuation)" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledCommunicationCompletion.test.ts', '-t', 'communication418 (display|affect continuation)', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledCommunicationCompletion.test.ts > communication418 display positive
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledCommunicationCompletion.test.ts > communication418 display zero
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledCommunicationCompletion.test.ts > communication418 display disabled
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledCommunicationCompletion.test.ts > communication418 display denied
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledCommunicationCompletion.test.ts > communication418 affect continuation
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+ ✓ src/test/assembledCommunicationCompletion.test.ts (15 tests | 10 skipped) 209554ms
+   ✓ communication418 display positive 35877ms
+   ✓ communication418 display zero 34948ms
+   ✓ communication418 display disabled 34104ms
+   ✓ communication418 display denied 34105ms
+   ✓ communication418 affect continuation 70518ms
+
+ Test Files  1 passed (1)
+      Tests  5 passed | 10 skipped (15)
+   Start at  02:07:26
+   Duration  274.69s (transform 3.72s, setup 0ms, collect 64.80s, tests 209.55s, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 275.228s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.805s
+
+ARTIFACT CHECK: all gates; withholding later probes; canonical payload hashes/lengths; original controls; unchanged production; raw budget; exact gzip round-trip PASS
+EXIT 0; 1.868s
+
+COMMAND npm run check:boundaries
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 3.972s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4476}
+
+EXIT 0; 3.702s
+
+COMMAND npm run check:git-size
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.778s

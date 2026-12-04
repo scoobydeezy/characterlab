@@ -57,3 +57,6 @@ display-private affect learner duplicates it. Compare original factor operands/m
 and native source interventions. Semantic and cue evidence are separate channels.
 No general language, trust/fusion, physiological display, inhibition or autonomous
 peer claim. RO011/014/019/020 remain scoped; original controls never become receivers.
+
+Family12.13 qualified by M416–M418 on a177fcd0/0.184, 2026-12-04.
+All nine pinned clauses accepted within this finite grammar; final replay remains.
