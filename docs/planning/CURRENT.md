@@ -1,4 +1,4 @@
-# Current work — M423 / final-candidate DET replay
+# Current work — M423 complete / final acceptance continues
 Owner2026-12-04 delegates full assembly acceptance under bounded self-approval.
 Candidate063bdd726b79bf751d5606ef90334f5343e5854c; rules/registry0.186.
 M422 foundations/frozen controls PASS at880628f3; final corpus replay remains open.
@@ -40,3 +40,16 @@ Split before limits; preserve any failed comparison and diagnose before repair.
 Done: all DET keys classified on actual0.186, full tests pass and source pin holds.
 Then EPI/LEARN followed by remaining corpus dependencies; no UI/Campaign4.
 21 members/15 families/132 clauses and nine final conditions remain unchanged.
+
+M423 loading repair: template construction recursively calls the original fixture.
+Keep that collection-time call original; beforeAll activates/guards the final adapter
+for every test. Initial collection failure retained; no simulation/assertion ran.
+
+Receiving correction before accepting any replay: M287 template adds two243/2 name
+mappings to the old47-slot source. Cancelled the running check at144.497s; retain log.
+Final helper keeps every original S0 entry exactly, adds only physical455/2..4 and
+1600/1, and excludes newly copied name knowledge. Existing authored S0 is preserved.
+No source, law, expected-output or behavioral assertion changes.
+
+All three current DET gates PASS; [result](ASSEMBLED_CHARACTER_M423_RESULT.md).
+Final candidate unchanged;1/21 final replays complete. Next EPI, then LEARN.

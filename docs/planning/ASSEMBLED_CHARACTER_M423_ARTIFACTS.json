@@ -1,0 +1,70 @@
+{
+  "pass": true,
+  "candidate": "063bdd726b79bf751d5606ef90334f5343e5854c",
+  "rules": "0.186",
+  "member": "PHEN-DET-001",
+  "mappedKeys": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "standingKeys": [
+    10,
+    11
+  ],
+  "receipts": [
+    {
+      "settlements": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "20",
+        "40",
+        "101",
+        "101:end"
+      ],
+      "draws": 6,
+      "insertions": 6,
+      "localWord": "299498320855880327324715246789366381917",
+      "changedIndexWord": "96104292987243795496900935703764930145",
+      "sequentialControl": "fails insertion invariance"
+    },
+    {
+      "firstDivergence": 223,
+      "at": "10",
+      "phase": 80,
+      "wordA": "220128460617839596115238973454804857861",
+      "wordB": "165028394649550604332098899052364784872",
+      "faceA": "1",
+      "faceB": "0",
+      "continuation": "9->101 exact"
+    },
+    {
+      "noDrawFinal": "101",
+      "draws": 0,
+      "matchedFaults": 2,
+      "failedAt": "10",
+      "priorClock": "9"
+    }
+  ],
+  "sourceHashes": {
+    "src/test/assembledDeterminism.test.ts": "26d28a31ac21de916ec1358471371204cb46a1d80f6655564e18db0facd791a9",
+    "src/test/assembledDeterminismFinal.test.ts": "da60381725bcbaaeef79b0b1e5ca7db9693593eb7abd3ce2b7297879243f147c",
+    "src/test/fixtures/assembledFinalCandidate.ts": "415264af34a995724e5540cfd60119250d20b4a7a4a22869d38647d38f3b22c5",
+    "src/test/fixtures/assembledEffectEvidence.ts": "4e71221c1575065779a826815027cf233f28e503750abccb72e2efd9f54db7b6",
+    "src/test/fixtures/assembledSkillCarry.ts": "7e39dd6fd5a0e1ff6a8a5f950c231b6848df73216fbe19ccde19095ebb0245bf"
+  },
+  "originalAssertionsUnchanged": true,
+  "productionUnchanged": true,
+  "newPsychologicalInitialState": false,
+  "finalMembersPassed": 1,
+  "totalMembers": 21,
+  "wholeAcceptance": false
+}

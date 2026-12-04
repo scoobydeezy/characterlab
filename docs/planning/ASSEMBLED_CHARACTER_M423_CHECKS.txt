@@ -1,0 +1,155 @@
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 27.075s
+
+COMMAND npx vitest run src/test/assembledDeterminismFinal.test.ts -t "unrelated draws" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledDeterminismFinal.test.ts', '-t', 'unrelated draws', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledDeterminismFinal.test.ts (0 test)
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledDeterminismFinal.test.ts [ src/test/assembledDeterminismFinal.test.ts ]
+Error: M423 final receiver absent
+ ❯ Proxy.fixture src/test/assembledDeterminismFinal.test.ts:6:33
+      4| const receiving=vi.hoisted(()=>({adapt:undefined as undefined|((b:Sour…
+      5| vi.mock('./fixtures/assembledEffectEvidence',async original=>{
+      6|  const prior=await original<typeof import('./fixtures/assembledEffectE…
+       |                                 ^
+      7|  return {...prior,fixture:(...args:Parameters<typeof prior.fixture>)=>{
+      8|   if(!receiving.adapt)throw Error('M423 final receiver absent');
+ ❯ Module.fixture src/test/fixtures/assembledAttentionReceiving.ts:13:26
+ ❯ Module.fixture src/test/fixtures/assembledCompetingAttention.ts:11:10
+ ❯ Module.fixture src/test/fixtures/assembledEncodingBudgets.ts:13:10
+ ❯ Module.fixture src/test/fixtures/assembledLearnedAssociation.ts:16:10
+ ❯ Module.fixture src/test/fixtures/assembledRoleBinding.ts:15:10
+ ❯ Module.fixture src/test/fixtures/assembledRecognitionSeed.ts:14:26
+ ❯ Module.fixture src/test/fixtures/assembledRecognitionSymbol.ts:15:10
+ ❯ Module.fixture src/test/fixtures/assembledRecognitionAccess.ts:11:10
+ ❯ Module.historyFixture src/test/fixtures/assembledSemanticFinal.ts:27:75
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  no tests
+   Start at  09:05:55
+   Duration  5.43s (transform 3.39s, setup 0ms, collect 0ms, tests 0ms, environment 0ms, prepare 111ms)
+
+
+EXIT 1; 6.014s
+
+COMMAND npx vitest run src/test/assembledDeterminismFinal.test.ts -t "unrelated draws" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledDeterminismFinal.test.ts', '-t', 'unrelated draws', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledDeterminismFinal.test.ts > M115 unrelated draws preserve the complete native continuation
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[{"at":"7","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"8","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"10","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]}],"oldSlots":47,"currentSlots":63,"addedInitial":["0a8c010103010102c00c02010201030107010a8e01010101010bc10c05106974656d2f6d3235362d70617263656c","0a8c010103010102c70302010202030107010a8e01010101010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a656374","0a8c010103010102c70302010203030107010a8e01010101010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a656374","0a8c010103010102c70302010204030107010a8e01010101010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a656374","0a8c010103010102f30102010202030107010a8e010101010107020be80705176f627365727665722f6272696467652d7375626a6563740bf907050a6e616d652f616c696173","0a8c010103010102f30102010202030107010a8e010101010107020be80705176f627365727665722f6272696467652d7375626a6563740bf907050c6e616d652f76697369746f72"]}
+
+
+EXIT 1; 144.497s
+
+COMMAND npx vitest run src/test/assembledDeterminismFinal.test.ts -t "unrelated draws" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledDeterminismFinal.test.ts', '-t', 'unrelated draws', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledDeterminismFinal.test.ts > M115 unrelated draws preserve the complete native continuation
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[{"at":"7","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"8","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"10","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]}],"oldSlots":47,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":2}
+
+stdout | src/test/assembledDeterminismFinal.test.ts > M115 unrelated draws preserve the complete native continuation
+M115 INSERTION PASS {"settlements":["10","11","12","13","14","20","40","101","101:end"],"draws":6,"insertions":6,"localWord":"299498320855880327324715246789366381917","changedIndexWord":"96104292987243795496900935703764930145","sequentialControl":"fails insertion invariance"}
+
+ ✓ src/test/assembledDeterminismFinal.test.ts (8 tests | 7 skipped) 152430ms
+   ✓ M115 unrelated draws preserve the complete native continuation 152429ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 7 skipped (8)
+   Start at  09:09:13
+   Duration  217.30s (transform 3.39s, setup 0ms, collect 64.49s, tests 152.43s, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 217.829s
+
+COMMAND npx vitest run src/test/assembledDeterminismFinal.test.ts -t "effective-key intervention" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledDeterminismFinal.test.ts', '-t', 'effective-key intervention', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledDeterminismFinal.test.ts > M115 effective-key intervention starts at the actual target arbitration
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[{"at":"7","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"8","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"10","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]}],"oldSlots":47,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":2}
+
+stdout | src/test/assembledDeterminismFinal.test.ts > M115 effective-key intervention starts at the actual target arbitration
+M115 KEY PASS {"firstDivergence":223,"at":"10","phase":80,"wordA":"220128460617839596115238973454804857861","wordB":"165028394649550604332098899052364784872","faceA":"1","faceB":"0","continuation":"9->101 exact"}
+
+ ✓ src/test/assembledDeterminismFinal.test.ts (8 tests | 7 skipped) 131303ms
+   ✓ M115 effective-key intervention starts at the actual target arbitration 131302ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 7 skipped (8)
+   Start at  09:13:17
+   Duration  198.05s (transform 3.37s, setup 0ms, collect 66.37s, tests 131.30s, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 198.58s
+
+COMMAND npx vitest run src/test/assembledDeterminismFinal.test.ts -t "no-draw replay" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledDeterminismFinal.test.ts', '-t', 'no-draw replay', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledDeterminismFinal.test.ts > M115 no-draw replay and deterministic reached failure
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[{"at":"7","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"8","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"10","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]}],"oldSlots":47,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":2}
+
+stdout | src/test/assembledDeterminismFinal.test.ts > M115 no-draw replay and deterministic reached failure
+M115 NO-DRAW FAILURE PASS {"noDrawFinal":"101","draws":0,"matchedFaults":2,"failedAt":"10","priorClock":"9"}
+
+ ✓ src/test/assembledDeterminismFinal.test.ts (8 tests | 7 skipped) 70974ms
+   ✓ M115 no-draw replay and deterministic reached failure 70973ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 7 skipped (8)
+   Start at  09:16:43
+   Duration  136.15s (transform 3.37s, setup 0ms, collect 64.84s, tests 70.97s, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 136.681s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.633s
+
+COMMAND npm run check:boundaries
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 3.934s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4481}
+
+EXIT 0; 3.752s
+
+COMMAND npm run check:git-size
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.783s
