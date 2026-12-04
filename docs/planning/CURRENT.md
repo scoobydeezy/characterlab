@@ -10,7 +10,7 @@ BIO/REL history. This package targets all12 longitudinal ingredients together.
 Social A/B retain their declared person dependencies and ordinary early evidence;
 third task remains unknown. Body10/rate0, seed0, no learned starting state.
 Current D3/Ramp, PeriodicDisuse H4/half, SignificanceFirst, ModalFill, current
-habit/SourceCoverage/dice are fixed. No new law or production edit is planned.
+habit/SourceCoverage/dice are fixed. Versioned admission/wiring repair below; no law change.
 Ledger EXP011/012 and MEC001..010/012..020/022 retain established dispositions.
 
 ## Predeclared comparison / source extension
@@ -33,14 +33,14 @@ and visible episodic loss while BIO/REL persist. No second memory/summary store.
 All source changes are explicit; never treat this extended story as unchanged M152.
 
 ## Files / checks / budgets / done
-At most4 fixture/test files and3 production files under the admission amendment;
+At most4 fixture/test files and4 production files under the admission amendment;
 split before12.
 Use existing character entry, scheduler, owners, traces and save. New tests retain
 failure snapshots and original M419 null. One validation job,600s per command,
 1800s cumulative;20 evidence files/5MiB raw; full queue,128-settlement failure cap.
 Primary/control/hidden full histories; exact continuation from the acquired prefix;
 targeted types, boundaries, research, preserved baseline/controls and Git size.
-Reuse M419 original36 controls and collision regression: production is unchanged.
+Reuse M419 original36 controls and collision regression: arithmetic is unchanged.
 Self-approve diagnosed setup fixes with evidence and record before rerun; no seed
 search, silent law change or diluted liveness/behavior/recovery/consolidation gate.
 Done when all12 ingredients have native causal witnesses in this continuing story,
@@ -75,6 +75,11 @@ map by instant/purpose/subject before running, with no outcome/key search.
 The0.185 fixed-topology gate also rejects explicit capacity32. Version0.186 opens
 only leaf/tolerance domain scale and load/fixture-load maximum to positive unsigned
 capacities1..1000000; source values remain committed/executed. Keep load unit10,
-update rules, REG reference and all other topology exact. Three production files:
-configurationTopology/model/traceBinding. Test bounds, types and unrelated changes;
+update rules, REG reference and all other topology exact. Four production files:
+configurationTopology/model/traceBinding/state. Test bounds, types and unrelated changes;
 old0.185 remains a rejection control. Same native gates/budget, no new law.
+
+Failure-1: admitted32 still executed inherited10. Bind the existing domain compiler
+to actual committed domain rows in successor state.ts; all runtime/ingress/restore
+consumers share that domain object. No frozen source edit. Native counters must
+reach11..12 and respect32; earlier failed snapshots remain.

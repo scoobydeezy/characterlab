@@ -115,3 +115,9 @@ failure remains. Old versions keep their original admission and runtime behavior
 This is bounded configuration admission, not unlimited history or a law selection.
 Check positive/boundary/type admission, non-mutating normalization and rejection
 of unrelated topology changes, then complete native longitudinal/privacy/restore.
+
+M420 wiring correction: failure-1 proves admission alone retained inherited10.
+For0.186, compile the existing domain evaluator from committed successor domain
+rows and structural/content declarations, retaining the same REG reference.
+Install it in the one base component shared by runtime, ingress and persistence;
+old versions keep the prior object. No arithmetic, rule or schema changes.
