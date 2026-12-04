@@ -1,31 +1,46 @@
-# Current work — Family12.15 accepted; final candidate replay next
-Owner2026-12-04 authorized full12.15 under self-approval.
-M419/M420/M421 complete. No active validation job.
-Production063bdd726b79bf751d5606ef90334f5343e5854c; rules/registry0.186.
-Result: [M421](ASSEMBLED_CHARACTER_M421_RESULT.md).
+# Current work — M422 / final acceptance foundations and frozen controls
+Owner2026-12-04 authorizes full assembled-character acceptance under continuing
+self-approval, diagnosed repair and comparison-amendment rules. Scope unchanged.
+Candidate063bdd726b79bf751d5606ef90334f5343e5854c, rules/registry0.186.
+15/15 family scopes and132 clauses are version-scoped; final gate is still open.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
-## Accepted outcome
-One continuing history joins all12 longitudinal ingredients. Acquired reward/habit
-history changes later p(actionA) from0 to7/9 while a different goal is live.
-Earlier actual attempts match; every actual shared draw matches. Two shared draws
-occur at4; the acceptance proof is exact probability, not a probe winner cohort.
-Skill recovers through actual practice; lost detail is reconstructed from two
-own observations; BIO/REL remain distinct. Hidden truth leaves state identical.
-Restore39 matches20 later/terminal full saves and the primary end at101.
+## Outcome / scope / risks
+Begin final whole-candidate acceptance with the required unchanged C0/C1 vectors
+and all three original C2 exact-byte/repeat/restore controls. This proves preserved
+foundations/control isolation, not current corpus-member coverage.
+No production/test changes planned. At most3 operational capabilities:
+foundation conformance, frozen control equivalence, pinned final-candidate boundary.
+No new framework, browser, model dispatcher, laws, source copies or UI.
+Six foundation verdicts and five scaffold conditions remain standing constraints.
+Reused semantics: cenc/1, addressed RNG, exact time, atomic ordered settlement,
+sole state authority, immutable trace, governed content, permitted evidence and SEM lanes.
+Concrete risks: shared-dependency damage, persistence/rollback, unsafe evidence,
+changed control behavior or silently counting an old-model test as current replay.
 
-M419 repaired independent relationship/disposition description identity collision.
-M420 bound declared adaptation capacities to runtime validation and extended the
-same Reciprocal/Unattenuated consumer formulas; Linear retains0..10.
-Five failed snapshots, original nulls and all corrected checks remain preserved.
-M421 changed no production/source/law. No package exceeded its budget.
+## Predeclared checks
+C0: canonicalEncoding/identity/random/time/scheduler/state/trace/persistence/
+contentGovernance; existing full test files, no selected vectors trimmed.
+C1: observation/observationIntegration/sem001AcceptanceGate/phenSem001Integration/
+semanticPhaseOrdering/semanticPhaseRollbackCause/semanticStateAuthority/
+semanticNegativeControls/evidenceProvenance; full existing files.
+C2: assembledCharacter and campaign2CognitiveFactory; original baseline/deadline/
+equal-criteria sources, every settled full-byte boundary, repeat and both restores.
+Retain the original safety caps and assertions. No source or expected-output edits.
+Compare preserved source/baseline hashes and assembled structural entry; applicable
+research/boundary/size checks. Current0.186 M419–421 native joins remain scoped evidence.
 
-## Denominator and next work
-15/15 family scopes accepted; E132/P0/N0/U0=132. Earlier scopes retain named versions.
-The21 corpus members remain pinned. Family acceptance is not final assembly acceptance.
-Next bounded card must pin the final candidate and complete the whole-candidate
-21-member replay, carrying every original comparison and classifying differences.
-Use existing tests/evidence and named semantic no-impact proofs; no new verifier
-chain, audit framework, broader mechanism or UI work.
-RO009 stays active; all other dispositions and reopen conditions remain.
-UI, Campaign4, autonomous peers and architectural reduction remain unauthorized.
+## Budget / completion / sequence
+One job,600s per command,1800s cumulative;20 evidence files/5MiB; no runtime edits.
+Split C0/C1/C2 into serial commands. Binary done: all declared checks pass, candidate
+and controls pinned, required final replay still explicitly open in the same register.
+A failure is preserved and diagnosed before targeted repair/replay.
+Next: current-candidate corpus replay in dependency order, using existing fixture
+receiving adapters and original assertions; each package declares exact member keys.
+All21 remain: ADAPT,DET,EPI,SEM,LEARN,MEM,REASON,DECISION,BIO,COMMIT,ATTN,BODY,
+BELIEF,AFFECT,WORK,SKILL,SOCIAL,MULTI,HABIT,REL,LONG. Reuse unchanged final-candidate
+proofs with exact provenance; changed-member/superseded-version passage is insufficient.
+M421 supplies the final LONG joined history; original LONG controls remain required.
+Finish by reconciling all132 clauses and the nine work-order conditions on the final
+candidate, with no unresolved defect/law conflict/unclassified baseline difference.
+Repairs repin and identify invalidated checks; no unrelated feature work.
