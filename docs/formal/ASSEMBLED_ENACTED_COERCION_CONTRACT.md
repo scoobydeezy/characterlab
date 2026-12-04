@@ -118,3 +118,10 @@ as a null under the current decision/formation composition, without adding an
 opportunity, forcing refusal, changing calibration or replacing the seed. The full
 cohort still requires actual learned-cost probability changes and Threshold exclusion
 of otherwise nonzero contributions. This clarifies the cohort gate after M412 seed6.
+
+At60 the cost transform precedes an active self-motive consumer freezing its ordinary
+carrier, so its later raw-source association sees the same composed motive record.
+Self motivation still applies its own existing evidence/goal law at80.
+The distinct ordinary risk task may not also be the declared self-motive task or a
+social-motive or reward-reconstruction task. Reject that owner collision at admission rather than cancel one
+consumer with another. This successor restriction does not change old0.182 admission.

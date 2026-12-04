@@ -126,7 +126,8 @@ import {PRIORITY_MOTIVE,PRIORITY_OBS} from './priority';
 import {HORIZON_EVAL,forecastValue} from './horizon';
 /** Cite only observations already consumed by the authenticated priority producer.
  * The reappraisal-replaced task has a different causal producer and is excluded. */
-export function prioritySourceBasis(value:CanonicalValue,report:CanonicalValue|undefined,excludedTask?:CanonicalValue,replacedSelfTask?:CanonicalValue){
+export interface DerivedMotiveBasis {readonly task:CanonicalValue;readonly before:CanonicalValue;readonly after:CanonicalValue;readonly supports:readonly CanonicalValue[];}
+export function prioritySourceBasis(value:CanonicalValue,report:CanonicalValue|undefined,excludedTask?:CanonicalValue,replacedSelfTask?:CanonicalValue,derived?:DerivedMotiveBasis){
  if(!report)return value;
  const raw=receivingRecord(value,403n),p=items(report,'list');
  if(p.length!==3||txt(p[0])!==PRIORITY_MOTIVE)reject('generated priority report required');
@@ -135,8 +136,10 @@ export function prioritySourceBasis(value:CanonicalValue,report:CanonicalValue|u
   const signal=rec(value,402n),source=rec(f(signal,1n),401n),task=f(source,2n);
   if(uint(f(source,3n))!==1n||excludedTask&&key(task)===key(excludedTask)||replacedSelfTask&&key(task)===key(replacedSelfTask))return value;
   const row=rows.find(v=>key(v[0])===key(task));if(!row)return value;
-  if(key(row[3])!==key(f(signal,2n)))reject('priority source strength association');
-  const observation=items(row[4],'list'),supports:CanonicalValue[]=[];
+  const transformed=derived&&key(task)===key(derived.task);
+  if(transformed){if(key(row[3])!==key(derived.before)||key(f(signal,2n))!==key(derived.after))reject('derived priority source strength association');}
+  else if(key(row[3])!==key(f(signal,2n)))reject('priority source strength association');
+  const observation=items(row[4],'list'),supports:CanonicalValue[]=[...(transformed?derived.supports:[])];
   if(typeof row[5]!=='boolean'&&row[5].kind==='typedIdentifier')supports.push(row[5]);
   if(observation.length){if(!(observation.length===6&&txt(observation[0])===PRIORITY_OBS||observation.length===7&&txt(observation[0])===PRIORITY_ADOPTION_OBS)||key(observation[3])!==key(task))reject('priority observation association');supports.push(observation[1]);}
   if(row[6]){const horizon=items(row[6],'list');if(horizon.length!==7||txt(horizon[0])!==HORIZON_EVAL||key(horizon[2])!==key(task))reject('horizon association');if(items(horizon[3],'list').length)supports.push(forecastValue(horizon[3]).support);}

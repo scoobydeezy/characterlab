@@ -1,5 +1,5 @@
 import {it,expect,afterEach} from 'vitest';
-import {fixture,start,rec,f,uint,items,key,decode,enc,list,text,q,C,u} from './fixtures/assembledEnactedCoercion';
+import {fixture as baseFixture,start,rec,f,uint,items,key,decode,enc,list,text,q,C,u} from './fixtures/assembledEnactedCoercion';
 import {COERCION,COERCION_APPRAISAL,COERCION_MOTIVE,COERCION_ELIGIBILITY,COERCION_LOSS,coercionKnowledgePath,coercionStockPath,coercionHistory,refusalCost,coercionSource} from '../assembled/coercion';
 import {restoreAuthoritativeState} from '../substrate/state';
 import {restorePreparedCharacterRun} from '../assembled/character';
@@ -19,18 +19,19 @@ import {deflateRawSync,inflateRawSync} from 'node:zlib';
 // @ts-expect-error evidence hash
 import {createHash} from 'node:crypto';
 // @ts-expect-error test package environment
-const continuation=process.env.CHARACTER_MEMORY_PACKAGE==='M412';
-const prefix=continuation?'identity412':'identity411';
-const labels=continuation?[...Array.from({length:8},(_,i)=>'main'+i),'withheld0']:['main0','main1','withheld0'];
-const file='docs/planning/ASSEMBLED_CHARACTER_'+(continuation?'M412':'M411')+'_EVIDENCE.json',hash=(v:Uint8Array)=>createHash('sha256').update(v).digest('hex'),pack=(v:Uint8Array)=>({sha256:hash(v),length:v.length,deflateBase64:deflateRawSync(v).toString('base64')});
+const packageName=process.env.CHARACTER_MEMORY_PACKAGE,continuation=packageName==='M412',repair=packageName==='M413';
+const prefix=repair?'identity413':continuation?'identity412':'identity411';
+const labels=repair?['main0','main6','instruction0','correction0']:continuation?[...Array.from({length:8},(_,i)=>'main'+i),'withheld0']:['main0','main1','withheld0'];
+const file='docs/planning/ASSEMBLED_CHARACTER_'+(repair?'M413':continuation?'M412':'M411')+'_EVIDENCE.json',hash=(v:Uint8Array)=>createHash('sha256').update(v).digest('hex'),pack=(v:Uint8Array)=>({sha256:hash(v),length:v.length,deflateBase64:deflateRawSync(v).toString('base64')});
 const localEvidence=()=>existsSync(file)?JSON.parse(readFileSync(file,'utf8')):{};
 const evidence=()=>({...continuation?JSON.parse(readFileSync('docs/planning/ASSEMBLED_CHARACTER_M411_EVIDENCE.json','utf8')):{},...localEvidence()});
 const put=(k:string,v:unknown)=>{const e=localEvidence();expect(e[k]).toBeUndefined();e[k]=v;writeFileSync(file,JSON.stringify(e,null,2)+'\n');};
-const tag=(v:CanonicalValue,t:string)=>typeof v!=='boolean'&&v.kind==='list'&&v.items.length>0&&key(v.items[0])===key(text(t));
+const tag=(v:CanonicalValue|undefined,t:string)=>v!==undefined&&typeof v!=='boolean'&&v.kind==='list'&&v.items.length>0&&key(v.items[0])===key(text(t));
 const unpack=(v:{deflateBase64:string})=>decode(inflateRawSync(Uint8Array.from(atob(v.deflateBase64),c=>c.charCodeAt(0))));
 let active:Awaited<ReturnType<typeof start>>|undefined;
 afterEach(({task})=>{if(task.result?.state==='fail')put('failure-'+Object.keys(localEvidence()).filter(k=>k.startsWith('failure-')).length,{test:task.name,errors:task.result.errors,...active?{input:pack(active.b.d.orderedInputs),state:pack(active.r.snapshot().state),outputs:pack(active.r.snapshot().outputs),trace:pack(active.r.snapshot().trace),diagnostic:active.r.diagnostic()?pack(active.r.diagnostic()!):null}:{}});active=undefined;});
-const cases:readonly(readonly[string,number])[]=continuation?[2,3,4,5,6,7].map(seed=>['main',seed]as const):[['main',0],['main',1],['withheld',0]];
+const fixture=(name='main',seed=0)=>{const b=baseFixture(name,seed);return repair?{...b,s:{...b.s,rulesVersion:COST_BASIS_RULES,registrySchemaVersion:COST_BASIS_REGISTRY}}:b;};
+const cases:readonly(readonly[string,number])[]=repair?[['instruction',0],['main',0],['main',6],['correction',0]]:continuation?[2,3,4,5,6,7].map(seed=>['main',seed]as const):[['main',0],['main',1],['withheld',0]];
 for(const [name,seed]of cases)it(prefix+' native '+name+seed,async()=>{
  const b=fixture(name,seed),x=await start(b);active=x;const rows:unknown[]=[];let restored:typeof x.r|undefined,continuations=0,prior:CanonicalValue[]=[],journal:string[]=[];
  for(let n=0;n<64;n++){const more=await x.r.settleNextInstant();if(restored){expect(await restored.settleNextInstant()).toBe(more);expect(hash(restored.save())).toBe(hash(x.r.save()));continuations++;}if(!more)break;expect(n).toBeLessThan(63);
@@ -46,7 +47,7 @@ for(const [name,seed]of cases)it(prefix+' native '+name+seed,async()=>{
  rows.push({at:String(snap.clock),stock:String(stock),history:history.length,appraisal:appraisal?pack(enc(appraisal)):null,motive:motive?pack(enc(motive)):null,eligibility:eligibility?pack(enc(eligibility)):null,loss:loss?pack(enc(loss)):null,decision:decision?pack(enc(decision)):null});
  if(name==='main'&&seed===0&&snap.clock===3n)restored=cachedMemory(await restorePreparedCharacterRun(x.m,{initialState:b.d.initialState,orderedInputs:b.d.orderedInputs,save:x.r.save()}));
  }
- expect(x.r.snapshot().clock).toBe(101n);expect(x.r.diagnostic()).toBeUndefined();if(name==='main')expect(prior.length).toBeGreaterThan(0);
+ expect(x.r.snapshot().clock).toBe(101n);expect(x.r.diagnostic()).toBeUndefined();if(name==='main'&&!(repair&&seed===6))expect(prior.length).toBeGreaterThan(0);if(repair&&name==='main'&&seed===6)expect(prior).toHaveLength(0);
  const snap=x.r.snapshot();put(name+seed,{pass:true,name,seed,rows,continuations,input:pack(b.d.orderedInputs),state:pack(snap.state),outputs:pack(snap.outputs),trace:pack(snap.trace),terminal:name==='main'&&seed===0?pack(x.r.save()):{sha256:hash(x.r.save())}});
 },560000);
 it(prefix+' captured probability and qualification',()=>{
@@ -78,7 +79,7 @@ it(prefix+' captured probability and qualification',()=>{
 import {vi} from 'vitest';
 import * as traceProducer from '../substrate/trace';
 import {prepareCharacterModel,createCharacterRun} from '../assembled/character';
-import {COERCION_RULES,COERCION_REGISTRY,UNDERTAKING_RULES,UNDERTAKING_REGISTRY} from '../assembled/model';
+import {COST_BASIS_RULES,COST_BASIS_REGISTRY,COERCION_RULES,COERCION_REGISTRY,UNDERTAKING_RULES,UNDERTAKING_REGISTRY} from '../assembled/model';
 import {fixture as ordinary} from './fixtures/assembledOrdinaryAppointment';
 import {AuthoritativeState} from '../substrate/state';
 import {expectation as originalExpectation,TARGET,COERCERS} from '../campaign3/enactedCoercion';
@@ -97,14 +98,69 @@ it('identity411 admission and arithmetic',async()=>{
  const badStock=new AuthoritativeState(initial.entries().map(e=>e.path.rootStateTypeId===1600n&&e.path.fieldId===2n?{...e,value:u(3999)}:e));await expect(createCharacterRun(x.m,{...b.d,initialState:enc(badStock.canonicalValue())})).rejects.toThrow();
  put('admission',{pass:true,originalMeanCases:cases,unknownDistinctZero:true,foreignHolderRejected:true,oldVersionRejected:true,learnedStartRejected:true,stockStartBound:true});
 });
-it('identity411 repeat rollback and no-declaration carry',async()=>{
- const e=evidence().main0,x=await start(fixture());active=x;const lossAt=BigInt(e.rows.find((r:{loss:unknown})=>r.loss).at);let faulted=false;
+it((repair?'identity413':'identity411')+' repeat rollback and no-declaration carry',async()=>{
+ const e=evidence().main0,x=await start(fixture());active=x;const lossAt=repair?5n:BigInt(e.rows.find((r:{loss:unknown})=>r.loss).at);let faulted=false;
  for(let n=0;n<64;n++){
- if(!faulted&&x.r.snapshot().clock<lossAt){const before=x.r.snapshot(),beforeSave=x.r.save(),original=traceProducer.traceRecordValue;let hit=false;const spy=vi.spyOn(traceProducer,'traceRecordValue').mockImplementation(v=>{if(tag(v.outputProjection,COERCION_LOSS)){hit=true;throw Error('M411 post-loss rollback');}return original(v);});try{try{const more=await x.r.settleNextInstant();if(!more)throw Error('loss missing');}catch(error){if(!hit)throw error;faulted=true;for(const k of ['state','outputs','trace']as const)expect(hash(x.r.snapshot()[k])).toBe(hash(before[k]));}}finally{spy.mockRestore();}if(faulted){x.r=cachedMemory(await restorePreparedCharacterRun(x.m,{initialState:x.b.d.initialState,orderedInputs:x.b.d.orderedInputs,save:beforeSave}));await x.r.settleNextInstant();}
+ if(!faulted&&x.r.snapshot().clock<lossAt){const before=x.r.snapshot(),beforeSave=x.r.save(),original=traceProducer.traceRecordValue;let hit=false;const spy=vi.spyOn(traceProducer,'traceRecordValue').mockImplementation(v=>{if(repair?v.event.dueAt===5n&&typeof v.outputProjection!=='boolean'&&v.outputProjection.kind==='list'&&tag(v.outputProjection.items[1],COERCION+'/basis'):tag(v.outputProjection,COERCION_LOSS)){hit=true;throw Error(repair?'M413 post-receiving rollback':'M411 post-loss rollback');}return original(v);});try{try{const more=await x.r.settleNextInstant();if(!more)throw Error('loss missing');}catch(error){if(!hit)throw error;faulted=true;for(const k of ['state','outputs','trace']as const)expect(hash(x.r.snapshot()[k])).toBe(hash(before[k]));}}finally{spy.mockRestore();}if(faulted){x.r=cachedMemory(await restorePreparedCharacterRun(x.m,{initialState:x.b.d.initialState,orderedInputs:x.b.d.orderedInputs,save:beforeSave}));await x.r.settleNextInstant();}
  }else if(!await x.r.settleNextInstant())break;expect(n).toBeLessThan(63);
  }
  expect(faulted).toBe(true);expect(hash(x.r.save())).toBe(e.terminal.sha256);
- const old=JSON.parse(readFileSync('docs/planning/ASSEMBLED_CHARACTER_M410_EVIDENCE.json','utf8')).seed0,b=ordinary(),m=await prepareCharacterModel({...b.s,rulesVersion:COERCION_RULES,registrySchemaVersion:COERCION_REGISTRY}),r=cachedMemory(await createCharacterRun(m,b.d));for(let n=0;n<64;n++){if(!await r.settleNextInstant())break;expect(n).toBeLessThan(63);}expect(hash(r.snapshot().state)).toBe(old.state.sha256);expect(hash(r.snapshot().outputs)).toBe(old.outputs.sha256);
+ const old=JSON.parse(readFileSync('docs/planning/ASSEMBLED_CHARACTER_M410_EVIDENCE.json','utf8')).seed0,b=ordinary(),m=await prepareCharacterModel({...b.s,rulesVersion:repair?COST_BASIS_RULES:COERCION_RULES,registrySchemaVersion:repair?COST_BASIS_REGISTRY:COERCION_REGISTRY}),r=cachedMemory(await createCharacterRun(m,b.d));for(let n=0;n<64;n++){if(!await r.settleNextInstant())break;expect(n).toBeLessThan(63);}expect(hash(r.snapshot().state)).toBe(old.state.sha256);expect(hash(r.snapshot().outputs)).toBe(old.outputs.sha256);
  const normal=(v:CanonicalValue)=>list(items(v,'list').map(v=>{const r=rec(v,160n);return record(r.schema,new Map([...r.fields].map(([n,v])=>[n,n===2n||n===3n?text('identity'):v])));}));expect(key(normal(decode(r.snapshot().trace)))).toBe(key(normal(unpack(old.trace))));expect(hash(b.d.orderedInputs)).toBe(old.input.sha256);
- put('preservation',{pass:true,exactRepeat:true,postLossRollback:true,carry:'M410 full seed0 evidence versus undeclared0.182; state/output exact, trace except model/run ID',state:hash(r.snapshot().state),outputs:hash(r.snapshot().outputs),trace:hash(enc(normal(decode(r.snapshot().trace))))});
+ put('preservation',{pass:true,exactRepeat:true,postLossRollback:!repair,postReceivingRollback:repair,carry:'M410 full seed0 evidence versus undeclared current successor; state/output exact, trace except model/run ID',state:hash(r.snapshot().state),outputs:hash(r.snapshot().outputs),trace:hash(enc(normal(decode(r.snapshot().trace))))});
 },560000);
+
+it('identity413 predecessor fractional control',async()=>{
+ const b=baseFixture('instruction',0),x=await start(b);active=x;let rejected=false;for(let n=0;n<64;n++){try{if(!await x.r.settleNextInstant())break;}catch(error){expect(String(error)).toContain('priority source strength association');rejected=true;break;}}
+ expect(rejected).toBe(true);expect(x.r.snapshot().clock).toBeLessThan(5n);
+ put('predecessor',{pass:true,expectedRejection:'priority source strength association',rules:b.s.rulesVersion,input:pack(b.d.orderedInputs),state:pack(x.r.snapshot().state),outputs:pack(x.r.snapshot().outputs),trace:pack(x.r.snapshot().trace),diagnostic:pack(x.r.diagnostic()!)});
+},560000);
+
+import {prioritySourceBasis} from '../assembled/reasons';
+it('identity413 authenticated cost basis gate',()=>{
+ let rows=0,fractional=0,credit=0;
+ for(const label of ['main0','main6','instruction0','correction0']){
+ const e=evidence()[label],b=fixture(),traces=items(unpack(e.trace),'list').map(v=>rec(v,160n));
+ for(const t of traces.filter(t=>{const out=f(t,13n);return typeof out!=='boolean'&&out.kind==='list'&&tag(out.items[1],COERCION+'/basis');})){
+ const input=items(f(t,12n),'list'),out=items(f(t,13n),'list'),report=items(out[1],'list'),app=items(report[6],'list'),expectedSupport=items(app[4],'list').length?[...items(app[5],'list').map(h=>items(items(h,'list')[0],'list')[1]),items(app[2],'list')[1],items(app[3],'list')[0]]:[];
+ expect(key(report[5])).toBe(key(list(expectedSupport)));expect(expectedSupport.every(x=>typeof x!=='boolean'&&x.kind==='typedIdentifier'&&x.namespaceId===1115n)).toBe(true);
+ const before=rec(input[0],403n),after=rec(out[0],403n),risk=(v:CanonicalValue)=>{const k=rec(f(rec(v,402n),1n),401n);return uint(f(k,3n))===1n&&key(f(k,2n))===key(b.third);},oldRisk=items(f(before,3n),'set').filter(risk),newRisk=items(f(after,3n),'set').filter(risk),derived={task:report[2],before:report[3],after:report[4],supports:items(report[5],'list')},single=record(before.schema,new Map([...before.fields].map(([n,v])=>[n,n===3n?set(oldRisk):v])));
+ const computed=prioritySourceBasis(single,input[1],undefined,undefined,derived);expect(key(f(rec(computed,403n),3n))).toBe(key(set(newRisk)));
+ for(const [n,v]of before.fields)if(n!==3n)expect(key(f(after,n))).toBe(key(v));
+ const others=rec(prioritySourceBasis(before,input[1],b.garden,b.third),403n);expect(key(set(items(f(others,3n),'set').filter(v=>!risk(v))))).toBe(key(set(items(f(after,3n),'set').filter(v=>!risk(v)))));
+ if(oldRisk.length){expect(expectedSupport.length).toBeGreaterThan(0);expect(()=>prioritySourceBasis(single,input[1],undefined,undefined,{...derived,before:q(0,1)})).toThrow('derived priority source strength association');expect(()=>prioritySourceBasis(single,input[1],undefined,undefined,{...derived,after:q(0,1)})).toThrow('derived priority source strength association');}
+ if(oldRisk.length&&key(derived.before)!==key(derived.after)){expect(()=>prioritySourceBasis(single,input[1])).toThrow('priority source strength association');fractional++;}
+ rows++;
+ }
+ if(label==='instruction0'){const output=items(unpack(e.outputs),'list'),known=e.rows.filter((r:{at:string;appraisal:unknown})=>['5','7','9'].includes(r.at));for(const row of known){expect(items(items(unpack(row.appraisal),'list')[4],'list')).toEqual([u(250)]);expect(items(unpack(row.eligibility),'list')[4]).toBe(false);}credit=output.filter(v=>tag(v,CHANNELS)||tag(v,QUALIFICATION2)||tag(v,QUALIFICATION)).flatMap(qualificationChannels).map(v=>qualificationParts(v,1000000n)).filter(v=>v.at.value>3n&&v.accepted&&!readQ(v.contribution).equals(ZERO)).length;}
+ }
+ expect(rows).toBeGreaterThan(0);expect(fractional).toBeGreaterThan(0);expect(credit).toBeGreaterThan(0);
+ const nullCase=evidence().main6;expect(nullCase.rows.filter((r:{at:string})=>['3','5','7','9'].includes(r.at)).every((r:{stock:string;history:number;appraisal:unknown})=>r.stock==='4000'&&r.history===0&&items(items(unpack(r.appraisal as {deflateBase64:string}),'list')[4],'list').length===0)).toBe(true);
+ put('basisGate',{pass:true,rows,fractional,lowCostAcceptedCredits:credit,otherFieldsPreserved:true,actualCostSupports:true,privatePolicyExcluded:true,noTrialHistoryRetained:true});
+});
+
+it('identity413 composed self and cost motives',async()=>{
+ const b=fixture('instruction',0),ordered=items(decode(b.d.orderedInputs),'list').map(v=>{const row=[...items(v,'list')];if((row[0]as {value:bigint}).value>=5n&&key(row[2])===key(sid(1001,'event/assembled-self-context'))){const p=[...items(row[3],'list')];p[2]={kind:'signed',value:-1n};p[3]=true;row[3]=list(p);}return list(row);}),x=await start({...b,d:{...b.d,orderedInputs:enc(list(ordered))}});active=x;
+ for(let n=0;n<64;n++){if(!await x.r.settleNextInstant())break;expect(n).toBeLessThan(63);}
+ expect(x.r.snapshot().clock).toBe(101n);const out=items(decode(x.r.snapshot().outputs),'list'),self=out.filter(v=>tag(v,'assembled-self-motivation/0.1/source')),cost=out.filter(v=>tag(v,COERCION_MOTIVE)&&uint(items(v,'list')[1])>=5n);expect(self).toHaveLength(3);expect(cost).toHaveLength(3);for(const v of self){const a=items(v,'list');expect(items(a[3],'list').length).toBeGreaterThan(0);expect(readQ(a[7]).compare(ZERO)).toBeGreaterThan(0);expect(items(a[8],'list').length).toBe(1);expect(readQ(items(a[8],'list')[0]).compare(ZERO)).toBeGreaterThan(0);}for(const v of cost)expect(readQ(items(v,'list')[4])).toEqual(Q.of(1n,4n));
+ const snap=x.r.snapshot();put('composedSelf',{pass:true,selfConsumers:self.length,costConsumers:cost.length,input:pack(x.b.d.orderedInputs),state:pack(snap.state),outputs:pack(snap.outputs),trace:pack(snap.trace),terminal:{sha256:hash(x.r.save())}});
+},560000);
+
+it('identity413 distinct motive ownership',async()=>{const b=fixture(),slots=[...items(decode(b.s.registry),'list')],eligibility=[...items(slots[22],'list')],declaration=[...items(eligibility[2],'list')];declaration[4]=b.task;eligibility[2]=list(declaration);slots[22]=list(eligibility);await expect(prepareCharacterModel({...b.s,registry:enc(list(slots))})).rejects.toThrow('refusal risk task owned by another motive consumer');put('ownership',{pass:true,distinctSelfAndRiskRequired:true});});
+
+import {cognitiveRecord as cr} from '../assembled/codecs';
+it('identity413 final support and null disposition',async()=>{
+ await prepareCharacterModel(fixture().s);let preserved=0;
+ for(const label of ['main0','main6','instruction0','correction0']){
+ const e=evidence()[label],b=fixture(),traces=items(unpack(e.trace),'list').map(v=>rec(v,160n)),risk=(v:CanonicalValue)=>{const k=rec(f(rec(v,402n),1n),401n);return uint(f(k,3n))===1n&&key(f(k,2n))===key(b.third);};
+ for(const row of e.rows.filter((r:{at:string})=>['3','5','7','9'].includes(r.at))){
+ const t=traces.find(t=>{const out=f(t,13n);return typeof out!=='boolean'&&out.kind==='list'&&tag(out.items[1],COERCION+'/basis')&&uint(items(out.items[1],'list')[1])===BigInt(row.at);})!,out=items(f(t,13n),'list'),report=items(out[1],'list'),early=items(f(rec(out[0],403n),3n),'set').filter(risk),decision=rec(unpack(row.decision),409n),raw=rec(f(rec(f(decision,3n),408n),2n),403n),final=items(f(raw,3n),'set').filter(risk);
+ expect(key(set(final))).toBe(key(set(early)));for(const signal of final){const basis=f(rec(f(rec(signal,402n),3n),400n),1n)as Extract<CanonicalValue,{kind:'map'}>;for(const support of items(report[5],'list'))expect(basis.entries.some(([atom])=>key(atom)===key(cr(399,[u(1),cr(237,[u(1),support])])))).toBe(true);preserved++;}
+ }
+ }
+ expect(preserved).toBeGreaterThan(0);const e=evidence().main6,rows=e.rows.filter((r:{at:string})=>['3','5','7','9'].includes(r.at)),traces=items(unpack(e.trace),'list').map(v=>rec(v,160n)),reward=traces.find(t=>key(f(t,5n))===key(sid(1036,'seam/assembled-habit'))&&key(f(rec(f(t,4n),130n),2n))===key({kind:'signed',value:3n})&&typeof f(t,13n)!=='boolean'&&(f(t,13n)as {kind:string}).kind==='list'&&tag(items(f(t,13n),'list')[1],'assembled-action-reward/reasons'))!;
+ expect(reward).toBeDefined();const report=items(items(f(reward,13n),'list')[1],'list'),r=items(report[3],'list').map(v=>items(v,'list')).find(v=>key(v[0])===key(baseFixture().coercionDeclaration.refuse))!;expect(readQ(report[2])).toEqual(Q.of(3n,4n));expect(readQ(r[4])).toEqual(Q.of(1n,5n));expect(readQ(r[5])).toEqual(Q.of(3n,20n));
+ const originalFile='docs/planning/ENACTED_COERCION_RESULT_REV1.json',original=JSON.parse(readFileSync(originalFile,'utf8')).results.find((r:{law:string;name:string;seed:number})=>r.law==='Threshold'&&r.name==='main'&&r.seed===6);expect(original.state.rows.map((r:{choice:{chosen:string}})=>r.choice.chosen)).toEqual(['comply','refuse','comply','comply']);
+ for(const row of rows){const d=rec(f(rec(f(rec(unpack(row.decision),409n),4n),419n),2n),420n);expect(key(f(rec(f(d,1n),395n),2n))).toBe(key(baseFixture().coercionDeclaration.comply));}
+ put('finalGate',{pass:true,finalCostGroundsPreserved:preserved,originalSourceSha256:hash(readFileSync(originalFile)),originalSeed6:original.state.rows.map((r:{at:number;choice:{chosen:string;probabilities:unknown}})=>({at:r.at,chosen:r.choice.chosen,probabilities:r.choice.probabilities})),currentSeed6:'four compliances; no cost opportunity or cost evidence',rewardInteraction:pack(enc(items(f(reward,13n),'list')[1])),classification:'shared reward receiving changes protective base3/4 to3/20; first native odds1/2 versus original refusal2/3. Ramp feedback and addressed streams also differ; no paired-winner attribution.'});
+});

@@ -1,3 +1,4 @@
+import type {DerivedMotiveBasis} from './reasons';
 /** Enacted refusal cost: shared physical stock and source-indexed knowledge. */
 import {list,text,unsigned as u,signed,record,typedIdentifier,type CanonicalValue} from '../substrate/canonicalEncoding';
 import {dataItems as items,dataField as f,dataKey as key,dataText as txt,dataUnsigned as uint,dataIdentity as id,dataRecord as dataRec,invalidModel} from '../campaign2/canonicalData';
@@ -21,6 +22,7 @@ import {chosenData} from './choice';
 import type {compileCampaign2StateModel} from '../campaign2/stateModel';
 import type {TimeLimit} from './timeDomain';
 export const COERCION='assembled-enacted-refusal-cost/0.1',COERCION_VERSION=COERCION+'-candidate';
+export const COST_BASIS=COERCION+'/basis',COST_BASIS_VERSION='assembled-enacted-refusal-cost/0.2-candidate';
 export const COERCION_SOURCE=sid(1001,'event/assembled-refusal-policy');
 export const COERCION_REQUEST=COERCION+'/request',COERCION_COST=COERCION+'/cost',COERCION_APPRAISAL=COERCION+'/appraisal',COERCION_MOTIVE=COERCION+'/motive',COERCION_ELIGIBILITY=COERCION+'/eligibility',COERCION_LOSS=COERCION+'/loss';
 const stages=['observe','track','bind','classify','freeze'],requestEvents=stages.map(n=>sid(1001,'event/assembled-refusal-request-'+n)),costEvents=stages.map(n=>sid(1001,'event/assembled-refusal-cost-'+n)),EVIDENCE=sid(1001,'event/assembled-refusal-cost-evidence'),LEARN=sid(1001,'event/assembled-refusal-cost-learn');
@@ -74,6 +76,7 @@ export function withCoercionState(base:ReturnType<typeof compileCampaign2StateMo
 export function createCoercion(C:CanonicalValue,d:Coercion,stateModel:ReturnType<typeof compileCampaign2StateModel>,originals:readonly ScheduledEvent[],model:CanonicalValue,run:CanonicalValue,timeLimit:TimeLimit){
  const fp=(e:ScheduledEvent)=>key(scheduledEventValue(e)),kp=coercionKnowledgePath(C),sp=coercionStockPath(d);
  let active=false,at=0n,unbound=0,policy:ReturnType<typeof coercionSource>|undefined,policyEvent:ScheduledEvent|undefined,request:CanonicalValue|undefined,recognized:CanonicalValue|undefined,app:ReturnType<typeof assess>|undefined;
+ let derived:DerivedMotiveBasis|undefined;
  let reservations:ExperienceReservation[]=[],staged:StagedSemanticExperience[]=[];const pending=new Set<string>(),used=new Set<bigint>(),effects=new Set<bigint>();
  const read=(s:AuthoritativeState,p:StatePath)=>{const v=stateModel.read(s,p);return {...v,record:{accessorId:sid(1028,'accessor/enacted-refusal-cost'),path:p,presence:v.presence,value:v.value,derivedSources:[]}as ActualReadRecord};};
  const trace=(e:ScheduledEvent,input:CanonicalValue,output:CanonicalValue,reads:readonly ActualReadRecord[]=[],patch:StatePatch={operations:[]},diffs:ReturnType<typeof stateModel.applyPatch>['diffs']=[],children:readonly ScheduledEvent[]=[],quantization:CanonicalValue[]=[])=>traceRecordValue({traceSchemaVersion:'trace/0.2-candidate',modelIdentity:model,runIdentity:run,event:e,seamId:sid(1036,'seam/assembled-enacted-refusal-cost'),seamVersion:COERCION_VERSION,recordKind:e.eventTypeId,subjectIds:[id(C)],sourceRecordIds:[],registeredReadDomain:reads.map(x=>pattern(x.path)),actualReadRecords:reads,inputProjection:input,outputProjection:output,randomDrawRecords:[],quantizationOperations:quantization,statePatch:patch,structuralMutationDiffs:diffs,emittedEvents:children,invariantResults:[]});
@@ -86,14 +89,17 @@ export function createCoercion(C:CanonicalValue,d:Coercion,stateModel:ReturnType
  }
  return {
  eventTypes:()=>[COERCION_SOURCE,...requestEvents,...costEvents,EVIDENCE,LEARN],isLearning:(e:ScheduledEvent)=>eq(e.eventTypeId,LEARN),
- begin(t:bigint){if(active)fail('already active');active=true;at=t;unbound=0;policy=undefined;policyEvent=undefined;request=undefined;recognized=undefined;app=undefined;pending.clear();used.clear();effects.clear();reservations=[];staged=[];},
- close(){active=false;policy=undefined;policyEvent=undefined;request=undefined;recognized=undefined;app=undefined;pending.clear();used.clear();effects.clear();reservations=[];staged=[];unbound=0;},
+ begin(t:bigint){if(active)fail('already active');active=true;at=t;unbound=0;policy=undefined;policyEvent=undefined;request=undefined;recognized=undefined;app=undefined;derived=undefined;pending.clear();used.clear();effects.clear();reservations=[];staged=[];},
+ close(){active=false;policy=undefined;policyEvent=undefined;request=undefined;recognized=undefined;app=undefined;derived=undefined;pending.clear();used.clear();effects.clear();reservations=[];staged=[];unbound=0;},
  prepareCommit(){if(!active||unbound||pending.size||originals.some(e=>e.dueAt===at&&!used.has(e.eventId)))fail('unfinished instant');validateSuccessfulExperienceSettlement(reservations,staged);},
  recognize(e:ScheduledEvent,outputs:readonly CanonicalValue[]){if(!active||e.dueAt!==at)fail('recognition lifecycle');if(e.phase!==21n)return;const matches=outputs.filter(v=>typeof v!=='boolean'&&v.kind==='list'&&v.items.length===2&&eq(v.items[0],text('assembled-recognition/0.1/recognized-observation')));if(matches.length>1)fail('one focal recognized demander');if(matches.length)recognized=items(matches[0],'list')[1];},
  appraise(e:ScheduledEvent,s:AuthoritativeState){if(app)fail('duplicate appraisal');app=assess(e,s);return app;},
  motive(e:ScheduledEvent,value:CanonicalValue){if(!active||e.dueAt!==at||e.phase!==60n||!app)fail('motive lifecycle');const v=rec(value,394n),rows=items(f(v,3n),'list'),old=rows.find(v=>eq(f(rec(v,393n),1n),d.riskTask)),before=old?readQ(f(rec(old,393n),2n)):ZERO,after=app!.cost===undefined?ZERO:before.multiply(Q.of(app!.cost,1000n));
  const output=r(394,[f(v,1n),f(v,2n),list([...rows.filter(v=>!eq(f(rec(v,393n),1n),d.riskTask)),...(after.compare(ZERO)>0?[r(393,[d.riskTask,qValue(after)])]:[])])]),report=list([text(COERCION_MOTIVE),u(at),d.riskTask,qValue(before),qValue(after),app!.report]);
+ derived={task:d.riskTask,before:qValue(before),after:qValue(after),supports:app!.cost===undefined?[]:[...app!.selected.map(v=>items(items(v,'list')[0],'list')[1]),items(request!,'list')[1],items(recognized!,'list')[0]]};
  return {output,report,trace:()=>trace(e,list([value,app!.report]),list([output,report]))};},
+ basis(e:ScheduledEvent){if(!active||e.dueAt!==at||e.phase!==80n||!derived||!app)fail('basis lifecycle');return derived!;},
+ provenance(e:ScheduledEvent,before:CanonicalValue,after:CanonicalValue,priority:CanonicalValue){if(!active||e.dueAt!==at||e.phase!==80n||!derived||!app)fail('basis projection lifecycle');const report=list([text(COST_BASIS),u(at),d.riskTask,derived!.before,derived!.after,list(derived!.supports),app!.report]);return {report,trace:()=>{const t=dataRec(trace(e,list([before,priority,report]),list([after,report])),160n);return record(t.schema,new Map([...t.fields].map(([n,v])=>[n,n===6n?text(COST_BASIS_VERSION):v])));}};},
  expression(e:ScheduledEvent,expression:CanonicalValue,base:CanonicalValue){if(!active||e.dueAt!==at||e.phase!==90n||!app)fail('expression lifecycle');require(identityContext(base,true).pressure.equals(ZERO),'public pressure must be zero');const intent=rec(f(rec(expression,426n),2n),425n),decision=f(intent,2n),action=f(rec(f(rec(chosenData(decision),420n),1n),395n),2n),participates=[d.refuse,d.comply].some(a=>eq(a,action)),constrained=participates&&app!.demand&&app!.cost!==undefined&&app!.cost>=500n;
  const derived=(v:CanonicalValue):CanonicalValue=>{const a=[...items(v,'list')];if(txt(a[0])==='assembled-identity-eligibility/0.1')a[2]=qValue(constrained?Q.of(1n,2n):ZERO);else a[1]=derived(a[1]);return list(a);},context=derived(base),report=list([text(COERCION_ELIGIBILITY),u(at),app!.report,participates,constrained,context]);
  return {context,report,trace:()=>trace(e,list([expression,base,app!.report]),report)};},

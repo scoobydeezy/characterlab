@@ -13,12 +13,18 @@ Tests: existing enacted-cost fixture/test, planned7/12 files.
 ## Fixed comparisons / declared scene
 Same M411 scenario, four demands3/5/7/9, body10/rate0, nonsocial ordinary goals;
 protective/request/risk importance3/4,1/4,1, urgency1; rich current recognition.
+TaskA retains its existing reward receiver: at first demand its3/4 base becomes3/20
+from reward expectation1/5, giving native first odds1/2 rather than isolated2/3.
+Classify that traced shared-owner interaction; do not remove reward or retune dice.
 Native instruction250 seed0 must prepare, execute, observe cost, produce1/4 later
 risk motive and reason, and retain non-constrained credit. First reproduce old0.182
 fractional receiving rejection as an explicit preserved control.
 Current main0 supplies high-cost probability/exclusion and exact restore from3;
 main6 retains all four choices and must report no trial if it again complies throughout.
 Correction0 retains all original frames; correction only after actual observed refusal.
+Additional composition witness: instruction250 seed0 enables existing self motivation
+from5 with contrary goal-1 after the unchanged first acquired observation. It must
+consume its real self history alongside fractional cost without a carrier mismatch.
 No per-seed refusal requirement: all eight fixed biographies remain mandatory and the
 cohort still requires actual probability effects and otherwise-nonzero exclusions.
 No new seeds, forced actions or replacement contrasts. Nulls and old failures retained.
