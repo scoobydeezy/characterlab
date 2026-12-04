@@ -1,48 +1,46 @@
-# Current work — M410 complete; enacted coercion next
-[M410 result](ASSEMBLED_CHARACTER_M410_RESULT.md): corrected eight-seed transfer PASS.
-Full Family12.12 remains authorized under self-approval. [M409](ASSEMBLED_CHARACTER_M409_RESULT.md)
-passes actual attendance/privacy; productionf06b4b5c/rules0.181 remains unchanged.
-## Observable capability
-Experience earned while returning property and disclosing knowledge affects the
-probability of an ordinary later appointment through the shared acquired disposition.
-This closes the missing live consumer in the old M404/405 fixture, not a new law.
-## Scope and declarations
-Use M409's ordinary fourth task on the existing single model/state/scheduler.
-One existing test file plus its existing ordinary fixture if a diagnosed setup repair
-is needed; no production changes planned. Body10/rate0, nonsocial A/B/appointment,
-equal importance1/current urgency1, five actions; garden remains reappraisal-owned.
-Acquisition instants3/5/7/9 alternate custody/disclosure; appointment begins11/ends20,
-criteria4..6. Initial1/2 and probe11 insignificant. No authored starting biography.
-Keep primary plan availability: all three ordinary alternatives compete at11.
-Do not import M409's A/B-unavailable execution control into this primary comparison.
-## Predeclared comparison
-All fixed seeds0..7, complete22 settled instants through101, settle cap64 fails.
-Require actual chosen decisions and live A/B acquisition appraisals. At11 additionally
-require live appointment appraisal, final positive appointment motive, compiled actual
-appointment reason and positive actual appointment probability. Preserve every null.
-Compare exact production arbitration on captured actual final raw inputs with versus
-without only focal acquired standing. Require exact reconstruction of actual stored
-probabilities/mode and at least one changed appointment probability among all eight.
-No sampled-winner difference or cross-model shared-dice claim; no seed/parameter search.
-Every prefix preserves earlier journal bytes; independently validate actual Ramp fold
-and prior-history consumption. Current meaning may not rewrite prior earned evidence.
-Retain old M404/405/407 receipts as originally captured, with their consumer limitation.
-M406 exclusions, M407 meaning controls, M409 physical/privacy gate and M405 original26
-tests remain evidence for unchanged production; do not blindly rerun unaffected checks.
-## Preservation and limits
-Seed0 exact restore from3 through all remaining settled instants and terminal step,
-plus one exact fresh repeat. Captured trace checks bind context parents, no private
-reads, other raw fields unchanged, actual final receiving and source meanings.
-<=3 capabilities;12 production/test files (planned1);20 evidence files/5MiB raw.
-600s/command,1800s cumulative, one job; run two native seeds per command, last pair
-with captured gate. Estimated1500-1650s including seed0 restore/repeat, types, boundary/
-research, integrity/archive and Git size. Split prospectively if remaining work cannot
-fit; never drop seeds/checkpoints/failed evidence or extend merely to finish.
-PASS only all eight native runs, actual appointment consumption/probability gate and
-preservation checks pass. Then enacted refusal-cost learning and full eight-clause12.12
-reconciliation; no family or final replay acceptance from this package alone.
-E112/P15/N2/U3=132;12/15 version-scoped families; RO009 active/17 conditional.
-
+# Current work — M411 / enacted refusal-cost integration
+Continue full Family12.12 under delegated self-approval. [M410](ASSEMBLED_CHARACTER_M410_RESULT.md)
+closes the corrected live cross-context consumer. Productionf06b4b5c/rules0.181.
+## Observable capabilities (three)
+Actual refusal causes a conditional physical loss; permitted cost evidence updates
+source-specific knowledge; later costs affect a real reason and Threshold identity credit.
+One continuing model/state/scheduler. Controlled external policies, no autonomous peers.
+## Contracts / exact scope
+New [contract](../formal/ASSEMBLED_ENACTED_COERCION_CONTRACT.md), rules/registry0.182;
+M2 R3 Threshold reference, existing Mean floor estimator; fixed original alternatives
+remain controls. MEC015..018/022 and EXP011/012 preserved; no reduction or new law choice.
+Production files: coercion.ts, model.ts, inputs.ts, state.ts, runtime.ts, execution.ts,
+traceBinding.ts. Tests: one fixture and one focused test (planned9/12 files).
+Use existing item and knowledge authorities, fields1600/2 and1000/11; shared staged140.
+No source writes beliefs, selected action, cost expectation or acquired identity.
+## Scenario / predeclared comparison
+One holder, two controlled external policy actors identified by existing rich perception.
+Body10/rate0; nonsocial ordinary protective/request/risk goals; garden remains mental.
+Normal importance3/4,1/4,1 respectively, current urgency1, original750/250/cost ground
+correspondence. Four demands3/5/7/9; initial stock4000; penalty1000; actual fixed seeds0/1
+first, then remaining fixed2..7 and all original controls in bounded continuation.
+Use all original four-demand histories; no authored refusals or starting learned cost.
+At every compared decision require observed request/recognized demander, live relevant
+appraisal and actual compiled reasons. Show refusal -> loss -> permitted cost observation
+-> append -> later expected cost -> distinct risk reason -> actual decision probability.
+Exact captured production arbitration removes only that cost ground; keep every null.
+Threshold must exclude otherwise nonzero voluntary contribution when prior cost>=500.
+First native main/withheld controls distinguish absent knowledge from cost0; costs and
+other systems may change later histories. Do not claim paired sampled-winner causality.
+## Checks and limits
+Pure grammar/history/floor/ownership and original12 enacted-coercion tests; native main0/1
+and withheld0 first. Seed0 exact restore after first demand and all remaining instants;
+exact repeat, injected post-loss rollback, no-declaration0.181/0.182 carry, types,
+boundary/research, artifact integrity/archive and Git size. No full corpus/browser suite.
+<=3 capabilities,12 production/test files,20 evidence files/5MiB raw,600s/command,
+1800s cumulative, one job. Estimate1400-1700s; split before limits without dropping
+histories/checks. Additional fixed seeds and remaining twelve-case native control
+coverage follow directly; no unrelated breadth between packages.
+PASS only after the native causal connection, qualification, exact probability effect,
+preservation and boundary checks pass; missing trials stay missing. Diagnosed setup/code
+repairs self-approved before rerun, failures retained; no blind tuning or seed search.
+Full12.12 remains open until cohort/controls and eight-clause reconciliation complete.
+E112/P15/N2/U3=132;12/15 version-scoped families; final whole-candidate replay pending.
 | Registry | Current count |
 |---|---|
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
