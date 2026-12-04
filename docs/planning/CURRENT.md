@@ -1,15 +1,35 @@
-# Current work — M408 INCOMPLETE / attendance split to M409
-Continue full Family12.12 autonomously under bounded self-approval.
-[M408 result](ASSEMBLED_CHARACTER_M408_RESULT.md): seven full native consequence/privacy
-controls pass; attendance and final captured gate remain pending. Productionf06b4b5c,
-rules0.181 unchanged. Four setup/ordering failures preserved, no production defect found.
-At11 availability reports settle at140, after planner40; they cannot select attendance
-in that same instant. Next card supplies those reports at10, an existing settled instant,
-then compares actual attendance under matched true/false protocol permission at11.
-Keep failed at11 case, all passed controls, seeds/laws/parameters and full gate unchanged.
-Split before another pair consumes the remaining M408 budget; no extension or scope cut.
-After attendance: enacted refusal consequence -> safe cost evidence -> later reasons/
-qualification, then all eight12.12 clauses. No UI, autonomous partners or new pipeline.
+# Current work — M409 / complete native undertaking consequences
+Continue full Family12.12 under self-approval. [M408](ASSEMBLED_CHARACTER_M408_RESULT.md)
+preserves seven passing native controls and four failures. Productionf06b4b5c/rules0.181.
+## Observable capability / bounded repair
+An ordinary chosen attendance moves the actor carrier only if physically permitted.
+The two arms share all prior experience and their complete choice at11.
+Move only the new A/B availability reports from11 to10 (already a settled instant),
+so observation120/learning140 completes before planner40 at11. Fresh receipts3/4;
+old reports and all original primary M404 histories stay unchanged. No chosen-action input.
+## Scope / comparison
+One existing test file, environment-selected M409 receipt; no production change.
+M404 fixture seed0, body10/rate0, nonsocial goals importance1/urgency1, five actions;
+new availability reports make both A/B routes unavailable, third attendance stays live.
+Both arms have identical protocol permission event at11, differing only true/false.
+Require actual chosen attendance, live third-task appraisal and all22 settled instants
+through101. Cap64 fails. Require matched earlier choices and the whole at11 decision;
+permitted carrier moves origin->meeting, denied carrier remains origin. Read actual
+strategy observations from instant10 and their known-unavailable appraisal at11.
+The probe remains insignificant; no claim that an Auto attendance earns identity credit.
+Final captured gate combines the two new runs with retained M408 seven controls:
+hidden truth exact state/choices versus M404; claims bind actual expression/delivery
+and permitted recipient evidence. Different report polarity and unavailable evidence
+remain distinct. No new seeds, parameters, laws, scenarios or alternative psychology.
+## Limits / done
+<=3 capabilities;12 production/test files (planned1);20 evidence files/5MiB;
+600s/command,1800s cumulative, one job. Two native runs plus captured full gate,
+types, boundary/research, integrity/archive and Git size. No rerun of seven passed cases.
+M404 exact repeat/20 continuations/rollback and M405 original26 controls stand because
+production and those inputs are unchanged. Preserve M408 failure-3 as ordering control.
+PASS only after actual attendance pair and combined nine-case gate pass.
+Next enacted refusal -> conditional resource loss -> permitted cost evidence -> later
+reasons and identity qualification, then full eight-clause12.12 reconciliation.
 E112/P15/N2/U3=132;12/15 version-scoped families; final whole-candidate replay pending.
 | Registry | Current count |
 |---|---|
