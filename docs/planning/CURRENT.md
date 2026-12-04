@@ -1,4 +1,4 @@
-# Current work — M426 / final-candidate ADAPT replay
+# Current work — M426 complete / final acceptance continues
 Full assembly acceptance delegated2026-12-04 under bounded self-approval.
 Candidate063bdd726b79bf751d5606ef90334f5343e5854c; rules/registry0.186.
 Foundations/frozen controls PASS M422; DET/EPI/LEARN final PASS (3/21).
@@ -45,3 +45,19 @@ Split before limits; retain failures/diagnoses; no weakened original gate.
 Done: all current ADAPT comparisons classified/passing, originals preserved, candidate
 pin held. Then SEM and remaining dependencies; all21/15/132/nine final gates remain.
 No UI/Campaign4/alternative runtime/general physiology or broader procedural claim.
+
+Receiving repair: pair147 rejected before simulation because M287 adds302 adaptation
+entries absent from its canonical S0. Exclude these template entries, as with243/2
+name knowledge; retain every original entry. Physical-addition predicate and final
+S0 construction unchanged; only omitted-entry assertion/diagnostics broaden to302/1..4.
+Prior DET/EPI/LEARN and passed retained147 outputs are unaffected: no source or runtime
+path changed. Keep failed receipt; rerun pair only, then still-pending guards.
+
+Closure control repair: its old50-slot negative-source builder truncated the current
+65-slot registry, so admission rejected slot count before the intended protection
+error. Preserve slots50 onward while weakening only49. Old50-slot bytes unchanged;
+original protection-error assertion retained. Nine other guards passed; rerun only
+closure147. No production/model/scenario or passed gate is changed.
+
+PASS:12 native cases/52 original controls/8 historical comparisons.
+[Result](ASSEMBLED_CHARACTER_M426_RESULT.md); final replay4/21. Next SEM.

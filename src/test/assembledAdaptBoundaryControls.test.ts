@@ -1,5 +1,3 @@
-import {historyFixture} from './fixtures/assembledSemanticFinal';
-import {ADAPT_BOUNDARY_RULES,ADAPT_BOUNDARY_REGISTRY} from '../assembled/model';
 import {learningProtectionDeclaration} from '../assembled/learningProtection';
 import {personPath,personMean} from '../assembled/social';
 import {ExactRational as Q} from '../substrate/exactMath';
@@ -15,7 +13,7 @@ import * as evaluatorModule from '../campaign2/adaptationEvaluation';
 import * as traceModule from '../assembled/traceBinding';
 import {campaign2Record as cr} from '../campaign2/codecs';
 import {target} from './fixtures/assembledSemanticFinal';
-import {fixture,rec,f,items,key,decode,enc,list,text,signed,C} from './fixtures/assembledAdaptBoundary';
+import {fixture,retainedFixture,rec,f,items,key,decode,enc,list,text,signed,C} from './fixtures/assembledAdaptBoundary';
 type Run=Awaited<ReturnType<typeof createCharacterRun>>;
 const replace=(v:CanonicalValue,k:bigint,x:CanonicalValue)=>{if(typeof v==='boolean'||v.kind!=='record')throw Error('record');return record(v.schema,new Map([...v.fields,[k,x]]));};
 const of=(r:Run,n:bigint)=>items(decode(r.snapshot().outputs),'list').filter(v=>typeof v!=='boolean'&&v.kind==='record'&&v.schema.typeId===n);
@@ -27,7 +25,7 @@ it('closure147: the committed superset detects future owners and outputs; no rev
  expect(key(closure.state(decode(runs[0].snapshot().state)))).toBe(key(closure.state(decode(runs[1].snapshot().state))));expect(key(closure.outputs(decode(runs[0].snapshot().outputs)))).toBe(key(closure.outputs(decode(runs[1].snapshot().outputs))));for(const r of runs){expect(of(r,203n)).toHaveLength(1);expect(of(r,270n)).toHaveLength(1);expect(of(r,342n)).toHaveLength(0);}
  const original=decode(runs[0].snapshot().state),state=restoreAuthoritativeState(original),extra=new AuthoritativeState([...state.entries(),{path:{rootStateTypeId:999999n,fieldId:1n,selectors:[]},value:text('future owner')}]);expect(key(closure.state(extra.canonicalValue()))).not.toBe(key(closure.state(original)));
  const outputs=decode(runs[0].snapshot().outputs),base=items(outputs,'list');for(const extra of [list([text('future-learning-owner/record'),u(1)]),record({typeId:999999n,schemaVersion:1n,name:'future',fields:[{id:1n,name:'value',required:true}]},new Map([[1n,u(1)]]))])expect(key(closure.outputs(list([...base,extra])))).not.toBe(key(closure.outputs(outputs)));
- const slots=items(decode(b.s.registry),'list'),policy=items(slots[49],'list');for(const weakened of [list([policy[0],policy[1],list([u(302),u(346)]),policy[3]]),list([policy[0],policy[1],policy[2],list([u(307),u(324),u(325),u(334),u(270)])])])await expect(prepareCharacterModel({...b.s,registry:enc(list([...slots.slice(0,49),weakened]))})).rejects.toThrow('protection');
+ const slots=items(decode(b.s.registry),'list'),policy=items(slots[49],'list');for(const weakened of [list([policy[0],policy[1],list([u(302),u(346)]),policy[3]]),list([policy[0],policy[1],policy[2],list([u(307),u(324),u(325),u(334),u(270)])])])await expect(prepareCharacterModel({...b.s,registry:enc(list([...slots.slice(0,49),weakened,...slots.slice(50)]))})).rejects.toThrow('protection');
  console.info('M147 CLOSURE PASS inherited8 families/nonempty EVID outputs plus all later/future state/list/record outputs protected; narrowed policy rejects; with pulse but no diagnostic reveal cognition remains equal');
 },590000);
 it('outcomes147: no input, wrong basis and no applicable rule stay distinct from four no-change evaluations',async()=>{
@@ -54,7 +52,7 @@ it.each([124n,140n])('rollback147: failure at phase%s preserves the whole exposu
 
 it('retained147: the same model keeps recognition-driven choices and protocol adaptation',async()=>{
  const probabilities:string[]=[];
- for(const visible of [true,false]){const b=historyFixture(visible),m=await prepareCharacterModel({...b.s,rulesVersion:ADAPT_BOUNDARY_RULES,registrySchemaVersion:ADAPT_BOUNDARY_REGISTRY,registry:enc(list([...items(decode(b.s.registry),'list'),learningProtectionDeclaration()]))}),r=await createCharacterRun(m,b.d);await through(r,4n);
+ for(const visible of [true,false]){const b=retainedFixture(visible),m=await prepareCharacterModel(b.s),r=await createCharacterRun(m,b.d);await through(r,4n);
   expect(personMean(restoreAuthoritativeState(decode(r.snapshot().state)).read(personPath(C,target)).value)).toEqual(visible?Q.of(1n):Q.of(1n,2n));
   const decision=of(r,409n).find(v=>key(f(rec(v,409n),2n))===key(signed(4)))!;expect(decision).toBeDefined();const result=rec(f(rec(decision,409n),4n),419n);expect(key(f(result,1n))).toBe(key(u(3)));
   const data=rec(f(result,2n),420n),isB=(v:CanonicalValue)=>key(f(rec(v,395n),2n))===key(tid(1027,text('definition/protocol-contact-two'))),row=items(f(data,2n),'list').map(v=>rec(v,421n)).find(v=>isB(f(v,1n))),probability=key(f(data,8n))===key(u(1))?Q.of(isB(f(data,1n))?1n:0n):row?readQ(f(row,2n)):Q.of(0n);probabilities.push(probability.numerator+'/'+probability.denominator);

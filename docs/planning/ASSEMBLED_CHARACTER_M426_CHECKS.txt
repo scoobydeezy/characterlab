@@ -1,0 +1,294 @@
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.887s
+
+COMMAND npx vitest run src/test/assembledAdaptBoundaryFinal.test.ts -t "pair147|retained147" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledAdaptBoundaryFinal.test.ts', '-t', 'pair147|retained147', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledAdaptBoundaryFinal.test.ts > retained147: the same model keeps recognition-driven choices and protocol adaptation
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":50,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0}
+
+stdout | src/test/assembledAdaptBoundaryFinal.test.ts > retained147: the same model keeps recognition-driven choices and protocol adaptation
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":50,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0}
+
+stdout | src/test/assembledAdaptBoundaryFinal.test.ts > retained147: the same model keeps recognition-driven choices and protocol adaptation
+M147 RETAINED PASS current0.110 SEM visible/hidden contradiction P(B)=1 vs47/72; actual intent/plan/attempt/outcome; protocol adaptation remains sole actual-action consumer
+
+ ❯ src/test/assembledAdaptBoundaryFinal.test.ts (17 tests | 1 failed | 15 skipped) 36686ms
+   × pair147: one root branches into equal permitted learning and unequal hidden adaptation, later evidence mediates memory 724ms
+     → expected 302n to be 243n // Object.is equality
+   ✓ retained147: the same model keeps recognition-driven choices and protocol adaptation 35962ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledAdaptBoundaryFinal.test.ts > pair147: one root branches into equal permitted learning and unequal hidden adaptation, later evidence mediates memory
+AssertionError: expected 302n to be 243n // Object.is equality
+
+- Expected
++ Received
+
+- 243n
++ 302n
+
+ ❯ Object.finalCandidate [as adapt] src/test/fixtures/assembledFinalCandidate.ts:21:57
+     19|  const physical=extra.filter(e=>(e.path.rootStateTypeId===455n&&[2n,3n…
+     20|  const removed=extra.filter(e=>!physical.includes(e));
+     21|  for(const e of removed){expect(e.path.rootStateTypeId).toBe(243n);exp…
+       |                                                         ^
+     22|  const initialState=enc(new AuthoritativeState([...before,...physical]…
+     23|  const out={...b,d:{...b.d,initialState},s:{...b.s,rulesVersion:ADAPT_…
+ ❯ adapt src/test/assembledAdaptBoundaryFinal.test.ts:8:22
+ ❯ Proxy.fixture src/test/assembledAdaptBoundaryFinal.test.ts:10:44
+ ❯ src/test/assembledAdaptBoundary.test.ts:33:12
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 1 passed | 15 skipped (17)
+   Start at  09:54:16
+   Duration  100.28s (transform 3.33s, setup 0ms, collect 63.28s, tests 36.69s, environment 0ms, prepare 100ms)
+
+
+EXIT 1; 100.823s
+
+COMMAND npx vitest run src/test/assembledAdaptBoundaryFinal.test.ts -t "pair147" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledAdaptBoundaryFinal.test.ts', '-t', 'pair147', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledAdaptBoundaryFinal.test.ts > pair147: one root branches into equal permitted learning and unequal hidden adaptation, later evidence mediates memory
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":50,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":["3"]}
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":50,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":["3"]}
+
+stdout | src/test/assembledAdaptBoundaryFinal.test.ts > pair147: one root branches into equal permitted learning and unequal hidden adaptation, later evidence mediates memory
+M147 PAIR PASS exact count-only manifests/model/S0/seed; same110 root -> independent ADAPT and120..124..130 learning; protected closure equal;4 live rules; later D-only5/5.1 ->actual episode/recall; no dice; frozen<=130 records unchanged; matched topology; repeat/save2/save4/every later boundary exact
+
+ ✓ src/test/assembledAdaptBoundaryFinal.test.ts (17 tests | 16 skipped) 35757ms
+   ✓ pair147: one root branches into equal permitted learning and unequal hidden adaptation, later evidence mediates memory 35756ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 16 skipped (17)
+   Start at  09:57:07
+   Duration  99.42s (transform 3.40s, setup 0ms, collect 63.32s, tests 35.76s, environment 0ms, prepare 109ms)
+
+
+EXIT 0; 99.946s
+
+COMMAND npx vitest run src/test/assembledAdaptBoundaryFinal.test.ts -t "closure147|outcomes147|route147|collision147|rollback147|first147" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledAdaptBoundaryFinal.test.ts', '-t', 'closure147|outcomes147|route147|collision147|rollback147|first147', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledAdaptBoundaryFinal.test.ts > closure147: the committed superset detects future owners and outputs; no reveal does not teach hidden exposure
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":50,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":["3"]}
+
+stdout | src/test/assembledAdaptBoundaryFinal.test.ts > closure147: the committed superset detects future owners and outputs; no reveal does not teach hidden exposure
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":50,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":["3"]}
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":50,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":["3"]}
+
+stdout | src/test/assembledAdaptBoundaryFinal.test.ts > outcomes147: no input, wrong basis and no applicable rule stay distinct from four no-change evaluations
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":50,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":["3"]}
+
+stdout | src/test/assembledAdaptBoundaryFinal.test.ts > outcomes147: no input, wrong basis and no applicable rule stay distinct from four no-change evaluations
+M147 OUTCOMES PASS no dispatch vs admission rejection vs dispatch/zero rules/no evaluations; wrong exposure key never mutates another key; actual permitted pulse still learns
+
+stdout | src/test/assembledAdaptBoundaryFinal.test.ts > route147: opposite input fails before reads at event/authored-regulatory-adaptation
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":50,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":["3"]}
+
+stdout | src/test/assembledAdaptBoundaryFinal.test.ts > route147: opposite input fails before reads at event/outcome-evaluation
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":50,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":["3"]}
+
+stdout | src/test/assembledAdaptBoundaryFinal.test.ts > route147: opposite input fails before reads at event/outcome-learning-evidence
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":50,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":["3"]}
+
+stdout | src/test/assembledAdaptBoundaryFinal.test.ts > collision147: complete native batch rejects duplicate targets before reads, count0
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":50,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":["3"]}
+
+stdout | src/test/assembledAdaptBoundaryFinal.test.ts > collision147: complete native batch rejects duplicate targets before reads, count1
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":50,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":["3"]}
+
+stdout | src/test/assembledAdaptBoundaryFinal.test.ts > rollback147: failure at phase124n preserves the whole exposure instant and exact recovery
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":50,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":["3"]}
+
+stdout | src/test/assembledAdaptBoundaryFinal.test.ts > rollback147: failure at phase140n preserves the whole exposure instant and exact recovery
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":50,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":["3"]}
+
+stdout | src/test/assembledAdaptBoundaryFinal.test.ts > first147: first protected output divergence is permitted evidence, with no private truth handles
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":50,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":["3"]}
+
+stdout | src/test/assembledAdaptBoundaryFinal.test.ts > first147: first protected output divergence is permitted evidence, with no private truth handles
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":50,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":["3"]}
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":50,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":["3"]}
+
+stdout | src/test/assembledAdaptBoundaryFinal.test.ts > first147: first protected output divergence is permitted evidence, with no private truth handles
+M147 FIRST DIVERGENCE PASS first protected difference is203 at4; protected projection contains no AAI/dispatch/evaluation/physical truth handles
+
+ ❯ src/test/assembledAdaptBoundaryFinal.test.ts (17 tests | 1 failed | 7 skipped) 52759ms
+   × closure147: the committed superset detects future owners and outputs; no reveal does not teach hidden exposure 6814ms
+     → expected [Function] to throw error including 'protection' but got 'assembled registry slot count'
+   ✓ outcomes147: no input, wrong basis and no applicable rule stay distinct from four no-change evaluations 3583ms
+   ✓ route147: opposite input fails before reads at event/authored-regulatory-adaptation 3103ms
+   ✓ route147: opposite input fails before reads at event/outcome-evaluation 3053ms
+   ✓ route147: opposite input fails before reads at event/outcome-learning-evidence 3072ms
+   ✓ collision147: complete native batch rejects duplicate targets before reads, count0 2516ms
+   ✓ collision147: complete native batch rejects duplicate targets before reads, count1 2505ms
+   ✓ rollback147: failure at phase124n preserves the whole exposure instant and exact recovery 10355ms
+   ✓ rollback147: failure at phase140n preserves the whole exposure instant and exact recovery 10578ms
+   ✓ first147: first protected output divergence is permitted evidence, with no private truth handles 7180ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledAdaptBoundaryFinal.test.ts > closure147: the committed superset detects future owners and outputs; no reveal does not teach hidden exposure
+AssertionError: expected [Function] to throw error including 'protection' but got 'assembled registry slot count'
+
+Expected: "protection"
+Received: "assembled registry slot count"
+
+ ❯ src/test/assembledAdaptBoundaryControls.test.ts:28:245
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 9 passed | 7 skipped (17)
+   Start at  09:58:59
+   Duration  116.98s (transform 3.33s, setup 0ms, collect 63.90s, tests 52.76s, environment 0ms, prepare 100ms)
+
+
+EXIT 1; 117.508s
+
+COMMAND npx vitest run src/test/assembledAdaptBoundaryFinal.test.ts -t "closure147" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledAdaptBoundaryFinal.test.ts', '-t', 'closure147', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledAdaptBoundaryFinal.test.ts > closure147: the committed superset detects future owners and outputs; no reveal does not teach hidden exposure
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":50,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":["3"]}
+
+stdout | src/test/assembledAdaptBoundaryFinal.test.ts > closure147: the committed superset detects future owners and outputs; no reveal does not teach hidden exposure
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":50,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":["3"]}
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":50,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":["3"]}
+
+stdout | src/test/assembledAdaptBoundaryFinal.test.ts > closure147: the committed superset detects future owners and outputs; no reveal does not teach hidden exposure
+M147 CLOSURE PASS inherited8 families/nonempty EVID outputs plus all later/future state/list/record outputs protected; narrowed policy rejects; with pulse but no diagnostic reveal cognition remains equal
+
+ ✓ src/test/assembledAdaptBoundaryFinal.test.ts (17 tests | 16 skipped) 7559ms
+   ✓ closure147: the committed superset detects future owners and outputs; no reveal does not teach hidden exposure 7558ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 16 skipped (17)
+   Start at  10:01:40
+   Duration  73.21s (transform 3.50s, setup 0ms, collect 65.29s, tests 7.56s, environment 0ms, prepare 106ms)
+
+
+EXIT 0; 73.748s
+
+COMMAND npx vitest run src/test/campaign2AdaptationDomains.test.ts src/test/campaign2BatchWitnesses.test.ts src/test/campaign2MutationEvidence.test.ts src/test/campaign2BridgeInspection.test.ts src/test/campaign2AdaptRollbackStages.test.ts src/test/campaign2RouteSeparation.test.ts src/test/campaign2FrozenGateOrder.test.ts src/test/campaign2RegKeyPreservation.test.ts --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/campaign2AdaptationDomains.test.ts', 'src/test/campaign2BatchWitnesses.test.ts', 'src/test/campaign2MutationEvidence.test.ts', 'src/test/campaign2BridgeInspection.test.ts', 'src/test/campaign2AdaptRollbackStages.test.ts', 'src/test/campaign2RouteSeparation.test.ts', 'src/test/campaign2FrozenGateOrder.test.ts', 'src/test/campaign2RegKeyPreservation.test.ts', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/campaign2AdaptationDomains.test.ts (5 tests) 210ms
+ ✓ src/test/campaign2MutationEvidence.test.ts (25 tests) 3467ms
+ ✓ src/test/campaign2BatchWitnesses.test.ts (5 tests) 968ms
+ ✓ src/test/campaign2FrozenGateOrder.test.ts (2 tests) 610ms
+   ✓ AD-E5: exact tolerance 1 / frozen-gated load 2 survives reversed committed rule-identity order 434ms
+ ✓ src/test/campaign2BridgeInspection.test.ts (3 tests) 17ms
+ ✓ src/test/campaign2AdaptRollbackStages.test.ts (6 tests) 2679ms
+   ✓ AD-E12 after-reads restores the complete public instant 718ms
+   ✓ AD-E12 after-staged-outputs restores the complete public instant 572ms
+   ✓ AD-E12 after-patch-union restores the complete public instant 574ms
+   ✓ AD-E12 final-trace restores the complete public instant 549ms
+ ✓ src/test/campaign2RegKeyPreservation.test.ts (1 test) 274ms
+ ✓ src/test/campaign2RouteSeparation.test.ts (5 tests) 902ms
+
+ Test Files  8 passed (8)
+      Tests  52 passed (52)
+   Start at  10:03:11
+   Duration  13.37s (transform 681ms, setup 0ms, collect 2.13s, tests 9.13s, environment 1ms, prepare 784ms)
+
+
+EXIT 0; 13.865s
+
+COMMAND npx vitest run src/test/assembledHiddenExposure.test.ts src/test/assembledAdaptBoundaryControls.test.ts src/test/campaign2AdaptParentPair.test.ts src/test/campaign2IndependentAdaptation.test.ts -t "146:|retained147|ADAPT-9b|AD-E8: exact" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledHiddenExposure.test.ts', 'src/test/assembledAdaptBoundaryControls.test.ts', 'src/test/campaign2AdaptParentPair.test.ts', 'src/test/campaign2IndependentAdaptation.test.ts', '-t', '146:|retained147|ADAPT-9b|AD-E8: exact', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledHiddenExposure.test.ts > native146: hidden exposure reaches later permitted observation and actual episodic memory
+M146 NATIVE PASS count0/1; four live rules; cognitive state equal before reveal; later5 vs51/10 actual observation/intake/episode/recall; matched topology; repeat/save2/every later boundary exact
+
+stdout | src/test/assembledHiddenExposure.test.ts > boundary146: hidden-without-probe equality, admission, source authenticity and restore tampering
+M146 BOUNDARY PASS absent probe does not teach; wrong phase/time/holder/count/duplicate/version and changed manifest reject
+
+stdout | src/test/assembledHiddenExposure.test.ts > rollback146: phase140 failure publishes no exposure or partial state and recovers exactly
+M146 ROLLBACK PASS full instant atomic; canonical saved continuation exact
+
+stdout | src/test/assembledHiddenExposure.test.ts > retained146: the same model keeps recognition-driven choices and protocol adaptation
+M146 RETAINED PASS current0.109 SEM visible/hidden contradiction P(B)=1 vs47/72; actual intent/plan/attempt/outcome; protocol adaptation remains sole actual-action consumer
+
+stdout | src/test/assembledHiddenExposure.test.ts > save146: pending source tamper rejects and actual mutation keys are the four governed targets
+M146 SAVE/KEYS PASS tampered pending source rejects before continuation; actual state/evaluated paths equal all four exact semantic targets
+
+ ✓ src/test/assembledHiddenExposure.test.ts (10 tests | 5 skipped) 133305ms
+   ✓ native146: hidden exposure reaches later permitted observation and actual episodic memory 76779ms
+   ✓ boundary146: hidden-without-probe equality, admission, source authenticity and restore tampering 10162ms
+   ✓ rollback146: phase140 failure publishes no exposure or partial state and recovers exactly 9028ms
+   ✓ retained146: the same model keeps recognition-driven choices and protocol adaptation 33704ms
+   ✓ save146: pending source tamper rejects and actual mutation keys are the four governed targets 3631ms
+stdout | src/test/assembledAdaptBoundaryControls.test.ts > retained147: the same model keeps recognition-driven choices and protocol adaptation
+M147 RETAINED PASS current0.110 SEM visible/hidden contradiction P(B)=1 vs47/72; actual intent/plan/attempt/outcome; protocol adaptation remains sole actual-action consumer
+
+ ✓ src/test/assembledAdaptBoundaryControls.test.ts (16 tests | 15 skipped) 87743ms
+   ✓ retained147: the same model keeps recognition-driven choices and protocol adaptation 87742ms
+ ✓ src/test/campaign2IndependentAdaptation.test.ts (4 tests | 3 skipped) 467ms
+   ✓ AD-E8: exact 6 + 3*(-2) emits one Remove and restores the same state as an absent target 466ms
+ ✓ src/test/campaign2AdaptParentPair.test.ts (1 test) 2455ms
+   ✓ ADAPT-9b: same-S0 authored count intervention joins adaptation, observation, episode and restored recall 2454ms
+
+ Test Files  4 passed (4)
+      Tests  8 passed | 23 skipped (31)
+   Start at  10:04:01
+   Duration  231.76s (transform 3.33s, setup 0ms, collect 6.59s, tests 223.97s, environment 1ms, prepare 388ms)
+
+
+EXIT 0; 232.291s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.821s
+
+COMMAND npm run check:boundaries
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 3.93s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4484}
+
+EXIT 0; 3.783s
+
+COMMAND npm run check:git-size
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.784s
