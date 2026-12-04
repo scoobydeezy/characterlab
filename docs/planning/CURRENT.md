@@ -1,20 +1,35 @@
-# Current work — M429 complete / attention receiving continues
+# Current work — M430 active / final competing-role attention
 Full acceptance delegated2026-12-04; candidate063bdd726b79bf751d5606ef90334f5343e5854c,
-rules/registry0.186. M422 foundations/control PASS; six final members PASS.
+rules/registry0.186. Six final members PASS; C-ATTN remains open.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
-Perceived footprint changes actual learned associations and recall scores. Acquired
-associations change recalled judgment with ordinary belief fixed. All seven M123/
-M124 gates pass on0.186, including privacy, exact continuation and reached rollback.
-[Result](ASSEMBLED_CHARACTER_M429_RESULT.md),
-[checks](ASSEMBLED_CHARACTER_M429_CHECKS.txt),
-[artifacts](ASSEMBLED_CHARACTER_M429_ARTIFACTS.json).
-Four test files; no production/formal/law changes. A diagnostic seam-version failure
-is retained and repaired; original gates and full histories remain.32 original kernel
-controls pass;43 frozen public runs/36 comparisons retained with exact source/hash proof.
-M430 completes remaining M120/M121 role/selection correspondence before C-ATTN closes.
-Their original fixed-graph scenarios require an explicit current learned-graph
-correspondence; do not import authored associations or retune the reference to force
-historical outcomes. Preserve original controls and classify actual differences.
-Full21 members/15 families/132 clauses/nine final conditions still required.
-No UI/Campaign4, autonomous peers or reduction. Continue independently.
+## Bounded card — written before code
+Capability: perceived competing roles select actual memories through one encoder;
+their actual recall reaches shared workspace/appraisal. Then prove privacy/recovery.
+C-ATTN:4..11; MEC005/007/010, CTL004 and RET001 retain prior dispositions.
+Two test/helper files, no production/formal changes. Original M121 controls unchanged.
+Current encoding0.7, learned graph, historical-shared/UnitBudget and activation0 stay.
+Scenario: original M121 true A1/false B2/silent reminder3, body10 sampled4, seed0;
+two social tasks/third unknown; Target focal vs permitted Participant/Actor.
+Same original source events/S0/seed; detector false means distinct perceived carrier.
+No authored graph transfers: old fixed edge is retained only in historical control.
+Current graph starts absent and is acquired from actual selected observed units.
+Predeclared correspondence: same eligible/selected footprints, acquisition counts,
+belief1/2 and trace joins; use original recall kernel on actual pre-recall graph/memory
+reads to establish scores/winner and consumed judgment. A null under learned graph
+is an interaction only with those operands and M429's current changed-judgment gate.
+Do not force historical fixed-edge judgment1/0 by changing laws or inputs.
+Current capacity allows five extra detections: admit three/reject six, retain old two.
+Current cause companions are the actual reached rollback hook; old hook stays frozen.
+Tests: primary two arms; K0/2, denied/absent, hidden/low, dense footprint; repeat/save1,
+reached rollback and exact clean recovery; wrong grammar/state/duplicate IDs; position.
+Run all histories to queue exhaustion, all post-checkpoint bytes; no choice claim.
+Types, boundaries, research, source preservation, document/evidence and staged size.
+Budget:600s/command,1800s cumulative,20 evidence files/5MiB; one running validation.
+If remaining M120 actor/unresolved/facet gates do not fit, M431 handles them next;
+this predeclared split preserves all comparisons, with no breadth between packages.
+Failure risks: old trace labels, authored-edge expectations, expanded grammar and
+annex provenance can differ; diagnose actual paths, preserve failed receipts.
+Done: five current M121 correspondence gates plus checks PASS, or explicit unresolved
+finding. M431 role/unresolved receiving remains before final C-ATTN member closure.
+All21 members/15 families/132 clauses/nine final conditions remain. No UI/Campaign4.
