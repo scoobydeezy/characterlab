@@ -32,7 +32,13 @@ Compare actual gain/anchor/effective competence, executed outcomes and retained
 non-target biography/relationship bytes; retain original current-null evidence.
 Original8 LONG public tests plus existing routine/goal/personal-loss component controls
 test alternatives; these remain reference controls, never production delegates.
-Two new fixture/test files (at most4 if needed); no production change planned.
+Self-approved M419 repair: at most7 production/test files; rules0.185 successor.
+Captured raw403 has relationship +1 and disposition -25/3888 at the same
+primary/Commitment/taskA/role3 identity. Keep both independent evidence sources;
+only on collision give formation the dispositionalStanding label. Preserve old
+0.184 behavior, noncolliding bytes, validator and all arithmetic. No law change.
+Regression: actual rejected raw, distinct source compilation, no-collision parity.
+Affected receiving is combined REL/BIO/reasons; other branches byte-inert.
 
 ## Checks / budget / done
 Native full-history carry, hidden-truth companion, original-input continuation;

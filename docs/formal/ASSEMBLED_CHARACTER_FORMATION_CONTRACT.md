@@ -133,3 +133,23 @@ must remain equal; changed formation diagnostics/placement are disclosed.
 Current fixed self/observer consumers and longer history require affected replay.
 No blanket current-version acceptance of earlier families follows: final whole-
 candidate replay and existing version-scoped acceptance rules still apply.
+
+## Successor0.185 — distinct standing description identities
+M419's preserved current replay rejects relationship +1 and formation -25/3888
+because both use primary/Commitment/the same candidate/task/role3. These are
+independent observation and qualification supports under the preceding contract.
+This is a receiving defect, not evidence that either influence should be dropped.
+Under0.185, finalFormationSignals retains the primary label when its description
+identity is unused. On collision only, its newly appended disposition description
+uses dispositionalStanding. Its raw signal, evidence basis, strength, unadapted
+meaning, state and placement remain exactly the same. The other source is retained.
+The existing SourceCoverage sign/role aggregation and strict identity validator
+remain unchanged. No averaging, summing before coverage, or arbitrary deduplication.
+The0.180..0.184 path is preserved;0.185 differs only for formerly rejected collisions.
+Noncolliding canonical outputs and reports must remain byte equal. The new label
+is role3; configurable additional/evidence/receipt descriptions produce roles1/4,
+and therefore cannot alias this identity. No new owner, state, law or calibration.
+Formation trace remains0.2 because its projection/math is unchanged; model identity
+names0.185. Validate the captured rejected raw and a native complete history,
+plus current hidden-truth and exact continuation. Family acceptance stays scoped;
+the final whole-candidate replay is still required.
