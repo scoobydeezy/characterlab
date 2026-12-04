@@ -42,3 +42,12 @@ Split before excess; preserve any failure, no shortened horizons or weakened gat
 Done: M439 plus these original comparisons discharge final BELIEF keys with
 no unclassified difference. Then remaining seven members and final15/132/nine.
 No UI/Campaign4/autonomous peers or reduction; continue under self-approval.
+
+## Diagnosed trace correspondence — before rerun
+First long run reached all17 beliefs/live probes but failed the old outer seam label.
+Current socialExecution explicitly wraps the unchanged trial receipt in sensory
+observation0.1 plus internal time-domain0.1. Require that exact current version,
+assembled-social seam and consequence evidence phase130, retaining original trial
+classes, C1 support/source IDs and full comparisons. Original old label/test stays
+unchanged. No source/law adjustment; failure retained. References: accepted vivid
+recollection0.116 and ASSEMBLED_INTERNAL_TIME_DOMAIN_V0_1 extended trace rule.
