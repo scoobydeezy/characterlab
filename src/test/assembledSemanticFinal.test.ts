@@ -91,7 +91,7 @@ it('histories145: no-cue persistence and unique replacement preserve the origina
  judgment(replacement.r,replacement.b,false);await finish(replacement.r);
  console.info('M145 HISTORIES PASS absent cues retain identification; unique replacement and correction keep one track and exact revision chain; earlier wrongly attributed report never transfers; live choice/full queues');
 },590000);
-const traces=(r:Run)=>outputs(snap(r).trace,160n).filter(v=>key(f(v,6n))===key(text(CARRIER_OBSERVATION_VERSION)));
+const traces=(r:Run)=>outputs(snap(r).trace,160n).filter(v=>key(f(v,5n))===key(sid(1036,'seam/assembled-social'))).map(v=>{const versions=[CARRIER_OBSERVATION_VERSION,'assembled-character-sensory-observation/0.1-candidate'].flatMap(x=>[x,x+'+time-domain/0.1-candidate']);expect(versions.map(x=>key(text(x)))).toContain(key(f(v,6n)));return v;});
 const phaseAt=(r:Run,p:bigint,at=2n)=>traces(r).find(v=>{const e=rec(f(v,4n),130n);return key(f(e,2n))===key(signed(at))&&uint(f(e,3n))===p;})!;
 const projection=(r:Run,p:bigint,type:bigint)=>items(f(phaseAt(r,p),13n),'list').filter(v=>typeof v!=='boolean'&&v.kind==='record'&&v.schema.typeId===type).map(v=>rec(v,type));
 function laneStructure(r:Run,corrected=false){

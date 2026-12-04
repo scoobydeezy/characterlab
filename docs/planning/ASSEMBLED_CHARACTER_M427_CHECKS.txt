@@ -1,0 +1,208 @@
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+src/test/assembledSemanticReplay.test.ts(8,181): error TS2345: Argument of type '{ s: { rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; parameterSchemaVersion: string; numericProfileVersion: string; randomAlgorithmVersion: string; content: Uint8Array<...>; parameters: Uint8Array<...>; }; ... 5 more ...; legacy: { ...; }; }...' is not assignable to parameter of type '{ s: { rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; parameterSchemaVersion: string; numericProfileVersion: string; randomAlgorithmVersion: string; content: Uint8Array<...>; parameters: Uint8Array<...>; }; ... 6 more ...; legacy: { ...; }; }...'.
+  Property 'visible' is missing in type '{ s: { rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; parameterSchemaVersion: string; numericProfileVersion: string; randomAlgorithmVersion: string; content: Uint8Array<...>; parameters: Uint8Array<...>; }; ... 5 more ...; legacy: { ...; }; }...' but required in type '{ s: { rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; parameterSchemaVersion: string; numericProfileVersion: string; randomAlgorithmVersion: string; content: Uint8Array; parameters: Uint8Array; }; ... 6 more ...; legacy: { ...; }; }'.
+src/test/assembledSemanticReplay.test.ts(8,280): error TS2345: Argument of type '{ s: { rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; parameterSchemaVersion: string; numericProfileVersion: string; randomAlgorithmVersion: string; content: Uint8Array<...>; parameters: Uint8Array<...>; }; ... 4 more ...; legacy: { ...; }; }...' is not assignable to parameter of type '{ s: { rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; parameterSchemaVersion: string; numericProfileVersion: string; randomAlgorithmVersion: string; content: Uint8Array<...>; parameters: Uint8Array<...>; }; ... 6 more ...; legacy: { ...; }; }...'.
+  Type '{ s: { rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; parameterSchemaVersion: string; numericProfileVersion: string; randomAlgorithmVersion: string; content: Uint8Array<...>; parameters: Uint8Array<...>; }; ... 4 more ...; legacy: { ...; }; }...' is missing the following properties from type '{ s: { rulesVersion: string; registrySchemaVersion: string; registry: Uint8Array<ArrayBufferLike>; contentSchemaVersion: string; parameterSchemaVersion: string; numericProfileVersion: string; randomAlgorithmVersion: string; content: Uint8Array<...>; parameters: Uint8Array<...>; }; ... 6 more ...; legacy: { ...; }; }': visible, other
+
+EXIT 2; 25.167s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.274s
+
+COMMAND npx vitest run src/test/assembledSemanticReplay.test.ts -t "primary145|histories145|lanes145|lifecycle145" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledSemanticReplay.test.ts', '-t', 'primary145|histories145|lanes145|lifecycle145', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledSemanticReplay.test.ts > primary145: partial cue access drives withdrawal, unchanged history and actual choice
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":49,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":49,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+
+stdout | src/test/assembledSemanticReplay.test.ts > primary145: partial cue access drives withdrawal, unchanged history and actual choice
+M145 P(action B), visible/hidden contradiction: 1/1 / 47/72
+M145 PRIMARY PASS partial permission -> explicit withdrawal -> withheld report attribution -> actual probability/execution; later correction preserves earlier evidence/history; full queues
+
+stdout | src/test/assembledSemanticReplay.test.ts > histories145: no-cue persistence and unique replacement preserve the original report recipients
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":49,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+
+stdout | src/test/assembledSemanticReplay.test.ts > histories145: no-cue persistence and unique replacement preserve the original report recipients
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":49,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+
+stdout | src/test/assembledSemanticReplay.test.ts > histories145: no-cue persistence and unique replacement preserve the original report recipients
+M145 HISTORIES PASS absent cues retain identification; unique replacement and correction keep one track and exact revision chain; earlier wrongly attributed report never transfers; live choice/full queues
+
+stdout | src/test/assembledSemanticReplay.test.ts > lanes145: current recognition controls consequence report attribution and same-instant correction is append-only
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":49,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+
+stdout | src/test/assembledSemanticReplay.test.ts > lanes145: current recognition controls consequence report attribution and same-instant correction is append-only
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":49,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+
+stdout | src/test/assembledSemanticReplay.test.ts > lanes145: current recognition controls consequence report attribution and same-instant correction is append-only
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":49,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+
+stdout | src/test/assembledSemanticReplay.test.ts > lanes145: current recognition controls consequence report attribution and same-instant correction is append-only
+M145 PRIMARY PASS same kernels/owners across current and consequence; distinct immutable envelopes; actual126 read of21 resolution; ordered21->127 correction; current cue -> report recipient -> live actual choice/execution P47/72 vs1; full queues
+
+stdout | src/test/assembledSemanticReplay.test.ts > lifecycle145: explicit lifecycle preserves history and changes later choice only through current recognition
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":49,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+
+stdout | src/test/assembledSemanticReplay.test.ts > lifecycle145: explicit lifecycle preserves history and changes later choice only through current recognition
+M145 selected acquisition times retired=false: 2
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":49,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+
+stdout | src/test/assembledSemanticReplay.test.ts > lifecycle145: explicit lifecycle preserves history and changes later choice only through current recognition
+M145 selected acquisition times retired=true: 1
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":49,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+
+stdout | src/test/assembledSemanticReplay.test.ts > lifecycle145: explicit lifecycle preserves history and changes later choice only through current recognition
+M145 selected acquisition times retired=true: 1
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":49,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+
+stdout | src/test/assembledSemanticReplay.test.ts > lifecycle145: explicit lifecycle preserves history and changes later choice only through current recognition
+M145 selected acquisition times retired=false: 2
+M145 PRIMARY PASS explicit track/event ends; fresh ordinals; event continuation/split; exact support; old recognition/memory retained and actually consumed; live actual P(B)47/72 vs1; split-only/retirement equivalence; complete queues
+
+ ✓ src/test/assembledSemanticReplay.test.ts (15 tests | 11 skipped) 259024ms
+   ✓ primary145: partial cue access drives withdrawal, unchanged history and actual choice 36459ms
+   ✓ histories145: no-cue persistence and unique replacement preserve the original report recipients 39728ms
+   ✓ lanes145: current recognition controls consequence report attribution and same-instant correction is append-only 88736ms
+   ✓ lifecycle145: explicit lifecycle preserves history and changes later choice only through current recognition 94099ms
+
+ Test Files  1 passed (1)
+      Tests  4 passed | 11 skipped (15)
+   Start at  10:19:08
+   Duration  339.83s (transform 3.89s, setup 0ms, collect 80.46s, tests 259.02s, environment 0ms, prepare 109ms)
+
+
+EXIT 0; 340.362s
+
+COMMAND npx vitest run src/test/assembledSemanticReplay.test.ts -t "continuation145|retirement145|privacy145|files145" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledSemanticReplay.test.ts', '-t', 'continuation145|retirement145|privacy145|files145', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledSemanticReplay.test.ts > continuation145: same-instant corrections survive restore and later-lane failure rolls back both lanes
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":49,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+
+stdout | src/test/assembledSemanticReplay.test.ts > continuation145: same-instant corrections survive restore and later-lane failure rolls back both lanes
+M145 CONTINUATION PASS exact repeat/save2/all later boundaries; failed consequence restores both lanes and same-instant history; exact recovered finish
+
+stdout | src/test/assembledSemanticReplay.test.ts > privacy145: denied current evidence allocates no experience and hidden truth is inert in both lanes
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":49,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+
+stdout | src/test/assembledSemanticReplay.test.ts > privacy145: denied current evidence allocates no experience and hidden truth is inert in both lanes
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":49,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+
+stdout | src/test/assembledSemanticReplay.test.ts > privacy145: denied current evidence allocates no experience and hidden truth is inert in both lanes
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":49,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+
+stdout | src/test/assembledSemanticReplay.test.ts > privacy145: denied current evidence allocates no experience and hidden truth is inert in both lanes
+M145 PRIVACY PASS identical permitted evidence despite hidden truth; denied current has zero ExperienceId allocation/envelope and no recognition effect; consequence remains live
+
+stdout | src/test/assembledSemanticReplay.test.ts > retirement145: retirement and continuation restore exactly and a later fault rolls back endings
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":49,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+
+stdout | src/test/assembledSemanticReplay.test.ts > retirement145: retirement and continuation restore exactly and a later fault rolls back endings
+M145 CONTINUATION PASS repeat/save2/all later prefixes; post-retirement rollback and recovered whole continuation
+
+stdout | src/test/assembledSemanticReplay.test.ts > files145: malformed or contradictory lifecycle and foreign/future/reused/absent files reject
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":49,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+
+stdout | src/test/assembledSemanticReplay.test.ts > files145: malformed or contradictory lifecycle and foreign/future/reused/absent files reject
+M145 BOUNDARIES PASS strict flags; retired/future/foreign files; no end twice/reuse/wrong owner; immutable attachment; absent prior
+
+ ✓ src/test/assembledSemanticReplay.test.ts (15 tests | 11 skipped) 324751ms
+   ✓ continuation145: same-instant corrections survive restore and later-lane failure rolls back both lanes 117727ms
+   ✓ privacy145: denied current evidence allocates no experience and hidden truth is inert in both lanes 86373ms
+   ✓ retirement145: retirement and continuation restore exactly and a later fault rolls back endings 92489ms
+   ✓ files145: malformed or contradictory lifecycle and foreign/future/reused/absent files reject 28161ms
+
+ Test Files  1 passed (1)
+      Tests  4 passed | 11 skipped (15)
+   Start at  10:24:57
+   Duration  403.43s (transform 3.54s, setup 0ms, collect 78.31s, tests 324.75s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 403.965s
+
+COMMAND npx vitest run src/test/assembledSemanticReplay.test.ts src/test/recognition.test.ts src/test/semanticRecognitionState.test.ts src/test/semanticStatePersistence.test.ts src/test/semanticSchemaRegistry.test.ts src/test/semanticCodecs.test.ts -t "knowledge145|contracts145|SEM-001|CV-SEM|distinguishes" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledSemanticReplay.test.ts', 'src/test/recognition.test.ts', 'src/test/semanticRecognitionState.test.ts', 'src/test/semanticStatePersistence.test.ts', 'src/test/semanticSchemaRegistry.test.ts', 'src/test/semanticCodecs.test.ts', '-t', 'knowledge145|contracts145|SEM-001|CV-SEM|distinguishes', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/recognition.test.ts (10 tests) 29ms
+ ✓ src/test/semanticStatePersistence.test.ts (3 tests) 17ms
+ ✓ src/test/semanticCodecs.test.ts (10 tests) 12ms
+ ✓ src/test/semanticRecognitionState.test.ts (5 tests) 21ms
+ ✓ src/test/semanticSchemaRegistry.test.ts (5 tests) 27ms
+stdout | src/test/assembledSemanticReplay.test.ts > knowledge145: actual frozen knowledge admits exact replacement operations and rejects stale or foreign authority
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":49,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+
+stdout | src/test/assembledSemanticReplay.test.ts > knowledge145: actual frozen knowledge admits exact replacement operations and rejects stale or foreign authority
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":49,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+
+stdout | src/test/assembledSemanticReplay.test.ts > knowledge145: actual frozen knowledge admits exact replacement operations and rejects stale or foreign authority
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":49,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":49,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+
+stdout | src/test/assembledSemanticReplay.test.ts > knowledge145: actual frozen knowledge admits exact replacement operations and rejects stale or foreign authority
+M145 native recognition carrier focal cues 2 result { kind: 'no-update', reason: 'AmbiguousCandidates' }
+M145 native recognition carrier additional cues 0 result { kind: 'no-update', reason: 'NoQualifyingCandidate' }
+
+stdout | src/test/assembledSemanticReplay.test.ts > knowledge145: actual frozen knowledge admits exact replacement operations and rejects stale or foreign authority
+M145 KNOWLEDGE PASS actual request replacement/stale/duplicate/ambiguity/foreign controls; original cue/history immutable; S0 changes run not model; wrong-S0 restore rejects; live empty knowledge stays unknown; no online acquisition claim
+
+stdout | src/test/assembledSemanticReplay.test.ts > contracts145: native freeze operands, strict lane cutoffs and public source phase boundary
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":49,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+
+stdout | src/test/assembledSemanticReplay.test.ts > contracts145: native freeze operands, strict lane cutoffs and public source phase boundary
+M145 CONTRACTS PASS actual frozen current/consequence operands immutable; strict before/at/after cutoffs; public late/sentinel/duplicate rejection; phase130 safe/150 non-schedulable
+
+ ✓ src/test/assembledSemanticReplay.test.ts (15 tests | 13 skipped) 112259ms
+   ✓ knowledge145: actual frozen knowledge admits exact replacement operations and rejects stale or foreign authority 76319ms
+   ✓ contracts145: native freeze operands, strict lane cutoffs and public source phase boundary 35939ms
+
+ Test Files  6 passed (6)
+      Tests  35 passed | 13 skipped (48)
+   Start at  10:31:51
+   Duration  184.56s (transform 3.60s, setup 0ms, collect 70.56s, tests 112.36s, environment 1ms, prepare 617ms)
+
+
+EXIT 0; 185.096s
+
+PASS preservation: candidate production and frozen trees/baseline unchanged; named SEM supporting paths unchanged fromccd63f46.
+
+COMMAND npm run check:boundaries
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.038s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4485}
+
+EXIT 0; 3.879s
+PASS document/evidence bounds and git diff whitespace; types passed after sole code repair.
+
+COMMAND npm run check:git-size
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.781s
