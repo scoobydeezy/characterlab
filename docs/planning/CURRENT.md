@@ -37,3 +37,13 @@ Types, boundaries/research, preservation/doc/evidence/staged-size checks.
 Done: all pinned BODY keys have final dispositions, no unclassified difference.
 Continue remaining members and final15-family/132-clause/nine-condition gate;
 no UI/Campaign4/autonomous peers or scope reduction.
+
+## Diagnosed adapter correction — before rerun
+First check failed before preparation: exact ordered-input bytes were incorrectly
+required across the accepted perception schema conversion. Original inherited
+passive encounters7/8/10 are present despite nonsocial task dependencies.
+Assert reversible field-by-field conversion: explicit unchanged lifecycle plus
+false flags; original person-form values into typed permitted features; unchanged
+appearance values/permissions; empty additional roles. Every other payload and
+all event times/priorities/types/parents remain exact. No scenario amendment.
+Keep failed receipt; same eight histories and all behavioral gates unchanged.
