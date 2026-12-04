@@ -1,13 +1,34 @@
-# Current work — M411 PASS / complete Family12.12 next
-[M411 result](ASSEMBLED_CHARACTER_M411_RESULT.md): enacted refusal loss -> perceived
-cost -> later distinct risk reason and Threshold qualification. Production1683906f,
-rules/registry0.182. Three native histories/63 settled instants; six probability
-changes and six otherwise-nonzero credit exclusions. Unknown stays unknown.
-Exact continuation/repeat/rollback via restore and undeclared0.181/0.182 carry pass.
-All original12 controls, types, boundaries/research and artifact checks pass.
-Failures retained; no law/seed/calibration change or verification extension.
-Next: remaining fixed seeds2..7, original native controls, eight-clause reconciliation.
-Owner delegation remains through full Family12.12; no UI/Campaign4 or peers.
+# Current work — M412 / complete enacted-cost fixed cohort
+Continue full Family12.12 under delegated self-approval. M411's native causal gate
+passes on production1683906f/rules0.182; this package adds no production changes.
+## Observable capability and scope
+Complete all eight predeclared biographies: four original demands, actual refusal
+consequences, permitted source-specific learning, later reasons and identity credit.
+Same continuing character and M411 contract; no calibration, laws or seed search.
+One existing test file (assembledEnactedCoercion.test.ts); unchanged fixture/source.
+## Comparison and checks
+Run remaining fixed seeds2..7, retaining M411 main0/1 and withheld0 receipts.
+Body10/rate0; nonsocial protective/request/risk priorities3/4,1/4,1 and urgency1;
+ordinary risk task, garden mental, rich current recognition, demands3/5/7/9,
+stock4000/penalty1000. No learned starting state or authored actions.
+At each compared instant require observed request/recognized actor, live appraisals,
+exact ordinary motive and prior-only cost mean. Preserve every settled instant and
+immutable journal prefix. All four demand opportunities remain; no truncation.
+Reconstruct actual production arbitration and omit only cost-task grounds; retain
+all nulls and mode changes. Check cost -> loss -> observation -> source-indexed append
+-> later motive/reason, and Threshold exclusions of otherwise nonzero contribution.
+No unmatched-dice sampled-winner claim. Original K1/Ramp disposition stays recorded.
+M411 already supplies exact repeat/continuation/rollback, original12 controls, admission
+and undeclared0.181/0.182 carry under this unchanged production; do not repeat them.
+Run fixed cohorts in commands below600s, then one captured all-eight gate, types,
+boundary/research, artifact integrity/archive and staged size. No broad/browser suite.
+## Limits / done condition
+<=3 capabilities,12 production/test files,20 evidence files/5MiB raw,
+600s/command and1800s cumulative, one job. Estimate1100–1400s from M411 timings.
+Split prospectively rather than extend or discard evidence. Diagnosed test errors
+may be repaired with original failure retained; no unrecorded acceptance changes.
+PASS requires six complete native histories and all-eight causal reconciliation.
+Next directly: remaining original native controls, then full eight-clause acceptance.
 E112/P15/N2/U3=132;12/15 version-scoped families; final whole-candidate replay pending.
 | Registry | Current count |
 |---|---|
