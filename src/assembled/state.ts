@@ -1,3 +1,4 @@
+import {compileAdaptationDomains} from '../campaign2/adaptationDomains';
 import {withCoercionState,coercionStockPath} from './coercion';
 import {withCountedState} from './countedGoal';
 import {withBenefitState} from './delayedBenefit';
@@ -21,7 +22,7 @@ import {withRecognitionState} from './recognitionState';
 /** task-cognitive-path/0.1-candidate: state refinements and immutable instruction boundary.
  * Structural history validity never authenticates a caller-supplied learning history.
  * Public S0 excludes it; restore must additionally prove the complete executed prefix. */
-import {canonicalEncode as enc,text,typedIdentifier,type CanonicalValue} from '../substrate/canonicalEncoding';
+import {canonicalEncode as enc,set,text,typedIdentifier,type CanonicalValue} from '../substrate/canonicalEncoding';
 import {AuthoritativeState,StateAuthorityRegistry,applyStatePatch,statePathValue,type StatePath,type StatePatch} from '../substrate/state';
 import {semanticReferentFromAuthoredContent} from '../substrate/referentOrigin';
 import {compilePredictionModel} from '../campaign2/predictionModel';
@@ -51,7 +52,9 @@ export async function compileCharacterState(model:Awaited<ReturnType<typeof comp
  const row=(stable:CanonicalValue)=>rows.find(v=>key(f(v,1n))===key(stable))??invalidModel('missing cognitive state definition');
  const definition=(name:string)=>f(row(typedIdentifier(1027,text('definition/'+name))),4n);
  const originalPrior=await compilePredictionModel(predictionModelReviewSource());
- const prior=model.criterionSensing?{...originalPrior,base:compileCriterionBase(originalPrior.base,model.itemWorld?.task?compileItemProbe(originalPrior.base.probe,model.itemWorld,model.jointCriterion):undefined,model.attemptReceipt)}:originalPrior;
+ const domainKinds=['registry/campaign2-state-family','registry/adaptation-leaf-family','registry/load-domain','registry/procedure'];
+ const committedBase=model.adaptationCapacity?{...originalPrior.base,domains:compileAdaptationDomains(enc(set(originalPrior.base.compiled.entries().filter(r=>domainKinds.includes(txt(id(f(rec(r,171n),2n)).payload))).map(v=>{const stable=id(f(rec(v,171n),1n));return typeof stable.payload!=='boolean'&&stable.payload.kind==='text'&&['leaf/tolerance','load/fixture-load'].includes(stable.payload.value)?row(stable):v;}))),originalPrior.base.compiled.stateModel,originalPrior.base.reg,originalPrior.base.compiled.content)}:originalPrior.base;
+ const prior=model.criterionSensing?{...originalPrior,base:compileCriterionBase(committedBase,model.itemWorld?.task?compileItemProbe(originalPrior.base.probe,model.itemWorld,model.jointCriterion):undefined,model.attemptReceipt)}:{...originalPrior,base:committedBase};
  if(key(decodeCognitive(model.content.characterContentBytes()))!==key(decodeCognitive(prior.source.content)))invalidModel('cognitive character differs from inherited component');
  const contents=items(decodeCognitive(model.source.content),'set').map(v=>rec(v,170n));
  const tasks=contents.filter(v=>txt(id(f(v,2n)).payload)==='semantic-kind/task-commitment').map(content=>{
