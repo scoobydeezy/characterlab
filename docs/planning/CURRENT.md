@@ -57,3 +57,15 @@ Procedural practice remains only6/34/38/40/42/44. At46 no instructed practice,
 reward task A is quiet; habit may offer its acquired route to live task B only.
 Primary/control differ solely in reward observation permission through44. Preserve
 all liveness, probability, recovery and consolidation gates. No production change.
+
+## Diagnosed longer-horizon amendment
+Preserved failure-0 reaches44 with physical ADAPT tolerance/load counters10; the
+inherited declared bounds10 reject the next legitimate increment. Declare capacity32
+for tolerance and load (load unit10 and all update steps remain). Their runtime
+consumers use raw counts; this changes validation extent, not observed values/math.
+Retained social experience still supplies true detail at39, correctly precluding
+reconstruction. Keep39 as retained-detail control; add unknown appearance43 after
+that older social episode has been replaced. Require reconstructed summary at43
+and exactly the same two original observation credits. No guessed detail is learned.
+Use fixed timed comparison keys for every scheduled choice in all arms, seed0;
+map by instant/purpose/subject before running, with no outcome/key search.
