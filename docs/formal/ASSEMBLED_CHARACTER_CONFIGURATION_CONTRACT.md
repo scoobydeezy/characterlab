@@ -94,3 +94,24 @@ Same <=1800sec total validation including failures/retries, <=600sec per command
 INCOMPLETE; never narrow assertions to pass. Full completion requires every acceptance
 item, not admission alone. No corpus/132-clause closure; recognition is next only after
 this foundation gate passes. Autonomous partners remain deferred.
+
+## Successor0.186 — declared longitudinal adaptation capacities
+M420 preserves a legitimate longer-history failure at44: inherited tolerance and
+accumulated-load magnitudes reach10 and the next CountStep exceeds their declared
+bounds.0.185 also rejects changing those scalar declarations as topology.
+Under0.186, admit positive unsigned values1..1000000 for exactly two fields:
+- definition leaf/tolerance (stable namespace1032),290.field1 ->291.field2;
+- load/fixture-load (stable namespace1033),287.field2 ->288.field2, finite variant2.
+These are already-consumed declared magnitude capacities. Normalize only those
+validated fields to the preserved value10 in the internal topology comparison.
+Keep their original values in registry bytes/model identity and domain validation.
+Load unit/scale, tolerance domain tag, finite-load variant, all rules/steps/gates,
+REG references, state schemas, owners, phases and producers must still match.
+No saturation, reset, new learner or arithmetic is introduced. Current physical
+tolerance consumers use raw counts; the counter maximum is not a new gain.
+The new scenario declares32 for both; its previous accepted prefix has the same
+updates, and only the former validation boundary is extended. M420's counter10
+failure remains. Old versions keep their original admission and runtime behavior.
+This is bounded configuration admission, not unlimited history or a law selection.
+Check positive/boundary/type admission, non-mutating normalization and rejection
+of unrelated topology changes, then complete native longitudinal/privacy/restore.
