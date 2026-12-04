@@ -38,6 +38,11 @@ No fabricated belief/cue or calibration search. Keep full completed histories.
 Check actual observer-local raw signal, interpreted receipt, later means, and
 exact affect continuation after first message (save10 through complete queue).
 
+Self-approved diagnosed admission repair: reward feedback requires positive-count
+actions and correctly rejects zero-action abstention. Preserve that failed source.
+Concealment instead uses a governed non-speaking physical action, cloned ordinary
+count2/zero-body-effect metadata and its own instruction/procedure. The existing
+zero-action protective alternative is unchanged. Same reports, seed and gate.
 ## Checks / limits / done
 Native focused gates, admission/types, preserved original127 tests fromM417,
 M416/417 source/operator/privacy/rollback/carry evidence and dependency classification.
