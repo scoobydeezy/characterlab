@@ -43,6 +43,14 @@ Require its final task motive and compiled reason, not merely priority intermedi
 After the physical pair, requalify all eight primary seeds using this corrected task
 and require a live appointment probability consumer. Earlier M404/405/407 observations
 remain valid as captured but cannot close the intended appointment transfer claim.
+## Hidden-control repair — self-approved after captured gate failure
+Both attendance arms pass. Failure-2 shows M408 hidden changed later mode3 reports
+to mode4 as well as truth; all decisions match but seven belief/receipt fields differ.
+Retain that as a false-display control. Rerun only hidden with original per-event report
+modes/access/delivery preserved and truth flipped. Assert the complete source relation
+before running: every input equal except the private social truth bit. Require exact
+final state, all decisions and frozen claims versus M404, then the combined gate.
+No attendance rerun, laws, seeds or budgets changed.
 ## Limits / done
 <=3 capabilities;12 production/test files (planned1);20 evidence files/5MiB;
 600s/command,1800s cumulative, one job. Two native runs plus captured full gate,
