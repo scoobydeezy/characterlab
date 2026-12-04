@@ -10,7 +10,8 @@ import {readFileSync,writeFileSync,existsSync} from 'node:fs';
 import {deflateRawSync} from 'node:zlib';
 // @ts-expect-error evidence hashes.
 import {createHash} from 'node:crypto';
-const file='docs/planning/ASSEMBLED_CHARACTER_M416_EVIDENCE.json',hash=(v:Uint8Array)=>createHash('sha256').update(v).digest('hex'),pack=(v:Uint8Array)=>({sha256:hash(v),length:v.length,deflateBase64:deflateRawSync(v).toString('base64')});
+const packageId=(globalThis as {process?:{env?:Record<string,string>}}).process?.env?.CHARACTER_MEMORY_PACKAGE??'M416';
+const file='docs/planning/ASSEMBLED_CHARACTER_'+packageId+'_EVIDENCE.json',hash=(v:Uint8Array)=>createHash('sha256').update(v).digest('hex'),pack=(v:Uint8Array)=>({sha256:hash(v),length:v.length,deflateBase64:deflateRawSync(v).toString('base64')});
 const put=(k:string,v:unknown)=>{const j=existsSync(file)?JSON.parse(readFileSync(file,'utf8')):{};expect(j[k]).toBeUndefined();j[k]=v;writeFileSync(file,JSON.stringify(j,null,2)+'\n');};
 type X=Pick<Awaited<ReturnType<typeof start<ReturnType<typeof fixture>>>>,'r'>;let active:X|undefined;
 afterEach(({task})=>{if(task.result?.state==='fail'&&active){const j=existsSync(file)?JSON.parse(readFileSync(file,'utf8')):{};put('failure-'+Object.keys(j).filter(k=>k.startsWith('failure-')).length,{test:task.name,errors:task.result.errors,state:pack(active.r.snapshot().state),outputs:pack(active.r.snapshot().outputs),diagnostic:active.r.diagnostic()?pack(active.r.diagnostic()!):null});}active=undefined;});
@@ -126,4 +127,21 @@ it('communication416 review cue independent of topic',async()=>{
  const compiled=await compileCharacterState(await compileCharacterModel(b.s)),state=restoreAuthoritativeState(decode(z.r.snapshot().state)),path=knowledgePath(b.holders[0]),old=state.read(path).value!,rows=history(old),last=[...items(rows.at(-1)!,'list')];last[0]=typedIdentifier(1168,u(999999));last[2]=signed(99);
  expect(()=>compiled.stateModel.applyPatch(state,{operations:[{kind:'set',path,expected:{presence:true,value:old},newValue:list([...rows,list(last)])}]},typedIdentifier(1025,text('authority/foreign')))).toThrow();
  put('crossTopic',{pass:true,actualAffectWithUnknownPersonBelief:true,booleanRegressionExact:true,oldVersionRejectsNewDeclaration:true,foreignWriterRejected:true,state:pack(x.r.snapshot().state),outputs:pack(x.r.snapshot().outputs),trace:pack(x.r.snapshot().trace),terminal:pack(x.r.save())});
+},560000);
+
+import {correctionFixture} from './fixtures/assembledCommunicationChannels';
+for(const hidden of [false,true])it('communication417 native correction '+hidden,async()=>{
+ const b=correctionFixture(hidden);put(hidden?'correctionHiddenSource':'correctionSource',{registry:pack(b.s.registry),initial:pack(b.d.initialState),inputs:pack(b.d.orderedInputs),priorPracticeInputs:pack(correctionFixture(hidden,false).d.orderedInputs),originalThreatRegistry:pack(fixture({hidden}).s.registry)});
+ const x=await start(b);active=x;await finish(x);
+ const frozen=reports(x,FROZEN).filter(a=>(a[1]as {value:bigint}).value>=2n);expect(frozen).toHaveLength(3);frozen.forEach(liveFrozen);
+ for(const a of frozen){const decision=rec(f(rec(f(rec(a[2],426n),2n),425n),2n),409n),reasons=rec(f(decision,3n),408n),raw=rec(f(reasons,2n),403n),candidates=rec(f(raw,2n),398n),motive=rec(f(candidates,2n),394n),concern=rec(f(motive,2n),388n),row=items(f(concern,3n),'list').find(v=>key(f(rec(v,387n),1n))===key(x.b.task))!;expect(uint(f(rec(f(rec(row,387n),2n),386n),1n)),'live ordinary communication concern').toBe(2n);}
+ expect(frozen.map(a=>key(a[4]))).toEqual([false,false,true].map(v=>key(list([v]))));
+ const state=restoreAuthoritativeState(decode(x.r.snapshot().state)),histories=x.b.holders.map(h=>history(state.read(knowledgePath(h)).value));
+ expect(histories.map(xs=>xs.map(o=>items(items(o,'list')[3],'list')[0]))).toEqual([[false,false,true],[true,false,true]]);
+ for(const xs of histories){expect(xs).toHaveLength(3);for(const [i,o]of xs.entries())expect(key(items(o,'list')[2])).toBe(key(signed(i+2)));}
+ const p=reports(x,PROBE).filter(a=>key(a[1])===key(signed(5)));expect(p.map(a=>key(a[4]))).toEqual([q(1,3),q(2,3)].map(v=>key(list([v]))));
+ const prior=reports(x,PROBE).filter(a=>key(a[1])===key(signed(4)));expect(prior.map(a=>key(a[4]))).toEqual([q(0,1),q(1,2)].map(v=>key(list([v]))));
+ for(const [i,h]of x.b.holders.entries()){const earlier=prior.find(a=>key(a[2])===key(h))!;expect(items(earlier[3],'list').map(key)).toEqual(histories[i].slice(0,2).map(key));}
+ if(hidden){const e=JSON.parse(readFileSync(file,'utf8'));expect(hash(x.r.snapshot().state)).toBe(e.correction.state.sha256);expect(hash(x.r.snapshot().outputs)).toBe(e.correction.outputs.sha256);}
+ put(hidden?'correctionHidden':'correction',{pass:true,state:pack(x.r.snapshot().state),outputs:pack(x.r.snapshot().outputs),trace:pack(x.r.snapshot().trace),terminal:pack(x.r.save()),priorMeans:['0','1/2'],finalMeans:['1/3','2/3'],immutableEarlierMisunderstanding:true});
 },560000);

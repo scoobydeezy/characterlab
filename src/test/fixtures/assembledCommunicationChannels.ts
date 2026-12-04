@@ -49,3 +49,19 @@ export function affectFixture(failed=false,booleanTopic=false){
  const s=changeDefinition({...b.s,rulesVersion:CHANNEL_RULES,registrySchemaVersion:CHANNEL_REGISTRY,registry:enc(list(slots))},'definition/protocol-execution',1n,true);
  return {...b,s,d:{...b.d,orderedInputs:enc(list(rows))},holders,actionA,actionB,task,failed};
 }
+
+/** M417: full current schedule; observer B changes convention at3, private
+ * report changes at3 and can affect expression only from4; later probe5. */
+import {REWARD_SOURCE} from '../../assembled/rewardExperience';
+export function correctionFixture(hidden=false,normalChoice=true){
+ const b=fixture({hidden}),slots=[...items(decode(b.s.registry),'list')],threat=[...items(slots[28],'list')];threat[4]=b.other;slots[28]=list(threat);const routes=items(slots[12],'list');slots[12]=list([routes[0],list(items(routes[1],'list').map(v=>{const a=items(v,'list');return key(a[0])===key(b.other)?list([a[0],a[1],tid(1027,text('definition/task-instruction-one'))]):v;}))]);b.s={...b.s,registry:enc(list(slots))};const rows=items(decode(b.d.orderedInputs),'list').map(v=>{
+  const a=[...items(v,'list')],at=(a[0]as {value:bigint}).value;
+  if(normalChoice&&key(a[2])===key(REWARD_SOURCE)&&at===4n){const p=[...items(a[3],'list')];p[4]=list([]);a[3]=list(p);}
+  if(key(a[2])===key(SOCIAL_SOURCE)&&at===3n){const p=[...items(a[3],'list')],s=[...items(p[1],'list')];s[3]=u(4);p[1]=list(s);a[3]=list(p);}
+  if(key(a[2])===key(COMM_SOURCE)){const p=[...items(a[3],'list')];p[6]=u(at>=3n?1:2);a[3]=list(p);}
+  return list(a);
+ });
+ if(!rows.some(v=>key(items(v,'list')[2])===key(SOCIAL_SOURCE)&&key(items(v,'list')[0])===key(signed(3))))throw Error('M417 missing actual correcting report');
+ const probe=items(rows.find(v=>key(items(v,'list')[2])===key(COMM_SOURCE)&&key(items(v,'list')[0])===key(signed(4)))!,'list');
+ rows.push(list([signed(5),...probe.slice(1)]));return {...b,d:{...b.d,orderedInputs:enc(list(rows))}};
+}

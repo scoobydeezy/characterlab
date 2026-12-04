@@ -1,0 +1,362 @@
+
+COMMAND npx vitest run src/test/assembledCommunicationOriginal.test.ts --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledCommunicationOriginal.test.ts', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledCommunicationOriginal.test.ts (3 tests) 50514ms
+   ✓ communication417 original lying 15736ms
+   ✓ communication417 original interpretation 13772ms
+   ✓ communication417 original display 21005ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed (3)
+   Start at  01:29:37
+   Duration  53.68s (transform 1.86s, setup 0ms, collect 2.84s, tests 50.51s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 54.224s
+
+COMMAND npx vitest run src/test/assembledCommunicationChannels.test.ts -t communication417 --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledCommunicationChannels.test.ts', '-t', 'communication417', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledCommunicationChannels.test.ts (20 tests | 2 failed | 18 skipped) 64592ms
+   × communication417 native correction false 33430ms
+     → expected [ …(2) ] to have a length of 3 but got 2
+   × communication417 native correction true 31161ms
+     → expected [ …(2) ] to have a length of 3 but got 2
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledCommunicationChannels.test.ts > communication417 native correction false
+ FAIL  src/test/assembledCommunicationChannels.test.ts > communication417 native correction true
+AssertionError: expected [ …(2) ] to have a length of 3 but got 2
+
+- Expected
++ Received
+
+- 3
++ 2
+
+ ❯ src/test/assembledCommunicationChannels.test.ts:135:93
+    133| for(const hidden of [false,true])it('communication417 native correctio…
+    134|  const x=await start(correctionFixture(hidden));active=x;await finish(…
+    135|  const frozen=reports(x,FROZEN).filter(a=>(a[1]as {value:bigint}).valu…
+       |                                                                                             ^
+    136|  expect(frozen.map(a=>key(a[4]))).toEqual([false,false,true].map(v=>ke…
+    137|  const state=restoreAuthoritativeState(decode(x.r.snapshot().state)),h…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 18 skipped (20)
+   Start at  01:30:47
+   Duration  130.11s (transform 3.64s, setup 0ms, collect 65.18s, tests 64.59s, environment 0ms, prepare 104ms)
+
+
+EXIT 1; 130.662s
+
+COMMAND npx vitest run src/test/assembledCommunicationChannels.test.ts -t communication417 --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledCommunicationChannels.test.ts', '-t', 'communication417', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledCommunicationChannels.test.ts (20 tests | 2 failed | 18 skipped) 4489ms
+   × communication417 native correction false 2767ms
+     → reappraisal distinct threat task/action reference
+   × communication417 native correction true 1720ms
+     → reappraisal distinct threat task/action reference
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledCommunicationChannels.test.ts > communication417 native correction false
+ FAIL  src/test/assembledCommunicationChannels.test.ts > communication417 native correction true
+SchedulerContractError: reappraisal distinct threat task/action reference
+ ❯ Module.invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ require src/assembled/reappraisal.ts:32:44
+ ❯ Module.compileReappraisal src/assembled/reappraisal.ts:45:72
+ ❯ Module.compileCharacterModel src/assembled/model.ts:410:39
+ ❯ Module.prepareCharacterModel src/assembled/character.ts:30:110
+ ❯ Module.start src/test/fixtures/assembledGeneralHabit.ts:36:218
+ ❯ src/test/assembledCommunicationChannels.test.ts:134:10
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 18 skipped (20)
+   Start at  01:35:45
+   Duration  69.73s (transform 3.64s, setup 0ms, collect 64.93s, tests 4.49s, environment 0ms, prepare 101ms)
+
+
+EXIT 1; 70.272s
+
+COMMAND npx vitest run src/test/assembledCommunicationChannels.test.ts -t communication417 --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledCommunicationChannels.test.ts', '-t', 'communication417', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledCommunicationChannels.test.ts (20 tests | 2 failed | 18 skipped) 63816ms
+   × communication417 native correction false 33096ms
+     → expected [ …(2) ] to have a length of 3 but got 2
+   × communication417 native correction true 30718ms
+     → expected [ …(2) ] to have a length of 3 but got 2
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledCommunicationChannels.test.ts > communication417 native correction false
+ FAIL  src/test/assembledCommunicationChannels.test.ts > communication417 native correction true
+AssertionError: expected [ …(2) ] to have a length of 3 but got 2
+
+- Expected
++ Received
+
+- 3
++ 2
+
+ ❯ src/test/assembledCommunicationChannels.test.ts:135:93
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 18 skipped (20)
+   Start at  01:38:08
+   Duration  130.01s (transform 3.68s, setup 0ms, collect 65.84s, tests 63.82s, environment 0ms, prepare 102ms)
+
+
+EXIT 1; 130.576s
+
+COMMAND npx vitest run src/test/assembledCommunicationChannels.test.ts -t "communication417 native correction" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledCommunicationChannels.test.ts', '-t', 'communication417 native correction', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledCommunicationChannels.test.ts (20 tests | 18 skipped) 77786ms
+   ✓ communication417 native correction false 39963ms
+   ✓ communication417 native correction true 37822ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 18 skipped (20)
+   Start at  01:45:28
+   Duration  142.06s (transform 3.60s, setup 0ms, collect 63.93s, tests 77.79s, environment 0ms, prepare 100ms)
+
+
+EXIT 0; 142.58s
+
+COMMAND npx vitest run src/test/communicationPublic.test.ts src/test/lyingPublic.test.ts src/test/interpretationPublic.test.ts src/test/emotionalDisplayPublic.test.ts --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/communicationPublic.test.ts', 'src/test/lyingPublic.test.ts', 'src/test/interpretationPublic.test.ts', 'src/test/emotionalDisplayPublic.test.ts', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/emotionalDisplayPublic.test.ts (32 tests) 54944ms
+   ✓ keeps reassurance fixed while distress changes, and distress fixed while chosen content changes 3426ms
+   ✓ independently changes likelihood, severity, vulnerability and learned control while retaining exposure 6139ms
+   ✓ separates failed semantics, display failure, known zero and absent cue 4338ms
+   ✓ retains graded and threshold display alternatives and exposes private-copy and intent/display collapse 5243ms
+   ✓ selective channels support different recipient evidence and NoLearning prevents belief updates 3091ms
+   ✓ retains contested choices and updates only later probes 1667ms
+   ✓ checks actual appraisal, intent, expression, execution and learning phases 1104ms
+   ✓ preserves full later safe views under hidden truth, denied private evidence and nonrecipient changes 8320ms
+   ✓ rolls back source after both recipients acquired knowledge 640ms
+   ✓ rolls back observe-private after both recipients acquired knowledge 636ms
+   ✓ rolls back learn-private after both recipients acquired knowledge 629ms
+   ✓ rolls back probe-a after both recipients acquired knowledge 633ms
+   ✓ rolls back probe-b after both recipients acquired knowledge 645ms
+   ✓ rolls back context after both recipients acquired knowledge 646ms
+   ✓ rolls back appraise after both recipients acquired knowledge 650ms
+   ✓ rolls back raw after both recipients acquired knowledge 658ms
+   ✓ rolls back reasons after both recipients acquired knowledge 680ms
+   ✓ rolls back decision after both recipients acquired knowledge 683ms
+   ✓ rolls back intent after both recipients acquired knowledge 707ms
+   ✓ rolls back expression after both recipients acquired knowledge 744ms
+   ✓ rolls back plan after both recipients acquired knowledge 769ms
+   ✓ rolls back attempt after both recipients acquired knowledge 811ms
+   ✓ rolls back execute after both recipients acquired knowledge 847ms
+   ✓ rolls back observe-a after both recipients acquired knowledge 866ms
+   ✓ rolls back observe-b after both recipients acquired knowledge 890ms
+   ✓ rolls back learn-a after both recipients acquired knowledge 872ms
+   ✓ rolls back learn-b after both recipients acquired knowledge 872ms
+   ✓ rolls back commit after both recipients acquired knowledge 886ms
+   ✓ rolls back contested draws at decision 1031ms
+   ✓ rolls back contested draws at execute 1296ms
+   ✓ rolls back contested draws at commit 1359ms
+   ✓ rejects cross-holder writers, injected state, forged public handles and edited saves 3165ms
+ ✓ src/test/interpretationPublic.test.ts (33 tests) 47025ms
+   ✓ separates intended explanation, produced glyph, perception, interpretation and recipient belief 1038ms
+   ✓ later context corrects interpretation without rewriting the original misunderstanding; literal decoding is a serious alternative 1708ms
+   ✓ unknown meaning retains the signal and differs from known false and absent private belief 2431ms
+   ✓ withholding, failed production and denied receipt do not fabricate meanings; an honest error is not misunderstanding 4119ms
+   ✓ distinguishes interpreting, retaining and accumulating meanings 3256ms
+   ✓ does not grant private intention from equal raw glyph/context; IntentOracle violates this 8235ms
+   ✓ uses actual perception120, interpretation130 and learning140; probes read earlier meanings 897ms
+   ✓ retains genuine contested reason distributions and addressed draw records 1267ms
+   ✓ rolls back source after both recipients acquired knowledge 672ms
+   ✓ rolls back observe-private after both recipients acquired knowledge 683ms
+   ✓ rolls back learn-private after both recipients acquired knowledge 671ms
+   ✓ rolls back probe-a after both recipients acquired knowledge 672ms
+   ✓ rolls back probe-b after both recipients acquired knowledge 673ms
+   ✓ rolls back context after both recipients acquired knowledge 690ms
+   ✓ rolls back raw after both recipients acquired knowledge 688ms
+   ✓ rolls back reasons after both recipients acquired knowledge 703ms
+   ✓ rolls back decision after both recipients acquired knowledge 714ms
+   ✓ rolls back intent after both recipients acquired knowledge 743ms
+   ✓ rolls back expression after both recipients acquired knowledge 780ms
+   ✓ rolls back plan after both recipients acquired knowledge 781ms
+   ✓ rolls back attempt after both recipients acquired knowledge 832ms
+   ✓ rolls back execute after both recipients acquired knowledge 901ms
+   ✓ rolls back observe-a after both recipients acquired knowledge 904ms
+   ✓ rolls back observe-b after both recipients acquired knowledge 892ms
+   ✓ rolls back interpret-a after both recipients acquired knowledge 918ms
+   ✓ rolls back interpret-b after both recipients acquired knowledge 909ms
+   ✓ rolls back learn-a after both recipients acquired knowledge 907ms
+   ✓ rolls back learn-b after both recipients acquired knowledge 933ms
+   ✓ rolls back commit after both recipients acquired knowledge 923ms
+   ✓ rolls back contested draws at decision 1087ms
+   ✓ rolls back contested draws at execute 1365ms
+   ✓ rolls back contested draws at commit 1430ms
+   ✓ rejects cross-holder writers, injected state, forged public handles and edited saves 3603ms
+ ✓ src/test/lyingPublic.test.ts (31 tests) 43239ms
+   ✓ constructs assertions from belief and opposing adopted purposes through actual choices 2154ms
+   ✓ retains exact contested arbitration and committed draws without seed selection 1494ms
+   ✓ failed lies preserve the whole intended assertion and expression but supply no recipient evidence 2996ms
+   ✓ an accidentally true lie remains contrary to mistaken speaker belief; unknown is not known false 2840ms
+   ✓ receipt need not achieve the intended belief: history resists and NoLearning admits without updating 2855ms
+   ✓ recipient learning affects only its own later probes 946ms
+   ✓ checks actual phases, including independent intent, expression and updates 1144ms
+   ✓ preserves complete later safe views and exposes truth-defined and private-copy violations 9607ms
+   ✓ rolls back source after both recipients acquired knowledge 599ms
+   ✓ rolls back observe-private after both recipients acquired knowledge 577ms
+   ✓ rolls back learn-private after both recipients acquired knowledge 569ms
+   ✓ rolls back probe-a after both recipients acquired knowledge 582ms
+   ✓ rolls back probe-b after both recipients acquired knowledge 572ms
+   ✓ rolls back context after both recipients acquired knowledge 584ms
+   ✓ rolls back raw after both recipients acquired knowledge 608ms
+   ✓ rolls back reasons after both recipients acquired knowledge 599ms
+   ✓ rolls back decision after both recipients acquired knowledge 612ms
+   ✓ rolls back intent after both recipients acquired knowledge 680ms
+   ✓ rolls back expression after both recipients acquired knowledge 676ms
+   ✓ rolls back plan after both recipients acquired knowledge 712ms
+   ✓ rolls back attempt after both recipients acquired knowledge 774ms
+   ✓ rolls back execute after both recipients acquired knowledge 780ms
+   ✓ rolls back observe-a after both recipients acquired knowledge 803ms
+   ✓ rolls back observe-b after both recipients acquired knowledge 805ms
+   ✓ rolls back learn-a after both recipients acquired knowledge 793ms
+   ✓ rolls back learn-b after both recipients acquired knowledge 793ms
+   ✓ rolls back commit after both recipients acquired knowledge 801ms
+   ✓ rolls back contested draws at decision 922ms
+   ✓ rolls back contested draws at execute 1201ms
+   ✓ rolls back contested draws at commit 1240ms
+   ✓ rejects cross-holder writers, injected state, forged public handles and edited saves 2920ms
+ ✓ src/test/communicationPublic.test.ts (31 tests) 43589ms
+   ✓ actually chooses disclose or conceal under opposing motive interventions while preserving speaker knowledge 2141ms
+   ✓ retains exact contested arbitration and a real committed draw ledger without choosing a seed for an outcome 1523ms
+   ✓ preserves intent and expression when an attempted disclosure fails and exposes intent-as-delivery 3066ms
+   ✓ keeps honest but inaccurate disclosure separate from world truth and negative knowledge separate from absence 2397ms
+   ✓ keeps EvidenceMean, LastReceipt and NoLearning separate while admitting the same assertions 2918ms
+   ✓ updates only the receiving holder and only later recipient probes 954ms
+   ✓ checks actual stage phases including distinct intent, expression, execution and recipient learning 1169ms
+   ✓ preserves whole later recipient views under hidden truth, concealment and nonrecipient interventions 9894ms
+   ✓ rolls back source after both recipients acquired knowledge 609ms
+   ✓ rolls back observe-private after both recipients acquired knowledge 585ms
+   ✓ rolls back learn-private after both recipients acquired knowledge 598ms
+   ✓ rolls back probe-a after both recipients acquired knowledge 595ms
+   ✓ rolls back probe-b after both recipients acquired knowledge 587ms
+   ✓ rolls back context after both recipients acquired knowledge 593ms
+   ✓ rolls back raw after both recipients acquired knowledge 612ms
+   ✓ rolls back reasons after both recipients acquired knowledge 623ms
+   ✓ rolls back decision after both recipients acquired knowledge 624ms
+   ✓ rolls back intent after both recipients acquired knowledge 659ms
+   ✓ rolls back expression after both recipients acquired knowledge 683ms
+   ✓ rolls back plan after both recipients acquired knowledge 698ms
+   ✓ rolls back attempt after both recipients acquired knowledge 757ms
+   ✓ rolls back execute after both recipients acquired knowledge 786ms
+   ✓ rolls back observe-a after both recipients acquired knowledge 801ms
+   ✓ rolls back observe-b after both recipients acquired knowledge 829ms
+   ✓ rolls back learn-a after both recipients acquired knowledge 809ms
+   ✓ rolls back learn-b after both recipients acquired knowledge 835ms
+   ✓ rolls back commit after both recipients acquired knowledge 823ms
+   ✓ rolls back contested draws at decision 975ms
+   ✓ rolls back contested draws at execute 1226ms
+   ✓ rolls back contested draws at commit 1242ms
+   ✓ rejects cross-holder writers, injected state, forged public handles and edited saves 2978ms
+
+ Test Files  4 passed (4)
+      Tests  127 passed (127)
+   Start at  01:48:15
+   Duration  192.27s (transform 1.01s, setup 0ms, collect 2.29s, tests 188.80s, environment 1ms, prepare 382ms)
+
+
+EXIT 0; 192.763s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.393s
+
+ARTIFACTS canonical/hash/budget/gzip PASS
+EXIT 0; 11.183s
+
+COMMAND npm run check:boundaries
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.659s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: CURRENT obligation counts are stale
+    at file:///C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/scripts/check-research-obligations.mjs:75:1
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.20.0
+
+EXIT 1; 4.084s
+
+COMMAND npm run check:git-size
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.844s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4475}
+
+EXIT 0; 3.853s
