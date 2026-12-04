@@ -1,4 +1,4 @@
-# Current work — M425 / final-candidate LEARN replay
+# Current work — M425 complete / final acceptance continues
 Full assembly acceptance delegated2026-12-04 under bounded self-approval.
 Candidate063bdd726b79bf751d5606ef90334f5343e5854c; rules/registry0.186.
 M422 foundations/frozen controls PASS; DET/EPI final replay PASS (2/21).
@@ -28,7 +28,7 @@ Keep all observations, all support identities, complete continuation101 and64-se
 Third gate covers unknown, positive/zero and denied profiles unchanged.
 Use all three M116 tests unchanged through fixture receiving; actual900/905 records,
 current906 consumer liveness, full safe-state/trace pair and repeat/restore equality.
-Every original source-law/numeric correspondence and14 original public controls stay.
+Every original source-law/numeric correspondence and19 original public controls stay.
 Risks: duplicate confidence, censoring interpreted as point, hidden leakage, invented
 prior, late read missing, support mismatch, source-capacity or persistence failure.
 No new seeds, profile tuning, truncated histories or relaxed liveness/byte assertions.
@@ -42,3 +42,9 @@ Done: all original native gates/current correspondences and public controls pass
 all LEARN keys classified on0.186; source and accepted laws remain pinned.
 Then ADAPT/SEM and remaining corpus dependencies; all21/15/132 and nine final gates
 remain. M422 frozen-control result retained; no UI, Campaign4 or new feature breadth.
+
+Planning count corrected from14 to19 against the original M116 receipt; full
+learnPublic.test.ts was always selected, so no vector selection or scope changed.
+
+PASS:3 native gates/36 correspondences/19 originals; no failure.
+[Result](ASSEMBLED_CHARACTER_M425_RESULT.md); final replay3/21.
