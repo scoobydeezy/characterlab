@@ -27,7 +27,7 @@ cannot create recipient knowledge. False evidence may create false belief; missi
 evidence remains unknown and cannot supply a claim. Recipient switch writes only to
 the permitted holder. Evaluate observed expression before physical success; never
 reinterpret earlier qualification from later success/failure.
-Attendance pair: same original acquisition, identical decision at11, chosen attendance;
+Attendance pair: identical acquisition between arms, identical decision at11, chosen attendance;
 permitted moves carrier to meeting, denied leaves origin. Preserve full continuation.
 Earlier choices may affect later goals/skill: classify any resulting difference through
 actual consumed state rather than forcing equality with isolated source psychology.
@@ -36,6 +36,12 @@ The first hidden run used an absent PERSON_SOURCE path; its final claim assertio
 wrongly expected true. Failure-0 retains it. The actual source is nested SOCIAL_SOURCE
 and communication reads person810. Use that path, assert source presence, read its
 actual retained claim, and keep original M404 false report. No production/law change.
+## Physical-permission repair (self-approved before rerun)
+Failure-1 shows opportunity evidence is not actuator permission: a report of no
+opportunity still allowed physical disclosure. Use existing PROTOCOL_PERMISSION_SOURCE
+at100 to block actual execution, preserving opportunity evidence. Both attendance
+arms receive identical permission events (true/false only) so their event/draw identities
+and earlier acquisition agree with each other. Primary M404 remains untouched.
 ## Verification / budgets
 <=3 capabilities;12 production/test files (planned1);20 evidence files/5MiB raw;
 600s/command,1800s cumulative, one job. Batch bounded full native controls, captured
