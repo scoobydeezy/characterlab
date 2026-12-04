@@ -8,7 +8,7 @@ Move only the new A/B availability reports from11 to10 (already a settled instan
 so observation120/learning140 completes before planner40 at11. Fresh receipts3/4;
 old reports and all original primary M404 histories stay unchanged. No chosen-action input.
 ## Scope / comparison
-One existing test file, environment-selected M409 receipt; no production change.
+One existing test plus one ordinary-appointment fixture; M409 receipt; no production change.
 M404 fixture seed0, body10/rate0, nonsocial goals importance1/urgency1, five actions;
 new availability reports make both A/B routes unavailable, third attendance stays live.
 Both arms have identical protocol permission event at11, differing only true/false.
@@ -31,6 +31,18 @@ M404/405 probabilities establish standing effects on other live candidates, not 
 attendance motive. After this pair, rerun all eight primary seeds with the missing
 current urgency supplied and require the third candidate actual probability consumer.
 Then enacted coercion and full clause reconciliation; no acceptance shortcut.
+## Task-ownership repair — self-approved before rerun
+Failure-1 has I=1/U=1 but reappraisal.motive replaces the garden task motive with0.
+The garden is a specialized mental task; M404 incorrectly reused it for attendance.
+Add a fourth ordinary appointment task within the existing five-task domain, with
+its own governed definition/content, plan and nonsocial declaration. Restore garden
+routes to their inherited reappraisal mappings. Appointment starts11, ends20, criteria
+4..6; I=1/U=1 through normal priority evidence, route0 attendance available from1.
+No production/law/seed change; all prior failed sources remain in receipts/Git.
+Require its final task motive and compiled reason, not merely priority intermediate.
+After the physical pair, requalify all eight primary seeds using this corrected task
+and require a live appointment probability consumer. Earlier M404/405/407 observations
+remain valid as captured but cannot close the intended appointment transfer claim.
 ## Limits / done
 <=3 capabilities;12 production/test files (planned1);20 evidence files/5MiB;
 600s/command,1800s cumulative, one job. Two native runs plus captured full gate,
