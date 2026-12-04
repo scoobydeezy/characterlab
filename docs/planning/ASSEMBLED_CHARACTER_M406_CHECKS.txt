@@ -1,0 +1,79 @@
+
+COMMAND npx vitest run src/test/assembledUndertakingExclusions.test.ts -t "identity406 (trivial|partial)" --bail 1
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledUndertakingExclusions.test.ts', '-t', 'identity406 (trivial|partial)', '--bail', '1']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledUndertakingExclusions.test.ts (73 tests | 71 skipped) 191883ms
+   ✓ identity406 trivial 97259ms
+   ✓ identity406 partial 94622ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 71 skipped (73)
+   Start at  18:41:41
+   Duration  258.55s (transform 3.85s, setup 0ms, collect 66.17s, tests 191.88s, environment 0ms, prepare 140ms)
+
+
+EXIT 0; 259.101s
+
+COMMAND npx vitest run src/test/assembledUndertakingExclusions.test.ts -t "identity406 (pressured|withheld)" --bail 1
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledUndertakingExclusions.test.ts', '-t', 'identity406 (pressured|withheld)', '--bail', '1']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledUndertakingExclusions.test.ts (73 tests | 71 skipped) 183326ms
+   ✓ identity406 pressured 96156ms
+   ✓ identity406 withheld 87169ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 71 skipped (73)
+   Start at  18:46:11
+   Duration  249.75s (transform 3.86s, setup 0ms, collect 65.93s, tests 183.33s, environment 0ms, prepare 133ms)
+
+
+EXIT 0; 250.291s
+
+COMMAND npx vitest run src/test/assembledUndertakingExclusions.test.ts -t "identity406 (absentMeaning|unaccepted)" --bail 1
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledUndertakingExclusions.test.ts', '-t', 'identity406 (absentMeaning|unaccepted)', '--bail', '1']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledUndertakingExclusions.test.ts (73 tests | 71 skipped) 182908ms
+   ✓ identity406 absentMeaning 95729ms
+   ✓ identity406 unaccepted 87178ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 71 skipped (73)
+   Start at  18:50:43
+   Duration  247.70s (transform 3.74s, setup 0ms, collect 64.31s, tests 182.91s, environment 0ms, prepare 122ms)
+
+
+EXIT 0; 248.231s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.315s
+
+COMMAND npm run check:boundaries
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.003s
+
+ARTIFACT CHECK: receipts, canonical payload lengths/hashes, decoded bytes, raw budget and exact gzip round-trip PASS.
+EXIT 0; 4.156s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4464}
+
+EXIT 0; 3.7s

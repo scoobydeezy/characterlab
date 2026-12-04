@@ -1,6 +1,6 @@
-# Current work — M406 / native undertaking exclusion controls
-Continue full Family12.12 under self-approval. [M405 PASS](ASSEMBLED_CHARACTER_M405_RESULT.md)
-at4d0711df; unchanged productionf06b4b5c/rules0.181. No family acceptance yet.
+# Current work — M406 complete / interpretation controls next
+Continue full Family12.12 under self-approval. [M406 PASS](ASSEMBLED_CHARACTER_M406_RESULT.md)
+unchanged productionf06b4b5c/rules0.181. No family acceptance yet.
 ## Observable comparison
 Real choices under trivial/partial significance, pressure, withheld evidence,
 unknown meaning or absent acceptance must not become earned identity/disposition.
