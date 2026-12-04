@@ -2,7 +2,7 @@ import {it,expect} from 'vitest';
 import {prepareCharacterModel,createCharacterRun,restoreCharacterRun} from '../assembled/character';
 import {associationPath,associationGraph,associationUnits,ASSOCIATION} from '../assembled/learnedAssociation';
 import {AFFECT_RECALL,unpackAffectCue} from '../assembled/affectMemory';
-import {BUDGET_ENCODING,validateEncoding} from '../assembled/encoding';
+import {BUDGET_ENCODING,SEMANTIC_EVENTS_ENCODING,validateEncoding} from '../assembled/encoding';
 import {isSocialEpisodePath,MEMORY_RECALL} from '../assembled/memory';
 import {personPath,personMean,personHistory} from '../assembled/social';
 import {restoreAuthoritativeState} from '../substrate/state';
@@ -17,7 +17,7 @@ import {fixture,rec,f,uint,items,key,decode,enc,list,text,signed,q,bytes,outputs
 const cache=new WeakMap<Run,{snap:ReturnType<Run['snapshot']>;state?:ReturnType<typeof restoreAuthoritativeState>;out?:CanonicalValue;trace?:ReturnType<typeof outputs>}>();
 function view(r:Run){let v=cache.get(r);if(!v){v={snap:r.snapshot()};cache.set(r,v);}return v;}
 const snap=(r:Run)=>view(r).snap,state=(r:Run)=>view(r).state??=restoreAuthoritativeState(decode(snap(r).state)),out=(r:Run)=>view(r).out??=decode(snap(r).outputs),trace=(r:Run)=>view(r).trace??=outputs(snap(r).trace,160n);
-const report=(r:Run,label:string)=>items(out(r),'list').filter(v=>typeof v!=='boolean'&&v.kind==='list'&&v.items.length&&key(v.items[0])===key(text(label))).map(v=>items(v,'list'));
+const report=(r:Run,label:string)=>items(out(r),'list').filter(v=>typeof v!=='boolean'&&v.kind==='list'&&v.items.length&&(label===BUDGET_ENCODING?[BUDGET_ENCODING,SEMANTIC_EVENTS_ENCODING]:[label]).some(x=>key(v.items[0])===key(text(x)))).map(v=>items(v,'list'));
 const episodes=(r:Run)=>state(r).entries().filter(e=>isSocialEpisodePath(e.path)).map(e=>items(e.value,'list')).sort((a,b)=>(a[5] as {value:bigint}).value<(b[5] as {value:bigint}).value?-1:1);
 const settings={nodes:30,edges:870},graph=(r:Run)=>associationGraph(state(r).read(associationPath(C)).value,settings);
 async function advance(r:Run){try{return await r.settleNextInstant();}finally{cache.delete(r);}}

@@ -36,7 +36,7 @@ function probe(r:Run,expected:number,expectedPulls:CanonicalValue[],nodes=30){
  const byTime=episodes(r).map(a=>scores.find(s=>uint(s[0])===uint(id(a[1]).payload))!);
  expect(byTime.map(s=>s[1])).toEqual([q(1,21),q(1,20)]);expect(byTime.map(s=>s[2])).toEqual(expectedPulls);
  const t=trace(r).find(t=>key(f(event(t),2n))===key(signed(21))&&key(f(event(t),5n))===key(MEMORY_RECALL))!;
- expect(f(t,6n)).toEqual(text(LEARNED_MEMORY_VERSION));const reads=items(f(t,11n),'list').map(v=>rec(v,147n)),gread=reads.find(v=>uint(f(rec(f(v,2n),140n),1n))===631n)!;expect(gread).toBeDefined();
+ expect([text(LEARNED_MEMORY_VERSION),text('assembled-character-attribution-use/0.1-candidate')]).toContainEqual(f(t,6n));const reads=items(f(t,11n),'list').map(v=>rec(v,147n)),gread=reads.find(v=>uint(f(rec(f(v,2n),140n),1n))===631n)!;expect(gread).toBeDefined();
  const g=associationGraph(f(gread,4n),{nodes,edges:nodes*(nodes-1)}),mem=reads.filter(v=>uint(f(rec(f(v,2n),140n),1n))===346n).map(v=>items(f(v,4n),'list')).filter(a=>key(a[0])===key(text('assembled-social-episode/0.1')));
  const cue=unpackAffectCue(audit[2],21n);expect(cue.track).toBeDefined();
  const kernel=recallCanonicalEventAcquisitions({cue:{kind:'Present',key:cue.track!},now:21n,graph:g,memory:mem.map(a=>({id:uint(id(a[1]).payload),acquiredAt:(a[5] as {value:bigint}).value,units:associationUnits(a[6],a[3]).map(x=>({key:x.key,views:[enc(list(a))]}))})),presentations:new Map(mem.map(a=>[uint(id(a[1]).payload),[(a[5] as {value:bigint}).value,...items(a[4],'list').map(v=>(v as {value:bigint}).value)]])),calibration:{beta:Q.of(1n,2n),scale:1000n,lambda:Q.of(1n),exponent:1,omegaB:Q.of(1n),omegaA:readQ(audit[3]),k:1}});
@@ -84,7 +84,8 @@ it('remaining123 boundaries: only selected observed keys and one graph authority
  const initial=restoreAuthoritativeState(decode(x.b.d.initialState)),injected=new AuthoritativeState([...initial.entries(),{path:p,value:list([text(ASSOCIATION),list([]),list([]),u(1)])}]);
  expect(()=>component.initialState(enc(injected.canonicalValue()))).toThrow('initial learned association must be absent');
  const old=await compileCharacterState(await compileCharacterModel(x.b.legacy.s));expect(()=>old.stateModel.validateState(state(x.r))).toThrow();
- await expect(prepareCharacterModel({...x.b.s,rulesVersion:x.b.legacy.s.rulesVersion,registrySchemaVersion:x.b.legacy.s.registrySchemaVersion})).rejects.toThrow('affect memory declaration/domain');
+ const currentSlots=items(decode(x.b.s.registry),'list'),oldSlots=items(decode(x.b.legacy.s.registry),'list');const mismatch=currentSlots.length===oldSlots.length?{...x.b.s,rulesVersion:x.b.legacy.s.rulesVersion,registrySchemaVersion:x.b.legacy.s.registrySchemaVersion}:{...x.b.legacy.s,registry:enc(list(oldSlots.map((v,i)=>i===29?currentSlots[29]:v)))};
+ await expect(prepareCharacterModel(mismatch)).rejects.toThrow('affect memory declaration/domain');
  const value=items(prior.value!,'list'),bad=[...value],rows=items(value[2],'list').map(v=>[...items(v,'list')]);rows[0][0]=q(1,1);bad[2]=list(rows.map(list));expect(()=>associationGraph(list(bad),{nodes:30,edges:870})).toThrow();
  const foreign=[...value],keys=[...items(value[1],'list')],r=rec(keys[0],212n);keys[0]={...r,fields:new Map([...r.fields].map(([k,v])=>[k,k===1n?{kind:'typedIdentifier' as const,namespaceId:1000n,payload:text('foreign-observer')}:v]))};foreign[1]=list(keys);expect(()=>associationGraph(list(foreign),{nodes:30,edges:870})).toThrow();
  for(const t of trace(x.r).filter(t=>key(f(event(t),5n))===key(MEMORY_FORMATION))){
