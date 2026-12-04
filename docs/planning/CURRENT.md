@@ -1,6 +1,6 @@
-# Current work — M405 / finish the fixed cross-context cohort
-Continue full Family12.12 under self-approval. [M404 PASS](ASSEMBLED_CHARACTER_M404_RESULT.md)
-at3d53ec31; unchanged production86fbec75/rules0.181. No family acceptance yet.
+# Current work — M405 complete / native controls next
+Continue full Family12.12 under self-approval. [M405 PASS](ASSEMBLED_CHARACTER_M405_RESULT.md)
+productionf06b4b5c/rules0.181; full fixed cohort passes. No family acceptance yet.
 ## Observable comparison
 Complete seeds2..7 of the SAME native custody/disclosure/appointment scenario.
 Combine with preserved M404 seeds0/1; no seed replacement or new psychological setting.
