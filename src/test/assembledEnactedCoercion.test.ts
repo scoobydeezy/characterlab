@@ -19,19 +19,19 @@ import {deflateRawSync,inflateRawSync} from 'node:zlib';
 // @ts-expect-error evidence hash
 import {createHash} from 'node:crypto';
 // @ts-expect-error test package environment
-const packageName=process.env.CHARACTER_MEMORY_PACKAGE,continuation=packageName==='M412',repair=packageName==='M413';
-const prefix=repair?'identity413':continuation?'identity412':'identity411';
-const labels=repair?['main0','main6','instruction0','correction0']:continuation?[...Array.from({length:8},(_,i)=>'main'+i),'withheld0']:['main0','main1','withheld0'];
-const file='docs/planning/ASSEMBLED_CHARACTER_'+(repair?'M413':continuation?'M412':'M411')+'_EVIDENCE.json',hash=(v:Uint8Array)=>createHash('sha256').update(v).digest('hex'),pack=(v:Uint8Array)=>({sha256:hash(v),length:v.length,deflateBase64:deflateRawSync(v).toString('base64')});
+const packageName=process.env.CHARACTER_MEMORY_PACKAGE,continuation=packageName==='M412',cohort=packageName==='M414',repair=packageName==='M413'||cohort;
+const prefix=cohort?'identity414':repair?'identity413':continuation?'identity412':'identity411';
+const labels=cohort?Array.from({length:8},(_,i)=>'main'+i):repair?['main0','main6','instruction0','correction0']:continuation?[...Array.from({length:8},(_,i)=>'main'+i),'withheld0']:['main0','main1','withheld0'];
+const file='docs/planning/ASSEMBLED_CHARACTER_'+(cohort?'M414':repair?'M413':continuation?'M412':'M411')+'_EVIDENCE.json',hash=(v:Uint8Array)=>createHash('sha256').update(v).digest('hex'),pack=(v:Uint8Array)=>({sha256:hash(v),length:v.length,deflateBase64:deflateRawSync(v).toString('base64')});
 const localEvidence=()=>existsSync(file)?JSON.parse(readFileSync(file,'utf8')):{};
-const evidence=()=>({...continuation?JSON.parse(readFileSync('docs/planning/ASSEMBLED_CHARACTER_M411_EVIDENCE.json','utf8')):{},...localEvidence()});
+const evidence=()=>({...cohort?JSON.parse(readFileSync('docs/planning/ASSEMBLED_CHARACTER_M413_EVIDENCE.json','utf8')):{},...continuation?JSON.parse(readFileSync('docs/planning/ASSEMBLED_CHARACTER_M411_EVIDENCE.json','utf8')):{},...localEvidence()});
 const put=(k:string,v:unknown)=>{const e=localEvidence();expect(e[k]).toBeUndefined();e[k]=v;writeFileSync(file,JSON.stringify(e,null,2)+'\n');};
 const tag=(v:CanonicalValue|undefined,t:string)=>v!==undefined&&typeof v!=='boolean'&&v.kind==='list'&&v.items.length>0&&key(v.items[0])===key(text(t));
 const unpack=(v:{deflateBase64:string})=>decode(inflateRawSync(Uint8Array.from(atob(v.deflateBase64),c=>c.charCodeAt(0))));
 let active:Awaited<ReturnType<typeof start>>|undefined;
 afterEach(({task})=>{if(task.result?.state==='fail')put('failure-'+Object.keys(localEvidence()).filter(k=>k.startsWith('failure-')).length,{test:task.name,errors:task.result.errors,...active?{input:pack(active.b.d.orderedInputs),state:pack(active.r.snapshot().state),outputs:pack(active.r.snapshot().outputs),trace:pack(active.r.snapshot().trace),diagnostic:active.r.diagnostic()?pack(active.r.diagnostic()!):null}:{}});active=undefined;});
 const fixture=(name='main',seed=0)=>{const b=baseFixture(name,seed);return repair?{...b,s:{...b.s,rulesVersion:COST_BASIS_RULES,registrySchemaVersion:COST_BASIS_REGISTRY}}:b;};
-const cases:readonly(readonly[string,number])[]=repair?[['instruction',0],['main',0],['main',6],['correction',0]]:continuation?[2,3,4,5,6,7].map(seed=>['main',seed]as const):[['main',0],['main',1],['withheld',0]];
+const cases:readonly(readonly[string,number])[]=cohort?[1,2,3,4,5,7].map(seed=>['main',seed]as const):repair?[['instruction',0],['main',0],['main',6],['correction',0]]:continuation?[2,3,4,5,6,7].map(seed=>['main',seed]as const):[['main',0],['main',1],['withheld',0]];
 for(const [name,seed]of cases)it(prefix+' native '+name+seed,async()=>{
  const b=fixture(name,seed),x=await start(b);active=x;const rows:unknown[]=[];let restored:typeof x.r|undefined,continuations=0,prior:CanonicalValue[]=[],journal:string[]=[];
  for(let n=0;n<64;n++){const more=await x.r.settleNextInstant();if(restored){expect(await restored.settleNextInstant()).toBe(more);expect(hash(restored.save())).toBe(hash(x.r.save()));continuations++;}if(!more)break;expect(n).toBeLessThan(63);
@@ -149,9 +149,9 @@ it('identity413 composed self and cost motives',async()=>{
 it('identity413 distinct motive ownership',async()=>{const b=fixture(),slots=[...items(decode(b.s.registry),'list')],eligibility=[...items(slots[22],'list')],declaration=[...items(eligibility[2],'list')];declaration[4]=b.task;eligibility[2]=list(declaration);slots[22]=list(eligibility);await expect(prepareCharacterModel({...b.s,registry:enc(list(slots))})).rejects.toThrow('refusal risk task owned by another motive consumer');put('ownership',{pass:true,distinctSelfAndRiskRequired:true});});
 
 import {cognitiveRecord as cr} from '../assembled/codecs';
-it('identity413 final support and null disposition',async()=>{
+it((cohort?'identity414':'identity413')+' final support and null disposition',async()=>{
  await prepareCharacterModel(fixture().s);let preserved=0;
- for(const label of ['main0','main6','instruction0','correction0']){
+ for(const label of labels){
  const e=evidence()[label],b=fixture(),traces=items(unpack(e.trace),'list').map(v=>rec(v,160n)),risk=(v:CanonicalValue)=>{const k=rec(f(rec(v,402n),1n),401n);return uint(f(k,3n))===1n&&key(f(k,2n))===key(b.third);};
  for(const row of e.rows.filter((r:{at:string})=>['3','5','7','9'].includes(r.at))){
  const t=traces.find(t=>{const out=f(t,13n);return typeof out!=='boolean'&&out.kind==='list'&&tag(out.items[1],COERCION+'/basis')&&uint(items(out.items[1],'list')[1])===BigInt(row.at);})!,out=items(f(t,13n),'list'),report=items(out[1],'list'),early=items(f(rec(out[0],403n),3n),'set').filter(risk),decision=rec(unpack(row.decision),409n),raw=rec(f(rec(f(decision,3n),408n),2n),403n),final=items(f(raw,3n),'set').filter(risk);
