@@ -21,6 +21,16 @@ Final captured gate combines the two new runs with retained M408 seven controls:
 hidden truth exact state/choices versus M404; claims bind actual expression/delivery
 and permitted recipient evidence. Different report polarity and unavailable evidence
 remain distinct. No new seeds, parameters, laws, scenarios or alternative psychology.
+## Missing-current-input repair — self-approved before rerun
+M409 failure-0 has live third appraisal and known-available attendance, but I=1/U=Unknown
+yields M=0 and no compiled reason. M404 only added third urgency to the initial source.
+Add the declared urgency1 to the existing at11 PRIORITY_DISPLAY in both attendance
+arms; importance remains retained1. Require actual M=1 and a compiled third-task reason.
+Preserve the NoReasons failure, all laws/seeds and original primary bytes. The old
+M404/405 probabilities establish standing effects on other live candidates, not an
+attendance motive. After this pair, rerun all eight primary seeds with the missing
+current urgency supplied and require the third candidate actual probability consumer.
+Then enacted coercion and full clause reconciliation; no acceptance shortcut.
 ## Limits / done
 <=3 capabilities;12 production/test files (planned1);20 evidence files/5MiB;
 600s/command,1800s cumulative, one job. Two native runs plus captured full gate,
