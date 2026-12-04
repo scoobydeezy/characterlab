@@ -18,6 +18,7 @@ export function undertakingContext(v:CanonicalValue,definitions:readonly Canonic
  let a=items(v,'list');if(txt(a[0])==='assembled-identity-experiment/0.1')a=items(a[1],'list');
  if(!definitions){require(txt(a[0])!==UNDERTAKING_CONTEXT,'source without definitions');return undefined;}
  require(a.length===6&&txt(a[0])===UNDERTAKING_CONTEXT&&a.slice(3).every(v=>typeof v==='boolean'),'source grammar');
+ const base=items(a[1],'list');require(base.length===4&&txt(base[0])==='assembled-identity-eligibility/0.1','old base context required');
  const definition=definitions.find(d=>key(items(d,'list')[0])===key(a[2]));require(!!definition,'unknown context');
  return {base:a[1],definition:definition!,available:a[3]===true,accepted:a[4]===true,contrary:a[5]===true};
 }
