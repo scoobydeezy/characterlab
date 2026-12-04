@@ -16,7 +16,8 @@ it('M100 boundaries reject invented knowledge, foreign authority, rewrites and g
  expect(()=>validateWitness(list([typedIdentifier(1168,u(1)),h,signed(12),taskD,list([u(1),u(1),u(0)])]),path)).toThrow('target');expect(()=>validateWitness(list([typedIdentifier(1168,u(1)),h,signed(12),taskC,list([u(2),u(1),u(4)])]),path)).toThrow('metadata');
  const prepared=await prepareCharacterModel(b.s),rows=items(decode(b.d.orderedInputs),'list'),source=rows.find(v=>key(items(v,'list')[2])===key(W_SOURCE))!;
  for(const added of [source,list([signed(21),u(140),W_LEARN,list([]),list([])]),list([signed(21),u(30),W_SOURCE,list([taskC,true,u(0),false]),list([])])])await expect(createCharacterRun(prepared,{...b.d,orderedInputs:enc(list([...rows,added]))})).rejects.toThrow();
- await expect(createCharacterRun(await prepareCharacterModel({...b.s,rulesVersion:RECURRENCE_RULES,registrySchemaVersion:RECURRENCE_REGISTRY}),b.d)).rejects.toThrow('version');
+ if(b.s.rulesVersion==='rules/assembled-character/0.186-candidate')await expect(prepareCharacterModel({...b.s,rulesVersion:RECURRENCE_RULES,registrySchemaVersion:RECURRENCE_REGISTRY})).rejects.toThrow(/registry|version/);
+ else await expect(createCharacterRun(await prepareCharacterModel({...b.s,rulesVersion:RECURRENCE_RULES,registrySchemaVersion:RECURRENCE_REGISTRY}),b.d)).rejects.toThrow('version');
  expect(lifecycleMetadata(undefined)).toEqual(list([u(0),u(0),u(0)]));expect(()=>commitmentObserverView([],m.communication!.recipients,-1)).toThrow();
  console.info('M100 BOUNDARIES PASS prior versions/generated ingress, duplicate/malformed source, invented initial knowledge, foreign writer, rewrite/remove, bad target/status and observer selector reject');
 },570000);
