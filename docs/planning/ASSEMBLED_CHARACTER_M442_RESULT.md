@@ -8,7 +8,7 @@ Candidate063bdd726b79bf751d5606ef90334f5343e5854c; planc0e9eea8.
 [Checks](ASSEMBLED_CHARACTER_M442_CHECKS.txt), [artifacts](ASSEMBLED_CHARACTER_M442_ARTIFACTS.json).
 Two test ports reuse M441's append-only receiver. All original assertion bodies,
 sources, controls, full101 calendars, laws and calibration are preserved.
-No production/formal changes, failure, comparison amendment or seed search.
+No production/formal changes, behavioral failure, comparison amendment or seed search.
 
 Seed0/body51/cap100/rate1/grid20/threshold60; stress/bias0, three tasks,
 nonsocial threat/passive encounters and original panels/samples retained.
@@ -43,4 +43,12 @@ Renews PHEN-AFFECT:6/7/9/10/11 and BRIEF12.5-2/3 with relief/perception edges.
 AFFECT remains pending memory/reappraisal, embarrassment, factorial/stress and
 goal/sensing/no-ground gates. Final members14/21; final132/nine conditions open.
 
-Types, boundaries/research, preservation and document/evidence caps pass. Verification703.917s plus30s closure allowance; longest341.118s. No extension.
+Types, boundaries/research, preservation and document/evidence caps pass. Verification731.174s plus30s closure allowance; longest341.118s. No extension.
+
+Post-commit preservation repair: the new response port accidentally used the older
+M177 path assembledAffectResponseFinal.test.ts. Commit2292ddeb retains the mistake.
+The M177 file is restored exactly fromc0e9eea8; the tested port is moved byte-for-byte
+to assembledAffectResponseFinalReplay.test.ts. All test receipts remain at their
+original logged path; no behavioral rerun is needed for an identical file in the
+same directory. Type checking reruns for discovery/import preservation. Future
+ports assert destination absence before writing. No historical evidence is erased.

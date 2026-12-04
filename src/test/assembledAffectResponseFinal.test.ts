@@ -1,12 +1,8 @@
-/** M442 planc0e9eea8: final0.186 receiver, original M442 comparisons unchanged. */
-/** M185 plan61513dc6: current affect, same reference laws and coupled production choice. */
+/** M177 plans58bd3df8/2ea182ab: current live affect, only competing urgency26 varies. */
 import {it,expect} from 'vitest';
-import {responseBase as originalResponseBase} from './fixtures/assembledAffectCurrent';
-import {carryMemory,outputs} from './fixtures/assembledAffectFinal';
-const responseBase=(...args:Parameters<typeof originalResponseBase>)=>carryMemory(originalResponseBase(...args));
-import {dataRecord as metadataRecord} from '../campaign2/canonicalData';
+import {fixture as memory} from './fixtures/assembledAffectMemoryFinal';
 import {cachedMemory,startMemory,type MemoryRun as Run} from './fixtures/assembledMemoryFinal';
-import {rec,f,uint,items,key,decode,enc,list,text,signed,q,bytes,C,exact,target,u,type CanonicalValue} from './fixtures/assembledFamiliarity';
+import {rec,f,uint,items,key,decode,enc,list,text,signed,q,bytes,outputs,C,exact,target,u,type CanonicalValue} from './fixtures/assembledFamiliarity';
 import {dataIdentity as id} from '../campaign2/canonicalData';
 import {restoreAuthoritativeState} from '../substrate/state';
 import {restoreCharacterRun} from '../assembled/character';
@@ -21,7 +17,7 @@ import {personPath} from '../assembled/social';
 import {arbitrationOutput} from '../assembled/arbitration';
 import {randomAddressValue,naturalRandomKeyValue} from '../substrate/random';
 import {sid} from '../assembled/skill';
-const at=(v:CanonicalValue)=>{if(typeof v==='boolean'||v.kind!=='signed')throw Error('M185 RESPONSE signed');return v.value;};
+const at=(v:CanonicalValue)=>{if(typeof v==='boolean'||v.kind!=='signed')throw Error('M177 signed');return v.value;};
 const json=(v:unknown)=>JSON.stringify(v,(_k,x)=>typeof x==='bigint'?String(x):x);
 const state=(r:Run)=>restoreAuthoritativeState(decode(r.snapshot().state));
 const reports=(r:Run,label:string)=>items(decode(r.snapshot().outputs),'list').filter(v=>typeof v!=='boolean'&&v.kind==='list'&&key(v.items[0])===key(text(label))).map(v=>items(v,'list'));
@@ -29,10 +25,7 @@ const event=(t:ReturnType<typeof rec>)=>rec(f(t,4n),130n);
 const result=(d:CanonicalValue)=>{const s=rec(f(rec(d,409n),4n),419n);expect(uint(f(s,1n)),'live resolved choice').toBe(3n);return rec(f(s,2n),420n);};
 const fraction=(x:Q)=>x.numerator+'/'+x.denominator;
 function fixture(urgency=1,permitted=true,hidden=false){
- const b=responseBase(hidden),slots=items(decode(b.s.registry),'list');
- expect(b.s.rulesVersion).toBe('rules/assembled-character/0.186-candidate');expect(items(slots[6],'list')).toEqual([text('assembled-body/0.2'),q(100,1),q(1,1),q(20,1),q(60,1),true,true,signed(0)]);
- const defs=items(slots[0],'set').filter(v=>typeof v!=='boolean'&&v.kind==='record'&&v.schema.typeId===171n).map(v=>metadataRecord(v,171n));
- const protocol=defs.find(v=>key(f(v,1n))===key(sid(1027,'definition/protocol-execution')))!;expect(f(metadataRecord(f(protocol,4n),434n),1n)).toBe(false);
+ const b=memory(hidden?'hidden':'risk'),slots=items(decode(b.s.registry),'list');
  const threat=items(slots[28],'list')[4],group=items(items(slots[19],'list')[1],'list').map(v=>items(v,'list')).find(a=>key(a[0])===key(target))!;
  const competing=items(items(group[1],'list')[0],'list')[0];expect(key(competing)).not.toBe(key(threat));
  let changed=0;const rows=items(decode(b.d.orderedInputs),'list').map(v=>{const a=[...items(v,'list')];if(at(a[0])===25n&&key(a[2])===key(DISPLAY)){const p=items(a[3],'list');a[3]=list([p[0],list(items(p[1],'list').map(v=>{const r=[...items(v,'list')];if(key(r[0])===key(competing))r[3]=uint(r[1])===1n;return list(r);}))]);return list(a);}if(at(a[0])!==26n||key(a[2])!==key(PRIORITY_DISPLAY))return v;
@@ -44,8 +37,7 @@ async function through(r:Run,t:bigint){for(let n=0;r.snapshot().clock<t;n++){exp
 async function finish(r:Run){for(let n=0;await r.settleNextInstant();n++)expect(n).toBeLessThan(96);expect(r.snapshot().clock).toBe(101n);expect(r.diagnostic()).toBeUndefined();}
 function projection(x:Awaited<ReturnType<typeof create>>){
  const r=x.run,a=reports(r,SHARED_AFFECT_APPRAISAL).find(a=>uint(a[1])===26n)!;
- expect(a,'live shared appraisal26').toBeDefined();expect(a[6]).toEqual(list([q(2,5),q(2,5)]));
- const body=rec(items(items(a[7],'list')[1],'list')[2],461n);expect(f(body,6n)).toEqual(text('embodied-level-observation/0.2-candidate'));expect([f(rec(f(body,5n),462n),1n),f(rec(f(body,5n),462n),2n)]).toEqual([q(20,1),q(40,1)]);expect(a[5]).toEqual(text('Known'));expect(readQ(items(a[6],'list')[1]).compare(Q.of(0n))).toBeGreaterThan(0);
+ expect(a,'live shared appraisal26').toBeDefined();expect(a[5]).toEqual(text('Known'));expect(readQ(items(a[6],'list')[1]).compare(Q.of(0n))).toBeGreaterThan(0);
  const d=outputs(r.snapshot().outputs,409n).find(v=>at(f(v,2n))===26n)!;expect(d).toBeDefined();
  const data=result(d),context=rec(f(d,3n),408n),raw=rec(f(context,2n),403n),ns=items(f(context,3n),'list').map(v=>rec(v,407n));
  const candidates=items(f(rec(f(raw,2n),398n),3n),'list').map(v=>f(rec(v,397n),1n));expect(candidates.length).toBeGreaterThanOrEqual(2);expect(candidates.length).toBeLessThanOrEqual(3);
@@ -65,7 +57,7 @@ function projection(x:Awaited<ReturnType<typeof create>>){
  expect(outputs(r.snapshot().outputs,433n).some(o=>{const intent=rec(f(rec(f(rec(f(o,2n),432n),2n),431n),2n),425n);return key(f(intent,2n))===key(d);}), 'actual intent/attempt/execution consumes decision').toBe(true);
  const mass=new Map(items(f(data,2n),'list').map(v=>{const p=rec(v,421n);return [key(f(p,1n)),readQ(f(p,2n))];}));
  const effective=(candidate:CanonicalValue)=>uint(f(data,8n))===1n?Q.of(key(f(data,1n))===key(candidate)?1n:0n):mass.get(key(candidate))!;
- console.info('M442 RESPONSE LIVE '+json({urgency:operand[2],motive:operand[3],affect:a[6],nuclei:ns.map(n=>({die:uint(f(n,4n)),standing:n.schema.schemaVersion===3n?uint(f(n,10n)):0n})),mode:uint(f(data,8n)),probabilities:candidates.map(c=>fraction(effective(c)))}));
+ console.info('M177 LIVE '+json({urgency:operand[2],motive:operand[3],affect:a[6],nuclei:ns.map(n=>({die:uint(f(n,4n)),standing:n.schema.schemaVersion===3n?uint(f(n,10n)):0n})),mode:uint(f(data,8n)),probabilities:candidates.map(c=>fraction(effective(c)))}));
  return {a,d,data,context,raw,ns,candidates,effective,operand,base};
 }
 const gcd=(a:bigint,b:bigint):bigint=>b?gcd(b,a%b):a,lcm=(a:bigint,b:bigint)=>a/gcd(a,b)*b;
@@ -91,12 +83,12 @@ async function enumerate(s:ReturnType<typeof fixture>['b']['s'],xs:ReturnType<ty
  if(winners[0]!==winners[1])changed++;
  }
  for(const[arm,x]of xs.entries())for(const c of x.candidates)expect(Q.of(counts[arm].get(key(c))??0n,total)).toEqual(x.effective(c));
- expect(changed).toBeGreaterThan(0n);console.info('M442 RESPONSE COUPLED '+json({total,changed,counts:counts.map((m,i)=>xs[i].candidates.map(c=>m.get(key(c))??0n))}));
+ expect(changed).toBeGreaterThan(0n);console.info('M177 COUPLED '+json({total,changed,counts:counts.map((m,i)=>xs[i].candidates.map(c=>m.get(key(c))??0n))}));
 }
-it('final442 response same affect different response with exact coupled arbitration',async()=>{
+it('final177 same affect different response with exact coupled arbitration',async()=>{
  const high=await create(),low=await create(0);expect(high.b.s).toEqual(low.b.s);bytes(high.b.d.initialState,low.b.d.initialState);
  const a=items(decode(high.b.d.orderedInputs),'list'),b=items(decode(low.b.d.orderedInputs),'list');expect(a.filter((v,i)=>key(v)!==key(b[i]))).toHaveLength(1);
- for(let n=0;high.run.snapshot().clock<25n;n++){expect(n).toBeLessThan(96);for(const x of[high,low])expect(await x.run.settleNextInstant()).toBe(true);expect(high.run.snapshot().clock).toBe(low.run.snapshot().clock);bytes(high.run.snapshot().state,low.run.snapshot().state);bytes(high.run.snapshot().outputs,low.run.snapshot().outputs);}expect(high.run.snapshot().clock).toBe(25n);
+ for(const x of[high,low])await through(x.run,25n);bytes(high.run.snapshot().state,low.run.snapshot().state);bytes(high.run.snapshot().outputs,low.run.snapshot().outputs);
  for(const x of[high,low])await through(x.run,26n);const h=projection(high),l=projection(low);
  expect(h.a).toEqual(l.a);for(const p of[reappraisalPath(C),personPath(C,target)])expect(state(high.run).read(p)).toEqual(state(low.run).read(p));
  expect(reports(high.run,AFFECT_RECALL)).toEqual(reports(low.run,AFFECT_RECALL));
@@ -108,19 +100,19 @@ it('final442 response same affect different response with exact coupled arbitrat
  const competingNucleus=h.ns.find(n=>key(f(rec(f(n,1n),404n),3n))===key(f(rec(high.competing,371n),2n)))!;expect(competingNucleus,'live competing ground').toBeDefined();
  const alternative=f(rec(f(competingNucleus,1n),404n),1n);expect(h.effective(alternative).compare(Q.of(0n))).toBeGreaterThan(0);
  for(const x of[high,low])await finish(x.run);
- console.info('M442 RESPONSE PRIMARY PASS same positive complete appraisal/knowledge/memory, only competing current urgency changes actual reason and exact response mass; FearAsCommand/constant-affect-only response fail; full101.');
+ console.info('M177 PRIMARY PASS same positive complete appraisal/knowledge/memory, only competing current urgency changes actual reason and exact response mass; FearAsCommand/constant-affect-only response fail; full101.');
 },540000);
-it('final442 response denied urgency stays unknown and cannot change response',async()=>{
+it('final177 denied urgency stays unknown and cannot change response',async()=>{
  const a=await create(1,false),b=await create(0,false);
- for(let n=0;a.run.snapshot().clock<26n;n++){expect(n).toBeLessThan(96);for(const x of[a,b])expect(await x.run.settleNextInstant()).toBe(true);expect(a.run.snapshot().clock).toBe(b.run.snapshot().clock);bytes(a.run.snapshot().state,b.run.snapshot().state);bytes(a.run.snapshot().outputs,b.run.snapshot().outputs);}expect(a.run.snapshot().clock).toBe(26n);const x=projection(a),y=projection(b);expect(x.operand[2]).toEqual(list([]));expect(y.operand[2]).toEqual(list([]));
+ for(const x of[a,b])await through(x.run,26n);const x=projection(a),y=projection(b);expect(x.operand[2]).toEqual(list([]));expect(y.operand[2]).toEqual(list([]));
  bytes(a.run.snapshot().state,b.run.snapshot().state);bytes(a.run.snapshot().outputs,b.run.snapshot().outputs);expect(x.d).toEqual(y.d);
- for(let n=0;n<96;n++){const more=await a.run.settleNextInstant();expect(await b.run.settleNextInstant()).toBe(more);bytes(a.run.snapshot().state,b.run.snapshot().state);bytes(a.run.snapshot().outputs,b.run.snapshot().outputs);if(!more)break;if(n===95)throw Error('M185 denied cap');}for(const r of[a.run,b.run]){expect(r.snapshot().clock).toBe(101n);expect(r.diagnostic()).toBeUndefined();}console.info('M442 RESPONSE DENIED PASS different unpermitted urgency displays, identical unknown evidence and actual response; full101.');
+ for(const r of[a.run,b.run])await finish(r);console.info('M177 DENIED PASS different unpermitted urgency displays, identical unknown evidence and actual response; full101.');
 },540000);
-it('final442 response privacy independent repeat and exact public continuation',async()=>{
+it('final177 privacy independent repeat and exact public continuation',async()=>{
  const a=await create(),repeat=await create(),hidden=await create(1,true,true);expect(key(decode(a.b.d.orderedInputs))).not.toBe(key(decode(hidden.b.d.orderedInputs)));
- for(let n=0;a.run.snapshot().clock<25n;n++){expect(n).toBeLessThan(96);for(const x of[a,repeat,hidden])expect(await x.run.settleNextInstant()).toBe(true);exact(a.run,repeat.run);bytes(a.run.snapshot().state,hidden.run.snapshot().state);bytes(a.run.snapshot().outputs,hidden.run.snapshot().outputs);}expect(a.run.snapshot().clock).toBe(25n);
+ for(const x of[a,repeat,hidden])await through(x.run,25n);exact(a.run,repeat.run);bytes(a.run.snapshot().state,hidden.run.snapshot().state);bytes(a.run.snapshot().outputs,hidden.run.snapshot().outputs);
  const restored=cachedMemory(await restoreCharacterRun(a.b.s,{initialState:a.b.d.initialState,orderedInputs:a.b.d.orderedInputs,save:a.run.save()}));exact(a.run,restored);
- for(let n=0;n<96;n++){const more=await a.run.settleNextInstant();for(const p of[repeat.run,restored]){expect(await p.settleNextInstant()).toBe(more);exact(a.run,p);}expect(await hidden.run.settleNextInstant()).toBe(more);bytes(a.run.snapshot().state,hidden.run.snapshot().state);bytes(a.run.snapshot().outputs,hidden.run.snapshot().outputs);if(!more)break;if(n===95)throw Error('M185 RESPONSE queue cap');}
+ for(let n=0;n<96;n++){const more=await a.run.settleNextInstant();for(const p of[repeat.run,restored]){expect(await p.settleNextInstant()).toBe(more);exact(a.run,p);}expect(await hidden.run.settleNextInstant()).toBe(more);bytes(a.run.snapshot().state,hidden.run.snapshot().state);bytes(a.run.snapshot().outputs,hidden.run.snapshot().outputs);if(!more)break;if(n===95)throw Error('M177 queue cap');}
  expect(a.run.snapshot().clock).toBe(101n);for(const r of[a.run,repeat.run,restored,hidden.run])expect(r.diagnostic()).toBeUndefined();
- console.info('M442 RESPONSE PERSISTENCE PASS every remaining state/output/trace/save/run byte after25; hidden physical truth changes no safe state/output; complete101.');
+ console.info('M177 PERSISTENCE PASS every remaining state/output/trace/save/run byte after25; hidden physical truth changes no safe state/output; complete101.');
 },540000);
