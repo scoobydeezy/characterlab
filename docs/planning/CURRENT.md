@@ -1,7 +1,7 @@
 # Current work — M420 / combined longitudinal history
 Owner2026-12-04 delegates full Family12.15 self-approval. M419 closed9a225bf2.
 Production95df5d93/rules0.185;14/15 families,E120/P10/N0/U2=132.
-One active package; no UI, autonomous peers or alternate psychological pipelines.
+| Research obligations | **1 active / 17 conditional / 0 unowned** |
 ## Observable capability and declared scenario
 Join (1) developmental skill loss/recovery, (2) episodic consolidation/reconstruction,
 and (3) acquired habit-supported routine resumption under retained goals in the same
@@ -19,7 +19,7 @@ At46 A urgency is quiet and B is live, with both task routes visibly available.
 Actual reward sensing and visible same-context cue accompany action opportunities.
 Primary admits reward evidence; matched history control denies only reward evidence
 through44, with identical physical inputs and normal current evidence at46.
-No authored belief or habit. Require live B appraisal/motive/reasons in both arms,
+No authored belief/habit. Require live B appraisal/motive/reasons in both arms,
 retained goal/plan, acquired history read, habit route offered only with experience,
 and changed exact decision probability under unchanged laws (no unmatched-dice
 winner attribution). Same post-history environment; preserve any deterministic
@@ -74,7 +74,7 @@ Failure-1: admitted32 still executed inherited10. Bind the existing domain compi
 to the two committed scalar rows in the unchanged core domain topology; runtime/ingress/restore
 consumers share that domain object. No frozen source edit. Native counters must
 reach11..12 and respect32; earlier failed snapshots remain.
-
 Failure-2: move display46 to45 before planning; preserve null and read dice411/2.
 Failure-3: tolerance consumer rejects11. Extend Reciprocal/Unattenuated to declared
-capacity; Linear retains10. Check old-domain equivalence and new bounds first.
+capacity; Linear retains10; all363 old challenges agree. Failure-4 completed101
+with p=7/9, then a411/2 reader failed. Recheck its saved trace; no native rerun.
