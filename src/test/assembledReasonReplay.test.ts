@@ -40,7 +40,7 @@ function legacyEvidence(raw:CanonicalValue){
  expect(forward.size).toBe(inverse.size);expect(forward.size).toBeGreaterThan(0);
  console.info('M95 EVIDENCE BIJECTION '+forward.size+' distinct atoms; inverse/weights exact; diagnostic only');return projected;
 }
-function original(raw:CanonicalValue,source:{registry:Uint8Array},law=1,grouped=false){
+export function original(raw:CanonicalValue,source:{registry:Uint8Array},law=1,grouped=false){
  const {rows}=originalOperands(legacyEvidence(raw));let groups:CanonicalValue[][];
  if(grouped){const m=new Map<string,CanonicalValue[]>();for(const row of rows){const d=rec(f(row,1n),916n),k=key(list([f(d,2n),f(d,3n),f(d,4n)]));m.set(k,[...(m.get(k)??[]),row]);}groups=[...m.values()];}
  else groups=[rows];
