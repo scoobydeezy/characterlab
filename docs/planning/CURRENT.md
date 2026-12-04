@@ -1,4 +1,5 @@
-# Current work — M409 / complete native undertaking consequences
+# Current work — M409 complete; corrected primary cohort next
+[M409 result](ASSEMBLED_CHARACTER_M409_RESULT.md): attendance/privacy gate PASS; no family closure.
 Continue full Family12.12 under self-approval. [M408](ASSEMBLED_CHARACTER_M408_RESULT.md)
 preserves seven passing native controls and four failures. Productionf06b4b5c/rules0.181.
 ## Observable capability / bounded repair
