@@ -91,3 +91,30 @@ M411 establishes the port and first native connection; remaining fixed cohort/co
 verification is split prospectively as needed. Family acceptance needs all eight12.12
 clauses and the original controls; no package pass changes the pinned denominator.
 Carry RO-C3-009/010/013/014/017/019/020/021; no new superiority/reduction claim.
+
+## Candidate0.2 successor — authenticated cost basis (M413)
+Rules/registry0.183; old0.182 and its traces remain reproducible controls.
+The prior implementation scales the ordinary motive at60 but its priority-basis
+receiver still requires the unscaled priority strength. This rejects fractional
+costs and omits cost observations from the raw ground's support. This is a receiving
+defect, not a change to Mean, Threshold, task priority or identity formation.
+
+At60 retain the authenticated risk-task strength before and after scaling.
+At80 require the priority report's strength to equal that before value and each
+risk base signal's strength to equal the after value. Keep the original priority
+observations; add precisely the selected prior cost observation IDs and the current
+permitted request/recognition observation IDs. Unknown cost has no active cost ground.
+Other tasks, roles, meaning, sources and descriptions remain governed by their
+existing producers. The common reason compiler still decides support overlap.
+Trace the actual before/after raw projection, priority report, cost-appraisal report
+and merged support. No actual policy actor, power, penalty or stock becomes a source.
+Mismatch remains a rejection; do not rewrite priority evidence to fit the consumer.
+Old0.182 receiving stays unchanged and its fractional rejection is a control.
+
+Each fixed seed remains mandatory but a genuine biography may comply at all four
+demands and therefore have no cost trial. Such a history must keep Unknown, creates
+no pressure credit exclusion and supplies no positive cost-effect claim. Retain it
+as a null under the current decision/formation composition, without adding an
+opportunity, forcing refusal, changing calibration or replacing the seed. The full
+cohort still requires actual learned-cost probability changes and Threshold exclusion
+of otherwise nonzero contributions. This clarifies the cohort gate after M412 seed6.

@@ -1,39 +1,38 @@
-# Current work — M412 / complete enacted-cost fixed cohort
-Continue full Family12.12 under delegated self-approval. M411's native causal gate
-passes on production1683906f/rules0.182; this package adds no production changes.
-## Observable capability and scope
-Complete all eight predeclared biographies: four original demands, actual refusal
-consequences, permitted source-specific learning, later reasons and identity credit.
-Same continuing character and M411 contract; no calibration, laws or seed search.
-One existing test file (assembledEnactedCoercion.test.ts); unchanged fixture/source.
-## Comparison and checks
-Run remaining fixed seeds2..7, retaining M411 main0/1 and withheld0 receipts.
-Body10/rate0; nonsocial protective/request/risk priorities3/4,1/4,1 and urgency1;
-ordinary risk task, garden mental, rich current recognition, demands3/5/7/9,
-stock4000/penalty1000. No learned starting state or authored actions.
-At each compared instant require observed request/recognized actor, live appraisals,
-exact ordinary motive and prior-only cost mean. Preserve every settled instant and
-immutable journal prefix. All four demand opportunities remain; no truncation.
-Reconstruct actual production arbitration and omit only cost-task grounds; retain
-all nulls and mode changes. Check cost -> loss -> observation -> source-indexed append
--> later motive/reason, and Threshold exclusions of otherwise nonzero contribution.
-No unmatched-dice sampled-winner claim. Original K1/Ramp disposition stays recorded.
-M411 already supplies exact repeat/continuation/rollback, original12 controls, admission
-and undeclared0.181/0.182 carry under this unchanged production; do not repeat them.
-Run fixed cohorts in commands below600s, then one captured all-eight gate, types,
-boundary/research, artifact integrity/archive and staged size. No broad/browser suite.
-## Limits / done condition
+# Current work — M413 / cost receiving provenance repair
+Continue full Family12.12 under delegated self-approval. M412 INCOMPLETE:
+fractional cost conflicts with unscaled priority evidence; main6 is a genuine no-trial
+biography. Preserve production1683906f/rules0.182 and all receipts as controls.
+## Capability / contract before code
+Rules/registry0.183, enacted-cost basis0.2: authenticate before/after cost scaling and
+carry consumed cost/request/recognition evidence into the distinct risk ground.
+Keep the original priority observations too. No fabricated priority report, changed
+Mean/Threshold/Ramp, new source of motivation, owner, scheduler or alternative psychology.
+Amend existing enacted-cost contract. MEC015..018/022 and EXP011/012 remain preserved.
+Production: coercion.ts, reasons.ts, execution.ts, model.ts, traceBinding.ts.
+Tests: existing enacted-cost fixture/test, planned7/12 files.
+## Fixed comparisons / declared scene
+Same M411 scenario, four demands3/5/7/9, body10/rate0, nonsocial ordinary goals;
+protective/request/risk importance3/4,1/4,1, urgency1; rich current recognition.
+Native instruction250 seed0 must prepare, execute, observe cost, produce1/4 later
+risk motive and reason, and retain non-constrained credit. First reproduce old0.182
+fractional receiving rejection as an explicit preserved control.
+Current main0 supplies high-cost probability/exclusion and exact restore from3;
+main6 retains all four choices and must report no trial if it again complies throughout.
+Correction0 retains all original frames; correction only after actual observed refusal.
+No per-seed refusal requirement: all eight fixed biographies remain mandatory and the
+cohort still requires actual probability effects and otherwise-nonzero exclusions.
+No new seeds, forced actions or replacement contrasts. Nulls and old failures retained.
+## Checks / risks / limits
+Pure authenticated strength/support/other-field checks; captured actual arbitration;
+native witnesses above, repeated main0 with post-receiving rollback restored from save,
+undeclared0.182/0.183 exact carry; types, boundaries/research, archive/integrity, size.
+Preserve old0.182 semantics by gating new receiving only on0.183. Exact repeat/restore
+on changed full trace bytes. Cost supports must not leak private policy fields.
 <=3 capabilities,12 production/test files,20 evidence files/5MiB raw,
-600s/command and1800s cumulative, one job. Estimate1100–1400s from M411 timings.
-Split prospectively rather than extend or discard evidence. Diagnosed test errors
-may be repaired with original failure retained; no unrecorded acceptance changes.
-INCOMPLETE: seed6 completed all four demands by complying, so the per-seed positive-
-trial assertion failed; preserve its complete terminal state/output/trace as a no-trial
-biography. Also prioritySourceBasis still requires unscaled priority strength: known
-250 would reject, and the cost ground lacks its cost-observation basis. Stop aggregate
-qualification here; next package versions and repairs that receiving boundary before
-current-cohort/control qualification. No forced refusal or seed replacement.
-Next directly: remaining original native controls, then full eight-clause acceptance.
+600s/command,1800s cumulative; one job. Estimate1400–1650s. Split before limits.
+PASS requires corrected250 native consumption and cost-support provenance, main0
+causal gate, genuine null/correction dispositions and preservation. Then current fixed
+cohort and remaining original controls, followed by all eight family clauses.
 E112/P15/N2/U3=132;12/15 version-scoped families; final whole-candidate replay pending.
 | Registry | Current count |
 |---|---|
