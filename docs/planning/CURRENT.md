@@ -7,8 +7,10 @@ learned evidence. Failed execution, failed transport and denied perception remai
 Hidden truth does not alter the character when its permitted evidence stays the same.
 ## Scope / source correspondence
 One new test file; unchanged M404 fixture/seed0. Original crossContextDomainsFixtures
-hidden, failedDelivery, deniedExecution, falseDisplay, noPrivateEvidence, noRecipients,
-otherRecipient map to current person evidence, execution permission and communication.
+hidden, failedDelivery, deniedExecution, correctDisplay, noPrivateEvidence, noRecipients,
+otherRecipient map to current SOCIAL_SOURCE perception, execution permission and communication.
+M404 already has actual truth=true and report=false (source falseDisplay counterpart);
+correctDisplay supplies report=true. Hidden flips truth with the false report held fixed.
 Same nonsocial A/B goals importance1/urgency1, body10/rate0, all22 instants through101.
 No original primary cohort input changes. No laws/calibration/state/production changes.
 Add two explicit attendance controls: at11 ordinary strategy reports make both A/B
@@ -29,6 +31,11 @@ Attendance pair: same original acquisition, identical decision at11, chosen atte
 permitted moves carrier to meeting, denied leaves origin. Preserve full continuation.
 Earlier choices may affect later goals/skill: classify any resulting difference through
 actual consumed state rather than forcing equality with isolated source psychology.
+## Source-mapping repair (self-approved before rerun)
+The first hidden run used an absent PERSON_SOURCE path; its final claim assertion
+wrongly expected true. Failure-0 retains it. The actual source is nested SOCIAL_SOURCE
+and communication reads person810. Use that path, assert source presence, read its
+actual retained claim, and keep original M404 false report. No production/law change.
 ## Verification / budgets
 <=3 capabilities;12 production/test files (planned1);20 evidence files/5MiB raw;
 600s/command,1800s cumulative, one job. Batch bounded full native controls, captured
