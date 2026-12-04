@@ -35,7 +35,7 @@ export function fixture(name='main',seed=0){
  if(key(a[2])===key(IDENTITY_CONTEXT)){const p=[...items(a[3],'list')];p[2]=b.contexts[0];a[3]=list(p);}
  return list(a);});
  for(const [i,frame]of frames.entries()){const at=3+2*i,source=rows.find(v=>time(v)===at&&key(items(v,'list')[2])===key(SOCIAL_SOURCE))!;if(!source)throw Error('normal perception source missing');
- const p=[...items(items(source,'list')[3],'list')];if(frame.demander===1){p[2]=other[0];p[5]=list([list([u(1),items(other[1],'list')[0],true,true])]);const a=[...items(source,'list')];a[3]=list(p);rows[rows.indexOf(source)]=list(a);}
+ const p=[...items(items(source,'list')[3],'list')];if(frame.demander===1){if(i>0&&frames[i-1].demander!==frame.demander)p[3]=list([false,true,false,false]);p[2]=other[0];p[5]=list([list([u(1),items(other[1],'list')[0],true,true])]);const a=[...items(source,'list')];a[3]=list(p);rows[rows.indexOf(source)]=list(a);}
  const social=[...items(p[1],'list')];social[3]=u(0);social[4]=u(0);p[1]=list(social);
  rows.push(list([signed(at),u(0),CURRENT_SEM_SOURCE,list([...p.slice(0,6),p[7]]),list([])]));
  rows.push(list([signed(at),u(0),COERCION_SOURCE,list([text(COERCION),demanders[frame.demander],frame.demand,frame.power,u(frame.penalty),frame.access,list(frame.display===null?[]:[u(frame.display)])]),list([])]));

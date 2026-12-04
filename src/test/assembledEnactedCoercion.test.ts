@@ -19,26 +19,26 @@ import {deflateRawSync,inflateRawSync} from 'node:zlib';
 // @ts-expect-error evidence hash
 import {createHash} from 'node:crypto';
 // @ts-expect-error test package environment
-const packageName=process.env.CHARACTER_MEMORY_PACKAGE,continuation=packageName==='M412',cohort=packageName==='M414',repair=packageName==='M413'||cohort;
-const prefix=cohort?'identity414':repair?'identity413':continuation?'identity412':'identity411';
+const packageName=process.env.CHARACTER_MEMORY_PACKAGE,continuation=packageName==='M412',controls=packageName==='M415',cohort=packageName==='M414',repair=packageName==='M413'||cohort||controls;
+const prefix=controls?'identity415':cohort?'identity414':repair?'identity413':continuation?'identity412':'identity411';
 const labels=cohort?Array.from({length:8},(_,i)=>'main'+i):repair?['main0','main6','instruction0','correction0']:continuation?[...Array.from({length:8},(_,i)=>'main'+i),'withheld0']:['main0','main1','withheld0'];
-const file='docs/planning/ASSEMBLED_CHARACTER_'+(cohort?'M414':repair?'M413':continuation?'M412':'M411')+'_EVIDENCE.json',hash=(v:Uint8Array)=>createHash('sha256').update(v).digest('hex'),pack=(v:Uint8Array)=>({sha256:hash(v),length:v.length,deflateBase64:deflateRawSync(v).toString('base64')});
+const file='docs/planning/ASSEMBLED_CHARACTER_'+(controls?'M415':cohort?'M414':repair?'M413':continuation?'M412':'M411')+'_EVIDENCE.json',hash=(v:Uint8Array)=>createHash('sha256').update(v).digest('hex'),pack=(v:Uint8Array)=>({sha256:hash(v),length:v.length,deflateBase64:deflateRawSync(v).toString('base64')});
 const localEvidence=()=>existsSync(file)?JSON.parse(readFileSync(file,'utf8')):{};
-const evidence=()=>({...cohort?JSON.parse(readFileSync('docs/planning/ASSEMBLED_CHARACTER_M413_EVIDENCE.json','utf8')):{},...continuation?JSON.parse(readFileSync('docs/planning/ASSEMBLED_CHARACTER_M411_EVIDENCE.json','utf8')):{},...localEvidence()});
+const evidence=()=>({...controls?JSON.parse(readFileSync('docs/planning/ASSEMBLED_CHARACTER_M413_EVIDENCE.json','utf8')):{},...cohort?JSON.parse(readFileSync('docs/planning/ASSEMBLED_CHARACTER_M413_EVIDENCE.json','utf8')):{},...continuation?JSON.parse(readFileSync('docs/planning/ASSEMBLED_CHARACTER_M411_EVIDENCE.json','utf8')):{},...localEvidence()});
 const put=(k:string,v:unknown)=>{const e=localEvidence();expect(e[k]).toBeUndefined();e[k]=v;writeFileSync(file,JSON.stringify(e,null,2)+'\n');};
 const tag=(v:CanonicalValue|undefined,t:string)=>v!==undefined&&typeof v!=='boolean'&&v.kind==='list'&&v.items.length>0&&key(v.items[0])===key(text(t));
 const unpack=(v:{deflateBase64:string})=>decode(inflateRawSync(Uint8Array.from(atob(v.deflateBase64),c=>c.charCodeAt(0))));
 let active:Awaited<ReturnType<typeof start>>|undefined;
 afterEach(({task})=>{if(task.result?.state==='fail')put('failure-'+Object.keys(localEvidence()).filter(k=>k.startsWith('failure-')).length,{test:task.name,errors:task.result.errors,...active?{input:pack(active.b.d.orderedInputs),state:pack(active.r.snapshot().state),outputs:pack(active.r.snapshot().outputs),trace:pack(active.r.snapshot().trace),diagnostic:active.r.diagnostic()?pack(active.r.diagnostic()!):null}:{}});active=undefined;});
 const fixture=(name='main',seed=0)=>{const b=baseFixture(name,seed);return repair?{...b,s:{...b.s,rulesVersion:COST_BASIS_RULES,registrySchemaVersion:COST_BASIS_REGISTRY}}:b;};
-const cases:readonly(readonly[string,number])[]=cohort?[1,2,3,4,5,7].map(seed=>['main',seed]as const):repair?[['instruction',0],['main',0],['main',6],['correction',0]]:continuation?[2,3,4,5,6,7].map(seed=>['main',seed]as const):[['main',0],['main',1],['withheld',0]];
+const cases:readonly(readonly[string,number])[]=controls?['withheld','noPenalty','falseZero','hiddenPower','explicitHigh','failedLater','otherDemander','noDemand','withheldLater'].map(name=>[name,0]as const):cohort?[1,2,3,4,5,7].map(seed=>['main',seed]as const):repair?[['instruction',0],['main',0],['main',6],['correction',0]]:continuation?[2,3,4,5,6,7].map(seed=>['main',seed]as const):[['main',0],['main',1],['withheld',0]];
 for(const [name,seed]of cases)it(prefix+' native '+name+seed,async()=>{
  const b=fixture(name,seed),x=await start(b);active=x;const rows:unknown[]=[];let restored:typeof x.r|undefined,continuations=0,prior:CanonicalValue[]=[],journal:string[]=[];
  for(let n=0;n<64;n++){const more=await x.r.settleNextInstant();if(restored){expect(await restored.settleNextInstant()).toBe(more);expect(hash(restored.save())).toBe(hash(x.r.save()));continuations++;}if(!more)break;expect(n).toBeLessThan(63);
  const snap=x.r.snapshot(),state=restoreAuthoritativeState(decode(snap.state)),out=items(decode(snap.outputs),'list'),history=coercionHistory(state.read(coercionKnowledgePath(C)).value,C,b.coercionDeclaration,1000000n),stock=uint(state.read(coercionStockPath(b.coercionDeclaration)).value!),journals=state.entries().filter(e=>e.path.rootStateTypeId===415n&&e.path.fieldId===2n).flatMap(e=>identityJournal(e.value));for(let i=0;i<journal.length;i++)expect(key(journals[i])).toBe(journal[i]);journal=journals.map(key);
  const now=(t:string)=>out.filter(v=>tag(v,t)&&uint(items(v,'list')[1])===snap.clock).at(-1);
  const appraisal=now(COERCION_APPRAISAL),motive=now(COERCION_MOTIVE),eligibility=now(COERCION_ELIGIBILITY),loss=now(COERCION_LOSS),decision=out.filter(v=>typeof v!=='boolean'&&v.kind==='record'&&v.schema.typeId===409n).at(-1);
- if([3n,5n,7n,9n].includes(snap.clock)){expect(appraisal).toBeDefined();const a=items(appraisal!,'list');expect(items(a[2],'list')[4]).toBe(true);expect(items(a[3],'list').length).toBeGreaterThan(0);const expected=refusalCost(prior,items(a[3],'list')[2]);expect(key(a[4])).toBe(key(list(expected.cost===undefined?[]:[u(expected.cost)])));expect(key(a[5])).toBe(key(list(expected.selected)));
+ if([3n,5n,7n,9n].includes(snap.clock)&&b.frames[Number((snap.clock-3n)/2n)].demand){expect(appraisal).toBeDefined();const a=items(appraisal!,'list');expect(items(a[2],'list')[4]).toBe(true);expect(items(a[3],'list').length).toBeGreaterThan(0);if(controls)expect(key(items(a[3],'list')[2])).toBe(key(b.coercionDeclaration.demanders[b.frames[Number((snap.clock-3n)/2n)].demander]));const expected=refusalCost(prior,items(a[3],'list')[2]);expect(key(a[4])).toBe(key(list(expected.cost===undefined?[]:[u(expected.cost)])));expect(key(a[5])).toBe(key(list(expected.selected)));
  expect(motive).toBeDefined();const m=items(motive!,'list');expect(readQ(m[3])).toEqual(ONE);expect(readQ(m[4])).toEqual(expected.cost===undefined?ZERO:Q.of(expected.cost,1000n));
  const live=out.filter(v=>tag(v,'assembled-body-appraisal/0.1')).at(-1)!;for(const task of [b.task,b.other,b.third])expect(items(items(live,'list')[4],'list').some(v=>items(v,'list').length===5&&key(items(v,'list')[0])===key(task))).toBe(true);
  expect(uint(f(rec(f(rec(decision!,409n),4n),419n),1n))).toBe(3n);expect(eligibility).toBeDefined();
@@ -163,4 +163,40 @@ it((cohort?'identity414':'identity413')+' final support and null disposition',as
  const originalFile='docs/planning/ENACTED_COERCION_RESULT_REV1.json',original=JSON.parse(readFileSync(originalFile,'utf8')).results.find((r:{law:string;name:string;seed:number})=>r.law==='Threshold'&&r.name==='main'&&r.seed===6);expect(original.state.rows.map((r:{choice:{chosen:string}})=>r.choice.chosen)).toEqual(['comply','refuse','comply','comply']);
  for(const row of rows){const d=rec(f(rec(f(rec(unpack(row.decision),409n),4n),419n),2n),420n);expect(key(f(rec(f(d,1n),395n),2n))).toBe(key(baseFixture().coercionDeclaration.comply));}
  put('finalGate',{pass:true,finalCostGroundsPreserved:preserved,originalSourceSha256:hash(readFileSync(originalFile)),originalSeed6:original.state.rows.map((r:{at:number;choice:{chosen:string;probabilities:unknown}})=>({at:r.at,chosen:r.choice.chosen,probabilities:r.choice.probabilities})),currentSeed6:'four compliances; no cost opportunity or cost evidence',rewardInteraction:pack(enc(items(f(reward,13n),'list')[1])),classification:'shared reward receiving changes protective base3/4 to3/20; first native odds1/2 versus original refusal2/3. Ramp feedback and addressed streams also differ; no paired-winner attribution.'});
+});
+
+it('identity415 original controls and privacy',()=>{
+ const source=evidence(),names=['main','noPenalty','instruction','withheld','falseZero','hiddenPower','explicitHigh','failedLater','otherDemander','noDemand','correction','withheldLater'],summary:unknown[]=[];
+ for(const name of names){
+ const e=source[name+'0'],b=fixture(name),out=items(unpack(e.outputs),'list'),state=restoreAuthoritativeState(unpack(e.state)),history=coercionHistory(state.read(coercionKnowledgePath(C)).value,C,b.coercionDeclaration,1000000n),losses=out.filter(v=>tag(v,COERCION_LOSS));
+ expect(e.pass).toBe(true);expect(e.rows.at(-1).at).toBe('101');expect(uint(state.read(coercionStockPath(b.coercionDeclaration)).value!)).toBe(4000n-losses.reduce((n,v)=>n+uint(items(v,'list')[4]),0n));
+ for(const [i,frame]of b.frames.entries()){
+ const at=String(3+2*i),row=e.rows.find((r:{at:string})=>r.at===at);
+ if(!frame.demand){expect(row.appraisal).toBeNull();expect(row.motive).toBeNull();expect(row.eligibility).toBeNull();continue;}
+ const app=items(unpack(row.appraisal),'list'),cost=items(app[4],'list'),elig=items(unpack(row.eligibility),'list'),d=rec(f(rec(f(rec(unpack(row.decision),409n),4n),419n),2n),420n),action=f(rec(f(d,1n),395n),2n),refused=key(action)===key(b.coercionDeclaration.refuse);
+ expect(key(items(app[3],'list')[2])).toBe(key(b.coercionDeclaration.demanders[frame.demander]));
+ const atLoss=losses.filter(v=>String(uint(items(v,'list')[1]))===at);expect(atLoss.length).toBe(refused&&frame.permitted?1:0);
+ if(atLoss.length)expect(uint(items(atLoss[0],'list')[4])).toBe(frame.power?BigInt(frame.penalty):0n);
+ const observed=history.filter(v=>(items(items(v,'list')[0],'list')[3]as {value:bigint}).value===BigInt(at));expect(observed.length).toBe(refused&&frame.permitted&&frame.access?1:0);
+ if(observed.length)expect(items(items(items(observed[0],'list')[0],'list')[4],'list')).toEqual([u(frame.display===null?(frame.power?frame.penalty:0):frame.display)]);
+ expect(elig[4]).toBe(cost.length>0&&uint(cost[0])>=500n);
+ if(elig[4]===true){const qualifications=out.filter(v=>tag(v,CHANNELS)||tag(v,QUALIFICATION2)||tag(v,QUALIFICATION)).flatMap(qualificationChannels).map(v=>qualificationParts(v,1000000n)).filter(v=>v.at.value===BigInt(at));expect(qualifications.length).toBeGreaterThan(0);for(const part of qualifications)expect(part.accepted).toBe(false);}
+
+ if(name==='otherDemander'&&i===1)expect(cost).toHaveLength(0);
+ }
+ if(['withheld','noDemand'].includes(name))expect(history).toHaveLength(0);
+ if(['withheldLater','failedLater'].includes(name)){expect(history).toHaveLength(1);expect(history.every(v=>(items(items(v,'list')[0],'list')[3]as {value:bigint}).value===3n)).toBe(true);}
+ if(['noPenalty','falseZero'].includes(name)){expect(history.length).toBeGreaterThan(0);for(const h of history)expect(items(items(items(h,'list')[0],'list')[4],'list')).toEqual([u(0)]);}
+ if(name==='otherDemander'){expect(history.length).toBeGreaterThan(0);expect(key(items(items(items(history[0],'list')[0],'list')[5],'list')[0])).toBe(key(b.coercionDeclaration.demanders[0]));}
+ if(name==='correction'){expect(history.length).toBeGreaterThan(1);expect(refusalCost(history,b.coercionDeclaration.demanders[0]).cost).toBe(500n);}
+ summary.push({name,history:history.length,losses:losses.length,stock:String(uint(state.read(coercionStockPath(b.coercionDeclaration)).value!)),anticipated:e.rows.filter((r:{appraisal:unknown})=>r.appraisal).map((r:{at:string;appraisal:{deflateBase64:string}})=>({at:r.at,cost:items(items(unpack(r.appraisal),'list')[4],'list').map(uint).map(String)}))});
+ }
+ const privacy:unknown[]=[];
+ for(const [a,b]of [['explicitHigh','hiddenPower'],['noPenalty','falseZero']]){
+ const x=source[a+'0'],y=source[b+'0'],target=(e:typeof x)=>new AuthoritativeState(restoreAuthoritativeState(unpack(e.state)).entries().filter(z=>!(z.path.rootStateTypeId===1600n&&z.path.fieldId===2n))).canonicalValue(),outputs=(e:typeof x)=>list(items(unpack(e.outputs),'list').filter(v=>!tag(v,COERCION_LOSS))),draws=(e:typeof x)=>list(items(unpack(e.trace),'list').flatMap(v=>items(f(rec(v,160n),14n),'list')));
+ expect(key(target(x))).toBe(key(target(y)));expect(key(outputs(x))).toBe(key(outputs(y)));expect(key(draws(x))).toBe(key(draws(y)));expect(items(draws(x),'list').length).toBeGreaterThan(0);
+ expect(key(unpack(x.state))).not.toBe(key(unpack(y.state)));
+ privacy.push({a,b,targetState:hash(enc(target(x))),outputs:hash(enc(outputs(x))),draws:hash(enc(draws(x))),drawRecords:items(draws(x),'list').length,physicalStockDiffers:true});
+ }
+ put('controlGate',{pass:true,cases:summary,privacy,originalControls:'M411 unchanged original twelve tests and candidate alternatives; current Threshold native controls preserve all original frame settings'});
 });
