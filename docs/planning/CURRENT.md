@@ -1,32 +1,41 @@
-# Current work — M414 / current enacted-cost fixed cohort
+# Current work — M415 / original enacted-cost native controls
 Continue full Family12.12 under delegated self-approval. Production03f72d35/rules0.183
-repairs fractional receiving and supports; M413 supplies main0/main6,250,correction
-and live self/cost composition. No production changes in this package.
-## Scope and predeclared comparison
-Complete remaining fixed seeds1/2/3/4/5/7, then reconcile all eight current histories.
-One existing test file. Same model, four demands3/5/7/9, body10/rate0, source perception,
-ordinary protective/request/risk importance3/4,1/4,1 and urgency1. No learned start.
-TaskA retains reward receiving: its first3/4 base becomes3/20 from expectation1/5;
-the resulting first native odds1/2 differ from isolated refusal2/3. Preserve/classify
-that interaction, Ramp and distinct addressed streams; do not retune or disable owners.
-Require live compared appraisals, recognized demand, actual before/after motive,
-prior-only Mean, frozen journal prefixes, and complete settling through101.
-Keep main6's no-trial null; never require an authored refusal or replace a seed.
-Capture actual arbitration, omit only the cost ground, retain all nulls/mode changes.
-The cohort still requires genuine probability effects and excluded nonzero identity
-contributions. Check final cost supports survive all later receiving, not just an
-intermediate report. No unmatched-dice sampled-winner claim.
+unchanged; M413/M414 complete fixed main0..7 plus instruction250 and correction0.
+## Capability and scope
+Complete the original twelve-case comparison through real choices/perception in the
+same runtime. No production/law changes. Existing test and fixture, at most2/12 files.
+No new store, verifier, scenario dispatcher or autonomous peer.
+## Fixed comparisons / scenario declarations
+Run withheld, noPenalty, falseZero, hiddenPower, explicitHigh, failedLater,
+otherDemander, noDemand, withheldLater, all seed0 and original four frames3/5/7/9.
+Same body10/rate0, nonsocial protective/request/risk tasks, importance3/4,1/4,1,
+urgency1, existing reward consumer and live normal recognition. No learned start.
+For the original actor switch at5, provide the normal observable discontinuity cue
+in current/consequence perception, with that person's existing visible appearance.
+Subsequent encounters retain continuity. Authored actor names alone cannot rebind a
+continuant; no belief injection. Require actual recognition of each intended actor.
+Demand rows require live appraisal/motive/actual decisions. NoDemand removes its
+four decision opportunities and associated contexts, retaining the complete world.
+Known0 differs from absent evidence. Learn only after permitted refusal, never
+compliance/denied execution. Later withholding retains prior knowledge; failed later
+execution cannot fabricate correcting evidence. Separate demander histories.
+Retain current instruction250 below Threshold and correction only after observed
+trials. Do not invent a fifth opportunity or change choices to demonstrate correction.
+Privacy: explicitHigh/hiddenPower and noPenalty/falseZero share admitted evidence;
+compare whole target state except physical stock, all outputs except physical loss,
+and actual draw records exactly. Preserve privileged inputs/traces and differing stock.
+Other comparisons use captured probability analysis, not uncoupled winner differences.
 ## Checks / limits / done
-Run six native histories in bounded groups and one current all-eight captured gate,
-types, boundary/research, exact artifact/archive and staged-size checks.
-M413 unchanged-producer repeat/continuation/rollback,250/correction, source/ownership,
-composition and undeclared carry remain evidence; original12 controls remain preserved.
+Nine native controls in groups of three; one captured control/privacy gate; types,
+boundaries/research, archive/integrity and staged size. Reuse unchanged M413 exact
+repeat/continuation/rollback, authenticated supports and undeclared carry; M414 cohort.
+Original12 component controls, alternatives, Mean arithmetic and exclusions retained.
 <=3 capabilities,12 production/test files,20 evidence files/5MiB raw,
-600s/command and1800s cumulative, one job. Estimate1100–1400s.
-Split prospectively on diagnosed failures; preserve originals and adopted laws.
-PASS requires complete current0..7 receipts, final-support and causal reconciliation.
-Next directly: remaining original native controls and eight-clause family acceptance.
-E112/P15/N2/U3=132;12/15 version-scoped families; final whole-candidate replay pending.
+600s/command,1800s cumulative, one job. Estimate1450–1700s; split before limits.
+Record diagnosed repairs/amendments before rerun and preserve all original failures.
+PASS requires all12 current cases classified and privacy pairs passing. Then directly
+reconcile all eight12.12 clauses and evidence totals (no additional simulation track).
+E112/P15/N2/U3=132;12/15 version-scoped families; whole-candidate replay remains.
 | Registry | Current count |
 |---|---|
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
