@@ -39,6 +39,8 @@ exact captured-input decision analysis may prove probability change under fixed 
 Fixture corrections retained: action-body coverage is a set; third action is mental.
 Self-amendment: allow five actions in0.181; add physical attendance, retain mental
 reappraisal/withholding. Third task plans attendance/reappraisal; other tasks unchanged.
+Proof correction: standing can change QuietRoll/PlayerFacingRoll category; record it,
+compare exact effective choice probabilities, retain failed extra equality assertion.
 ## Budget/done
 <=3 capabilities, <=12 production/test files, <=20 evidence files/5MiB raw;
 <=600s/command and1800s total, one job. Types/boundary/research/artifacts/Git size.
