@@ -47,3 +47,12 @@ false flags; original person-form values into typed permitted features; unchange
 appearance values/permissions; empty additional roles. Every other payload and
 all event times/priorities/types/parents remain exact. No scenario amendment.
 Keep failed receipt; same eight histories and all behavioral gates unchanged.
+
+## Current trace reader correction — before rerun
+The second run finished all kinetic histories and exact restore, then the old
+reader treated current calibration provenance as the first484 sample. Preserve
+that failure. Port only the test reader: select the actual484 by type; separately
+assert the current calibration list has offset0/calibration0 and sensed=physical.
+For hidden aliases compare all nonphysical trace fields as before, retain each
+arm's explicit calibration operands, and compare capacity/width/bin of actual484.
+No trace rewriting or ignored unknown fields. Same production/scenarios/gates.
