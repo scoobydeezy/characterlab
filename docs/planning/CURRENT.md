@@ -1,6 +1,6 @@
-# Current work — M404 / admitted cross-context undertaking meaning
-Continue full Family12.12 under self-approval. [M403 PASS](ASSEMBLED_CHARACTER_M403_RESULT.md)
-at f630727b; production4ebe6204/rules0.180. No family acceptance yet.
+# Current work — M404 complete / cross-context gate continues
+Continue full Family12.12 under self-approval. [M404 PASS](ASSEMBLED_CHARACTER_M404_RESULT.md)
+production86fbec75/rules0.181; seeds0/1 pass, full gate remains. No family acceptance.
 ## Observable connection
 An explicitly accepted undertaking gives the current choice its governed meaning;
 qualified history from prior contexts supplies the SAME disposition at a new context.
