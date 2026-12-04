@@ -1,46 +1,44 @@
-# Current work — M406 complete / interpretation controls next
+# Current work — M407 / native interpretation and receiving controls
 Continue full Family12.12 under self-approval. [M406 PASS](ASSEMBLED_CHARACTER_M406_RESULT.md)
-unchanged productionf06b4b5c/rules0.181. No family acceptance yet.
+ateb0e6057; unchanged productionf06b4b5c/rules0.181. No family acceptance yet.
 ## Observable comparison
-Real choices under trivial/partial significance, pressure, withheld evidence,
-unknown meaning or absent acceptance must not become earned identity/disposition.
-Ordinary choice and existing world/communication effects continue; no authored belief.
-## Scope and contracts
-One new test file, reuse the unchanged assembledUndertakingMeaning fixture.
-Map the six original crossContextIdentityFixtures cases to the existing native source
-opportunities3/5/7/9/11; initial1/2 remain insignificant setup. No production edits.
-Threshold, SharedMeaning, Ramp and Mean remain fixed; original Graded/Frequency and
-all26 old component controls passed M405 and remain explicit alternatives.
-MEC014..019/022, M15/L6/U2, undertaking0.1 and eligibility/protection contracts.
-## Scenario and predeclared gate
-Fixed seed0, body10/rate0, nonsocial goals importance1/urgency1 and existing five actions.
-Preserve all calendar, goal, domain, communication and execution inputs from M404.
-Original cases: trivial significance0; partial1/4; pressured1; withheld false only
-for CommitmentFidelity (Protection permission retained); absentMeaning availability
-false; unaccepted acceptance false. Apply original case frames, never psychological
-state writes. Probe11 remains the original insignificant appointment probe.
-Every compared opportunity must have live task appraisals and an actual chosen
-resolution. Expected acquisition statuses at3/5/7/9 respectively: Insignificant,
-Insignificant, Constrained, ExperimentWithheld, NoEligibleChannel, NoEligibleChannel.
-Assert zero acquired CommitmentFidelity journal/formation and unknown self/observer
-identity belief at EVERY settled instant; preserve ordinary state/outcomes in evidence.
-Read actual qualification channels, not a reconstructed sign or imagined choice.
-All scheduled settlement through101 retained; cap64 is failure, not truncation.
-Positive native comparison remains the fixed M404 seed0 with four earned expressions.
-No sampled-choice comparison across unmatched dice; this gate concerns eligibility.
+Current undertaking interpretation redirects or removes the shared learned standing
+without rewriting the meanings or qualifications of earlier choices. A prior-context
+probe still consumes the one shared history, not a hidden context-specific store.
+## Scope and source mapping
+One new test file; reuse unchanged M404 fixture and original crossContextIdentityFixtures.
+Original cases opposite, oneContrary, noProbeMeaning, reversedProbe, sameContextProbe
+map directly to native3/5/7/9/11. Initial1/2 and insignificant probe remain unchanged.
+Fixed seed0, body10/rate0, nonsocial goals importance1/urgency1, five actions and all
+existing world/communication/calendar inputs. No laws, tuning, production or owners change.
+MEC014..019/022; SharedMeaning/Threshold/Ramp/Mean; original26 controls remain retained.
+## Predeclared native gate
+Every compared opportunity has live A/B appraisals and an actual chosen resolution.
+Retain all22 settled instants through101; cap64 fails. Preserve every earlier journal
+entry byte; refold actual accepted contributions with their actual development phase.
+Read real prior1503 and actual meaning/formation traces, preserving other raw fields.
+For three probe-only cases: identical acquired journal/formation and all earlier choices
+against M404 seed0; prior P remains stored. Missing probe meaning has zero channel/
+standing directions, not zeroed history. Reversal negates actual alignments and standing;
+sameContextProbe maps custody at11 but consumes all four prior qualifications.
+For opposite acquisition, first changed choice at3 has zero prior P: preserve its
+actual choice/authorship and reverse its contribution. Later feedback may change choices;
+classify through actual history/receiving, not an assumed negated whole biography.
+For oneContrary, preserve the first three acquisition entries; inspect actual changed
+meaning at9 and its resulting choice/contribution. No demanded sampled winner.
+Native probe probability comparisons use captured actual distributions and production
+receiving. No seed replacement, post-result tuning or context-local reference switching.
 ## Verification and limits
-<=3 capabilities, <=12 production/test files (planned1),20 evidence files/5MiB raw;
-<=600s/command,1800s cumulative, one job. Batch two full native cases per command.
-Types, boundary/research, payload/hash/archive and staged-size checks. No extensions.
-M404 repeat/restore/rollback and M405 valid-source preservation remain: production,
-state/schema, scheduler, RNG and fixture producers unchanged. Source exclusions are
-new cases on already-qualified public admission/qualification paths.
-PASS: all six full native cases and live/exclusion gates pass with original failures
-retained if any. Stop verification on pass; do not claim all cross-context controls.
-Next: opposite/contrary/probe-interpretation/context controls, then physical/privacy
-controls including actual attendance via ordinary plan availability. Enacted refusal
-consequence -> observed cost -> reasons/qualification and eight-clause closure follow.
-E112/P15/N2/U3=132;12/15 version-scoped families; final whole-candidate replay due.
+<=3 capabilities,12 production/test files (planned1),20 evidence files/5MiB raw;
+600s/command,1800s cumulative, one job. Batch two full native cases per command plus
+one; post-run captured comparison, types, boundary/research, integrity/archive, Git size.
+M404 repeat/20 continuations/rollback and M405 admission/carry/original controls stand:
+no production, state, phase, RNG or fixture-producer changes. No repeat of passed suites.
+PASS: five full native cases and receiving/prefix comparison gates pass; retain failures.
+Next physical/privacy controls and actual attendance execution via normal plan
+availability; keep original primary cohort fixed. Then enacted refusal consequence ->
+observed cost -> reasons/qualification and full eight-clause Family12.12 reconciliation.
+E112/P15/N2/U3=132;12/15 version-scoped families; final whole-candidate replay pending.
 | Registry | Current count |
 |---|---|
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
