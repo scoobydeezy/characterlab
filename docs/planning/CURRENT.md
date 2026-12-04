@@ -32,6 +32,8 @@ No authored assertion/meaning, no seed or calibration search.
 Self-approved diagnosed setup repair: inherited threat mapping made communication
 task A concern Unavailable; habits supplied only two messages. Preserve both failures.
 Map the unused threat declaration to task B; A remains an ordinary communication task.
+Admission correctly rejected B because its unused second route was the reappraisal
+action. Give that unavailable route the existing ordinary A instruction instead.
 No laws, reports, conventions, seeds, priorities or final gate change.
 ## Checks / budget / done
 Admission/types; exact full-prefix source/port correspondence and original suites;
