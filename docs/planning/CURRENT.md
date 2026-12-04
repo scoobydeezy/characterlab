@@ -27,7 +27,12 @@ boundary/research, artifact integrity/archive and staged size. No broad/browser 
 600s/command and1800s cumulative, one job. Estimate1100–1400s from M411 timings.
 Split prospectively rather than extend or discard evidence. Diagnosed test errors
 may be repaired with original failure retained; no unrecorded acceptance changes.
-PASS requires six complete native histories and all-eight causal reconciliation.
+INCOMPLETE: seed6 completed all four demands by complying, so the per-seed positive-
+trial assertion failed; preserve its complete terminal state/output/trace as a no-trial
+biography. Also prioritySourceBasis still requires unscaled priority strength: known
+250 would reject, and the cost ground lacks its cost-observation basis. Stop aggregate
+qualification here; next package versions and repairs that receiving boundary before
+current-cohort/control qualification. No forced refusal or seed replacement.
 Next directly: remaining original native controls, then full eight-clause acceptance.
 E112/P15/N2/U3=132;12/15 version-scoped families; final whole-candidate replay pending.
 | Registry | Current count |

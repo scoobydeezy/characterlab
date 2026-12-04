@@ -1,0 +1,84 @@
+
+COMMAND npx vitest run src/test/assembledEnactedCoercion.test.ts -t "identity412 native main(2|3|4)"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledEnactedCoercion.test.ts', '-t', 'identity412 native main(2|3|4)']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledEnactedCoercion.test.ts (76 tests | 73 skipped) 330266ms
+   ✓ identity412 native main2 116056ms
+   ✓ identity412 native main3 106594ms
+   ✓ identity412 native main4 107614ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 73 skipped (76)
+   Start at  21:46:19
+   Duration  395.46s (transform 3.79s, setup 0ms, collect 64.74s, tests 330.27s, environment 0ms, prepare 122ms)
+
+
+EXIT 0; 395.991s
+
+COMMAND npx vitest run src/test/assembledEnactedCoercion.test.ts -t "identity412 native main(5|6|7)"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledEnactedCoercion.test.ts', '-t', 'identity412 native main(5|6|7)']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledEnactedCoercion.test.ts (76 tests | 1 failed | 73 skipped) 336274ms
+   ✓ identity412 native main5 116500ms
+   × identity412 native main6 110593ms
+     → expected 0 to be greater than 0
+   ✓ identity412 native main7 109179ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledEnactedCoercion.test.ts > identity412 native main6
+AssertionError: expected 0 to be greater than 0
+ ❯ src/test/assembledEnactedCoercion.test.ts:49:121
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 2 passed | 73 skipped (76)
+   Start at  21:53:20
+   Duration  401.48s (transform 3.83s, setup 0ms, collect 64.72s, tests 336.27s, environment 0ms, prepare 121ms)
+
+
+EXIT 1; 402.037s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.244s
+
+ARTIFACT CHECK: receipts, canonical payload lengths/hashes, decoded bytes, raw budget and exact gzip round-trip PASS.
+EXIT 0; 4.815s
+
+COMMAND npm run check:boundaries
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.071s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4470}
+
+EXIT 0; 3.727s
+
+COMMAND npm run check:git-size
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.794s
