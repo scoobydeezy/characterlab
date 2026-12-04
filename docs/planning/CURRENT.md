@@ -42,6 +42,9 @@ opportunity still allowed physical disclosure. Use existing PROTOCOL_PERMISSION_
 at100 to block actual execution, preserving opportunity evidence. Both attendance
 arms receive identical permission events (true/false only) so their event/draw identities
 and earlier acquisition agree with each other. Primary M404 remains untouched.
+Attendance admission rejected reused receipts1/2 (failure-2). Existing sources already
+use1/2 and15/16; use fresh3/4 for the same declared at11 availability reports.
+This representation repair changes no availability, law, goal, seed or gate.
 ## Verification / budgets
 <=3 capabilities;12 production/test files (planned1);20 evidence files/5MiB raw;
 600s/command,1800s cumulative, one job. Batch bounded full native controls, captured
