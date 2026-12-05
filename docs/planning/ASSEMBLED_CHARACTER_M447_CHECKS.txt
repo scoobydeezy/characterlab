@@ -1,0 +1,69 @@
+
+COMMAND npx tsc -b --pretty false
+ARGV ['node', 'node_modules/typescript/bin/tsc', '-b', '--pretty', 'false']
+
+EXIT 0; 30.491s
+
+COMMAND npx vitest run src/test/assembledWorkspaceControlFinalReplay.test.ts -t "^family447 workspace" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledWorkspaceControlFinalReplay.test.ts', '-t', '^family447 workspace', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledWorkspaceControlFinalReplay.test.ts > family447 workspace capacity distraction protection and reminder
+M447 workspace five arms: selection, live reasons, probability, retained goal, cue and expiry PASS
+
+ ✓ src/test/assembledWorkspaceControlFinalReplay.test.ts > family447 workspace capacity distraction protection and reminder 99105ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 14 skipped (15)
+   Start at  18:57:51
+   Duration  179.12s (transform 3.83s, setup 0ms, collect 79.62s, tests 99.11s, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 179.676s
+
+COMMAND npx vitest run src/test/assembledWorkspaceControlFinalReplay.test.ts -t "^family447 (acquired|rumination|performance)" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledWorkspaceControlFinalReplay.test.ts', '-t', '^family447 (acquired|rumination|performance)', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledWorkspaceControlFinalReplay.test.ts > family447 acquired habit fatigue recovery and neutral load
+M447 earned habit/rested/fatigue/recovery/neutral-load PASS
+
+ ✓ src/test/assembledWorkspaceControlFinalReplay.test.ts > family447 acquired habit fatigue recovery and neutral load 96511ms
+stdout | src/test/assembledWorkspaceControlFinalReplay.test.ts > family447 rumination interruption rebound and resolution with exact continuation
+M447 recurrence/interruption/rebound/resolution/full continuation PASS
+
+ ✓ src/test/assembledWorkspaceControlFinalReplay.test.ts > family447 rumination interruption rebound and resolution with exact continuation 122752ms
+stdout | src/test/assembledWorkspaceControlFinalReplay.test.ts > family447 performance monitoring switches actual route
+M447 prior own outcomes -> monitoring -> actual changed route PASS
+
+ ✓ src/test/assembledWorkspaceControlFinalReplay.test.ts > family447 performance monitoring switches actual route 47737ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 12 skipped (15)
+   Start at  19:01:07
+   Duration  348.89s (transform 4.26s, setup 0ms, collect 81.40s, tests 267.00s, environment 0ms, prepare 137ms)
+
+
+EXIT 0; 349.6s
+
+COMMAND npm run check:boundaries
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.508s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4505}
+
+EXIT 0; 4.014s
