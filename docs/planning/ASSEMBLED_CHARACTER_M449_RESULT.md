@@ -57,3 +57,5 @@ Corpus16/21 and remaining current132/nine work-order conditions remain required.
 No UI/Campaign4/autonomous peers.
 
 Seven saved payloads verify21,819,730 decoded bytes and2,783 trace rows. Raw1,057,404 bytes are archived losslessly in767,303 bytes; exact paths/hashes and restore verified. Types, boundaries/research, preservation and staged checks pass. Verification 879.007s +30s closure; longest 249.896s. Reader failures/diagnostic/reruns included, no native rerun.
+
+Closing correction: the first staged whitespace check flagged an extra EOF blank line; the shell continued to the initial commit. Removed that blank line and reran the staged check explicitly. Failure remains in the log; semantics/evidence unchanged.
