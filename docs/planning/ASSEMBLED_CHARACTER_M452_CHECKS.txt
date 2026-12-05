@@ -1,0 +1,429 @@
+
+COMMAND npx tsc -b --pretty false
+ARGV ['npx', 'tsc', '-b', '--pretty', 'false']
+
+EXIT 0; 30.782s
+
+COMMAND npx vitest run src/test/assembledSkillCarryFinalReplay.test.ts -t "^(admission452|skill452_(trained-negative|trained-positive|untrained-positive))" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose
+ARGV ['npx', 'vitest', 'run', 'src/test/assembledSkillCarryFinalReplay.test.ts', '-t', '^(admission452|skill452_(trained-negative|trained-positive|untrained-positive))', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose']
+'skill452_' is not recognized as an internal or external command,
+operable program or batch file.
+
+EXIT 255; 0.039s
+
+COMMAND npx vitest run src/test/assembledSkillCarryFinalReplay.test.ts -t "^(admission452|skill452_(trained-negative|trained-positive|untrained-positive))" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledSkillCarryFinalReplay.test.ts', '-t', '^(admission452|skill452_(trained-negative|trained-positive|untrained-positive))', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledSkillCarryFinalReplay.test.ts > admission452: current receiving declarations admit older histories without learned S0
+M452 admitted skill
+
+stdout | src/test/assembledSkillCarryFinalReplay.test.ts > admission452: current receiving declarations admit older histories without learned S0
+M452 admitted long
+
+stdout | src/test/assembledSkillCarryFinalReplay.test.ts > admission452: current receiving declarations admit older histories without learned S0
+M452 admitted memory
+
+ ✓ src/test/assembledSkillCarryFinalReplay.test.ts > admission452: current receiving declarations admit older histories without learned S0 9227ms
+stdout | src/test/assembledSkillCarryFinalReplay.test.ts > skill452_trained-negative
+M452 skill trained-negative [{"at":10,"K":"0/1","success":false,"engaged":true,"confidence":"0/1","impairment":"060001"},{"at":12,"K":"0/1","success":false,"engaged":true,"confidence":"0/1","impairment":"060001"},{"at":14,"K":"1/2","success":true,"engaged":true,"confidence":"0/1","impairment":"060001"},{"at":16,"K":"1/4","success":false,"engaged":true,"confidence":"0/1","impairment":"060001"},{"at":18,"K":"1/4","success":false,"engaged":true,"confidence":"0/1","impairment":"060001"},{"at":20,"K":"1/8","success":false,"engaged":true,"confidence":"0/1","impairment":"060001"},{"at":22,"K":"1/8","success":false,"engaged":true,"confidence":"0/1","impairment":"060001"}]
+
+ ✓ src/test/assembledSkillCarryFinalReplay.test.ts > skill452_trained-negative 69541ms
+stdout | src/test/assembledSkillCarryFinalReplay.test.ts > skill452_trained-positive
+M452 skill trained-positive [{"at":10,"K":"0/1","success":false,"engaged":true,"confidence":"1/1","impairment":"060001"},{"at":12,"K":"0/1","success":false,"engaged":true,"confidence":"1/1","impairment":"060001"},{"at":14,"K":"1/2","success":true,"engaged":true,"confidence":"1/1","impairment":"060001"},{"at":16,"K":"1/4","success":false,"engaged":true,"confidence":"1/1","impairment":"060001"},{"at":18,"K":"1/4","success":false,"engaged":true,"confidence":"1/1","impairment":"060001"},{"at":20,"K":"1/8","success":false,"engaged":true,"confidence":"7/8","impairment":"060001"},{"at":22,"K":"1/8","success":false,"engaged":true,"confidence":"7/8","impairment":"060001"}]
+
+ ✓ src/test/assembledSkillCarryFinalReplay.test.ts > skill452_trained-positive 69219ms
+stdout | src/test/assembledSkillCarryFinalReplay.test.ts > skill452_untrained-positive
+M452 skill untrained-positive [{"at":10,"K":"0/1","success":false,"engaged":true,"confidence":"1/1","impairment":"060001"},{"at":12,"K":"0/1","success":false,"engaged":true,"confidence":"1/1","impairment":"060001"},{"at":14,"K":"0/1","success":false,"engaged":true,"confidence":"1/1","impairment":"060001"},{"at":16,"K":"0/1","success":false,"engaged":true,"confidence":"1/1","impairment":"060001"},{"at":18,"K":"0/1","success":false,"engaged":true,"confidence":"1/1","impairment":"060001"},{"at":20,"K":"0/1","success":false,"engaged":true,"confidence":"7/8","impairment":"060001"},{"at":22,"K":"0/1","success":false,"engaged":true,"confidence":"7/8","impairment":"060001"}]
+
+ ✓ src/test/assembledSkillCarryFinalReplay.test.ts > skill452_untrained-positive 68276ms
+
+ Test Files  1 passed (1)
+      Tests  4 passed | 13 skipped (17)
+   Start at  09:03:50
+   Duration  283.26s (transform 3.61s, setup 0ms, collect 66.63s, tests 216.26s, environment 0ms, prepare 107ms)
+
+
+EXIT 0; 283.958s
+
+COMMAND npx vitest run src/test/assembledSkillCarryFinalReplay.test.ts -t "^skill452_(impaired|blocked|hidden)$" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledSkillCarryFinalReplay.test.ts', '-t', '^skill452_(impaired|blocked|hidden)$', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledSkillCarryFinalReplay.test.ts > skill452_impaired
+M452 skill impaired [{"at":10,"K":"0/1","success":false,"engaged":true,"confidence":"0/1","impairment":"060001"},{"at":12,"K":"0/1","success":false,"engaged":true,"confidence":"0/1","impairment":"060001"},{"at":14,"K":"1/2","success":true,"engaged":true,"confidence":"0/1","impairment":"060001"},{"at":16,"K":"1/4","success":false,"engaged":true,"confidence":"0/1","impairment":"060604"},{"at":18,"K":"1/4","success":false,"engaged":true,"confidence":"0/1","impairment":"060001"},{"at":20,"K":"1/8","success":false,"engaged":true,"confidence":"0/1","impairment":"060001"},{"at":22,"K":"1/8","success":false,"engaged":true,"confidence":"0/1","impairment":"060001"}]
+
+ ✓ src/test/assembledSkillCarryFinalReplay.test.ts > skill452_impaired 70599ms
+stdout | src/test/assembledSkillCarryFinalReplay.test.ts > skill452_blocked
+M452 skill blocked [{"at":10,"K":"0/1","success":false,"engaged":true,"confidence":"0/1","impairment":"060001"},{"at":12,"K":"0/1","success":false,"engaged":false,"confidence":"0/1","impairment":"060001"},{"at":14,"K":"0/1","success":false,"engaged":true,"confidence":"0/1","impairment":"060001"},{"at":16,"K":"0/1","success":false,"engaged":true,"confidence":"0/1","impairment":"060001"},{"at":18,"K":"0/1","success":false,"engaged":true,"confidence":"0/1","impairment":"060001"},{"at":20,"K":"0/1","success":false,"engaged":true,"confidence":"0/1","impairment":"060001"},{"at":22,"K":"0/1","success":false,"engaged":true,"confidence":"0/1","impairment":"060001"}]
+
+ ✓ src/test/assembledSkillCarryFinalReplay.test.ts > skill452_blocked 67719ms
+stdout | src/test/assembledSkillCarryFinalReplay.test.ts > skill452_hidden
+M452 skill hidden [{"at":10,"K":"0/1","success":false,"engaged":true,"confidence":"unknown","impairment":"060001"},{"at":12,"K":"0/1","success":false,"engaged":true,"confidence":"unknown","impairment":"060001"},{"at":14,"K":"1/2","success":true,"engaged":true,"confidence":"unknown","impairment":"060001"},{"at":16,"K":"1/4","success":false,"engaged":true,"confidence":"unknown","impairment":"060001"},{"at":18,"K":"1/4","success":false,"engaged":true,"confidence":"unknown","impairment":"060001"},{"at":20,"K":"1/8","success":false,"engaged":true,"confidence":"unknown","impairment":"060001"},{"at":22,"K":"1/8","success":false,"engaged":true,"confidence":"unknown","impairment":"060001"}]
+
+ ✓ src/test/assembledSkillCarryFinalReplay.test.ts > skill452_hidden 63415ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 14 skipped (17)
+   Start at  09:08:38
+   Duration  268.84s (transform 4.10s, setup 0ms, collect 66.74s, tests 201.73s, environment 0ms, prepare 105ms)
+
+
+EXIT 0; 269.450s
+
+COMMAND npx vitest run src/test/assembledSkillCarryFinalReplay.test.ts -t "^memory452_" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledSkillCarryFinalReplay.test.ts', '-t', '^memory452_', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledSkillCarryFinalReplay.test.ts > memory452_original
+M452 memory original PASS
+
+ ✓ src/test/assembledSkillCarryFinalReplay.test.ts > memory452_original 16516ms
+stdout | src/test/assembledSkillCarryFinalReplay.test.ts > memory452_lost
+M452 memory lost PASS
+
+ ✓ src/test/assembledSkillCarryFinalReplay.test.ts > memory452_lost 39800ms
+stdout | src/test/assembledSkillCarryFinalReplay.test.ts > memory452_retained
+M452 memory retained PASS
+
+ ✓ src/test/assembledSkillCarryFinalReplay.test.ts > memory452_retained 26818ms
+stdout | src/test/assembledSkillCarryFinalReplay.test.ts > memory452_untrained
+M452 memory untrained PASS
+
+ ✓ src/test/assembledSkillCarryFinalReplay.test.ts > memory452_untrained 19097ms
+
+ Test Files  1 passed (1)
+      Tests  4 passed | 13 skipped (17)
+   Start at  09:13:11
+   Duration  168.58s (transform 3.64s, setup 0ms, collect 66.01s, tests 102.23s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 169.106s
+
+COMMAND npx vitest run src/test/assembledSkillCarryFinalReplay.test.ts -t "^long452" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledSkillCarryFinalReplay.test.ts', '-t', '^long452', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledSkillCarryFinalReplay.test.ts > long452: BIO, procedure and REL coexist while the new rust law changes old recovery timing
+M452 LONG current law differences/unchanged non-target histories PASS
+
+ ✓ src/test/assembledSkillCarryFinalReplay.test.ts > long452: BIO, procedure and REL coexist while the new rust law changes old recovery timing 181274ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 16 skipped (17)
+   Start at  09:16:04
+   Duration  247.23s (transform 3.62s, setup 0ms, collect 65.56s, tests 181.27s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 247.774s
+
+COMMAND npx vitest run src/test/assembledSkillFinalEvidence.test.ts -t "^correspondence452" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledSkillFinalEvidence.test.ts', '-t', '^correspondence452', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ × src/test/assembledSkillFinalEvidence.test.ts > correspondence452 final skill scene loss and personal history 45621ms
+   → /long/prefix9 trace 206 field 12: expected '99f49301ff7a02d0e99ae62f2f08a6fefa75c…' to be 'f30a46fdfe6172de7368d2e0bcd68bea8060d…' // Object.is equality
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 3 skipped (4)
+   Start at  09:20:17
+   Duration  47.73s (transform 995ms, setup 0ms, collect 1.76s, tests 45.62s, environment 0ms, prepare 102ms)
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledSkillFinalEvidence.test.ts > correspondence452 final skill scene loss and personal history
+AssertionError: /long/prefix9 trace 206 field 12: expected '99f49301ff7a02d0e99ae62f2f08a6fefa75c…' to be 'f30a46fdfe6172de7368d2e0bcd68bea8060d…' // Object.is equality
+
+Expected: "f30a46fdfe6172de7368d2e0bcd68bea8060df13d73ba64e3e38e245ad8960e0"
+Received: "99f49301ff7a02d0e99ae62f2f08a6fefa75c091b14a2d04d05d621338f02707"
+
+ ❯ walk src/test/assembledSkillFinalEvidence.test.ts:47:64
+     45|      if(k===2n||k===3n)continue;
+     46|      if(formation&&[6n,12n,13n].includes(k))continue;
+     47|      expect(hash(enc(f(current,k))),p+' trace '+i+' field '+k).toBe(ha…
+       |                                                                ^
+     48|     }
+     49|    }
+ ❯ walk src/test/assembledSkillFinalEvidence.test.ts:58:40
+ ❯ walk src/test/assembledSkillFinalEvidence.test.ts:58:40
+ ❯ compare src/test/assembledSkillFinalEvidence.test.ts:60:2
+ ❯ src/test/assembledSkillFinalEvidence.test.ts:70:72
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+EXIT 1; 48.335s
+
+COMMAND npx tsc -b --pretty false
+ARGV ['node', 'node_modules/typescript/bin/tsc', '-b', '--pretty', 'false']
+
+EXIT 0; 27.046s
+
+COMMAND npx vitest run src/test/assembledSkillFinalEvidence.test.ts -t "^correspondence452" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledSkillFinalEvidence.test.ts', '-t', '^correspondence452', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ × src/test/assembledSkillFinalEvidence.test.ts > correspondence452 final skill scene loss and personal history 46162ms
+   → requires 402/1
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 3 skipped (4)
+   Start at  10:09:18
+   Duration  48.09s (transform 964ms, setup 0ms, collect 1.57s, tests 46.16s, environment 0ms, prepare 112ms)
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledSkillFinalEvidence.test.ts > correspondence452 final skill scene loss and personal history
+SchedulerContractError: requires 402/1
+ ❯ invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ Module.dataRecord src/campaign2/canonicalData.ts:9:117
+ ❯ signalTuples src/test/assembledSkillFinalEvidence.test.ts:42:79
+ ❯ src/test/assembledSkillFinalEvidence.test.ts:50:47
+ ❯ norm src/test/assembledSkillFinalEvidence.test.ts:49:29
+ ❯ src/test/assembledSkillFinalEvidence.test.ts:52:11
+ ❯ norm src/test/assembledSkillFinalEvidence.test.ts:49:29
+ ❯ src/test/assembledSkillFinalEvidence.test.ts:52:11
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+Serialized Error: { code: 'INVALID_CONFIGURATION', candidateTransitionData: undefined }
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+EXIT 1; 48.623s
+
+COMMAND npx vitest run src/test/assembledSkillFinalEvidence.test.ts -t "^correspondence452" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledSkillFinalEvidence.test.ts', '-t', '^correspondence452', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ × src/test/assembledSkillFinalEvidence.test.ts > correspondence452 final skill scene loss and personal history 47324ms
+   → joined standing signal: expected '0700' to be '402' // Object.is equality
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 3 skipped (4)
+   Start at  10:10:16
+   Duration  49.21s (transform 941ms, setup 0ms, collect 1.53s, tests 47.32s, environment 0ms, prepare 106ms)
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledSkillFinalEvidence.test.ts > correspondence452 final skill scene loss and personal history
+AssertionError: joined standing signal: expected '0700' to be '402' // Object.is equality
+
+Expected: "402"
+Received: "0700"
+
+ ❯ signalTuples src/test/assembledSkillFinalEvidence.test.ts:42:204
+
+ ❯ src/test/assembledSkillFinalEvidence.test.ts:50:47
+ ❯ norm src/test/assembledSkillFinalEvidence.test.ts:49:29
+ ❯ src/test/assembledSkillFinalEvidence.test.ts:52:11
+ ❯ norm src/test/assembledSkillFinalEvidence.test.ts:49:29
+ ❯ src/test/assembledSkillFinalEvidence.test.ts:52:11
+ ❯ norm src/test/assembledSkillFinalEvidence.test.ts:49:29
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+EXIT 1; 49.730s
+
+COMMAND npx vitest run src/test/assembledSkillFinalEvidence.test.ts -t "^correspondence452" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledSkillFinalEvidence.test.ts', '-t', '^correspondence452', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledSkillFinalEvidence.test.ts > correspondence452 final skill scene loss and personal history
+current skill correspondence 452 13 5877
+
+ ✓ src/test/assembledSkillFinalEvidence.test.ts > correspondence452 final skill scene loss and personal history 56643ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 3 skipped (4)
+   Start at  10:11:30
+   Duration  58.78s (transform 972ms, setup 0ms, collect 1.55s, tests 56.64s, environment 0ms, prepare 328ms)
+
+
+EXIT 0; 59.844s
+
+COMMAND git diff --stat be1233d03 -- src ":!src/test/assembledSkillFinalEvidence.test.ts" src/test/assembledSkillCarryCurrent.test.ts src/test/fixtures
+ARGV ['git', 'diff', '--stat', 'be1233d03', '--', 'src', ':!src/test/assembledSkillFinalEvidence.test.ts', 'src/test/assembledSkillCarryCurrent.test.ts', 'src/test/fixtures']
+
+EXIT 0; 0.033s
+
+COMMAND git status --short -- src
+ARGV ['git', 'status', '--short', '--', 'src']
+ M src/test/assembledSkillFinalEvidence.test.ts
+?? src/test/assembledSkillCarryFinalReplay.test.ts
+
+EXIT 0; 0.038s
+
+COMMAND npm run check:boundaries
+ARGV ['npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.815s
+
+COMMAND npm run check:research
+ARGV ['npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4509}
+
+EXIT 0; 4.142s
+
+COMMAND npm run evidence:verify
+ARGV ['npm', 'run', 'evidence:verify']
+
+> characterlab@0.1.0 evidence:verify
+> node scripts/restore-evidence.mjs --verify
+
+already verified: docs/planning/campaign3-history-universe-rev1/units.jsonl
+already verified: docs/planning/campaign3-history-universe-rev1/occurrences.jsonl
+already verified: docs/planning/BIOLOGICAL_SYSTEM_RESULT_REV1.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M261_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M268_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M325_REWARD_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M248_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M267_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M328_PRIORITY_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M246_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M329_ACQUIRED_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M249_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M330_ALTERNATIVES_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M250_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M331_CORRECTIONS_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M332_OUTCOME_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M253_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M336_CONFIDENCE_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M254_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M337_CAUSAL_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M255_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M338_EXPECTATION_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M263_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M269_WORKSPACE_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M341_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M269_INTENTION_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M342_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M275_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M344_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M274_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M278_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M346_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M277_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M279_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M347_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M280_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M348_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M281_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M349_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M285_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M351_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M286_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M352_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M353_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M287_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M354_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M357_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M358_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M359_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M360_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M361_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M362_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M293_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M364_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M365_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M366_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M289_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M290_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M367_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M291_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M368_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M371_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M372_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M375_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M376_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M377_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M378_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M379_ORIGINAL.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M380_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M381_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M382_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M383_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M384_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M386_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M387_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M389_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M390_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M391_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M392_OBSERVERS.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M393_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M394_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M395_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M396_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M398_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M403_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M404_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M405_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M406_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M407_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M408_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M409_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M410_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M411_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M412_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M413_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M414_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M415_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M416_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M417_ORIGINAL.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M418_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M419_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M420_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M421_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M435_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M439_CONFIDENCE_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M447_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M448_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M449_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M450_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M451_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M452_EVIDENCE.json
+
+EXIT 0; 6.310s
+
+COMMAND npm run check:research
+ARGV ['npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4510}
+
+EXIT 0; 3.865s
+
+COMMAND npm run check:git-size
+ARGV ['npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.759s
