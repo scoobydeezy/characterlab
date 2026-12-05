@@ -62,3 +62,5 @@ function compare(oldNumber:number,newNumber:number,minIndex=0){
  writeFileSync(path(newNumber),JSON.stringify(now,null,2)+'\n');console.info('current skill correspondence',newNumber,rows.length,rows.reduce((n,r)=>n+r.traceRows,0));
 }
 it('correspondence449 final rust against accepted0.167',()=>compare(351,449),110000);
+
+it('correspondence450 final first ten skill histories',()=>compare(352,450),110000);
