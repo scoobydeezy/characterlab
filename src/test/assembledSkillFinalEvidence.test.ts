@@ -64,3 +64,5 @@ function compare(oldNumber:number,newNumber:number,minIndex=0){
 it('correspondence449 final rust against accepted0.167',()=>compare(351,449),110000);
 
 it('correspondence450 final first ten skill histories',()=>compare(352,450),110000);
+
+it('correspondence451 final last ten skill histories',()=>compare(353,451,10),110000);
