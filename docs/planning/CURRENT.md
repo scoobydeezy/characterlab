@@ -41,3 +41,10 @@ reference tuning, replacement contrasts or history trimming.
 M422 final frozen controls remain; unchanged original12 public WORK controls retained
 with named source/dependency proof. Broader family12.6 still needs current M341/342
 control/intention gates; M443 already supplies current deliberate reappraisal.
+
+Self-approved reader repair: first continuation completed full exact repeat/restore,
+then failed old unversioned seam lookup. Current workMaintenance.ts:72 emits
+timeDomainVersion(WORK,EXTENDED_TIME_LIMIT), per internal-time-domain0.1. Require
+that exact current version/seam/phase, retain all five reads/three goals/output.
+Original failure339.815s retained; no source/model/law/horizon change. Rerun only
+affected continuation after types; original primary/4096 pass remains valid.
