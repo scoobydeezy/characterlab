@@ -35,6 +35,14 @@ duplicate coverage zero; every decision live and executed; restore/rollback exac
 A difference outside (a)–(c) fails first, is retained and diagnosed; it may be read
 only through an already accepted successor contract named here before a targeted
 rerun. Behavioral change beyond the activation0 prediction: stop/escalate.
+Owner ruling2026-12-06 (after retained controls failure): the negative control's
+change is the adopted activation0 acting at an earlier decision. Extended check (d):
+M246's instant-6 reasons equal final's; M246 withheld at6 (status2, net bases1/4 and
+11/45 below37/100); the unchanged compile of M246's raw6 under the final definition
+gives final's decision6; final then has the actual attempt6 receipt and learned Value
+1/2, raw8 equals M246's plus exactly that Value row, choice8 is live/executed, and
+option-one support orders positive>zero>negative. M246's opposite-option outcome is
+recorded as superseded by activation0. Targeted rerun: controls only.
 RO008/020 conditional; MEC001/003/020 preserved.
 Budget: 1800s, 600s per check, 20 files/5MiB evidence (projected ~3MiB raw).
 Vitest from upper-case C:/ cwd. Checks serial: types; primary; controls;
