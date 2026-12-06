@@ -1,0 +1,227 @@
+{
+  "family": "12.10",
+  "member": "PHEN-SOCIAL-001",
+  "memberKeys": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "standingKeys": [
+    12,
+    13
+  ],
+  "candidate": "0.186",
+  "production": "063bdd726b79bf751d5606ef90334f5343e5854c",
+  "plan": "b45a94e9",
+  "clauses": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "clauseIds": [
+    "BRIEF-12.10-1",
+    "BRIEF-12.10-2",
+    "BRIEF-12.10-3",
+    "BRIEF-12.10-4",
+    "BRIEF-12.10-5",
+    "BRIEF-12.10-6",
+    "BRIEF-12.10-7",
+    "BRIEF-12.10-8"
+  ],
+  "clauseReceipts": {
+    "1": "M454 mixed disposition1/2 -> appraisal77/240; unknown Unavailable",
+    "2": "M454 split disposition1/intention0 -> 11/120 vs0/1",
+    "3": "M455 fear3/4,3/8,3/28 -> 11/160,11/320,11/1120; hidden pair equal, zero draws",
+    "4": "M455 goal3/4,9/10, mirror1/4->9/10, hub1/2; M457 opposite goal11/480,11/1200",
+    "5": "M456 main defer/defer/explain vs changed explain x3; failed vs changedFailed same own/target knowledge",
+    "6": "M456 actual motivation/arbitration/communication; unknown vs ignorance distributions; seven actual draws",
+    "7": "M457 ten observer modes, M149 0,1/2,2/3 sequence, whole views and nonrecipient isolation",
+    "8": "M455 hearsay0 ->11/120 with direct priority; finite81 DirectPriority"
+  },
+  "finiteVectors": {
+    "personstate": 189,
+    "fear": 729,
+    "goal": 324,
+    "hearsay": 81,
+    "attributed": 1023
+  },
+  "originalPrograms": {
+    "fear": 13,
+    "goal": 14,
+    "hearsay": 16,
+    "disposition": 14,
+    "attribution": 15
+  },
+  "observerModes": 10,
+  "finalSaveComparisons": 64,
+  "finalTraceRows": 23757,
+  "strictSaves": 0,
+  "receipts": [
+    {
+      "milestone": 454,
+      "plan": "6f00b525",
+      "prior": 389,
+      "sha256": "a7d44daa37dc037938399c01ee693afdb2832c855061c357b24b73e9b0ce1242",
+      "saves": 18,
+      "traceRows": 4881,
+      "strictSaves": [],
+      "exactBlocks": 28,
+      "withinBlocks": 9
+    },
+    {
+      "milestone": 455,
+      "plan": "bff53e12",
+      "prior": 390,
+      "sha256": "56d3192e293fce7ca19da9b18e6d432514b0e80cf641788a3b327605baf95ff1",
+      "saves": 17,
+      "traceRows": 4881,
+      "strictSaves": [],
+      "exactBlocks": 40,
+      "withinBlocks": 8
+    },
+    {
+      "milestone": 456,
+      "plan": "eb517eda",
+      "prior": [
+        391,
+        392
+      ],
+      "sha256": "8df32c3cd0affc92d83cdc2fd8171c2a1cca6af7205fa3adddf35561996502bf",
+      "saves": 18,
+      "traceRows": 8438,
+      "strictSaves": [],
+      "exactBlocks": 38,
+      "withinBlocks": 14
+    },
+    {
+      "milestone": 457,
+      "plan": "ac075288",
+      "prior": 392,
+      "sha256": "9be583b2c872320cb8b2583eb21f3a308777caef803e7b0c1209bbab67a04a93",
+      "saves": 11,
+      "traceRows": 5557,
+      "strictSaves": [],
+      "exactBlocks": 20,
+      "withinBlocks": 0
+    }
+  ],
+  "carry": {
+    "m455": "/carry/0.172->0.186",
+    "m456": "M455 /hearsay/terminal correspondence"
+  },
+  "integrity": {
+    "blocks": 1444,
+    "perFile": [
+      55,
+      65,
+      70,
+      1254
+    ],
+    "decodedBytes": 271823383
+  },
+  "archives": [
+    {
+      "path": "docs/planning/ASSEMBLED_CHARACTER_M389_EVIDENCE.json",
+      "sha256": "20ae1929ade3d2947b5e3d25e7c95ff1648f4a358bc2b5404cee79536844ca6e",
+      "archive": {
+        "path": "evidence-archives/ASSEMBLED_CHARACTER_M389_EVIDENCE.json.gz",
+        "bytes": 2365345,
+        "sha256": "b44931618d9bc56e2e5b757fe1e63b4b57e1681f0242de53ab181dd9da5bea8c"
+      }
+    },
+    {
+      "path": "docs/planning/ASSEMBLED_CHARACTER_M390_EVIDENCE.json",
+      "sha256": "e12b3ecee3be85c62c00a5331f320448d4fe254b5c7b7d23fd438403d7edc81a",
+      "archive": {
+        "path": "evidence-archives/ASSEMBLED_CHARACTER_M390_EVIDENCE.json.gz",
+        "bytes": 2785342,
+        "sha256": "e538ed6fb2e7f71fb6be579a87f54067621bf95f3b1b1313666bcd0e2c04d449"
+      }
+    },
+    {
+      "path": "docs/planning/ASSEMBLED_CHARACTER_M391_EVIDENCE.json",
+      "sha256": "68ce93ead33ae3984cba47eb2b833eb8aedc0b168b2d81a315f0284e21617211",
+      "archive": {
+        "path": "evidence-archives/ASSEMBLED_CHARACTER_M391_EVIDENCE.json.gz",
+        "bytes": 4665099,
+        "sha256": "babca31d3bc27799fb9b0f0bb031525af10c36e68208f1519947d3f85024b789"
+      }
+    },
+    {
+      "path": "docs/planning/ASSEMBLED_CHARACTER_M392_OBSERVERS.json",
+      "sha256": "82ade82bc28928e3fbe48b2ccbaf90faa05a8937771ac1aa2cd886bc0e6ba785",
+      "archive": {
+        "path": "evidence-archives/ASSEMBLED_CHARACTER_M392_OBSERVERS.json.gz",
+        "bytes": 1605320,
+        "sha256": "eb04b9375363ae3bb7e29d2220b0483e024b6a454147b4b1f553b5c60b3e826f"
+      }
+    },
+    {
+      "path": "docs/planning/ASSEMBLED_CHARACTER_M454_EVIDENCE.json",
+      "sha256": "a7d44daa37dc037938399c01ee693afdb2832c855061c357b24b73e9b0ce1242",
+      "archive": {
+        "path": "evidence-archives/ASSEMBLED_CHARACTER_M454_EVIDENCE.json.gz",
+        "bytes": 2270292,
+        "sha256": "15b2f4f289915ab06b2e6f13561dac2abf7e0102517f173bfb9e6ef257ac1c34"
+      }
+    },
+    {
+      "path": "docs/planning/ASSEMBLED_CHARACTER_M455_EVIDENCE.json",
+      "sha256": "56d3192e293fce7ca19da9b18e6d432514b0e80cf641788a3b327605baf95ff1",
+      "archive": {
+        "path": "evidence-archives/ASSEMBLED_CHARACTER_M455_EVIDENCE.json.gz",
+        "bytes": 2284592,
+        "sha256": "1642aaf44895a3e1ab48607b69aa84efb5a5e4c5683f7a3d207489e33e6f76dc"
+      }
+    },
+    {
+      "path": "docs/planning/ASSEMBLED_CHARACTER_M456_EVIDENCE.json",
+      "sha256": "8df32c3cd0affc92d83cdc2fd8171c2a1cca6af7205fa3adddf35561996502bf",
+      "archive": {
+        "path": "evidence-archives/ASSEMBLED_CHARACTER_M456_EVIDENCE.json.gz",
+        "bytes": 4352180,
+        "sha256": "9e8cf18d197acfa2fee119609928ce3f1fc9196001f78602d1961bc6f935cc6b"
+      }
+    },
+    {
+      "path": "docs/planning/ASSEMBLED_CHARACTER_M457_EVIDENCE.json",
+      "sha256": "9be583b2c872320cb8b2583eb21f3a308777caef803e7b0c1209bbab67a04a93",
+      "archive": {
+        "path": "evidence-archives/ASSEMBLED_CHARACTER_M457_EVIDENCE.json.gz",
+        "bytes": 1634747,
+        "sha256": "299625bf5d49bb6dec764f8383b9d2eedf524349d7d24b75c1160415cefc6c50"
+      }
+    }
+  ],
+  "historical": {
+    "m392Result": "07fe6de44c9b026b04385b6fdbe5904adc873d5ca1431f93c3d8e6d838a5ac9e",
+    "candidate": "0.173"
+  },
+  "sourceHashNormalization": "UTF-8 LF",
+  "sourceHashes": {
+    "src/test/assembledSocialFinalAcceptance.test.ts": "e745dd8ce96849fb7c7ac80c96ea366e06fe27f0cc69cd097efadd021563a9d9",
+    "src/test/assembledPersonFinalReplay.test.ts": "4a255214b5256ee4e24a37683b772b89a333dd53400c96b419eee9f14c3280b3",
+    "src/test/assembledPersonRichFinalReplay.test.ts": "bc0d0f3ca12c51ca5190e1f4628cbcb9ea85eeba7ada45a1a8a66ecc15e65a20",
+    "src/test/assembledAttributedFinalReplay.test.ts": "2cc4d5f9a87050572ec11bfe35169e4700658143603addf3c31a2a3289822731",
+    "src/test/assembledPersonObserversFinal.test.ts": "99d6114d237fb93e8b1006655545a03d09edd4ffe7432f3d18501c12749cffe6",
+    "src/test/assembledPersonOriginalCasesFinal.test.ts": "7779f68b4989e8a26c50d9c732e0744bfa454a0d460f1b8fc1ed81e532f73492",
+    "src/test/fixtures/assembledPersonFinal.ts": "bceec8bf622f152ea4393342b6fa0473533e7f23cfef0c445b097a9d83546fa1",
+    "src/test/fixtures/assembledPersonRichFinal.ts": "c3997dfb9602756e3fee6112be308403be967aa50f3dbce82eeea17a308f328a",
+    "src/test/fixtures/assembledAttributedFinal.ts": "a82d2ab1077fc361626150bfb92dfff0357a090e5c3babaee58c832921483d79",
+    "src/test/fixtures/assembledPersonObserversFinal.ts": "aa143f8ade223d9f41689911e7df91c8b84c3557f74afe28bef6e975c6493e3f",
+    "src/test/fixtures/finalSaveCorrespondence.ts": "8b716d345bc0d2d87ab0dcebe5fe7a87a4dd143741c8f78ce41d52fc8844ed8f"
+  },
+  "retained": "M149 original qualification/control suite and source cohort, M389–392 original models/alternatives and all historical failures retained; original controls are not re-executed; no simulation rerun.",
+  "conditionalObligations": 17,
+  "wholeCandidateReplay": false
+}
