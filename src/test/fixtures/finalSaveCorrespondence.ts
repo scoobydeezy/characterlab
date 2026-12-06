@@ -22,13 +22,34 @@ function formationParts(t:ReturnType<typeof rec>,current:boolean){
  const input=items(f(t,12n),'list'),output=items(f(t,13n),'list');expect(input).toHaveLength(2);expect(output).toHaveLength(2);
  expect(isFormationReport(output[1])).toBe(true);return {input,output,report:items(output[1],'list')};
 }
-/** Zero P: both kernels reproduce the recorded rows and preserve complete raw. */
-function zeroFormation(t:ReturnType<typeof rec>,current:boolean){
+/** Owner ruling2026-12-06 (M466): final formation0.180 sorts every described raw's
+ * descriptions canonically, even at P zero. Values that differ only by that order are a
+ * named class: both sides are compared with that same sort applied to every403(v>=3)
+ * field6; nothing else may differ. Each use is counted as descriptionOrder. */
+const descriptionIdentity=(v:CanonicalValue)=>{const a=items(v,'list');return key(list([a[0],a[1],f(rec(a[2],402n),1n)]));};
+function canonicalDescriptions(v:CanonicalValue):CanonicalValue{
+ if(typeof v==='boolean')return v;
+ if(v.kind==='record'){const fields=new Map([...v.fields].map(([k,x])=>[k,canonicalDescriptions(x)] as const));const d=fields.get(6n);
+  if(v.schema.typeId===403n&&v.schema.schemaVersion>=3n&&d!==undefined&&typeof d!=='boolean'&&d.kind==='list')fields.set(6n,list([...d.items].sort((a,b)=>descriptionIdentity(a)<descriptionIdentity(b)?-1:descriptionIdentity(a)>descriptionIdentity(b)?1:0)));
+  return {...v,fields};}
+ if(v.kind==='list'||v.kind==='set')return {...v,items:v.items.map(canonicalDescriptions)};
+ if(v.kind==='map')return {...v,entries:v.entries.map(([k,x])=>[canonicalDescriptions(k),canonicalDescriptions(x)] as [CanonicalValue,CanonicalValue])};
+ if(v.kind==='typedIdentifier')return {...v,payload:canonicalDescriptions(v.payload)} as CanonicalValue;
+ return v;
+}
+function exactOrDescriptionOrder(before:CanonicalValue,after:CanonicalValue,label:string,census:Record<string,number>){
+ if(hash(enc(after))===hash(enc(before)))return;
+ expect(hash(enc(canonicalDescriptions(after))),label+' (exact, or equal up to canonical description order)').toBe(hash(enc(canonicalDescriptions(before))));
+ census.descriptionOrder=(census.descriptionOrder??0)+1;
+}
+/** Zero P: both kernels reproduce the recorded rows and preserve complete raw (up to the
+ * ruled canonical description order, counted). */
+function zeroFormation(t:ReturnType<typeof rec>,current:boolean,census:Record<string,number>={}){
  const {input,output,report}=formationParts(t,current);expect(input[1]).toEqual(list([]));
  expect(report[2]).toBe(true);expect(report[1]).toEqual({kind:'rational',numerator:0n,denominator:1n});expect(report[4]).toEqual(list([]));
  const expected=current?finalFormationSignals(input[0],undefined,true,EXTENDED_TIME_LIMIT,true):formationSignals(input[0],undefined,true,EXTENDED_TIME_LIMIT);
  expect(key(f(t,13n))).toBe(key(list([expected.output,expected.report])));
- expect(key(expected.output),'zero disposition preserves complete actual raw').toBe(key(input[0]));
+ if(key(expected.output)!==key(input[0])){expect(current,'only final formation reorders descriptions').toBe(true);expect(key(expected.output),'zero disposition preserves complete actual raw up to canonical description order').toBe(key(canonicalDescriptions(input[0])));census.descriptionOrder=(census.descriptionOrder??0)+1;}
  return output[1];
 }
 function positiveFormation(prior:ReturnType<typeof rec>,current:ReturnType<typeof rec>){
@@ -63,34 +84,48 @@ function strictEqual(before:CanonicalValue,after:CanonicalValue,label:string,cen
  for(const p of new Set([...a.keys(),...b.keys()]))if(a.get(p)!==b.get(p)){const c=(a.get(p)??b.get(p)!).split(' ')[0];census[c]=(census[c]??0)+1;}
 }
 const unpack=(x:any)=>{const bytes=inflateRawSync(Uint8Array.from(atob(x.deflateBase64),c=>c.charCodeAt(0)));expect(bytes.length).toBe(x.length);expect(hash(bytes)).toBe(x.sha256);return bytes as Uint8Array;};
-/** One saved checkpoint against its accepted predecessor. The strict reader applies only
- * to a save whose formation rows carry P>0 (owner ruling2026-12-05); zero-P saves stay exact. */
-export function correspondSave(oldBlock:any,newBlock:any,p:string){
- const before=rec(decode(unpack(oldBlock)),132n),after=rec(decode(unpack(newBlock)),132n);
- for(const k of [1n,4n,5n,6n,7n,8n,9n,10n])expect(hash(enc(f(after,k))),p+' complete save field '+k).toBe(hash(enc(f(before,k))));
- const a=items(f(before,11n),'list'),z=items(f(after,11n),'list');expect(z).toHaveLength(a.length);
+/** Shared trace-row and output rules of one save (or of separately captured trace/output
+ * lists): the exact zero-P0.180 rule, or the owner-ruled strict reader where P>0. */
+function correspondRows(a:readonly CanonicalValue[],z:readonly CanonicalValue[],priorOutputs:readonly CanonicalValue[],currentOutputs:readonly CanonicalValue[],p:string){
+ expect(z).toHaveLength(a.length);
  const isFormation=(t:ReturnType<typeof rec>)=>key(f(t,5n))===key(SEAM())&&uint(f(rec(f(t,4n),130n),3n))===80n;
  const strict=a.some(t=>{const r=rec(t,160n);return isFormation(r)&&!isZeroP(r);});
  let seamVersions=0;const priorReports:CanonicalValue[]=[],currentReports:CanonicalValue[]=[],census:Record<string,number>={},changedRows:any[]=[];
  for(let i=0;i<a.length;i++){
   const prior=rec(a[i],160n),current=rec(z[i],160n),formation=isFormation(prior);
-  if(formation){const [o,n]=strict?positiveFormation(prior,current):[zeroFormation(prior,false),zeroFormation(current,true)];priorReports.push(o);currentReports.push(n);seamVersions++;}
+  if(formation){const [o,n]=strict?positiveFormation(prior,current):[zeroFormation(prior,false),zeroFormation(current,true,census)];priorReports.push(o);currentReports.push(n);seamVersions++;}
   expect(key(f(current,5n)),p+' trace '+i+' seam').toBe(key(f(prior,5n)));const fields:number[]=[];
   for(let k=1n;k<=19n;k++){
    if(k===2n||k===3n)continue;
    if(formation&&[6n,12n,13n].includes(k))continue;
    if(strict&&!formation&&key(f(current,k))!==key(f(prior,k))){strictEqual(f(prior,k),f(current,k),p+' trace '+i+' field '+k,census);fields.push(Number(k));continue;}
-   expect(hash(enc(f(current,k))),p+' trace '+i+' field '+k).toBe(hash(enc(f(prior,k))));
+   exactOrDescriptionOrder(f(prior,k),f(current,k),p+' trace '+i+' field '+k,census);
   }
   if(fields.length){const t=rec(f(current,4n),130n),when=f(t,2n);changedRows.push({row:i,at:typeof when!=='boolean'&&when.kind==='signed'?Number(when.value):key(when),phase:Number(uint(f(t,3n))),seam:key(f(current,5n)),fields});}
  }
- const priorOutputs=items(f(before,12n),'list'),currentOutputs=items(f(after,12n),'list');expect(priorOutputs.length).toBe(currentOutputs.length);
+ expect(priorOutputs.length).toBe(currentOutputs.length);
  expect(key(list(priorOutputs.filter(isFormationReport)))).toBe(key(list(priorReports)));
  expect(key(list(currentOutputs.filter(isFormationReport)))).toBe(key(list(currentReports)));
  const nonFormation=(xs:readonly CanonicalValue[])=>list(xs.filter(v=>!isFormationReport(v)));
  if(strict)strictEqual(nonFormation(priorOutputs),nonFormation(currentOutputs),p+' all non-formation output bytes/order',census);
- else expect(hash(enc(nonFormation(currentOutputs))),p+' all non-formation output bytes/order').toBe(hash(enc(nonFormation(priorOutputs))));
- return {path:p,state:hash(enc(f(after,5n))),outputs:hash(enc(f(after,12n))),traceRows:z.length,seamVersions,old:oldBlock.sha256,current:newBlock.sha256,...(strict?{positiveFormation:true,changedRows,census}:{})};
+ else exactOrDescriptionOrder(nonFormation(priorOutputs),nonFormation(currentOutputs),p+' all non-formation output bytes/order',census);
+ return {strict,seamVersions,changedRows,census};
+}
+/** One saved checkpoint against its accepted predecessor. The strict reader applies only
+ * to a save whose formation rows carry P>0 (owner ruling2026-12-05); zero-P saves stay exact. */
+const orderUse=(state:Record<string,number>,r:{census:Record<string,number>})=>{const n=(state.descriptionOrder??0)+(r.census.descriptionOrder??0);return n?{descriptionOrder:{saveOrState:state.descriptionOrder??0,rowsAndOutputs:r.census.descriptionOrder??0}}:{};};
+export function correspondSave(oldBlock:any,newBlock:any,p:string){
+ const before=rec(decode(unpack(oldBlock)),132n),after=rec(decode(unpack(newBlock)),132n);
+ const saveCensus:Record<string,number>={};for(const k of [1n,4n,5n,6n,7n,8n,9n,10n])exactOrDescriptionOrder(f(before,k),f(after,k),p+' complete save field '+k,saveCensus);
+ const r=correspondRows(items(f(before,11n),'list'),items(f(after,11n),'list'),items(f(before,12n),'list'),items(f(after,12n),'list'),p);
+ return {path:p,state:hash(enc(f(after,5n))),outputs:hash(enc(f(after,12n))),traceRows:items(f(after,11n),'list').length,seamVersions:r.seamVersions,old:oldBlock.sha256,current:newBlock.sha256,...orderUse(saveCensus,r),...(r.strict?{positiveFormation:true,changedRows:r.changedRows,census:r.census}:{})};
+}
+/** M466: a run captured as separate state/outputs/trace bytes (no save). State must be
+ * byte-exact; trace rows and outputs follow exactly the same rules as a save. */
+export function correspondParts(old:{state:Uint8Array;outputs:Uint8Array;trace:Uint8Array},now:{state:Uint8Array;outputs:Uint8Array;trace:Uint8Array},p:string){
+ const stateCensus:Record<string,number>={};exactOrDescriptionOrder(decode(old.state),decode(now.state),p+' complete state',stateCensus);
+ const r=correspondRows(items(decode(old.trace),'list'),items(decode(now.trace),'list'),items(decode(old.outputs),'list'),items(decode(now.outputs),'list'),p);
+ return {path:p,state:hash(now.state),traceRows:items(decode(now.trace),'list').length,seamVersions:r.seamVersions,...orderUse(stateCensus,r),...(r.strict?{positiveFormation:true,changedRows:r.changedRows,census:r.census}:{})};
 }
 export type BlockClass='save'|'exact'|'within';
 /** Every new compressed block must be classified; saves correspond, exact blocks match bytes,
@@ -110,5 +145,5 @@ export function correspondEvidence(old:any,now:any,classify:(path:string)=>Block
  }
  walk(now,old,'');expect(rows.length).toBeGreaterThan(0);
  return {rows,exact,within,
-  classification:'Complete state/queue/allocator/input, outputs and every trace field equal except model/run identity; formation rows read by the exact zero-P0.180 rule or, where P>0, the owner-ruled2026-12-05 strict reader (four named standing-content classes; distributions/choices/draws exact).'};
+  classification:'Complete state/queue/allocator/input, outputs and every trace field equal except model/run identity (up to the owner-ruled2026-12-06 canonical description order, counted where used); formation rows read by the exact zero-P0.180 rule or, where P>0, the owner-ruled2026-12-05 strict reader (four named standing-content classes; distributions/choices/draws exact).'};
 }
