@@ -1,0 +1,282 @@
+
+COMMAND npx tsc -b --pretty false
+ARGV ['node', 'node_modules/typescript/bin/tsc', '-b', '--pretty', 'false']
+
+EXIT 0; 27.748s
+
+COMMAND npx vitest run src/test/assembledGeneralHabitFinal.test.ts -t "^final461 m290 (recent|remote|other-cue)$" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledGeneralHabitFinal.test.ts', '-t', '^final461 m290 (recent|remote|other-cue)$', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M290 liveness recent 9 1/1 0/1
+M290 liveness recent 10 1/1 0/1
+M290 liveness recent 11 1/1 0/1
+M461 M290 PASS recent [{"at":9,"motive":"1/1","offers":1,"held":false,"probabilities":[{"action":0,"value":"1/2"},{"action":1,"value":"1/2"}],"choice":0,"signals":["1/1","1/1"],"resolution":"780a96d25dc1ba92669bf36a851288b7aef18360647cbd882d1a0fa15d2b2b79"},{"at":10,"motive":"1/1","offers":1,"held":false,"probabilities":[{"action":0,"value":"1/2"},{"action":1,"value":"1/2"}],"choice":0,"signals":["1/1","1/1"],"resolution":"288af1be7d05fb348127d96657118a02d57f7133efe2657635549ade775207ca"},{"at":11,"motive":"1/1","offers":1,"held":false,"probabilities":[{"action":0,"value":"1/2"},{"action":1,"value":"1/2"}],"choice":0,"signals":["1/1","1/1"],"resolution":"0ac8c71b9ec17e6ac43af24783ba4529b5534beb6e406324a5a8262db4cad3db"}]
+ ✓ src/test/assembledGeneralHabitFinal.test.ts > final461 m290 recent 91253ms
+M290 liveness remote 9 1/1 0/1
+M290 liveness remote 10 1/1 0/1
+M290 liveness remote 11 1/1 0/1
+M461 M290 PASS remote [{"at":9,"motive":"1/1","offers":0,"held":false,"probabilities":[{"action":1,"value":"1/1"}],"choice":1,"signals":["1/1"],"resolution":"ce53896679c6450d442fdacb5b9816c6a606d73d56d933446f383e48c37ab1db"},{"at":10,"motive":"1/1","offers":0,"held":false,"probabilities":[{"action":1,"value":"1/1"}],"choice":1,"signals":["1/1"],"resolution":"a8342b9cf92be752f8bff8312f5530b2b090a1f2b88e65e39a74ac79413e8ff4"},{"at":11,"motive":"1/1","offers":0,"held":false,"probabilities":[{"action":1,"value":"1/1"}],"choice":1,"signals":["1/1"],"resolution":"b1d17b180c97572065eb94f8bbdde668111681bfaec64f38d0656d88ea0f736f"}]
+ ✓ src/test/assembledGeneralHabitFinal.test.ts > final461 m290 remote 86943ms
+M290 liveness other-cue 9 1/1 0/1
+M290 liveness other-cue 10 1/1 0/1
+M290 liveness other-cue 11 1/1 0/1
+M461 M290 PASS other-cue [{"at":9,"motive":"1/1","offers":0,"held":false,"probabilities":[{"action":1,"value":"1/1"}],"choice":1,"signals":["1/1"],"resolution":"ce53896679c6450d442fdacb5b9816c6a606d73d56d933446f383e48c37ab1db"},{"at":10,"motive":"1/1","offers":0,"held":false,"probabilities":[{"action":1,"value":"1/1"}],"choice":1,"signals":["1/1"],"resolution":"a8342b9cf92be752f8bff8312f5530b2b090a1f2b88e65e39a74ac79413e8ff4"},{"at":11,"motive":"1/1","offers":0,"held":false,"probabilities":[{"action":1,"value":"1/1"}],"choice":1,"signals":["1/1"],"resolution":"b1d17b180c97572065eb94f8bbdde668111681bfaec64f38d0656d88ea0f736f"}]
+ ✓ src/test/assembledGeneralHabitFinal.test.ts > final461 m290 other-cue 86682ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 6 skipped (9)
+   Start at  11:19:11
+   Duration  331.16s (transform 3.43s, setup 0ms, collect 65.73s, tests 264.88s, environment 0ms, prepare 284ms)
+
+
+EXIT 0; 332.061s
+
+COMMAND npx vitest run src/test/assembledGeneralHabitFinal.test.ts -t "^final461 m290 controlled$" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledGeneralHabitFinal.test.ts', '-t', '^final461 m290 controlled$', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M290 liveness controlled 9 1/1 0/1
+M290 liveness controlled 10 1/1 0/1
+M290 liveness controlled 11 1/1 0/1
+M461 M290 PASS controlled [{"at":9,"motive":"1/1","offers":1,"held":true,"probabilities":[{"action":1,"value":"1/1"}],"choice":1,"signals":["1/1"],"resolution":"ce53896679c6450d442fdacb5b9816c6a606d73d56d933446f383e48c37ab1db"},{"at":10,"motive":"1/1","offers":1,"held":true,"probabilities":[{"action":1,"value":"1/1"}],"choice":1,"signals":["1/1"],"resolution":"a8342b9cf92be752f8bff8312f5530b2b090a1f2b88e65e39a74ac79413e8ff4"},{"at":11,"motive":"1/1","offers":1,"held":false,"probabilities":[{"action":0,"value":"1/2"},{"action":1,"value":"1/2"}],"choice":0,"signals":["1/1","1/1"],"resolution":"0ac8c71b9ec17e6ac43af24783ba4529b5534beb6e406324a5a8262db4cad3db"}]
+ ✓ src/test/assembledGeneralHabitFinal.test.ts > final461 m290 controlled 198545ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 8 skipped (9)
+   Start at  11:24:53
+   Duration  264.09s (transform 3.43s, setup 0ms, collect 65.16s, tests 198.55s, environment 0ms, prepare 94ms)
+
+
+EXIT 0; 264.611s
+
+COMMAND npx vitest run src/test/assembledHabitRelearningFinal.test.ts -t "^final461 m291 (trained|untrained|denied-correction|absent-correction)$" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledHabitRelearningFinal.test.ts', '-t', '^final461 m291 (trained|untrained|denied-correction|absent-correction)$', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M291 liveness trained 9 1/1 0/1
+M291 liveness trained 10 1/1 0/1
+M291 liveness trained 11 1/1 0/1
+M461 M291 PASS trained {"mean":"750","alternatives":["7/8","3/4","0/1"],"probes":[{"at":9,"motive":"1/1","offers":1,"held":false,"probabilities":[{"action":0,"value":"1/2"},{"action":1,"value":"1/2"}],"choice":0,"signals":["1/1","1/1"],"resolution":"780a96d25dc1ba92669bf36a851288b7aef18360647cbd882d1a0fa15d2b2b79"},{"at":10,"motive":"1/1","offers":1,"held":false,"probabilities":[{"action":0,"value":"1/2"},{"action":1,"value":"1/2"}],"choice":0,"signals":["1/1","1/1"],"resolution":"288af1be7d05fb348127d96657118a02d57f7133efe2657635549ade775207ca"},{"at":11,"motive":"1/1","offers":1,"held":false,"probabilities":[{"action":0,"value":"1/2"},{"action":1,"value":"1/2"}],"choice":0,"signals":["1/1","1/1"],"resolution":"0ac8c71b9ec17e6ac43af24783ba4529b5534beb6e406324a5a8262db4cad3db"}]}
+ ✓ src/test/assembledHabitRelearningFinal.test.ts > final461 m291 trained 95061ms
+M291 liveness untrained 9 1/1 0/1
+M291 liveness untrained 10 1/1 0/1
+M291 liveness untrained 11 1/1 0/1
+M461 M291 PASS untrained {"mean":"0","alternatives":["0/1","0/1","0/1"],"probes":[{"at":9,"motive":"1/1","offers":0,"held":false,"probabilities":[{"action":1,"value":"1/1"}],"choice":1,"signals":["1/1"],"resolution":"ce53896679c6450d442fdacb5b9816c6a606d73d56d933446f383e48c37ab1db"},{"at":10,"motive":"1/1","offers":0,"held":false,"probabilities":[{"action":1,"value":"1/1"}],"choice":1,"signals":["1/1"],"resolution":"a8342b9cf92be752f8bff8312f5530b2b090a1f2b88e65e39a74ac79413e8ff4"},{"at":11,"motive":"1/1","offers":0,"held":false,"probabilities":[{"action":1,"value":"1/1"}],"choice":1,"signals":["1/1"],"resolution":"b1d17b180c97572065eb94f8bbdde668111681bfaec64f38d0656d88ea0f736f"}]}
+ ✓ src/test/assembledHabitRelearningFinal.test.ts > final461 m291 untrained 86151ms
+M291 liveness denied-correction 9 1/1 0/1
+M291 liveness denied-correction 10 1/1 0/1
+M291 liveness denied-correction 11 1/1 0/1
+M461 M291 PASS denied-correction {"mean":"1000","alternatives":["7/8","3/4","0/1"],"probes":[{"at":9,"motive":"1/1","offers":1,"held":false,"probabilities":[{"action":0,"value":"1/2"},{"action":1,"value":"1/2"}],"choice":1,"signals":["1/1","1/1"],"resolution":"6125d5b4c80a799c0d07d89332fa7b905836dd9d39fe5f2f9fc45e6117897783"},{"at":10,"motive":"1/1","offers":1,"held":false,"probabilities":[{"action":0,"value":"1/2"},{"action":1,"value":"1/2"}],"choice":1,"signals":["1/1","1/1"],"resolution":"ed6704790298aa576f8d799d3a8292da03a28d97d15fcee4312d3f86e4d68a00"},{"at":11,"motive":"1/1","offers":1,"held":false,"probabilities":[{"action":0,"value":"1/2"},{"action":1,"value":"1/2"}],"choice":1,"signals":["1/1","1/1"],"resolution":"54a0f9c52220e541c5584cbb9c56b14f09c9865076704ef7c33fe1bd351fada8"}]}
+ ✓ src/test/assembledHabitRelearningFinal.test.ts > final461 m291 denied-correction 86659ms
+M291 liveness absent-correction 9 1/1 0/1
+M291 liveness absent-correction 10 1/1 0/1
+M291 liveness absent-correction 11 1/1 0/1
+M461 M291 PASS absent-correction {"mean":"1000","alternatives":["7/8","3/4","0/1"],"probes":[{"at":9,"motive":"1/1","offers":1,"held":false,"probabilities":[{"action":0,"value":"1/2"},{"action":1,"value":"1/2"}],"choice":1,"signals":["1/1","1/1"],"resolution":"6125d5b4c80a799c0d07d89332fa7b905836dd9d39fe5f2f9fc45e6117897783"},{"at":10,"motive":"1/1","offers":1,"held":false,"probabilities":[{"action":0,"value":"1/2"},{"action":1,"value":"1/2"}],"choice":1,"signals":["1/1","1/1"],"resolution":"ed6704790298aa576f8d799d3a8292da03a28d97d15fcee4312d3f86e4d68a00"},{"at":11,"motive":"1/1","offers":1,"held":false,"probabilities":[{"action":0,"value":"1/2"},{"action":1,"value":"1/2"}],"choice":1,"signals":["1/1","1/1"],"resolution":"54a0f9c52220e541c5584cbb9c56b14f09c9865076704ef7c33fe1bd351fada8"}]}
+ ✓ src/test/assembledHabitRelearningFinal.test.ts > final461 m291 absent-correction 86579ms
+
+ Test Files  1 passed (1)
+      Tests  4 passed | 7 skipped (11)
+   Start at  11:29:21
+   Duration  419.74s (transform 3.43s, setup 0ms, collect 64.93s, tests 354.45s, environment 0ms, prepare 94ms)
+
+
+EXIT 0; 420.247s
+
+COMMAND npx vitest run src/test/assembledHabitRelearningFinal.test.ts -t "^(final461 m291 reversed|correspondence461)" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledHabitRelearningFinal.test.ts', '-t', '^(final461 m291 reversed|correspondence461)', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M291 liveness reversed 9 1/1 0/1
+M291 liveness reversed 10 1/1 0/1
+M291 liveness reversed 11 1/1 0/1
+M461 M291 PASS reversed {"mean":"600","alternatives":["7/16","1/2","0/1"],"probes":[{"at":9,"motive":"1/1","offers":0,"held":false,"probabilities":[{"action":1,"value":"1/1"}],"choice":1,"signals":["1/1"],"resolution":"ce53896679c6450d442fdacb5b9816c6a606d73d56d933446f383e48c37ab1db"},{"at":10,"motive":"1/1","offers":0,"held":false,"probabilities":[{"action":1,"value":"1/1"}],"choice":1,"signals":["1/1"],"resolution":"a8342b9cf92be752f8bff8312f5530b2b090a1f2b88e65e39a74ac79413e8ff4"},{"at":11,"motive":"1/1","offers":0,"held":false,"probabilities":[{"action":1,"value":"1/1"}],"choice":1,"signals":["1/1"],"resolution":"b1d17b180c97572065eb94f8bbdde668111681bfaec64f38d0656d88ea0f736f"}]}
+M461 correspondence 14 10310 2 0 [] {"m290/recent":{"equal":3,"total":3},"m290/remote":{"equal":3,"total":3},"m290/other-cue":{"equal":3,"total":3},"m290/controlled":{"equal":3,"total":3},"m291/trained":{"equal":3,"total":3},"m291/untrained":{"equal":3,"total":3},"m291/reversed":{"equal":3,"total":3},"m291/denied-correction":{"equal":3,"total":3},"m291/absent-correction":{"equal":3,"total":3}}
+ ✓ src/test/assembledHabitRelearningFinal.test.ts > final461 m291 reversed 197984ms
+ ✓ src/test/assembledHabitRelearningFinal.test.ts > correspondence461 final habit saves against accepted M290/M291 0.167 82692ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 9 skipped (11)
+   Start at  11:36:27
+   Duration  345.97s (transform 3.42s, setup 0ms, collect 64.93s, tests 280.68s, environment 0ms, prepare 94ms)
+
+
+EXIT 0; 346.480s
+
+COMMAND git diff --stat 6c53034ef -- src docs/formal reference
+ARGV ['git', 'diff', '--stat', '6c53034ef', '--', 'src', 'docs/formal', 'reference']
+
+EXIT 0; 0.041s
+
+COMMAND git status --short -- src docs/formal reference
+ARGV ['git', 'status', '--short', '--', 'src', 'docs/formal', 'reference']
+?? src/test/assembledGeneralHabitFinal.test.ts
+?? src/test/assembledHabitRelearningFinal.test.ts
+?? src/test/fixtures/assembledHabitFinal.ts
+
+EXIT 0; 0.046s
+
+COMMAND npm run check:boundaries
+ARGV ['npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.304s
+
+COMMAND npm run evidence:verify
+ARGV ['npm', 'run', 'evidence:verify']
+
+> characterlab@0.1.0 evidence:verify
+> node scripts/restore-evidence.mjs --verify
+
+already verified: docs/planning/campaign3-history-universe-rev1/units.jsonl
+already verified: docs/planning/campaign3-history-universe-rev1/occurrences.jsonl
+already verified: docs/planning/BIOLOGICAL_SYSTEM_RESULT_REV1.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M261_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M268_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M325_REWARD_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M248_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M267_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M328_PRIORITY_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M246_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M329_ACQUIRED_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M249_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M330_ALTERNATIVES_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M250_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M331_CORRECTIONS_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M332_OUTCOME_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M253_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M336_CONFIDENCE_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M254_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M337_CAUSAL_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M255_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M338_EXPECTATION_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M263_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M269_WORKSPACE_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M341_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M269_INTENTION_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M342_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M275_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M344_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M274_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M278_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M346_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M277_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M279_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M347_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M280_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M348_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M281_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M349_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M285_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M351_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M286_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M352_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M353_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M287_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M354_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M357_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M358_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M359_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M360_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M361_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M362_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M293_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M364_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M365_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M366_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M289_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M290_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M367_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M291_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M368_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M371_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M372_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M375_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M376_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M377_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M378_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M379_ORIGINAL.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M380_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M381_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M382_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M383_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M384_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M386_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M387_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M389_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M390_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M391_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M392_OBSERVERS.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M393_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M394_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M395_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M396_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M398_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M403_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M404_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M405_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M406_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M407_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M408_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M409_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M410_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M411_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M412_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M413_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M414_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M415_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M416_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M417_ORIGINAL.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M418_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M419_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M420_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M421_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M435_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M439_CONFIDENCE_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M447_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M448_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M449_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M450_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M451_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M452_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M454_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M455_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M456_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M457_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M459_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M461_EVIDENCE.json
+
+EXIT 0; 6.060s
+
+COMMAND npm run check:research
+ARGV ['npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4519}
+
+EXIT 0; 3.440s
+
+COMMAND git diff --cached --check
+ARGV ['git', 'diff', '--cached', '--check']
+
+EXIT 0; 0.065s
+
+COMMAND npm run check:git-size
+ARGV ['npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.752s
