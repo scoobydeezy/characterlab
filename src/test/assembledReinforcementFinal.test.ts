@@ -16,7 +16,7 @@ import {deflateRawSync} from 'node:zlib';
 // @ts-expect-error Evidence package only; never a model selector.
 import {env} from 'node:process';
 const packageName=env.CHARACTER_MEMORY_PACKAGE??'M463';
-const plan:Record<string,{plan:string;group:string;prior:number;seeds:number[]}>={M463:{plan:'9c818c1b',group:'m293',prior:293,seeds:[0,1,2,3]},M464:{plan:'PENDING',group:'m364',prior:364,seeds:[4,5,6,7]}};
+const plan:Record<string,{plan:string;group:string;prior:number;seeds:number[]}>={M463:{plan:'9c818c1b',group:'m293',prior:293,seeds:[0,1,2,3]},M464:{plan:'f2f9db2c',group:'m364',prior:364,seeds:[4,5,6,7]}};
 const pkg=plan[packageName];expect(pkg,'known final reinforcement package').toBeDefined();
 const file='docs/planning/ASSEMBLED_CHARACTER_'+packageName+'_EVIDENCE.json',group=pkg.group,priorFile='docs/planning/ASSEMBLED_CHARACTER_M'+pkg.prior+'_EVIDENCE.json',accepted=JSON.parse(readFileSync(priorFile,'utf8'));
 const all=()=>existsSync(file)?JSON.parse(readFileSync(file,'utf8')):{candidate:'0.186',plan:pkg.plan},saved=()=>all()[group]??{};
@@ -90,3 +90,15 @@ it('correspondence final reinforcement',()=>{
  writeFileSync(file,JSON.stringify(now,null,2)+'\n');
  console.info(packageName+' correspondence',c.rows.length,c.rows.reduce((n:number,r:any)=>n+r.traceRows,0),c.exact.length,c.within.length,c.rows.filter((r:any)=>r.positiveFormation).map((r:any)=>r.path));
 },300000);
+it('combined final reinforcement cohort',()=>{
+ expect(packageName).toBe('M464');
+ const firstFile='docs/planning/ASSEMBLED_CHARACTER_M463_EVIDENCE.json',firstBytes=readFileSync(firstFile),first=JSON.parse(firstBytes).m293,second=saved(),prior=accepted.combinedCohort;
+ const runs=[0,1,2,3,4,5,6,7].flatMap(s=>(['full','withheld'] as const).map(a=>({seed:s,arm:a,run:(s<4?first:second)[s+'-'+a]})));
+ expect(runs.every(r=>r.run)).toBe(true);
+ for(const r of runs){for(const k of ['registry','initial'])expect(r.run[k],r.seed+r.arm+' '+k).toBe(runs[0].run[k]);expect(r.run.header.sha256).toBe(runs[0].run.header.sha256);expect(r.run.inputs).toBe(runs.find(x=>x.arm===r.arm)!.run.inputs);}
+ const rows=[0,1,2,3,4,5,6,7].map(s=>({seed:s,...(s<4?first:second)['pair-'+s]}));
+ expect(rows).toEqual(prior.rows);
+ const combined={sources:{[firstFile]:hash(firstBytes)},rows,changedSeeds:rows.filter(r=>r.changed).map(r=>r.seed),unchangedSeeds:rows.filter(r=>!r.changed).map(r=>r.seed),sharedDraws:rows.reduce((n,r)=>n+r.shared,0),runs:runs.length,freeProbes:runs.reduce((n,r)=>n+r.run.probes.length,0),singleRegistryInitialHeader:true,sourceByArmIdentical:true,equalsM364:true};
+ for(const k of ['changedSeeds','unchangedSeeds','sharedDraws','runs','freeProbes'] as const)expect(combined[k],k).toEqual(prior[k]);
+ put('combinedCohort',combined);console.info('M464 COMBINED',JSON.stringify({changed:combined.changedSeeds,unchanged:combined.unchangedSeeds,shared:combined.sharedDraws,runs:combined.runs,probes:combined.freeProbes}));
+});
