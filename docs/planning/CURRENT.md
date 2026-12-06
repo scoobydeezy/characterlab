@@ -29,7 +29,7 @@ denied/false isolate the nonrecipient; goal 11/480,11/1200 with the M390 belief)
 Correspond with accepted M392/0.173 (observers, goal) through the shared reader:
 terminals as saves (exact zero-P0.180 rule or, where P>0, the owner-ruled
 2026-12-05 strict reader); observer views exact. Original-case entries must equal
-M392_ORIGINAL JSON exactly, key by key (61 programs), with their blocks exact.
+M392_ORIGINAL JSON exactly, key by key (72 programs), with their blocks exact.
 Any other difference fails first, is retained and diagnosed; it may be read only
 through an already accepted successor contract named here before a targeted rerun.
 Behavioral change: stop/escalate. Historical failures stay.
