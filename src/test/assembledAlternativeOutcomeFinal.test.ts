@@ -19,7 +19,7 @@ import {readFileSync,writeFileSync,existsSync} from 'node:fs';
 // @ts-expect-error Lossless evidence compression.
 import {deflateSync,inflateSync} from 'node:zlib';
 // M468 runs group A; M469 runs group B, safe views, failed delivery and all22. Group m332 is read across both.
-const pkg=env.CHARACTER_MEMORY_PACKAGE==='M469'?'M469':'M468',plan=pkg==='M468'?'114379ee':'PENDING',group='m332';
+const pkg=env.CHARACTER_MEMORY_PACKAGE==='M469'?'M469':'M468',plan=pkg==='M468'?'114379ee':'6b13baea',group='m332';
 const file='docs/planning/ASSEMBLED_CHARACTER_'+pkg+'_EVIDENCE.json',accepted=JSON.parse(readFileSync('docs/planning/ASSEMBLED_CHARACTER_M332_OUTCOME_EVIDENCE.json','utf8'));
 const current=()=>existsSync(file)?JSON.parse(readFileSync(file,'utf8')):{candidate:'0.186',plan};
 const saved=()=>Object.assign({},...['M468','M469'].map(n=>'docs/planning/ASSEMBLED_CHARACTER_'+n+'_EVIDENCE.json').filter(p=>existsSync(p)).map(p=>JSON.parse(readFileSync(p,'utf8'))[group]??{}));
