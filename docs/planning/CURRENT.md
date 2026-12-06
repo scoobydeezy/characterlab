@@ -28,8 +28,12 @@ under m325/m369.
 Kept at M325/M369, not rerun: M369's independent repeat (its all-prefix restores
 cover determinism); reward325 masked and known-zero (12.1 reward gates, not cited by
 12.9). M325's write-time M271/M268 checks are replaced by the M325 comparison below.
-Predeclared comparison: every non-block value equals M325/M369 except registry and
-save/checkpoint hashes. M325 tolerance kept only save hashes, so its runs are
+Pre-code amendment: reward zero's retained0.159 control (zero159-slow) is a passed
+history, not rerun; its activation reference is read from M325's packed outputs
+bytes. hidden325's safe hash is an observer-safe view (within-version, recorded).
+M369's comparison record says repeat 'kept at M369'.
+Predeclared comparison: every non-block value equals M325/M369 except registry,
+save/checkpoint/prefix and observer-safe hashes. M325 tolerance kept only save hashes, so its runs are
 compared on every semantic value; the final run packs its own saves. Reward zero's
 state blocks are exact, and its outputs/trace rows correspond through the shared
 reader's row rules (new exported helper correspondParts; correspondSave unchanged).
