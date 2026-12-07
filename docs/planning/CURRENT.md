@@ -1,9 +1,9 @@
-# Current work — M500 final Family12.3 replay: defining cases 24–31
+# Current work — M501 final Family12.3 replay: defining cases 32–39
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus21/21; final families12.5/12.6/12.8/12.9/12.10/12.11.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
-[M499](ASSEMBLED_CHARACTER_M499_RESULT.md): defining cases 16–23 pass on final0.186 and equal their
+[M500](ASSEMBLED_CHARACTER_M500_RESULT.md): defining cases 24–31 pass on final0.186 and equal their
 accepted0.167 receipts (0 failure(s) retained). M495/M496 passed 12.3-1/3/6/7/8/9/10.
 M466 owner ruling2026-12-06: counted canonical description order reader class.
 Next major milestone (owner2026-12-07 "proceed with the next major milestone"):
@@ -21,13 +21,13 @@ Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
 ## Bounded card (before code)
 Family12.3 final defining batch. Capability on final0.186: the original defining
-cases 24–31 (M173 specs, as ported by M298), with the same assertions and
+cases 32–39 (M173 specs, as ported by M298), with the same assertions and
 accepted0.167 receipt correspondence as M497, on the same generated test
-assembledDefiningFinalReplay.test.ts (CHARACTER_MEMORY_PACKAGE=500; receipts to
-ASSEMBLED_CHARACTER_M500_CASES.json). No source change. Any failure is retained and
+assembledDefiningFinalReplay.test.ts (CHARACTER_MEMORY_PACKAGE=501; receipts to
+ASSEMBLED_CHARACTER_M501_CASES.json). No source change. Any failure is retained and
 diagnosed; a behavioral change stops for escalation.
 RO005/006/007/009/010/017/019/020/021/022 as M310.
 Budget: 1800s, 600s per check (M497: 141–180s per case, ~360s per pair);
-receipts ~40KiB. Checks serial: types; cases (24|25), (26|27), (28|29), (30|31); preservation;
+receipts ~40KiB. Checks serial: types; cases (32|33), (34|35), (36|37), (38|39); preservation;
 boundaries/evidence/research; staged/git-size.
-Done: cases 24–31 pass on0.186 and equal their accepted0.167 receipts.
+Done: cases 32–39 pass on0.186 and equal their accepted0.167 receipts.
