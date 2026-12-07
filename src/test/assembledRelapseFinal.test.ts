@@ -24,7 +24,7 @@ import {deflateRawSync,inflateRawSync} from 'node:zlib';
 // @ts-expect-error Bounded verification package routing only.
 const packageId=((v:string|undefined)=>v&&['M473','M474','M475','M476'].includes(v)?v:'M472')(process.env.CHARACTER_MEMORY_PACKAGE);
 const file='docs/planning/ASSEMBLED_CHARACTER_'+packageId+'_EVIDENCE.json',hash=(v:Uint8Array)=>createHash('sha256').update(v).digest('hex'),pack=(v:Uint8Array)=>({sha256:hash(v),length:v.length,deflateBase64:deflateRawSync(v).toString('base64')});
-const local=()=>JSON.parse(readFileSync(file,'utf8')),PLAN:Record<string,string>={M472:'de5a88a0',M473:'ea0bf693',M474:'PENDING',M475:'PENDING',M476:'PENDING'};
+const local=()=>JSON.parse(readFileSync(file,'utf8')),PLAN:Record<string,string>={M472:'de5a88a0',M473:'ea0bf693',M474:'9b61ff52',M475:'PENDING',M476:'PENDING'};
 const acceptedFile:Record<string,string>={'0':'M372','1':'M373','2':'M375','3':'M375','4':'M375','5':'M376','6':'M376','7':'M376',cohort:'M376',boundaryRestore:'M374'},acceptedCache:Record<string,any>={};
 const accepted=(k:string)=>{const n=acceptedFile[k.startsWith('boundaryRestore')?'boundaryRestore':k.includes('-')?k.split('-')[1]:k];return (acceptedCache[n]??=JSON.parse(readFileSync('docs/planning/ASSEMBLED_CHARACTER_'+n+'_EVIDENCE.json','utf8')))[k];};
 const saved=()=>Object.assign({},...['M472','M473','M474','M475','M476'].map(n=>{const p='docs/planning/ASSEMBLED_CHARACTER_'+n+'_EVIDENCE.json';return existsSync(p)?JSON.parse(readFileSync(p,'utf8')):{};}));

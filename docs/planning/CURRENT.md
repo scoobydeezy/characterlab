@@ -1,10 +1,10 @@
-# Current work — M474 final HABIT replay: relapse seeds4..5 (M473 complete)
+# Current work — M475 final HABIT replay: relapse seeds6..7 and cohort (M474 complete)
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus19/21; final families12.5/12.6/12.8/12.10.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
-[M473](ASSEMBLED_CHARACTER_M473_RESULT.md): relapse pairs seeds2..3 pass unchanged on final0.186
-(both return at12); 4 saves/4,264 rows exact. M472 seeds0..1. M471 craving complete.
+[M474](ASSEMBLED_CHARACTER_M474_RESULT.md): relapse pairs seeds4..5 pass unchanged on final0.186
+(both return at12); 4 saves/4,264 rows exact. M472–473 seeds0..3. M471 craving complete.
 M466 owner ruling2026-12-06: counted canonical description order reader class.
 Re-bound final HABIT/Family12.9 series (owner2026-12-06: work until HABIT completes;
 cited accepted gates replayed, each package <=1800s, every command <=600s):
@@ -21,14 +21,15 @@ Run Vitest from an upper-case C:/ cwd (lower-case c:/ breaks collection; see M45
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
 ## Bounded card (before code)
-Fourteenth package. M472's assembledRelapseFinal.test.ts with
-CHARACTER_MEMORY_PACKAGE=M474 (plan id filled in) runs main/noLoad seeds4 and5
-(accepted M375/M376), each with independent peer every-prefix equality, then
-correspondence474. Predeclared comparison as M472/M473: identity only for registry
-and prefix save hashes; every other non-block value equal; terminal saves by the
-shared reader; appraisal/control/protection/effect exact; decision exact or the
-ruled description order (counted). Any other difference fails first, is retained and
-diagnosed; behavioral change stops for escalation. RO010/015/020 conditional.
-Budget: 1800s, 600s per check (projected ~1350s); 20 files/5MiB (~1.7MiB raw,
-archived). Checks serial: types; main4; noLoad4; main5; noLoad5; correspondence474;
-preservation; boundaries/evidence/research; staged/git-size.
+Fifteenth package. M472's assembledRelapseFinal.test.ts with
+CHARACTER_MEMORY_PACKAGE=M475 (plan id filled in) runs main/noLoad seeds6 and7
+(accepted M376), each with independent peer every-prefix equality, then 'final
+relapse cohort' over all16 final runs (M472–475: returned seeds as M376's
+1,2,3,4,5,7; nulls0,6; per-pair equal acquired history, appraisal12, initial,
+registry, header), then correspondence475 (pairs and cohort record).
+Predeclared comparison as M472–474; cohort record semantic-equal to M376's.
+Any other difference fails first, is retained and diagnosed; behavioral change stops
+for escalation. RO010/015/020 conditional.
+Budget: 1800s, 600s per check (projected ~1450s); 20 files/5MiB (~1.7MiB raw,
+archived). Checks serial: types; main6; noLoad6; main7; noLoad7; cohort;
+correspondence475; preservation; boundaries/evidence/research; staged/git-size.
