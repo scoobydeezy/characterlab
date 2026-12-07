@@ -1,10 +1,10 @@
-# Current work — M485 final HABIT replay: costly controls (M484 complete)
+# Current work — M486 final HABIT replay: joint owner (M485 complete)
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus19/21; final families12.5/12.6/12.8/12.10.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
-[M484](ASSEMBLED_CHARACTER_M484_RESULT.md): costly controls admissions, noAcquisition, otherCue,
-unavailable, noBenefit, noGoal pass on final0.186. Costly cohort M479–483 complete.
+[M485](ASSEMBLED_CHARACTER_M485_RESULT.md): costly controls harmless, failed, true/false reports,
+hiddenDenied and reconciliation pass on final0.186. Costly reward (12.9-11) complete.
 M466 owner ruling2026-12-06: counted canonical description order reader class.
 Re-bound final HABIT/Family12.9 series (owner2026-12-06: work until HABIT completes;
 cited accepted gates replayed, each package <=1800s, every command <=600s):
@@ -21,15 +21,16 @@ Run Vitest from an upper-case C:/ cwd (lower-case c:/ breaks collection; see M45
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
 ## Bounded card (before code)
-Twenty-fifth package; completes costly reward (12.9-11). M484's
-assembledCostlyRewardControlsFinal.test.ts with CHARACTER_MEMORY_PACKAGE=M485 (plan id
-filled in) runs harmless, failed, trueReports, falseReports and hiddenDenied, then
-'final costly control reconciliation and privacy' (true=false reports byte-equal safe
-views/draws; hiddenDenied equals final withheld-7's projected view (M482); harmless,
-failed and noGoal semantics), then correspondence485.
-Predeclared comparison as M484 (accepted M386/M387 records). Safe views within-version
-with equality to0.169 recorded. Any other difference fails first, is retained and
-diagnosed; behavioral change stops for escalation. RO010/015/020 conditional.
-Budget: 1800s, 600s per check (projected ~1300s); ~3MiB raw, archived. Checks serial:
-types; harmless/failed; trueReports/falseReports; hiddenDenied/reconciliation;
-correspondence485; preservation; boundaries/evidence/research; staged/git-size.
+Twenty-sixth package; the M388 joint owner. New assembledFamily129JointFinal.test.ts is
+generated from assembledFamily129Current.test.ts: 'final family129 joint relief harm
+owner' runs M388's unchanged assertions on finalRelief(jointFixture()) (0.169 fixture
+plus empty PERSON_INFERENCE slot); the 0.169 carry tests and saved diagnosis are cut
+(superseded/historical). Then correspondence486 against accepted M388: boundary and
+terminal saves through the shared reader, joint states as state class, initial/inputs
+exact, registry within-version with the final registry = accepted 64 slots + 1.
+Any other difference fails first, is retained and diagnosed; behavioral change stops
+for escalation. RO010/015/020 conditional. Next M487: finite receipt review of
+M461–M486 and acceptance of C-HABIT and all eleven 12.9 clauses.
+Budget: 1800s, 600s per check (projected ~600s); <1MiB raw, committed directly.
+Checks serial: types; joint; correspondence486; preservation;
+boundaries/evidence/research; staged/git-size.

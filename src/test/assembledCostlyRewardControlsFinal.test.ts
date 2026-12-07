@@ -22,7 +22,7 @@ const packageId=process.env.CHARACTER_MEMORY_PACKAGE==='M485'?'M485':'M484';
 const file='docs/planning/ASSEMBLED_CHARACTER_'+packageId+'_EVIDENCE.json',hash=(v:Uint8Array)=>createHash('sha256').update(v).digest('hex');
 const pack=(v:Uint8Array)=>({sha256:hash(v),length:v.length,deflateBase64:deflateRawSync(v).toString('base64')});
 const unpack=(v:ReturnType<typeof pack>)=>{const b=new Uint8Array(inflateRawSync(Uint8Array.from(atob(v.deflateBase64),c=>c.charCodeAt(0))));expect(hash(b)).toBe(v.sha256);expect(b.length).toBe(v.length);return b;};
-const PLAN:Record<string,string>={M484:'14875984',M485:'PENDING'},acceptedCache:Record<string,any>={};
+const PLAN:Record<string,string>={M484:'14875984',M485:'a7adf2af'},acceptedCache:Record<string,any>={};
 const acceptedOf=(k:string)=>['noAcquisition','otherCue','unavailable','noBenefit','admissions'].includes(k)?'M384':['noGoal','harmless','failed','trueReports'].includes(k)?'M386':'M387';
 const accepted=(k:string)=>{const n=acceptedOf(k);return (acceptedCache[n]??=JSON.parse(readFileSync('docs/planning/ASSEMBLED_CHARACTER_'+n+'_EVIDENCE.json','utf8')))[k];};
 const saved=()=>Object.assign({},...['M482','M484','M485'].map(n=>{const p='docs/planning/ASSEMBLED_CHARACTER_'+n+'_EVIDENCE.json';return existsSync(p)?JSON.parse(readFileSync(p,'utf8')):{};}));
