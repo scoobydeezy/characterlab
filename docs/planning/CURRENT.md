@@ -1,10 +1,10 @@
-# Current work — M486 final HABIT replay: joint owner (M485 complete)
+# Current work — M487 final C-HABIT and Family12.9 acceptance (M486 complete)
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus19/21; final families12.5/12.6/12.8/12.10.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
-[M485](ASSEMBLED_CHARACTER_M485_RESULT.md): costly controls harmless, failed, true/false reports,
-hiddenDenied and reconciliation pass on final0.186. Costly reward (12.9-11) complete.
+[M486](ASSEMBLED_CHARACTER_M486_RESULT.md): joint relief/harm owner (M388) passes on final0.186.
+Every cited Family12.9 gate is now replayed on final (M461–M486).
 M466 owner ruling2026-12-06: counted canonical description order reader class.
 Re-bound final HABIT/Family12.9 series (owner2026-12-06: work until HABIT completes;
 cited accepted gates replayed, each package <=1800s, every command <=600s):
@@ -21,16 +21,19 @@ Run Vitest from an upper-case C:/ cwd (lower-case c:/ breaks collection; see M45
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
 ## Bounded card (before code)
-Twenty-sixth package; the M388 joint owner. New assembledFamily129JointFinal.test.ts is
-generated from assembledFamily129Current.test.ts: 'final family129 joint relief harm
-owner' runs M388's unchanged assertions on finalRelief(jointFixture()) (0.169 fixture
-plus empty PERSON_INFERENCE slot); the 0.169 carry tests and saved diagnosis are cut
-(superseded/historical). Then correspondence486 against accepted M388: boundary and
-terminal saves through the shared reader, joint states as state class, initial/inputs
-exact, registry within-version with the final registry = accepted 64 slots + 1.
-Any other difference fails first, is retained and diagnosed; behavioral change stops
-for escalation. RO010/015/020 conditional. Next M487: finite receipt review of
-M461–M486 and acceptance of C-HABIT and all eleven 12.9 clauses.
-Budget: 1800s, 600s per check (projected ~600s); <1MiB raw, committed directly.
-Checks serial: types; joint; correspondence486; preservation;
-boundaries/evidence/research; staged/git-size.
+Final package of the series: acceptance of C-HABIT (PHEN-HABIT-001:3..10) and all eleven
+Family12.9 clauses on final0.186. Finite receipt review only; no simulation. New
+assembledHabitFinalAcceptance.test.ts reads M461–M486: present, candidate0.186; archived
+files equal their manifest hash and restore; one correspondence record each, no strict
+save; last logged command of each package passed (retained failures counted).
+Key facts asserted from the receipts: m290 p(A)1/2 vs0 at equal mean200; m291 trained
+7/8 (A), reversed7/16 (B), denied=absent correction; m367/m368 55/144 and control;
+cohort pairs seven of eight changed; false=true success safe bytes; Reciprocal
+40/3,10,8,20/3; m369 7623/6; craving all15; relapse returns1,2,3,4,5,7; costly
+24 runs/192 Auto, harm/rollback/restores, ten controls; joint4/5 and30 restores.
+Reconciliation: C-HABIT and F-12.9 rows ACCEPTED (final0.186); final replay20/21.
+:11/12 standing. Original campaign images, the0.168 old branch and carry tests stay
+historical; M333–335 stay with Family12.2's final replay. RO010/015/020 conditional.
+A mismatch fails, is kept and escalated; no package rerun.
+Budget: 1800s, 600s per check; evidence <1MiB. Checks serial: types; acceptance;
+preservation; boundaries/evidence/research; staged/git-size.
