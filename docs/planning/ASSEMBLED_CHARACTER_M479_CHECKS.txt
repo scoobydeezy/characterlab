@@ -1,0 +1,2307 @@
+
+COMMAND npx tsc -b --pretty false
+ARGV ['node', 'node_modules/typescript/bin/tsc', '-b', '--pretty', 'false']
+ENV CHARACTER_MEMORY_PACKAGE=M479
+src/test/assembledHarmFinal.test.ts(21,77): error TS2448: Block-scoped variable 'source' used before its declaration.
+src/test/assembledHarmFinal.test.ts(21,77): error TS2454: Variable 'source' is used before being assigned.
+
+EXIT 1; 28.118s
+
+COMMAND npx tsc -b --pretty false
+ARGV ['node', 'node_modules/typescript/bin/tsc', '-b', '--pretty', 'false']
+ENV CHARACTER_MEMORY_PACKAGE=M479
+
+EXIT 0; 27.762s
+
+COMMAND npx vitest run src/test/assembledCostlyRewardFinal.test.ts -t "^final costly (main|noLoad) 0$" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledCostlyRewardFinal.test.ts', '-t', '^final costly (main|noLoad) 0$', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+ENV CHARACTER_MEMORY_PACKAGE=M479
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M479 main 0 9 1/4 0/1 1 1/4
+M479 main 0 10 1/4 0/1 1 1/4
+M479 main 0 11 1/4 377/432 0 2/5
+M479 main 0 12 2/5 377/432 0 1/2
+M479 main 0 13 1/2 73/96 0 4/7
+M479 main 0 14 4/7 73/96 0 5/8
+M479 main 0 15 5/8 0/1 1 5/8
+M479 main 0 16 5/8 0/1 1 5/8
+ ✓ src/test/assembledCostlyRewardFinal.test.ts > final costly main 0 195373ms
+M479 noLoad 0 9 1/4 0/1 1 1/4
+M479 noLoad 0 10 1/4 0/1 1 1/4
+M479 noLoad 0 11 1/4 0/1 1 1/4
+M479 noLoad 0 12 1/4 0/1 1 1/4
+M479 noLoad 0 13 1/4 0/1 1 1/4
+M479 noLoad 0 14 1/4 0/1 1 1/4
+M479 noLoad 0 15 1/4 0/1 1 1/4
+M479 noLoad 0 16 1/4 0/1 1 1/4
+ ✓ src/test/assembledCostlyRewardFinal.test.ts > final costly noLoad 0 171243ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 35 skipped (37)
+   Start at  08:44:58
+   Duration  433.04s (transform 3.51s, setup 0ms, collect 65.99s, tests 366.62s, environment 0ms, prepare 94ms)
+
+
+EXIT 0; 433.457s
+
+COMMAND npx vitest run src/test/assembledCostlyRewardFinal.test.ts -t "^final costly (withheld 0|main 1)$" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledCostlyRewardFinal.test.ts', '-t', '^final costly (withheld 0|main 1)$', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+ENV CHARACTER_MEMORY_PACKAGE=M479
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M479 withheld 0 9 1/4 0/1 1 1/4
+M479 withheld 0 10 1/4 0/1 1 1/4
+M479 withheld 0 11 1/4 377/432 0 1/4
+M479 withheld 0 12 1/4 377/432 0 1/4
+M479 withheld 0 13 1/4 377/432 0 1/4
+M479 withheld 0 14 1/4 377/432 0 1/4
+M479 withheld 0 15 1/4 0/1 1 1/4
+M479 withheld 0 16 1/4 0/1 1 1/4
+ ✓ src/test/assembledCostlyRewardFinal.test.ts > final costly withheld 0 191999ms
+M479 main 1 9 1/4 0/1 1 1/4
+M479 main 1 10 1/4 0/1 1 1/4
+M479 main 1 11 1/4 377/432 0 2/5
+M479 main 1 12 2/5 377/432 0 1/2
+M479 main 1 13 1/2 73/96 0 4/7
+M479 main 1 14 4/7 73/96 0 5/8
+M479 main 1 15 5/8 0/1 1 5/8
+M479 main 1 16 5/8 0/1 1 5/8
+ ✓ src/test/assembledCostlyRewardFinal.test.ts > final costly main 1 179385ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 35 skipped (37)
+   Start at  08:52:11
+   Duration  437.50s (transform 3.45s, setup 0ms, collect 65.68s, tests 371.38s, environment 0ms, prepare 99ms)
+
+
+EXIT 0; 437.938s
+
+COMMAND npx vitest run src/test/assembledCostlyRewardFinal.test.ts -t "^final costly (noLoad|withheld) 1$" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledCostlyRewardFinal.test.ts', '-t', '^final costly (noLoad|withheld) 1$', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+ENV CHARACTER_MEMORY_PACKAGE=M479
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M479 noLoad 1 9 1/4 0/1 1 1/4
+M479 noLoad 1 10 1/4 0/1 1 1/4
+M479 noLoad 1 11 1/4 0/1 1 1/4
+M479 noLoad 1 12 1/4 0/1 1 1/4
+M479 noLoad 1 13 1/4 0/1 1 1/4
+M479 noLoad 1 14 1/4 0/1 1 1/4
+M479 noLoad 1 15 1/4 0/1 1 1/4
+M479 noLoad 1 16 1/4 0/1 1 1/4
+ ✓ src/test/assembledCostlyRewardFinal.test.ts > final costly noLoad 1 182909ms
+M479 withheld 1 9 1/4 0/1 1 1/4
+M479 withheld 1 10 1/4 0/1 1 1/4
+M479 withheld 1 11 1/4 377/432 0 1/4
+M479 withheld 1 12 1/4 377/432 0 1/4
+M479 withheld 1 13 1/4 377/432 0 1/4
+M479 withheld 1 14 1/4 377/432 0 1/4
+M479 withheld 1 15 1/4 0/1 1 1/4
+M479 withheld 1 16 1/4 0/1 1 1/4
+ ✓ src/test/assembledCostlyRewardFinal.test.ts > final costly withheld 1 179366ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 35 skipped (37)
+   Start at  08:59:29
+   Duration  428.10s (transform 3.48s, setup 0ms, collect 65.43s, tests 362.28s, environment 0ms, prepare 95ms)
+
+
+EXIT 0; 428.537s
+
+COMMAND npx vitest run src/test/assembledCostlyRewardFinal.test.ts -t "^correspondence479" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledCostlyRewardFinal.test.ts', '-t', '^correspondence479', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+ENV CHARACTER_MEMORY_PACKAGE=M479
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ × src/test/assembledCostlyRewardFinal.test.ts > correspondence479 final costly against accepted M378–M383 0.169
+   → main-0-final semantic values: expected { …(7) } to deeply equal { …(7) }
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 36 skipped (37)
+   Start at  09:06:38
+   Duration  66.66s (transform 3.47s, setup 0ms, collect 66.31s, tests 47ms, environment 0ms, prepare 96ms)
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledCostlyRewardFinal.test.ts > correspondence479 final costly against accepted M378–M383 0.169
+AssertionError: main-0-final semantic values: expected { …(7) } to deeply equal { …(7) }
+
+- Expected
++ Received
+
+  Object {
+    "acquired": Object {
+      "harm": Array [
+        Object {
+          "at": "4",
+          "harm": false,
+          "observation": "0bdb0802bd01",
+          "receipt": "0b8c0902c101",
+        },
+        Object {
+          "at": "5",
+          "harm": false,
+          "observation": "0bdb0802e201",
+          "receipt": "0b8c0902e601",
+        },
+        Object {
+          "at": "6",
+          "harm": false,
+          "observation": "0bdb08028702",
+          "receipt": "0b8c09028b02",
+        },
+        Object {
+          "at": "7",
+          "harm": true,
+          "observation": "0bdb0802ac02",
+          "receipt": "0b8c0902b002",
+        },
+      ],
+      "mean": "1/4",
+      "reward": Array [
+        Object {
+          "count": 4,
+          "mean": "1000",
+          "samples": Array [
+            Object {
+              "amount": "1000",
+              "at": "4",
+              "performed": true,
+            },
+            Object {
+              "amount": "1000",
+              "at": "5",
+              "performed": true,
+            },
+            Object {
+              "amount": "1000",
+              "at": "6",
+              "performed": true,
+            },
+            Object {
+              "amount": "1000",
+              "at": "7",
+              "performed": true,
+            },
+          ],
+          "strength": "15/16",
+        },
+        Object {
+          "count": 0,
+          "mean": null,
+          "samples": Array [],
+          "strength": "0/1",
+        },
+      ],
+    },
+    "boundaries": Object {},
+    "header": "192d03c84d0d4f6b194ef844a3e5c4d2ee30bfd210e4154f7babd7b70d7f0601",
+    "initial": "6dbeca4aedb5eba99aeae1e2ca29517078379cf7b4bdec37bb1192d68b67d6ac",
+    "input": "657c4a61b94d53323e6afbcbf041d3c6d3ab6cff2daeb11d28265236a879fe69",
+    "probes": Array [
+      Object {
+        "after": Object {
+          "harm": Array [
+            Object {
+              "at": "4",
+              "harm": false,
+              "observation": "0bdb0802bd01",
+              "receipt": "0b8c0902c101",
+            },
+            Object {
+              "at": "5",
+              "harm": false,
+              "observation": "0bdb0802e201",
+              "receipt": "0b8c0902e601",
+            },
+            Object {
+              "at": "6",
+              "harm": false,
+              "observation": "0bdb08028702",
+              "receipt": "0b8c09028b02",
+            },
+            Object {
+              "at": "7",
+              "harm": true,
+              "observation": "0bdb0802ac02",
+              "receipt": "0b8c0902b002",
+            },
+          ],
+          "mean": "1/4",
+          "reward": Array [
+            Object {
+              "count": 4,
+              "mean": "1000",
+              "samples": Array [
+                Object {
+                  "amount": "1000",
+                  "at": "4",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "5",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "6",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "7",
+                  "performed": true,
+                },
+              ],
+              "strength": "15/16",
+            },
+            Object {
+              "count": 0,
+              "mean": null,
+              "samples": Array [],
+              "strength": "0/1",
+            },
+          ],
+        },
+        "at": 9,
+        "before": Object {
+          "harm": Array [
+            Object {
+              "at": "4",
+              "harm": false,
+              "observation": "0bdb0802bd01",
+              "receipt": "0b8c0902c101",
+            },
+            Object {
+              "at": "5",
+              "harm": false,
+              "observation": "0bdb0802e201",
+              "receipt": "0b8c0902e601",
+            },
+            Object {
+              "at": "6",
+              "harm": false,
+              "observation": "0bdb08028702",
+              "receipt": "0b8c09028b02",
+            },
+            Object {
+              "at": "7",
+              "harm": true,
+              "observation": "0bdb0802ac02",
+              "receipt": "0b8c0902b002",
+            },
+          ],
+          "mean": "1/4",
+          "reward": Array [
+            Object {
+              "count": 4,
+              "mean": "1000",
+              "samples": Array [
+                Object {
+                  "amount": "1000",
+                  "at": "4",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "5",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "6",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "7",
+                  "performed": true,
+                },
+              ],
+              "strength": "15/16",
+            },
+            Object {
+              "count": 0,
+              "mean": null,
+              "samples": Array [],
+              "strength": "0/1",
+            },
+          ],
+        },
+        "choice": 1,
++       "decisionMode": 1,
+        "draws": Array [],
+        "effect": "Withheld",
++       "effectivePA": "0/1",
+        "goal": true,
+        "held": true,
+        "maintained": true,
+        "pA": "0/1",
+        "probabilities": Array [
+          Object {
+            "action": 1,
+            "p": "1/1",
+          },
+        ],
+        "signals": Array [
+          Object {
+            "action": 1,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62",
+            "label": "primary",
+            "role": "1",
+            "strength": "1/1",
+          },
+          Object {
+            "action": 1,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62",
+            "label": "primary",
+            "role": "2",
+            "strength": "77/120",
+          },
+          Object {
+            "action": 1,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08051b636f6e74656e742f636f6e666967757261626c652d67617264656e",
+            "label": "primary",
+            "role": "2",
+            "strength": "11/40",
+          },
+          Object {
+            "action": 1,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62",
+            "label": "protectiveGoal",
+            "role": "1",
+            "strength": "1/4",
+          },
+        ],
+      },
+      Object {
+        "after": Object {
+          "harm": Array [
+            Object {
+              "at": "4",
+              "harm": false,
+              "observation": "0bdb0802bd01",
+              "receipt": "0b8c0902c101",
+            },
+            Object {
+              "at": "5",
+              "harm": false,
+              "observation": "0bdb0802e201",
+              "receipt": "0b8c0902e601",
+            },
+            Object {
+              "at": "6",
+              "harm": false,
+              "observation": "0bdb08028702",
+              "receipt": "0b8c09028b02",
+            },
+            Object {
+              "at": "7",
+              "harm": true,
+              "observation": "0bdb0802ac02",
+              "receipt": "0b8c0902b002",
+            },
+          ],
+          "mean": "1/4",
+          "reward": Array [
+            Object {
+              "count": 4,
+              "mean": "1000",
+              "samples": Array [
+                Object {
+                  "amount": "1000",
+                  "at": "4",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "5",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "6",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "7",
+                  "performed": true,
+                },
+              ],
+              "strength": "15/16",
+            },
+            Object {
+              "count": 0,
+              "mean": null,
+              "samples": Array [],
+              "strength": "0/1",
+            },
+          ],
+        },
+        "at": 10,
+        "before": Object {
+          "harm": Array [
+            Object {
+              "at": "4",
+              "harm": false,
+              "observation": "0bdb0802bd01",
+              "receipt": "0b8c0902c101",
+            },
+            Object {
+              "at": "5",
+              "harm": false,
+              "observation": "0bdb0802e201",
+              "receipt": "0b8c0902e601",
+            },
+            Object {
+              "at": "6",
+              "harm": false,
+              "observation": "0bdb08028702",
+              "receipt": "0b8c09028b02",
+            },
+            Object {
+              "at": "7",
+              "harm": true,
+              "observation": "0bdb0802ac02",
+              "receipt": "0b8c0902b002",
+            },
+          ],
+          "mean": "1/4",
+          "reward": Array [
+            Object {
+              "count": 4,
+              "mean": "1000",
+              "samples": Array [
+                Object {
+                  "amount": "1000",
+                  "at": "4",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "5",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "6",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "7",
+                  "performed": true,
+                },
+              ],
+              "strength": "15/16",
+            },
+            Object {
+              "count": 0,
+              "mean": null,
+              "samples": Array [],
+              "strength": "0/1",
+            },
+          ],
+        },
+        "choice": 1,
++       "decisionMode": 1,
+        "draws": Array [],
+        "effect": "Withheld",
++       "effectivePA": "0/1",
+        "goal": true,
+        "held": true,
+        "maintained": true,
+        "pA": "0/1",
+        "probabilities": Array [
+          Object {
+            "action": 1,
+            "p": "1/1",
+          },
+        ],
+        "signals": Array [
+          Object {
+            "action": 1,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62",
+            "label": "primary",
+            "role": "1",
+            "strength": "1/1",
+          },
+          Object {
+            "action": 1,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62",
+            "label": "primary",
+            "role": "2",
+            "strength": "77/120",
+          },
+          Object {
+            "action": 1,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08051b636f6e74656e742f636f6e666967757261626c652d67617264656e",
+            "label": "primary",
+            "role": "2",
+            "strength": "11/40",
+          },
+          Object {
+            "action": 1,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62",
+            "label": "protectiveGoal",
+            "role": "1",
+            "strength": "1/4",
+          },
+        ],
+      },
+      Object {
+        "after": Object {
+          "harm": Array [
+            Object {
+              "at": "4",
+              "harm": false,
+              "observation": "0bdb0802bd01",
+              "receipt": "0b8c0902c101",
+            },
+            Object {
+              "at": "5",
+              "harm": false,
+              "observation": "0bdb0802e201",
+              "receipt": "0b8c0902e601",
+            },
+            Object {
+              "at": "6",
+              "harm": false,
+              "observation": "0bdb08028702",
+              "receipt": "0b8c09028b02",
+            },
+            Object {
+              "at": "7",
+              "harm": true,
+              "observation": "0bdb0802ac02",
+              "receipt": "0b8c0902b002",
+            },
+            Object {
+              "at": "11",
+              "harm": true,
+              "observation": "0bdb0802b203",
+              "receipt": "0b8c0902b603",
+            },
+          ],
+          "mean": "2/5",
+          "reward": Array [
+            Object {
+              "count": 5,
+              "mean": "1000",
+              "samples": Array [
+                Object {
+                  "amount": "1000",
+                  "at": "4",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "5",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "6",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "7",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "11",
+                  "performed": true,
+                },
+              ],
+              "strength": "31/32",
+            },
+            Object {
+              "count": 0,
+              "mean": null,
+              "samples": Array [],
+              "strength": "0/1",
+            },
+          ],
+        },
+        "at": 11,
+        "before": Object {
+          "harm": Array [
+            Object {
+              "at": "4",
+              "harm": false,
+              "observation": "0bdb0802bd01",
+              "receipt": "0b8c0902c101",
+            },
+            Object {
+              "at": "5",
+              "harm": false,
+              "observation": "0bdb0802e201",
+              "receipt": "0b8c0902e601",
+            },
+            Object {
+              "at": "6",
+              "harm": false,
+              "observation": "0bdb08028702",
+              "receipt": "0b8c09028b02",
+            },
+            Object {
+              "at": "7",
+              "harm": true,
+              "observation": "0bdb0802ac02",
+              "receipt": "0b8c0902b002",
+            },
+          ],
+          "mean": "1/4",
+          "reward": Array [
+            Object {
+              "count": 4,
+              "mean": "1000",
+              "samples": Array [
+                Object {
+                  "amount": "1000",
+                  "at": "4",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "5",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "6",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "7",
+                  "performed": true,
+                },
+              ],
+              "strength": "15/16",
+            },
+            Object {
+              "count": 0,
+              "mean": null,
+              "samples": Array [],
+              "strength": "0/1",
+            },
+          ],
+        },
+        "choice": 0,
++       "decisionMode": 1,
+        "draws": Array [],
+        "effect": "Applied",
++       "effectivePA": "1/1",
+        "goal": true,
+        "held": false,
+        "maintained": true,
+        "pA": "377/432",
+        "probabilities": Array [
+          Object {
+            "action": 0,
+            "p": "377/432",
+          },
+          Object {
+            "action": 1,
+            "p": "55/432",
+          },
+        ],
+        "signals": Array [
+          Object {
+            "action": 0,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62",
+            "label": "primary",
+            "role": "1",
+            "strength": "1/1",
+          },
+          Object {
+            "action": 0,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62",
+            "label": "primary",
+            "role": "2",
+            "strength": "77/120",
+          },
+          Object {
+            "action": 1,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62",
+            "label": "primary",
+            "role": "1",
+            "strength": "1/1",
+          },
+          Object {
+            "action": 1,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62",
+            "label": "primary",
+            "role": "2",
+            "strength": "77/120",
+          },
+          Object {
+            "action": 1,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08051b636f6e74656e742f636f6e666967757261626c652d67617264656e",
+            "label": "primary",
+            "role": "2",
+            "strength": "11/40",
+          },
+          Object {
+            "action": 0,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d61",
+            "label": "learnedReward",
+            "role": "1",
+            "strength": "1/1",
+          },
+          Object {
+            "action": 1,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62",
+            "label": "protectiveGoal",
+            "role": "1",
+            "strength": "1/4",
+          },
+        ],
+      },
+      Object {
+        "after": Object {
+          "harm": Array [
+            Object {
+              "at": "4",
+              "harm": false,
+              "observation": "0bdb0802bd01",
+              "receipt": "0b8c0902c101",
+            },
+            Object {
+              "at": "5",
+              "harm": false,
+              "observation": "0bdb0802e201",
+              "receipt": "0b8c0902e601",
+            },
+            Object {
+              "at": "6",
+              "harm": false,
+              "observation": "0bdb08028702",
+              "receipt": "0b8c09028b02",
+            },
+            Object {
+              "at": "7",
+              "harm": true,
+              "observation": "0bdb0802ac02",
+              "receipt": "0b8c0902b002",
+            },
+            Object {
+              "at": "11",
+              "harm": true,
+              "observation": "0bdb0802b203",
+              "receipt": "0b8c0902b603",
+            },
+            Object {
+              "at": "12",
+              "harm": true,
+              "observation": "0bdb0802da03",
+              "receipt": "0b8c0902de03",
+            },
+          ],
+          "mean": "1/2",
+          "reward": Array [
+            Object {
+              "count": 6,
+              "mean": "1000",
+              "samples": Array [
+                Object {
+                  "amount": "1000",
+                  "at": "4",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "5",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "6",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "7",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "11",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "12",
+                  "performed": true,
+                },
+              ],
+              "strength": "63/64",
+            },
+            Object {
+              "count": 0,
+              "mean": null,
+              "samples": Array [],
+              "strength": "0/1",
+            },
+          ],
+        },
+        "at": 12,
+        "before": Object {
+          "harm": Array [
+            Object {
+              "at": "4",
+              "harm": false,
+              "observation": "0bdb0802bd01",
+              "receipt": "0b8c0902c101",
+            },
+            Object {
+              "at": "5",
+              "harm": false,
+              "observation": "0bdb0802e201",
+              "receipt": "0b8c0902e601",
+            },
+            Object {
+              "at": "6",
+              "harm": false,
+              "observation": "0bdb08028702",
+              "receipt": "0b8c09028b02",
+            },
+            Object {
+              "at": "7",
+              "harm": true,
+              "observation": "0bdb0802ac02",
+              "receipt": "0b8c0902b002",
+            },
+            Object {
+              "at": "11",
+              "harm": true,
+              "observation": "0bdb0802b203",
+              "receipt": "0b8c0902b603",
+            },
+          ],
+          "mean": "2/5",
+          "reward": Array [
+            Object {
+              "count": 5,
+              "mean": "1000",
+              "samples": Array [
+                Object {
+                  "amount": "1000",
+                  "at": "4",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "5",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "6",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "7",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "11",
+                  "performed": true,
+                },
+              ],
+              "strength": "31/32",
+            },
+            Object {
+              "count": 0,
+              "mean": null,
+              "samples": Array [],
+              "strength": "0/1",
+            },
+          ],
+        },
+        "choice": 0,
++       "decisionMode": 1,
+        "draws": Array [],
+        "effect": "Applied",
++       "effectivePA": "1/1",
+        "goal": true,
+        "held": false,
+        "maintained": true,
+        "pA": "377/432",
+        "probabilities": Array [
+          Object {
+            "action": 0,
+            "p": "377/432",
+          },
+          Object {
+            "action": 1,
+            "p": "55/432",
+          },
+        ],
+        "signals": Array [
+          Object {
+            "action": 0,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62",
+            "label": "primary",
+            "role": "1",
+            "strength": "1/1",
+          },
+          Object {
+            "action": 0,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62",
+            "label": "primary",
+            "role": "2",
+            "strength": "77/120",
+          },
+          Object {
+            "action": 1,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62",
+            "label": "primary",
+            "role": "1",
+            "strength": "1/1",
+          },
+          Object {
+            "action": 1,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62",
+            "label": "primary",
+            "role": "2",
+            "strength": "77/120",
+          },
+          Object {
+            "action": 1,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08051b636f6e74656e742f636f6e666967757261626c652d67617264656e",
+            "label": "primary",
+            "role": "2",
+            "strength": "11/40",
+          },
+          Object {
+            "action": 0,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d61",
+            "label": "learnedReward",
+            "role": "1",
+            "strength": "1/1",
+          },
+          Object {
+            "action": 1,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62",
+            "label": "protectiveGoal",
+            "role": "1",
+            "strength": "2/5",
+          },
+        ],
+      },
+      Object {
+        "after": Object {
+          "harm": Array [
+            Object {
+              "at": "4",
+              "harm": false,
+              "observation": "0bdb0802bd01",
+              "receipt": "0b8c0902c101",
+            },
+            Object {
+              "at": "5",
+              "harm": false,
+              "observation": "0bdb0802e201",
+              "receipt": "0b8c0902e601",
+            },
+            Object {
+              "at": "6",
+              "harm": false,
+              "observation": "0bdb08028702",
+              "receipt": "0b8c09028b02",
+            },
+            Object {
+              "at": "7",
+              "harm": true,
+              "observation": "0bdb0802ac02",
+              "receipt": "0b8c0902b002",
+            },
+            Object {
+              "at": "11",
+              "harm": true,
+              "observation": "0bdb0802b203",
+              "receipt": "0b8c0902b603",
+            },
+            Object {
+              "at": "12",
+              "harm": true,
+              "observation": "0bdb0802da03",
+              "receipt": "0b8c0902de03",
+            },
+            Object {
+              "at": "13",
+              "harm": true,
+              "observation": "0bdb08028204",
+              "receipt": "0b8c09028604",
+            },
+          ],
+          "mean": "4/7",
+          "reward": Array [
+            Object {
+              "count": 7,
+              "mean": "1000",
+              "samples": Array [
+                Object {
+                  "amount": "1000",
+                  "at": "4",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "5",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "6",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "7",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "11",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "12",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "13",
+                  "performed": true,
+                },
+              ],
+              "strength": "127/128",
+            },
+            Object {
+              "count": 0,
+              "mean": null,
+              "samples": Array [],
+              "strength": "0/1",
+            },
+          ],
+        },
+        "at": 13,
+        "before": Object {
+          "harm": Array [
+            Object {
+              "at": "4",
+              "harm": false,
+              "observation": "0bdb0802bd01",
+              "receipt": "0b8c0902c101",
+            },
+            Object {
+              "at": "5",
+              "harm": false,
+              "observation": "0bdb0802e201",
+              "receipt": "0b8c0902e601",
+            },
+            Object {
+              "at": "6",
+              "harm": false,
+              "observation": "0bdb08028702",
+              "receipt": "0b8c09028b02",
+            },
+            Object {
+              "at": "7",
+              "harm": true,
+              "observation": "0bdb0802ac02",
+              "receipt": "0b8c0902b002",
+            },
+            Object {
+              "at": "11",
+              "harm": true,
+              "observation": "0bdb0802b203",
+              "receipt": "0b8c0902b603",
+            },
+            Object {
+              "at": "12",
+              "harm": true,
+              "observation": "0bdb0802da03",
+              "receipt": "0b8c0902de03",
+            },
+          ],
+          "mean": "1/2",
+          "reward": Array [
+            Object {
+              "count": 6,
+              "mean": "1000",
+              "samples": Array [
+                Object {
+                  "amount": "1000",
+                  "at": "4",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "5",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "6",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "7",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "11",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "12",
+                  "performed": true,
+                },
+              ],
+              "strength": "63/64",
+            },
+            Object {
+              "count": 0,
+              "mean": null,
+              "samples": Array [],
+              "strength": "0/1",
+            },
+          ],
+        },
+        "choice": 0,
++       "decisionMode": 1,
+        "draws": Array [],
+        "effect": "Applied",
++       "effectivePA": "1/1",
+        "goal": true,
+        "held": false,
+        "maintained": true,
+        "pA": "73/96",
+        "probabilities": Array [
+          Object {
+            "action": 0,
+            "p": "73/96",
+          },
+          Object {
+            "action": 1,
+            "p": "23/96",
+          },
+        ],
+        "signals": Array [
+          Object {
+            "action": 0,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62",
+            "label": "primary",
+            "role": "1",
+            "strength": "1/1",
+          },
+          Object {
+            "action": 0,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62",
+            "label": "primary",
+            "role": "2",
+            "strength": "77/120",
+          },
+          Object {
+            "action": 1,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62",
+            "label": "primary",
+            "role": "1",
+            "strength": "1/1",
+          },
+          Object {
+            "action": 1,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62",
+            "label": "primary",
+            "role": "2",
+            "strength": "77/120",
+          },
+          Object {
+            "action": 1,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08051b636f6e74656e742f636f6e666967757261626c652d67617264656e",
+            "label": "primary",
+            "role": "2",
+            "strength": "11/40",
+          },
+          Object {
+            "action": 0,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d61",
+            "label": "learnedReward",
+            "role": "1",
+            "strength": "1/1",
+          },
+          Object {
+            "action": 1,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62",
+            "label": "protectiveGoal",
+            "role": "1",
+            "strength": "1/2",
+          },
+        ],
+      },
+      Object {
+        "after": Object {
+          "harm": Array [
+            Object {
+              "at": "4",
+              "harm": false,
+              "observation": "0bdb0802bd01",
+              "receipt": "0b8c0902c101",
+            },
+            Object {
+              "at": "5",
+              "harm": false,
+              "observation": "0bdb0802e201",
+              "receipt": "0b8c0902e601",
+            },
+            Object {
+              "at": "6",
+              "harm": false,
+              "observation": "0bdb08028702",
+              "receipt": "0b8c09028b02",
+            },
+            Object {
+              "at": "7",
+              "harm": true,
+              "observation": "0bdb0802ac02",
+              "receipt": "0b8c0902b002",
+            },
+            Object {
+              "at": "11",
+              "harm": true,
+              "observation": "0bdb0802b203",
+              "receipt": "0b8c0902b603",
+            },
+            Object {
+              "at": "12",
+              "harm": true,
+              "observation": "0bdb0802da03",
+              "receipt": "0b8c0902de03",
+            },
+            Object {
+              "at": "13",
+              "harm": true,
+              "observation": "0bdb08028204",
+              "receipt": "0b8c09028604",
+            },
+            Object {
+              "at": "14",
+              "harm": true,
+              "observation": "0bdb0802aa04",
+              "receipt": "0b8c0902ae04",
+            },
+          ],
+          "mean": "5/8",
+          "reward": Array [
+            Object {
+              "count": 8,
+              "mean": "1000",
+              "samples": Array [
+                Object {
+                  "amount": "1000",
+                  "at": "4",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "5",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "6",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "7",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "11",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "12",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "13",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "14",
+                  "performed": true,
+                },
+              ],
+              "strength": "255/256",
+            },
+            Object {
+              "count": 0,
+              "mean": null,
+              "samples": Array [],
+              "strength": "0/1",
+            },
+          ],
+        },
+        "at": 14,
+        "before": Object {
+          "harm": Array [
+            Object {
+              "at": "4",
+              "harm": false,
+              "observation": "0bdb0802bd01",
+              "receipt": "0b8c0902c101",
+            },
+            Object {
+              "at": "5",
+              "harm": false,
+              "observation": "0bdb0802e201",
+              "receipt": "0b8c0902e601",
+            },
+            Object {
+              "at": "6",
+              "harm": false,
+              "observation": "0bdb08028702",
+              "receipt": "0b8c09028b02",
+            },
+            Object {
+              "at": "7",
+              "harm": true,
+              "observation": "0bdb0802ac02",
+              "receipt": "0b8c0902b002",
+            },
+            Object {
+              "at": "11",
+              "harm": true,
+              "observation": "0bdb0802b203",
+              "receipt": "0b8c0902b603",
+            },
+            Object {
+              "at": "12",
+              "harm": true,
+              "observation": "0bdb0802da03",
+              "receipt": "0b8c0902de03",
+            },
+            Object {
+              "at": "13",
+              "harm": true,
+              "observation": "0bdb08028204",
+              "receipt": "0b8c09028604",
+            },
+          ],
+          "mean": "4/7",
+          "reward": Array [
+            Object {
+              "count": 7,
+              "mean": "1000",
+              "samples": Array [
+                Object {
+                  "amount": "1000",
+                  "at": "4",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "5",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "6",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "7",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "11",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "12",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "13",
+                  "performed": true,
+                },
+              ],
+              "strength": "127/128",
+            },
+            Object {
+              "count": 0,
+              "mean": null,
+              "samples": Array [],
+              "strength": "0/1",
+            },
+          ],
+        },
+        "choice": 0,
++       "decisionMode": 1,
+        "draws": Array [],
+        "effect": "Applied",
++       "effectivePA": "1/1",
+        "goal": true,
+        "held": false,
+        "maintained": true,
+        "pA": "73/96",
+        "probabilities": Array [
+          Object {
+            "action": 0,
+            "p": "73/96",
+          },
+          Object {
+            "action": 1,
+            "p": "23/96",
+          },
+        ],
+        "signals": Array [
+          Object {
+            "action": 0,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62",
+            "label": "primary",
+            "role": "1",
+            "strength": "1/1",
+          },
+          Object {
+            "action": 0,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62",
+            "label": "primary",
+            "role": "2",
+            "strength": "77/120",
+          },
+          Object {
+            "action": 1,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62",
+            "label": "primary",
+            "role": "1",
+            "strength": "1/1",
+          },
+          Object {
+            "action": 1,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62",
+            "label": "primary",
+            "role": "2",
+            "strength": "77/120",
+          },
+          Object {
+            "action": 1,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08051b636f6e74656e742f636f6e666967757261626c652d67617264656e",
+            "label": "primary",
+            "role": "2",
+            "strength": "11/40",
+          },
+          Object {
+            "action": 0,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d61",
+            "label": "learnedReward",
+            "role": "1",
+            "strength": "1/1",
+          },
+          Object {
+            "action": 1,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62",
+            "label": "protectiveGoal",
+            "role": "1",
+            "strength": "4/7",
+          },
+        ],
+      },
+      Object {
+        "after": Object {
+          "harm": Array [
+            Object {
+              "at": "4",
+              "harm": false,
+              "observation": "0bdb0802bd01",
+              "receipt": "0b8c0902c101",
+            },
+            Object {
+              "at": "5",
+              "harm": false,
+              "observation": "0bdb0802e201",
+              "receipt": "0b8c0902e601",
+            },
+            Object {
+              "at": "6",
+              "harm": false,
+              "observation": "0bdb08028702",
+              "receipt": "0b8c09028b02",
+            },
+            Object {
+              "at": "7",
+              "harm": true,
+              "observation": "0bdb0802ac02",
+              "receipt": "0b8c0902b002",
+            },
+            Object {
+              "at": "11",
+              "harm": true,
+              "observation": "0bdb0802b203",
+              "receipt": "0b8c0902b603",
+            },
+            Object {
+              "at": "12",
+              "harm": true,
+              "observation": "0bdb0802da03",
+              "receipt": "0b8c0902de03",
+            },
+            Object {
+              "at": "13",
+              "harm": true,
+              "observation": "0bdb08028204",
+              "receipt": "0b8c09028604",
+            },
+            Object {
+              "at": "14",
+              "harm": true,
+              "observation": "0bdb0802aa04",
+              "receipt": "0b8c0902ae04",
+            },
+          ],
+          "mean": "5/8",
+          "reward": Array [
+            Object {
+              "count": 8,
+              "mean": "1000",
+              "samples": Array [
+                Object {
+                  "amount": "1000",
+                  "at": "4",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "5",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "6",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "7",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "11",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "12",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "13",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "14",
+                  "performed": true,
+                },
+              ],
+              "strength": "255/256",
+            },
+            Object {
+              "count": 0,
+              "mean": null,
+              "samples": Array [],
+              "strength": "0/1",
+            },
+          ],
+        },
+        "at": 15,
+        "before": Object {
+          "harm": Array [
+            Object {
+              "at": "4",
+              "harm": false,
+              "observation": "0bdb0802bd01",
+              "receipt": "0b8c0902c101",
+            },
+            Object {
+              "at": "5",
+              "harm": false,
+              "observation": "0bdb0802e201",
+              "receipt": "0b8c0902e601",
+            },
+            Object {
+              "at": "6",
+              "harm": false,
+              "observation": "0bdb08028702",
+              "receipt": "0b8c09028b02",
+            },
+            Object {
+              "at": "7",
+              "harm": true,
+              "observation": "0bdb0802ac02",
+              "receipt": "0b8c0902b002",
+            },
+            Object {
+              "at": "11",
+              "harm": true,
+              "observation": "0bdb0802b203",
+              "receipt": "0b8c0902b603",
+            },
+            Object {
+              "at": "12",
+              "harm": true,
+              "observation": "0bdb0802da03",
+              "receipt": "0b8c0902de03",
+            },
+            Object {
+              "at": "13",
+              "harm": true,
+              "observation": "0bdb08028204",
+              "receipt": "0b8c09028604",
+            },
+            Object {
+              "at": "14",
+              "harm": true,
+              "observation": "0bdb0802aa04",
+              "receipt": "0b8c0902ae04",
+            },
+          ],
+          "mean": "5/8",
+          "reward": Array [
+            Object {
+              "count": 8,
+              "mean": "1000",
+              "samples": Array [
+                Object {
+                  "amount": "1000",
+                  "at": "4",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "5",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "6",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "7",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "11",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "12",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "13",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "14",
+                  "performed": true,
+                },
+              ],
+              "strength": "255/256",
+            },
+            Object {
+              "count": 0,
+              "mean": null,
+              "samples": Array [],
+              "strength": "0/1",
+            },
+          ],
+        },
+        "choice": 1,
++       "decisionMode": 1,
+        "draws": Array [],
+        "effect": "Withheld",
++       "effectivePA": "0/1",
+        "goal": true,
+        "held": true,
+        "maintained": true,
+        "pA": "0/1",
+        "probabilities": Array [
+          Object {
+            "action": 1,
+            "p": "1/1",
+          },
+        ],
+        "signals": Array [
+          Object {
+            "action": 1,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62",
+            "label": "primary",
+            "role": "1",
+            "strength": "1/1",
+          },
+          Object {
+            "action": 1,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62",
+            "label": "primary",
+            "role": "2",
+            "strength": "77/120",
+          },
+          Object {
+            "action": 1,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08051b636f6e74656e742f636f6e666967757261626c652d67617264656e",
+            "label": "primary",
+            "role": "2",
+            "strength": "11/40",
+          },
+          Object {
+            "action": 1,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62",
+            "label": "protectiveGoal",
+            "role": "1",
+            "strength": "5/8",
+          },
+        ],
+      },
+      Object {
+        "after": Object {
+          "harm": Array [
+            Object {
+              "at": "4",
+              "harm": false,
+              "observation": "0bdb0802bd01",
+              "receipt": "0b8c0902c101",
+            },
+            Object {
+              "at": "5",
+              "harm": false,
+              "observation": "0bdb0802e201",
+              "receipt": "0b8c0902e601",
+            },
+            Object {
+              "at": "6",
+              "harm": false,
+              "observation": "0bdb08028702",
+              "receipt": "0b8c09028b02",
+            },
+            Object {
+              "at": "7",
+              "harm": true,
+              "observation": "0bdb0802ac02",
+              "receipt": "0b8c0902b002",
+            },
+            Object {
+              "at": "11",
+              "harm": true,
+              "observation": "0bdb0802b203",
+              "receipt": "0b8c0902b603",
+            },
+            Object {
+              "at": "12",
+              "harm": true,
+              "observation": "0bdb0802da03",
+              "receipt": "0b8c0902de03",
+            },
+            Object {
+              "at": "13",
+              "harm": true,
+              "observation": "0bdb08028204",
+              "receipt": "0b8c09028604",
+            },
+            Object {
+              "at": "14",
+              "harm": true,
+              "observation": "0bdb0802aa04",
+              "receipt": "0b8c0902ae04",
+            },
+          ],
+          "mean": "5/8",
+          "reward": Array [
+            Object {
+              "count": 8,
+              "mean": "1000",
+              "samples": Array [
+                Object {
+                  "amount": "1000",
+                  "at": "4",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "5",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "6",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "7",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "11",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "12",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "13",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "14",
+                  "performed": true,
+                },
+              ],
+              "strength": "255/256",
+            },
+            Object {
+              "count": 0,
+              "mean": null,
+              "samples": Array [],
+              "strength": "0/1",
+            },
+          ],
+        },
+        "at": 16,
+        "before": Object {
+          "harm": Array [
+            Object {
+              "at": "4",
+              "harm": false,
+              "observation": "0bdb0802bd01",
+              "receipt": "0b8c0902c101",
+            },
+            Object {
+              "at": "5",
+              "harm": false,
+              "observation": "0bdb0802e201",
+              "receipt": "0b8c0902e601",
+            },
+            Object {
+              "at": "6",
+              "harm": false,
+              "observation": "0bdb08028702",
+              "receipt": "0b8c09028b02",
+            },
+            Object {
+              "at": "7",
+              "harm": true,
+              "observation": "0bdb0802ac02",
+              "receipt": "0b8c0902b002",
+            },
+            Object {
+              "at": "11",
+              "harm": true,
+              "observation": "0bdb0802b203",
+              "receipt": "0b8c0902b603",
+            },
+            Object {
+              "at": "12",
+              "harm": true,
+              "observation": "0bdb0802da03",
+              "receipt": "0b8c0902de03",
+            },
+            Object {
+              "at": "13",
+              "harm": true,
+              "observation": "0bdb08028204",
+              "receipt": "0b8c09028604",
+            },
+            Object {
+              "at": "14",
+              "harm": true,
+              "observation": "0bdb0802aa04",
+              "receipt": "0b8c0902ae04",
+            },
+          ],
+          "mean": "5/8",
+          "reward": Array [
+            Object {
+              "count": 8,
+              "mean": "1000",
+              "samples": Array [
+                Object {
+                  "amount": "1000",
+                  "at": "4",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "5",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "6",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "7",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "11",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "12",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "13",
+                  "performed": true,
+                },
+                Object {
+                  "amount": "1000",
+                  "at": "14",
+                  "performed": true,
+                },
+              ],
+              "strength": "255/256",
+            },
+            Object {
+              "count": 0,
+              "mean": null,
+              "samples": Array [],
+              "strength": "0/1",
+            },
+          ],
+        },
+        "choice": 1,
++       "decisionMode": 1,
+        "draws": Array [],
+        "effect": "Withheld",
++       "effectivePA": "0/1",
+        "goal": true,
+        "held": true,
+        "maintained": true,
+        "pA": "0/1",
+        "probabilities": Array [
+          Object {
+            "action": 1,
+            "p": "1/1",
+          },
+        ],
+        "signals": Array [
+          Object {
+            "action": 1,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62",
+            "label": "primary",
+            "role": "1",
+            "strength": "1/1",
+          },
+          Object {
+            "action": 1,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62",
+            "label": "primary",
+            "role": "2",
+            "strength": "77/120",
+          },
+          Object {
+            "action": 1,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08051b636f6e74656e742f636f6e666967757261626c652d67617264656e",
+            "label": "primary",
+            "role": "2",
+            "strength": "11/40",
+          },
+          Object {
+            "action": 1,
+            "criterion": "0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62",
+            "label": "protectiveGoal",
+            "role": "1",
+            "strength": "5/8",
+          },
+        ],
+      },
+    ],
+    "seed": 0,
+  }
+
+ ❯ src/test/assembledCostlyRewardFinal.test.ts:200:41
+    198|  const before:Record<string,any>={},after:Record<string,any>={};
+    199|  for(const k of expected){const a=accepted(k),b=w[k];expect(a,k+' acce…
+    200|   expect(strip(b),k+' semantic values').toEqual(strip(a));
+       |                                         ^
+    201|   if(b.prefixes){expect(b.prefixes.map((p:any)=>[p.at,p.more]),k+' pre…
+    202|   before[k]=a;after[k]=b;}
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+EXIT 1; 67.202s
+
+COMMAND node C:/Users/scoob/AppData/Local/Temp/claude/s/706221644289/scratchpad/diag479.js
+ARGV ['node', 'C:/Users/scoob/AppData/Local/Temp/claude/s/706221644289/scratchpad/diag479.js']
+differences 96 {"main-0-final/probes/#/decisionMode":8,"main-0-final/probes/#/effectivePA":8,"noLoad-0/probes/#/decisionMode":8,"noLoad-0/probes/#/effectivePA":8,"withheld-0/probes/#/decisionMode":8,"withheld-0/probes/#/effectivePA":8,"main-1/probes/#/decisionMode":8,"main-1/probes/#/effectivePA":8,"noLoad-1/probes/#/decisionMode":8,"noLoad-1/probes/#/effectivePA":8,"withheld-1/probes/#/decisionMode":8,"withheld-1/probes/#/effectivePA":8}
+main-0-final/probes/0/decisionMode | accepted undefined | final 1
+main-0-final/probes/0/effectivePA | accepted undefined | final "0/1"
+main-0-final/probes/1/decisionMode | accepted undefined | final 1
+main-0-final/probes/1/effectivePA | accepted undefined | final "0/1"
+main-0-final/probes/2/decisionMode | accepted undefined | final 1
+main-0-final/probes/2/effectivePA | accepted undefined | final "1/1"
+main-0-final/probes/3/decisionMode | accepted undefined | final 1
+main-0-final/probes/3/effectivePA | accepted undefined | final "1/1"
+
+EXIT 0; 0.088s
+
+COMMAND npx tsc -b --pretty false
+ARGV ['node', 'node_modules/typescript/bin/tsc', '-b', '--pretty', 'false']
+ENV CHARACTER_MEMORY_PACKAGE=M479
+
+EXIT 0; 27.731s
+
+COMMAND npx vitest run src/test/assembledCostlyRewardFinal.test.ts -t "^correspondence479" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledCostlyRewardFinal.test.ts', '-t', '^correspondence479', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+ENV CHARACTER_MEMORY_PACKAGE=M479
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M479 correspondence 9 11102 432 0 [] [] [] {"main-0-final":8,"noLoad-0":8,"withheld-0":8,"main-1":8,"noLoad-1":8,"withheld-1":8}
+ ✓ src/test/assembledCostlyRewardFinal.test.ts > correspondence479 final costly against accepted M378–M383 0.169 105134ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 36 skipped (37)
+   Start at  09:08:41
+   Duration  170.83s (transform 3.48s, setup 0ms, collect 65.31s, tests 105.13s, environment 0ms, prepare 94ms)
+
+
+EXIT 0; 171.324s
+
+COMMAND git diff --stat c43934acc -- src docs/formal reference
+ARGV ['git', 'diff', '--stat', 'c43934acc', '--', 'src', 'docs/formal', 'reference']
+
+EXIT 0; 0.032s
+
+COMMAND git status --short -- src docs/formal reference
+ARGV ['git', 'status', '--short', '--', 'src', 'docs/formal', 'reference']
+?? src/test/assembledCostlyRewardFinal.test.ts
+?? src/test/assembledHarmFinal.test.ts
+
+EXIT 0; 0.055s
+
+COMMAND npm run check:boundaries
+ARGV ['npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.301s
+
+COMMAND npm run evidence:verify
+ARGV ['npm', 'run', 'evidence:verify']
+
+> characterlab@0.1.0 evidence:verify
+> node scripts/restore-evidence.mjs --verify
+
+already verified: docs/planning/campaign3-history-universe-rev1/units.jsonl
+already verified: docs/planning/campaign3-history-universe-rev1/occurrences.jsonl
+already verified: docs/planning/BIOLOGICAL_SYSTEM_RESULT_REV1.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M261_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M268_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M325_REWARD_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M248_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M267_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M328_PRIORITY_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M246_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M329_ACQUIRED_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M249_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M330_ALTERNATIVES_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M250_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M331_CORRECTIONS_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M332_OUTCOME_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M253_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M336_CONFIDENCE_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M254_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M337_CAUSAL_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M255_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M338_EXPECTATION_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M263_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M269_WORKSPACE_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M341_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M269_INTENTION_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M342_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M275_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M344_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M274_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M278_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M346_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M277_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M279_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M347_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M280_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M348_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M281_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M349_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M285_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M351_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M286_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M352_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M353_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M287_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M354_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M357_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M358_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M359_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M360_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M361_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M362_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M293_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M364_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M365_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M366_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M289_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M290_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M367_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M291_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M368_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M371_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M372_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M375_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M376_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M377_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M378_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M379_ORIGINAL.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M380_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M381_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M382_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M383_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M384_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M386_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M387_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M389_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M390_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M391_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M392_OBSERVERS.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M393_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M394_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M395_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M396_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M398_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M403_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M404_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M405_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M406_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M407_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M408_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M409_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M410_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M411_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M412_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M413_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M414_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M415_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M416_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M417_ORIGINAL.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M418_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M419_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M420_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M421_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M435_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M439_CONFIDENCE_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M447_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M448_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M449_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M450_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M451_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M452_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M454_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M455_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M456_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M457_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M459_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M461_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M462_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M463_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M464_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M465_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M466_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M467_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M468_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M471_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M472_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M473_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M474_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M475_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M477_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M478_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M479_EVIDENCE.json
+
+EXIT 0; 6.389s
+
+COMMAND npm run check:research
+ARGV ['npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4537}
+
+EXIT 0; 3.669s
+
+COMMAND git diff --cached --check
+ARGV ['git', 'diff', '--cached', '--check']
+
+EXIT 0; 0.057s
+
+COMMAND npm run check:git-size
+ARGV ['npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.749s

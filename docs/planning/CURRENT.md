@@ -1,10 +1,10 @@
-# Current work — M479 final HABIT replay: costly reward seeds0..1 (M478 complete)
+# Current work — M480 final HABIT replay: costly seeds2..3 and decision modes (M479 complete)
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus19/21; final families12.5/12.6/12.8/12.10.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
-[M478](ASSEMBLED_CHARACTER_M478_RESULT.md): relapse (12.9-10) complete on final0.186: pairs,
-cohort, restores and all ten controls (M472–478). M471 craving (12.9-9) complete.
+[M479](ASSEMBLED_CHARACTER_M479_RESULT.md): costly seeds0..1 (three arms) pass unchanged on final0.186;
+9 saves/11,102 rows exact. Relapse (12.9-10) and craving (12.9-9) complete.
 M466 owner ruling2026-12-06: counted canonical description order reader class.
 Re-bound final HABIT/Family12.9 series (owner2026-12-06: work until HABIT completes;
 cited accepted gates replayed, each package <=1800s, every command <=600s):
@@ -21,21 +21,15 @@ Run Vitest from an upper-case C:/ cwd (lower-case c:/ breaks collection; see M45
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
 ## Bounded card (before code)
-Nineteenth package; first of costly reward (12.9-11). Generate
-assembledCostlyRewardFinal.test.ts from assembledCostlyReward.test.ts with unchanged
-assertions through finalRelief (the M378 fixture is 0.169, 64 slots ending in RELIEF):
-'final costly ARM SEED', boundary restore, rollback, actual harm, decision modes,
-complete cohort and correspondence479..483; and assembledHarmFinal.test.ts from
-assembledHarm.test.ts (run at M483). CHARACTER_MEMORY_PACKAGE=M479..M483. Main0 keeps
-the key main-0-final and boundaries8/11/16. The receiver checks prior registry,
-initial, inputs and header against M378/M380. M379's 0.168 old-branch replay stays
-historical. M479 runs main/noLoad/withheld seeds0 and1.
-Predeclared comparison: identity only for registry, prefix save hashes and terminal
-hashes; every other non-block value equal to M378/M380's; terminal and boundary saves
-by the shared reader; harm samples, control and protection exact; decision and reason
-basis exact or the ruled description order (counted). Any other difference fails
-first, is retained and diagnosed; behavioral change stops for escalation.
-RO010/015/020 conditional. Budget: 1800s, 600s per check (projected ~1450s); 20
-files/5MiB (~3.7MiB raw, archived). Checks serial: types; main0/noLoad0;
-withheld0/main1; noLoad1/withheld1; correspondence479; preservation;
+Twentieth package. M479's assembledCostlyRewardFinal.test.ts with
+CHARACTER_MEMORY_PACKAGE=M480 (plan id filled in) runs main/noLoad/withheld seeds2
+and3 (accepted M381), then 'final costly decision modes and ordinary reason
+classification' over final seeds0..3 (96 rows, all Auto, zero draws; two ablations),
+then correspondence480.
+Predeclared comparison as M479 (including its amended decision-mode reader, used only
+where an accepted probe lacks the fields). Any other difference fails first, is
+retained and diagnosed; behavioral change stops for escalation. RO010/015/020
+conditional. Budget: 1800s, 600s per check (projected ~1550s); 20 files/5MiB (~5MiB
+raw, archived). Checks serial: types; main2/noLoad2; withheld2/main3;
+noLoad3/withheld3; decision modes; correspondence480; preservation;
 boundaries/evidence/research; staged/git-size.
