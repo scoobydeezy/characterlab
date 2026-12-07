@@ -1,10 +1,10 @@
-# Current work — M482 final HABIT replay: costly seeds6..7 (M481 complete)
+# Current work — M483 final HABIT replay: costly cohort, restores and harm (M482 complete)
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus19/21; final families12.5/12.6/12.8/12.10.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
-[M481](ASSEMBLED_CHARACTER_M481_RESULT.md): costly seeds4..5 pass unchanged on final0.186.
-M479–480 seeds0..3 and decision modes. Relapse (12.9-10), craving (12.9-9) complete.
+[M482](ASSEMBLED_CHARACTER_M482_RESULT.md): costly seeds6..7 pass; all24 cohort runs replayed
+on final0.186 (M479–482). Relapse (12.9-10), craving (12.9-9) complete.
 M466 owner ruling2026-12-06: counted canonical description order reader class.
 Re-bound final HABIT/Family12.9 series (owner2026-12-06: work until HABIT completes;
 cited accepted gates replayed, each package <=1800s, every command <=600s):
@@ -21,12 +21,17 @@ Run Vitest from an upper-case C:/ cwd (lower-case c:/ breaks collection; see M45
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
 ## Bounded card (before code)
-Twenty-second package. M479's assembledCostlyRewardFinal.test.ts with
-CHARACTER_MEMORY_PACKAGE=M482 (plan id filled in) runs main/noLoad/withheld seeds6
-and7 (accepted M383), then correspondence482. The complete-cohort check is re-bound
-to M483 for budget.
-Predeclared comparison as M479–481. Any other difference fails first, is retained and
-diagnosed; behavioral change stops for escalation. RO010/015/020 conditional.
-Budget: 1800s, 600s per check (projected ~1520s); 20 files/5MiB (~5MiB raw,
-archived). Checks serial: types; main6/noLoad6; withheld6/main7; noLoad7/withheld7;
-correspondence482; preservation; boundaries/evidence/research; staged/git-size.
+Twenty-third package. M479's assembledCostlyRewardFinal.test.ts with
+CHARACTER_MEMORY_PACKAGE=M483 (plan id filled in) runs 'final costly boundary restore
+8|11|16' (M379: restore final main0's saves, every later prefix and terminal exact),
+'actual harm and ordering records', 'rollback and snapshot isolation', 'complete fixed
+cohort and actual consequences' over all24 final runs (M383), then
+assembledHarmFinal.test.ts 'final harm domains ownership and consumed prior evidence'
+(M378 harmSafety; reads final main-0-final from M479, writes M483), then
+correspondence483.
+Predeclared comparison as M479: semantic equality to M379/M383/M378 records except
+checkpoint/terminal hashes; rollback checkpoint by the shared reader. Any other
+difference fails first, is retained and diagnosed; behavioral change stops for
+escalation. RO010/015/020 conditional. Budget: 1800s, 600s per check (projected
+~1450s). Checks serial: types; restore8/11 + actual harm; restore16 + rollback;
+cohort; harm; correspondence483; preservation; boundaries/evidence/research; staged.

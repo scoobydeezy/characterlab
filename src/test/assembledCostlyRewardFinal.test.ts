@@ -36,7 +36,7 @@ const packageId=((v:string|undefined)=>v&&['M480','M481','M482','M483'].includes
 const file='docs/planning/ASSEMBLED_CHARACTER_'+packageId+'_EVIDENCE.json',hash=(v:Uint8Array)=>createHash('sha256').update(v).digest('hex');
 const pack=(v:Uint8Array)=>({sha256:hash(v),length:v.length,deflateBase64:deflateRawSync(v).toString('base64')});
 const unpack=(v:ReturnType<typeof pack>)=>{const b=new Uint8Array(inflateRawSync(Uint8Array.from(atob(v.deflateBase64),c=>c.charCodeAt(0))));expect(b.length).toBe(v.length);expect(hash(b)).toBe(v.sha256);return b;};
-const PLAN:Record<string,string>={M479:'c43934ac',M480:'828b3baa',M481:'8197f6c2',M482:'PENDING',M483:'PENDING'},acceptedCache:Record<string,any>={};
+const PLAN:Record<string,string>={M479:'c43934ac',M480:'828b3baa',M481:'8197f6c2',M482:'d1a405f2',M483:'PENDING'},acceptedCache:Record<string,any>={};
 const acceptedOf=(k:string)=>k==='main-0-final'||k==='harmSafety'?'M378':/^(restore-|rollback|actualWorld)/.test(k)?'M379':k==='decisionModeClassification'?'M381':k==='completeCohort'?'M383':({'0':'M380','1':'M380','2':'M381','3':'M381','4':'M382','5':'M382','6':'M383','7':'M383'} as Record<string,string>)[k.split('-')[1]];
 const accepted=(k:string)=>{const n=acceptedOf(k);return (acceptedCache[n]??=JSON.parse(readFileSync('docs/planning/ASSEMBLED_CHARACTER_'+n+'_EVIDENCE.json','utf8')))[k];};
 const saved=()=>Object.assign({},...['M479','M480','M481','M482','M483'].map(n=>{const p='docs/planning/ASSEMBLED_CHARACTER_'+n+'_EVIDENCE.json';return existsSync(p)?JSON.parse(readFileSync(p,'utf8')):{};}));
