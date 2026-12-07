@@ -1,10 +1,10 @@
-# Current work — M490 final REL replay: M394 incidents (M489 complete)
+# Current work — M491 final REL replay: M395 valence (M490 complete)
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus20/21; final families12.5/12.6/12.8/12.9/12.10.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
-[M489](ASSEMBLED_CHARACTER_M489_RESULT.md): M393 dimensions pass on final0.186; 11 saves
-correspond, 66 blocks exact.
+[M490](ASSEMBLED_CHARACTER_M490_RESULT.md): M394 incidents pass on final0.186; output lists
+read as the save reader reads outputs (one reader miss retained).
 M466 owner ruling2026-12-06: counted canonical description order reader class.
 Final REL/Family12.11 series (owner2026-12-07: work until REL completes; cited
 accepted gates replayed with unchanged assertions, each package <=1800s, every command
@@ -20,23 +20,26 @@ Run Vitest from an upper-case C:/ cwd (lower-case c:/ breaks collection; see M45
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
 ## Bounded card (before code)
-Third REL package. Capability: an experienced harmful failure after a promise stays in
-the character's own history while a later explanation revises its cause and intent
-judgments; betrayal needs a prior promise, failure, deliberate withholding and control
-(no betrayal flag); the cause/intent 2x2 gives contact P 0, 1/2, 0, 1 at4.
-New assembledRelationshipIncidentsFinal.test.ts is generated from M394's test: the
-fixture is renamed fixture394 and received version-only (0.175 -> 0.186; 65 slots;
-registry, parameters, content, S0, inputs and seed exact). Runs: sixteen natives,
-receiving privacy/retained harm, preservation, admission/sources, fresh-clock bootstrap,
-isolated receiving. Original attribution/betrayal programs and finite operands stay
-historical. The active-dimension carry becomes M393's dimension fixture received on
-final0.186 (normalized whole save) against M489's accepted final main terminal.
-correspondence490 against accepted M394: native semantic values (samples, continuation,
-inputs) equal; terminal saves through the shared reader where saved; state/outputs/
-decisions/reasons and receiving/isolated records as state class; safe views
-within-version (equality recorded); admission/bootstrap records equal; preservation
-equal except the carry's hashes. Any other difference fails first, is retained and
-diagnosed; behavioral change stops for escalation. RO014/016/011/019/020 conditional.
-Budget: 1800s, 600s per check (projected ~1450s); ~2.5MiB raw, archived. Checks serial:
-types; four native groups of four; records; correspondence490; preservation;
+Fourth REL package. Capability: familiarity without liking (neutral contact1/3,
+beneficial2/3, adverse0 with familiarity1); a changed appearance gives familiarity1/2
+without changing own valence; another target can look familiar without the first
+person's outcome history; commitment history changes trust (1,1/2,1/2; reversed
+0,1/2,1/2) and the first entrust probability (2/3 vs0); present threat vs calm
+changes comfort (0 vs1) and its action role (0 vs2/3); unknown stays unknown.
+New assembledRelationshipValenceFinal.test.ts is generated from M395's test: the
+fixture is renamed fixture395 and received version-only (0.176 -> 0.186; 65 slots;
+registry, parameters, content, S0, inputs and seed exact). Runs: fourteen natives,
+receiving/whole-memory provenance, preservation, admission/fresh bootstrap. Original
+familiar-valence/reliance programs and the finite valence law stay historical. The
+active-incident carry becomes M394's incident fixture received on final0.186
+(normalized whole save) against M490's accepted final main terminal.
+correspondence491 against accepted M395: native semantic values equal; terminal saves
+through the shared reader where saved; familiar and retained-source blocks exact;
+state/decision/reason blocks state class; output lists read as M490 (non-formation rows
+exact and in order, formation rows counted); safe views within-version; admission and
+receiving equal; preservation equal except the carry's hashes. Any other difference
+fails first, is retained and diagnosed; behavioral change stops for escalation.
+RO007/017/014/016/011/019/020 as M395.
+Budget: 1800s, 600s per check (projected ~1350s); ~2MiB raw, archived. Checks serial:
+types; native groups of five, five and four; records; correspondence491; preservation;
 boundaries/evidence/research; staged/git-size.
