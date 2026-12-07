@@ -127,11 +127,11 @@ export function correspondParts(old:{state:Uint8Array;outputs:Uint8Array;trace:U
  const r=correspondRows(items(decode(old.trace),'list'),items(decode(now.trace),'list'),items(decode(old.outputs),'list'),items(decode(now.outputs),'list'),p);
  return {path:p,state:hash(now.state),traceRows:items(decode(now.trace),'list').length,seamVersions:r.seamVersions,...orderUse(stateCensus,r),...(r.strict?{positiveFormation:true,changedRows:r.changedRows,census:r.census}:{})};
 }
-export type BlockClass='save'|'exact'|'within';
+export type BlockClass='save'|'exact'|'within'|'state';
 /** Every new compressed block must be classified; saves correspond, exact blocks match bytes,
  * within-version projections are checked by their own tests. Unclassified blocks fail. */
 export function correspondEvidence(old:any,now:any,classify:(path:string)=>BlockClass|undefined){
- const rows:any[]=[],exact:string[]=[],within:string[]=[];
+ const rows:any[]=[],exact:string[]=[],within:string[]=[],stateOrder:string[]=[];
  function walk(v:any,b:any,p:string){
   if(!v||typeof v!=='object')return;
   if(typeof v.deflateBase64==='string'){
@@ -139,11 +139,12 @@ export function correspondEvidence(old:any,now:any,classify:(path:string)=>Block
    if(c==='within'){within.push(p);return;}
    expect(b?.deflateBase64,'accepted predecessor block '+p).toBeTypeOf('string');
    if(c==='exact'){expect(v.sha256,p+' exact').toBe(b.sha256);unpack(v);exact.push(p);return;}
+   if(c==='state'){const census:Record<string,number>={};exactOrDescriptionOrder(decode(unpack(b)),decode(unpack(v)),p+' state',census);(census.descriptionOrder?stateOrder:exact).push(p);return;}
    rows.push(correspondSave(b,v,p));return;
   }
   for(const [k,x] of Object.entries(v))walk(x,b?.[k],p+'/'+k);
  }
  walk(now,old,'');expect(rows.length).toBeGreaterThan(0);
- return {rows,exact,within,
+ return {rows,exact,within,...(stateOrder.length?{stateDescriptionOrder:stateOrder}:{}),
   classification:'Complete state/queue/allocator/input, outputs and every trace field equal except model/run identity (up to the owner-ruled2026-12-06 canonical description order, counted where used); formation rows read by the exact zero-P0.180 rule or, where P>0, the owner-ruled2026-12-05 strict reader (four named standing-content classes; distributions/choices/draws exact).'};
 }
