@@ -1,10 +1,10 @@
-# Current work — M480 final HABIT replay: costly seeds2..3 and decision modes (M479 complete)
+# Current work — M481 final HABIT replay: costly seeds4..5 (M480 complete)
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus19/21; final families12.5/12.6/12.8/12.10.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
-[M479](ASSEMBLED_CHARACTER_M479_RESULT.md): costly seeds0..1 (three arms) pass unchanged on final0.186;
-9 saves/11,102 rows exact. Relapse (12.9-10) and craving (12.9-9) complete.
+[M480](ASSEMBLED_CHARACTER_M480_RESULT.md): costly seeds2..3 and decision modes pass unchanged on
+final0.186. M479 seeds0..1. Relapse (12.9-10) and craving (12.9-9) complete.
 M466 owner ruling2026-12-06: counted canonical description order reader class.
 Re-bound final HABIT/Family12.9 series (owner2026-12-06: work until HABIT completes;
 cited accepted gates replayed, each package <=1800s, every command <=600s):
@@ -21,15 +21,12 @@ Run Vitest from an upper-case C:/ cwd (lower-case c:/ breaks collection; see M45
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
 ## Bounded card (before code)
-Twentieth package. M479's assembledCostlyRewardFinal.test.ts with
-CHARACTER_MEMORY_PACKAGE=M480 (plan id filled in) runs main/noLoad/withheld seeds2
-and3 (accepted M381), then 'final costly decision modes and ordinary reason
-classification' over final seeds0..3 (96 rows, all Auto, zero draws; two ablations),
-then correspondence480.
-Predeclared comparison as M479 (including its amended decision-mode reader, used only
-where an accepted probe lacks the fields). Any other difference fails first, is
-retained and diagnosed; behavioral change stops for escalation. RO010/015/020
-conditional. Budget: 1800s, 600s per check (projected ~1550s); 20 files/5MiB (~5MiB
-raw, archived). Checks serial: types; main2/noLoad2; withheld2/main3;
-noLoad3/withheld3; decision modes; correspondence480; preservation;
+Twenty-first package. M479's assembledCostlyRewardFinal.test.ts with
+CHARACTER_MEMORY_PACKAGE=M481 (plan id filled in) runs main/noLoad/withheld seeds4
+and5 (accepted M382), then correspondence481.
+Predeclared comparison as M479/M480 (accepted probes already carry decision modes).
+Any other difference fails first, is retained and diagnosed; behavioral change stops
+for escalation. RO010/015/020 conditional. Budget: 1800s, 600s per check (projected
+~1500s); 20 files/5MiB (~5MiB raw, archived). Checks serial: types; main4/noLoad4;
+withheld4/main5; noLoad5/withheld5; correspondence481; preservation;
 boundaries/evidence/research; staged/git-size.
