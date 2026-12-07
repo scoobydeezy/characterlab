@@ -27,7 +27,7 @@ const packageId=process.env.CHARACTER_MEMORY_PACKAGE==='M478'?'M478':'M477';
 const file='docs/planning/ASSEMBLED_CHARACTER_'+packageId+'_EVIDENCE.json',hash=(v:Uint8Array)=>createHash('sha256').update(v).digest('hex');
 const pack=(v:Uint8Array)=>({sha256:hash(v),length:v.length,deflateBase64:deflateRawSync(v).toString('base64')});
 const unpack=(v:ReturnType<typeof pack>)=>{const b=new Uint8Array(inflateRawSync(Uint8Array.from(atob(v.deflateBase64),c=>c.charCodeAt(0))));expect(b.length).toBe(v.length);expect(hash(b)).toBe(v.sha256);return b;};
-const PLAN:Record<string,string>={M477:'b744a097',M478:'PENDING'},accepted377=JSON.parse(readFileSync('docs/planning/ASSEMBLED_CHARACTER_M377_EVIDENCE.json','utf8'));
+const PLAN:Record<string,string>={M477:'b744a097',M478:'ca6a1986'},accepted377=JSON.parse(readFileSync('docs/planning/ASSEMBLED_CHARACTER_M377_EVIDENCE.json','utf8'));
 const saved=()=>Object.assign({},...['M477','M478'].map(n=>{const p='docs/planning/ASSEMBLED_CHARACTER_'+n+'_EVIDENCE.json';return existsSync(p)?JSON.parse(readFileSync(p,'utf8')):{};}));
 const put=(k:string,v:unknown)=>{expect(saved()[k]).toBeUndefined();const e=existsSync(file)?JSON.parse(readFileSync(file,'utf8')):{candidate:'0.186',production:'063bdd726b',plan:PLAN[packageId]};expect(e[k]).toBeUndefined();e[k]=v;writeFileSync(file,JSON.stringify(e,null,2)+'\n');};
 const receive=(name:ControlCase)=>{const n=finalRelief(fixture(name)),a=accepted377[name];expect(hash(n.prior.registry)).toBe(a.registry);expect(hash(n.d.initialState)).toBe(a.initial);expect(hash(n.d.orderedInputs)).toBe(a.input);expect(hash(enc(n.header))).toBe(a.header);return n;};
