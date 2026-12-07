@@ -21,7 +21,7 @@ import {readFileSync,writeFileSync,existsSync} from 'node:fs';
 import {deflateRawSync,inflateRawSync} from 'node:zlib';
 // @ts-expect-error evidence hash.
 import {createHash} from 'node:crypto';
-const packageId=(globalThis as {process?:{env?:Record<string,string>}}).process?.env?.CHARACTER_MEMORY_PACKAGE??'M492',PLAN:Record<string,string>={M492:'d242b014',M493:'PENDING'};
+const packageId=(globalThis as {process?:{env?:Record<string,string>}}).process?.env?.CHARACTER_MEMORY_PACKAGE??'M492',PLAN:Record<string,string>={M492:'d242b014',M493:'a6461950'};
 const file='docs/planning/ASSEMBLED_CHARACTER_'+packageId+'_EVIDENCE.json',hash=(b:Uint8Array)=>createHash('sha256').update(b).digest('hex'),pack=(b:Uint8Array)=>({sha256:hash(b),length:b.length,deflateBase64:deflateRawSync(b).toString('base64')}),unpack=(v:{deflateBase64:string})=>inflateRawSync(Uint8Array.from(atob(v.deflateBase64),c=>c.charCodeAt(0)));
 const put=(k:string,v:unknown)=>{const j=existsSync(file)?JSON.parse(readFileSync(file,'utf8')):{candidate:'0.186',production:'063bdd726b',plan:PLAN[packageId]};expect(j[k]).toBeUndefined();j[k]=v;writeFileSync(file,JSON.stringify(j,null,2)+'\n');};
 const modes=['main','temporary','uncertain','selfSufficient','one','noReport','corrected','hidden','denied','deniedChanged','otherTarget','practical','missingCue','lensNeutral','affection','respect','incidentBoth','incidentNeither','incidentCause','incidentIntent']as const;
@@ -142,18 +142,24 @@ it('correspondence'+packageId.slice(1)+' final attachment and grief against acce
  for(const k of natives)expect(strip(w[k]),k+' semantic values').toEqual(strip(A[k]));
  for(const k of records)expect(strip(w[k]),k+' semantic values').toEqual(strip(A[k]));
  const safeEqualPrior=Object.fromEntries(natives.map(k=>[k,(w[k].safe.sha256??w[k].safe)===(A[k].safe.sha256??A[k].safe)]));
- const pick=(o:any)=>Object.fromEntries([...natives,...records].map(k=>[k,o[k]]));
+ // M493's natives saved only terminal hashes (M396 kept a complete terminal for main alone, read in M492). The
+ // M493 reader anchors on M492's main terminal: read again here by the zero-P rule, its formation rows are the
+ // rows every M493 native's output list must carry, in both versions.
+ const anchor=packageId==='M493'?JSON.parse(readFileSync('docs/planning/ASSEMBLED_CHARACTER_M492_EVIDENCE.json','utf8')).main:undefined;
+ if(anchor)for(const k of natives){expect(typeof w[k].terminal?.deflateBase64,k+' terminal hash only').toBe('undefined');expect(typeof A[k].terminal?.deflateBase64,k+' accepted terminal hash only').toBe('undefined');}
+ const pick=(o:any,m?:any)=>({...Object.fromEntries([...natives,...records].map(k=>[k,o[k]])),...(m?{anchorMain:{terminal:m.terminal}}:{})});
  // Standalone output lists are read as the shared save reader reads outputs (M490): every non-formation row byte-exact
  // and in order; formation reason rows (moved/extended by final formation0.180) counted, and checked equal across natives.
  const formation=(v:CanonicalValue)=>tag(v)===FORMATION_REASONS,outputsRead:Record<string,{rows:number;formationRows:number;formationRowsEqual:boolean;formationAsFirst:boolean}>={};
- const firstFormation=(o:any)=>key(list(items(decode(unpack(o[natives[0]].outputs)),'list').filter(formation)));
+ const firstFormation=(o:any)=>key(list(items(decode(unpack((anchor&&o===w?anchor:anchor?A.main:o[natives[0]]).outputs)),'list').filter(formation)));
  for(const k of natives){const a=items(decode(unpack(A[k].outputs)),'list'),b=items(decode(unpack(w[k].outputs)),'list');
   expect(b.filter(v=>!formation(v)).map(v=>key(v)),k+' non-formation outputs exact and in order').toEqual(a.filter(v=>!formation(v)).map(v=>key(v)));
   expect(b.filter(formation).length,k+' formation reason rows').toBe(a.filter(formation).length);
-  outputsRead[k]={rows:b.length,formationRows:b.filter(formation).length,formationRowsEqual:key(list(b.filter(formation)))===key(list(a.filter(formation))),formationAsFirst:key(list(b.filter(formation)))===firstFormation(w)&&key(list(a.filter(formation)))===firstFormation(A)};}
- const r=correspondEvidence(pick(A),pick(w),p=>/\/terminal$/.test(p)?'save':/\/(safe|outputs)$/.test(p)?'within':/\/(state|decisions|reasons|probabilities|record)$/.test(p)?'state':undefined);
+  outputsRead[k]={rows:b.length,formationRows:b.filter(formation).length,formationRowsEqual:key(list(b.filter(formation)))===key(list(a.filter(formation))),formationAsFirst:key(list(b.filter(formation)))===firstFormation(w)&&key(list(a.filter(formation)))===firstFormation(A)};
+  if(anchor)expect(outputsRead[k].formationAsFirst,k+' formation rows equal the M492 main anchor (both versions)').toBe(true);}
+ const r=correspondEvidence(pick(A,anchor&&A.main),pick(w,anchor),p=>/\/terminal$/.test(p)?'save':/\/(safe|outputs)$/.test(p)?'within':/\/(state|decisions|reasons|probabilities|record)$/.test(p)?'state':undefined);
  const rows=r.rows.reduce((n:number,x:any)=>n+x.traceRows,0),strict=r.rows.filter((x:any)=>x.positiveFormation).map((x:any)=>x.path),order=r.rows.filter((x:any)=>x.descriptionOrder).map((x:any)=>[x.path,x.descriptionOrder]);
  console.info(packageId+' correspondence',r.rows.length,rows,r.exact.length,r.within.length,JSON.stringify(strict),JSON.stringify(order),JSON.stringify((r as any).stateDescriptionOrder??[]),JSON.stringify(safeEqualPrior),JSON.stringify(outputsRead));
- const k='correspondence'+packageId.slice(1);expect(w[k]).toBeUndefined();w[k]={saves:r.rows,exact:r.exact,within:r.within,stateDescriptionOrder:(r as any).stateDescriptionOrder??[],traceRows:rows,strict,descriptionOrder:order,safeEqualPrior,outputsRead,outputsReader:'non-formation rows exact and in order; formation rows counted, read by the zero-P0.180 rule through the saved terminals',classification:r.classification};
+ const k='correspondence'+packageId.slice(1);expect(w[k]).toBeUndefined();w[k]={saves:r.rows,exact:r.exact,within:r.within,stateDescriptionOrder:(r as any).stateDescriptionOrder??[],traceRows:rows,strict,descriptionOrder:order,safeEqualPrior,outputsRead,...(anchor?{anchor:'M492 main terminal (formation rows equal every M493 native, both versions)'}:{}),outputsReader:'non-formation rows exact and in order; formation rows counted, read by the zero-P0.180 rule through the saved terminals',classification:r.classification};
  writeFileSync(file,JSON.stringify(w,null,2)+'\n');
 });

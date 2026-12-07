@@ -1,10 +1,10 @@
-# Current work — M493 final REL replay: M396 remaining natives and gates (M492 complete)
+# Current work — M494 final C-REL and Family12.11 acceptance (M493 complete)
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus20/21; final families12.5/12.6/12.8/12.9/12.10.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
-[M492](ASSEMBLED_CHARACTER_M492_RESULT.md): the first ten M396 attachment/grief natives pass on
-final0.186 (one types failure retained).
+[M493](ASSEMBLED_CHARACTER_M493_RESULT.md): the last ten M396 natives and its receiving and
+preservation gates pass on final0.186 (one reader miss, one types failure retained).
 M466 owner ruling2026-12-06: counted canonical description order reader class.
 Final REL/Family12.11 series (owner2026-12-07: work until REL completes; cited
 accepted gates replayed with unchanged assertions, each package <=1800s, every command
@@ -20,19 +20,16 @@ Run Vitest from an upper-case C:/ cwd (lower-case c:/ breaks collection; see M45
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
 ## Bounded card (before code)
-Sixth REL package. Capability, on the same assembledRelationshipAcceptanceFinal.test.ts
-(CHARACTER_MEMORY_PACKAGE=M493): a report about another target revises only that
-target's future (otherTarget); a practical substitute or current-demand cue does not
-erase retained loss (practical); a missing current cue leaves loss unavailable
-(missingCue); affection1/respect0 and respect1/affection0 each drive their own role
-(affection, respect; lensNeutral rolls); the current cause/intent incident 2x2 gives
-caution/betrayal 1/1, 0/1, 1/0, 0/0 (incidentNeither/Cause/Intent/Both). Then M396's
-receiving privacy and current coherence gate and its preservation and admission gate,
-both reading the natives saved by M492 and M493. No assertion changes.
-correspondence493 against accepted M396: as M492 for the ten natives; receiving and
-preservation records equal except the save and registry hashes, which are read through
-the shared reader. Any other difference fails first, is retained and diagnosed;
-behavioral change stops for escalation. RO007/017/014/016/011/019/020 as M396.
-Budget: 1800s, 600s per check (projected ~1400s); ~2MiB raw, archived. Checks serial:
-types; native groups of five and five; receiving; preservation; correspondence493;
-preservation diff; boundaries/evidence/research; staged/git-size.
+Seventh and last REL package: finite receipt review only, no simulation. New
+assembledRelationshipFinalAcceptance.test.ts reads M488–M493. Integrity: each evidence
+file present with candidate0.186; archived files equal their manifest hashes and
+restore; M489–M493 each carry one correspondence record with no strict save; M488's
+witness has no accepted evidence file and is read against M151's logged values; each
+package's last logged command passed; retained failures counted. Values: C-REL
+(PHEN-REL-001:3..10) from M488 (matched estimate, P47/72 vs25/72, probes4/7/9,
+persistence101); Family12.11 clauses1/2 M489+M493, 3/4/9 M491, 5 M492, 6/7 M490+M493,
+8 M492+M493, 10 M489/M491/M493. Then reconciliation: C-REL and F-12.11 ACCEPTED
+(final0.186); final replay21/21. :11/12 stay tracked; RO conditional. A failing draft
+assertion is retained and corrected only to the named receipt field.
+Budget: 1800s, 600s per check (projected ~200s). Checks serial: types; acceptance;
+preservation; boundaries/evidence/research; staged/git-size.
