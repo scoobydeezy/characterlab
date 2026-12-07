@@ -1,7 +1,8 @@
 # M475 — final HABIT replay: relapse seeds6..7
 The one final character withholds its learned action at9/10/11, loses inhibition under
 the neutral distraction card at12 and withholds again at13, while its goal stays
-retained and maintained. Main returns to A at12 for seeds 7 (p(A)=259/384); noLoad
+retained and maintained. Main returns to A at12 for seed7 (p(A)=259/384); seed6 keeps that
+probability but samples B, the retained null; noLoad
 withholds throughout at p(A)=0. M376's pairs pass unchanged on final0.186. This is the
 fifteenth package of the final HABIT/Family12.9 series (relapse, 12.9-10).
 
