@@ -1,10 +1,10 @@
-# Current work — M483 final HABIT replay: costly cohort, restores and harm (M482 complete)
+# Current work — M484 final HABIT replay: costly controls (M483 complete)
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus19/21; final families12.5/12.6/12.8/12.10.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
-[M482](ASSEMBLED_CHARACTER_M482_RESULT.md): costly seeds6..7 pass; all24 cohort runs replayed
-on final0.186 (M479–482). Relapse (12.9-10), craving (12.9-9) complete.
+[M483](ASSEMBLED_CHARACTER_M483_RESULT.md): costly cohort, restores, rollback, actual harm and
+harm domains pass on final0.186 (cohort M479–483 complete). Relapse, craving complete.
 M466 owner ruling2026-12-06: counted canonical description order reader class.
 Re-bound final HABIT/Family12.9 series (owner2026-12-06: work until HABIT completes;
 cited accepted gates replayed, each package <=1800s, every command <=600s):
@@ -21,17 +21,19 @@ Run Vitest from an upper-case C:/ cwd (lower-case c:/ breaks collection; see M45
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
 ## Bounded card (before code)
-Twenty-third package. M479's assembledCostlyRewardFinal.test.ts with
-CHARACTER_MEMORY_PACKAGE=M483 (plan id filled in) runs 'final costly boundary restore
-8|11|16' (M379: restore final main0's saves, every later prefix and terminal exact),
-'actual harm and ordering records', 'rollback and snapshot isolation', 'complete fixed
-cohort and actual consequences' over all24 final runs (M383), then
-assembledHarmFinal.test.ts 'final harm domains ownership and consumed prior evidence'
-(M378 harmSafety; reads final main-0-final from M479, writes M483), then
-correspondence483.
-Predeclared comparison as M479: semantic equality to M379/M383/M378 records except
-checkpoint/terminal hashes; rollback checkpoint by the shared reader. Any other
-difference fails first, is retained and diagnosed; behavioral change stops for
-escalation. RO010/015/020 conditional. Budget: 1800s, 600s per check (projected
-~1450s). Checks serial: types; restore8/11 + actual harm; restore16 + rollback;
-cohort; harm; correspondence483; preservation; boundaries/evidence/research; staged.
+Twenty-fourth package. Generate assembledCostlyRewardControlsFinal.test.ts from
+assembledCostlyRewardControls.test.ts with unchanged assertions through finalRelief
+(seed7 fixtures, 0.169): 'final costly five control admissions', 'final costly
+control CASE', 'final costly control reconciliation and privacy', correspondence484/
+485; CHARACTER_MEMORY_PACKAGE=M484/M485. Fixture identities are checked by the
+receiver against M384/M386/M387; noGoal and reconciliation read final main-7/withheld-7
+(M482). M384/M387's failure diagnoses stay historical. M484 runs admissions,
+noAcquisition, otherCue, unavailable, noBenefit and noGoal (with its restore at14).
+Predeclared comparison: identity only for registry and prefix save hashes; every
+other non-block value equal; terminal saves by the shared reader; harm samples,
+control and protection exact; decision and basis exact or the ruled description
+order (counted); safe views within-version. Any other difference fails first, is
+retained and diagnosed; behavioral change stops for escalation. RO010/015/020
+conditional. Budget: 1800s, 600s per check (projected ~1400s); ~3MiB raw, archived.
+Checks serial: types; admissions/noAcquisition/otherCue; unavailable/noBenefit;
+noGoal; correspondence484; preservation; boundaries/evidence/research; staged.
