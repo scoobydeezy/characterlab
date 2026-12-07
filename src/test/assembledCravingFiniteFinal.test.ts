@@ -23,7 +23,7 @@ const file='docs/planning/ASSEMBLED_CHARACTER_'+packageId+'_EVIDENCE.json',hash=
 const ratio=(s:string)=>{const [a,b]=s.split('/').map(BigInt);return Q.of(a,b);},str=(v:Q|undefined)=>v===undefined?null:v.numerator+'/'+v.denominator;
 const accepted370=JSON.parse(readFileSync('docs/planning/ASSEMBLED_CHARACTER_M370_EVIDENCE.json','utf8')),accepted371=JSON.parse(readFileSync('docs/planning/ASSEMBLED_CHARACTER_M371_EVIDENCE.json','utf8')),groupOf=(k:string)=>k in accepted370?'m370':'m371';
 const saved=()=>Object.assign({},...['M470','M471'].map(n=>'docs/planning/ASSEMBLED_CHARACTER_'+n+'_EVIDENCE.json').filter(p=>existsSync(p)).flatMap(p=>{const w=JSON.parse(readFileSync(p,'utf8'));return [w.m370??{},w.m371??{}];}));
-function put(k:string,v:unknown){expect(saved()[k]).toBeUndefined();const w=existsSync(file)?JSON.parse(readFileSync(file,'utf8')):{candidate:'0.186',plan:packageId==='M470'?'8472612b':'PENDING'},e=(w[groupOf(k)]??={});e[k]=v;writeFileSync(file,JSON.stringify(w,null,2)+'\n');}
+function put(k:string,v:unknown){expect(saved()[k]).toBeUndefined();const w=existsSync(file)?JSON.parse(readFileSync(file,'utf8')):{candidate:'0.186',plan:packageId==='M470'?'8472612b':'3b6adb41'},e=(w[groupOf(k)]??={});e[k]=v;writeFileSync(file,JSON.stringify(w,null,2)+'\n');}
 it('final craving finite original and native operand matrices',()=>{
  const source=JSON.parse(readFileSync('docs/planning/CRAVING_SOURCES_REV1.json','utf8')),original=cravingCases(source.packets),native=saved(),rows=[];let originalPrefixes=0,nativePrefixes=0;
  for(const [domain,roster,observer] of [['original',original,source.packets.depleted.observer],['native',originalCases,'observer/assembled-body']] as const)for(const name of cases)for(const law of LAWS){
