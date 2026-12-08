@@ -1,10 +1,10 @@
-# Current work — M510 final Family12.1 replay: sleep controls and full gate (M322 role)
+# Current work — M511 final Family12.1 replay: intoxication seed0 (M323 role)
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus21/21; final families12.3/12.5/12.6/12.8/12.9/12.10/12.11.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
-[M509](ASSEMBLED_CHARACTER_M509_RESULT.md): M321 sleep seeds1–3 and compareMain321 pass on final0.186
-and equal accepted M321 (no failure). M508 replayed M320 seed0.
+[M510](ASSEMBLED_CHARACTER_M510_RESULT.md): M322 sleep controls and the full gate (20/52) pass on
+final0.186 and equal accepted M322 (no failure); clause 6 replayed (M508–M510).
 M466 owner ruling2026-12-06: counted canonical description order reader class.
 Next major milestone (owner2026-12-07 "proceed with the next major milestone"):
 definition-of-assembled condition8 needs every family on the final candidate.
@@ -22,18 +22,18 @@ saved diagnoses. Run Vitest from an upper-case C:/ cwd (see M455).
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
 ## Bounded card (before code)
-Fourth Family12.1 final package; it closes clause 6 (sleep). Capabilities on final0.186:
-(1) blind and false sleep evidence change what the character believes about its sleep but
-not its actual control; (2) failed execution and unmaintained control fail as originally;
-(3) with no sleep control the drug option is not restrained by sleep; (4) the frozen gate
-compareSleep320 joins M508, M509 and M510: 20 cases/52 saves.
-Same test assembledSleepFinal.test.ts in the M322 role (CHARACTER_MEMORY_PACKAGE=M510);
-evidence goes to ASSEMBLED_CHARACTER_M510_EVIDENCE.json; every assertion is unchanged,
-and each case must equal its accepted M322 record (input, receiving rows, physical,
-closure, terminal clock, prefix instants). Any failure is retained and diagnosed; a
-behavioral change stops for escalation. RO010/015/020 as M466.
-Budget: 1800s, 600s per check (M322 ~1262s); ~0.3MiB evidence. Checks serial: types;
-Full/(BlindRested|BlindDeprived|FalseRested)/0; Full/(FailedExecution|Unmaintained)/0;
-NoControl/(Rested|Deprived|Recovered)/0; compareSleep320; preservation;
+Fifth Family12.1 final package (clause 7, seed0). Capabilities on final0.186: at seed0 the
+one character's intoxication follows its own dose and clearance: sober, slow and fast
+clearance give the original impairment trajectories, and impairment acts on its control
+and choices as originally; compareMain323 joins the three cases.
+New src/test/assembledIntoxicationFinal.test.ts is generated (gen511) from
+assembledIntoxicationCarry.test.ts: every run uses finalHabit(the exact0.167
+intoxication fixture); packages M511/M512/M514 take the M323/M324/M326 roles; evidence
+goes to ASSEMBLED_CHARACTER_M511_EVIDENCE.json; every assertion is unchanged. Added
+correspondence: each case's input, receiving rows, physical results, closure, terminal
+clock and prefix instants equal its accepted M323 record. Any failure is retained and
+diagnosed; a behavioral change stops for escalation. RO010/015/020 as M466.
+Budget: 1800s, 600s per check (M323 ~1270s); ~0.2MiB evidence. Checks serial: types;
+Full/Sober/0; Full/Slow/0; Full/Fast/0; compareMain323; preservation;
 boundaries/evidence/research; staged/git-size.
-Done: the eight controls and compareSleep320 pass on0.186 and correspond.
+Done: the three seed0 cases and compareMain323 pass on0.186 and correspond.
