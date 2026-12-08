@@ -1,9 +1,9 @@
-# Current work — M505 final Family12.3 replay: defining cases 64–67
+# Current work — M506 final Family12.3 acceptance
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus21/21; final families12.5/12.6/12.8/12.9/12.10/12.11.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
-[M504](ASSEMBLED_CHARACTER_M504_RESULT.md): defining cases 56–63 pass on final0.186 and equal their
+[M505](ASSEMBLED_CHARACTER_M505_RESULT.md): defining cases 64–67 pass on final0.186 and equal their
 accepted0.167 receipts (0 failure(s) retained). M495/M496 passed 12.3-1/3/6/7/8/9/10.
 M466 owner ruling2026-12-06: counted canonical description order reader class.
 Next major milestone (owner2026-12-07 "proceed with the next major milestone"):
