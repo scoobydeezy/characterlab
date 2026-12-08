@@ -1,0 +1,132 @@
+{
+  "candidate": "0.186",
+  "plan": "34b5b706",
+  "integrity": [
+    {
+      "milestone": "M466",
+      "tests": 5,
+      "commands": 21,
+      "retainedFailures": 2,
+      "log": "7678e90b82ee76f5244b5d961d40135a7519f2735f6a98042611fb7c3e636bdc",
+      "evidence": {
+        "bytes": 1901294,
+        "sha256": "edd614bea3eca93dc1d060d1b0fe6ea61219829615f7bd78c2b2df582e00d090"
+      }
+    },
+    {
+      "milestone": "M507",
+      "tests": 9,
+      "commands": 13,
+      "retainedFailures": 0,
+      "log": "429564c88c1a3943e2f1248b6c7229213409acfba3caf4a1007f0f818065a3ce",
+      "evidence": {
+        "bytes": 757912,
+        "sha256": "fea941062a47d7c91092dd9996dad1eca6870d1e08232b093855f3d373f258e2"
+      }
+    },
+    {
+      "milestone": "M508",
+      "tests": 5,
+      "commands": 13,
+      "retainedFailures": 0,
+      "log": "57da14fa8c65094cbb83071d8c8525ebc248efe8b7b45e5039a942ee3f19f358",
+      "evidence": {
+        "bytes": 157063,
+        "sha256": "7664b03bdbd86b9ba78a19a37eadafe48075a1a12de64eb6e2a0bcdf332e3d1d"
+      }
+    },
+    {
+      "milestone": "M509",
+      "tests": 10,
+      "commands": 12,
+      "retainedFailures": 0,
+      "log": "b350b259a7cf873bbe386b17640eacf33f27dfabcea70db03bf14b50b63f9cd8",
+      "evidence": {
+        "bytes": 171972,
+        "sha256": "9fde2c8d2981da501cd0f9b6819ee18809dc5efd8875999bc636290a8e8cd0d3"
+      }
+    },
+    {
+      "milestone": "M510",
+      "tests": 9,
+      "commands": 12,
+      "retainedFailures": 0,
+      "log": "9c298d7721beffee439a7c92071f10cf50b3c7762ddbb791789cdad0a4d2c674",
+      "evidence": {
+        "bytes": 306270,
+        "sha256": "919a3cc406bc3516617ec9976c5cebe581c7e6b23e07d124cb1669fb8e1cda18"
+      }
+    },
+    {
+      "milestone": "M511",
+      "tests": 4,
+      "commands": 12,
+      "retainedFailures": 0,
+      "log": "8f9f959d9f953d27a5438c8a2d5416a6c18c4cda08236e789144296b4ab8332e",
+      "evidence": {
+        "bytes": 114282,
+        "sha256": "abd0d9ec8773b927f28cc0dcc104704c1ef1d231f831b3b95d3b4968c39e50ad"
+      }
+    },
+    {
+      "milestone": "M512",
+      "tests": 10,
+      "commands": 12,
+      "retainedFailures": 0,
+      "log": "5112260cd2ecebbbb81bbdad63e6a4d51c2741c126e1aa1222ea2b04871790d0",
+      "evidence": {
+        "bytes": 188609,
+        "sha256": "d030d38ed5593ca76383418825cd492b63eead61e01319efa242640453d7ab5d"
+      }
+    },
+    {
+      "milestone": "M513",
+      "tests": 3,
+      "commands": 11,
+      "retainedFailures": 0,
+      "log": "e7b48fb881359482b2ba000afffa984ddee71165cae4235da495e5cc316f20c2",
+      "evidence": {
+        "bytes": 1063680,
+        "sha256": "b80417f0028d194512cd53550792ce6f58665e7093eac61bc71348e27517106b"
+      }
+    },
+    {
+      "milestone": "M514",
+      "tests": 9,
+      "commands": 12,
+      "retainedFailures": 0,
+      "log": "f9e2f5f0b2acdf11c96730d2c6a837f4164da3b333965dd79a6d30c1138bff07",
+      "evidence": {
+        "bytes": 326630,
+        "sha256": "ddfeddc753ba16d169e211ae13eb5adaeaf038befa00f49144616a1c513f0a61"
+      }
+    },
+    {
+      "milestone": "M515",
+      "tests": 2,
+      "commands": 10,
+      "retainedFailures": 0,
+      "log": "202c9e04684dff79adf6b3ecb634de064549a59c39d34d3d73ae491b9ffbd1e9",
+      "evidence": {
+        "bytes": 893,
+        "sha256": "98907c515cb80e52b617f16ba6b39cb8e62b81e39a45c00c6808e0db42fdcdd5"
+      }
+    }
+  ],
+  "cases": {
+    "reserve": 8,
+    "sleep": 20,
+    "intoxication": 20
+  },
+  "clauses": {
+    "12.1-1 equal reserve, different rates": "M507 (M319 fast/slow/no-delivery trajectories)",
+    "12.1-2 constitution separate from adaptation": "M507 (M319 trajectories; compareReserve319)",
+    "12.1-3 delivery sampled before application": "M507 (M319 no-delivery vs fast reasons at41); M466 (M325 earned tolerance consumed by delayed receipts)",
+    "12.1-4 bounded sensing resolution": "M507 (M319 alias41/alias49, fine41)",
+    "12.1-5 no hidden physiology without evidence": "M507 (denied/unavailable), M510 (blind sleep), M514 (blind intoxication), M466 hidden325, M513 masked",
+    "12.1-6 sleep loss and recovery": "M508–M510: all20 M320–M322 sleep cases/52 saves and the inert pair, each equal to accepted0.167",
+    "12.1-7 intoxication and clearance": "M511, M512, M514: all20 M323/M324/M326 intoxication cases/55 saves, each equal to accepted0.167",
+    "12.1-8 earned tolerance and reward privacy": "M466 (tolerance325, continuation325, hidden325, observed zero), M513 (masked, known-zero continuation), M515 (rollback325)"
+  },
+  "retainedFailures": 2
+}
