@@ -1,8 +1,9 @@
 # M498 — final Family12.3 replay: defining cases 08–15
 All 8 original M173 defining cases 08–15 pass unchanged on final0.186, and each equals its
-accepted0.167 receipt in every semantic field. The one final character's early, significant
-experience keeps its meaning against newer use under the reference retention law, and is
-recalled only under the matching cue, with actual consumed use and selected-only history.
+accepted0.167 receipt in every semantic field. In each case the one final character's
+historical and current meaning, what its retention law keeps, and whether the cue recalls it
+match the original specification, with actual consumed use and selected-only history.
+(Wording corrected at M506; the case table and receipts are unchanged.)
 This continues the final Family12.3 series (clauses 2 and 5).
 
 Candidate063bdd726b79bf751d5606ef90334f5343e5854c; plan fedbd7a7; base fedbd7a7.
