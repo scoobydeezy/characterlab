@@ -1,0 +1,94 @@
+{
+  "candidate": "0.186",
+  "plan": "4263a056",
+  "integrity": [
+    {
+      "milestone": "M439",
+      "tests": 5,
+      "commands": 10,
+      "retainedFailures": 0,
+      "log": "015b73c71df0815b056544113f4ab1d3044847142e4036b9556204b4f6d6d9e2",
+      "evidence": [
+        {
+          "file": "ASSEMBLED_CHARACTER_M439_CONFIDENCE_EVIDENCE.json",
+          "bytes": 1394223,
+          "sha256": "64e29053b851d71d685c91e8df1bcf2d8a90db5b4045b0d5d2452fc8952fbd34"
+        }
+      ]
+    },
+    {
+      "milestone": "M521",
+      "tests": 5,
+      "commands": 13,
+      "retainedFailures": 0,
+      "log": "dd82e397b59cb115d8da86481c82f3ec5c24daa866617b3abc35b21247da281a",
+      "evidence": [
+        {
+          "file": "ASSEMBLED_CHARACTER_M521_CAUSAL_EVIDENCE.json",
+          "bytes": 1516648,
+          "sha256": "4b0e15572eb83fec28f8312252fe220aa9341d69286dae730c1ecaf529a94382"
+        }
+      ]
+    },
+    {
+      "milestone": "M522",
+      "tests": 4,
+      "commands": 12,
+      "retainedFailures": 0,
+      "log": "eccf5ce04150eda5990fcf380b4f8b3fe66cdbd68a378f9e7173c29ff35c7149",
+      "evidence": [
+        {
+          "file": "ASSEMBLED_CHARACTER_M522_EXPECTATION_EVIDENCE.json",
+          "bytes": 2079580,
+          "sha256": "2d8ae3037a777bf82fb419070dfa950636b435fae1968b290fd648ff44d9bd4f"
+        }
+      ]
+    },
+    {
+      "milestone": "M523",
+      "tests": 5,
+      "commands": 13,
+      "retainedFailures": 0,
+      "log": "a8337afc6c3c629faf37e37092706df003688c1c861fe8a03d98fd4635081bf0",
+      "evidence": [
+        {
+          "file": "ASSEMBLED_CHARACTER_M523_CONTROL_EVIDENCE.json",
+          "bytes": 393689,
+          "sha256": "5280821a6f27151d0bce5e0bcbe16a09af14c485b94769eec0e172de23df3933"
+        }
+      ]
+    }
+  ],
+  "correspondence": {
+    "causal": {
+      "parts": 11,
+      "rows": 4121,
+      "strict": 0,
+      "order": 0
+    },
+    "expectation": {
+      "parts": 9,
+      "rows": 5362,
+      "strict": 0,
+      "order": 0
+    },
+    "control": {
+      "parts": 7,
+      "rows": 1178,
+      "strict": 0,
+      "order": 0
+    }
+  },
+  "clauses": {
+    "12.4-1 uncertain but approximately correct belief": "M439 (M336 accurate report: mean0/confidence1/2; unknown absent, not zero)",
+    "12.4-2 confidently wrong belief": "M439 (M336 eight misleading claims: mean1/confidence8/9 reaching actual appraisal and execution)",
+    "12.4-3 contradictory evidence": "M439 (M336 later contradiction: 8/17 with17/18; denied/no-opportunity retain 8/9; 17 formula prefixes)",
+    "12.4-4 hidden cause": "M521 (M337 hidden obstruction changes actual Blocked/Applied while safe reports, expression and recipient knowledge stay equal)",
+    "12.4-5 mistaken attribution": "M521 (M337 explanation1/10 from available evidence, delivered at6; unknown cause and not-failure give none)",
+    "12.4-6 repeated prediction error": "M522 (M338 errors1,1/2,1/4 give expectations1/2,3/4,7/8; report7/8 differs from1)",
+    "12.4-7 learning specific action-outcome contingency": "M522 (M338 separate A/B histories; B-only outcomes leave A at7/8)",
+    "12.4-8 reduced perceived controllability": "M523 (M339 learned control1->0: U0->119/200, situation reason0->3, probability25/72->7/9; unknown Unavailable)",
+    "12.4-9 evidence later correcting prior attribution": "M521 (M337 later evidence corrects1/10 to9/10, delivered at8; recipient holds both; denied keeps1/10)"
+  },
+  "retainedFailures": 0
+}
