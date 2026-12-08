@@ -1,10 +1,10 @@
-# Current work — M519 final Family12.2 replay: goal item, criterion and route (M333, M334)
+# Current work — M520 final Family12.2 acceptance
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus21/21; final families12.1/12.3/12.5/12.6/12.8/12.9/12.10/12.11.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
-[M518](ASSEMBLED_CHARACTER_M518_RESULT.md): M329 acquired motives pass on final0.186 and equal accepted
-M329 (one correspondence classification failure retained, corrected). M517: M327/M328.
+[M519](ASSEMBLED_CHARACTER_M519_RESULT.md): M333 goal item/criterion and M334 route pass on final0.186
+and equal accepted M333/M334 (two classification failures retained). M518: M329.
 M466 owner ruling2026-12-06: counted canonical description order reader class.
 Next major milestone (owner2026-12-07 "proceed with the next major milestone"):
 definition-of-assembled condition8 needs every family on the final candidate.
@@ -21,22 +21,17 @@ saved diagnoses. Run Vitest from an upper-case C:/ cwd (see M455).
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
 ## Bounded card (before code)
-Third Family12.2 final package (clause 6 goal mappings). Capabilities on final0.186:
-(1) M333 item: goal fulfillment follows actual execution and permitted evidence across
-seven cases (capable, incompetent, obstructed, denied, hidden incompetent/obstructed,
-external), matching the original Campaign3 goal-strategy model; rollback/repeat/
-continuation exact; (2) M333 criterion: criterion sensing settles the goal from permitted
-observations (external, hidden, absent, false, adoption), with privacy and continuation;
-(3) M334 route: one goal survives route changes across eight cases with privacy,
-preservation and continuation.
-New src/test/assembledGoalItemFinal/CriterionFinal/GoalRouteFinal.test.ts are generated
-from the carry tests: each0.167 current fixture passes through finalHabit; assertions
-unchanged; the criterion test reuses the final M519 item external record; evidence goes to
-ASSEMBLED_CHARACTER_M519_ITEM/CRITERION/ROUTE_EVIDENCE.json. correspondence519 compares
-every record with accepted M333/M334: trios through the shared reader, checkpoints as
-saves, state4 and the candidate-independent Campaign3 originals byte-exact; any other
-block fails as unclassified. Failures retained and diagnosed. RO010/015/020 as M466.
-Budget: 1800s, 600s per check (M333 ~305s, M334 ~260s). Checks serial: types; goal333i;
-correspondence519 item; goal333c; correspondence519 criterion; goal334; correspondence519
-route; preservation; boundaries/evidence/research; staged/git-size.
-Done: goal333i, goal333c, goal334 and the three correspondence519 checks pass on0.186.
+Family12.2 final acceptance (finite receipt review, no simulation), as M516 for 12.1.
+New src/test/assembledNeedFinalAcceptance.test.ts reads the M507, M467–M469 and
+M517–M519 logs and evidence (archives where gitignored, checked against their hash):
+every named final test shows passing and each package's last logged command passed;
+M507's eight M319 profiles correspond; M467–M469 correspondence covers M330's11, M331's5
+and M332's7 (all22 alternatives); M517–M519 correspondence517/518/519 records pass with
+their counted classes (M518's byte-identical0.159 control; ruled description order).
+It maps clauses 12.2-1..6 to their final evidence and writes
+ASSEMBLED_CHARACTER_M520_EVIDENCE.json. Register: F-12.2 row becomes ACCEPTED
+(final0.186); line30 reads 12.2@0.186 M520 (0.167 M335; 0.155 M251). A failed review is
+retained and diagnosed; no criterion changes. RO010/015/020 as M466.
+Budget: 1800s, 600s per check; <0.1MiB evidence. Checks serial: types; acceptance520;
+preservation; boundaries/evidence/research; staged/git-size.
+Done: acceptance520 passes and the register records Family12.2 accepted on final0.186.
