@@ -1,10 +1,10 @@
-# Current work — M517 final Family12.2 replay: Need and priority (M327, M328)
+# Current work — M518 final Family12.2 replay: acquired motives (M329)
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus21/21; final families12.1/12.3/12.5/12.6/12.8/12.9/12.10/12.11.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
-[M516](ASSEMBLED_CHARACTER_M516_RESULT.md): all eight Family12.1 clauses accepted on final0.186 from M466
-and M507–M515 (20 sleep and 20 intoxication cases equal their accepted0.167 records).
+[M517](ASSEMBLED_CHARACTER_M517_RESULT.md): M327 Need and M328 priority pass on final0.186 and equal
+accepted M327/M328 (no failure). M516 accepted Family12.1 on final0.186.
 M466 owner ruling2026-12-06: counted canonical description order reader class.
 Next major milestone (owner2026-12-07 "proceed with the next major milestone"):
 definition-of-assembled condition8 needs every family on the final candidate.
@@ -21,21 +21,20 @@ saved diagnoses. Run Vitest from an upper-case C:/ cwd (see M455).
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
 ## Bounded card (before code)
-First Family12.2 final package. Capabilities on final0.186: (1) M327: direct Need acts
-without task adoption (pressure49/60, two Need reasons, P1/2 each); independent grounds
-combine and change actual probabilities; positive pressure without a response gives no
-Reason; zero/unknown/alias boundaries, privacy, rollback and continuation to101 hold;
-(2) M328: four importance/urgency histories keep importance while urgency changes, all
-24 live decisions consumed; zero/absent/denied/gap boundaries and repeat/restore hold.
-New src/test/assembledNeedFinal.test.ts and assembledPriorityFinal.test.ts are generated
-from the M327/M328 carry tests: the 0.167 fixture is passed through finalHabit; only
-version-identity assertions change (rules0.167→0.186); evidence goes to
-ASSEMBLED_CHARACTER_M517_NEED/PRIORITY_EVIDENCE.json; the original M245/M270/M267
-comparisons stay. Added correspondence517: every non-block value equals accepted M327/M328
-except identity hashes; state/outputs/trace blocks and saves read by the shared
-final-save reader (M454/M466 rules). Any failure is retained and diagnosed; a behavioral
-change stops for escalation. RO010/015/020 as M466.
-Budget: 1800s, 600s per check (M327 ~161s, M328 ~556s); <1MiB evidence. Checks serial:
-types; need327; priority328 four; priority328 (boundaries|repeat); correspondence517;
-preservation; boundaries/evidence/research; staged/git-size.
-Done: need327, priority328 and correspondence517 pass on0.186.
+Second Family12.2 final package (clause 5). Capabilities on final0.186: acquired motives
+from ten histories reach one decision with their grounds and coverage; controls classify
+the negative history (current execution's permitted receipt consumed at8: 101/144 vs
+43/144) and keep evidence boundaries; repeat and save6 continue exactly; rollback,
+admission and joint scalar receiving hold.
+New src/test/assembledAcquiredFinal.test.ts is generated from assembledAcquiredCarry.test.ts
+as M517 did for priority: the positive0.167 lift passes through finalHabit, keeping the
+original prior its gate reads; the negative159 control stays on0.159 as originally (a
+candidate-independent historical control); assertions unchanged; the original M246/M267
+comparisons stay; evidence goes to ASSEMBLED_CHARACTER_M518_ACQUIRED_EVIDENCE.json.
+correspondence518 compares every record with accepted M329 through the shared final-save
+reader. Any failure is retained and diagnosed; a behavioral change stops for escalation.
+RO010/015/020 as M466.
+Budget: 1800s, 600s per check (M329 ~736s); ~2MiB evidence (archived). Checks serial:
+types; acquired329 primary; controls; (repeat|rollback); correspondence518; preservation;
+boundaries/evidence/research; staged/git-size.
+Done: the acquired329 gates and correspondence518 pass on0.186.
