@@ -1,10 +1,10 @@
-# Current work — M508 final Family12.1 replay: sleep seed0 (M320 role)
+# Current work — M509 final Family12.1 replay: sleep seeds1–3 (M321 role)
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus21/21; final families12.3/12.5/12.6/12.8/12.9/12.10/12.11.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
-[M507](ASSEMBLED_CHARACTER_M507_RESULT.md): M319 reserve/sensing (12.1-1..5) pass on final0.186 and equal
-accepted M319 (no failure). M506 accepted Family12.3 on final0.186.
+[M508](ASSEMBLED_CHARACTER_M508_RESULT.md): M320 sleep seed0 cases, inert pair and compareMain320 pass
+on final0.186 and equal accepted M320 (no failure). M507 replayed M319 reserve/sensing.
 M466 owner ruling2026-12-06: counted canonical description order reader class.
 Next major milestone (owner2026-12-07 "proceed with the next major milestone"):
 definition-of-assembled condition8 needs every family on the final candidate.
@@ -22,20 +22,16 @@ saved diagnoses. Run Vitest from an upper-case C:/ cwd (see M455).
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
 ## Bounded card (before code)
-Second Family12.1 final package. Capabilities on final0.186: (1) at seed0, deprived
-sleep lowers control capacity (950 rested vs700) and removes inhibition, so the drug
-option returns with p1/2; (2) recovery restores inhibition by9 while acquired history,
-journal, formation and goal stay equal to rested; (3) a blocked opportunity leaves a
-rested character withholding, with whole safe views equal (inert pair).
-New src/test/assembledSleepFinal.test.ts is generated from assembledSleepCarry.test.ts:
-every run uses finalHabit(the exact0.167 sleep fixture); packages M508/M509/M510 take
-the M320/M321/M322 roles (CHARACTER_MEMORY_PACKAGE); evidence goes to
-ASSEMBLED_CHARACTER_M508_EVIDENCE.json; every assertion is unchanged, including the
-M220/M272 receiving comparisons. Added correspondence: each case's input, every
-receiving row field, physical results, closure, terminal clock and prefix instants equal
-its accepted M320 record. Any failure is retained and diagnosed; a behavioral change
-stops for escalation. RO010/015/020 as M466.
-Budget: 1800s, 600s per check (M320 ~1280s); ~0.2MiB evidence. Checks serial: types;
-Full/Rested/0; Full/Deprived/0; Full/Recovered/0; inertSleep320; compareMain320;
+Third Family12.1 final package. Capability on final0.186: at seeds1–3 the same sleep
+control holds: deprived sleep lowers control capacity and removes inhibition so the drug
+option returns with p1/2; recovery restores inhibition while acquired history and journal
+stay equal to rested. compareMain321 joins M508 (seed0) with these nine cases.
+Same test assembledSleepFinal.test.ts in the M321 role (CHARACTER_MEMORY_PACKAGE=M509);
+evidence goes to ASSEMBLED_CHARACTER_M509_EVIDENCE.json; every assertion is unchanged,
+and each case's input, receiving rows, physical results, closure, terminal clock and
+prefix instants must equal its accepted M321 record. Any failure is retained and
+diagnosed; a behavioral change stops for escalation. RO010/015/020 as M466.
+Budget: 1800s, 600s per check (M321 ~1414s); ~0.4MiB evidence. Checks serial: types;
+Full/(Rested|Deprived|Recovered)/1; the same for seeds2 and3; compareMain321;
 preservation; boundaries/evidence/research; staged/git-size.
-Done: the three seed0 cases, the inert pair and compareMain320 pass on0.186 and correspond.
+Done: the nine seed1–3 cases and compareMain321 pass on0.186 and correspond.
