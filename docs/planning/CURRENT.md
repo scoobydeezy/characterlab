@@ -1,10 +1,10 @@
-# Current work — M515 final Family12.1 replay: reward persistence and rollback (M325)
+# Current work — M516 final Family12.1 acceptance
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus21/21; final families12.3/12.5/12.6/12.8/12.9/12.10/12.11.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
-[M514](ASSEMBLED_CHARACTER_M514_RESULT.md): M326 intoxication controls and the full gate (20/55) pass
-on final0.186 and equal accepted M326 (no failure); clause 7 replayed (M511–M514).
+[M515](ASSEMBLED_CHARACTER_M515_RESULT.md): M325 rollback325 passes on final0.186 and equals accepted
+M325 (no failure). M514 closed clause 7 (intoxication, 20/55).
 M466 owner ruling2026-12-06: counted canonical description order reader class.
 Next major milestone (owner2026-12-07 "proceed with the next major milestone"):
 definition-of-assembled condition8 needs every family on the final candidate.
@@ -23,19 +23,18 @@ saved diagnoses. Run Vitest from an upper-case C:/ cwd (see M455).
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
 ## Bounded card (before code)
-Ninth Family12.1 final package (clause 8 persistence, cited by M326, not replayed final).
-Capability on final0.186: the one character's masked-reward run repeats exactly at9,
-a prepared save restores and completes 9→10 exactly, phase124 rollback returns to the
-prior save, and closed numeric/observed reward and habit-observation versions reject
-the wrong version.
-New src/test/assembledRewardRollbackFinal.test.ts is generated from
-assembledRewardRollbackCarry.test.ts: the cohort fixture is finalHabit(the exact0.167
-fixture); evidence goes to ASSEMBLED_CHARACTER_M515_EVIDENCE.json; every assertion is
-unchanged (registry slot57 is unchanged: the new slots are appended).
-correspondence515 compares pass/rollback/closedVersions with accepted M325 rollback
-evidence; repeat/next save hashes are version identity. Any failure is retained and
-diagnosed; a behavioral change stops for escalation. RO010/015/020 as M466.
-Budget: 1800s, 600s per check (M325 rollback ~232s); <0.01MiB evidence. Checks serial:
-types; rollback325; correspondence515; preservation; boundaries/evidence/research;
-staged/git-size.
-Done: rollback325 and correspondence515 pass on0.186.
+Family12.1 final acceptance (finite receipt review, no simulation), as M506 for 12.3.
+New src/test/assembledEmbodimentFinalAcceptance.test.ts reads the M466 and M507–M515
+logs and evidence (archives where gitignored, checked against their hash): every named
+final test shows passing; the last logged command of each package passed; M507's eight
+profiles correspond with M319; the 20 sleep and 20 intoxication cases each appear once
+and equal their accepted0.167 records; the full gates (20/52, 20/55, five models)
+retain M508/M509 and M511/M512 by hash; the intoxication gate's reward reference is the
+M513 evidence hash; M513/M515 correspondence and M466's m325 records exist. It maps
+clauses 12.1-1..8 to their final evidence and writes ASSEMBLED_CHARACTER_M516_EVIDENCE.json.
+Register: F-12.1 row becomes ACCEPTED (final0.186) and line30 reads
+12.1@0.186 M516 (0.167 M326; 0.144 M220). A failed review is retained and diagnosed;
+no criterion changes. RO010/015/020 as M466.
+Budget: 1800s, 600s per check; <0.1MiB evidence. Checks serial: types; acceptance516;
+preservation; boundaries/evidence/research; staged/git-size.
+Done: acceptance516 passes and the register records Family12.1 accepted on final0.186.
