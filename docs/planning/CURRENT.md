@@ -20,14 +20,18 @@ competitors and saved diagnoses. Run Vitest from an upper-case C:/ cwd (see M455
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
 ## Bounded card (before code)
-Family12.3 final defining batch. Capability on final0.186: the original defining
-cases 64–67 (M173 specs, as ported by M298), with the same assertions and
-accepted0.167 receipt correspondence as M497, on the same generated test
-assembledDefiningFinalReplay.test.ts (CHARACTER_MEMORY_PACKAGE=505; receipts to
-ASSEMBLED_CHARACTER_M505_CASES.json). No source change. Any failure is retained and
-diagnosed; a behavioral change stops for escalation.
-RO005/006/007/009/010/017/019/020/021/022 as M310.
-Budget: 1800s, 600s per check (M497: 141–180s per case, ~360s per pair);
-receipts ~40KiB. Checks serial: types; cases (64|65), (66|67); preservation;
+Last Family12.3 final package: finite receipt review only, no simulation. New
+assembledMemoryFinalAcceptance.test.ts reads M428 and M495–M505. Integrity: each
+package's last logged command passed and retained failures are counted; M428/M495/M496
+logs show every named original test passing (M175/M296 four, M174 nine, M176 three,
+M172 two); M497–M505 receipts carry063bdd72/0.186, cover cases00–67 exactly once, each
+with the accepted0.167 correspondence and clock5001; law counts SignificanceFirst56 and
+SharedProtection/UseOnly/AgeOnly4 each, rehearsal12, retained-but-unselected10 (as
+M310). Clause map: 1/3/6/7/8/10 M495, 9 M496, 4 M428, 2 M497–505+M496, 5 M428+M497–505
++M496. Then reconciliation: F-12.3 ACCEPTED (final0.186), 12.3@0.186 M506 (0.167 M310).
+M497/M498 result wording corrected: the opening sentence claimed every case keeps its
+meaning, but some cases end with current meaning unavailable; the case tables were right.
+A failing draft assertion is retained and corrected only to the named receipt field.
+Budget: 1800s, 600s per check (~150s). Checks serial: types; acceptance; preservation;
 boundaries/evidence/research; staged/git-size.
-Done: cases 64–67 pass on0.186 and equal their accepted0.167 receipts.
+Done: acceptance506 passes and F-12.3 is ACCEPTED (final0.186).
