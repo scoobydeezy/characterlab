@@ -1,10 +1,10 @@
-# Current work — M512 final Family12.1 replay: intoxication seeds1–3 (M324 role)
+# Current work — M513 final Family12.1 replay: masked and known-zero reward (M325)
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus21/21; final families12.3/12.5/12.6/12.8/12.9/12.10/12.11.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
-[M511](ASSEMBLED_CHARACTER_M511_RESULT.md): M323 intoxication seed0 and compareMain323 pass on
-final0.186 and equal accepted M323 (no failure). M510 closed clause 6 (sleep, 20/52).
+[M512](ASSEMBLED_CHARACTER_M512_RESULT.md): M324 intoxication seeds1–3 and compareMain324 pass on
+final0.186 and equal accepted M324 (no failure). M511 replayed M323 seed0.
 M466 owner ruling2026-12-06: counted canonical description order reader class.
 Next major milestone (owner2026-12-07 "proceed with the next major milestone"):
 definition-of-assembled condition8 needs every family on the final candidate.
@@ -22,16 +22,20 @@ saved diagnoses. Run Vitest from an upper-case C:/ cwd (see M455).
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
 ## Bounded card (before code)
-Sixth Family12.1 final package (clause 7, main seeds). Capability on final0.186: at
-seeds1–3 perceived intoxication weakens inhibition as at seed0 while learned reward and
-protective history stay fixed; slow clearance leaves the drug option open longer than
-fast. compareMain324 joins these nine cases with the retained M511 seed0 evidence.
-Same test assembledIntoxicationFinal.test.ts in the M324 role
-(CHARACTER_MEMORY_PACKAGE=M512); evidence goes to ASSEMBLED_CHARACTER_M512_EVIDENCE.json;
-every assertion is unchanged, and each case must equal its accepted M324 record (input,
-receiving rows, physical, closure, terminal clock, prefix instants). Any failure is
-retained and diagnosed; a behavioral change stops for escalation. RO010/015/020 as M466.
-Budget: 1800s, 600s per check (M324 ~1380s); ~0.3MiB evidence. Checks serial: types;
-Full/(Sober|Slow|Fast)/1; the same for seeds2 and3; compareMain324; preservation;
+Seventh Family12.1 final package (clause 8 reward gates M466 left to 12.1). Capabilities
+on final0.186: (1) masked reward: when reward evidence is masked the character learns
+nothing from it, the whole observer view and learned state stay equal, and the private
+applied reward stays blocked; sober and slow masked runs keep the original mapping,
+learning and physical results; (2) known-zero continuation: a known zero reward is
+learned from, and the run continues exactly from its checkpoint (full state, outputs and
+trace save equal, same clocks). Observed zero passed final at M466 and is not rerun.
+New src/test/assembledRewardMaskedFinal.test.ts is generated (gen513) from
+assembledRewardCarry.test.ts, cutting the observed-zero test: every run uses
+finalHabit(the exact0.167 fixture); evidence goes to ASSEMBLED_CHARACTER_M513_EVIDENCE.json;
+every assertion is unchanged; correspondence513 compares the masked, masked-sober/slow and
+zero-continuation records with accepted M325. Any failure is retained with a snapshot and
+diagnosed; a behavioral change stops for escalation. RO010/015/020 as M466.
+Budget: 1800s, 600s per check (M325 masked ~214s, known-zero ~275s); ~0.3MiB evidence.
+Checks serial: types; masked; known-zero; correspondence513; preservation;
 boundaries/evidence/research; staged/git-size.
-Done: the nine seed1–3 cases and compareMain324 pass on0.186 and correspond.
+Done: masked, known-zero and correspondence513 pass on0.186.

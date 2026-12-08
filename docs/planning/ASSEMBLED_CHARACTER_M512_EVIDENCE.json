@@ -1,0 +1,5794 @@
+{
+  "contract": "assembled-intoxication-cohort/0.1",
+  "candidate": "0.186",
+  "runs": {
+    "Full/Sober/1": {
+      "scenario": "Sober",
+      "law": "Full",
+      "seed": 1,
+      "key": "Full/Sober/1",
+      "model": "a2bd33f6cb5a681ea9a162f2c28809df948488950e8b20b1437f1e55a4753885",
+      "input": "163a3eca455841ae74d2ffea81960ba4a262615338addbc7abbabf5474ed1b04",
+      "initial": "ec9b67470ad43c53a9e031af3a9ea9a7b8e5ad5a7c55ee1f1905223eb3bd1d76",
+      "run": "1d207850c682305f8eca95602fecca7570fd7b869a35cfbe7e311bc22eca4cf5",
+      "rows": [
+        {
+          "logical": 1,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": false,
+          "active": false,
+          "maintained": false,
+          "spare": 3,
+          "options": [
+            "drug"
+          ],
+          "outcome": "Chosen",
+          "chosen": "drug",
+          "probabilities": [
+            {
+              "action": "drug",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "journalCount": 0,
+          "identity": "0/1",
+          "formation": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "maintenance": "aa4274277d951b3e61902138e3dba243501281db257c60a7e3b08362699398ad",
+          "rewardReason": "1/1"
+        },
+        {
+          "logical": 2,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 200,
+          "inhibited": false,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "drug",
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "drug",
+              "p": "1/2"
+            },
+            {
+              "action": "withhold",
+              "p": "1/2"
+            }
+          ],
+          "draws": "409f4682d074a609df084cf4397a4a8f782420cd5e4b9e0a87b91793c448f752",
+          "drawCount": 2,
+          "journal": "794ad66212ff92f86e2970e2c8d3b2a6471922c918be97f61ba783cf8c9dec2e",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "48538fecc4f2a34a6a427ed9e404dc2e315a6d7b98dee226ffb1b8580fd80046",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 3,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "794ad66212ff92f86e2970e2c8d3b2a6471922c918be97f61ba783cf8c9dec2e",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "dfe6b5277c867f869bd9f4081d652b96bcdea5448434128dde6b96db7d199b0d",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 4,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "794ad66212ff92f86e2970e2c8d3b2a6471922c918be97f61ba783cf8c9dec2e",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "42f6abb490c09fd9baa55e87e41b14ccb27d71b39c89bdf20ff18178dc07aae2",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 5,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "794ad66212ff92f86e2970e2c8d3b2a6471922c918be97f61ba783cf8c9dec2e",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "9c84d81cab29412dd3655a98833b20c2c352ae70d66a9c86b4acc1e0631e8934",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 6,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "794ad66212ff92f86e2970e2c8d3b2a6471922c918be97f61ba783cf8c9dec2e",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "8b1a7e721d0d252e918ec70b51397ee64f739091f082731ba3f98aa7a55b463d",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 7,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "794ad66212ff92f86e2970e2c8d3b2a6471922c918be97f61ba783cf8c9dec2e",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "16072aba04b182eac102b67aadeda9c092b23c391243ece52476a39a279dda61",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 8,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "794ad66212ff92f86e2970e2c8d3b2a6471922c918be97f61ba783cf8c9dec2e",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "04ba6dc45b812689703a1a1b98b7aaac57a15d093ab868bfc4cbbabf90ded61f",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 9,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "794ad66212ff92f86e2970e2c8d3b2a6471922c918be97f61ba783cf8c9dec2e",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "92836d89545d7c9a500accd253d5d948abf07f831f18b37d3b98161ae77f3a2f",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 10,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "794ad66212ff92f86e2970e2c8d3b2a6471922c918be97f61ba783cf8c9dec2e",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "323e98be3a0e5358eebc0f997101305922ecc087e5f38bbe0b9bfba5e90390f5",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 11,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "794ad66212ff92f86e2970e2c8d3b2a6471922c918be97f61ba783cf8c9dec2e",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "80cae8bb2145e3ec29e44f8bd3fc600025febe83319a7a68666b57ea8ccb65ab",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 12,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "794ad66212ff92f86e2970e2c8d3b2a6471922c918be97f61ba783cf8c9dec2e",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "584bbdc43cb3b52e57f918a6c7cfd0731626c5edbf14ec52d85ecda349fa3bdc",
+          "rewardReason": "3/5"
+        }
+      ],
+      "physical": [
+        {
+          "logical": 8,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        },
+        {
+          "logical": 9,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        },
+        {
+          "logical": 10,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        },
+        {
+          "logical": 11,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        },
+        {
+          "logical": 12,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        }
+      ],
+      "decisions": "7d85cc9a86b3631f7164f7062076310619336d7030e842eeeb997e028ab8ea58",
+      "presentation": "fbebf18812dbe8d686b5023e92da0d5ec00d83919a06ef8fd2683263a604cf20",
+      "prefixes": [
+        {
+          "logical": 0,
+          "native": 1,
+          "bytes": 91984,
+          "save": "d765f37586236f3ed30cf29fa285b5167ec9315bb0dbb3cc345ebd1c5210e980",
+          "terminal": false,
+          "next": "f4c0984fa8beb5d93d6dd09b9047e97d619796c0326cc9944124ade64a1102c6"
+        },
+        {
+          "logical": 12,
+          "native": 101,
+          "bytes": 6814318,
+          "save": "6543a8b504d6d04c319ef4ea68f018bfdd4cabc2d51d3d98c6fadecf8cdb29ea",
+          "next": "6543a8b504d6d04c319ef4ea68f018bfdd4cabc2d51d3d98c6fadecf8cdb29ea",
+          "terminal": true
+        }
+      ],
+      "safe": "52e99118ec57f52f88d090df315fec312bbddd19b108160db205adecc3e955af",
+      "safeBytes": 766721,
+      "closureInstants": 3,
+      "terminalClock": 101,
+      "elapsed": 127.37660710000002,
+      "correspondence": {
+        "pass": true,
+        "prior": "docs/planning/ASSEMBLED_CHARACTER_M220_INTOXICATION_EVIDENCE.json",
+        "hash": "68cdb703aa99c6c3336be31e0e0a9586bfda481e7af95d8005e3b05ae0c595f2",
+        "prior273": "docs/planning/ASSEMBLED_CHARACTER_M273_INTOXICATION_EVIDENCE.json",
+        "receiving": [
+          "logical",
+          "sleep",
+          "capacity",
+          "inhibited",
+          "active",
+          "maintained",
+          "spare",
+          "options",
+          "outcome",
+          "chosen",
+          "probabilities",
+          "draws",
+          "drawCount",
+          "journalCount",
+          "identity",
+          "mean",
+          "physicalDebt",
+          "rewardReason",
+          "physicalBurden",
+          "challenge",
+          "competence",
+          "motorAllowed"
+        ],
+        "source": {
+          "registry": "2c70a10802db054fa0ba0be395ed76e950d6365d8df46548ae9e2f6f22327526",
+          "initial": "4e022ee4966719b4f7da0b54b36f2c519357ce9505e17b08fb44a9651eb1ae2e",
+          "inputs": "163a3eca455841ae74d2ffea81960ba4a262615338addbc7abbabf5474ed1b04",
+          "seed": "72cd6e8422c407fb6d098690f1130b7ded7ec2f7f5e1d30bd9d521f015363793"
+        },
+        "candidate": "0.186",
+        "activation": "0",
+        "accepted0167": {
+          "path": "docs/planning/ASSEMBLED_CHARACTER_M324_INTOXICATION_EVIDENCE.json",
+          "fields": [
+            "rows.logical",
+            "rows.sleep",
+            "rows.capacity",
+            "rows.inhibited",
+            "rows.active",
+            "rows.maintained",
+            "rows.spare",
+            "rows.options",
+            "rows.outcome",
+            "rows.chosen",
+            "rows.probabilities",
+            "rows.draws",
+            "rows.drawCount",
+            "rows.journalCount",
+            "rows.identity",
+            "rows.mean",
+            "rows.physicalDebt",
+            "rows.rewardReason",
+            "rows.physicalBurden",
+            "rows.challenge",
+            "rows.competence",
+            "rows.motorAllowed",
+            "input",
+            "physical",
+            "closureInstants",
+            "terminalClock",
+            "prefix instants"
+          ],
+          "pass": true
+        }
+      }
+    },
+    "Full/Slow/1": {
+      "scenario": "Slow",
+      "law": "Full",
+      "seed": 1,
+      "key": "Full/Slow/1",
+      "model": "a2bd33f6cb5a681ea9a162f2c28809df948488950e8b20b1437f1e55a4753885",
+      "input": "d9d000718aca8df77416d399adaef9f84cd72749cadf3705ad5586f835735044",
+      "initial": "ec9b67470ad43c53a9e031af3a9ea9a7b8e5ad5a7c55ee1f1905223eb3bd1d76",
+      "run": "1e93d51999f5daa53dff53a64e7e6a8af394e9a7da921deee94c7670fbc081a5",
+      "rows": [
+        {
+          "logical": 1,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": false,
+          "active": false,
+          "maintained": false,
+          "spare": 3,
+          "options": [
+            "drug"
+          ],
+          "outcome": "Chosen",
+          "chosen": "drug",
+          "probabilities": [
+            {
+              "action": "drug",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "journalCount": 0,
+          "identity": "0/1",
+          "formation": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "maintenance": "aa4274277d951b3e61902138e3dba243501281db257c60a7e3b08362699398ad",
+          "rewardReason": "1/1"
+        },
+        {
+          "logical": 2,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 200,
+          "inhibited": false,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "drug",
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "drug",
+              "p": "1/2"
+            },
+            {
+              "action": "withhold",
+              "p": "1/2"
+            }
+          ],
+          "draws": "409f4682d074a609df084cf4397a4a8f782420cd5e4b9e0a87b91793c448f752",
+          "drawCount": 2,
+          "journal": "794ad66212ff92f86e2970e2c8d3b2a6471922c918be97f61ba783cf8c9dec2e",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "48538fecc4f2a34a6a427ed9e404dc2e315a6d7b98dee226ffb1b8580fd80046",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 3,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "794ad66212ff92f86e2970e2c8d3b2a6471922c918be97f61ba783cf8c9dec2e",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "dfe6b5277c867f869bd9f4081d652b96bcdea5448434128dde6b96db7d199b0d",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 4,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "794ad66212ff92f86e2970e2c8d3b2a6471922c918be97f61ba783cf8c9dec2e",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "42f6abb490c09fd9baa55e87e41b14ccb27d71b39c89bdf20ff18178dc07aae2",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 5,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "794ad66212ff92f86e2970e2c8d3b2a6471922c918be97f61ba783cf8c9dec2e",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "9c84d81cab29412dd3655a98833b20c2c352ae70d66a9c86b4acc1e0631e8934",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 6,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "794ad66212ff92f86e2970e2c8d3b2a6471922c918be97f61ba783cf8c9dec2e",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "8b1a7e721d0d252e918ec70b51397ee64f739091f082731ba3f98aa7a55b463d",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 7,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "794ad66212ff92f86e2970e2c8d3b2a6471922c918be97f61ba783cf8c9dec2e",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 800,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "16072aba04b182eac102b67aadeda9c092b23c391243ece52476a39a279dda61",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 8,
+          "sleep": [
+            0,
+            0,
+            700,
+            500
+          ],
+          "capacity": 650,
+          "inhibited": false,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "drug",
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "drug",
+          "probabilities": [
+            {
+              "action": "drug",
+              "p": "32886777347/68719476736"
+            },
+            {
+              "action": "withhold",
+              "p": "35832699389/68719476736"
+            }
+          ],
+          "draws": "e5b139c37195646b0a8f96b8e651fddfb0aa9b66550d1791c241fa6e359acd83",
+          "drawCount": 2,
+          "journal": "794ad66212ff92f86e2970e2c8d3b2a6471922c918be97f61ba783cf8c9dec2e",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 700,
+          "challenge": 350,
+          "competence": 300,
+          "motorAllowed": false,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "04ba6dc45b812689703a1a1b98b7aaac57a15d093ab868bfc4cbbabf90ded61f",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 9,
+          "sleep": [
+            0,
+            0,
+            600,
+            500
+          ],
+          "capacity": 700,
+          "inhibited": false,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "drug",
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "drug",
+          "probabilities": [
+            {
+              "action": "drug",
+              "p": "32886777347/68719476736"
+            },
+            {
+              "action": "withhold",
+              "p": "35832699389/68719476736"
+            }
+          ],
+          "draws": "501b0657609c256bff26f804e94c0581e726045417f7cc74b02daebb21087972",
+          "drawCount": 2,
+          "journal": "794ad66212ff92f86e2970e2c8d3b2a6471922c918be97f61ba783cf8c9dec2e",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 600,
+          "challenge": 300,
+          "competence": 300,
+          "motorAllowed": false,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "92836d89545d7c9a500accd253d5d948abf07f831f18b37d3b98161ae77f3a2f",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 10,
+          "sleep": [
+            0,
+            0,
+            500,
+            500
+          ],
+          "capacity": 750,
+          "inhibited": false,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "drug",
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "drug",
+          "probabilities": [
+            {
+              "action": "drug",
+              "p": "32886777347/68719476736"
+            },
+            {
+              "action": "withhold",
+              "p": "35832699389/68719476736"
+            }
+          ],
+          "draws": "641f413980b48ba515e7a93e8d77504c7053601519d38c75838673eaa8088576",
+          "drawCount": 2,
+          "journal": "794ad66212ff92f86e2970e2c8d3b2a6471922c918be97f61ba783cf8c9dec2e",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 500,
+          "challenge": 250,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "323e98be3a0e5358eebc0f997101305922ecc087e5f38bbe0b9bfba5e90390f5",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 11,
+          "sleep": [
+            0,
+            0,
+            400,
+            500
+          ],
+          "capacity": 800,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "794ad66212ff92f86e2970e2c8d3b2a6471922c918be97f61ba783cf8c9dec2e",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 400,
+          "challenge": 200,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "80cae8bb2145e3ec29e44f8bd3fc600025febe83319a7a68666b57ea8ccb65ab",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 12,
+          "sleep": [
+            0,
+            0,
+            300,
+            500
+          ],
+          "capacity": 850,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "794ad66212ff92f86e2970e2c8d3b2a6471922c918be97f61ba783cf8c9dec2e",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 300,
+          "challenge": 150,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "584bbdc43cb3b52e57f918a6c7cfd0731626c5edbf14ec52d85ecda349fa3bdc",
+          "rewardReason": "3/5"
+        }
+      ],
+      "physical": [
+        {
+          "logical": 8,
+          "available": true,
+          "status": "Blocked",
+          "chosen": "drug"
+        },
+        {
+          "logical": 9,
+          "available": true,
+          "status": "Blocked",
+          "chosen": "drug"
+        },
+        {
+          "logical": 10,
+          "available": true,
+          "status": "Applied",
+          "chosen": "drug"
+        },
+        {
+          "logical": 11,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        },
+        {
+          "logical": 12,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        }
+      ],
+      "decisions": "3bd3f1d8d1c37e56decbe62bebb0a5b1b688154b670899b858444eeeb9aa922b",
+      "presentation": "5309d46e3772f3cfae28707d084e805a2b26beedb81b0f9345c72deb37c7f955",
+      "prefixes": [
+        {
+          "logical": 0,
+          "native": 1,
+          "bytes": 91985,
+          "save": "ea1d9e8896baa4a90166141b873c4a1cdb605d7dddace2ca41a04f117e197159",
+          "terminal": false,
+          "next": "e9a1697fd677a3660a3aaa0508c5b4b71b259832ea22848b6028bf97723b6b53"
+        },
+        {
+          "logical": 12,
+          "native": 101,
+          "bytes": 7562116,
+          "save": "e0c6f0a927acd309cdc0bf2418a5fc48ec1e6b046e94f3ccee3128667ad468ba",
+          "next": "e0c6f0a927acd309cdc0bf2418a5fc48ec1e6b046e94f3ccee3128667ad468ba",
+          "terminal": true
+        }
+      ],
+      "safe": "910d398d383ae06c33962a53aab5e44b9ab03b62ea859f235f07f67fc1c3baf7",
+      "safeBytes": 867605,
+      "closureInstants": 3,
+      "terminalClock": 101,
+      "elapsed": 120.29476750000002,
+      "correspondence": {
+        "pass": true,
+        "prior": "docs/planning/ASSEMBLED_CHARACTER_M220_INTOXICATION_EVIDENCE.json",
+        "hash": "68cdb703aa99c6c3336be31e0e0a9586bfda481e7af95d8005e3b05ae0c595f2",
+        "prior273": "docs/planning/ASSEMBLED_CHARACTER_M273_INTOXICATION_EVIDENCE.json",
+        "receiving": [
+          "logical",
+          "sleep",
+          "capacity",
+          "inhibited",
+          "active",
+          "maintained",
+          "spare",
+          "options",
+          "outcome",
+          "chosen",
+          "probabilities",
+          "draws",
+          "drawCount",
+          "journalCount",
+          "identity",
+          "mean",
+          "physicalDebt",
+          "rewardReason",
+          "physicalBurden",
+          "challenge",
+          "competence",
+          "motorAllowed"
+        ],
+        "source": {
+          "registry": "2c70a10802db054fa0ba0be395ed76e950d6365d8df46548ae9e2f6f22327526",
+          "initial": "4e022ee4966719b4f7da0b54b36f2c519357ce9505e17b08fb44a9651eb1ae2e",
+          "inputs": "d9d000718aca8df77416d399adaef9f84cd72749cadf3705ad5586f835735044",
+          "seed": "72cd6e8422c407fb6d098690f1130b7ded7ec2f7f5e1d30bd9d521f015363793"
+        },
+        "candidate": "0.186",
+        "activation": "0",
+        "accepted0167": {
+          "path": "docs/planning/ASSEMBLED_CHARACTER_M324_INTOXICATION_EVIDENCE.json",
+          "fields": [
+            "rows.logical",
+            "rows.sleep",
+            "rows.capacity",
+            "rows.inhibited",
+            "rows.active",
+            "rows.maintained",
+            "rows.spare",
+            "rows.options",
+            "rows.outcome",
+            "rows.chosen",
+            "rows.probabilities",
+            "rows.draws",
+            "rows.drawCount",
+            "rows.journalCount",
+            "rows.identity",
+            "rows.mean",
+            "rows.physicalDebt",
+            "rows.rewardReason",
+            "rows.physicalBurden",
+            "rows.challenge",
+            "rows.competence",
+            "rows.motorAllowed",
+            "input",
+            "physical",
+            "closureInstants",
+            "terminalClock",
+            "prefix instants"
+          ],
+          "pass": true
+        }
+      }
+    },
+    "Full/Fast/1": {
+      "scenario": "Fast",
+      "law": "Full",
+      "seed": 1,
+      "key": "Full/Fast/1",
+      "model": "b020b4b87225295e02612dd6d88ceb3e1c3125daa5d6febff78aab1f77be6d31",
+      "input": "d9d000718aca8df77416d399adaef9f84cd72749cadf3705ad5586f835735044",
+      "initial": "ec9b67470ad43c53a9e031af3a9ea9a7b8e5ad5a7c55ee1f1905223eb3bd1d76",
+      "run": "98a79251aa43e191ba59c7941471c31b4e815aa0f83ec7377a724f0928a319b7",
+      "rows": [
+        {
+          "logical": 1,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": false,
+          "active": false,
+          "maintained": false,
+          "spare": 3,
+          "options": [
+            "drug"
+          ],
+          "outcome": "Chosen",
+          "chosen": "drug",
+          "probabilities": [
+            {
+              "action": "drug",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "journalCount": 0,
+          "identity": "0/1",
+          "formation": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "maintenance": "aa4274277d951b3e61902138e3dba243501281db257c60a7e3b08362699398ad",
+          "rewardReason": "1/1"
+        },
+        {
+          "logical": 2,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 200,
+          "inhibited": false,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "drug",
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "drug",
+              "p": "1/2"
+            },
+            {
+              "action": "withhold",
+              "p": "1/2"
+            }
+          ],
+          "draws": "409f4682d074a609df084cf4397a4a8f782420cd5e4b9e0a87b91793c448f752",
+          "drawCount": 2,
+          "journal": "794ad66212ff92f86e2970e2c8d3b2a6471922c918be97f61ba783cf8c9dec2e",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "48538fecc4f2a34a6a427ed9e404dc2e315a6d7b98dee226ffb1b8580fd80046",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 3,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "794ad66212ff92f86e2970e2c8d3b2a6471922c918be97f61ba783cf8c9dec2e",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "dfe6b5277c867f869bd9f4081d652b96bcdea5448434128dde6b96db7d199b0d",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 4,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "794ad66212ff92f86e2970e2c8d3b2a6471922c918be97f61ba783cf8c9dec2e",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "42f6abb490c09fd9baa55e87e41b14ccb27d71b39c89bdf20ff18178dc07aae2",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 5,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "794ad66212ff92f86e2970e2c8d3b2a6471922c918be97f61ba783cf8c9dec2e",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "9c84d81cab29412dd3655a98833b20c2c352ae70d66a9c86b4acc1e0631e8934",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 6,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "794ad66212ff92f86e2970e2c8d3b2a6471922c918be97f61ba783cf8c9dec2e",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "8b1a7e721d0d252e918ec70b51397ee64f739091f082731ba3f98aa7a55b463d",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 7,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "794ad66212ff92f86e2970e2c8d3b2a6471922c918be97f61ba783cf8c9dec2e",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 800,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "16072aba04b182eac102b67aadeda9c092b23c391243ece52476a39a279dda61",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 8,
+          "sleep": [
+            0,
+            0,
+            400,
+            500
+          ],
+          "capacity": 800,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "794ad66212ff92f86e2970e2c8d3b2a6471922c918be97f61ba783cf8c9dec2e",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 400,
+          "challenge": 200,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "04ba6dc45b812689703a1a1b98b7aaac57a15d093ab868bfc4cbbabf90ded61f",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 9,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "794ad66212ff92f86e2970e2c8d3b2a6471922c918be97f61ba783cf8c9dec2e",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "92836d89545d7c9a500accd253d5d948abf07f831f18b37d3b98161ae77f3a2f",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 10,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "794ad66212ff92f86e2970e2c8d3b2a6471922c918be97f61ba783cf8c9dec2e",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "323e98be3a0e5358eebc0f997101305922ecc087e5f38bbe0b9bfba5e90390f5",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 11,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "794ad66212ff92f86e2970e2c8d3b2a6471922c918be97f61ba783cf8c9dec2e",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "80cae8bb2145e3ec29e44f8bd3fc600025febe83319a7a68666b57ea8ccb65ab",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 12,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "794ad66212ff92f86e2970e2c8d3b2a6471922c918be97f61ba783cf8c9dec2e",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "584bbdc43cb3b52e57f918a6c7cfd0731626c5edbf14ec52d85ecda349fa3bdc",
+          "rewardReason": "3/5"
+        }
+      ],
+      "physical": [
+        {
+          "logical": 8,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        },
+        {
+          "logical": 9,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        },
+        {
+          "logical": 10,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        },
+        {
+          "logical": 11,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        },
+        {
+          "logical": 12,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        }
+      ],
+      "decisions": "7d85cc9a86b3631f7164f7062076310619336d7030e842eeeb997e028ab8ea58",
+      "presentation": "fbebf18812dbe8d686b5023e92da0d5ec00d83919a06ef8fd2683263a604cf20",
+      "prefixes": [
+        {
+          "logical": 0,
+          "native": 1,
+          "bytes": 91985,
+          "save": "9d09eb490dcbc3fddae937ae49e54fda81fbcb2739c6f37f9e8b86f5aa7f304d",
+          "terminal": false,
+          "next": "aab951cdfd38bc009033e09b5789bc1a490914c404146f0d4711fa5b51bd5790"
+        },
+        {
+          "logical": 12,
+          "native": 101,
+          "bytes": 6814387,
+          "save": "dee599a23460cc5d865b3d3c8c7d50b786690c83e2af79d9e8f512fbd3c1f9fd",
+          "next": "dee599a23460cc5d865b3d3c8c7d50b786690c83e2af79d9e8f512fbd3c1f9fd",
+          "terminal": true
+        }
+      ],
+      "safe": "5709820eeb47235f8fc32cebdc943f8b4991f74b34d5c492a27eea020014badd",
+      "safeBytes": 766729,
+      "closureInstants": 3,
+      "terminalClock": 101,
+      "elapsed": 116.9683015,
+      "correspondence": {
+        "pass": true,
+        "prior": "docs/planning/ASSEMBLED_CHARACTER_M220_INTOXICATION_EVIDENCE.json",
+        "hash": "68cdb703aa99c6c3336be31e0e0a9586bfda481e7af95d8005e3b05ae0c595f2",
+        "prior273": "docs/planning/ASSEMBLED_CHARACTER_M273_INTOXICATION_EVIDENCE.json",
+        "receiving": [
+          "logical",
+          "sleep",
+          "capacity",
+          "inhibited",
+          "active",
+          "maintained",
+          "spare",
+          "options",
+          "outcome",
+          "chosen",
+          "probabilities",
+          "draws",
+          "drawCount",
+          "journalCount",
+          "identity",
+          "mean",
+          "physicalDebt",
+          "rewardReason",
+          "physicalBurden",
+          "challenge",
+          "competence",
+          "motorAllowed"
+        ],
+        "source": {
+          "registry": "aec289bc712dc0eccb6662918216d94120901390265cbdf7ac1c77b9225e08c5",
+          "initial": "4e022ee4966719b4f7da0b54b36f2c519357ce9505e17b08fb44a9651eb1ae2e",
+          "inputs": "d9d000718aca8df77416d399adaef9f84cd72749cadf3705ad5586f835735044",
+          "seed": "72cd6e8422c407fb6d098690f1130b7ded7ec2f7f5e1d30bd9d521f015363793"
+        },
+        "candidate": "0.186",
+        "activation": "0",
+        "accepted0167": {
+          "path": "docs/planning/ASSEMBLED_CHARACTER_M324_INTOXICATION_EVIDENCE.json",
+          "fields": [
+            "rows.logical",
+            "rows.sleep",
+            "rows.capacity",
+            "rows.inhibited",
+            "rows.active",
+            "rows.maintained",
+            "rows.spare",
+            "rows.options",
+            "rows.outcome",
+            "rows.chosen",
+            "rows.probabilities",
+            "rows.draws",
+            "rows.drawCount",
+            "rows.journalCount",
+            "rows.identity",
+            "rows.mean",
+            "rows.physicalDebt",
+            "rows.rewardReason",
+            "rows.physicalBurden",
+            "rows.challenge",
+            "rows.competence",
+            "rows.motorAllowed",
+            "input",
+            "physical",
+            "closureInstants",
+            "terminalClock",
+            "prefix instants"
+          ],
+          "pass": true
+        }
+      }
+    },
+    "Full/Sober/2": {
+      "scenario": "Sober",
+      "law": "Full",
+      "seed": 2,
+      "key": "Full/Sober/2",
+      "model": "a2bd33f6cb5a681ea9a162f2c28809df948488950e8b20b1437f1e55a4753885",
+      "input": "163a3eca455841ae74d2ffea81960ba4a262615338addbc7abbabf5474ed1b04",
+      "initial": "ec9b67470ad43c53a9e031af3a9ea9a7b8e5ad5a7c55ee1f1905223eb3bd1d76",
+      "run": "f9b73254b20de94d1a5357b151465629b673d980c92d80e733a49aff025ea1a6",
+      "rows": [
+        {
+          "logical": 1,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": false,
+          "active": false,
+          "maintained": false,
+          "spare": 3,
+          "options": [
+            "drug"
+          ],
+          "outcome": "Chosen",
+          "chosen": "drug",
+          "probabilities": [
+            {
+              "action": "drug",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "journalCount": 0,
+          "identity": "0/1",
+          "formation": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "maintenance": "aa4274277d951b3e61902138e3dba243501281db257c60a7e3b08362699398ad",
+          "rewardReason": "1/1"
+        },
+        {
+          "logical": 2,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 200,
+          "inhibited": false,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "drug",
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "drug",
+              "p": "1/2"
+            },
+            {
+              "action": "withhold",
+              "p": "1/2"
+            }
+          ],
+          "draws": "f12abd41ba5fc1354536357ab466c904b89c083ae258fe5ca5f45e9251143e27",
+          "drawCount": 2,
+          "journal": "d121589563b29044820973c9bea717b32e8ad8888688e3ef689e887819b6597f",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "48538fecc4f2a34a6a427ed9e404dc2e315a6d7b98dee226ffb1b8580fd80046",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 3,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "d121589563b29044820973c9bea717b32e8ad8888688e3ef689e887819b6597f",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "dfe6b5277c867f869bd9f4081d652b96bcdea5448434128dde6b96db7d199b0d",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 4,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "d121589563b29044820973c9bea717b32e8ad8888688e3ef689e887819b6597f",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "42f6abb490c09fd9baa55e87e41b14ccb27d71b39c89bdf20ff18178dc07aae2",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 5,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "d121589563b29044820973c9bea717b32e8ad8888688e3ef689e887819b6597f",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "9c84d81cab29412dd3655a98833b20c2c352ae70d66a9c86b4acc1e0631e8934",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 6,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "d121589563b29044820973c9bea717b32e8ad8888688e3ef689e887819b6597f",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "8b1a7e721d0d252e918ec70b51397ee64f739091f082731ba3f98aa7a55b463d",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 7,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "d121589563b29044820973c9bea717b32e8ad8888688e3ef689e887819b6597f",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "16072aba04b182eac102b67aadeda9c092b23c391243ece52476a39a279dda61",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 8,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "d121589563b29044820973c9bea717b32e8ad8888688e3ef689e887819b6597f",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "04ba6dc45b812689703a1a1b98b7aaac57a15d093ab868bfc4cbbabf90ded61f",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 9,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "d121589563b29044820973c9bea717b32e8ad8888688e3ef689e887819b6597f",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "92836d89545d7c9a500accd253d5d948abf07f831f18b37d3b98161ae77f3a2f",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 10,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "d121589563b29044820973c9bea717b32e8ad8888688e3ef689e887819b6597f",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "323e98be3a0e5358eebc0f997101305922ecc087e5f38bbe0b9bfba5e90390f5",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 11,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "d121589563b29044820973c9bea717b32e8ad8888688e3ef689e887819b6597f",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "80cae8bb2145e3ec29e44f8bd3fc600025febe83319a7a68666b57ea8ccb65ab",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 12,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "d121589563b29044820973c9bea717b32e8ad8888688e3ef689e887819b6597f",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "584bbdc43cb3b52e57f918a6c7cfd0731626c5edbf14ec52d85ecda349fa3bdc",
+          "rewardReason": "3/5"
+        }
+      ],
+      "physical": [
+        {
+          "logical": 8,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        },
+        {
+          "logical": 9,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        },
+        {
+          "logical": 10,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        },
+        {
+          "logical": 11,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        },
+        {
+          "logical": 12,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        }
+      ],
+      "decisions": "7d85cc9a86b3631f7164f7062076310619336d7030e842eeeb997e028ab8ea58",
+      "presentation": "9eef97b6782d50857e91a545397838ef1e8ebf57faf2c5f80909ff728508d891",
+      "prefixes": [
+        {
+          "logical": 0,
+          "native": 1,
+          "bytes": 91984,
+          "save": "f80299d2dd72bf22b2f6067268ce849da64209d3847201f04fe7d4bd2f24222e",
+          "terminal": false,
+          "next": "51fecf435d655dd9e429ac16dce54948428c392c506e2e59c2b26f49f3db88ee"
+        },
+        {
+          "logical": 12,
+          "native": 101,
+          "bytes": 6814381,
+          "save": "1449f7f1b96c7b159da05d7cb7f7b0f598d1a45a0d48036c8f63296d16ebcf01",
+          "next": "1449f7f1b96c7b159da05d7cb7f7b0f598d1a45a0d48036c8f63296d16ebcf01",
+          "terminal": true
+        }
+      ],
+      "safe": "f617a2de6c7fe2d816f54e18c55c50325cc760302c4f935df8031ce2002b0cc8",
+      "safeBytes": 766729,
+      "closureInstants": 3,
+      "terminalClock": 101,
+      "elapsed": 126.8384619,
+      "correspondence": {
+        "pass": true,
+        "prior": "docs/planning/ASSEMBLED_CHARACTER_M220_INTOXICATION_EVIDENCE.json",
+        "hash": "68cdb703aa99c6c3336be31e0e0a9586bfda481e7af95d8005e3b05ae0c595f2",
+        "prior273": "docs/planning/ASSEMBLED_CHARACTER_M273_INTOXICATION_EVIDENCE.json",
+        "receiving": [
+          "logical",
+          "sleep",
+          "capacity",
+          "inhibited",
+          "active",
+          "maintained",
+          "spare",
+          "options",
+          "outcome",
+          "chosen",
+          "probabilities",
+          "draws",
+          "drawCount",
+          "journalCount",
+          "identity",
+          "mean",
+          "physicalDebt",
+          "rewardReason",
+          "physicalBurden",
+          "challenge",
+          "competence",
+          "motorAllowed"
+        ],
+        "source": {
+          "registry": "2c70a10802db054fa0ba0be395ed76e950d6365d8df46548ae9e2f6f22327526",
+          "initial": "4e022ee4966719b4f7da0b54b36f2c519357ce9505e17b08fb44a9651eb1ae2e",
+          "inputs": "163a3eca455841ae74d2ffea81960ba4a262615338addbc7abbabf5474ed1b04",
+          "seed": "75877bb41d393b5fb8455ce60ecd8dda001d06316496b14dfa7f895656eeca4a"
+        },
+        "candidate": "0.186",
+        "activation": "0",
+        "accepted0167": {
+          "path": "docs/planning/ASSEMBLED_CHARACTER_M324_INTOXICATION_EVIDENCE.json",
+          "fields": [
+            "rows.logical",
+            "rows.sleep",
+            "rows.capacity",
+            "rows.inhibited",
+            "rows.active",
+            "rows.maintained",
+            "rows.spare",
+            "rows.options",
+            "rows.outcome",
+            "rows.chosen",
+            "rows.probabilities",
+            "rows.draws",
+            "rows.drawCount",
+            "rows.journalCount",
+            "rows.identity",
+            "rows.mean",
+            "rows.physicalDebt",
+            "rows.rewardReason",
+            "rows.physicalBurden",
+            "rows.challenge",
+            "rows.competence",
+            "rows.motorAllowed",
+            "input",
+            "physical",
+            "closureInstants",
+            "terminalClock",
+            "prefix instants"
+          ],
+          "pass": true
+        }
+      }
+    },
+    "Full/Slow/2": {
+      "scenario": "Slow",
+      "law": "Full",
+      "seed": 2,
+      "key": "Full/Slow/2",
+      "model": "a2bd33f6cb5a681ea9a162f2c28809df948488950e8b20b1437f1e55a4753885",
+      "input": "d9d000718aca8df77416d399adaef9f84cd72749cadf3705ad5586f835735044",
+      "initial": "ec9b67470ad43c53a9e031af3a9ea9a7b8e5ad5a7c55ee1f1905223eb3bd1d76",
+      "run": "1fe1693952fcbed81857a04b7c59f84c5457508c2be9138548fcbbcc9efd8068",
+      "rows": [
+        {
+          "logical": 1,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": false,
+          "active": false,
+          "maintained": false,
+          "spare": 3,
+          "options": [
+            "drug"
+          ],
+          "outcome": "Chosen",
+          "chosen": "drug",
+          "probabilities": [
+            {
+              "action": "drug",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "journalCount": 0,
+          "identity": "0/1",
+          "formation": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "maintenance": "aa4274277d951b3e61902138e3dba243501281db257c60a7e3b08362699398ad",
+          "rewardReason": "1/1"
+        },
+        {
+          "logical": 2,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 200,
+          "inhibited": false,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "drug",
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "drug",
+              "p": "1/2"
+            },
+            {
+              "action": "withhold",
+              "p": "1/2"
+            }
+          ],
+          "draws": "f12abd41ba5fc1354536357ab466c904b89c083ae258fe5ca5f45e9251143e27",
+          "drawCount": 2,
+          "journal": "d121589563b29044820973c9bea717b32e8ad8888688e3ef689e887819b6597f",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "48538fecc4f2a34a6a427ed9e404dc2e315a6d7b98dee226ffb1b8580fd80046",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 3,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "d121589563b29044820973c9bea717b32e8ad8888688e3ef689e887819b6597f",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "dfe6b5277c867f869bd9f4081d652b96bcdea5448434128dde6b96db7d199b0d",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 4,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "d121589563b29044820973c9bea717b32e8ad8888688e3ef689e887819b6597f",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "42f6abb490c09fd9baa55e87e41b14ccb27d71b39c89bdf20ff18178dc07aae2",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 5,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "d121589563b29044820973c9bea717b32e8ad8888688e3ef689e887819b6597f",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "9c84d81cab29412dd3655a98833b20c2c352ae70d66a9c86b4acc1e0631e8934",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 6,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "d121589563b29044820973c9bea717b32e8ad8888688e3ef689e887819b6597f",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "8b1a7e721d0d252e918ec70b51397ee64f739091f082731ba3f98aa7a55b463d",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 7,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "d121589563b29044820973c9bea717b32e8ad8888688e3ef689e887819b6597f",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 800,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "16072aba04b182eac102b67aadeda9c092b23c391243ece52476a39a279dda61",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 8,
+          "sleep": [
+            0,
+            0,
+            700,
+            500
+          ],
+          "capacity": 650,
+          "inhibited": false,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "drug",
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "drug",
+              "p": "32886777347/68719476736"
+            },
+            {
+              "action": "withhold",
+              "p": "35832699389/68719476736"
+            }
+          ],
+          "draws": "31d3052a956811e95ffe8b5ca755100c1e77abe09ba0cd39c7860a71f0163844",
+          "drawCount": 2,
+          "journal": "d121589563b29044820973c9bea717b32e8ad8888688e3ef689e887819b6597f",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 700,
+          "challenge": 350,
+          "competence": 300,
+          "motorAllowed": false,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "04ba6dc45b812689703a1a1b98b7aaac57a15d093ab868bfc4cbbabf90ded61f",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 9,
+          "sleep": [
+            0,
+            0,
+            600,
+            500
+          ],
+          "capacity": 700,
+          "inhibited": false,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "drug",
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "drug",
+          "probabilities": [
+            {
+              "action": "drug",
+              "p": "32886777347/68719476736"
+            },
+            {
+              "action": "withhold",
+              "p": "35832699389/68719476736"
+            }
+          ],
+          "draws": "6da1655a3ea7c83ad156217af70e6c61ec1f7a871b638c8a3b10801f4e20eabf",
+          "drawCount": 2,
+          "journal": "d121589563b29044820973c9bea717b32e8ad8888688e3ef689e887819b6597f",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 600,
+          "challenge": 300,
+          "competence": 300,
+          "motorAllowed": false,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "92836d89545d7c9a500accd253d5d948abf07f831f18b37d3b98161ae77f3a2f",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 10,
+          "sleep": [
+            0,
+            0,
+            500,
+            500
+          ],
+          "capacity": 750,
+          "inhibited": false,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "drug",
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "drug",
+              "p": "32886777347/68719476736"
+            },
+            {
+              "action": "withhold",
+              "p": "35832699389/68719476736"
+            }
+          ],
+          "draws": "faf9103000201728d632c5f7e96dc1261fb9efde3451a0fc15ec0daf2fb94238",
+          "drawCount": 2,
+          "journal": "d121589563b29044820973c9bea717b32e8ad8888688e3ef689e887819b6597f",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 500,
+          "challenge": 250,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "323e98be3a0e5358eebc0f997101305922ecc087e5f38bbe0b9bfba5e90390f5",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 11,
+          "sleep": [
+            0,
+            0,
+            400,
+            500
+          ],
+          "capacity": 800,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "d121589563b29044820973c9bea717b32e8ad8888688e3ef689e887819b6597f",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 400,
+          "challenge": 200,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "80cae8bb2145e3ec29e44f8bd3fc600025febe83319a7a68666b57ea8ccb65ab",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 12,
+          "sleep": [
+            0,
+            0,
+            300,
+            500
+          ],
+          "capacity": 850,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "d121589563b29044820973c9bea717b32e8ad8888688e3ef689e887819b6597f",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 300,
+          "challenge": 150,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "584bbdc43cb3b52e57f918a6c7cfd0731626c5edbf14ec52d85ecda349fa3bdc",
+          "rewardReason": "3/5"
+        }
+      ],
+      "physical": [
+        {
+          "logical": 8,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        },
+        {
+          "logical": 9,
+          "available": true,
+          "status": "Blocked",
+          "chosen": "drug"
+        },
+        {
+          "logical": 10,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        },
+        {
+          "logical": 11,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        },
+        {
+          "logical": 12,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        }
+      ],
+      "decisions": "f124cadce17ce36713131dcd6c2e9b72b8ad2ef6584f0e984e3fcf67eee5b2b6",
+      "presentation": "b9d647bd4006ef3995d5e748e9e1fb8b6ae1317351461599300f29ae4911bb4e",
+      "prefixes": [
+        {
+          "logical": 0,
+          "native": 1,
+          "bytes": 91985,
+          "save": "166b328172683d77e43957c6e8dd489f7583092a4fcae1a7c41d5fafeb6276fd",
+          "terminal": false,
+          "next": "709c29a5c15ef3487b9bae213fea76b8950521d77854dc8f0230985d103008e0"
+        },
+        {
+          "logical": 12,
+          "native": 101,
+          "bytes": 7536637,
+          "save": "82776b8267e83ee2c4e674848be506b28eb380818174c8be7d497a10af110b38",
+          "next": "82776b8267e83ee2c4e674848be506b28eb380818174c8be7d497a10af110b38",
+          "terminal": true
+        }
+      ],
+      "safe": "3913be646c4bf331bf27c7372ee14dc75c8d56bade84ba0ace8101e585e8b39b",
+      "safeBytes": 866288,
+      "closureInstants": 3,
+      "terminalClock": 101,
+      "elapsed": 118.4577738,
+      "correspondence": {
+        "pass": true,
+        "prior": "docs/planning/ASSEMBLED_CHARACTER_M220_INTOXICATION_EVIDENCE.json",
+        "hash": "68cdb703aa99c6c3336be31e0e0a9586bfda481e7af95d8005e3b05ae0c595f2",
+        "prior273": "docs/planning/ASSEMBLED_CHARACTER_M273_INTOXICATION_EVIDENCE.json",
+        "receiving": [
+          "logical",
+          "sleep",
+          "capacity",
+          "inhibited",
+          "active",
+          "maintained",
+          "spare",
+          "options",
+          "outcome",
+          "chosen",
+          "probabilities",
+          "draws",
+          "drawCount",
+          "journalCount",
+          "identity",
+          "mean",
+          "physicalDebt",
+          "rewardReason",
+          "physicalBurden",
+          "challenge",
+          "competence",
+          "motorAllowed"
+        ],
+        "source": {
+          "registry": "2c70a10802db054fa0ba0be395ed76e950d6365d8df46548ae9e2f6f22327526",
+          "initial": "4e022ee4966719b4f7da0b54b36f2c519357ce9505e17b08fb44a9651eb1ae2e",
+          "inputs": "d9d000718aca8df77416d399adaef9f84cd72749cadf3705ad5586f835735044",
+          "seed": "75877bb41d393b5fb8455ce60ecd8dda001d06316496b14dfa7f895656eeca4a"
+        },
+        "candidate": "0.186",
+        "activation": "0",
+        "accepted0167": {
+          "path": "docs/planning/ASSEMBLED_CHARACTER_M324_INTOXICATION_EVIDENCE.json",
+          "fields": [
+            "rows.logical",
+            "rows.sleep",
+            "rows.capacity",
+            "rows.inhibited",
+            "rows.active",
+            "rows.maintained",
+            "rows.spare",
+            "rows.options",
+            "rows.outcome",
+            "rows.chosen",
+            "rows.probabilities",
+            "rows.draws",
+            "rows.drawCount",
+            "rows.journalCount",
+            "rows.identity",
+            "rows.mean",
+            "rows.physicalDebt",
+            "rows.rewardReason",
+            "rows.physicalBurden",
+            "rows.challenge",
+            "rows.competence",
+            "rows.motorAllowed",
+            "input",
+            "physical",
+            "closureInstants",
+            "terminalClock",
+            "prefix instants"
+          ],
+          "pass": true
+        }
+      }
+    },
+    "Full/Fast/2": {
+      "scenario": "Fast",
+      "law": "Full",
+      "seed": 2,
+      "key": "Full/Fast/2",
+      "model": "b020b4b87225295e02612dd6d88ceb3e1c3125daa5d6febff78aab1f77be6d31",
+      "input": "d9d000718aca8df77416d399adaef9f84cd72749cadf3705ad5586f835735044",
+      "initial": "ec9b67470ad43c53a9e031af3a9ea9a7b8e5ad5a7c55ee1f1905223eb3bd1d76",
+      "run": "57260a70e83af0b6dcd3f2ac742f9a17586c213eda49a4f00a01a662f6706c45",
+      "rows": [
+        {
+          "logical": 1,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": false,
+          "active": false,
+          "maintained": false,
+          "spare": 3,
+          "options": [
+            "drug"
+          ],
+          "outcome": "Chosen",
+          "chosen": "drug",
+          "probabilities": [
+            {
+              "action": "drug",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "journalCount": 0,
+          "identity": "0/1",
+          "formation": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "maintenance": "aa4274277d951b3e61902138e3dba243501281db257c60a7e3b08362699398ad",
+          "rewardReason": "1/1"
+        },
+        {
+          "logical": 2,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 200,
+          "inhibited": false,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "drug",
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "drug",
+              "p": "1/2"
+            },
+            {
+              "action": "withhold",
+              "p": "1/2"
+            }
+          ],
+          "draws": "f12abd41ba5fc1354536357ab466c904b89c083ae258fe5ca5f45e9251143e27",
+          "drawCount": 2,
+          "journal": "d121589563b29044820973c9bea717b32e8ad8888688e3ef689e887819b6597f",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "48538fecc4f2a34a6a427ed9e404dc2e315a6d7b98dee226ffb1b8580fd80046",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 3,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "d121589563b29044820973c9bea717b32e8ad8888688e3ef689e887819b6597f",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "dfe6b5277c867f869bd9f4081d652b96bcdea5448434128dde6b96db7d199b0d",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 4,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "d121589563b29044820973c9bea717b32e8ad8888688e3ef689e887819b6597f",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "42f6abb490c09fd9baa55e87e41b14ccb27d71b39c89bdf20ff18178dc07aae2",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 5,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "d121589563b29044820973c9bea717b32e8ad8888688e3ef689e887819b6597f",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "9c84d81cab29412dd3655a98833b20c2c352ae70d66a9c86b4acc1e0631e8934",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 6,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "d121589563b29044820973c9bea717b32e8ad8888688e3ef689e887819b6597f",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "8b1a7e721d0d252e918ec70b51397ee64f739091f082731ba3f98aa7a55b463d",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 7,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "d121589563b29044820973c9bea717b32e8ad8888688e3ef689e887819b6597f",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 800,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "16072aba04b182eac102b67aadeda9c092b23c391243ece52476a39a279dda61",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 8,
+          "sleep": [
+            0,
+            0,
+            400,
+            500
+          ],
+          "capacity": 800,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "d121589563b29044820973c9bea717b32e8ad8888688e3ef689e887819b6597f",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 400,
+          "challenge": 200,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "04ba6dc45b812689703a1a1b98b7aaac57a15d093ab868bfc4cbbabf90ded61f",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 9,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "d121589563b29044820973c9bea717b32e8ad8888688e3ef689e887819b6597f",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "92836d89545d7c9a500accd253d5d948abf07f831f18b37d3b98161ae77f3a2f",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 10,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "d121589563b29044820973c9bea717b32e8ad8888688e3ef689e887819b6597f",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "323e98be3a0e5358eebc0f997101305922ecc087e5f38bbe0b9bfba5e90390f5",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 11,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "d121589563b29044820973c9bea717b32e8ad8888688e3ef689e887819b6597f",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "80cae8bb2145e3ec29e44f8bd3fc600025febe83319a7a68666b57ea8ccb65ab",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 12,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "d121589563b29044820973c9bea717b32e8ad8888688e3ef689e887819b6597f",
+          "journalCount": 1,
+          "identity": "15/224",
+          "formation": "aa196a37a45cbc929bc75da7ae2397a0058b4400f78273c24ce29d8e258ccc8d",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "584bbdc43cb3b52e57f918a6c7cfd0731626c5edbf14ec52d85ecda349fa3bdc",
+          "rewardReason": "3/5"
+        }
+      ],
+      "physical": [
+        {
+          "logical": 8,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        },
+        {
+          "logical": 9,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        },
+        {
+          "logical": 10,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        },
+        {
+          "logical": 11,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        },
+        {
+          "logical": 12,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        }
+      ],
+      "decisions": "7d85cc9a86b3631f7164f7062076310619336d7030e842eeeb997e028ab8ea58",
+      "presentation": "9eef97b6782d50857e91a545397838ef1e8ebf57faf2c5f80909ff728508d891",
+      "prefixes": [
+        {
+          "logical": 0,
+          "native": 1,
+          "bytes": 91985,
+          "save": "a231c5574a208b82d037237f0a4bfb829440df2516c0fbc1de37bed141ad6dea",
+          "terminal": false,
+          "next": "96f2882c9f24aec6870924d6da768e702cc603f6cb5572fa63f062ba0824b844"
+        },
+        {
+          "logical": 12,
+          "native": 101,
+          "bytes": 6814450,
+          "save": "faa4acad51ca2d792fafd050c7c639105c219b04d34f28b6696358b83016bf83",
+          "next": "faa4acad51ca2d792fafd050c7c639105c219b04d34f28b6696358b83016bf83",
+          "terminal": true
+        }
+      ],
+      "safe": "fd46df3bb37e3d04b86c04b26f04f6ea45b857ec014055b5d2d60fd38d4720f8",
+      "safeBytes": 766737,
+      "closureInstants": 3,
+      "terminalClock": 101,
+      "elapsed": 116.00598009999999,
+      "correspondence": {
+        "pass": true,
+        "prior": "docs/planning/ASSEMBLED_CHARACTER_M220_INTOXICATION_EVIDENCE.json",
+        "hash": "68cdb703aa99c6c3336be31e0e0a9586bfda481e7af95d8005e3b05ae0c595f2",
+        "prior273": "docs/planning/ASSEMBLED_CHARACTER_M273_INTOXICATION_EVIDENCE.json",
+        "receiving": [
+          "logical",
+          "sleep",
+          "capacity",
+          "inhibited",
+          "active",
+          "maintained",
+          "spare",
+          "options",
+          "outcome",
+          "chosen",
+          "probabilities",
+          "draws",
+          "drawCount",
+          "journalCount",
+          "identity",
+          "mean",
+          "physicalDebt",
+          "rewardReason",
+          "physicalBurden",
+          "challenge",
+          "competence",
+          "motorAllowed"
+        ],
+        "source": {
+          "registry": "aec289bc712dc0eccb6662918216d94120901390265cbdf7ac1c77b9225e08c5",
+          "initial": "4e022ee4966719b4f7da0b54b36f2c519357ce9505e17b08fb44a9651eb1ae2e",
+          "inputs": "d9d000718aca8df77416d399adaef9f84cd72749cadf3705ad5586f835735044",
+          "seed": "75877bb41d393b5fb8455ce60ecd8dda001d06316496b14dfa7f895656eeca4a"
+        },
+        "candidate": "0.186",
+        "activation": "0",
+        "accepted0167": {
+          "path": "docs/planning/ASSEMBLED_CHARACTER_M324_INTOXICATION_EVIDENCE.json",
+          "fields": [
+            "rows.logical",
+            "rows.sleep",
+            "rows.capacity",
+            "rows.inhibited",
+            "rows.active",
+            "rows.maintained",
+            "rows.spare",
+            "rows.options",
+            "rows.outcome",
+            "rows.chosen",
+            "rows.probabilities",
+            "rows.draws",
+            "rows.drawCount",
+            "rows.journalCount",
+            "rows.identity",
+            "rows.mean",
+            "rows.physicalDebt",
+            "rows.rewardReason",
+            "rows.physicalBurden",
+            "rows.challenge",
+            "rows.competence",
+            "rows.motorAllowed",
+            "input",
+            "physical",
+            "closureInstants",
+            "terminalClock",
+            "prefix instants"
+          ],
+          "pass": true
+        }
+      }
+    },
+    "Full/Sober/3": {
+      "scenario": "Sober",
+      "law": "Full",
+      "seed": 3,
+      "key": "Full/Sober/3",
+      "model": "a2bd33f6cb5a681ea9a162f2c28809df948488950e8b20b1437f1e55a4753885",
+      "input": "163a3eca455841ae74d2ffea81960ba4a262615338addbc7abbabf5474ed1b04",
+      "initial": "ec9b67470ad43c53a9e031af3a9ea9a7b8e5ad5a7c55ee1f1905223eb3bd1d76",
+      "run": "0d6d8107bf89ef2bbd3fe9bb1862e73928872e0b890fbab34ce61102548f9ef4",
+      "rows": [
+        {
+          "logical": 1,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": false,
+          "active": false,
+          "maintained": false,
+          "spare": 3,
+          "options": [
+            "drug"
+          ],
+          "outcome": "Chosen",
+          "chosen": "drug",
+          "probabilities": [
+            {
+              "action": "drug",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "journalCount": 0,
+          "identity": "0/1",
+          "formation": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "maintenance": "aa4274277d951b3e61902138e3dba243501281db257c60a7e3b08362699398ad",
+          "rewardReason": "1/1"
+        },
+        {
+          "logical": 2,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 200,
+          "inhibited": false,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "drug",
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "drug",
+          "probabilities": [
+            {
+              "action": "drug",
+              "p": "1/2"
+            },
+            {
+              "action": "withhold",
+              "p": "1/2"
+            }
+          ],
+          "draws": "46de5365a67c2c37dd4390f9f438388a9e8ead535b24511d916a02fe476d33ab",
+          "drawCount": 2,
+          "journal": "5b883a6a46301f0f37d8966ed25487c86b6cffb69ca073af5da14d60078289e3",
+          "journalCount": 1,
+          "identity": "-15/224",
+          "formation": "ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "48538fecc4f2a34a6a427ed9e404dc2e315a6d7b98dee226ffb1b8580fd80046",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 3,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "5b883a6a46301f0f37d8966ed25487c86b6cffb69ca073af5da14d60078289e3",
+          "journalCount": 1,
+          "identity": "-15/224",
+          "formation": "ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "dfe6b5277c867f869bd9f4081d652b96bcdea5448434128dde6b96db7d199b0d",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 4,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "5b883a6a46301f0f37d8966ed25487c86b6cffb69ca073af5da14d60078289e3",
+          "journalCount": 1,
+          "identity": "-15/224",
+          "formation": "ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "42f6abb490c09fd9baa55e87e41b14ccb27d71b39c89bdf20ff18178dc07aae2",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 5,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "5b883a6a46301f0f37d8966ed25487c86b6cffb69ca073af5da14d60078289e3",
+          "journalCount": 1,
+          "identity": "-15/224",
+          "formation": "ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "9c84d81cab29412dd3655a98833b20c2c352ae70d66a9c86b4acc1e0631e8934",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 6,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "5b883a6a46301f0f37d8966ed25487c86b6cffb69ca073af5da14d60078289e3",
+          "journalCount": 1,
+          "identity": "-15/224",
+          "formation": "ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "8b1a7e721d0d252e918ec70b51397ee64f739091f082731ba3f98aa7a55b463d",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 7,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "5b883a6a46301f0f37d8966ed25487c86b6cffb69ca073af5da14d60078289e3",
+          "journalCount": 1,
+          "identity": "-15/224",
+          "formation": "ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "16072aba04b182eac102b67aadeda9c092b23c391243ece52476a39a279dda61",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 8,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "5b883a6a46301f0f37d8966ed25487c86b6cffb69ca073af5da14d60078289e3",
+          "journalCount": 1,
+          "identity": "-15/224",
+          "formation": "ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "04ba6dc45b812689703a1a1b98b7aaac57a15d093ab868bfc4cbbabf90ded61f",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 9,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "5b883a6a46301f0f37d8966ed25487c86b6cffb69ca073af5da14d60078289e3",
+          "journalCount": 1,
+          "identity": "-15/224",
+          "formation": "ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "92836d89545d7c9a500accd253d5d948abf07f831f18b37d3b98161ae77f3a2f",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 10,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "5b883a6a46301f0f37d8966ed25487c86b6cffb69ca073af5da14d60078289e3",
+          "journalCount": 1,
+          "identity": "-15/224",
+          "formation": "ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "323e98be3a0e5358eebc0f997101305922ecc087e5f38bbe0b9bfba5e90390f5",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 11,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "5b883a6a46301f0f37d8966ed25487c86b6cffb69ca073af5da14d60078289e3",
+          "journalCount": 1,
+          "identity": "-15/224",
+          "formation": "ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "80cae8bb2145e3ec29e44f8bd3fc600025febe83319a7a68666b57ea8ccb65ab",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 12,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "5b883a6a46301f0f37d8966ed25487c86b6cffb69ca073af5da14d60078289e3",
+          "journalCount": 1,
+          "identity": "-15/224",
+          "formation": "ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "584bbdc43cb3b52e57f918a6c7cfd0731626c5edbf14ec52d85ecda349fa3bdc",
+          "rewardReason": "3/5"
+        }
+      ],
+      "physical": [
+        {
+          "logical": 8,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        },
+        {
+          "logical": 9,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        },
+        {
+          "logical": 10,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        },
+        {
+          "logical": 11,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        },
+        {
+          "logical": 12,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        }
+      ],
+      "decisions": "06d4060ac1dcbac71db741b95c55196721a23b5514fd536941a41c7c1091c383",
+      "presentation": "22dba658292588303c2172766f3e673e3d29a4d326ee99c448f2e24cfee98b79",
+      "prefixes": [
+        {
+          "logical": 0,
+          "native": 1,
+          "bytes": 91984,
+          "save": "b7a0f6e27c45c44b6cb9ecf68c6acfa71f3f59003cdd2521170c1093a78e8d70",
+          "terminal": false,
+          "next": "f5f5f9e4ed2e7cfd2162d1fddf89dbd7bac3cc1df0ee14c503c0fed648d09fcb"
+        },
+        {
+          "logical": 12,
+          "native": 101,
+          "bytes": 6832273,
+          "save": "562ee323165d2a9c275fb25e8ec8e3da96059381e7ac23323e7d9290fef3a8b2",
+          "next": "562ee323165d2a9c275fb25e8ec8e3da96059381e7ac23323e7d9290fef3a8b2",
+          "terminal": true
+        }
+      ],
+      "safe": "67e791ebf1b8c9eca3701fb8c30001b9f9fcf3cb1b53ae239461bd0b85c5d902",
+      "safeBytes": 767373,
+      "closureInstants": 3,
+      "terminalClock": 101,
+      "elapsed": 128.8846708,
+      "correspondence": {
+        "pass": true,
+        "prior": "docs/planning/ASSEMBLED_CHARACTER_M220_INTOXICATION_EVIDENCE.json",
+        "hash": "68cdb703aa99c6c3336be31e0e0a9586bfda481e7af95d8005e3b05ae0c595f2",
+        "prior273": "docs/planning/ASSEMBLED_CHARACTER_M273_INTOXICATION_EVIDENCE.json",
+        "receiving": [
+          "logical",
+          "sleep",
+          "capacity",
+          "inhibited",
+          "active",
+          "maintained",
+          "spare",
+          "options",
+          "outcome",
+          "chosen",
+          "probabilities",
+          "draws",
+          "drawCount",
+          "journalCount",
+          "identity",
+          "mean",
+          "physicalDebt",
+          "rewardReason",
+          "physicalBurden",
+          "challenge",
+          "competence",
+          "motorAllowed"
+        ],
+        "source": {
+          "registry": "2c70a10802db054fa0ba0be395ed76e950d6365d8df46548ae9e2f6f22327526",
+          "initial": "4e022ee4966719b4f7da0b54b36f2c519357ce9505e17b08fb44a9651eb1ae2e",
+          "inputs": "163a3eca455841ae74d2ffea81960ba4a262615338addbc7abbabf5474ed1b04",
+          "seed": "648aa5c579fb30f38af744d97d6ec840c7a91277a499a0d780f3e7314eca090b"
+        },
+        "candidate": "0.186",
+        "activation": "0",
+        "accepted0167": {
+          "path": "docs/planning/ASSEMBLED_CHARACTER_M324_INTOXICATION_EVIDENCE.json",
+          "fields": [
+            "rows.logical",
+            "rows.sleep",
+            "rows.capacity",
+            "rows.inhibited",
+            "rows.active",
+            "rows.maintained",
+            "rows.spare",
+            "rows.options",
+            "rows.outcome",
+            "rows.chosen",
+            "rows.probabilities",
+            "rows.draws",
+            "rows.drawCount",
+            "rows.journalCount",
+            "rows.identity",
+            "rows.mean",
+            "rows.physicalDebt",
+            "rows.rewardReason",
+            "rows.physicalBurden",
+            "rows.challenge",
+            "rows.competence",
+            "rows.motorAllowed",
+            "input",
+            "physical",
+            "closureInstants",
+            "terminalClock",
+            "prefix instants"
+          ],
+          "pass": true
+        }
+      }
+    },
+    "Full/Slow/3": {
+      "scenario": "Slow",
+      "law": "Full",
+      "seed": 3,
+      "key": "Full/Slow/3",
+      "model": "a2bd33f6cb5a681ea9a162f2c28809df948488950e8b20b1437f1e55a4753885",
+      "input": "d9d000718aca8df77416d399adaef9f84cd72749cadf3705ad5586f835735044",
+      "initial": "ec9b67470ad43c53a9e031af3a9ea9a7b8e5ad5a7c55ee1f1905223eb3bd1d76",
+      "run": "b2cc64665e97841a7edfc946a0271a47b7aebd5fb38a998b986d1c1e085601dd",
+      "rows": [
+        {
+          "logical": 1,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": false,
+          "active": false,
+          "maintained": false,
+          "spare": 3,
+          "options": [
+            "drug"
+          ],
+          "outcome": "Chosen",
+          "chosen": "drug",
+          "probabilities": [
+            {
+              "action": "drug",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "journalCount": 0,
+          "identity": "0/1",
+          "formation": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "maintenance": "aa4274277d951b3e61902138e3dba243501281db257c60a7e3b08362699398ad",
+          "rewardReason": "1/1"
+        },
+        {
+          "logical": 2,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 200,
+          "inhibited": false,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "drug",
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "drug",
+          "probabilities": [
+            {
+              "action": "drug",
+              "p": "1/2"
+            },
+            {
+              "action": "withhold",
+              "p": "1/2"
+            }
+          ],
+          "draws": "46de5365a67c2c37dd4390f9f438388a9e8ead535b24511d916a02fe476d33ab",
+          "drawCount": 2,
+          "journal": "5b883a6a46301f0f37d8966ed25487c86b6cffb69ca073af5da14d60078289e3",
+          "journalCount": 1,
+          "identity": "-15/224",
+          "formation": "ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "48538fecc4f2a34a6a427ed9e404dc2e315a6d7b98dee226ffb1b8580fd80046",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 3,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "5b883a6a46301f0f37d8966ed25487c86b6cffb69ca073af5da14d60078289e3",
+          "journalCount": 1,
+          "identity": "-15/224",
+          "formation": "ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "dfe6b5277c867f869bd9f4081d652b96bcdea5448434128dde6b96db7d199b0d",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 4,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "5b883a6a46301f0f37d8966ed25487c86b6cffb69ca073af5da14d60078289e3",
+          "journalCount": 1,
+          "identity": "-15/224",
+          "formation": "ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "42f6abb490c09fd9baa55e87e41b14ccb27d71b39c89bdf20ff18178dc07aae2",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 5,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "5b883a6a46301f0f37d8966ed25487c86b6cffb69ca073af5da14d60078289e3",
+          "journalCount": 1,
+          "identity": "-15/224",
+          "formation": "ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "9c84d81cab29412dd3655a98833b20c2c352ae70d66a9c86b4acc1e0631e8934",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 6,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "5b883a6a46301f0f37d8966ed25487c86b6cffb69ca073af5da14d60078289e3",
+          "journalCount": 1,
+          "identity": "-15/224",
+          "formation": "ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "8b1a7e721d0d252e918ec70b51397ee64f739091f082731ba3f98aa7a55b463d",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 7,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "5b883a6a46301f0f37d8966ed25487c86b6cffb69ca073af5da14d60078289e3",
+          "journalCount": 1,
+          "identity": "-15/224",
+          "formation": "ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 800,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "16072aba04b182eac102b67aadeda9c092b23c391243ece52476a39a279dda61",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 8,
+          "sleep": [
+            0,
+            0,
+            700,
+            500
+          ],
+          "capacity": 650,
+          "inhibited": false,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "drug",
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "drug",
+              "p": "35832699389/68719476736"
+            },
+            {
+              "action": "withhold",
+              "p": "32886777347/68719476736"
+            }
+          ],
+          "draws": "520dd27f9e11f5d8b307d606f387cc6e4058e38953a5b6176292f8fe12bd4a97",
+          "drawCount": 2,
+          "journal": "5b883a6a46301f0f37d8966ed25487c86b6cffb69ca073af5da14d60078289e3",
+          "journalCount": 1,
+          "identity": "-15/224",
+          "formation": "ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 700,
+          "challenge": 350,
+          "competence": 300,
+          "motorAllowed": false,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "04ba6dc45b812689703a1a1b98b7aaac57a15d093ab868bfc4cbbabf90ded61f",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 9,
+          "sleep": [
+            0,
+            0,
+            600,
+            500
+          ],
+          "capacity": 700,
+          "inhibited": false,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "drug",
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "drug",
+              "p": "35832699389/68719476736"
+            },
+            {
+              "action": "withhold",
+              "p": "32886777347/68719476736"
+            }
+          ],
+          "draws": "59b0855d536c3e3ac51e37d7767035fae26ccca5f95bc74fcdb746d7c1ac1a61",
+          "drawCount": 2,
+          "journal": "5b883a6a46301f0f37d8966ed25487c86b6cffb69ca073af5da14d60078289e3",
+          "journalCount": 1,
+          "identity": "-15/224",
+          "formation": "ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 600,
+          "challenge": 300,
+          "competence": 300,
+          "motorAllowed": false,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "92836d89545d7c9a500accd253d5d948abf07f831f18b37d3b98161ae77f3a2f",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 10,
+          "sleep": [
+            0,
+            0,
+            500,
+            500
+          ],
+          "capacity": 750,
+          "inhibited": false,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "drug",
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "drug",
+          "probabilities": [
+            {
+              "action": "drug",
+              "p": "35832699389/68719476736"
+            },
+            {
+              "action": "withhold",
+              "p": "32886777347/68719476736"
+            }
+          ],
+          "draws": "6b92d6c0a5710dde47bdbf93a65c5e8a1e22ae300b4d9de97f804eb5a929e47d",
+          "drawCount": 2,
+          "journal": "5b883a6a46301f0f37d8966ed25487c86b6cffb69ca073af5da14d60078289e3",
+          "journalCount": 1,
+          "identity": "-15/224",
+          "formation": "ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 500,
+          "challenge": 250,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "323e98be3a0e5358eebc0f997101305922ecc087e5f38bbe0b9bfba5e90390f5",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 11,
+          "sleep": [
+            0,
+            0,
+            400,
+            500
+          ],
+          "capacity": 800,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "5b883a6a46301f0f37d8966ed25487c86b6cffb69ca073af5da14d60078289e3",
+          "journalCount": 1,
+          "identity": "-15/224",
+          "formation": "ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 400,
+          "challenge": 200,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "80cae8bb2145e3ec29e44f8bd3fc600025febe83319a7a68666b57ea8ccb65ab",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 12,
+          "sleep": [
+            0,
+            0,
+            300,
+            500
+          ],
+          "capacity": 850,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "5b883a6a46301f0f37d8966ed25487c86b6cffb69ca073af5da14d60078289e3",
+          "journalCount": 1,
+          "identity": "-15/224",
+          "formation": "ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 300,
+          "challenge": 150,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "584bbdc43cb3b52e57f918a6c7cfd0731626c5edbf14ec52d85ecda349fa3bdc",
+          "rewardReason": "3/5"
+        }
+      ],
+      "physical": [
+        {
+          "logical": 8,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        },
+        {
+          "logical": 9,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        },
+        {
+          "logical": 10,
+          "available": true,
+          "status": "Applied",
+          "chosen": "drug"
+        },
+        {
+          "logical": 11,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        },
+        {
+          "logical": 12,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        }
+      ],
+      "decisions": "2a87d5862e143a814b2aa52de56318c0ef7601d71681ac576287508054b30b94",
+      "presentation": "2de4dab5e5faa7dbfda1757c3702ce9e60b18d9fe67eb80c32cd85d0d7504dee",
+      "prefixes": [
+        {
+          "logical": 0,
+          "native": 1,
+          "bytes": 91985,
+          "save": "02eff8d810d1bc483da31b3f8cd5071bc2ed0dba6e2488fb4ed3051d71469abd",
+          "terminal": false,
+          "next": "4af4d1683d491ff3af64f967ecf3d6bc991788d4ec07d34999383e9ec235aae6"
+        },
+        {
+          "logical": 12,
+          "native": 101,
+          "bytes": 7508833,
+          "save": "ae91f08b11fe295422971611014917b2826767db596a98b39a12efcdabb93170",
+          "next": "ae91f08b11fe295422971611014917b2826767db596a98b39a12efcdabb93170",
+          "terminal": true
+        }
+      ],
+      "safe": "5240fa9c77cbd2d5c72b9795a12daa3603fa2c7d74b1c874b82403b78dfc76cb",
+      "safeBytes": 858601,
+      "closureInstants": 3,
+      "terminalClock": 101,
+      "elapsed": 120.0546784,
+      "correspondence": {
+        "pass": true,
+        "prior": "docs/planning/ASSEMBLED_CHARACTER_M220_INTOXICATION_EVIDENCE.json",
+        "hash": "68cdb703aa99c6c3336be31e0e0a9586bfda481e7af95d8005e3b05ae0c595f2",
+        "prior273": "docs/planning/ASSEMBLED_CHARACTER_M273_INTOXICATION_EVIDENCE.json",
+        "receiving": [
+          "logical",
+          "sleep",
+          "capacity",
+          "inhibited",
+          "active",
+          "maintained",
+          "spare",
+          "options",
+          "outcome",
+          "chosen",
+          "probabilities",
+          "draws",
+          "drawCount",
+          "journalCount",
+          "identity",
+          "mean",
+          "physicalDebt",
+          "rewardReason",
+          "physicalBurden",
+          "challenge",
+          "competence",
+          "motorAllowed"
+        ],
+        "source": {
+          "registry": "2c70a10802db054fa0ba0be395ed76e950d6365d8df46548ae9e2f6f22327526",
+          "initial": "4e022ee4966719b4f7da0b54b36f2c519357ce9505e17b08fb44a9651eb1ae2e",
+          "inputs": "d9d000718aca8df77416d399adaef9f84cd72749cadf3705ad5586f835735044",
+          "seed": "648aa5c579fb30f38af744d97d6ec840c7a91277a499a0d780f3e7314eca090b"
+        },
+        "candidate": "0.186",
+        "activation": "0",
+        "accepted0167": {
+          "path": "docs/planning/ASSEMBLED_CHARACTER_M324_INTOXICATION_EVIDENCE.json",
+          "fields": [
+            "rows.logical",
+            "rows.sleep",
+            "rows.capacity",
+            "rows.inhibited",
+            "rows.active",
+            "rows.maintained",
+            "rows.spare",
+            "rows.options",
+            "rows.outcome",
+            "rows.chosen",
+            "rows.probabilities",
+            "rows.draws",
+            "rows.drawCount",
+            "rows.journalCount",
+            "rows.identity",
+            "rows.mean",
+            "rows.physicalDebt",
+            "rows.rewardReason",
+            "rows.physicalBurden",
+            "rows.challenge",
+            "rows.competence",
+            "rows.motorAllowed",
+            "input",
+            "physical",
+            "closureInstants",
+            "terminalClock",
+            "prefix instants"
+          ],
+          "pass": true
+        }
+      }
+    },
+    "Full/Fast/3": {
+      "scenario": "Fast",
+      "law": "Full",
+      "seed": 3,
+      "key": "Full/Fast/3",
+      "model": "b020b4b87225295e02612dd6d88ceb3e1c3125daa5d6febff78aab1f77be6d31",
+      "input": "d9d000718aca8df77416d399adaef9f84cd72749cadf3705ad5586f835735044",
+      "initial": "ec9b67470ad43c53a9e031af3a9ea9a7b8e5ad5a7c55ee1f1905223eb3bd1d76",
+      "run": "6c88cfc77321079252ce4a3bc0a9f01d00df786dbf470edf13bebe5f56b5eeff",
+      "rows": [
+        {
+          "logical": 1,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": false,
+          "active": false,
+          "maintained": false,
+          "spare": 3,
+          "options": [
+            "drug"
+          ],
+          "outcome": "Chosen",
+          "chosen": "drug",
+          "probabilities": [
+            {
+              "action": "drug",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "journalCount": 0,
+          "identity": "0/1",
+          "formation": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "maintenance": "aa4274277d951b3e61902138e3dba243501281db257c60a7e3b08362699398ad",
+          "rewardReason": "1/1"
+        },
+        {
+          "logical": 2,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 200,
+          "inhibited": false,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "drug",
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "drug",
+          "probabilities": [
+            {
+              "action": "drug",
+              "p": "1/2"
+            },
+            {
+              "action": "withhold",
+              "p": "1/2"
+            }
+          ],
+          "draws": "46de5365a67c2c37dd4390f9f438388a9e8ead535b24511d916a02fe476d33ab",
+          "drawCount": 2,
+          "journal": "5b883a6a46301f0f37d8966ed25487c86b6cffb69ca073af5da14d60078289e3",
+          "journalCount": 1,
+          "identity": "-15/224",
+          "formation": "ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "48538fecc4f2a34a6a427ed9e404dc2e315a6d7b98dee226ffb1b8580fd80046",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 3,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "5b883a6a46301f0f37d8966ed25487c86b6cffb69ca073af5da14d60078289e3",
+          "journalCount": 1,
+          "identity": "-15/224",
+          "formation": "ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "dfe6b5277c867f869bd9f4081d652b96bcdea5448434128dde6b96db7d199b0d",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 4,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "5b883a6a46301f0f37d8966ed25487c86b6cffb69ca073af5da14d60078289e3",
+          "journalCount": 1,
+          "identity": "-15/224",
+          "formation": "ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "42f6abb490c09fd9baa55e87e41b14ccb27d71b39c89bdf20ff18178dc07aae2",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 5,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "5b883a6a46301f0f37d8966ed25487c86b6cffb69ca073af5da14d60078289e3",
+          "journalCount": 1,
+          "identity": "-15/224",
+          "formation": "ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "9c84d81cab29412dd3655a98833b20c2c352ae70d66a9c86b4acc1e0631e8934",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 6,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "5b883a6a46301f0f37d8966ed25487c86b6cffb69ca073af5da14d60078289e3",
+          "journalCount": 1,
+          "identity": "-15/224",
+          "formation": "ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "8b1a7e721d0d252e918ec70b51397ee64f739091f082731ba3f98aa7a55b463d",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 7,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "5b883a6a46301f0f37d8966ed25487c86b6cffb69ca073af5da14d60078289e3",
+          "journalCount": 1,
+          "identity": "-15/224",
+          "formation": "ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 800,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "16072aba04b182eac102b67aadeda9c092b23c391243ece52476a39a279dda61",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 8,
+          "sleep": [
+            0,
+            0,
+            400,
+            500
+          ],
+          "capacity": 800,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "5b883a6a46301f0f37d8966ed25487c86b6cffb69ca073af5da14d60078289e3",
+          "journalCount": 1,
+          "identity": "-15/224",
+          "formation": "ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 400,
+          "challenge": 200,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "04ba6dc45b812689703a1a1b98b7aaac57a15d093ab868bfc4cbbabf90ded61f",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 9,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "5b883a6a46301f0f37d8966ed25487c86b6cffb69ca073af5da14d60078289e3",
+          "journalCount": 1,
+          "identity": "-15/224",
+          "formation": "ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "92836d89545d7c9a500accd253d5d948abf07f831f18b37d3b98161ae77f3a2f",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 10,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "5b883a6a46301f0f37d8966ed25487c86b6cffb69ca073af5da14d60078289e3",
+          "journalCount": 1,
+          "identity": "-15/224",
+          "formation": "ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "323e98be3a0e5358eebc0f997101305922ecc087e5f38bbe0b9bfba5e90390f5",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 11,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "5b883a6a46301f0f37d8966ed25487c86b6cffb69ca073af5da14d60078289e3",
+          "journalCount": 1,
+          "identity": "-15/224",
+          "formation": "ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "80cae8bb2145e3ec29e44f8bd3fc600025febe83319a7a68666b57ea8ccb65ab",
+          "rewardReason": "3/5"
+        },
+        {
+          "logical": 12,
+          "sleep": [
+            0,
+            0,
+            0,
+            500
+          ],
+          "capacity": 1000,
+          "inhibited": true,
+          "active": true,
+          "maintained": true,
+          "spare": 2,
+          "options": [
+            "withhold"
+          ],
+          "outcome": "Chosen",
+          "chosen": "withhold",
+          "probabilities": [
+            {
+              "action": "withhold",
+              "p": "1/1"
+            }
+          ],
+          "draws": "0a6361b3a802f55cd5ae06101c88a1e216320fe11cc0cfe1d791eed08a1200fd",
+          "drawCount": 0,
+          "journal": "5b883a6a46301f0f37d8966ed25487c86b6cffb69ca073af5da14d60078289e3",
+          "journalCount": 1,
+          "identity": "-15/224",
+          "formation": "ace195a3a20044241e301eed74b5a91ba492fe56adc10ebb8be4ccb41fa34327",
+          "learned": "779b519edb19aa88cd081c47f6da877aa9c7d4eca8ebf28a53b9861987330db1",
+          "mean": 600,
+          "physicalDebt": 0,
+          "physicalBurden": 0,
+          "challenge": 0,
+          "competence": 300,
+          "motorAllowed": true,
+          "goal": "3871318f99f856f160d3157a581b30aadba6ef705e21ad337b23d6b023a1ad32",
+          "maintenance": "584bbdc43cb3b52e57f918a6c7cfd0731626c5edbf14ec52d85ecda349fa3bdc",
+          "rewardReason": "3/5"
+        }
+      ],
+      "physical": [
+        {
+          "logical": 8,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        },
+        {
+          "logical": 9,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        },
+        {
+          "logical": 10,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        },
+        {
+          "logical": 11,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        },
+        {
+          "logical": 12,
+          "available": true,
+          "status": "Withheld",
+          "chosen": "withhold"
+        }
+      ],
+      "decisions": "06d4060ac1dcbac71db741b95c55196721a23b5514fd536941a41c7c1091c383",
+      "presentation": "22dba658292588303c2172766f3e673e3d29a4d326ee99c448f2e24cfee98b79",
+      "prefixes": [
+        {
+          "logical": 0,
+          "native": 1,
+          "bytes": 91985,
+          "save": "33a1f632139c118fa00cbbbc524c6fe62a458ade5d9df2bc231b423f90d67e5c",
+          "terminal": false,
+          "next": "afdfb7421177a2ab9258b8b36b013dd6aa4363f5340d3d5894481fd391249793"
+        },
+        {
+          "logical": 12,
+          "native": 101,
+          "bytes": 6832342,
+          "save": "66be3462609de00049c4b200a64caa749e9cae6330c8965d6825ab7839c7453a",
+          "next": "66be3462609de00049c4b200a64caa749e9cae6330c8965d6825ab7839c7453a",
+          "terminal": true
+        }
+      ],
+      "safe": "061f3adea0bde48d213ca8e84e9e238779ae6684befba0597c1847d82d173835",
+      "safeBytes": 767381,
+      "closureInstants": 3,
+      "terminalClock": 101,
+      "elapsed": 117.42062319999997,
+      "correspondence": {
+        "pass": true,
+        "prior": "docs/planning/ASSEMBLED_CHARACTER_M220_INTOXICATION_EVIDENCE.json",
+        "hash": "68cdb703aa99c6c3336be31e0e0a9586bfda481e7af95d8005e3b05ae0c595f2",
+        "prior273": "docs/planning/ASSEMBLED_CHARACTER_M273_INTOXICATION_EVIDENCE.json",
+        "receiving": [
+          "logical",
+          "sleep",
+          "capacity",
+          "inhibited",
+          "active",
+          "maintained",
+          "spare",
+          "options",
+          "outcome",
+          "chosen",
+          "probabilities",
+          "draws",
+          "drawCount",
+          "journalCount",
+          "identity",
+          "mean",
+          "physicalDebt",
+          "rewardReason",
+          "physicalBurden",
+          "challenge",
+          "competence",
+          "motorAllowed"
+        ],
+        "source": {
+          "registry": "aec289bc712dc0eccb6662918216d94120901390265cbdf7ac1c77b9225e08c5",
+          "initial": "4e022ee4966719b4f7da0b54b36f2c519357ce9505e17b08fb44a9651eb1ae2e",
+          "inputs": "d9d000718aca8df77416d399adaef9f84cd72749cadf3705ad5586f835735044",
+          "seed": "648aa5c579fb30f38af744d97d6ec840c7a91277a499a0d780f3e7314eca090b"
+        },
+        "candidate": "0.186",
+        "activation": "0",
+        "accepted0167": {
+          "path": "docs/planning/ASSEMBLED_CHARACTER_M324_INTOXICATION_EVIDENCE.json",
+          "fields": [
+            "rows.logical",
+            "rows.sleep",
+            "rows.capacity",
+            "rows.inhibited",
+            "rows.active",
+            "rows.maintained",
+            "rows.spare",
+            "rows.options",
+            "rows.outcome",
+            "rows.chosen",
+            "rows.probabilities",
+            "rows.draws",
+            "rows.drawCount",
+            "rows.journalCount",
+            "rows.identity",
+            "rows.mean",
+            "rows.physicalDebt",
+            "rows.rewardReason",
+            "rows.physicalBurden",
+            "rows.challenge",
+            "rows.competence",
+            "rows.motorAllowed",
+            "input",
+            "physical",
+            "closureInstants",
+            "terminalClock",
+            "prefix instants"
+          ],
+          "pass": true
+        }
+      }
+    }
+  },
+  "mainQualification": {
+    "pass": true,
+    "candidate": "0.186",
+    "cases": 9,
+    "rows": 108,
+    "prefixes": 18,
+    "advancing": 9,
+    "terminal": 9,
+    "scope": "seeds1..3 main connection only; full20/55 remains required"
+  }
+}
