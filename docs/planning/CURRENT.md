@@ -1,4 +1,4 @@
-# Current work — Family12.2 accepted on final0.186 (M520 complete)
+# Current work — M521 final Family12.4 replay: causal disclosure (M337)
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus21/21; final families12.1/12.2/12.3/12.5/12.6/12.8/12.9/12.10/12.11.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
@@ -10,17 +10,30 @@ Next major milestone (owner2026-12-07 "proceed with the next major milestone"):
 definition-of-assembled condition8 needs every family on the final candidate.
 Families still version-scoped: 12.4/12.7/12.14@0.167, 12.12@0.183,
 12.13@0.184; 12.15 final replay pending. Order (work order post-M293): 12.3, 12.1, 12.2 done.
-Final Family12.2 series (cited accepted M335 gates, unchanged assertions except version
-identity, each 0.167 fixture received by the accepted M461 finalHabit receiver):
-already final: M319 (12.2-1) at M507; M330–M332 all22 alternatives (12.2-6) at M467–M469.
-Remaining: M517 M327 Need (12.2-3/4/5) and M328 priority (12.2-2); M518 M329 acquired
-motives (12.2-5); M519 M333 goal item/criterion and M334 route (12.2-6: 16 goal
-mappings); M520 finite acceptance. Each record compares with its accepted0.167 record.
-Kept historical: M327–M335 0.167 receipts, M251/0.155, original M245–M270 controls and
+Final Family12.4 series (cited accepted M340 gates, unchanged assertions, each0.167
+current fixture through the accepted M461 finalHabit receiver): already final: M336
+confidence (12.4-1/2/3) at M439. Remaining: M521 M337 causal disclosure (12.4-4/5/9);
+M522 M338 expectation history (12.4-6/7); M523 M339 perceived control (12.4-8); M524
+finite acceptance. Each record compares with its accepted0.167 record.
+Kept historical: M336–M340 0.167 receipts, M257/0.157, original M253–M256 controls and
 saved diagnoses. Run Vitest from an upper-case C:/ cwd (see M455).
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
-## Next
-Family12.2 is complete. Next in the adopted order: Family12.4 (accepted0.167 M340,
-0.157 M257). Its final series needs a bounded card before code, built from M340's
-cited gates and what earlier final packages already replayed.
+## Bounded card (before code)
+First Family12.4 final package. Capabilities on final0.186: an actual failure (obstruction
+at4) yields explanation1/10 delivered at6 and, after later evidence, a corrected9/10
+delivered at8; denied correction keeps1/10; unknown/success give no explanation; current
+evidence waits; delivery/access gates keep the belief private; hidden obstruction changes
+Blocked/Applied while safe reports, expression and recipient knowledge stay equal; repeat
+and restore are exact to termination; malformed topics and old versions are rejected.
+New src/test/assembledCausalDisclosureFinal.test.ts is generated (gen521) from
+assembledCausalDisclosureCarry.test.ts: the0.167 current fixture passes through finalHabit;
+assertions unchanged; the M254 claims comparisons stay; evidence goes to
+ASSEMBLED_CHARACTER_M521_CAUSAL_EVIDENCE.json. correspondence521 compares every record
+with accepted M337 (except its closing preservation record): state/outputs/trace trios
+through the shared final-save reader; string save hashes are identity; unclassified
+blocks fail. Failures retained and diagnosed. RO010/015/020 as M466.
+Budget: 1800s, 600s per check (M337 ~746s); <1MiB evidence. Checks serial: types;
+primary; boundaries; privacy; admission; correspondence521; preservation;
+boundaries/evidence/research; staged/git-size.
+Done: the four causal337 gates and correspondence521 pass on0.186.
