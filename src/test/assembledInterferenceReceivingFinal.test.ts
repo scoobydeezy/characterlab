@@ -167,3 +167,4 @@ function correspondFinal(n:number,accepted:string){
  writeEvidence(file,JSON.stringify(w,null,2)+'\n');
 }
 it('correspondence533 final interference356 against accepted M356 0.167',()=>{correspondFinal(533,'M356');});
+it('correspondence534 final interference357 against accepted M357 0.167',()=>{correspondFinal(534,'M357');});
