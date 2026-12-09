@@ -1,8 +1,9 @@
-# Current work — M561 final Family12.15 denied, hidden, continuation (M421)
+# Current work — M562 final Family12.15 acceptance
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus21/21; final families12.1–12.14.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
+[M561](ASSEMBLED_CHARACTER_M561_RESULT.md): M421 denied, hidden and continuation pass on final0.186; all 12.15 replays done.
 [M560](ASSEMBLED_CHARACTER_M560_RESULT.md): M420 native primary, capacity and captured proof pass on final0.186.
 [M559](ASSEMBLED_CHARACTER_M559_RESULT.md): M419 current carry, coexistence and public suites pass on final0.186.
 [M558](ASSEMBLED_CHARACTER_M558_RESULT.md): Family12.13 accepted on final0.186 (all nine clauses).
@@ -43,17 +44,20 @@ Run Vitest from an upper-case C:/ cwd (see M455).
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
 ## Bounded card (before code)
-Third Family12.15 final package: M421's gates on final0.186 from the committed
-assembledLongitudinalStoryFinal.test.ts (gen560) with CHARACTER_MEMORY_PACKAGE=M561:
-final560 denied, hidden (both compare with M560's final native primary through read())
-and continuation (restore at39; terminal equals M560's primary). No assertion change.
-A generated assembledLongitudinalStoryFinalCorrespondence.test.ts adds
-correspondence561: every M421 record (denied, hidden, continuation, their diagnostic-
-and probe- records) equals M561's under the same name: values exactly and every block
-by sha256 and length (same rules and production), failure- records listed.
+Finite Family12.15 acceptance on final0.186, as M558 for 12.13. A new
+assembledLongitudinalFinalAcceptance.test.ts reviews, without any simulation, the
+committed logs and evidence of M559–M561 (archived evidence restored and hash-checked):
+- every named final test passes in its log (exact counts and full multiplicity); the
+  unprefixed suites pass by their summary lines (standing coexistence 1; five
+  longitudinal public suites 36); each failure later passes in its package and is named
+  (correspondence559 first run);
+- each correspondence (559 same-version reader; 560 and 561 byte-exact) exists with its
+  expected counts;
+- the clause map E:1..12 cites the final replays.
+Evidence goes to ASSEMBLED_CHARACTER_M562_EVIDENCE.json. The register's F-12.15 row
+becomes ACCEPTED (final0.186), citing M562 and M559–M561 with historical M419–M421.
+Condition 8 is then met: every family accepted on final0.186; condition 9 next.
 Failures are retained and diagnosed; no criterion changes. RO010/015/020 as M466.
-Budget: 1800s, 600s per check (M421 ~350s each). Checks serial: types; denied and
-hidden; continuation; correspondence561; preservation diff;
-boundaries/evidence/research; staged.
-Done: the M421 gates and correspondence561 pass on0.186; then the Family12.15
-acceptance (M562).
+Budget: 1800s, 600s per check. Checks serial: types; acceptance review; preservation
+diff; boundaries/evidence/research; staged.
+Done: F-12.15 accepted on final0.186.
