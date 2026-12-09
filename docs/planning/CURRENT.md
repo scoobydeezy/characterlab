@@ -69,6 +69,9 @@ worktree of HEAD (autocrlf off) where new scripts/restore-values-closure-bytes.m
 writes each artifact's frozen line endings, asserting every sha256 and that each file
 normalizes to its committed blob. Its manifest joins the evidence; the correspondence
 re-verifies it and compares receipts by LF bytes. The worktree is removed afterwards.
+Amendment2 (retained frozen-plan failure): the runs predate the documented phase50 test
+correction, so for the replay only, the tree's valuesIntegrationPublic.test.ts holds the
+preserved pre-correction bytes (sha256 = frozenSha256; hashed, never executed by it).
 Budget: 1800s, 600s per check. Checks serial: types; the four suites; assembledValues;
 matrix check (retained failure); restoration; matrix check in the restored tree; five
 model replays; correspondence; preservation diff; boundaries/evidence/research; staged.
