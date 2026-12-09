@@ -64,8 +64,7 @@ A correspondence test compares the final records with the historical ones, namin
 declared class: identity, registry slots, and any 0.3→0.186 law change in the path. An
 unexplained difference is a finding and stops. Failures retained; no criterion changes.
 RO010/015/020 as M466.
-Budget: 1800s, 600s per check. Checks serial: types; M3 unchanged; final replay;
-correspondence; preservation diff; boundaries/evidence/research; staged.
+Budget 1800s/600s per check; serial: types; M3 unchanged; final replay; correspondence; preservation; repo checks; staged.
 First-step findings (recorded before code):
 - The unit1 control is a separate rules version (0.2). The 0.3 rules reject unit1
   ("context unit"), so the final witness is the calibrated arm. Its controlled
