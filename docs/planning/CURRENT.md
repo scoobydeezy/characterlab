@@ -66,4 +66,16 @@ unexplained difference is a finding and stops. Failures retained; no criterion c
 RO010/015/020 as M466.
 Budget: 1800s, 600s per check. Checks serial: types; M3 unchanged; final replay;
 correspondence; preservation diff; boundaries/evidence/research; staged.
+First-step findings (recorded before code):
+- The unit1 control is a separate rules version (0.2). The 0.3 rules reject unit1
+  ("context unit"), so the final witness is the calibrated arm. Its controlled
+  comparison is the history×body interaction contrast inside that arm (delta(1)−delta(0)
+  ≠ 0 for U and reasons, plus changed choices). The unit1 arm and the version and
+  rejection checks stay historical controls (the unchanged run).
+- The candidate receiver is promote/finalCandidate (M423/M459). Its adopted 0.160
+  activation0 edit (task-reason-dice field 2) and any later adopted law in the path
+  become declared classes, measured against the unchanged 0.3 records.
+- The M3 helpers are file-local, so the final test imports the M3 file under vi.mock of
+  fixtures/assembledInteraction (M423 manner). Any assertion that breaks only on the
+  0.3/0.186 bundle is named, not edited.
 Done: the M3 interaction witness passes on final0.186, or the difference is named.
