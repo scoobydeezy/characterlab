@@ -1,8 +1,9 @@
-# Current work — M557 final Family12.13 communication completion (M418)
+# Current work — M558 final Family12.13 acceptance
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus21/21; final families12.1–12.12 and 12.14.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
+[M557](ASSEMBLED_CHARACTER_M557_RESULT.md): M418 completion gates pass on final0.186; all 12.13 replays done.
 [M556](ASSEMBLED_CHARACTER_M556_RESULT.md): M417 correction, originals and public suites pass on final0.186.
 [M555](ASSEMBLED_CHARACTER_M555_RESULT.md): M416 channel gates pass on final0.186.
 [M554](ASSEMBLED_CHARACTER_M554_RESULT.md): Family12.12 accepted on final0.186 (all eight clauses).
@@ -35,18 +36,18 @@ Run Vitest from an upper-case C:/ cwd (see M455).
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
 ## Bounded card (before code)
-Third Family12.13 final package: M418's assembledCommunicationCompletion gates on
-final0.186 (communication418 purpose truth, contrary, contested, disclose, withhold;
-display positive, zero, disabled, denied; affect continuation). Purpose and display
-fixtures (rules0.184) pass through receiveFinalFormation from0.184; this includes the
-admission and opportunity control fixtures, whose source bytes are recorded but not run.
-A new assembledCommunicationCompletionFinal.test.ts is generated: prefix communication418
-becomes final557; every assertion unchanged; evidence to M557 (archived over 1MiB).
-correspondence557 compares all M418 records by the shared same-version reader. A
-difference outside that reader is diagnosed first. Failures are retained and diagnosed;
-no criterion changes. RO010/015/020 as M466.
-Budget: 1800s, 600s per check (M418 ~500s). Checks serial: types; layout; purpose;
-display and affect continuation; correspondence557; preservation diff;
-boundaries/evidence/research; staged.
-Done: the M418 gates and correspondence557 pass on0.186; then the Family12.13
-acceptance (M558).
+Finite Family12.13 acceptance on final0.186, as M554 for 12.12. A new
+assembledCommunicationFinalAcceptance.test.ts reviews, without any simulation, the
+committed logs and evidence of M555–M557 (archived evidence restored and hash-checked):
+- every named final test passes in its log (exact counts and full multiplicity), the
+  four public suites pass 127 tests, and each failure is retained and named;
+- each correspondence record (555, 556, 556 original, 557) exists with its expected
+  counts and classes: same-version reader; original operators by sha256 and length;
+- the clause map E:1..9 cites the final replays.
+Evidence goes to ASSEMBLED_CHARACTER_M558_EVIDENCE.json. The register's F-12.13 row
+becomes ACCEPTED (final0.186), citing M558 and M555–M557 with historical M418/0.184.
+Condition-8 status: 12.15 final replay next. Failures are retained and diagnosed; no
+criterion changes. RO010/015/020 as M466.
+Budget: 1800s, 600s per check. Checks serial: types; acceptance review; preservation
+diff; boundaries/evidence/research; staged.
+Done: F-12.13 accepted on final0.186.
