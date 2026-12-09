@@ -1,8 +1,9 @@
-# Current work — M549 final Family12.12 undertaking meaning seeds 4–7
+# Current work — M550 final Family12.12 enacted refusal cost (M413)
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus21/21; final families12.1–12.11 and 12.14.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
+[M549](ASSEMBLED_CHARACTER_M549_RESULT.md): M410 seeds 4–7, causal gate and repeat pass on final0.186; M410 done.
 [M548](ASSEMBLED_CHARACTER_M548_RESULT.md): M410 seeds 0–3 pass on final0.186.
 [M547](ASSEMBLED_CHARACTER_M547_RESULT.md): M408 cases and the all-final domain gate pass on final0.186.
 [M546](ASSEMBLED_CHARACTER_M546_RESULT.md): M409 continuation domains pass on final0.186.
@@ -30,15 +31,20 @@ Run Vitest from an upper-case C:/ cwd (see M455).
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
 ## Bounded card (before code)
-Ninth Family12.12 final package: M410's seeds 4–7, the captured causal and probability
-gate (all eight seeds) and the exact repeat (seed0 save equals M548's) on final0.186,
-with the committed assembledUndertakingMeaningFinal.test.ts (gen548, receiveFinalFormation
-from0.181, prefix final548, every assertion unchanged), run with
-CHARACTER_MEMORY_PACKAGE=M549. The gate and repeat read the merged M548 (restored from
-the archive) and M549 records. correspondence549 compares M410's seed4–7, causalGate and
-repeat records by the shared same-version reader. Evidence over 1MiB is archived.
-Failures are retained and diagnosed; no criterion changes. RO010/015/020 as M466.
-Budget: 1800s, 600s per check (~125s per seed; repeat ~100s). Checks serial: types;
-seeds 4–5; seeds 6–7; gate and repeat; correspondence549; preservation diff;
-boundaries/evidence/research; staged.
-Done: M410 seeds 4–7, the gate, the repeat and correspondence549 pass on0.186.
+Tenth Family12.12 final package: M413's enacted refusal cost repair gates on final0.186
+(identity413 native instruction0, main0, main6, correction0; predecessor fractional
+control; composed self and cost motives; captured probability and qualification;
+authenticated cost basis; distinct motive ownership; repeat rollback and no-declaration
+carry). M414 (cohort) and M415 (controls) follow as M551 and M552. The first step, with no
+simulation, reads assembledEnactedCoercion's package switches and every cross-package
+evidence read. A new assembledEnactedCoercionFinal.test.ts is generated: M550, M551 and
+M552 map to the M413, M414 and M415 modes; repair fixtures (rules0.183) pass through
+receiveFinalFormation; prefixes identity413/414/415 become final550/551/552; every
+assertion unchanged. Reads of accepted M410, M413 or M414 records go to their final
+replays (M548/M549, M550, M551); a read of any other package stops for diagnosis. Older
+controls keep their historical rules runs. correspondence550 compares M413 by the shared
+same-version reader. Evidence over 1MiB is archived. Failures are retained and
+diagnosed; no criterion changes. RO010/015/020 as M466.
+Budget: 1800s, 600s per check (M413 ~1100s). Checks serial: types; layout; groups as
+M413's checks; correspondence550; preservation diff; boundaries/evidence/research; staged.
+Done: the M413 gates and correspondence550 pass on0.186.
