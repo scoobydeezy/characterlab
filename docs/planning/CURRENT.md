@@ -1,8 +1,9 @@
-# Current work — M564 Values supplement on final (condition 9)
+# Current work — M565 condition-9 acceptance on final
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus21/21; final families15/15 (condition8 met, M562).
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
+[M564](ASSEMBLED_CHARACTER_M564_RESULT.md): Values supplement passes on final0.186; 125 receipts byte-equal to the closure.
 [M563](ASSEMBLED_CHARACTER_M563_RESULT.md): condition-9 survey: all members/families/foundations final; open: Values supplement, RO-C3-009 ruling.
 [M562](ASSEMBLED_CHARACTER_M562_RESULT.md): Family12.15 accepted on final0.186 (all twelve clauses); condition 8 met.
 [M561](ASSEMBLED_CHARACTER_M561_RESULT.md): M421 denied, hidden and continuation pass on final0.186; all 12.15 replays done.
@@ -34,8 +35,8 @@ definition-of-assembled condition8 needs every family on the final candidate.
 Condition 8 met (M562): every family replayed and accepted on final0.186.
 Condition 9 next: the pinned baseline replays on the assembled character with accepted
 explanations of differences; no unresolved defect, conflict, missing phenomenon or
-unclassified difference may remain. Open (M563): Values supplement not replayed on
-final (M564); then condition-9 acceptance (M565).
+unclassified difference may remain. M563 survey; M564 Values supplement final;
+condition-9 acceptance next (M565).
 Owner ruling2026-12-09 ("yes, accept it"): condition 9 may be declared with RO-C3-009
 still ACTIVE and its blocks (whole-biography qualification, identity reduction)
 retained; it is neither discharged nor reclassified.
@@ -43,36 +44,25 @@ Kept historical: all version-scoped receipts and original controls.
 Run Vitest from an upper-case C:/ cwd (see M455).
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
-## Bounded card (before code; amended after first step)
-Values supplement on final0.186 (baseline.supplement, final Values integration closure).
-First step read closure.json, plan.json, qualify-values-integration.mjs and the
-qualification: the closure suites import src/campaign3 only (no assembled fixture rules
-version; src/campaign3 unchanged since the closure). The 47 affected tests are
-valuesIntegration(11), valuesIntegrationOwnership(2), valuesIntegrationPublic(22) and
-valuesPublic(12). check-values-integration-matrix.mjs authenticates the frozen plan's
-artifact graph against the tree and the stored receipts; it executes nothing.
-Checks: the four suites unchanged (47 tests); the matrix check unchanged; a new
-scripts/replay-values-integration-final.mjs, identical to the qualifier but for its
-output directory (gitignored, plan.json copied byte-exact), executes all125 runs on
-final production per model (asserting the frozen plan recomputes exactly); a new
-assembledValuesFinalCorrespondence.test.ts asserts the one-literal derivation and that
-every new receipt equals the closure's by sha256 and length (125 runs, 625 prefixes,
-6500 stages), writing M564 evidence. assembledValues.test.ts (M34, rules0.34, the
-assembled Values controls) runs unchanged as historical; the rules-only receiver does
-not apply (fewer than65 slots). Failures retained and diagnosed; no criterion changes.
+## Bounded card (before code)
+Condition-9 finite acceptance on final0.186. A new assembledBaselineFinalAcceptance.test.ts
+reads the BASELINE, register, RESEARCH_OBLIGATIONS.json, the M563 and M564 evidence and
+results, and this card's owner ruling. It asserts every pinned entry's class:
+- 21 members and 15 families (132 clauses) final;
+- foundation and semCorrection final (M422);
+- affectTraceDefect and 17 obligations conditional, triggers retained;
+- RO-C3-009 ACTIVE under the 2026-12-09 ruling, its two blocks retained, and no final
+  acceptance claiming either;
+- supplement final (M564).
+
+Differences: every final family row names its declared final classes, and the survey
+finds no open entry. M564's line-ending class is named. No unclassified difference,
+defect, conflict or missing phenomenon may remain. If one does, it is stated and work
+stops.
+
+It writes M565 evidence. The register PRESERVE row gains the ruling, and condition 9 is
+declared in CURRENT and the result. No criterion changes; failures are retained.
 RO010/015/020 as M466.
-Amendment (after the retained matrix-check failure): the plan hashes are over the
-original Windows working bytes; this checkout (autocrlf) differs only by line endings
-(118 LF, 15 CRLF, 8 split LF-then-CRLF; the public test is the documented phase50
-correction). The checker and replay therefore run unchanged in a temporary detached
-worktree of HEAD (autocrlf off) where new scripts/restore-values-closure-bytes.mjs
-writes each artifact's frozen line endings, asserting every sha256 and that each file
-normalizes to its committed blob. Its manifest joins the evidence; the correspondence
-re-verifies it and compares receipts by LF bytes. The worktree is removed afterwards.
-Amendment2 (retained frozen-plan failure): the runs predate the documented phase50 test
-correction, so for the replay only, the tree's valuesIntegrationPublic.test.ts holds the
-preserved pre-correction bytes (sha256 = frozenSha256; hashed, never executed by it).
-Budget: 1800s, 600s per check. Checks serial: types; the four suites; assembledValues;
-matrix check (retained failure); restoration; matrix check in the restored tree; five
-model replays; correspondence; preservation diff; boundaries/evidence/research; staged.
-Done: the Values supplement passes on final0.186 with its closure counts.
+Budget: 1800s, 600s per check. Checks serial: types; acceptance; preservation diff;
+boundaries/evidence/research; staged.
+Done: condition 9 is accepted on final0.186, or the blocking item is named.
