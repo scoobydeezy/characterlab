@@ -1,8 +1,9 @@
-# Current work — M562 final Family12.15 acceptance
+# Current work — M563 condition-9 baseline survey
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
-rules/registry0.186. Corpus21/21; final families12.1–12.14.
+rules/registry0.186. Corpus21/21; final families15/15 (condition8 met, M562).
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
+[M562](ASSEMBLED_CHARACTER_M562_RESULT.md): Family12.15 accepted on final0.186 (all twelve clauses); condition 8 met.
 [M561](ASSEMBLED_CHARACTER_M561_RESULT.md): M421 denied, hidden and continuation pass on final0.186; all 12.15 replays done.
 [M560](ASSEMBLED_CHARACTER_M560_RESULT.md): M420 native primary, capacity and captured proof pass on final0.186.
 [M559](ASSEMBLED_CHARACTER_M559_RESULT.md): M419 current carry, coexistence and public suites pass on final0.186.
@@ -29,35 +30,27 @@ rules/registry0.186. Corpus21/21; final families12.1–12.14.
 M466 owner ruling2026-12-06: counted canonical description order reader class.
 Next major milestone (owner2026-12-07 "proceed with the next major milestone"):
 definition-of-assembled condition8 needs every family on the final candidate.
-Families still needing a final replay: 12.15 (M421 at0.186/063bdd72 predates the
-M422 final foundation gate). Order: 12.3, 12.1, 12.2, 12.4, 12.7, 12.14, 12.12, 12.13
-done; 12.15 now.
-Final Family12.15 series (cited M419–M421 gates, unchanged assertions): M419 current
-carry, standing coexistence and five longitudinal public suites (M559); M420 native
-primary, capacity binding, captured primary proof and adaptation capacity (M560); M421
-denied, hidden and continuation (M561); then finite acceptance (M562). M419's fixture
-(0.185) passes through receiveFinalFormation; M420/421 fixtures are native0.186 and run
-unchanged. M419 records correspond by the same-version reader; M420/421 records
-(same rules) are compared byte-exact.
-Kept historical: M419–M421 receipts and original controls.
+Condition 8 met (M562): every family replayed and accepted on final0.186.
+Condition 9 next: the pinned baseline replays on the assembled character with accepted
+explanations of differences; no unresolved defect, conflict, missing phenomenon or
+unclassified difference may remain.
+Kept historical: all version-scoped receipts and original controls.
 Run Vitest from an upper-case C:/ cwd (see M455).
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
 ## Bounded card (before code)
-Finite Family12.15 acceptance on final0.186, as M558 for 12.13. A new
-assembledLongitudinalFinalAcceptance.test.ts reviews, without any simulation, the
-committed logs and evidence of M559–M561 (archived evidence restored and hash-checked):
-- every named final test passes in its log (exact counts and full multiplicity); the
-  unprefixed suites pass by their summary lines (standing coexistence 1; five
-  longitudinal public suites 36); each failure later passes in its package and is named
-  (correspondence559 first run);
-- each correspondence (559 same-version reader; 560 and 561 byte-exact) exists with its
-  expected counts;
-- the clause map E:1..12 cites the final replays.
-Evidence goes to ASSEMBLED_CHARACTER_M562_EVIDENCE.json. The register's F-12.15 row
-becomes ACCEPTED (final0.186), citing M562 and M559–M561 with historical M419–M421.
-Condition 8 is then met: every family accepted on final0.186; condition 9 next.
-Failures are retained and diagnosed; no criterion changes. RO010/015/020 as M466.
-Budget: 1800s, 600s per check. Checks serial: types; acceptance review; preservation
-diff; boundaries/evidence/research; staged.
-Done: F-12.15 accepted on final0.186.
+Condition-9 survey, no simulation and no criterion change. A new
+assembledBaselineFinalSurvey.test.ts reads ASSEMBLED_CHARACTER_BASELINE.json and maps
+every pinned entry to its final0.186 evidence:
+- 21 members: each member's final acceptance result and evidence (register rows);
+- 15 families and their clauses: the final acceptance package (M445–M562);
+- 18 conditional obligations: their status in RESEARCH_OBLIGATIONS.json;
+- supplement, carry-forward and the 9 foundation constraints: their cited final gates.
+Each entry is classified as final-accepted (cited package and evidence present and
+hash-checked), conditional (trigger retained), or open. Every open entry is named.
+Evidence goes to ASSEMBLED_CHARACTER_M563_EVIDENCE.json. The result proposes the bounded
+condition-9 replay plan from the open list. If the plan needs a decision that belongs to
+the owner, it is stated and work stops.
+Budget: 1800s, 600s per check. Checks serial: types; survey; preservation diff;
+boundaries/evidence/research; staged.
+Done: every baseline entry classified, with the open list and the condition-9 plan.

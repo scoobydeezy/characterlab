@@ -1,0 +1,94 @@
+{
+  "candidate": "0.186",
+  "plan": "7bfc5a6b",
+  "integrity": [
+    {
+      "milestone": "M559",
+      "tests": 5,
+      "laterPassedAfterFailure": [
+        "correspondence559 final longitudinal current carry against accepted M419"
+      ],
+      "commands": 15,
+      "retainedFailures": 1,
+      "log": "ad0f1ca0a31dc01786bbc6a1fd2a0a0a97ae4ca2769f2537d8e7391e70eefe1b",
+      "unprefixed": {
+        "standingCoexistence": 1,
+        "longitudinalPublicSuites": {
+          "files": 5,
+          "tests": 36
+        }
+      },
+      "evidence": {
+        "file": "ASSEMBLED_CHARACTER_M559_EVIDENCE.json",
+        "bytes": 1212129,
+        "sha256": "9a6d8b774f49c0fef2e829eb9941fe956e661fad976596f6d6b5c522bc42361c"
+      }
+    },
+    {
+      "milestone": "M560",
+      "tests": 8,
+      "laterPassedAfterFailure": [],
+      "commands": 11,
+      "retainedFailures": 0,
+      "log": "13e416c47a44f4d0f276c583f441e50ffab18e0843a43f5938aa9deafb2c4b6b",
+      "evidence": {
+        "file": "ASSEMBLED_CHARACTER_M560_EVIDENCE.json",
+        "bytes": 1154256,
+        "sha256": "34de089a7975b7d4a51e86d70a5b2ace9ef027452e9351c87a3a97a85de81a48"
+      }
+    },
+    {
+      "milestone": "M561",
+      "tests": 4,
+      "laterPassedAfterFailure": [],
+      "commands": 10,
+      "retainedFailures": 0,
+      "log": "dbba44b887cd8a0729bab218458a13e1d309e69b84719375ab3835d5045f5af9",
+      "evidence": {
+        "file": "ASSEMBLED_CHARACTER_M561_EVIDENCE.json",
+        "bytes": 2230232,
+        "sha256": "b529655f36785a61fd8bfb8b6f474c2033bdc35648161be878b7f2a0e8379df1"
+      }
+    }
+  ],
+  "correspondence": {
+    "M559": {
+      "records": 5,
+      "blocks": 10,
+      "saves": 4,
+      "rows": 2736,
+      "terminal": 0,
+      "historicalExcluded": 1,
+      "retained": 0
+    },
+    "M560": {
+      "primaryBlocksEqualFailure4": 7,
+      "primaryValues": 5,
+      "draws": 2,
+      "historicalExcluded": 7,
+      "retained": 0
+    },
+    "M561": {
+      "records": 7,
+      "blocks": 14,
+      "values": 1266,
+      "historicalExcluded": 0,
+      "retained": 0
+    }
+  },
+  "clauses": {
+    "12.15-1 development": "M560 (M420 native primary: event-time formation qualifies at4) and M559 (M419 current carry qualifications)",
+    "12.15-2 routines": "M560 (native primary and captured proof: acquired cue access offers the learned route at46, p=7/9) and M559 (routine public suite)",
+    "12.15-3 memories": "M560 (native primary: real episode loss, retained detail39 and summary recall43) and M559 (public suite)",
+    "12.15-4 relationships": "M559 (M419 two encounters; REL byte-stable through episodic expiry) and M560 (REL stable9–46)",
+    "12.15-5 skill": "M560 (native primary K1/8..9/16, actual36 fails and44 succeeds; adaptation capacity) and M559 (current disuse)",
+    "12.15-6 goals": "M560 (native primary: A quiet, B live at46; own motive0) and M559 (goal and goal horizon public suites)",
+    "12.15-7 identity": "M559 (current carry: qualified expression, BIO stable; standing coexistence) and M561 (denied keeps P equal to the primary)",
+    "12.15-8 habits": "M561 (denied: no receipts and no route offer) against M560 (primary receipts and offer)",
+    "12.15-9 changing expectations": "M560 (native primary: earned reward estimate changes) and M561 (denied: no estimate before the probe)",
+    "12.15-10 consolidation": "M560 (native primary: one summary, reconstructed43 from both sources)",
+    "12.15-11 loss": "M560 (native primary: episodic loss, interference and disuse; BIO/REL kept) and M559 (personal loss public suite)",
+    "12.15-12 adaptation": "M560 (native primary: practice restores execution at44) and M561 (denied p contrast, hidden state identity, continuation from39)"
+  },
+  "retainedFailures": 1
+}
