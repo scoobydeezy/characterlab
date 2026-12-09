@@ -74,5 +74,5 @@ Amendment (retained failures): finalCandidate rejects M3: its template adds 4 re
 entries (243.1, template persons M3 never declared). New fixtures/assembledInteractionFinal.ts
 repeats finalCandidate with 243.1 removable (as M423 names/M459 locations), asserting none
 was in M3's S0, and lifts numericProfileVersion task-cognitive→assembled-task-exact (M21b domain
-label; M3's two tasks lie inside it). Imported fixtures register other suites' tests: runs filter "M3 B".
+label; M3's two tasks lie inside it) and adopts the M20 standing unit1/4 cap3 (M3 unit1). Imported fixtures register other suites' tests: runs filter "M3 B".
 Done: the M3 interaction witness passes on final0.186, or the difference is named.
