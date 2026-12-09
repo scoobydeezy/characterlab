@@ -1,8 +1,9 @@
-# Current work — M556 final Family12.13 correction and originals (M417)
+# Current work — M557 final Family12.13 communication completion (M418)
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus21/21; final families12.1–12.12 and 12.14.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
+[M556](ASSEMBLED_CHARACTER_M556_RESULT.md): M417 correction, originals and public suites pass on final0.186.
 [M555](ASSEMBLED_CHARACTER_M555_RESULT.md): M416 channel gates pass on final0.186.
 [M554](ASSEMBLED_CHARACTER_M554_RESULT.md): Family12.12 accepted on final0.186 (all eight clauses).
 [M553](ASSEMBLED_CHARACTER_M553_RESULT.md): M415 controls pass on final0.186; all 12.12 replays done.
@@ -34,22 +35,18 @@ Run Vitest from an upper-case C:/ cwd (see M455).
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
 ## Bounded card (before code)
-Second Family12.13 final package: M417 on final0.186. Its parts:
-- native correction false/true, from the committed assembledCommunicationChannelsFinal
-  test (gen555) with CHARACTER_MEMORY_PACKAGE=M556, prefix final556;
-- the original operator correspondence (lying, interpretation, display);
-- the four unchanged public suites (communication, lying, interpretation, emotional
-  display; 127 tests).
-Amended after the first step (no simulation): assembledCommunicationOriginal.test.ts
-uses no assembled fixture or rules version. It compares campaign3 reference runtimes with
-the rules-independent assembled operators (encode/interpret/estimate), so its final
-replay is the unchanged test on final production: a generated copy changes only the
-prefix (communication417 -> final556) and the evidence file (M556_ORIGINAL.json). The
-public suites run unchanged on final production.
-correspondence556 compares M417's records (failure records historical) by the shared
-same-version reader. The original records compare value-exact to M417_ORIGINAL.json.
-Evidence over 1MiB is archived. Failures are retained and diagnosed; no criterion
-changes. RO010/015/020 as M466.
-Budget: 1800s, 600s per check. Checks serial: types; correction; originals; public
-suites; correspondence556; preservation diff; boundaries/evidence/research; staged.
-Done: M417 correction, originals, public suites and correspondence556 pass on0.186.
+Third Family12.13 final package: M418's assembledCommunicationCompletion gates on
+final0.186 (communication418 purpose truth, contrary, contested, disclose, withhold;
+display positive, zero, disabled, denied; affect continuation). Purpose and display
+fixtures (rules0.184) pass through receiveFinalFormation from0.184; this includes the
+admission and opportunity control fixtures, whose source bytes are recorded but not run.
+A new assembledCommunicationCompletionFinal.test.ts is generated: prefix communication418
+becomes final557; every assertion unchanged; evidence to M557 (archived over 1MiB).
+correspondence557 compares all M418 records by the shared same-version reader. A
+difference outside that reader is diagnosed first. Failures are retained and diagnosed;
+no criterion changes. RO010/015/020 as M466.
+Budget: 1800s, 600s per check (M418 ~500s). Checks serial: types; layout; purpose;
+display and affect continuation; correspondence557; preservation diff;
+boundaries/evidence/research; staged.
+Done: the M418 gates and correspondence557 pass on0.186; then the Family12.13
+acceptance (M558).
