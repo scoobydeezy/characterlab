@@ -1,8 +1,9 @@
-# Current work — M553 final Family12.12 enacted refusal cost controls (M415)
+# Current work — M554 finite Family12.12 acceptance on final0.186
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus21/21; final families12.1–12.11 and 12.14.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
+[M553](ASSEMBLED_CHARACTER_M553_RESULT.md): M415 controls pass on final0.186; all 12.12 replays done.
 [M552](ASSEMBLED_CHARACTER_M552_RESULT.md): M414 cohort passes on final0.186; M414 done.
 [M551](ASSEMBLED_CHARACTER_M551_RESULT.md): M550 instruction0 classified (M413 record predates 03f72d35); M413 done.
 [M550](ASSEMBLED_CHARACTER_M550_RESULT.md): M413 gates pass on final0.186.
@@ -34,18 +35,19 @@ Run Vitest from an upper-case C:/ cwd (see M455).
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
 ## Bounded card (before code)
-Thirteenth Family12.12 final package: M415's enacted refusal cost controls on final0.186
-(identity415 native withheld0, noPenalty0, falseZero0, hiddenPower0, explicitHigh0,
-failedLater0, otherDemander0, noDemand0, withheldLater0; original controls and privacy).
-Use the committed assembledEnactedCoercionFinal.test.ts (gen550) with
-CHARACTER_MEMORY_PACKAGE=M553 (controls mode, prefix final553, receiveFinalFormation
-from0.183, every assertion unchanged); its reads of M413 go to M550's final records.
-correspondence553 compares all M415 records (failure records historical) by the shared
-same-version reader. A difference outside the same-version reader is diagnosed first
-(controls before classes, as M551). Evidence over 1MiB is archived. Failures are retained
-and diagnosed; no criterion changes. RO010/015/020 as M466.
-Budget: 1800s, 600s per check (~115s per case). Checks serial: types; withheld0,
-noPenalty0, falseZero0; hiddenPower0, explicitHigh0, failedLater0; otherDemander0,
-noDemand0, withheldLater0; controls gate; correspondence553; preservation diff;
-boundaries/evidence/research; staged.
-Done: the M415 controls and correspondence553 pass on0.186; then Family12.12 acceptance.
+Finite Family12.12 acceptance on final0.186, as M540 for 12.14. A new
+assembledIdentityFinalAcceptance.test.ts reviews, without any simulation, the committed
+logs and evidence of M541–M553 (archived evidence restored and hash-checked):
+- every named final test passes in its log, each failure is retained and named in its
+  result, and the M552 interruption note matches the evidence;
+- each correspondence record (541–550, 552, 553) exists with its expected counts and
+  classes: same-version reader; M550 instruction0 order class; M547 domainGate equal to
+  M409's;
+- the clause map E:1..8 cites the final replays.
+Evidence goes to ASSEMBLED_CHARACTER_M554_EVIDENCE.json. The register's F-12.12 row
+becomes ACCEPTED (final0.186), citing M554 and M541–M553 with historical M415/0.183.
+Condition-8 status: 12.13@0.184 M418 next, then 12.15. Failures are retained and
+diagnosed; no criterion changes. RO010/015/020 as M466.
+Budget: 1800s, 600s per check. Checks serial: types; acceptance review; preservation
+diff; boundaries/evidence/research; staged.
+Done: F-12.12 accepted on final0.186.
