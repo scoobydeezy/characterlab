@@ -1,8 +1,9 @@
-# Current work — M560 final Family12.15 primary and capacity (M420)
+# Current work — M561 final Family12.15 denied, hidden, continuation (M421)
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus21/21; final families12.1–12.14.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
+[M560](ASSEMBLED_CHARACTER_M560_RESULT.md): M420 native primary, capacity and captured proof pass on final0.186.
 [M559](ASSEMBLED_CHARACTER_M559_RESULT.md): M419 current carry, coexistence and public suites pass on final0.186.
 [M558](ASSEMBLED_CHARACTER_M558_RESULT.md): Family12.13 accepted on final0.186 (all nine clauses).
 [M557](ASSEMBLED_CHARACTER_M557_RESULT.md): M418 completion gates pass on final0.186; all 12.13 replays done.
@@ -42,22 +43,17 @@ Run Vitest from an upper-case C:/ cwd (see M455).
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
 ## Bounded card (before code)
-Second Family12.15 final package: M420's gates on final0.186. A generated
-assembledLongitudinalStoryFinal.test.ts (from assembledLongitudinalStory.test.ts, whose
-fixture is native ADAPT_CAPACITY_RULES0.186) changes prefix longitudinal420 -> final560;
-own evidence is M560 (M561 for the next package, by CHARACTER_MEMORY_PACKAGE); read()
-merges M560 then own. Capacity binding and the captured primary proof read M420's
-historical failure-1, failure-4 and diagnostic-primary-1 explicitly from M420. Every
-assertion unchanged; the proof's record is named capturedPrimary, not primary.
-- native final560 primary: M420's primary failed only in the post-run dice reader
-  (411/1, corrected to 411/2 in M420); on final the completed native run is the gate.
-- final560 capacity binding; final560 captured primary proof; assembledAdaptationCapacity
-  (four capacity420 tests) unchanged.
-- correspondence560: native primary state, terminal, points, actual, recollection, probe
-  and draws equal M420's captured primary byte-exact (same rules and production);
-  capacityBinding equal; M420 failure- records excluded and listed.
+Third Family12.15 final package: M421's gates on final0.186 from the committed
+assembledLongitudinalStoryFinal.test.ts (gen560) with CHARACTER_MEMORY_PACKAGE=M561:
+final560 denied, hidden (both compare with M560's final native primary through read())
+and continuation (restore at39; terminal equals M560's primary). No assertion change.
+A generated assembledLongitudinalStoryFinalCorrespondence.test.ts adds
+correspondence561: every M421 record (denied, hidden, continuation, their diagnostic-
+and probe- records) equals M561's under the same name: values exactly and every block
+by sha256 and length (same rules and production), failure- records listed.
 Failures are retained and diagnosed; no criterion changes. RO010/015/020 as M466.
-Budget: 1800s, 600s per check (primary ~215s). Checks serial: types; primary; capacity
-binding, captured proof and adaptation capacity; correspondence560; preservation diff;
+Budget: 1800s, 600s per check (M421 ~350s each). Checks serial: types; denied and
+hidden; continuation; correspondence561; preservation diff;
 boundaries/evidence/research; staged.
-Done: the M420 gates and correspondence560 pass on0.186; then M561 (M421).
+Done: the M421 gates and correspondence561 pass on0.186; then the Family12.15
+acceptance (M562).
