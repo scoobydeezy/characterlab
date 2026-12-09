@@ -41,7 +41,7 @@ export function correspondSameFormation(old:Record<string,any>,now:Record<string
   if(block(a)&&p.endsWith('/trace')&&block(old[r]?.state)&&block(old[r]?.outputs)&&p===r+'/trace'){expect(block(b),p).toBe(true);saves.push(sameFormationTrace(a,b,label+'/'+p));return;}
   if(p===r+'/terminalSha256'){expect(typeof b).toBe('string');if(b!==a){expect(now[r].state.sha256,p+' state').toBe(old[r].state.sha256);terminal.push(p);}return;}
   if(block(a)){expect(block(b),p).toBe(true);unpack(b);expect(b.sha256,p).toBe(a.sha256);expect(b.length,p).toBe(a.length);blocks++;return;}
-  if(p.endsWith('/terminal')){expect(Object.keys(b)).toEqual(['sha256']);if(b.sha256!==a.sha256){expect(now[r].state.sha256,p+' state').toBe(old[r].state.sha256);terminal.push(p);}return;}
+  if(p.endsWith('/terminal')&&a&&typeof a==='object'){expect(Object.keys(b)).toEqual(['sha256']);if(b.sha256!==a.sha256){expect(now[r].state.sha256,p+' state').toBe(old[r].state.sha256);terminal.push(p);}return;}
   if(a&&typeof a==='object'){expect(b&&typeof b==='object',p).toBe(true);expect(Object.keys(b).sort(),p).toEqual(Object.keys(a).sort());for(const k of Object.keys(a))walk(a[k],b[k],p+'/'+k,r);return;}
   expect(b,p).toEqual(a);};
  for(const k of names){expect(now[k],k).toBeDefined();walk(old[k],now[k],k,k);}

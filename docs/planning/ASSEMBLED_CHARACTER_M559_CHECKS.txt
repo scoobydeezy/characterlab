@@ -1,0 +1,398 @@
+
+COMMAND npx tsc -b --pretty false
+ARGV ['node', 'node_modules/typescript/bin/tsc', '-b', '--pretty', 'false']
+ENV CHARACTER_MEMORY_PACKAGE=M559
+
+EXIT 0; 28.066s
+
+COMMAND npx vitest run src/test/assembledLongitudinalCurrentFinal.test.ts -t "^final559 layout$" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledLongitudinalCurrentFinal.test.ts', '-t', '^final559 layout$', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+ENV CHARACTER_MEMORY_PACKAGE=M559
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledLongitudinalCurrentFinal.test.ts > final559 layout 2881ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 57 skipped (58)
+   Start at  10:21:24
+   Duration  68.04s (transform 3.56s, setup 0ms, collect 64.85s, tests 2.88s, environment 0ms, prepare 98ms)
+
+
+EXIT 0; 68.563s
+
+COMMAND npx vitest run src/test/assembledLongitudinalCurrentFinal.test.ts -t "^final559 current (false|true)$" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledLongitudinalCurrentFinal.test.ts', '-t', '^final559 current (false|true)$', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+ENV CHARACTER_MEMORY_PACKAGE=M559
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledLongitudinalCurrentFinal.test.ts > final559 current false 84580ms
+ ✓ src/test/assembledLongitudinalCurrentFinal.test.ts > final559 current true 82556ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 56 skipped (58)
+   Start at  10:22:35
+   Duration  234.14s (transform 3.55s, setup 0ms, collect 66.66s, tests 167.14s, environment 0ms, prepare 98ms)
+
+
+EXIT 0; 234.659s
+
+COMMAND npx vitest run src/test/assembledLongitudinalCurrentFinal.test.ts -t "^final559 continuation$" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledLongitudinalCurrentFinal.test.ts', '-t', '^final559 continuation$', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+ENV CHARACTER_MEMORY_PACKAGE=M559
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledLongitudinalCurrentFinal.test.ts > final559 continuation 160363ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 57 skipped (58)
+   Start at  10:26:30
+   Duration  226.78s (transform 3.55s, setup 0ms, collect 66.03s, tests 160.36s, environment 0ms, prepare 98ms)
+
+
+EXIT 0; 227.302s
+
+COMMAND npx vitest run src/test/assembledStandingCoexistence.test.ts --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledStandingCoexistence.test.ts', '--maxWorkers=1', '--no-file-parallelism']
+ENV CHARACTER_MEMORY_PACKAGE=M559
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledStandingCoexistence.test.ts (1 test) 82ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  10:30:24
+   Duration  2.89s (transform 1.62s, setup 0ms, collect 2.53s, tests 82ms, environment 0ms, prepare 101ms)
+
+
+EXIT 0; 3.399s
+
+COMMAND npx vitest run src/test/longitudinalPublic.test.ts src/test/longitudinalRoutine.test.ts src/test/longitudinalGoal.test.ts src/test/longitudinalGoalHorizon.test.ts src/test/longitudinalPersonalLoss.test.ts --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/longitudinalPublic.test.ts', 'src/test/longitudinalRoutine.test.ts', 'src/test/longitudinalGoal.test.ts', 'src/test/longitudinalGoalHorizon.test.ts', 'src/test/longitudinalPersonalLoss.test.ts', '--maxWorkers=1', '--no-file-parallelism']
+ENV CHARACTER_MEMORY_PACKAGE=M559
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/longitudinalPublic.test.ts (8 tests) 149545ms
+   ✓ acquires all three families publicly and retains learned state after actual episode expiry 11797ms
+   ✓ full and compact history match learned projections under both laws; episodic-only and shared-slot fail 52509ms
+   ✓ matches isolated family projections and preserves target-only interference and later relearning 38089ms
+   ✓ keeps fixed displays independent of truth and distinguishes absence, false claims and denied participation 15218ms
+   ✓ standing changes effective later choice while the preserved predecessor fails that gate 6002ms
+   ✓ audits every declared read and sole owner, and restores an authenticated complete prefix 3362ms
+   ✓ rejects forged saves, injected learned state, malformed originals and getters 2916ms
+   ✓ rolls back every reached stage and commit, including actual practice/memory writes and RNG 19651ms
+ ✓ src/test/longitudinalRoutine.test.ts (10 tests) 44593ms
+   ✓ stored and derived summaries give identical behavior across every instant and eight seeds 362ms
+   ✓ native biography and acquired receiving history both survive the real episode-expiry gap 27808ms
+   ✓ a positive acquired biography permits actual goal-supported resumption after native episode expiry 4747ms
+   ✓ joined fault/publication checks and original-prefix replay cover the real acquisition successor 11321ms
+ ✓ src/test/longitudinalPersonalLoss.test.ts (10 tests) 2314ms
+   ✓ hidden physical loss and false reports discriminate truth from belief/appraisal/action across all seeds 731ms
+   ✓ chosen support and independent failed execution stay distinct without manufacturing observational feedback 350ms
+   ✓ all original prefixes and immediate successors reproduce exact complete state; changed profile is rejected 638ms
+ ✓ src/test/longitudinalGoal.test.ts (7 tests) 98979ms
+   ✓ an actually adopted goal and acquired standing survive actual recent episode expiry 4794ms
+   ✓ current goal changes leave every native source save and acquired history unchanged 19445ms
+   ✓ NoFeedback preserves acquired biography and goal but removes its later reason modifier 16080ms
+   ✓ keeping episodes is distinct from keeping a goal or standing; opportunity loss is not retirement 13367ms
+   ✓ publication is guarded across the native join and fault rollback reproduces original source 8995ms
+   ✓ joined restore binds source plus goal state and reproduces the gap successor 36293ms
+ ✓ src/test/longitudinalGoalHorizon.test.ts (1 test) 54156ms
+   ✓ the complete sixteen-instant horizon preserves the replacement ledger and terminal replay 54155ms
+
+ Test Files  5 passed (5)
+      Tests  36 passed (36)
+   Start at  10:30:27
+   Duration  354.09s (transform 853ms, setup 0ms, collect 2.92s, tests 349.59s, environment 1ms, prepare 469ms)
+
+
+EXIT 0; 354.574s
+
+COMMAND npx vitest run src/test/assembledLongitudinalCurrentFinal.test.ts -t "^correspondence559 " --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledLongitudinalCurrentFinal.test.ts', '-t', '^correspondence559 ', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+ENV CHARACTER_MEMORY_PACKAGE=M559
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ × src/test/assembledLongitudinalCurrentFinal.test.ts > correspondence559 final longitudinal current carry against accepted M419 29842ms
+   → expected [] to deeply equal [ 'sha256' ]
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 57 skipped (58)
+   Start at  10:36:25
+   Duration  94.86s (transform 3.56s, setup 0ms, collect 64.66s, tests 29.84s, environment 0ms, prepare 97ms)
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledLongitudinalCurrentFinal.test.ts > correspondence559 final longitudinal current carry against accepted M419
+AssertionError: expected [] to deeply equal [ 'sha256' ]
+
+- Expected
++ Received
+
+- Array [
+-   "sha256",
+- ]
++ Array []
+
+ ❯ walk src/test/fixtures/sameFormationCorrespondence.ts:44:54
+     42|   if(p===r+'/terminalSha256'){expect(typeof b).toBe('string');if(b!==a…
+     43|   if(block(a)){expect(block(b),p).toBe(true);unpack(b);expect(b.sha256…
+     44|   if(p.endsWith('/terminal')){expect(Object.keys(b)).toEqual(['sha256'…
+       |                                                      ^
+     45|   if(a&&typeof a==='object'){expect(b&&typeof b==='object',p).toBe(tru…
+     46|   expect(b,p).toEqual(a);};
+ ❯ walk src/test/fixtures/sameFormationCorrespondence.ts:45:167
+ ❯ Module.correspondSameFormation src/test/fixtures/sameFormationCorrespondence.ts:47:55
+ ❯ src/test/assembledLongitudinalCurrentFinal.test.ts:64:10
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+EXIT 1; 95.393s
+
+COMMAND npx tsc -b --pretty false
+ARGV ['node', 'node_modules/typescript/bin/tsc', '-b', '--pretty', 'false']
+ENV CHARACTER_MEMORY_PACKAGE=M559
+
+EXIT 0; 28.234s
+
+COMMAND npx vitest run src/test/assembledLongitudinalCurrentFinal.test.ts -t "^correspondence559 " --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledLongitudinalCurrentFinal.test.ts', '-t', '^correspondence559 ', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+ENV CHARACTER_MEMORY_PACKAGE=M559
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M559 correspondence 5 10 4 2736 0
+ ✓ src/test/assembledLongitudinalCurrentFinal.test.ts > correspondence559 final longitudinal current carry against accepted M419 29811ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 57 skipped (58)
+   Start at  10:39:00
+   Duration  94.59s (transform 3.58s, setup 0ms, collect 64.44s, tests 29.81s, environment 0ms, prepare 97ms)
+
+
+EXIT 0; 95.118s
+
+COMMAND git diff --stat d210e8e91 -- src/assembled src/substrate src/campaign2 src/campaign3 docs/formal reference
+ARGV ['git', 'diff', '--stat', 'd210e8e91', '--', 'src/assembled', 'src/substrate', 'src/campaign2', 'src/campaign3', 'docs/formal', 'reference']
+
+EXIT 0; 0.031s
+
+COMMAND npm run check:boundaries
+ARGV ['npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 3.597s
+
+COMMAND npm run evidence:verify
+ARGV ['npm', 'run', 'evidence:verify']
+
+> characterlab@0.1.0 evidence:verify
+> node scripts/restore-evidence.mjs --verify
+
+already verified: docs/planning/campaign3-history-universe-rev1/units.jsonl
+already verified: docs/planning/campaign3-history-universe-rev1/occurrences.jsonl
+already verified: docs/planning/BIOLOGICAL_SYSTEM_RESULT_REV1.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M261_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M268_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M325_REWARD_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M248_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M267_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M328_PRIORITY_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M246_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M329_ACQUIRED_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M249_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M330_ALTERNATIVES_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M250_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M331_CORRECTIONS_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M332_OUTCOME_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M253_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M336_CONFIDENCE_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M254_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M337_CAUSAL_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M255_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M338_EXPECTATION_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M263_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M269_WORKSPACE_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M341_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M269_INTENTION_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M342_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M275_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M344_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M274_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M278_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M346_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M277_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M279_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M347_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M280_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M348_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M281_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M349_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M285_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M351_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M286_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M352_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M353_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M287_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M354_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M357_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M358_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M359_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M360_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M361_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M362_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M293_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M364_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M365_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M366_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M289_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M290_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M367_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M291_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M368_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M371_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M372_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M375_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M376_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M377_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M378_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M379_ORIGINAL.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M380_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M381_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M382_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M383_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M384_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M386_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M387_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M389_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M390_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M391_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M392_OBSERVERS.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M393_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M394_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M395_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M396_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M398_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M403_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M404_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M405_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M406_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M407_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M408_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M409_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M410_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M411_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M412_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M413_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M414_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M415_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M416_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M417_ORIGINAL.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M418_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M419_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M420_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M421_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M435_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M439_CONFIDENCE_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M447_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M448_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M449_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M450_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M451_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M452_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M454_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M455_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M456_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M457_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M459_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M461_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M462_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M463_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M464_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M465_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M466_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M467_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M468_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M471_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M472_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M473_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M474_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M475_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M477_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M478_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M479_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M480_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M481_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M482_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M484_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M485_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M489_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M490_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M491_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M492_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M513_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M517_PRIORITY_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M518_ACQUIRED_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M521_CAUSAL_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M522_EXPECTATION_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M525_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M527_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M528_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M529_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M530_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M534_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M535_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M536_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M537_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M538_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M539_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M543_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M545_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M546_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M547_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M548_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M549_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M550_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M552_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M553_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M555_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M556_ORIGINAL.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M557_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M559_EVIDENCE.json
+
+EXIT 0; 7.248s
+
+COMMAND npm run check:research
+ARGV ['npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4589}
+
+EXIT 0; 4.002s
+
+COMMAND git diff --cached --check
+ARGV ['git', 'diff', '--cached', '--check']
+
+EXIT 0; 0.037s
+
+COMMAND npm run check:git-size
+ARGV ['npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.759s
