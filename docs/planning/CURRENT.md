@@ -1,8 +1,9 @@
-# Current work — M567 M3 interaction witness on final
+# Current work — M568 condition 5 admission on final
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus21/21; final families15/15 (condition8 met, M562).
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
+[M567](ASSEMBLED_CHARACTER_M567_RESULT.md): C7 final via M488 (matched-estimate history 47/72 vs25/72); M3 historical (lift infeasible).
 [M566](ASSEMBLED_CHARACTER_M566_RESULT.md): conditions1–7 survey: C1/C6 final, C2/C3 foundation, C4 static, C5/C7 historical; U1–U4 UNRESOLVED.
 [M565](ASSEMBLED_CHARACTER_M565_RESULT.md): condition 9 accepted on final0.186 (58 pinned entries; RO-C3-009 ACTIVE by ruling).
 [M564](ASSEMBLED_CHARACTER_M564_RESULT.md): Values supplement passes on final0.186; 125 receipts byte-equal to the closure.
@@ -31,7 +32,7 @@ Condition 8 met (M562): every family replayed and accepted on final0.186.
 Condition 9 next: the pinned baseline replays on the assembled character with accepted
 explanations of differences; no unresolved defect, conflict, missing phenomenon or
 unclassified difference may remain. Condition 9 met (M565; M563 survey, M564 Values).
-Conditions 1–7 (M566): replay historical witnesses at final (M567 C6/C7, M568 C5), then accept 1–7 and close U1–U4.
+Conditions 1–7 (M566/M567): C1/C6/C7 final, C2/C3 foundation, C4 static; C5 next (M568); then accept 1–7, close U1–U4.
 Owner ruling2026-12-09 ("yes, accept it"): condition 9 may be declared with RO-C3-009
 still ACTIVE and its blocks (whole-biography qualification, identity reduction)
 retained; it is neither discharged nor reclassified.
@@ -39,24 +40,28 @@ Kept historical: all version-scoped receipts and original controls.
 Run Vitest from an upper-case C:/ cwd (see M455).
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
-## Bounded card (amended: M3 lift abandoned)
-M3 interaction witness on final0.186 (conditions 6 and 7; register U4).
-Done so far: assembledInteraction.test.ts unchanged on final production. 4 tests passed;
-the calibration test timed out at 5s (6.1s run) and passes with --testTimeout, no
-assertion changed.
-Lifting rules0.3 to 0.186 (M423 manner) met four retained admission failures:
-recognition entries, the numeric profile, the M20 standing unit, and the M21b
-task/spec cardinality. Completing it would migrate M3's task topology, so the fixture
-would no longer be M3's. The draft receiver and test are removed.
-M3 stays historical; condition 7's final witness is M488 (C-REL M151 on final: cooperated
-vs watched at the same estimate 2/3, P47/72 vs25/72; receiver finalCandidate, no source
-edit). Condition 6 stays M463/M464.
-A new assembledInteractionWitnessFinal.test.ts reads the M567 and M488 checks and
-results, and asserts:
-- M3's four passes and the one timed-out-then-passing test;
-- the four diagnosed failures;
-- M488's passes and its P47/72 vs25/72 at the matched 2/3 estimate.
+## Bounded card (before code)
+Condition 5 on final0.186: every configuration that satisfies the declared domains and
+invariants is admissible, invalid ones get specific reasons, and at least one valid
+non-preset configuration is tested.
 
-It writes M567 evidence. No criterion changes. RO010/015/020 as M466.
-Budget 1800s/600s per check; serial: types; witness test; preservation; repo checks; staged.
-Done: C6/C7 final witnesses named with evidence; M3 classified historical.
+First step (amend the card if the plan changes):
+- Read the model/configuration contracts and src/assembled/model.ts admission at 0.186:
+  the declared domains (tasks, actions, instructions, workspace, intervals) and every
+  invalidModel reason reachable at 0.186.
+- Pick the base: the accepted M488 final fixture (0.186, 65 slots).
+
+A new assembledAdmissionFinal.test.ts at rules0.186 checks three things:
+- **Admitted:** two valid non-preset variants inside the declared domains (for example a
+  third task/action/instruction, workspace capacity and interval changes). Each is
+  admitted with a distinct model identity and runs with exact repeat and restore.
+- **Rejected:** invalid variants (unknown schema, a bad window or reference, cardinality,
+  duplicate authority, version bundle) each reject with its specific reason before any
+  state.
+- **No preset list:** names are data; renaming stable names keeps admission.
+
+assembledAdmission and the configuration suites run unchanged on final production as
+historical. Failures retained; no criterion changes. RO010/015/020 as M466.
+Budget 1800s/600s per check; serial: types; historical suites; final admission;
+preservation; repo checks; staged.
+Done: condition 5 witnessed at final, or the missing domain is named.
