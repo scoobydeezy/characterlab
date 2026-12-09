@@ -23,14 +23,7 @@ rules/registry0.186. Corpus21/21; final families15/15 (condition8 met, M562).
 [M549](ASSEMBLED_CHARACTER_M549_RESULT.md): M410 seeds 4–7, causal gate and repeat pass on final0.186; M410 done.
 [M548](ASSEMBLED_CHARACTER_M548_RESULT.md): M410 seeds 0–3 pass on final0.186.
 [M547](ASSEMBLED_CHARACTER_M547_RESULT.md): M408 cases and the all-final domain gate pass on final0.186.
-[M546](ASSEMBLED_CHARACTER_M546_RESULT.md): M409 continuation domains pass on final0.186.
-[M545](ASSEMBLED_CHARACTER_M545_RESULT.md): M406 exclusions pass on final0.186 (receiver from0.181).
-[M544](ASSEMBLED_CHARACTER_M544_RESULT.md): M403 histories 4–7 and gate pass on final0.186; M403 done.
-[M543](ASSEMBLED_CHARACTER_M543_RESULT.md): M403 histories 0–3 pass on final0.186 (shared same-version reader).
-[M542](ASSEMBLED_CHARACTER_M542_RESULT.md): M402 observer gates pass on final0.186 (same-version save reader).
-[M541](ASSEMBLED_CHARACTER_M541_RESULT.md): M402 formation gates pass on final0.186 (rules-only receiver).
-[M540](ASSEMBLED_CHARACTER_M540_RESULT.md): Family12.14 accepted on final0.186 (all eight clauses).
-[M532](ASSEMBLED_CHARACTER_M532_RESULT.md): Family12.7 accepted on final0.186 (all eight clauses).
+M532, M540–M546: Family12.7 and12.14 accepted; M402/M403/M406/M409 replays on final0.186 (see results).
 M466 owner ruling2026-12-06: counted canonical description order reader class.
 Next major milestone (owner2026-12-07 "proceed with the next major milestone"):
 definition-of-assembled condition8 needs every family on the final candidate.
@@ -77,4 +70,8 @@ First-step findings (recorded before code):
 - The M3 helpers are file-local, so the final test imports the M3 file under vi.mock of
   fixtures/assembledInteraction (M423 manner). Any assertion that breaks only on the
   0.3/0.186 bundle is named, not edited.
+Amendment (retained failures): finalCandidate rejects M3: its template adds 4 recognition
+entries (243.1, template persons M3 never declared). New fixtures/assembledInteractionFinal.ts
+repeats finalCandidate with 243.1 removable (as M423 names/M459 locations), asserting none
+was in M3's S0. Imported fixtures register other suites' tests: every run filters "M3 B".
 Done: the M3 interaction witness passes on final0.186, or the difference is named.
