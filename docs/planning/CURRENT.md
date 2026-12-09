@@ -1,8 +1,9 @@
-# Current work — M543 final Family12.12 identity histories 0–3
+# Current work — M544 final Family12.12 identity histories 4–7
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus21/21; final families12.1–12.11 and 12.14.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
+[M543](ASSEMBLED_CHARACTER_M543_RESULT.md): M403 histories 0–3 pass on final0.186 (shared same-version reader).
 [M542](ASSEMBLED_CHARACTER_M542_RESULT.md): M402 observer gates pass on final0.186 (same-version save reader).
 [M541](ASSEMBLED_CHARACTER_M541_RESULT.md): M402 formation gates pass on final0.186 (rules-only receiver).
 [M540](ASSEMBLED_CHARACTER_M540_RESULT.md): Family12.14 accepted on final0.186 (all eight clauses).
@@ -24,19 +25,15 @@ Run Vitest from an upper-case C:/ cwd (see M455).
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
 ## Bounded card (before code)
-Third Family12.12 final package: M403's assembledIdentityHistoryCurrent histories 0–3 on
-final0.186 (M544 then runs histories 4–7 and the persistence and reversal gate).
-The M403 fixture (observer identity fixture, eight fixed seeds, rules0.180) passes
-through receiveFinalFormation (65-slot layout asserted, only rules/registry identity
-moves to0.186). A new assembledIdentityHistoryFinal.test.ts is generated: prefix
-identity403 becomes final543; every assertion unchanged; evidence keyed by
-CHARACTER_MEMORY_PACKAGE (M543 for seeds0–3, M544 for 4–7). The gate reads the merged
-M543 and M544 records (plumbing only). The M542 same-version reader moves to a shared
-fixture: values equal, blocks byte-exact, seed0's save by the same-version reader, other
-terminal hashes only with exact state. correspondence543 covers M403 seed0–3.
-Evidence over 1MiB is archived. Failures are retained and diagnosed; no criterion
-changes. RO010/015/020 as M466.
-Budget: 1800s, 600s per check (history0 ~290s with restore). Checks serial: types;
-layout; histories 0–1; histories 2–3; correspondence543; preservation diff;
+Fourth Family12.12 final package: M403's histories 4–7 and the persistence and reversal
+gate on final0.186, with the committed assembledIdentityHistoryFinal.test.ts (gen543,
+receiveFinalFormation, prefix final543, every assertion unchanged). Run with
+CHARACTER_MEMORY_PACKAGE=M544, so evidence goes to ASSEMBLED_CHARACTER_M544_EVIDENCE.json.
+The gate reads the merged committed M543 records (restored from the archive) and the
+M544 records. correspondence544 compares M403's seed4–7 and historyGate records by the
+shared same-version reader. Evidence over 1MiB is archived. Failures are retained and
+diagnosed; no criterion changes. RO010/015/020 as M466.
+Budget: 1800s, 600s per check (histories ~140s each). Checks serial: types; histories
+4–5; histories 6–7; gate; correspondence544; preservation diff;
 boundaries/evidence/research; staged.
-Done: M403 histories 0–3 and correspondence543 pass on0.186.
+Done: M403 histories 4–7, the gate and correspondence544 pass on0.186.
