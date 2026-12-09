@@ -52,6 +52,10 @@ First Family12.15 final package: M419's cited gates on final0.186.
   (amend card).
 - correspondence559 compares all M419 records by the shared same-version reader (archived
   evidence restored). A difference outside it is diagnosed first.
+Amendment (retained correspondence559 failure): M419 continuation stores terminal:101,
+a clock scalar; the shared reader read any non-block /terminal as a {sha256} object. The
+reader's hash branch now applies only to objects; a scalar is compared by exact equality
+(earlier packages had no scalar terminal; their logs are not rerun).
 Failures are retained and diagnosed; no criterion changes. RO010/015/020 as M466.
 Budget: 1800s, 600s per check (M419 public ~365s). Checks serial: types; layout; current
 false/true/continuation; standing coexistence; public suites; correspondence559;
