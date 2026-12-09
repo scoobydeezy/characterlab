@@ -1,8 +1,9 @@
-# Current work — M546 final Family12.12 undertaking domains
+# Current work — M547 final Family12.12 domain cases (M408)
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus21/21; final families12.1–12.11 and 12.14.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
+[M546](ASSEMBLED_CHARACTER_M546_RESULT.md): M409 continuation domains pass on final0.186.
 [M545](ASSEMBLED_CHARACTER_M545_RESULT.md): M406 exclusions pass on final0.186 (receiver from0.181).
 [M544](ASSEMBLED_CHARACTER_M544_RESULT.md): M403 histories 4–7 and gate pass on final0.186; M403 done.
 [M543](ASSEMBLED_CHARACTER_M543_RESULT.md): M403 histories 0–3 pass on final0.186 (shared same-version reader).
@@ -27,18 +28,19 @@ Run Vitest from an upper-case C:/ cwd (see M455).
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
 ## Bounded card (before code)
-Sixth Family12.12 final package: M409's continuation assembledUndertakingDomains gates on
-final0.186 (identity409 attendance, attendanceDenied, hidden, captured privacy and
-execution gate). The first step, with no simulation, reads how M409 builds its fixtures
-(undertaking meaning and ordinary appointment fixtures). Every fixture that runs at0.181
-passes through receiveFinalFormation (from0.181, 65-slot layout asserted); a fixture at
-any other version stops the package for diagnosis. A new
-assembledUndertakingDomainsFinal.test.ts is generated with continuation pinned and the
-M408 branch dropped: prefix identity409 becomes final546; every assertion unchanged;
-evidence to M546 (archived over 1MiB). correspondence546 compares all M409 records by
-the shared same-version reader (historical failure records excluded). Failures are
-retained and diagnosed; no criterion changes. RO010/015/020 as M466.
-Budget: 1800s, 600s per check (~120s per case). Checks serial: types; layout;
-attendance and attendanceDenied; hidden and gate; correspondence546; preservation diff;
+Seventh Family12.12 final package: M408's seven cross-context domain cases (hidden,
+failedDelivery, deniedExecution, correctDisplay, noPrivateEvidence, noRecipients,
+otherRecipient) on final0.186, so the M409 domain gate reads final records only.
+A new assembledUndertakingDomainsLegacyFinal.test.ts is generated from
+assembledUndertakingDomains.test.ts with continuation pinned false (the M408 branch):
+fixtures through receiveFinalFormation from0.181; prefix identity408 becomes final547;
+every assertion unchanged; evidence to M547 (archived over 1MiB). Its copy of the gate
+reads the merged M547 and committed M546 records (plumbing only) and writes domainGate
+to M547. correspondence547 compares M408's seven records (failure records historical)
+by the shared same-version reader; the final gate record equals M409's domainGate.
+Failures are retained and diagnosed; no criterion changes. RO010/015/020 as M466.
+Budget: 1800s, 600s per check (~115s per case). Checks serial: types; layout; hidden,
+failedDelivery and deniedExecution; correctDisplay and noPrivateEvidence; noRecipients
+and otherRecipient; gate; correspondence547; preservation diff;
 boundaries/evidence/research; staged.
-Done: the M409 domain gates and correspondence546 pass on0.186.
+Done: the seven M408 cases, the all-final gate and correspondence547 pass on0.186.
