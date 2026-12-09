@@ -1,8 +1,9 @@
-# Current work — M563 condition-9 baseline survey
+# Current work — M564 Values supplement on final (condition 9)
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus21/21; final families15/15 (condition8 met, M562).
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
+[M563](ASSEMBLED_CHARACTER_M563_RESULT.md): condition-9 survey: all members/families/foundations final; open: Values supplement, RO-C3-009 ruling.
 [M562](ASSEMBLED_CHARACTER_M562_RESULT.md): Family12.15 accepted on final0.186 (all twelve clauses); condition 8 met.
 [M561](ASSEMBLED_CHARACTER_M561_RESULT.md): M421 denied, hidden and continuation pass on final0.186; all 12.15 replays done.
 [M560](ASSEMBLED_CHARACTER_M560_RESULT.md): M420 native primary, capacity and captured proof pass on final0.186.
@@ -33,24 +34,23 @@ definition-of-assembled condition8 needs every family on the final candidate.
 Condition 8 met (M562): every family replayed and accepted on final0.186.
 Condition 9 next: the pinned baseline replays on the assembled character with accepted
 explanations of differences; no unresolved defect, conflict, missing phenomenon or
-unclassified difference may remain.
+unclassified difference may remain. Open (M563): Values supplement not replayed on
+final (M564); RO-C3-009 ACTIVE awaits an owner ruling (declare with its blocks retained,
+or discharge/reclassify first); then condition-9 acceptance (M565).
 Kept historical: all version-scoped receipts and original controls.
 Run Vitest from an upper-case C:/ cwd (see M455).
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
 ## Bounded card (before code)
-Condition-9 survey, no simulation and no criterion change. A new
-assembledBaselineFinalSurvey.test.ts reads ASSEMBLED_CHARACTER_BASELINE.json and maps
-every pinned entry to its final0.186 evidence:
-- 21 members: each member's final acceptance result and evidence (register rows);
-- 15 families and their clauses: the final acceptance package (M445–M562);
-- 18 conditional obligations: their status in RESEARCH_OBLIGATIONS.json;
-- supplement, carry-forward and the 9 foundation constraints: their cited final gates.
-Each entry is classified as final-accepted (cited package and evidence present and
-hash-checked), conditional (trigger retained), or open. Every open entry is named.
-Evidence goes to ASSEMBLED_CHARACTER_M563_EVIDENCE.json. The result proposes the bounded
-condition-9 replay plan from the open list. If the plan needs a decision that belongs to
-the owner, it is stated and work stops.
-Budget: 1800s, 600s per check. Checks serial: types; survey; preservation diff;
-boundaries/evidence/research; staged.
-Done: every baseline entry classified, with the open list and the condition-9 plan.
+Values supplement on final0.186 (baseline.supplement, final Values integration closure).
+The closure's suites src/test/valuesIntegration.test.ts, valuesIntegrationOwnership and
+valuesIntegrationPublic, and scripts/check-values-integration-matrix.mjs, run unchanged
+on final production. The first step reads the closure and plan for their exact
+commands, expected counts (47 tests, 125 runs, 625 prefixes) and receipts. It also
+checks whether these suites use any assembled fixture rules version (amend the card if
+so). A new assembledValuesFinalCorrespondence.test.ts compares the final receipts with
+the closure's receipts by sha256 and named counts. Failures are retained and diagnosed;
+no criterion changes. RO010/015/020 as M466.
+Budget: 1800s, 600s per check. Checks serial: types; the three suites; matrix check;
+correspondence; preservation diff; boundaries/evidence/research; staged.
+Done: the Values supplement passes on final0.186 with its closure counts.
