@@ -45,22 +45,29 @@ Kept historical: all version-scoped receipts and original controls.
 Run Vitest from an upper-case C:/ cwd (see M455).
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
-## Bounded card (before code)
-Survey of definition-of-assembled conditions 1–7 on final0.186, with no simulation. A new
-assembledDefinitionFinalSurvey.test.ts maps each condition to its cited final evidence
-from the register, results and checks logs (M422 onward). Each condition gets one
-class:
-- **final:** a cited post-M422 package whose passing named tests cover the condition's
-  stated requirement.
-- **historical-only:** evidence exists only before 0.186.
-- **open:** named.
+## Bounded card (before code; amended after first step)
+Survey of definition-of-assembled conditions 1–7 on final0.186; no simulation.
+First step read the work order milestones and the register. M422 says "nine assembly
+conditions remain open", and register rows U1–U4 are still UNRESOLVED; U4 names criteria
+6–9, with its "final replay pending". The survey therefore also classifies U1–U4, and
+M565's "nothing unresolved" is re-read against them.
 
-Condition 5 needs at least one valid non-preset configuration and specific rejection
-reasons. Condition 7 needs a controlled connection/state comparison. The first step reads
-the work order's milestone mapping for 1–7 (amend the card if it changes the plan). The
-survey writes M566 evidence and plans the acceptance or replays. If a decision belongs
-to the owner, it is stated and work stops. Failures are retained.
+A new assembledDefinitionFinalSurvey.test.ts declares per condition its witnesses (from
+register S2/S4, V1–V3, FND3/FND4, A1–A3, U3/U4 and the origin packages M1, M2a, M3,
+M21b) and finds their passes in checks logs from M422 on. Classes:
+- **final:** an assembled witness at rules0.186 passed (a *Final* suite, or
+  receiver-run);
+- **foundation:** only substrate/control witnesses passed on final (M422);
+- **historical:** assembled witnesses passed only before final;
+- **static:** source scan of src/assembled (condition 4: no scenario-name selection).
+
+Expected: C1 final (M423 determinism) with M1/M2a identity checks historical; C2/C3
+foundation; C4 static; C5 historical (admission/configuration suites); C6 final
+(M463/M464 reinforcement loop); C7 historical (M3 interaction).
+
+It writes M566 evidence and plans replays of the historical witnesses at final. If a
+decision belongs to the owner, it is stated and work stops. Failures retained.
 RO010/015/020 as M466.
 Budget: 1800s, 600s per check. Checks serial: types; survey; preservation diff;
 boundaries/evidence/research; staged.
-Done: every condition 1–7 classified, with the next package planned.
+Done: conditions 1–7 and U1–U4 classified, with the next package planned.
