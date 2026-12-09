@@ -61,7 +61,15 @@ every new receipt equals the closure's by sha256 and length (125 runs, 625 prefi
 assembled Values controls) runs unchanged as historical; the rules-only receiver does
 not apply (fewer than65 slots). Failures retained and diagnosed; no criterion changes.
 RO010/015/020 as M466.
+Amendment (after the retained matrix-check failure): the plan hashes are over the
+original Windows working bytes; this checkout (autocrlf) differs only by line endings
+(118 LF, 15 CRLF, 8 split LF-then-CRLF; the public test is the documented phase50
+correction). The checker and replay therefore run unchanged in a temporary detached
+worktree of HEAD (autocrlf off) where new scripts/restore-values-closure-bytes.mjs
+writes each artifact's frozen line endings, asserting every sha256 and that each file
+normalizes to its committed blob. Its manifest joins the evidence; the correspondence
+re-verifies it and compares receipts by LF bytes. The worktree is removed afterwards.
 Budget: 1800s, 600s per check. Checks serial: types; the four suites; assembledValues;
-matrix check; five model replays; correspondence; preservation diff;
-boundaries/evidence/research; staged.
+matrix check (retained failure); restoration; matrix check in the restored tree; five
+model replays; correspondence; preservation diff; boundaries/evidence/research; staged.
 Done: the Values supplement passes on final0.186 with its closure counts.
