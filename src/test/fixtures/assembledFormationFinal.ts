@@ -11,9 +11,10 @@ export function formationFixture(mode:Mode='positive'){const b=selfFixture(mode)
 export function fixture(mode:Mode='positive'){return receiveFinalFormation(formationFixture(mode));}
 /** M542: the same rules-only receiver for any M402 rules0.180 fixture (the observer fixture keeps its own fields). */
 type Received={s:{rulesVersion:string,registrySchemaVersion:string,registry:Uint8Array,parameters:Uint8Array,content:Uint8Array},d:{initialState:unknown,orderedInputs:unknown,runSeed:unknown}};
-export function receiveFinalFormation<T extends Received>(old:T):T{
+/** M545: from names the accepted fixture's rules version (0.180 default; M406's undertaking fixtures are0.181). */
+export function receiveFinalFormation<T extends Received>(old:T,from:string=FINAL_FORMATION_RULES):T{
  const slots=items(decode(old.s.registry),'list');
- expect(old.s.rulesVersion).toBe(FINAL_FORMATION_RULES);expect(slots).toHaveLength(65);
+ expect(old.s.rulesVersion).toBe(from);expect(slots).toHaveLength(65);
  expect(key(slots[63])).toBe(key(list([text(RELIEF),list([])])));
  expect(key(slots[64])).toBe(key(list([text(PERSON_INFERENCE),list([])])));
  const next:T={...old,s:{...old.s,rulesVersion:ADAPT_CAPACITY_RULES,registrySchemaVersion:ADAPT_CAPACITY_REGISTRY}};

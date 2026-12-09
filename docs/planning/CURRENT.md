@@ -1,8 +1,9 @@
-# Current work — M545 final Family12.12 undertaking exclusions
+# Current work — M546 final Family12.12 undertaking domains
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus21/21; final families12.1–12.11 and 12.14.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
+[M545](ASSEMBLED_CHARACTER_M545_RESULT.md): M406 exclusions pass on final0.186 (receiver from0.181).
 [M544](ASSEMBLED_CHARACTER_M544_RESULT.md): M403 histories 4–7 and gate pass on final0.186; M403 done.
 [M543](ASSEMBLED_CHARACTER_M543_RESULT.md): M403 histories 0–3 pass on final0.186 (shared same-version reader).
 [M542](ASSEMBLED_CHARACTER_M542_RESULT.md): M402 observer gates pass on final0.186 (same-version save reader).
@@ -26,20 +27,18 @@ Run Vitest from an upper-case C:/ cwd (see M455).
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
 ## Bounded card (before code)
-Fifth Family12.12 final package: M406's assembledUndertakingExclusions on final0.186
-(identity406 trivial, partial, pressured, withheld, absentMeaning, unaccepted).
-The M406 fixture builds on the undertaking meaning fixture at rules0.181.
-receiveFinalFormation gains the accepted rules version as a parameter (default0.180) and
-still asserts the 65-slot layout, moving only rules/registry identity to0.186. The shared
-same-version reader gains state/outputs/trace records (state and outputs byte-exact;
-every trace field but model/run identity byte-exact) and terminalSha256 strings (differ
-only with exact state). The first step, with no simulation, confirms the 0.181 formation
-seam is formation/0.2; otherwise stop and diagnose. A new
-assembledUndertakingExclusionsFinal.test.ts is generated: prefix identity406 becomes
-final545; every assertion unchanged; evidence to M545 (archived over 1MiB);
-correspondence545 covers all six records. Failures are retained and diagnosed; no
-criterion changes. RO010/015/020 as M466.
-Budget: 1800s, 600s per check (~95s per case). Checks serial: types; layout; trivial and
-partial; pressured and withheld; absentMeaning and unaccepted; correspondence545;
-preservation diff; boundaries/evidence/research; staged.
-Done: the six M406 exclusions and correspondence545 pass on0.186.
+Sixth Family12.12 final package: M409's continuation assembledUndertakingDomains gates on
+final0.186 (identity409 attendance, attendanceDenied, hidden, captured privacy and
+execution gate). The first step, with no simulation, reads how M409 builds its fixtures
+(undertaking meaning and ordinary appointment fixtures). Every fixture that runs at0.181
+passes through receiveFinalFormation (from0.181, 65-slot layout asserted); a fixture at
+any other version stops the package for diagnosis. A new
+assembledUndertakingDomainsFinal.test.ts is generated with continuation pinned and the
+M408 branch dropped: prefix identity409 becomes final546; every assertion unchanged;
+evidence to M546 (archived over 1MiB). correspondence546 compares all M409 records by
+the shared same-version reader (historical failure records excluded). Failures are
+retained and diagnosed; no criterion changes. RO010/015/020 as M466.
+Budget: 1800s, 600s per check (~120s per case). Checks serial: types; layout;
+attendance and attendanceDenied; hidden and gate; correspondence546; preservation diff;
+boundaries/evidence/research; staged.
+Done: the M409 domain gates and correspondence546 pass on0.186.
