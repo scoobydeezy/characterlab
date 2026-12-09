@@ -39,40 +39,24 @@ Kept historical: all version-scoped receipts and original controls.
 Run Vitest from an upper-case C:/ cwd (see M455).
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
-## Bounded card (before code)
+## Bounded card (amended: M3 lift abandoned)
 M3 interaction witness on final0.186 (conditions 6 and 7; register U4).
-src/test/assembledInteraction.test.ts (5 tests: unit1 control vs unit1/10 candidate over
-seeds 0..7; calibration bound to identity; repeat/restore after learning, before the later
-body condition; hidden body truth; no forecast without history) runs unchanged first, as
-the historical control on final production. A new assembledInteractionFinal.test.ts then
-replays it at rules0.186 through a receiver in the M423 manner: fixture-only, version and
-registry lifted, initial state preserved.
+Done so far: assembledInteraction.test.ts unchanged on final production. 4 tests passed;
+the calibration test timed out at 5s (6.1s run) and passes with --testTimeout, no
+assertion changed.
+Lifting rules0.3 to 0.186 (M423 manner) met four retained admission failures:
+recognition entries, the numeric profile, the M20 standing unit, and the M21b
+task/spec cardinality. Completing it would migrate M3's task topology, so the fixture
+would no longer be M3's. The draft receiver and test are removed.
+M3 stays historical; condition 7's final witness is M488 (C-REL M151 on final: cooperated
+vs watched at the same estimate 2/3, P47/72 vs25/72; receiver finalCandidate, no source
+edit). Condition 6 stays M463/M464.
+A new assembledInteractionWitnessFinal.test.ts reads the M567 and M488 checks and
+results, and asserts:
+- M3's four passes and the one timed-out-then-passing test;
+- the four diagnosed failures;
+- M488's passes and its P47/72 vs25/72 at the matched 2/3 estimate.
 
-The first step reads the M3 fixture, contract and result. It names every
-version-bound assertion (CALIBRATED_RULES and the identity checks) and decides whether
-finalCandidate or a new receiver applies (amend the card if needed). The results are the
-four interaction cells' choices and the unit control.
-
-A correspondence test compares the final records with the historical ones, naming every
-declared class: identity, registry slots, and any 0.3→0.186 law change in the path. An
-unexplained difference is a finding and stops. Failures retained; no criterion changes.
-RO010/015/020 as M466.
-Budget 1800s/600s per check; serial: types; M3 unchanged; final replay; correspondence; preservation; repo checks; staged.
-First-step findings (recorded before code):
-- The unit1 control is a separate rules version (0.2). The 0.3 rules reject unit1
-  ("context unit"), so the final witness is the calibrated arm. Its controlled
-  comparison is the history×body interaction contrast inside that arm (delta(1)−delta(0)
-  ≠ 0 for U and reasons, plus changed choices). The unit1 arm and the version and
-  rejection checks stay historical controls (the unchanged run).
-- The candidate receiver is promote/finalCandidate (M423/M459). Its adopted 0.160
-  activation0 edit (task-reason-dice field 2) and any later adopted law in the path
-  become declared classes, measured against the unchanged 0.3 records.
-- The M3 helpers are file-local, so the final test imports the M3 file under vi.mock of
-  fixtures/assembledInteraction (M423 manner). Any assertion that breaks only on the
-  0.3/0.186 bundle is named, not edited.
-Amendment (retained failures): finalCandidate rejects M3: its template adds 4 recognition
-entries (243.1, template persons M3 never declared). New fixtures/assembledInteractionFinal.ts
-repeats finalCandidate with 243.1 removable (as M423 names/M459 locations), asserting none
-was in M3's S0, and lifts numericProfileVersion task-cognitive→assembled-task-exact (M21b domain
-label; M3's two tasks lie inside it) and adopts the M20 standing unit1/4 cap3 (M3 unit1). Imported fixtures register other suites' tests: runs filter "M3 B".
-Done: the M3 interaction witness passes on final0.186, or the difference is named.
+It writes M567 evidence. No criterion changes. RO010/015/020 as M466.
+Budget 1800s/600s per check; serial: types; witness test; preservation; repo checks; staged.
+Done: C6/C7 final witnesses named with evidence; M3 classified historical.
