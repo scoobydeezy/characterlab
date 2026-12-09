@@ -1,8 +1,9 @@
-# Current work — M565 condition-9 acceptance on final
+# Current work — M566 conditions 1–7 survey on final
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus21/21; final families15/15 (condition8 met, M562).
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
+[M565](ASSEMBLED_CHARACTER_M565_RESULT.md): condition 9 accepted on final0.186 (58 pinned entries; RO-C3-009 ACTIVE by ruling).
 [M564](ASSEMBLED_CHARACTER_M564_RESULT.md): Values supplement passes on final0.186; 125 receipts byte-equal to the closure.
 [M563](ASSEMBLED_CHARACTER_M563_RESULT.md): condition-9 survey: all members/families/foundations final; open: Values supplement, RO-C3-009 ruling.
 [M562](ASSEMBLED_CHARACTER_M562_RESULT.md): Family12.15 accepted on final0.186 (all twelve clauses); condition 8 met.
@@ -35,8 +36,8 @@ definition-of-assembled condition8 needs every family on the final candidate.
 Condition 8 met (M562): every family replayed and accepted on final0.186.
 Condition 9 next: the pinned baseline replays on the assembled character with accepted
 explanations of differences; no unresolved defect, conflict, missing phenomenon or
-unclassified difference may remain. M563 survey; M564 Values supplement final;
-condition-9 acceptance next (M565).
+unclassified difference may remain. Condition 9 met (M565; M563 survey, M564 Values).
+Conditions 1–7 have no explicit final acceptance record: M566 surveys them.
 Owner ruling2026-12-09 ("yes, accept it"): condition 9 may be declared with RO-C3-009
 still ACTIVE and its blocks (whole-biography qualification, identity reduction)
 retained; it is neither discharged nor reclassified.
@@ -45,24 +46,21 @@ Run Vitest from an upper-case C:/ cwd (see M455).
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
 ## Bounded card (before code)
-Condition-9 finite acceptance on final0.186. A new assembledBaselineFinalAcceptance.test.ts
-reads the BASELINE, register, RESEARCH_OBLIGATIONS.json, the M563 and M564 evidence and
-results, and this card's owner ruling. It asserts every pinned entry's class:
-- 21 members and 15 families (132 clauses) final;
-- foundation and semCorrection final (M422);
-- affectTraceDefect and 17 obligations conditional, triggers retained;
-- RO-C3-009 ACTIVE under the 2026-12-09 ruling, its two blocks retained, and no final
-  acceptance claiming either;
-- supplement final (M564).
+Survey of definition-of-assembled conditions 1–7 on final0.186, with no simulation. A new
+assembledDefinitionFinalSurvey.test.ts maps each condition to its cited final evidence
+from the register, results and checks logs (M422 onward). Each condition gets one
+class:
+- **final:** a cited post-M422 package whose passing named tests cover the condition's
+  stated requirement.
+- **historical-only:** evidence exists only before 0.186.
+- **open:** named.
 
-Differences: every final family row names its declared final classes, and the survey
-finds no open entry. M564's line-ending class is named. No unclassified difference,
-defect, conflict or missing phenomenon may remain. If one does, it is stated and work
-stops.
-
-It writes M565 evidence. The register PRESERVE row gains the ruling, and condition 9 is
-declared in CURRENT and the result. No criterion changes; failures are retained.
+Condition 5 needs at least one valid non-preset configuration and specific rejection
+reasons. Condition 7 needs a controlled connection/state comparison. The first step reads
+the work order's milestone mapping for 1–7 (amend the card if it changes the plan). The
+survey writes M566 evidence and plans the acceptance or replays. If a decision belongs
+to the owner, it is stated and work stops. Failures are retained.
 RO010/015/020 as M466.
-Budget: 1800s, 600s per check. Checks serial: types; acceptance; preservation diff;
+Budget: 1800s, 600s per check. Checks serial: types; survey; preservation diff;
 boundaries/evidence/research; staged.
-Done: condition 9 is accepted on final0.186, or the blocking item is named.
+Done: every condition 1–7 classified, with the next package planned.
