@@ -40,10 +40,12 @@ Second Family12.13 final package: M417 on final0.186. Its parts:
 - the original operator correspondence (lying, interpretation, display);
 - the four unchanged public suites (communication, lying, interpretation, emotional
   display; 127 tests).
-The first step, with no simulation, reads assembledCommunicationOriginal.test.ts for
-fixtures, rules and evidence. If it uses an assembled fixture at0.184, a generated final
-copy passes it through receiveFinalFormation and writes M556_ORIGINAL.json; if it uses
-none, it stops for diagnosis. The public suites run unchanged on final production.
+Amended after the first step (no simulation): assembledCommunicationOriginal.test.ts
+uses no assembled fixture or rules version. It compares campaign3 reference runtimes with
+the rules-independent assembled operators (encode/interpret/estimate), so its final
+replay is the unchanged test on final production: a generated copy changes only the
+prefix (communication417 -> final556) and the evidence file (M556_ORIGINAL.json). The
+public suites run unchanged on final production.
 correspondence556 compares M417's records (failure records historical) by the shared
 same-version reader. The original records compare value-exact to M417_ORIGINAL.json.
 Evidence over 1MiB is archived. Failures are retained and diagnosed; no criterion
