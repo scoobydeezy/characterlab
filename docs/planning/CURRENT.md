@@ -1,8 +1,9 @@
-# Current work — M558 final Family12.13 acceptance
+# Current work — M559 final Family12.15 current carry (M419)
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
-rules/registry0.186. Corpus21/21; final families12.1–12.12 and 12.14.
+rules/registry0.186. Corpus21/21; final families12.1–12.14.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
+[M558](ASSEMBLED_CHARACTER_M558_RESULT.md): Family12.13 accepted on final0.186 (all nine clauses).
 [M557](ASSEMBLED_CHARACTER_M557_RESULT.md): M418 completion gates pass on final0.186; all 12.13 replays done.
 [M556](ASSEMBLED_CHARACTER_M556_RESULT.md): M417 correction, originals and public suites pass on final0.186.
 [M555](ASSEMBLED_CHARACTER_M555_RESULT.md): M416 channel gates pass on final0.186.
@@ -25,29 +26,34 @@ rules/registry0.186. Corpus21/21; final families12.1–12.12 and 12.14.
 M466 owner ruling2026-12-06: counted canonical description order reader class.
 Next major milestone (owner2026-12-07 "proceed with the next major milestone"):
 definition-of-assembled condition8 needs every family on the final candidate.
-Families still version-scoped: 12.13@0.184 M418; 12.15 final replay pending.
-Order: 12.3, 12.1, 12.2, 12.4, 12.7, 12.14, 12.12 done; 12.13 now, then 12.15.
-Final Family12.13 series (cited accepted M418 gates, unchanged assertions): M416
-channels (M555), M417 correction, original operators and public suites (M556), M418
-completion (M557); then finite acceptance (M558). Fixtures at0.184 pass through
-receiveFinalFormation; records correspond by the same-version reader.
-Kept historical: M416–M418 receipts and original controls.
+Families still needing a final replay: 12.15 (M421 at0.186/063bdd72 predates the
+M422 final foundation gate). Order: 12.3, 12.1, 12.2, 12.4, 12.7, 12.14, 12.12, 12.13
+done; 12.15 now.
+Final Family12.15 series (cited M419–M421 gates, unchanged assertions): M419 current
+carry, standing coexistence and five longitudinal public suites (M559); M420 primary,
+captured primary proof, capacity binding and adaptation capacity (M560); M421 denied,
+hidden and continuation (M561); then finite acceptance (M562). M419's fixture (0.185)
+passes through receiveFinalFormation; M420/421 fixtures are native0.186 and run
+unchanged. Records correspond by the same-version reader.
+Kept historical: M419–M421 receipts and original controls.
 Run Vitest from an upper-case C:/ cwd (see M455).
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
 ## Bounded card (before code)
-Finite Family12.13 acceptance on final0.186, as M554 for 12.12. A new
-assembledCommunicationFinalAcceptance.test.ts reviews, without any simulation, the
-committed logs and evidence of M555–M557 (archived evidence restored and hash-checked):
-- every named final test passes in its log (exact counts and full multiplicity), the
-  four public suites pass 127 tests, and each failure is retained and named;
-- each correspondence record (555, 556, 556 original, 557) exists with its expected
-  counts and classes: same-version reader; original operators by sha256 and length;
-- the clause map E:1..9 cites the final replays.
-Evidence goes to ASSEMBLED_CHARACTER_M558_EVIDENCE.json. The register's F-12.13 row
-becomes ACCEPTED (final0.186), citing M558 and M555–M557 with historical M418/0.184.
-Condition-8 status: 12.15 final replay next. Failures are retained and diagnosed; no
-criterion changes. RO010/015/020 as M466.
-Budget: 1800s, 600s per check. Checks serial: types; acceptance review; preservation
-diff; boundaries/evidence/research; staged.
-Done: F-12.13 accepted on final0.186.
+First Family12.15 final package: M419's cited gates on final0.186.
+- assembledLongitudinalCurrent.test.ts (longitudinal419 current false, current true,
+  continuation): its fixture (DISTINCT_STANDING_RULES0.185) passes through
+  receiveFinalFormation from0.185. A generated assembledLongitudinalCurrentFinal.test.ts
+  changes prefix longitudinal419 -> final559, evidence to M559 and cross-package reads;
+  every assertion unchanged; final559 layout test added.
+- assembledStandingCoexistence.test.ts and the five longitudinal public suites
+  (public, routine, goal, goalHorizon, personalLoss) run unchanged, as in M419. The first
+  step checks their fixtures' rules; any below0.186 gets a generated receiver copy
+  (amend card).
+- correspondence559 compares all M419 records by the shared same-version reader (archived
+  evidence restored). A difference outside it is diagnosed first.
+Failures are retained and diagnosed; no criterion changes. RO010/015/020 as M466.
+Budget: 1800s, 600s per check (M419 public ~365s). Checks serial: types; layout; current
+false/true/continuation; standing coexistence; public suites; correspondence559;
+preservation diff; boundaries/evidence/research; staged.
+Done: the M419 gates and correspondence559 pass on0.186; then M560 (M420).
