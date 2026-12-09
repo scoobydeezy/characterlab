@@ -35,22 +35,33 @@ Condition 8 met (M562): every family replayed and accepted on final0.186.
 Condition 9 next: the pinned baseline replays on the assembled character with accepted
 explanations of differences; no unresolved defect, conflict, missing phenomenon or
 unclassified difference may remain. Open (M563): Values supplement not replayed on
-final (M564); RO-C3-009 ACTIVE awaits an owner ruling (declare with its blocks retained,
-or discharge/reclassify first); then condition-9 acceptance (M565).
+final (M564); then condition-9 acceptance (M565).
+Owner ruling2026-12-09 ("yes, accept it"): condition 9 may be declared with RO-C3-009
+still ACTIVE and its blocks (whole-biography qualification, identity reduction)
+retained; it is neither discharged nor reclassified.
 Kept historical: all version-scoped receipts and original controls.
 Run Vitest from an upper-case C:/ cwd (see M455).
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
-## Bounded card (before code)
+## Bounded card (before code; amended after first step)
 Values supplement on final0.186 (baseline.supplement, final Values integration closure).
-The closure's suites src/test/valuesIntegration.test.ts, valuesIntegrationOwnership and
-valuesIntegrationPublic, and scripts/check-values-integration-matrix.mjs, run unchanged
-on final production. The first step reads the closure and plan for their exact
-commands, expected counts (47 tests, 125 runs, 625 prefixes) and receipts. It also
-checks whether these suites use any assembled fixture rules version (amend the card if
-so). A new assembledValuesFinalCorrespondence.test.ts compares the final receipts with
-the closure's receipts by sha256 and named counts. Failures are retained and diagnosed;
-no criterion changes. RO010/015/020 as M466.
-Budget: 1800s, 600s per check. Checks serial: types; the three suites; matrix check;
-correspondence; preservation diff; boundaries/evidence/research; staged.
+First step read closure.json, plan.json, qualify-values-integration.mjs and the
+qualification: the closure suites import src/campaign3 only (no assembled fixture rules
+version; src/campaign3 unchanged since the closure). The 47 affected tests are
+valuesIntegration(11), valuesIntegrationOwnership(2), valuesIntegrationPublic(22) and
+valuesPublic(12). check-values-integration-matrix.mjs authenticates the frozen plan's
+artifact graph against the tree and the stored receipts; it executes nothing.
+Checks: the four suites unchanged (47 tests); the matrix check unchanged; a new
+scripts/replay-values-integration-final.mjs, identical to the qualifier but for its
+output directory (gitignored, plan.json copied byte-exact), executes all125 runs on
+final production per model (asserting the frozen plan recomputes exactly); a new
+assembledValuesFinalCorrespondence.test.ts asserts the one-literal derivation and that
+every new receipt equals the closure's by sha256 and length (125 runs, 625 prefixes,
+6500 stages), writing M564 evidence. assembledValues.test.ts (M34, rules0.34, the
+assembled Values controls) runs unchanged as historical; the rules-only receiver does
+not apply (fewer than65 slots). Failures retained and diagnosed; no criterion changes.
+RO010/015/020 as M466.
+Budget: 1800s, 600s per check. Checks serial: types; the four suites; assembledValues;
+matrix check; five model replays; correspondence; preservation diff;
+boundaries/evidence/research; staged.
 Done: the Values supplement passes on final0.186 with its closure counts.
