@@ -1,8 +1,9 @@
-# Current work — M566 conditions 1–7 survey on final
+# Current work — M567 M3 interaction witness on final
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus21/21; final families15/15 (condition8 met, M562).
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
+[M566](ASSEMBLED_CHARACTER_M566_RESULT.md): conditions1–7 survey: C1/C6 final, C2/C3 foundation, C4 static, C5/C7 historical; U1–U4 UNRESOLVED.
 [M565](ASSEMBLED_CHARACTER_M565_RESULT.md): condition 9 accepted on final0.186 (58 pinned entries; RO-C3-009 ACTIVE by ruling).
 [M564](ASSEMBLED_CHARACTER_M564_RESULT.md): Values supplement passes on final0.186; 125 receipts byte-equal to the closure.
 [M563](ASSEMBLED_CHARACTER_M563_RESULT.md): condition-9 survey: all members/families/foundations final; open: Values supplement, RO-C3-009 ruling.
@@ -37,7 +38,7 @@ Condition 8 met (M562): every family replayed and accepted on final0.186.
 Condition 9 next: the pinned baseline replays on the assembled character with accepted
 explanations of differences; no unresolved defect, conflict, missing phenomenon or
 unclassified difference may remain. Condition 9 met (M565; M563 survey, M564 Values).
-Conditions 1–7 have no explicit final acceptance record: M566 surveys them.
+Conditions 1–7 (M566): replay historical witnesses at final (M567 C6/C7, M568 C5), then accept 1–7 and close U1–U4.
 Owner ruling2026-12-09 ("yes, accept it"): condition 9 may be declared with RO-C3-009
 still ACTIVE and its blocks (whole-biography qualification, identity reduction)
 retained; it is neither discharged nor reclassified.
@@ -45,29 +46,24 @@ Kept historical: all version-scoped receipts and original controls.
 Run Vitest from an upper-case C:/ cwd (see M455).
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
-## Bounded card (before code; amended after first step)
-Survey of definition-of-assembled conditions 1–7 on final0.186; no simulation.
-First step read the work order milestones and the register. M422 says "nine assembly
-conditions remain open", and register rows U1–U4 are still UNRESOLVED; U4 names criteria
-6–9, with its "final replay pending". The survey therefore also classifies U1–U4, and
-M565's "nothing unresolved" is re-read against them.
+## Bounded card (before code)
+M3 interaction witness on final0.186 (conditions 6 and 7; register U4).
+src/test/assembledInteraction.test.ts (5 tests: unit1 control vs unit1/10 candidate over
+seeds 0..7; calibration bound to identity; repeat/restore after learning, before the later
+body condition; hidden body truth; no forecast without history) runs unchanged first, as
+the historical control on final production. A new assembledInteractionFinal.test.ts then
+replays it at rules0.186 through a receiver in the M423 manner: fixture-only, version and
+registry lifted, initial state preserved.
 
-A new assembledDefinitionFinalSurvey.test.ts declares per condition its witnesses (from
-register S2/S4, V1–V3, FND3/FND4, A1–A3, U3/U4 and the origin packages M1, M2a, M3,
-M21b) and finds their passes in checks logs from M422 on. Classes:
-- **final:** an assembled witness at rules0.186 passed (a *Final* suite, or
-  receiver-run);
-- **foundation:** only substrate/control witnesses passed on final (M422);
-- **historical:** assembled witnesses passed only before final;
-- **static:** source scan of src/assembled (condition 4: no scenario-name selection).
+The first step reads the M3 fixture, contract and result. It names every
+version-bound assertion (CALIBRATED_RULES and the identity checks) and decides whether
+finalCandidate or a new receiver applies (amend the card if needed). The results are the
+four interaction cells' choices and the unit control.
 
-Expected: C1 final (M423 determinism) with M1/M2a identity checks historical; C2/C3
-foundation; C4 static; C5 historical (admission/configuration suites); C6 final
-(M463/M464 reinforcement loop); C7 historical (M3 interaction).
-
-It writes M566 evidence and plans replays of the historical witnesses at final. If a
-decision belongs to the owner, it is stated and work stops. Failures retained.
+A correspondence test compares the final records with the historical ones, naming every
+declared class: identity, registry slots, and any 0.3→0.186 law change in the path. An
+unexplained difference is a finding and stops. Failures retained; no criterion changes.
 RO010/015/020 as M466.
-Budget: 1800s, 600s per check. Checks serial: types; survey; preservation diff;
-boundaries/evidence/research; staged.
-Done: conditions 1–7 and U1–U4 classified, with the next package planned.
+Budget: 1800s, 600s per check. Checks serial: types; M3 unchanged; final replay;
+correspondence; preservation diff; boundaries/evidence/research; staged.
+Done: the M3 interaction witness passes on final0.186, or the difference is named.
