@@ -1,7 +1,7 @@
-/** M550/M551/M552 final Family12.12 packages10–12: M413/M414/M415's enacted refusal cost gates on final0.186.
- * Generated (gen550) from assembledEnactedCoercion.test.ts: M550/M551/M552 map to the M413 repair, M414 cohort and
+/** M550/M552/M553 final Family12.12 packages: M413/M414/M415's enacted refusal cost gates on final0.186.
+ * Generated (gen550) from assembledEnactedCoercion.test.ts: M550/M552/M553 map to the M413 repair, M414 cohort and
  * M415 controls modes (M411/M412 branches unreachable); the repair fixture (rules0.183) passes through
- * receiveFinalFormation; every assertion unchanged; prefixes identity413/414/415 -> final550/551/552; reads of
+ * receiveFinalFormation; every assertion unchanged; prefixes identity413/414/415 -> final550/552/553; reads of
  * accepted M413 go to M550 and of M410 seed0 to its final replay M548 (byte-exact state/outputs); the predecessor
  * fractional control and the undeclared-successor carry keep their historical rules runs. */
 import {receiveFinalFormation} from './fixtures/assembledFormationFinal';
@@ -28,11 +28,11 @@ import {deflateRawSync,inflateRawSync} from 'node:zlib';
 import {createHash} from 'node:crypto';
 // @ts-expect-error Package id.
 import {env} from 'node:process';
-const packageName=env.CHARACTER_MEMORY_PACKAGE;if(!['M550','M551','M552'].includes(packageName))throw Error('CHARACTER_MEMORY_PACKAGE must be M550, M551 or M552');
-const continuation=false as boolean,controls=packageName==='M552',cohort=packageName==='M551',repair=true as boolean;
-const prefix=controls?'final552':cohort?'final551':repair?'final550':continuation?'identity412':'identity411';
+const packageName=env.CHARACTER_MEMORY_PACKAGE;if(!['M550','M552','M553'].includes(packageName))throw Error('CHARACTER_MEMORY_PACKAGE must be M550, M552 or M553');
+const continuation=false as boolean,controls=packageName==='M553',cohort=packageName==='M552',repair=true as boolean;
+const prefix=controls?'final553':cohort?'final552':repair?'final550':continuation?'identity412':'identity411';
 const labels=cohort?Array.from({length:8},(_,i)=>'main'+i):repair?['main0','main6','instruction0','correction0']:continuation?[...Array.from({length:8},(_,i)=>'main'+i),'withheld0']:['main0','main1','withheld0'];
-const file='docs/planning/ASSEMBLED_CHARACTER_'+(controls?'M552':cohort?'M551':'M550')+'_EVIDENCE.json',hash=(v:Uint8Array)=>createHash('sha256').update(v).digest('hex'),pack=(v:Uint8Array)=>({sha256:hash(v),length:v.length,deflateBase64:deflateRawSync(v).toString('base64')});
+const file='docs/planning/ASSEMBLED_CHARACTER_'+(controls?'M553':cohort?'M552':'M550')+'_EVIDENCE.json',hash=(v:Uint8Array)=>createHash('sha256').update(v).digest('hex'),pack=(v:Uint8Array)=>({sha256:hash(v),length:v.length,deflateBase64:deflateRawSync(v).toString('base64')});
 const localEvidence=()=>existsSync(file)?JSON.parse(readFileSync(file,'utf8')):{};
 const evidence=()=>({...controls?JSON.parse(readFileSync('docs/planning/ASSEMBLED_CHARACTER_M550_EVIDENCE.json','utf8')):{},...cohort?JSON.parse(readFileSync('docs/planning/ASSEMBLED_CHARACTER_M550_EVIDENCE.json','utf8')):{},...continuation?JSON.parse(readFileSync('docs/planning/ASSEMBLED_CHARACTER_M411_EVIDENCE.json','utf8')):{},...localEvidence()});
 const put=(k:string,v:unknown)=>{const e=localEvidence();expect(e[k]).toBeUndefined();e[k]=v;writeFileSync(file,JSON.stringify(e,null,2)+'\n');};
@@ -160,7 +160,7 @@ it('final550 composed self and cost motives',async()=>{
 it('final550 distinct motive ownership',async()=>{const b=fixture(),slots=[...items(decode(b.s.registry),'list')],eligibility=[...items(slots[22],'list')],declaration=[...items(eligibility[2],'list')];declaration[4]=b.task;eligibility[2]=list(declaration);slots[22]=list(eligibility);await expect(prepareCharacterModel({...b.s,registry:enc(list(slots))})).rejects.toThrow('refusal risk task owned by another motive consumer');put('ownership',{pass:true,distinctSelfAndRiskRequired:true});});
 
 import {cognitiveRecord as cr} from '../assembled/codecs';
-it((cohort?'final551':'final550')+' final support and null disposition',async()=>{
+it((cohort?'final552':'final550')+' final support and null disposition',async()=>{
  await prepareCharacterModel(fixture().s);let preserved=0;
  for(const label of labels){
  const e=evidence()[label],b=fixture(),traces=items(unpack(e.trace),'list').map(v=>rec(v,160n)),risk=(v:CanonicalValue)=>{const k=rec(f(rec(v,402n),1n),401n);return uint(f(k,3n))===1n&&key(f(k,2n))===key(b.third);};
@@ -176,7 +176,7 @@ it((cohort?'final551':'final550')+' final support and null disposition',async()=
  put('finalGate',{pass:true,finalCostGroundsPreserved:preserved,originalSourceSha256:hash(readFileSync(originalFile)),originalSeed6:original.state.rows.map((r:{at:number;choice:{chosen:string;probabilities:unknown}})=>({at:r.at,chosen:r.choice.chosen,probabilities:r.choice.probabilities})),currentSeed6:'four compliances; no cost opportunity or cost evidence',rewardInteraction:pack(enc(items(f(reward,13n),'list')[1])),classification:'shared reward receiving changes protective base3/4 to3/20; first native odds1/2 versus original refusal2/3. Ramp feedback and addressed streams also differ; no paired-winner attribution.'});
 });
 
-it('final552 original controls and privacy',()=>{
+it('final553 original controls and privacy',()=>{
  const source=evidence(),names=['main','noPenalty','instruction','withheld','falseZero','hiddenPower','explicitHigh','failedLater','otherDemander','noDemand','correction','withheldLater'],summary:unknown[]=[];
  for(const name of names){
  const e=source[name+'0'],b=fixture(name),out=items(unpack(e.outputs),'list'),state=restoreAuthoritativeState(unpack(e.state)),history=coercionHistory(state.read(coercionKnowledgePath(C)).value,C,b.coercionDeclaration,1000000n),losses=out.filter(v=>tag(v,COERCION_LOSS));
@@ -212,18 +212,38 @@ it('final552 original controls and privacy',()=>{
  put('controlGate',{pass:true,cases:summary,privacy,originalControls:'M411 unchanged original twelve tests and candidate alternatives; current Threshold native controls preserve all original frame settings'});
 });
 it('final550 layout',()=>{for(const [name,seed] of [['main',0],['main',6],['instruction',0],['correction',0],['withheld',0],['noDemand',0]]as const){const x=fixture(name,seed);expect(x.s.rulesVersion).toBe('rules/assembled-character/0.186-candidate');expect(x.s.registry).toEqual(repairFixture(name,seed).s.registry);}});
-/* correspondence550/551/552: every accepted M413/M414/M415 record (historical failure- records excluded) by the shared
+/* M551 classification of M550 instruction0: M413's accepted instruction0 record predates its stated production03f72d35
+ * (a0.183 control at03f72d35 and at063bdd72 reproduces the final outputs exactly, with input and state equal to M413's).
+ * Named class, nothing wider: the outputs are the same multiset and differ only by the six diagnosed adjacent
+ * self-motivation / enacted-refusal-cost motive report exchanges; trace rows differ (beyond model/run identity) only in
+ * the four diagnosed self-belief task-motive rows (phase60), and only in their motive input/output fields 12/13; state,
+ * input and every other block exact. */
+const SELF_MOTIVATION='assembled-self-motivation/0.1',COST_MOTIVE=COERCION+'/motive';
+function instructionOrderClass(old:any,now:any){
+ const a=items(unpack(old.outputs),'list'),b=items(unpack(now.outputs),'list');expect(b).toHaveLength(a.length);
+ expect(b.map(v=>key(v)).sort()).toEqual(a.map(v=>key(v)).sort());const swaps:number[]=[];
+ for(let i=0;i<a.length;i++){if(key(a[i])===key(b[i]))continue;expect(tag(a[i],SELF_MOTIVATION)&&tag(a[i+1],COST_MOTIVE),'instruction0 output '+i+' class').toBe(true);expect(key(b[i])).toBe(key(a[i+1]));expect(key(b[i+1])).toBe(key(a[i]));swaps.push(i);i++;}
+ expect(swaps).toHaveLength(6);
+ const ta=items(unpack(old.trace),'list'),tb=items(unpack(now.trace),'list');expect(tb).toHaveLength(ta.length);const rows:unknown[]=[];
+ for(let i=0;i<ta.length;i++){const x=rec(ta[i],160n),y=rec(tb[i],160n),fields:number[]=[];for(let k=1n;k<=19n;k++){if(k===2n||k===3n)continue;if(key(f(x,k))!==key(f(y,k)))fields.push(Number(k));}
+  if(!fields.length)continue;const e=rec(f(x,4n),130n);expect(key(f(x,5n)),'instruction0 trace '+i+' seam').toBe(key(sid(1036,'seam/assembled-self-belief')));expect(uint(f(e,3n))).toBe(60n);expect(fields,'instruction0 trace '+i+' fields').toEqual([12,13]);rows.push({row:i,at:String((f(e,2n)as {value:bigint}).value)});}
+ expect(rows).toHaveLength(4);
+ return {record:'instruction0',outputsMultisetEqual:true,reportExchanges:swaps,selfBeliefRows:rows,control:'0.183 at03f72d35 and063bdd72 reproduce final outputs (M551 checks)'};
+}
+/* correspondence550/552/553: every accepted M413/M414/M415 record (historical failure- records excluded) by the shared
  * same-version reader (accepted runs already ran final formation0.183); retained failure- records listed. */
-function correspondFinal(m:'M550'|'M551'|'M552',acceptedPackage:string){
+function correspondFinal(m:'M550'|'M552'|'M553',acceptedPackage:string){
  const own='docs/planning/ASSEMBLED_CHARACTER_'+m+'_EVIDENCE.json',w=JSON.parse(readFileSync(own,'utf8')),acc='docs/planning/ASSEMBLED_CHARACTER_'+acceptedPackage+'_EVIDENCE.json',old=JSON.parse(readFileSync(acc,'utf8')),header=['candidate','production'],key='correspondence'+m.slice(1);
  const retained=Object.keys(w).filter(k=>k.startsWith('failure-')),names=Object.keys(old).filter(k=>!k.startsWith('failure-'));
  expect(Object.keys(w).filter(k=>!header.includes(k)&&!retained.includes(k)&&k!==key).sort()).toEqual([...names].sort());
- const r=correspondSameFormation(old,w,names,acceptedPackage.toLowerCase());
+ let ordered:unknown;const strip=(e:any)=>{const {outputs,trace,...rest}=e.instruction0;return {...e,instruction0:rest};};
+ if(m==='M550'){ordered=instructionOrderClass(old.instruction0,w.instruction0);}
+ const r=correspondSameFormation(m==='M550'?strip(old):old,m==='M550'?strip(w):w,names,acceptedPackage.toLowerCase());
  console.info(m+' correspondence',r.records,r.blocksByteExact,r.saves.length,r.traceRows,r.terminalSaveHashDiffersStateExact.length);
  expect(w[key]).toBeUndefined();w.candidate='0.186';w.production='063bdd72';
- w[key]={accepted:acc,historicalFailedExcluded:Object.keys(old).filter(k=>k.startsWith('failure-')),...r,retainedFailures:retained,classification:'Every accepted '+acceptedPackage+' record has the same name and every value equal; every non-trace block byte-exact; a terminal save or trace by the same-version reader (accepted runs already ran final formation0.183); a terminal save hash differs only with the same record state byte-exact; candidate header final0.186.'};
+ w[key]={accepted:acc,historicalFailedExcluded:Object.keys(old).filter(k=>k.startsWith('failure-')),...r,...(ordered?{instructionOrder:ordered}:{}),retainedFailures:retained,classification:'Every accepted '+acceptedPackage+' record has the same name and every value equal; every non-trace block byte-exact; a terminal save or trace by the same-version reader (accepted runs already ran final formation0.183); a terminal save hash differs only with the same record state byte-exact; candidate header final0.186.'};
  writeFileSync(own,JSON.stringify(w,null,2)+'\n');
 }
 it('correspondence550 final enacted refusal cost repair against accepted M413',()=>correspondFinal('M550','M413'));
-it('correspondence551 final enacted refusal cost cohort against accepted M414',()=>correspondFinal('M551','M414'));
-it('correspondence552 final enacted refusal cost controls against accepted M415',()=>correspondFinal('M552','M415'));
+it('correspondence552 final enacted refusal cost cohort against accepted M414',()=>correspondFinal('M552','M414'));
+it('correspondence553 final enacted refusal cost controls against accepted M415',()=>correspondFinal('M553','M415'));
