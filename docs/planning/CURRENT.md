@@ -1,8 +1,9 @@
-# Current work — M542 final Family12.12 observer replay
+# Current work — M543 final Family12.12 identity histories 0–3
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus21/21; final families12.1–12.11 and 12.14.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
+[M542](ASSEMBLED_CHARACTER_M542_RESULT.md): M402 observer gates pass on final0.186 (same-version save reader).
 [M541](ASSEMBLED_CHARACTER_M541_RESULT.md): M402 formation gates pass on final0.186 (rules-only receiver).
 [M540](ASSEMBLED_CHARACTER_M540_RESULT.md): Family12.14 accepted on final0.186 (all eight clauses).
 [M532](ASSEMBLED_CHARACTER_M532_RESULT.md): Family12.7 accepted on final0.186 (all eight clauses).
@@ -23,20 +24,19 @@ Run Vitest from an upper-case C:/ cwd (see M455).
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
 ## Bounded card (before code)
-Second Family12.12 final package: M402's assembledFinalFormationObserver gates on final0.186
-(identity402observer native main/private/hidden/correct/blind0/blind2, isolation and
-correction gate, preservation, zero formation carry, mixed standing preservation).
-The observer fixture is the M397 self fixture with slots 18/23 and ordered inputs changed,
-at rules0.180; a new final receiver (beside M541's) asserts the 65-slot layout and moves
-only rules/registry identity to0.186, all else byte-exact. A new
-assembledFinalFormationObserverFinal.test.ts is generated with that receiver; prefix
-identity402observer becomes final542observer; every assertion unchanged; evidence to
-ASSEMBLED_CHARACTER_M542_EVIDENCE.json. The zero formation carry control keeps its
-historical OBSERVER_IDENTITY rules run. correspondence542 compares each record with
-accepted M402_OBSERVER by the shared reader where a record holds a save or
-state/outputs/trace, else block-byte-exact as M541 (save hash differs only with exact state).
-Failures are retained and diagnosed; no criterion changes. RO010/015/020 as M466.
-Budget: 1800s, 600s per check (M402 observer ~600s). Checks serial: types; layout;
-native and mixed; isolation; preservation and zero carry; correspondence542;
-preservation diff; boundaries/evidence/research; staged.
-Done: the M402 observer gates and correspondence542 pass on0.186.
+Third Family12.12 final package: M403's assembledIdentityHistoryCurrent histories 0–3 on
+final0.186 (M544 then runs histories 4–7 and the persistence and reversal gate).
+The M403 fixture (observer identity fixture, eight fixed seeds, rules0.180) passes
+through receiveFinalFormation (65-slot layout asserted, only rules/registry identity
+moves to0.186). A new assembledIdentityHistoryFinal.test.ts is generated: prefix
+identity403 becomes final543; every assertion unchanged; evidence keyed by
+CHARACTER_MEMORY_PACKAGE (M543 for seeds0–3, M544 for 4–7). The gate reads the merged
+M543 and M544 records (plumbing only). The M542 same-version reader moves to a shared
+fixture: values equal, blocks byte-exact, seed0's save by the same-version reader, other
+terminal hashes only with exact state. correspondence543 covers M403 seed0–3.
+Evidence over 1MiB is archived. Failures are retained and diagnosed; no criterion
+changes. RO010/015/020 as M466.
+Budget: 1800s, 600s per check (history0 ~290s with restore). Checks serial: types;
+layout; histories 0–1; histories 2–3; correspondence543; preservation diff;
+boundaries/evidence/research; staged.
+Done: M403 histories 0–3 and correspondence543 pass on0.186.
