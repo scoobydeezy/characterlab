@@ -1,8 +1,9 @@
-# Current work — M552 final Family12.12 enacted refusal cost cohort (M414)
+# Current work — M553 final Family12.12 enacted refusal cost controls (M415)
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus21/21; final families12.1–12.11 and 12.14.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
+[M552](ASSEMBLED_CHARACTER_M552_RESULT.md): M414 cohort passes on final0.186; M414 done.
 [M551](ASSEMBLED_CHARACTER_M551_RESULT.md): M550 instruction0 classified (M413 record predates 03f72d35); M413 done.
 [M550](ASSEMBLED_CHARACTER_M550_RESULT.md): M413 gates pass on final0.186.
 [M549](ASSEMBLED_CHARACTER_M549_RESULT.md): M410 seeds 4–7, causal gate and repeat pass on final0.186; M410 done.
@@ -33,17 +34,18 @@ Run Vitest from an upper-case C:/ cwd (see M455).
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
 ## Bounded card (before code)
-Twelfth Family12.12 final package: M414's enacted refusal cost cohort on final0.186
-(identity414 native main1, main2, main3, main4, main5, main7; captured probability and
-qualification; final support and null disposition). Use the committed
-assembledEnactedCoercionFinal.test.ts (gen550) with CHARACTER_MEMORY_PACKAGE=M552 (cohort
-mode, prefix final552, receiveFinalFormation from0.183, every assertion unchanged); its
-reads of M413 go to M550's final records. correspondence552 compares all M414 records
-(failure records historical) by the shared same-version reader. A difference outside the
-same-version reader is diagnosed first (controls before classes, as M551). Evidence over
-1MiB is archived. Failures are retained and diagnosed; no criterion changes.
-RO010/015/020 as M466.
-Budget: 1800s, 600s per check (~110s per case). Checks serial: types; main1–3; main4,
-main5, main7; captured and final support; correspondence552; preservation diff;
+Thirteenth Family12.12 final package: M415's enacted refusal cost controls on final0.186
+(identity415 native withheld0, noPenalty0, falseZero0, hiddenPower0, explicitHigh0,
+failedLater0, otherDemander0, noDemand0, withheldLater0; original controls and privacy).
+Use the committed assembledEnactedCoercionFinal.test.ts (gen550) with
+CHARACTER_MEMORY_PACKAGE=M553 (controls mode, prefix final553, receiveFinalFormation
+from0.183, every assertion unchanged); its reads of M413 go to M550's final records.
+correspondence553 compares all M415 records (failure records historical) by the shared
+same-version reader. A difference outside the same-version reader is diagnosed first
+(controls before classes, as M551). Evidence over 1MiB is archived. Failures are retained
+and diagnosed; no criterion changes. RO010/015/020 as M466.
+Budget: 1800s, 600s per check (~115s per case). Checks serial: types; withheld0,
+noPenalty0, falseZero0; hiddenPower0, explicitHigh0, failedLater0; otherDemander0,
+noDemand0, withheldLater0; controls gate; correspondence553; preservation diff;
 boundaries/evidence/research; staged.
-Done: the M414 cohort gates and correspondence552 pass on0.186.
+Done: the M415 controls and correspondence553 pass on0.186; then Family12.12 acceptance.
