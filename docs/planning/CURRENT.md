@@ -1,8 +1,9 @@
-# Current work — M548 final Family12.12 undertaking meaning seeds 0–3
+# Current work — M549 final Family12.12 undertaking meaning seeds 4–7
 Full acceptance delegated2026-12-04; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186. Corpus21/21; final families12.1–12.11 and 12.14.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
+[M548](ASSEMBLED_CHARACTER_M548_RESULT.md): M410 seeds 0–3 pass on final0.186.
 [M547](ASSEMBLED_CHARACTER_M547_RESULT.md): M408 cases and the all-final domain gate pass on final0.186.
 [M546](ASSEMBLED_CHARACTER_M546_RESULT.md): M409 continuation domains pass on final0.186.
 [M545](ASSEMBLED_CHARACTER_M545_RESULT.md): M406 exclusions pass on final0.186 (receiver from0.181).
@@ -29,18 +30,15 @@ Run Vitest from an upper-case C:/ cwd (see M455).
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
 ## Bounded card (before code)
-Eighth Family12.12 final package: M410's current assembledUndertakingMeaning native
-seeds 0–3 on final0.186 (M549 then runs seeds 4–7, the captured causal and probability
-gate and the exact repeat). The current mode is pinned, so M404/M405 branches are dropped.
-The ordinary appointment fixture (rules0.181) passes through receiveFinalFormation. A
-new assembledUndertakingMeaningFinal.test.ts is generated: prefix identity410 becomes
-final548; every assertion unchanged; evidence keyed by CHARACTER_MEMORY_PACKAGE (M548 for
-seeds0–3, M549 for the rest). The first step, with no simulation, reads what the gate and
-repeat read and merges M548 and M549 records there (plumbing only).
-correspondence548 compares M410 seed0–3 by the shared same-version reader. Evidence over
-1MiB is archived. Failures are retained and diagnosed; no criterion changes.
-RO010/015/020 as M466.
-Budget: 1800s, 600s per check (seed0 ~250s with restore). Checks serial: types; layout;
-seeds 0–1; seeds 2–3; correspondence548; preservation diff; boundaries/evidence/research;
-staged.
-Done: M410 seeds 0–3 and correspondence548 pass on0.186.
+Ninth Family12.12 final package: M410's seeds 4–7, the captured causal and probability
+gate (all eight seeds) and the exact repeat (seed0 save equals M548's) on final0.186,
+with the committed assembledUndertakingMeaningFinal.test.ts (gen548, receiveFinalFormation
+from0.181, prefix final548, every assertion unchanged), run with
+CHARACTER_MEMORY_PACKAGE=M549. The gate and repeat read the merged M548 (restored from
+the archive) and M549 records. correspondence549 compares M410's seed4–7, causalGate and
+repeat records by the shared same-version reader. Evidence over 1MiB is archived.
+Failures are retained and diagnosed; no criterion changes. RO010/015/020 as M466.
+Budget: 1800s, 600s per check (~125s per seed; repeat ~100s). Checks serial: types;
+seeds 4–5; seeds 6–7; gate and repeat; correspondence549; preservation diff;
+boundaries/evidence/research; staged.
+Done: M410 seeds 4–7, the gate, the repeat and correspondence549 pass on0.186.
