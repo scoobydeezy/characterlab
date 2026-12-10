@@ -72,3 +72,7 @@ interval boundaries and canonical anchoring use that same interval.
 Default algebra/bytes remain; new rates cannot change development phase, provenance,
 eligibility, owners or observation permissions. Rate0 still records real exposure.
 No new research verdict; full0.187 qualification remains distinct from configurability.
+
+Learning-domain refinement before UI exposure: expectationRate is[0,1/4], because
+Ramp phase0 gain is4. This preserves a convex update for every admitted phase;
+no clipping or alternate law is introduced. Other rates retain[0,1].

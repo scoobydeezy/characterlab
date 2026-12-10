@@ -1,3 +1,4 @@
+import type {ExactRational as Q} from '../substrate/exactMath';
 import {CHANNELS,CHANNEL_VERSION,encodeMessage,interpretReceipt,cueEstimate} from './communicationChannels';
 import {readQ,ZERO} from '../campaign2/cognitiveMath';
 import {SHARED_AFFECT_APPRAISAL} from './reappraisal';
@@ -23,7 +24,7 @@ import type {compileCampaign2StateModel} from '../campaign2/stateModel';
 const COMM_INTERPRET=sid(1001,'event/assembled-communication-interpret');
 const eq=(a:CanonicalValue,b:CanonicalValue)=>key(a)===key(b),fp=(e:ScheduledEvent)=>key(scheduledEventValue(e));
 const fail=(s:string):never=>{throw new SchedulerContractError('INPUT_NOT_ADMITTED','communication: '+s);};
-export function createCommunicationExecution(C:CanonicalValue,settings:ReturnType<typeof compileCommunication>,stateModel:ReturnType<typeof compileCampaign2StateModel>,originals:readonly ScheduledEvent[],model:CanonicalValue,run:CanonicalValue,delayedBody=false,timeLimit:TimeLimit=LEGACY_TIME_LIMIT){assertTimeLimit(timeLimit);
+export function createCommunicationExecution(C:CanonicalValue,settings:ReturnType<typeof compileCommunication>,stateModel:ReturnType<typeof compileCampaign2StateModel>,originals:readonly ScheduledEvent[],model:CanonicalValue,run:CanonicalValue,delayedBody=false,timeLimit:TimeLimit=LEGACY_TIME_LIMIT,expectationRate?:Q){assertTimeLimit(timeLimit);
  const rec=settings.successor?receivingRecord:oldRecord;
  let active=false,at=0n,unbound=0,source:ReturnType<typeof communicationSetting>|undefined,privateObs:CanonicalValue|undefined,frozen:CanonicalValue|undefined,expressionEvent:ScheduledEvent|undefined,effectSeen=false;
  let affectReport:CanonicalValue|undefined;
@@ -62,7 +63,7 @@ export function createCommunicationExecution(C:CanonicalValue,settings:ReturnTyp
    const observed=rows.find(v=>uint(items(v,'list')[2])===c.ticket),inference=inferCause(observed?items(observed,'list')[6]===true:null,history.filter(v=>v.ticket===c.ticket));
    claim=inference.blockage?list([q(inference.blockage)]):list([]);sources=observed?[items(observed,'list')[1]]:[];
   }
-  else if(settings.expectation){const belief=expectationValue(prior!.value,timeLimit);claim=belief.mean===undefined?list([]):list([q(belief.mean)]);sources=belief.supports.map(s=>items(items(s,'list')[0],'list')[1]);}
+  else if(settings.expectation){const belief=expectationValue(prior!.value,timeLimit,expectationRate);claim=belief.mean===undefined?list([]):list([q(belief.mean)]);sources=belief.supports.map(s=>items(items(s,'list')[0],'list')[1]);}
   else {const retained=settings.outcome?(prior!.value?items(items(prior!.value,'list')[1],'list').filter(v=>uint(items(v,'list')[4])===settings.outcome!.route):[]):settings.topic?personHistory(prior!.value):history(prior!.value),latest=retained.at(-1);claim=settings.outcome?(latest?list([items(latest,'list')[6]]):list([])):settings.topic?(latest?items(latest,'list')[6]:list([])):communicationClaim(prior!.value);sources=(settings.topic?(latest?[latest]:[]):retained).map(o=>items(o,'list')[settings.outcome?1:0]);}
   const privateClaim=claim,purpose=eq(action,settings.action)?1:settings.contrary&&eq(action,settings.contrary)?2:0;
   if(settings.contrary){const sample=items(privateClaim,'list');if(sample.length>1||sample.some(v=>typeof v!=='boolean'))fail('contrary requires Boolean knowledge');claim=list(purpose&&sample.length?[purpose===2?(settings.affect?false:sample[0]!==true):sample[0]]:[]);}

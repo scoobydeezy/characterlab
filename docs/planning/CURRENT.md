@@ -1,43 +1,34 @@
-# Current work — UI6c learning-rate configuration
-Owner2026-12-10 authorizes the broader configurable-input audit and model amendments.
-UI6a verified at4ebc7d04d; UI6b profile candidate has74 settings, native/archive checks
-passed; final browser/build review resumes after this necessary owner-path package.
+# Current work — UI6b final profile wiring and review
+Owner2026-12-10 authorizes meaningful configurable inputs, including model extensions.
+UI6a and UI6c model packages pass; see their compact results and formal profile v1.
+UI6b candidate74-field native/archive checks passed; final fields/review remain.
 | Research obligations | **0 active / 18 conditional / 0 unowned** |
 
-## Before-code bounded card
-1. Expose actual practice/expectation/formation update coefficients in the shared
-   owners, preserving the adopted Ramp developmental curve and default equations.
-2. Expose interference loss and PeriodicDisuse interval/retention; no starting skill
-   injection, alternative pipeline or renamed synthetic trait.
-3. Ensure formation/expectation journal validation and all consumers (including
-   communication) use the same committed coefficients, with exact continuation.
-Formal amendment: ASSEMBLED_PROFILE_PARAMETERS_V1.md learning wrapper in slot24.
-Rules0.187 remains an unreleased profile candidate;0.186 paths remain unchanged.
-Defaults: practice1/8, expectation1/8, formation1/4, interferenceLoss1/4,
-disuseInterval4, disuseRetention1/2. Rates/retention in[0,1]; interval1..1000000.
-No learned S0, new store/scheduler, RNG or representation changes.
+## Active bounded package (resuming original UI6b)
+Deliver searchable grouped profile, exact value/default controls, safe drafts,
+model/version-aware immutable archives and complete A/B input differences.
+Original twelve production/test files unchanged. Incorporate six new learning fields,
+two already-admitted ADAPT capacity bounds, threat severity and two evidence-reason
+weights found in the audit. Final85 fields; no new source factory or UI screen set.
+The two capacity fields bind existing nested registry domains; no new kinetics.
+Keep knowledge/biography as actual evidence, not editable fabricated learned state.
 
-## Scope and checks
-Twelve production/test files: formation,model,skill,skillExecution,execution,
-performanceExpectation,performance,performanceExecution,communicationExecution,
-runtime,state,new assembledLearningProfile.test.ts.
-Model/read/validation/receiving paths are one package, not per-phenomenon knobs.
-Test exact default equivalence; practice/update/formation and interference/disuse
-differences; reject invalid coefficients and wrappers in0.186; verify journal folds.
-Native ordinary permitted execution at4 produces different acquired skill with
-practice1/8 versus1/4, same initial ignorance and difficulty0; no winner claim.
-Public restore and continuation, changed-parameter mismatch rejected; disabled
-practice or zero-rate remains meaningful. One fixed comparison, no seed search.
-600s/check,1800s cumulative; one validation job;20 evidence files/5MiB.
-Types/reference/research/Git-size; unaffected historical evidence retained.
-Done when every new coefficient reaches its actual owner and its validators.
-
-## Resume UI6b after this package
-Add the six fields to its existing profile/metadata, keeping its twelve-file limit.
-Original schema3 has not been released; final schema3 includes all80 resolved inputs.
-Retain74-field native result as prior candidate evidence, not final80-field acceptance.
-Run changed native save/restore input path and final build/browser once after wiring.
-Finish the full architecture/disposition map in CHARACTER_UI_PLAN.md.
-The broader audit does not fabricate missing pain/healing/hydration mechanisms;
-world definitions, report contents and biographies remain structured authoring.
-Optimization remains after UI.
+## Final checks and limits
+Legacy0.186 default source/input bytes must match the product asset. Its47/72
+reference probability remains. Candidate profile uses0.187 with all coefficients
+in model identity, and validates every domain/cross-field constraint.
+Current source disables physical execution: the positive effect comparison enables
+ordinary execution and outcome observation in both the editor and native test.
+Actual reserve30, unchanged-profile archive restore/continuation required.
+Include configured learning, capacity and reason values in the final native archive.
+The existing regulatory positive and learning-owner checks remain their evidence;
+no repeat of those unchanged comparisons or full corpus/browser qualification.
+Run relevant UI tests/types/build; one final keyboard/search/reset/invalid-draft/
+recorded-vs-draft/A/B/narrow-layout browser pass. Git-size before commit.
+600s/check,1800s total UI6b verification including prior failed35s and passed72s;
+20 evidence files/5MiB. One validation job. One compact UI6b result.
+Finish the architecture input audit/dispositions in CHARACTER_UI_PLAN.md.
+Done when all85 settings are discoverable, valid changes reach the public character,
+archives continue exactly and comparison preserves old inputs.
+No claim that all North Star candidate mechanisms or all world content now exist.
+Optimization remains after completed UI. No more audit expansion in this package.
