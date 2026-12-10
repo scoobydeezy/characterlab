@@ -1,0 +1,154 @@
+UI3 knowledge-view checks. Card17aab1716. Budget1800s incl browser,600s/command.
+
+COMMAND node node_modules/vitest/vitest.mjs run src/test/characterUiKnowledge.test.ts --maxWorkers=1 --minWorkers=1
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/character-ui/characterlab
+
+stdout | src/test/characterUiKnowledge.test.ts > UI3 witnessing keeps live belief but does not invent personal experience or its consumers
+UI3 witness {"estimate":{"exact":"2/3","value":0.6666666666666666},"owned":0,"records":3,"links":[1,1,1]}
+
+stdout | src/test/characterUiKnowledge.test.ts > UI3 hidden observations remain unknown at every instant despite supplied scenario events
+UI3 hidden: four unknown estimates, zero exposed sources.
+
+ ❯ src/test/characterUiKnowledge.test.ts (4 tests | 2 failed) 34790ms
+   × UI3 participation preserves prior belief snapshots and explicit encounter-to-reason links 12968ms
+     → expected false to be true // Object.is equality
+   ✓ UI3 witnessing keeps live belief but does not invent personal experience or its consumers 13021ms
+   ✓ UI3 hidden observations remain unknown at every instant despite supplied scenario events 8797ms
+   × UI3 basis projection admits only the supported observation provenance schema 3ms
+     → cognitive record grammar: closed union payload
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/characterUiKnowledge.test.ts > UI3 participation preserves prior belief snapshots and explicit encounter-to-reason links
+AssertionError: expected false to be true // Object.is equality
+
+- Expected
++ Received
+
+- true
++ false
+
+ ❯ src/test/characterUiKnowledge.test.ts:43:73
+     41|  for(const e of owned){
+     42|   const links=consumersOf(e,decisions);expect(links.length).toBeGreate…
+     43|   expect(links.every(c=>c.decision.at===4&&c.reason.role==='Standing')…
+       |                                                                         ^
+     44|   expect(consumersOf({...e,id:'unrelated-record'},decisions)).toHaveLe…
+     45|  }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  src/test/characterUiKnowledge.test.ts > UI3 basis projection admits only the supported observation provenance schema
+SchedulerContractError: cognitive record grammar: closed union payload
+ ❯ Module.invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ fail src/campaign2/cognitiveCodecs.ts:18:36
+ ❯ visit src/campaign2/cognitiveCodecs.ts:79:157
+ ❯ validate src/campaign2/cognitiveCodecs.ts:86:2
+ ❯ decodeCognitive src/campaign2/cognitiveCodecs.ts:93:111
+ ❯ cloneCognitive src/campaign2/cognitiveCodecs.ts:94:53
+ ❯ Module.cognitiveRecord src/campaign2/cognitiveCodecs.ts:99:9
+ ❯ atom src/test/characterUiKnowledge.test.ts:62:87
+ ❯ src/test/characterUiKnowledge.test.ts:64:14
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 2 passed (4)
+   Start at  11:26:05
+   Duration  39.24s (transform 2.80s, setup 0ms, collect 4.11s, tests 34.79s, environment 0ms, prepare 102ms)
+
+
+EXIT 1; 39.773s
+
+Correction before rerun: native source IDs legitimately support more than Standing reasons. Retain requirement for a Standing consumer, permit other actual consumers and disclose shared report/encounter IDs in UI. The other failure was a malformed synthetic codec fixture; construct unsupported records directly to test projector exclusion. No runtime/scenario/law changes.
+
+COMMAND node node_modules/vitest/vitest.mjs run src/test/characterUiKnowledge.test.ts --maxWorkers=1 --minWorkers=1 -t participation|basis projection
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/character-ui/characterlab
+
+stdout | src/test/characterUiKnowledge.test.ts > UI3 participation preserves prior belief snapshots and explicit encounter-to-reason links
+UI3 participation [{"at":1,"estimate":"0/1","sources":[{"kind":"observation","at":1,"id":"0bdb08020f","consumers":[]},{"kind":"interaction","at":1,"id":"0bdb08020f","consumers":[]}]},{"at":2,"estimate":"1/2","sources":[{"kind":"observation","at":1,"id":"0bdb08020f","consumers":[]},{"kind":"observation","at":2,"id":"0bdb08023c","consumers":[]},{"kind":"interaction","at":1,"id":"0bdb08020f","consumers":[]},{"kind":"interaction","at":2,"id":"0bdb08023c","consumers":[]}]},{"at":3,"estimate":"2/3","sources":[{"kind":"observation","at":1,"id":"0bdb08020f","consumers":[]},{"kind":"observation","at":2,"id":"0bdb08023c","consumers":[]},{"kind":"observation","at":3,"id":"0bdb08028301","consumers":[]},{"kind":"interaction","at":1,"id":"0bdb08020f","consumers":[]},{"kind":"interaction","at":2,"id":"0bdb08023c","consumers":[]}]},{"at":4,"estimate":"2/3","sources":[{"kind":"observation","at":1,"id":"0bdb08020f","consumers":[{"task":"First task","action":"Make 1 contact","role":"Standing","strength":"1/1","at":4},{"task":"Second task","action":"Make 2 contacts","role":"Situation","strength":"11/45","at":4}]},{"kind":"observation","at":2,"id":"0bdb08023c","consumers":[{"task":"First task","action":"Make 1 contact","role":"Standing","strength":"1/1","at":4},{"task":"Second task","action":"Make 2 contacts","role":"Situation","strength":"11/45","at":4}]},{"kind":"observation","at":3,"id":"0bdb08028301","consumers":[{"task":"Second task","action":"Make 2 contacts","role":"Situation","strength":"11/45","at":4}]},{"kind":"interaction","at":1,"id":"0bdb08020f","consumers":[{"task":"First task","action":"Make 1 contact","role":"Standing","strength":"1/1","at":4},{"task":"Second task","action":"Make 2 contacts","role":"Situation","strength":"11/45","at":4}]},{"kind":"interaction","at":2,"id":"0bdb08023c","consumers":[{"task":"First task","action":"Make 1 contact","role":"Standing","strength":"1/1","at":4},{"task":"Second task","action":"Make 2 contacts","role":"Situation","strength":"11/45","at":4}]}]}]
+
+ ✓ src/test/characterUiKnowledge.test.ts (4 tests | 2 skipped) 12999ms
+   ✓ UI3 participation preserves prior belief snapshots and explicit encounter-to-reason links 12998ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 2 skipped (4)
+   Start at  11:27:40
+   Duration  17.30s (transform 2.69s, setup 0ms, collect 3.98s, tests 13.00s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 17.801s
+
+COMMAND node node_modules/typescript/bin/tsc -b
+
+EXIT 0; 30.138s
+
+Presentation correction: graph consumer edges originate at observation/encounter source nodes, never at derived estimate/count nodes. Explicit source IDs do not by themselves prove consumption of a particular derived value.
+
+COMMAND node node_modules/vite/bin/vite.js build
+vite v5.4.21 building for production...
+transforming...
+✓ 261 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                     0.45 kB │ gzip:   0.29 kB
+dist/assets/worker-DKk8Ztvl.js  2,124.02 kB
+dist/assets/index-Zn914DWz.css     18.60 kB │ gzip:   4.99 kB
+dist/assets/index-KiEQocNg.js     714.16 kB │ gzip: 132.05 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 6.07s
+
+EXIT 0; 6.477s
+
+COMMAND node scripts/check-reference-boundary.mjs
+Reference boundary check passed.
+
+EXIT 0; 4.170s
+
+BROWSER PASS (local production preview): default participation displayed estimates0/1,1/2,2/3 and owned2. At1/2 later sources and consumers disappeared; at2 known1/2 remained distinct from unknown. Keyboard Enter activated view/inspector/source controls; evidence link focused evidence-observation0bdb08020f and showed only instant1. First task showed Base1/1 with0 mapped observations and Standing1/1 with2 actual observation sources. Narrow viewport375/content360: no horizontal overflow, controls wrap. Hidden fresh run reset historical selection to latest4, showed fourUnknown values/no exposed sources/owned0. Draft reserve23 during that run left recorded reserve10 unchanged. Console warnings/errors0. Temporary viewport reset. One completion-wait selector timed out because native text grouping differed; fresh AX confirmed successful15.80s run, no simulation failure or rerun. Hidden run12.10s. Browser elapsed includes inspection and selector failure.
+EXIT 0; 129.883s
+
+COMMAND node node_modules/typescript/bin/tsc -b
+
+EXIT 0; 30.836s
+
+COMMAND node node_modules/vite/bin/vite.js build
+vite v5.4.21 building for production...
+transforming...
+✓ 261 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                     0.45 kB │ gzip:   0.29 kB
+dist/assets/worker-DKk8Ztvl.js  2,124.02 kB
+dist/assets/index-Zn914DWz.css     18.60 kB │ gzip:   4.99 kB
+dist/assets/index-DhX8QYRk.js     714.16 kB │ gzip: 132.05 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 6.07s
+
+EXIT 0; 6.475s
+
+Final presentation check: moved source-kind/receipt numbers into Record identity disclosure; no semantic projection changes. Rebuilt and reloaded production preview, completed default run15.69s, and keyboard-expanded first source: receipt1 / identity0bdb08020f. Browser DOM exposes summary as generic while native AX exposes button; initial role locator failed, text locator then confirmed disclosure. Application console errors/warnings0. Conservative60s allowance for this focused final browser check (not an additional behavioral qualification).
+EXIT 0; 60.000s
+
+COMMAND node scripts/check-git-file-sizes.mjs
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.346s
+
+TOTAL verification 325.899s /1800s, including failures and browser allowance. PASS; stop.

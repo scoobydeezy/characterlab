@@ -1,47 +1,47 @@
-# Current work — UI3 knowledge view (before-code card)
+# Current work — UI3 delivered; compare and reproduce next
 
-Owner2026-12-10: finish UI before optimization. No profiling/reduction gate.
-[UI plan](CHARACTER_UI_PLAN.md); UI2 delivered at99e9be92e.
-Engine0.186 accepted:21 members/15 families/132 clauses/nine conditions.
-Obligations0 active/18 conditional/0 unowned. RO009 remains conditional.
+Owner2026-12-10: finish UI before optimization. Performance is not a UI gate.
+The later optimization step will simplify, cut and streamline toward the smallest
+useful implementation. No profiling/reduction package is active.
+[UI plan](CHARACTER_UI_PLAN.md); [UI3 result](CHARACTER_UI3_RESULT.md);
+[checks](CHARACTER_UI3_CHECKS.txt). Before-code card17aab1716; UI2 base99e9be92e.
+Engine0.186 remains accepted:21 members/15 families/132 clauses/nine conditions.
+Research obligations0 active/18 conditional/0 unowned; RO009 remains conditional.
+No simulation, formal contract, original fixture or UI1 source asset changed.
 
-## UI3 bounded card
+## Delivered
 
-Capability1: one person/task evidence map with an equivalent keyboard-readable list.
-Capability2: shared committed-instant selection for History and Knowledge;
-evidence opens its actual history entry, with earlier values preserved.
-Capability3: inspect person belief separately from owned encounter experience,
-including actual reason consumers only where an explicit evidence ID matches.
+One whole-character page: exact supported controls, two experience presets,
+run/cancel/repeat, frozen recorded settings, readable history and Knowledge view.
+Person/task map plus keyboard-readable inspector uses actual committed records.
+History and Knowledge share instant selection. Source links focus their history entry.
+Earlier views exclude future sources/consumers and preserve their earlier estimates.
+Default participation: belief0/1 ->1/2 ->2/3; own cooperative encounters1 ->2.
+Witness: same final belief, no owned encounters. Hidden access: Unknown throughout.
+Decision links use explicit canonical observation IDs in recorded reason bases.
+One observation can carry both report and encounter information; the UI discloses
+that source identity alone does not prove which interpretation a reason consumed.
+Unmapped evidence classes have no invented edges. Counts are not confidence.
+All inputs remain; the page pauses at4 with future events pending.
+Native projection, browser navigation/focus, draft independence, narrow layout,
+TypeScript/build/boundary checks pass. Failed assertions and corrections retained.
 
-Scope: existing M488-derived scene, instants1–4, seed0, same complete ordered inputs.
-Defaults: reserve10/workspace5/goals1+1, person observations visible, participation.
-Compare unchanged participation versus witnessing and hidden person observations.
-Visible reports build the person mean; only participation builds owned encounters.
-Hidden evidence stays unknown. No authored belief, guessed graph edge or world truth.
-Basis399/v1 kind1 -> provenance237/v1 kind1 identifies an observation source.
-Unsupported basis kinds remain disclosed without a claimed knowledge edge.
-A matching source proves a recorded reason input, not sole cause of a sampled choice.
+## Next bounded UI step
 
-Read-only projections: existing person/relationship histories and decisionHistory.
-No model/state/schema/law/calibration/fixture/public runtime boundary changes.
-Expected files: src/ui/view.ts, Knowledge.tsx, App.tsx, styles.css;
-src/test/characterUiKnowledge.test.ts (five production/test files; maximum12).
-Existing worker transports the expanded committed projection without a new store.
-No dependency, family screen, personality projection or catalog expansion.
+UI4 compare/reproduce under the existing plan: pinned A/B inputs/history/knowledge,
+honest coupling labels, local save/import through the public restore boundary.
+Write its bounded card before implementation. Do not insert optimization work.
+Semantic alignment uses declared identities, not opaque IDs or event ordinals.
+Same seed alone never claims shared dice. Show actual probability differences;
+label coupling unavailable unless purpose/address/draw correspondence is verified.
+Preserve full saves and commitments; imported state must pass public identity checks.
+Do not add a second scenario, family screen, content catalog or alternate simulation.
 
-Predeclared checks: three native runs (participated/witnessed/hidden) through4;
-assert live belief evolution, exact evidence provenance and real reason consumers;
-earlier projection remains unchanged after later commits; no hidden/future edges.
-Focused unsupported-basis/false-match check; TypeScript, build, boundary and Git size.
-One browser pass: time/map/list/history links, keyboard, draft independence,
-narrow layout and console errors. Existing UI1/2 behavior checked where affected.
-Failures retained; rerun only changed/failing checks. No research/corpus replay.
+## Guardrails
 
-Budget: one validation at a time;600s/command;1800s cumulative including failures
-and browser checks;20 evidence files/5MiB; one compact result and one text check log.
-Risks: confusing association with consumption, exposing future state, duplicate IDs
-across record types, losing navigation on a new run, inaccessible graph-only detail.
-Done: reports visibly change sourced belief, unknown stays unknown, owned experience
-is separate, history selection is faithful, every displayed consumer has an explicit
-recorded source link; relevant checks pass. Then stop UI3 and report UI4 next.
-UI4: compare/reproduce/save-import. Optimization remains AFTER completed UI.
+One active card/validation job; at most3 capabilities/12 production-test files;
+20 evidence files/5MiB,600s per command/1800s cumulative checks including failures.
+Passing ends verification unless a new change/failure gives a concrete rerun reason.
+Unknown remains unknown. Projections read permitted committed records, never truth.
+Existing laws/calibration and single-model/state/scheduler remain for UI work.
+Old Workbench, Campaign4, autonomous peers and publication remain outside this task.
