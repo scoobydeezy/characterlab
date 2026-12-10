@@ -54,3 +54,21 @@ elapsed association retention uses admitted lambda. Retrieval uses these admitte
 spread/accessibility coefficients; affectWeight multiplies the existing derived
 affect retrieval gain, not an authored emotion. Default algebra is unchanged.
 No new state owner or state schema; parameters are committed in model identity.
+
+## Learning coefficients — owner-authorized audit addition
+0.187 admits slot24 ["assembled-learning-profile/0.1", ["assembled-formation/0.1"],
+ [practiceRate, expectationRate, formationRate, interferenceLoss,
+  disuseInterval, disuseRetention]].
+Rates/loss/retention are exact rationals in[0,1]; interval is unsigned1..1000000.
+Default1/8,1/8,1/4,1/4,4,1/2. Old unwrapped declarations retain old coefficients.
+Practice adds developmentalGain(Ramp,phase)*practiceRate, capped at1.
+Expectation's first permitted report initializes its estimate as before; subsequent
+reports update prior+(report-prior)*developmentalGain*expectationRate.
+Eligible disposition formation adds contribution*developmentalGain*formationRate,
+clamped to[-1/2,1/2]. All journal folds/consumers must use the committed rate.
+Interference subtracts interferenceLoss (floor0) before eligible practice.
+PeriodicDisuse applies retention^floor((now-anchor)/interval) to anchor skill;
+interval boundaries and canonical anchoring use that same interval.
+Default algebra/bytes remain; new rates cannot change development phase, provenance,
+eligibility, owners or observation permissions. Rate0 still records real exposure.
+No new research verdict; full0.187 qualification remains distinct from configurability.

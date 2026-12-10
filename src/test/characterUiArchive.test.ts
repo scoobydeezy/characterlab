@@ -33,7 +33,7 @@ it('UI4 live A/B, complete import, rebuilt history, repeat and exact queued cont
 it('UI4 rejects unsupported archives and never accepts supplied display history',()=>{
  expect(()=>parseExperiment('not json')).toThrow(/JSON/);
  const current={setup:defaultSetup,save:'AAAA'};
- const good={format:'characterlab-experiment/2',scene:'character-studio/1',current};
+ const good={format:'characterlab-experiment/3',scene:'character-studio/2',current};
  expect(validateExperiment(good).current.setup).toEqual(defaultSetup);
  const precise={...defaultSetup,importanceA:'0.4'+'0'.repeat(300)};
  expect(validateExperiment({...good,current:{...current,setup:precise}}).current.setup).toEqual(precise);

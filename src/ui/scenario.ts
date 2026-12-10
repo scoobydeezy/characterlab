@@ -1,10 +1,11 @@
+import {applyProfile} from './profile';
 import image from './scenario.json';
 import type {CharacterModelSource} from '../assembled/character';
 import {decodeCognitive as decode,receivingRecord as rec} from '../assembled/codecs';
 import {dataItems as items,dataField as f,dataKey as key,dataText as txt} from '../campaign2/canonicalData';
 import {canonicalEncode as enc,list,set,record,rational,unsigned,type CanonicalValue} from '../substrate/canonicalEncoding';
 import {AuthoritativeState,restoreAuthoritativeState} from '../substrate/state';
-import {defaultSetup,freezeSetup,decimal,type Setup} from './setup';
+import {defaultSetup,freezeSetup,decimal,PROFILE_IMPLEMENTATION,type Setup} from './setup';
 
 export const END_INSTANT=4;
 export const fromBase64=(value:string)=>Uint8Array.from(atob(value),c=>c.charCodeAt(0));
@@ -49,6 +50,7 @@ export function scenario(request:Setup=defaultSetup){
   }
   return list(a);
  })));
+ applyProfile(source,input,setup.profile,setup.implementation===PROFILE_IMPLEMENTATION);
  return {source,input,bindings};
 }
 export type Scenario=ReturnType<typeof scenario>;

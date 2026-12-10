@@ -2,12 +2,12 @@ import {prepareCharacterModel,createCharacterRun,restoreCharacterRun} from '../a
 import {scenario,END_INSTANT,fromBase64} from './scenario';
 import {projectFrame,type Frame} from './view';
 import {toBase64,type RunRecord,type SavedRun} from './archive';
-import {freezeSetup,FULL_IMPLEMENTATION,type Setup} from './setup';
+import {freezeSetup,FULL_IMPLEMENTATION,PROFILE_IMPLEMENTATION,type Setup} from './setup';
 import type {Timing} from './session';
 /** Implementation selection is explicit; no optimized alias of the full runtime.
  * A successor adapter must implement this public boundary and its semantic projection. */
 export function implementation(id:string){
- if(id!==FULL_IMPLEMENTATION)throw Error('Implementation unavailable: '+id);
+ if(id!==FULL_IMPLEMENTATION&&id!==PROFILE_IMPLEMENTATION)throw Error('Implementation unavailable: '+id);
  return {prepare:prepareCharacterModel,create:createCharacterRun,restore:restoreCharacterRun};
 }
 export async function recordRun(request:Setup,onFrame?:(frame:Frame)=>void){

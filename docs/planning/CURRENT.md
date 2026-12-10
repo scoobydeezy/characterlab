@@ -1,49 +1,43 @@
-# Current work — UI6b character profile editor
-Owner2026-12-10 authorizes broad configurable-input audit and necessary model changes.
-UI6a model extension complete; see CHARACTER_UI6A_RESULT.md and formal profile v1.
-Reference0.186/16044de73 stays reproducible; candidate0.187 adds real profile kinetics.
+# Current work — UI6c learning-rate configuration
+Owner2026-12-10 authorizes the broader configurable-input audit and model amendments.
+UI6a verified at4ebc7d04d; UI6b profile candidate has74 settings, native/archive checks
+passed; final browser/build review resumes after this necessary owner-path package.
 | Research obligations | **0 active / 18 conditional / 0 unowned** |
 
-## Active bounded package (before UI wiring)
-1. Searchable Character Profile dialog with grouped exact fields, validation,
-   individual/all resets and clear provenance; main-page quick controls remain.
-2. Map52 existing settings +8 regulatory +7 memory coefficients to the same public
-   model/state/inputs; distinguish profile, starting condition and scenario effects.
-3. Archive v3 full immutable profiles, preserve v1/v2 source meaning, and list all
-   input/model differences in recorded A/B. No optimization implementation alias.
+## Before-code bounded card
+1. Expose actual practice/expectation/formation update coefficients in the shared
+   owners, preserving the adopted Ramp developmental curve and default equations.
+2. Expose interference loss and PeriodicDisuse interval/retention; no starting skill
+   injection, alternative pipeline or renamed synthetic trait.
+3. Ensure formation/expectation journal validation and all consumers (including
+   communication) use the same committed coefficients, with exact continuation.
+Formal amendment: ASSEMBLED_PROFILE_PARAMETERS_V1.md learning wrapper in slot24.
+Rules0.187 remains an unreleased profile candidate;0.186 paths remain unchanged.
+Defaults: practice1/8, expectation1/8, formation1/4, interferenceLoss1/4,
+disuseInterval4, disuseRetention1/2. Rates/retention in[0,1]; interval1..1000000.
+No learned S0, new store/scheduler, RNG or representation changes.
 
-## Files and budgets
-Twelve production/test files: profile.ts/Profile.tsx,setup,scenario,Editor,App,archive,
-Comparison,styles,execution,characterUiArchive.test,characterUiSelections.test.
-One validation job,600s/command,1800s total;20 evidence files/5MiB.
-One compact UI6b result. No new catalog or fixture/runtime selector.
-Architecture map and remaining audit dispositions stay in CHARACTER_UI_PLAN.md.
+## Scope and checks
+Twelve production/test files: formation,model,skill,skillExecution,execution,
+performanceExpectation,performance,performanceExecution,communicationExecution,
+runtime,state,new assembledLearningProfile.test.ts.
+Model/read/validation/receiving paths are one package, not per-phenomenon knobs.
+Test exact default equivalence; practice/update/formation and interference/disuse
+differences; reject invalid coefficients and wrappers in0.186; verify journal folds.
+Native ordinary permitted execution at4 produces different acquired skill with
+practice1/8 versus1/4, same initial ignorance and difficulty0; no winner claim.
+Public restore and continuation, changed-parameter mismatch rejected; disabled
+practice or zero-rate remains meaningful. One fixed comparison, no seed search.
+600s/check,1800s cumulative; one validation job;20 evidence files/5MiB.
+Types/reference/research/Git-size; unaffected historical evidence retained.
+Done when every new coefficient reaches its actual owner and its validators.
 
-## Input/authority boundaries
-Body reserve/capacity/drain/sensing; stress/reward kinetics and persistent satiation;
-sleep/recovery/readiness; memory selection/retention/association/retrieval;
-practice stage/impairment/difficulty; concern/motive pressure; action effects/tasks.
-Legacy sources use old versions and numeric defaults byte-identically.
-New candidate uses explicitly versioned regulatory/memory wrappers, default values
-preserve equations/outcomes; model/run identities and new traces differ honestly.
-Starting satiation0, reward starts at baseline; biological state is not character
-knowledge. No authored learned beliefs, skills, habit, identity or relationship.
-The short social scene does not exercise all biological/retrieval mechanisms.
-Absent pain/healing/hydration mechanisms cannot be manufactured as inert sliders.
-Retain reference update laws, addressed dice, ownership and epistemic boundaries.
-Audit follow-through includes hardcoded skill/expectation/formation rates; these
-need a separate bounded owner-path amendment, not a misleading UI-only binding.
-
-## Checks and done
-All numeric domains and cross-field constraints; exact fractions; unknown fields.
-Legacy v1/v2 migration and default source/input bytes against product scenario asset.
-Combined nondefault profile public admission/run; actual body/action effect changes.
-Native archive restore/continuation and reference probability preservation.
-Previously passed UI6a kinetics remain evidence for response controls; no extra
-seed/contrast searches or repeated whole-corpus checks.
-Relevant archive/session tests, types/build/reference boundary/research/Git-size.
-One browser pass for search/edit/reset/close/Escape/focus, invalid draft, recorded
-comparison, small viewport. Existing simulation stays responsive to draft edits.
-Done when values are admitted, saved/restored and discoverable, and changed runs
-can be inspected without claiming unrelated channels changed the displayed choice.
-Optimization follows completed UI separately.
+## Resume UI6b after this package
+Add the six fields to its existing profile/metadata, keeping its twelve-file limit.
+Original schema3 has not been released; final schema3 includes all80 resolved inputs.
+Retain74-field native result as prior candidate evidence, not final80-field acceptance.
+Run changed native save/restore input path and final build/browser once after wiring.
+Finish the full architecture/disposition map in CHARACTER_UI_PLAN.md.
+The broader audit does not fabricate missing pain/healing/hydration mechanisms;
+world definitions, report contents and biographies remain structured authoring.
+Optimization remains after UI.

@@ -1009,3 +1009,43 @@ button:disabled{cursor:default;opacity:.5}
 .comparison-measures{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;font-size:.72rem;color:#526b47}
 .comparison-measures span{background:#f2f5ed;border-radius:5px;padding:8px}
 select:focus-visible{outline:2px solid #527e61;outline-offset:3px}
+
+/* One whole-character profile, grouped for discovery rather than subsystem screens. */
+.profile-open{width:100%;display:flex;justify-content:space-between;align-items:center;margin:14px 0}
+.profile-open span{font-size:11px;color:var(--muted,#6b746b)}
+.profile-dialog{box-sizing:border-box;width:min(1060px,calc(100vw - 40px));max-height:92vh;padding:0;border:1px solid #d4ddd0;border-radius:18px;background:#f7f8f2;color:#253a30;box-shadow:0 25px 100px #172e2840}
+.profile-dialog::backdrop{background:#10281c77;backdrop-filter:blur(3px)}
+.profile-dialog[open]{display:flex;flex-direction:column}
+.profile-header{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;padding:26px 30px 14px;background:#f7f8f2}
+.profile-header h2{font-size:30px;margin:5px 0}.profile-header p{margin:5px 0;color:#5c6f60;font-size:13px}
+.profile-tools{padding:0 30px 20px;display:flex;align-items:flex-end;gap:16px;border-bottom:1px solid #dae2d6}
+.profile-search{display:flex;flex-direction:column;gap:6px;flex:1;font-size:12px;font-weight:650}
+.profile-search input,.profile-input-row input{border:1px solid #bdcdbc;background:white;border-radius:7px;color:#203c2c;padding:10px 12px;font:inherit;min-width:0}
+.profile-search input{width:100%;box-sizing:border-box}
+.profile-changed{display:flex;align-items:center;gap:7px;white-space:nowrap;font-size:12px;padding:10px 0}
+.profile-scroll{overflow:auto;overscroll-behavior:contain;padding:20px 30px 30px}
+.profile-intro{font-size:14px;line-height:1.7;max-width:780px;margin-top:0}
+.profile-version{font-size:12px;line-height:1.6;color:#627465;max-width:780px}
+.profile-results{font-size:12px;font-weight:600;margin:20px 0;color:#46674d}
+.profile-group{margin:28px 0 36px}.profile-group-heading{margin-bottom:15px;max-width:740px}
+.profile-group h3{font-size:21px;margin:0 0 6px}.profile-group-heading p{font-size:13px;line-height:1.6;color:#667566;margin:0}
+.profile-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.profile-field{background:#fff;border:1px solid #dce3d6;border-radius:10px;padding:16px;min-width:0}
+.profile-field.is-changed{border-color:#86a186;background:#fbfdf7}
+.profile-field-title{display:flex;align-items:center;gap:8px;min-height:34px;font-size:13px;font-weight:650}
+.profile-edit-dot{width:6px;height:6px;background:#477951;border-radius:100%;flex-shrink:0}
+.profile-input-row{display:flex;gap:8px;align-items:center;margin:8px 0}
+.profile-input-row input{width:100%;font-variant-numeric:tabular-nums}
+.profile-input-row input[aria-invalid=true]{border-color:#b24835;background:#fff8f3}
+.text-button{background:transparent;border:0;color:#3c6750;font-size:11px;cursor:pointer;padding:8px 0}
+.text-button:disabled{opacity:.4;cursor:default}.profile-range{width:100%;accent-color:#456f4c}
+.profile-field .field-hint{font-size:12px;line-height:1.6;min-height:36px;margin:10px 0 5px}
+.profile-default{font-size:10px;color:#71806f}.profile-footer{display:flex;align-items:center;justify-content:space-between;gap:15px;border-top:1px solid #d5dfd1;padding:16px 30px;background:#eff3e9}
+.profile-footer span{font-size:12px;color:#5d725e}
+.profile-coverage{border-top:1px solid #d8e1d2;padding-top:22px}.profile-coverage summary{font-size:14px;font-weight:650;cursor:pointer}
+.profile-coverage h4{font-size:13px;margin:20px 0 5px}.profile-coverage h4 span{display:block;color:#6b7c69;font-size:11px;font-weight:400;margin-top:5px}
+.profile-coverage p{font-size:12px;line-height:1.7;max-width:800px}.profile-empty{padding:25px 0}
+@media(max-width:800px){.profile-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.profile-tools{flex-wrap:wrap}.profile-search{flex-basis:100%}}
+@media(max-width:520px){.profile-dialog{width:calc(100vw - 16px);max-height:96dvh;border-radius:12px}.profile-header,.profile-scroll{padding:18px}.profile-tools{padding:0 18px 14px;gap:10px}.profile-grid{grid-template-columns:1fr}.profile-footer{padding:12px 18px}.profile-footer span{max-width:180px}.profile-header h2{font-size:26px}}
+
+.profile-input-row select{min-width:0;width:100%;padding:10px 12px;border:1px solid #bdcdbc;border-radius:7px;background:white;color:#203c2c;font:inherit}

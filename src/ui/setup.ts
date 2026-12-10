@@ -1,5 +1,7 @@
+import {defaultProfile,freezeProfile,profileErrors,sameProfile,needsSuccessor,parseProfileNumber,type Profile as CharacterProfile} from './profile';
 import {ExactRational as Q} from '../substrate/exactMath';
 
+export const PROFILE_IMPLEMENTATION='full-0.187-profile/1' as const;
 export const FULL_IMPLEMENTATION='full-0.186@16044de73' as const;
 export const situations=[
  {id:'mixed',label:'A mixed first impression',description:'An unfavorable first report is followed by two favorable reports. Choose between two competing social tasks.'},
@@ -9,12 +11,12 @@ export const situations=[
 export type SituationId=typeof situations[number]['id'];
 export const situationName=(s:Setup)=>situations.find(x=>x.id===s.situation)!.label;
 export type Setup=Readonly<{
- implementation:typeof FULL_IMPLEMENTATION;situation:SituationId;
+ implementation:typeof FULL_IMPLEMENTATION|typeof PROFILE_IMPLEMENTATION;situation:SituationId;profile:CharacterProfile;
  reserve:string;workspace:string;importanceA:string;importanceB:string;
  reportsVisible:boolean;history:'history'|'witness'|'breach';
 }>;
 export type NumericField='reserve'|'workspace'|'importanceA'|'importanceB';
-export const defaultSetup:Setup=Object.freeze({implementation:FULL_IMPLEMENTATION,situation:'mixed',reserve:'10',workspace:'5',importanceA:'1',importanceB:'1',reportsVisible:true,history:'history'});
+export const defaultSetup:Setup=Object.freeze({profile:defaultProfile,implementation:PROFILE_IMPLEMENTATION,situation:'mixed',reserve:'10',workspace:'5',importanceA:'1',importanceB:'1',reportsVisible:true,history:'history'});
 export const experienceName=(s:Setup)=>s.history==='history'?'Participate in cooperation':s.history==='witness'?'Observe cooperation':'Cooperation followed by breach';
 type Profile={id:string;label:string;description:string;settings:Pick<Setup,'reserve'|'workspace'|'importanceA'|'importanceB'|'history'>};
 export const profiles:readonly Profile[]=[
@@ -24,14 +26,14 @@ export const profiles:readonly Profile[]=[
  {id:'second',label:'Second-goal focused',description:'First goal 0.1, second goal 1; workspace 8, reserve 20. Witnesses cooperation.',settings:{reserve:'20',workspace:'8',importanceA:'0.1',importanceB:'1',history:'witness'}},
  {id:'breach',label:'Prior breach',description:'Control characteristics; personally experiences cooperation and then a breach before the choice.',settings:{reserve:'10',workspace:'5',importanceA:'1',importanceB:'1',history:'breach'}}
 ];
-export function profileFor(s:Setup){return profiles.find(p=>Object.entries(p.settings).every(([k,v])=>s[k as keyof Setup]===v));}
+export function profileFor(s:Setup){return sameProfile(s.profile,defaultProfile)?profiles.find(p=>Object.entries(p.settings).every(([k,v])=>s[k as keyof Setup]===v)):undefined;}
 export const presetName=(s:Setup)=>profileFor(s)?.label??'Custom character';
 export function selectProfile(s:Setup,id:string):Setup{
  const profile=profiles.find(p=>p.id===id);if(!profile)throw Error('Unknown character preset.');
- return freezeSetup({...s,...profile.settings});
+ return freezeSetup({...s,...profile.settings,profile:defaultProfile});
 }
 export const fields:readonly {key:NumericField;label:string;max:number;step:string;hint:string}[]=[
- {key:'reserve',label:'Starting body reserve',max:100,step:'1',hint:'0–100 reserve units. Set before the first encounter.'},
+ {key:'reserve',label:'Starting body reserve',max:100,step:'1',hint:'Reserve units at the start; maximum comes from the profile’s reserve capacity.'},
  {key:'workspace',label:'Workspace capacity',max:32,step:'1',hint:'0–32 whole items held at once.'},
  {key:'importanceA',label:'First goal importance',max:1,step:'0.01',hint:'0–1. Adopted when the situation begins.'},
  {key:'importanceB',label:'Second goal importance',max:1,step:'0.01',hint:'0–1. Adopted when the situation begins.'},
@@ -46,17 +48,21 @@ export function validateSetup(s:Setup):Partial<Record<keyof Setup,string>>{
  const errors:Partial<Record<keyof Setup,string>>={};
  for(const field of fields)try{
   const q=decimal(s[field.key]);
-  if(q.compare(Q.of(0n))<0||q.compare(Q.of(BigInt(field.max)))>0)errors[field.key]='Enter a value from 0 to '+field.max+'.';
+  if(q.compare(Q.of(0n))<0||(field.key!=='reserve'&&q.compare(Q.of(BigInt(field.max)))>0))errors[field.key]='Enter a value from 0 to '+field.max+'.';
   else if(field.key==='workspace'&&q.denominator!==1n)errors[field.key]='Enter a whole number from 0 to 32.';
  }catch{errors[field.key]=typeof s[field.key]==='string'&&s[field.key].trim()===''?'Enter a value.':'Enter a decimal from 0 to '+field.max+'; no exponents or fractions.';}
- if(s.implementation!==FULL_IMPLEMENTATION)errors.implementation='This implementation is unavailable.';
+ if(s.implementation!==FULL_IMPLEMENTATION&&s.implementation!==PROFILE_IMPLEMENTATION)errors.implementation='This implementation is unavailable.';
  if(!situations.some(x=>x.id===s.situation))errors.situation='Choose a supported situation.';
  if(!['history','witness','breach'].includes(s.history))errors.history='Choose an experience preset.';
  if(typeof s.reportsVisible!=='boolean')errors.reportsVisible='Choose whether reports are visible.';
+ const profile=profileErrors(s.profile,s.reserve);if(Object.keys(profile).length)errors.profile='Check character profile: '+Object.values(profile).join(' ');
+ if(!errors.profile&&s.implementation===FULL_IMPLEMENTATION&&needsSuccessor(s.profile))errors.profile='These settings require the configurable character implementation.';
  return errors;
 }
 export function freezeSetup(s:Setup):Setup{
  const errors=validateSetup(s);if(Object.keys(errors).length)throw Error(Object.values(errors).join(' '));
- return Object.freeze({implementation:s.implementation,situation:s.situation,reserve:s.reserve,workspace:s.workspace,importanceA:s.importanceA,importanceB:s.importanceB,reportsVisible:s.reportsVisible,history:s.history});
+ return Object.freeze({profile:freezeProfile(s.profile),implementation:s.implementation,situation:s.situation,reserve:s.reserve,workspace:s.workspace,importanceA:s.importanceA,importanceB:s.importanceB,reportsVisible:s.reportsVisible,history:s.history});
 }
-export const sameSetup=(a:Setup,b:Setup)=>Object.keys(defaultSetup).every(k=>a[k as keyof Setup]===b[k as keyof Setup]);
+export const sameSetup=(a:Setup,b:Setup)=>sameProfile(a.profile,b.profile)&&Object.keys(defaultSetup).filter(k=>k!=='profile').every(k=>a[k as keyof Setup]===b[k as keyof Setup]);
+
+export function reserveMaximum(s:Setup){try{const q=parseProfileNumber(s.profile.capacity),n=Number(q.numerator)/Number(q.denominator);return Number.isFinite(n)?n:100;}catch{return 100;}}

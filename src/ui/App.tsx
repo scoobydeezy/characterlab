@@ -1,3 +1,5 @@
+import {Profile} from './CharacterProfile';
+import {changedProfile} from './profile';
 import {useEffect,useRef,useState} from 'react';
 import {initialSession,RunSession,completedRun,type Session} from './session';
 import type {Decision,Frame,Evidence} from './view';
@@ -30,7 +32,7 @@ function HistoryStep({frame}:{frame:Frame}){
 }
 export function App(){
  const [session,setSession]=useState<Session>(initialSession),[draft,setDraft]=useState<Setup>(defaultSetup),controller=useRef<RunSession>();
- const [downloadUrl,setDownloadUrl]=useState('');
+ const [downloadUrl,setDownloadUrl]=useState(''),[profileOpen,setProfileOpen]=useState(false);
  const [pinned,setPinned]=useState<RunRecord>(),[comparing,setComparing]=useState(false),[fileError,setFileError]=useState(''),[reading,setReading]=useState(false),fileInput=useRef<HTMLInputElement>(null);
  useEffect(()=>{if(session.imported){setPinned(session.imported.pinned);setComparing(!!session.imported.pinned);}},[session.imported]);
  const [view,setView]=useState<'history'|'knowledge'>('history'),[selection,setSelection]=useState<{run:number;at:number}|null>(null),[jump,setJump]=useState<Evidence|null>(null);
@@ -49,11 +51,11 @@ export function App(){
   return ()=>URL.revokeObjectURL(url);
  },[session.save,session.status,pinned]);
  const openExperiment=async(file?:File)=>{if(!file)return;setFileError('');setReading(true);try{if(file.size>MAX_ARCHIVE_BYTES)throw Error('Experiment exceeds the 64 MiB file limit.');const saved=parseExperiment(await file.text());controller.current?.importExperiment(saved);}catch(error){setFileError(error instanceof Error?error.message:String(error));}finally{setReading(false);if(fileInput.current)fileInput.current.value='';}};
- return <div className="app"><a className="skip-link" href="#history">Skip to history</a>
+ return <div className="app">{profileOpen&&<Profile draft={draft} onChange={setDraft} onClose={()=>setProfileOpen(false)}/>}<a className="skip-link" href="#history">Skip to history</a>
   <header className="masthead"><a className="brand" href="./" aria-label="CharacterLab home"><span className="brand-icon" aria-hidden="true">c<span>l</span></span>CharacterLab</a><span className="header-note"><span className="status-dot"/> One continuing character</span></header>
   <main><div className="page-heading"><div><p className="eyebrow">Character studio</p><h1>Experience becomes a choice.</h1><p className="intro">Run a short situation. Follow what your character learns and what it decides to do.</p></div><span className="edition">One shared simulation</span></div>
    <div className="workspace"><aside className="character-panel" aria-label="Starting character"><div className="character-banner"><div className="avatar" aria-hidden="true"><span/></div><span className="pill">Character draft</span><h2>Your character</h2><p>Set the starting point. Experience follows.</p></div>
-    <div className="character-body"><Editor draft={draft} onChange={setDraft} pending={pending}/>
+    <div className="character-body"><Editor draft={draft} onChange={setDraft} pending={pending} onOpenProfile={()=>setProfileOpen(true)}/>
      <div className="separator"/><p className="section-label">The situation</p><h3>{situationName(draft)}</h3><p>Two competing social tasks and one familiar person. The character learns through permitted evidence before choosing.</p>
      <div className="scene-facts"><span>1 simulated character</span><span>4 instants</span><span>Seed · 0</span></div>
      <p className="quiet">The other person is supplied by the situation. A third declared task has no qualifying evidence in this scene.</p>
@@ -65,7 +67,7 @@ export function App(){
     {session.notice&&<p className="notice" role="status">{session.notice}</p>}
     {fileError&&<p className="error" role="alert">{fileError} The recorded run and pin are unchanged.</p>}
     {invalid&&<p className="validation-note" role="status">Fix the highlighted fields to run this draft. Any recorded run is unchanged.</p>}
-    {session.setup&&<div className="recorded-setup" aria-label="Recorded run setup"><div><span className="section-label">{running?'Running setup':'Recorded setup'}</span>{pending&&<span className="draft-badge pending">Draft differs</span>}</div><strong>{presetName(session.setup)} · {situationName(session.setup)}</strong><p>Full character 0.186 · Reserve {session.setup.reserve} · Workspace {session.setup.workspace} · Goals {session.setup.importanceA} / {session.setup.importanceB} · Person evidence {session.setup.reportsVisible?'visible':'hidden'}</p></div>}
+    {session.setup&&<div className="recorded-setup" aria-label="Recorded run setup"><div><span className="section-label">{running?'Running setup':'Recorded setup'}</span>{pending&&<span className="draft-badge pending">Draft differs</span>}</div><strong>{presetName(session.setup)} · {changedProfile(session.setup.profile).length} profile edits · {situationName(session.setup)}</strong><p>Full character 0.186 · Reserve {session.setup.reserve} · Workspace {session.setup.workspace} · Goals {session.setup.importanceA} / {session.setup.importanceB} · Person evidence {session.setup.reportsVisible?'visible':'hidden'}</p></div>}
     <div className="run-status" role="status" aria-live="polite"><span className={running?'status-dot working':'status-dot'}/><span>{status}</span><span className="run-count">{session.frames.length} / {END_INSTANT}</span>{session.timing&&<span className="duration">{seconds(session.timing.total)}</span>}</div>
     <progress max={END_INSTANT} value={session.frames.length} aria-label="Committed instants"/>
     {session.error&&<div className="error" role="alert"><strong>{session.status==='error'?'The simulation could not reach its pause.':'The import was not applied.'}</strong><p>{session.error}</p><p>The committed history below is retained. You can retry the same setup.</p></div>}

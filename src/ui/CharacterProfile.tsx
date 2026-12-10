@@ -1,0 +1,32 @@
+import {useEffect,useRef,useState} from 'react';
+import {profileFields,profileGroups,profileCoverage,profileErrors,defaultProfile,changedProfile,parseProfileNumber} from './profile';
+import {PROFILE_IMPLEMENTATION,type Setup} from './setup';
+export function Profile({draft,onChange,onClose}:{draft:Setup;onChange:(s:Setup)=>void;onClose:()=>void}){
+ const dialog=useRef<HTMLDialogElement>(null),[search,setSearch]=useState(''),[changedOnly,setChangedOnly]=useState(false);
+ useEffect(()=>{const d=dialog.current!;d.showModal();return ()=>d.close();},[]);
+ const errors=profileErrors(draft.profile,draft.reserve),changed=changedProfile(draft.profile),query=search.trim().toLowerCase();
+ const visible=profileFields.filter(f=>(!changedOnly||draft.profile[f.id]!==f.default)&&(!query||(f.label+' '+f.group+' '+f.hint).toLowerCase().includes(query)));
+ const set=(id:string,value:string)=>onChange({...draft,implementation:PROFILE_IMPLEMENTATION,profile:{...draft.profile,[id]:value}});
+ return <dialog ref={dialog} className="profile-dialog" aria-labelledby="profile-title" onCancel={e=>{e.preventDefault();onClose();}}>
+  <header className="profile-header"><div><p className="eyebrow">Character draft</p><h2 id="profile-title">Character profile</h2><p>{profileFields.length} editable settings · {changed.length} changed from reference values</p></div><button className="secondary" onClick={onClose}>Done</button></header>
+  <div className="profile-tools"><label className="profile-search">Find a setting<input autoFocus type="search" placeholder="Try satiation, recovery, memory…" value={search} onChange={e=>setSearch(e.target.value)}/></label><label className="profile-changed"><input type="checkbox" checked={changedOnly} onChange={e=>setChangedOnly(e.target.checked)}/>Only changed</label><button className="secondary" disabled={!changed.length} onClick={()=>onChange({...draft,profile:defaultProfile})}>Reset profile values</button></div>
+  <div className="profile-scroll">
+   <p className="profile-intro">These settings configure one continuing character. Biology uses abstract simulation units. Knowledge, relationships and acquired skills still develop through experience. Quick goal priorities, starting reserve and preparation history are on the main page.</p>
+   <p className="profile-version">Editing here uses configurable model 0.187. The accepted 0.186 reference remains available from the implementation menu. These experimental settings are not a new full-corpus qualification.</p>
+   <p className="profile-results" role="status">{visible.length} settings shown{Object.keys(errors).length?' · '+Object.keys(errors).length+' issues to resolve before running':''}</p>
+   {profileGroups.map((g,i)=>{const fields=visible.filter(f=>f.group===g.name);return fields.length?<section className="profile-group" key={g.name} aria-labelledby={'profile-group-'+i}><div className="profile-group-heading"><h3 id={'profile-group-'+i}>{g.name}</h3><p>{g.hint}</p></div><div className="profile-grid">{fields.map(f=>{
+    const id='profile-'+f.id,error=errors[f.id],value=draft.profile[f.id],different=value!==f.default;
+    let slider=0;try{const q=parseProfileNumber(value);slider=Number(q.numerator)/Number(q.denominator);}catch{/* Keep invalid exact text visible. */}
+    return <div className={'profile-field'+(different?' is-changed':'')} key={f.id}>
+     <div className="profile-field-title"><label htmlFor={id}>{f.label}</label>{different&&<span className="profile-edit-dot" aria-label="Changed"/>}</div>
+     <div className="profile-input-row">{f.kind==='b'?<select id={id} value={value} aria-describedby={id+'-help'} onChange={e=>set(f.id,e.target.value)}><option value="0">Off</option><option value="1">On</option></select>:<input id={id} type="text" inputMode={f.kind==='q'?'decimal':'numeric'} value={value} autoComplete="off" aria-invalid={!!error} aria-describedby={id+'-help'+(error?' '+id+'-error':'')} onChange={e=>set(f.id,e.target.value)}/>}<button className="text-button" disabled={!different} aria-label={'Reset '+f.label} onClick={()=>set(f.id,f.default)}>Reset</button></div>
+     {f.max&&f.kind!=='b'&&<input className="profile-range" type="range" min={f.min} max={f.max} step={f.kind==='q'?'any':'1'} value={Number.isFinite(slider)?slider:0} disabled={!!error} aria-label={f.label+' slider'} onChange={e=>set(f.id,e.target.value)}/>}
+     <p id={id+'-help'} className="field-hint">{f.hint}</p><small className="profile-default">Reference: {f.kind==='b'?(f.default==='1'?'On':'Off'):f.default}{f.kind==='q'?' · decimals or exact fractions':''}</small>
+     {error&&<p id={id+'-error'} className="field-error" role="alert">{error}</p>}
+    </div>;
+   })}</div></section>:null;})}
+   {!visible.length&&<p className="profile-empty">No settings match. Try another term or turn off “Only changed”.</p>}
+   <details className="profile-coverage"><summary>Where are knowledge, personality and other inputs?</summary>{profileCoverage.map(c=><div key={c.label}><h4>{c.label} <span>{c.status}</span></h4><p>{c.detail}</p></div>)}</details>
+  </div><footer className="profile-footer"><span>Draft changes only. Close this profile, then choose Run draft.</span><button className="primary" onClick={onClose}>Done editing</button></footer>
+ </dialog>;
+}

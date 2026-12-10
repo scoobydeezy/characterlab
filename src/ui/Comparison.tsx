@@ -1,10 +1,11 @@
+import {profileFields} from './profile';
 import type {RunRecord} from './archive';
 import {fields,experienceName,situationName,type Setup} from './setup';
 import type {Frame,Ratio} from './view';
 export function setupRows(a:Setup,b:Setup){
  return [{label:'Implementation',a:a.implementation,b:b.implementation},{label:'Situation',a:situationName(a),b:situationName(b)},...fields.map(f=>({label:f.label,a:a[f.key],b:b[f.key]})),
  {label:'Experience preset',a:experienceName(a),b:experienceName(b)},
- {label:'Observe familiar person',a:a.reportsVisible?'On':'Off',b:b.reportsVisible?'On':'Off'}];
+ {label:'Observe familiar person',a:a.reportsVisible?'On':'Off',b:b.reportsVisible?'On':'Off'},...profileFields.map(f=>({label:f.group+' · '+f.label,a:a.profile[f.id],b:b.profile[f.id]}))];
 }
 function semanticFrame(f:Frame){
  return {estimate:f.estimate?.exact??null,reports:f.reports,cooperations:f.cooperations,
@@ -57,7 +58,7 @@ export function Comparison({a,b,at,view,onInstant}:{a:RunRecord;b:RunRecord;at:n
   <div className="comparison-summary"><strong>{changes.length?changes.length+' setup '+(changes.length===1?'change':'changes'):'Same recorded settings'}</strong>
    {first!==undefined?<button className="evidence-link" onClick={()=>onInstant(first)}>First displayed difference · instant {first}</button>:<span>No displayed difference at common checkpoints.</span>}</div>
   <details className="compared-settings"><summary>Recorded settings for A and B</summary><div className="table-scroll"><table><caption>All recorded inputs</caption><thead><tr><th>Setting</th><th>A · pinned</th><th>B · current</th></tr></thead><tbody>{setup.map(r=><tr key={r.label} className={r.a!==r.b?'changed-row':''}><th>{r.label}</th><td>{r.a}</td><td>{r.b}</td></tr>)}</tbody></table></div></details>
-  <div className="comparison-measures"><span>Full character · accepted 0.186</span><span>Simulation A: {a.measurement?(a.measurement.settle/1000).toFixed(2)+' s':'Not measured'}</span><span>Simulation B: {b.measurement?(b.measurement.settle/1000).toFixed(2)+' s':'Not measured'}</span><span>Save bytes A / B: {saveBytes(a.save).toLocaleString()} / {saveBytes(b.save).toLocaleString()}</span></div>
+  <div className="comparison-measures"><span>Recorded implementations shown above</span><span>Simulation A: {a.measurement?(a.measurement.settle/1000).toFixed(2)+' s':'Not measured'}</span><span>Simulation B: {b.measurement?(b.measurement.settle/1000).toFixed(2)+' s':'Not measured'}</span><span>Save bytes A / B: {saveBytes(a.save).toLocaleString()} / {saveBytes(b.save).toLocaleString()}</span></div>
   <p className="small">Single-run timings describe simulation settlement separately from preparation and display projection. Imported runs have no benchmark timing. This is not a speedup or memory-use qualification.</p>
   {a.setup.situation!==b.setup.situation&&<p className="notice">Different situations: compare responses in context. Both use the same declared person, tasks, actions and checkpoints; their supplied evidence differs.</p>}
   <p className="coupling-note"><strong>Shared dice: unavailable.</strong> Both runs use seed 0, but their random draws have not been verified as paired. Read probability and reason differences directly; a different sampled choice alone does not isolate the effect of your edit.</p>
