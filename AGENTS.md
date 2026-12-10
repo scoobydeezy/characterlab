@@ -3,10 +3,10 @@
 
 Read [CURRENT.md](docs/planning/CURRENT.md), then
 [ASSEMBLED_CHARACTER_WORK_ORDER.md](docs/planning/ASSEMBLED_CHARACTER_WORK_ORDER.md).
-The active direction is assembly of one continuing character.
-Workbench/UI development and Campaign 4 remain stopped; acceptance alone does not authorize them.
-This is the assembly checkout, based on
-`788e1a89ce44ffe9f8c2b56d9078ee1b6b44d535`. M570 accepts the bounded assembled character on0.186:21 members/15 families/132 clauses/all nine conditions. Follow CURRENT.md for limits and any next authorized work.
+Current direction: plan the single-page character UI in docs/planning/CHARACTER_UI_PLAN.md.
+Owner2026-12-10 authorizes UI planning. The old Workbench remains stopped; Campaign4/publishing are separate.
+This UI planning checkout starts from merged main16044de73; assembly originally began at
+`788e1a89ce44ffe9f8c2b56d9078ee1b6b44d535`. M570 accepts0.186:21 members/15 families/132 clauses/all nine conditions. CURRENT governs the next bounded UI step; do not repeat assembly.
 Do not execute historical TODOs, resume old audits, or retain/revisit browser tabs.
 Old instructions/evidence remain on tag `archive/workbench-stopped-2026-10-25`.
 ## Authority

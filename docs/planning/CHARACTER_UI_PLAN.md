@@ -1,0 +1,204 @@
+# Assembled character UI plan
+
+Create one page for configuring a character, running a short situation, reading its
+history and inspecting what it knows. Compare two setups without changing the
+simulation's psychology or fragmenting the character into behavioral screens.
+
+Status: planning authorized2026-12-10; implementation has not started.
+Baseline: merged main16044de73, assembled rules/registry0.186; [acceptance](ASSEMBLED_CHARACTER_M570_RESULT.md)
+and [RO009 amendment](ASSEMBLED_CHARACTER_M571_RESULT.md). All21/15/132 and nine
+assembly conditions remain accepted;0 active/18 conditional obligations.
+This plan governs the new UI only. The old Workbench remains stopped. Campaign4
+research/reductions, autonomous peers and publishing require separate scope.
+
+## First release and user workflow
+
+1. Choose a starting character preset and review its condition, goals and experience.
+2. Edit supported settings or evidence supplied by the situation; validate in place.
+3. Run explicitly; see progress, cancel, and read committed history as it arrives.
+4. Select an event to inspect the character's knowledge and the recorded reasons.
+5. Pin A, change the draft, run B, and inspect the first relevant difference.
+6. Save the experiment locally and reopen it with its inputs and reproducible results.
+
+The release is complete when all six actions work for the one declared situation
+and both presets. Missing a core action is incomplete, not a reason to add scenarios.
+A current bounded single-holder simulation is the product baseline, not an unlimited
+world or a claim of lifetime personality coverage.
+
+## One page
+
+The editor sits beside the results on desktop and stacks above them on small screens.
+A compact situation/run strip remains shared by two views: History and Knowledge.
+Comparison opens A/B within the selected view; it is not another subsystem screen.
+Settings show pending edits separately from an immutable completed run.
+A character name is presentation metadata, not an identifier whose spelling changes
+recognition, choice or random addressing.
+
+History entries use human language: noticed, recalled, considered, chose, attempted,
+observed outcome, learned. Show only events actually present; no fabricated stages.
+Distinguish intent, action attempt, physical result and perceived result.
+Expand an entry for evidence, competing reasons and actual choice probabilities.
+Templates summarize committed records; no generated inner monologue or invented cause.
+Advanced raw details are collapsible; schema IDs and milestone numbers are not labels.
+A time cursor selects committed instants. Older beliefs and meanings are not rewritten
+using the final state; absent/unavailable quantities remain explicit.
+
+## Character controls and presets
+
+Use sliders with numeric entry for bounded quantities, switches for permissions and
+structured choices for evidence. Preserve exact internal quantities; rounded display
+values must not silently change the model. Show units and legal ranges at the field.
+The proposed first control set is starting bodily reserve, workspace capacity,
+importance of each of two competing goals, and visibility of a person report.
+These are candidates to map against current admission in UI1, not claimed generic
+personality dimensions. Name bodily reserve accurately rather than promise all-purpose energy.
+Limit v1 to these five controls plus the starting-history preset; name/seed are metadata/run controls.
+UI1 must pin each field's real source, domain, cross-field constraints and effect.
+If a mapping fails, report the specific missing admission/producer before changing
+the scope. Never replace a legal range with two hard-coded fixture choices.
+
+Two starting-history presets: previously participated in cooperation, or only
+observed it. Each uses ordinary permitted events in the same character.
+Expose the preparation history and its outcome; a history preset is not an authored
+psychological snapshot. A new seed can produce a different biography.
+Knowledge means supplied observations/reports or legitimately retained evidence,
+not a write to belief, recognition, relationship, skill or identity state.
+Show what the character believes after preparation and which input supplied it.
+Saved runs can be restored through the public boundary with original commitments.
+Changed model/input setup starts a fresh run; save reuse must pass identity validation.
+Editing a history-bearing setting is not live mutation or an arbitrary mid-run fork.
+Trait-like quantities without an admitted control are read-only or later work.
+Keep the adopted reference laws/calibration fixed in the ordinary editor.
+
+## Knowledge view in v1
+
+Start with an entity-centered evidence map for the familiar person and relevant tasks.
+Select an entity or belief to see its value/status, prior changes, source events and
+any observed contribution to the selected decision. Include a readable list alongside
+the graph; keyboard users must reach the same information without dragging nodes.
+Render current person belief, owned relationship experience and their evidence
+connections first. Distinguish unknown, a known neutral value, an estimate and unavailable.
+Relationship history and belief about that person are separate even when drawn together.
+Use a small neighborhood around the selection, stable layout and typed edges.
+An edge states evidence-for, observed-in, remembered-from or consumed-by only when
+the corresponding record exists. Association is neither logical entailment nor causation.
+Evidence counts are counts, not invented confidence percentages.
+Later memory association/recall overlays must use the actual graph and actual publications.
+
+History and Knowledge share selection, run and time. Clicking supporting evidence
+opens its history entry. Highlight an actual decision consumer only when traced;
+otherwise say no consumer was observed. Do not infer influence from mere presence.
+Render the focal character's permitted view by default. Debug world truth, if later
+added, is explicitly separate and cannot enter the knowledge map.
+A/B aligns declared semantic entities/claims at common scenario checkpoints; never
+align opaque IDs or dynamic events by list position, ordinal or incidental spelling.
+Missing entities and evidence remain visible as differences, not filled with defaults.
+Comparing saved characters means separate single-holder runs, not autonomous co-simulation.
+
+## First situation and content boundary
+
+Use one integrated situation: competing tasks involving a familiar person.
+Start from the accepted [M488](ASSEMBLED_CHARACTER_M488_RESULT.md) source/receiving
+witness, which includes ordinary perception, personal history, belief, choice,
+explanation, breach/repair and contact. [M568](ASSEMBLED_CHARACTER_M568_RESULT.md)
+supplies current non-preset admission evidence.
+The appointment sketch was illustrative. A new appointment/body scenario is not a
+second hidden v1 requirement; faithful labels follow the selected source's real actions.
+In UI1 pin a short run boundary and all included events before benchmarking. A bounded
+prefix must be called paused with pending events, never exhausted or fully complete.
+Preserve the complete original research fixture and full continuation controls.
+
+One data builder admits the declared content/events through the public model boundary.
+Browser production must not import src/test, Vitest, Node helpers, reference/ or
+Campaign3 factories. Extract only necessary source data/building logic, preserving
+the original test controls; no recursive fixture/factory promotion chain.
+Presets differ in data, not runtime dispatch. All supported mechanisms remain the same.
+Keep item/material/action/skill definitions separate from instances and learned state.
+Create only definitions required by this situation; no encyclopedia, schema plugin
+system, generated item catalog or world-navigation project is needed for v1.
+The first fixture-to-product correspondence must check source meaning and selected
+behavior, not merely successful serialization or a matching final action.
+
+## Runtime and comparison contract
+
+Use the existing Vite/TypeScript setup and declared React dependencies as needed;
+do not revive the old Workbench shell. One UI session controller and one worker
+adapter call prepareCharacterModel/createCharacterRun and settleNextInstant.
+Use decisionHistory/decisionPresentation plus validated read-only state projections.
+Any additional display projector reads committed state/trace; it creates no cognitive
+owner, scheduler, alternative psychology or cached value that becomes authoritative.
+Projection coverage is explicit; the initial UI does not visualize every internal record.
+
+A run request carries a frozen setup and request ID. Ignore stale worker messages.
+One simulation job at a time; queue A/B serially. Cancellation can terminate/recreate
+the worker and discard uncommitted work, while keeping the last committed display.
+Do not copy or render full canonical saves/traces at every animation frame.
+Keep a bounded projection per committed instant; checkpoint only when explicitly
+needed for save/restore. Preserve raw simulation evidence rather than silently truncate it.
+
+Editing a control updates a draft, not a running experiment. Run is explicit.
+Repeat uses identical committed inputs. Compare records all changes and separates
+different state, different probabilities and different sampled choices.
+Same seed alone does not establish shared dice across changed models. Verify matched
+purpose/address/draw correspondence or label coupling unavailable. Probability changes
+may be shown directly from actual decision records without a matched-winner claim.
+Do not introduce new seeds, retune laws or hunt contrasts to manufacture a difference.
+
+## Delivery steps and stopping conditions
+
+| Step | At most three delivered capabilities | Done when |
+| --- | --- | --- |
+| UI1 Real run and history | One admitted product scenario/data adapter; responsive worker run/cancel; readable history with expandable reasons | The mapped setup reaches its declared endpoint, named outputs correspond to the accepted source, history reflects real commits, cancellation/repeat work and latency is measured. Pin the five control mappings and knowledge identifiers here. |
+| UI2 Character editor | Five mapped controls with validation; two history presets; visible preparation/knowledge provenance | Legal non-preset values run, invalid values explain their failure, both presets use the same model composition, and changing settings never alters the old run. |
+| UI3 Knowledge view | Person/task evidence map and equivalent list; shared history/time navigation; inspect belief versus owned experience | A real report changes the displayed belief with its source, unobserved claims stay unknown, prior views remain correct and each claimed decision link names an actual consumer. |
+| UI4 Compare and reproduce | Pinned A/B with input/history/knowledge differences; verified coupling labels; local save/import and final acceptance | One supported change produces a documented belief/reason/probability difference with both compared quantities live, unchanged repeats agree, imports reproduce the saved run, and all six workflow actions pass. |
+
+Advance in dependency order; no parallel implementation or extra visualization track.
+Before each step, CURRENT must pin files/contracts, exact scenario/comparison,
+checks/risks, runtime/evidence budgets and done condition. At most12 production/test
+files and3 capabilities per package. Split prospectively only for a named limit;
+a split cannot replace the parent step's complete user workflow.
+UI1 likely touches main.ts plus a small src/ui/{app,styles,session,worker,scenario,view}
+set and focused tests, with exact names/total pinned in its before-code card.
+
+## Performance and verification
+
+Proposed v1 target on the user's machine: the selected short run including preparation
+and projections completes within5s warm; compare is two such serial runs. Report cold
+startup separately. Measure two identical runs after a cold run; no benchmark sweep.
+This target is not yet demonstrated. If it fails, profile the actual path within UI1
+before broadening. Do not trim predeclared events, omit causal stages, swap in a lighter
+psychology or claim a partial run is complete. Diagnose; a simulation-law change or
+larger performance project requires a separate explicit plan.
+Draft edits remain responsive and cancellation stays usable during expensive work.
+
+Checks follow the changed risk: adapter/source correspondence, invalid admission,
+repeat, cancellation/stale responses, historical/epistemic projection, coupling labels,
+and public restore. Test selectors/projections that could misstate the character.
+Use one focused browser pass per new interaction, including keyboard and narrow layout.
+These are product checks, not corpus browser qualification or whole-corpus parity.
+Run types/build and relevant boundary/research checks when affected. Do not run
+historical receipt-producing suites merely because UI markup changed.
+Per package:600s per command,1800s cumulative verification including failures,
+20 evidence files/5MiB. Preserve meaningful failures. Stop verification on pass;
+rerun only for an identified changed path or failure. Check Git-size before commits.
+Do not reopen the full21/15/132 replay unless a changed simulation dependency warrants it.
+
+## Deferred after v1
+
+Actual-versus-believed skill, observer/self comparisons, richer relationship lenses,
+memory retrieval maps, affect trajectories and behavioral/personality projections
+remain named follow-ups, not six more v1 screens. A cloud needs explicit measured
+dimensions and comparable axes; historical seven-dimensional personality is a control.
+World-content expansion follows actual learning/action use. Autonomous exploration,
+multi-character simulation, animated scenes, arbitrary live interventions, large
+cohorts, broad content editors, remote storage and publishing are separate scopes.
+No promise that a knowledge visualization is already a general semantic world model.
+
+## Planning handoff
+
+This task creates this plan and updates CURRENT/AGENTS routing only. No runtime,
+UI, test, law, acceptance result or obligation is changed. The first implementation
+task is UI1; write its bounded card before code. Keep one plan and one compact result
+per delivered step, with Git carrying revisions. Stop at the v1 workflow acceptance;
+do not create continuing audits, catalog versions or more feature prerequisites.
