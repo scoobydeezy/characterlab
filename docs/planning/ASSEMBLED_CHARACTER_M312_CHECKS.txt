@@ -1,0 +1,187 @@
+M312 ports preserve original M185 bodies except fixture receiving, asserted current rules, and test/log labels.
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit"]
+
+EXIT 0; 24.640s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledAffectResponseCarry.test.ts", "-t", "^carry312 response same", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledAffectResponseCarry.test.ts > carry312 response same affect different response with exact coupled arbitration
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledAffectResponseCarry.test.ts > carry312 response same affect different response with exact coupled arbitration
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledAffectResponseCarry.test.ts > carry312 response same affect different response with exact coupled arbitration
+M312 RESPONSE LIVE {"urgency":{"kind":"list","items":[{"kind":"rational","numerator":"1","denominator":"1"}]},"motive":{"kind":"rational","numerator":"1","denominator":"1"},"affect":{"kind":"list","items":[{"kind":"rational","numerator":"2","denominator":"5"},{"kind":"rational","numerator":"2","denominator":"5"}]},"nuclei":[{"die":"6","standing":"0"},{"die":"6","standing":"0"}],"mode":"3","probabilities":["1/2","1/2"]}
+M312 RESPONSE LIVE {"urgency":{"kind":"list","items":[{"kind":"rational","numerator":"0","denominator":"1"}]},"motive":{"kind":"rational","numerator":"1","denominator":"2"},"affect":{"kind":"list","items":[{"kind":"rational","numerator":"2","denominator":"5"},{"kind":"rational","numerator":"2","denominator":"5"}]},"nuclei":[{"die":"6","standing":"0"},{"die":"4","standing":"0"}],"mode":"3","probabilities":["2/3","1/3"]}
+
+ × src/test/assembledAffectResponseCarry.test.ts > carry312 response same affect different response with exact coupled arbitration 57025ms
+   → requires 426/1
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledAffectResponseCarry.test.ts > carry312 response same affect different response with exact coupled arbitration
+SchedulerContractError: requires 426/1
+ ❯ invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ Module.dataRecord src/campaign2/canonicalData.ts:9:117
+ ❯ src/test/fixtures/assembledComparison.ts:10:221
+ ❯ Module.outputs src/test/fixtures/assembledComparison.ts:10:214
+ ❯ src/test/assembledAffectResponseCarry.test.ts:106:110
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+Serialized Error: { code: 'INVALID_CONFIGURATION', candidateTransitionData: undefined }
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 7 skipped (8)
+   Start at  08:33:50
+   Duration  124.86s (transform 3.57s, setup 0ms, collect 67.48s, tests 57.03s, environment 0ms, prepare 106ms)
+
+
+EXIT 1; 125.461s
+
+Reader amendment91fe11cd: current426/2 now decoded through production receivingRecord; original assertions and all fields retained. No simulation change.
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledAffectResponseCarry.test.ts", "-t", "^carry312 response", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledAffectResponseCarry.test.ts > carry312 response same affect different response with exact coupled arbitration
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledAffectResponseCarry.test.ts > carry312 response same affect different response with exact coupled arbitration
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledAffectResponseCarry.test.ts > carry312 response same affect different response with exact coupled arbitration
+M312 RESPONSE LIVE {"urgency":{"kind":"list","items":[{"kind":"rational","numerator":"1","denominator":"1"}]},"motive":{"kind":"rational","numerator":"1","denominator":"1"},"affect":{"kind":"list","items":[{"kind":"rational","numerator":"2","denominator":"5"},{"kind":"rational","numerator":"2","denominator":"5"}]},"nuclei":[{"die":"6","standing":"0"},{"die":"6","standing":"0"}],"mode":"3","probabilities":["1/2","1/2"]}
+M312 RESPONSE LIVE {"urgency":{"kind":"list","items":[{"kind":"rational","numerator":"0","denominator":"1"}]},"motive":{"kind":"rational","numerator":"1","denominator":"2"},"affect":{"kind":"list","items":[{"kind":"rational","numerator":"2","denominator":"5"},{"kind":"rational","numerator":"2","denominator":"5"}]},"nuclei":[{"die":"6","standing":"0"},{"die":"4","standing":"0"}],"mode":"3","probabilities":["2/3","1/3"]}
+M312 RESPONSE COUPLED {"total":"144","changed":"24","counts":[["72","72"],["96","48"]]}
+M312 RESPONSE PRIMARY PASS same positive complete appraisal/knowledge/memory, only competing current urgency changes actual reason and exact response mass; FearAsCommand/constant-affect-only response fail; full101.
+
+stdout | src/test/assembledAffectResponseCarry.test.ts > carry312 response denied urgency stays unknown and cannot change response
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+ ✓ src/test/assembledAffectResponseCarry.test.ts > carry312 response same affect different response with exact coupled arbitration 68821ms
+stdout | src/test/assembledAffectResponseCarry.test.ts > carry312 response denied urgency stays unknown and cannot change response
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledAffectResponseCarry.test.ts > carry312 response denied urgency stays unknown and cannot change response
+M312 RESPONSE LIVE {"urgency":{"kind":"list","items":[]},"motive":{"kind":"rational","numerator":"0","denominator":"1"},"affect":{"kind":"list","items":[{"kind":"rational","numerator":"2","denominator":"5"},{"kind":"rational","numerator":"2","denominator":"5"}]},"nuclei":[{"die":"6","standing":"0"}],"mode":"1","probabilities":["1/1","0/1"]}
+M312 RESPONSE LIVE {"urgency":{"kind":"list","items":[]},"motive":{"kind":"rational","numerator":"0","denominator":"1"},"affect":{"kind":"list","items":[{"kind":"rational","numerator":"2","denominator":"5"},{"kind":"rational","numerator":"2","denominator":"5"}]},"nuclei":[{"die":"6","standing":"0"}],"mode":"1","probabilities":["1/1","0/1"]}
+M312 RESPONSE DENIED PASS different unpermitted urgency displays, identical unknown evidence and actual response; full101.
+
+stdout | src/test/assembledAffectResponseCarry.test.ts > carry312 response privacy independent repeat and exact public continuation
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+ ✓ src/test/assembledAffectResponseCarry.test.ts > carry312 response denied urgency stays unknown and cannot change response 65161ms
+stdout | src/test/assembledAffectResponseCarry.test.ts > carry312 response privacy independent repeat and exact public continuation
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledAffectResponseCarry.test.ts > carry312 response privacy independent repeat and exact public continuation
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledAffectResponseCarry.test.ts > carry312 response privacy independent repeat and exact public continuation
+M312 RESPONSE PERSISTENCE PASS every remaining state/output/trace/save/run byte after25; hidden physical truth changes no safe state/output; complete101.
+
+ ✓ src/test/assembledAffectResponseCarry.test.ts > carry312 response privacy independent repeat and exact public continuation 128971ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 5 skipped (8)
+   Start at  08:37:15
+   Duration  328.92s (transform 3.48s, setup 0ms, collect 65.59s, tests 262.95s, environment 0ms, prepare 106ms)
+
+
+EXIT 0; 329.506s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledExecutedAffectCarry.test.ts", "-t", "^carry312 execution", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledExecutedAffectCarry.test.ts > carry312 execution primary executed outcome reaches later affect
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledExecutedAffectCarry.test.ts > carry312 execution primary executed outcome reaches later affect
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledExecutedAffectCarry.test.ts > carry312 execution primary executed outcome reaches later affect
+M312 EXECUTION PRIMARY PASS same full intent/expression/plan; actual Applied75/Overflow5 vs Blocked; samples98/23, U1/4 vs2/5, stress29=176/251; original execution/reserve/factor controls; complete101; draws=0/0.
+
+stdout | src/test/assembledExecutedAffectCarry.test.ts > carry312 execution withheld observation cannot infer success
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+ ✓ src/test/assembledExecutedAffectCarry.test.ts > carry312 execution primary executed outcome reaches later affect 81288ms
+stdout | src/test/assembledExecutedAffectCarry.test.ts > carry312 execution withheld observation cannot infer success
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledExecutedAffectCarry.test.ts > carry312 execution withheld observation cannot infer success
+M312 EXECUTION WITHHELD PASS same full intent/expression/plan; actual Applied75/Overflow5 vs Blocked; no sample28, Unavailable appraisals, zero dose, stress29=51/51; original execution/reserve/factor controls; complete101; draws=0/0.
+
+stdout | src/test/assembledExecutedAffectCarry.test.ts > carry312 execution exact repeat and public execution continuation
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+ ✓ src/test/assembledExecutedAffectCarry.test.ts > carry312 execution withheld observation cannot infer success 71807ms
+stdout | src/test/assembledExecutedAffectCarry.test.ts > carry312 execution exact repeat and public execution continuation
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledExecutedAffectCarry.test.ts > carry312 execution exact repeat and public execution continuation
+M312 EXECUTION CONTINUATION PASS independent repeat and public save25 restore, every later full state/output/trace/save/run byte through101 across execution26, sensing28 and stress29.
+
+stdout | src/test/assembledExecutedAffectCarry.test.ts > carry312 execution declared protocol and report permissions
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","3"],["455","4"]],"activation":0}
+M312 EXECUTION DECLARATIONS PASS common protocol enabled, protocol observation hidden in both arms.
+
+ ✓ src/test/assembledExecutedAffectCarry.test.ts > carry312 execution exact repeat and public execution continuation 107080ms
+ ✓ src/test/assembledExecutedAffectCarry.test.ts > carry312 execution declared protocol and report permissions 3931ms
+
+ Test Files  1 passed (1)
+      Tests  4 passed | 5 skipped (9)
+   Start at  08:42:55
+   Duration  329.96s (transform 3.52s, setup 0ms, collect 65.48s, tests 264.11s, environment 0ms, prepare 104ms)
+
+
+EXIT 0; 330.523s
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit"]
+
+PASS original M185 comparison/assertion bodies identical after declared receiving/version/reader/test-label substitutions.
+
+EXIT 0; 23.472s
+
+COMMAND ["npm.cmd", "run", "check:boundaries"]
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 3.904s
+
+COMMAND ["npm.cmd", "run", "check:research"]
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 4.073s
+
+COMMAND git diff --cached --check
+EXIT 0; 0.057s
+
+COMMAND npm.cmd run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+EXIT 0; 0.850s
+PASS preservation, document/artifact limits and staged checks. Verification 842.486s +30s closing = 872.486s/1800; longest 330.523s/600.

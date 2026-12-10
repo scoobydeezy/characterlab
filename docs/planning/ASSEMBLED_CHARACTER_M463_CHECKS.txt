@@ -1,0 +1,258 @@
+
+COMMAND npx tsc -b --pretty false
+ARGV ['node', 'node_modules/typescript/bin/tsc', '-b', '--pretty', 'false']
+
+EXIT 0; 27.738s
+
+COMMAND npx vitest run src/test/assembledReinforcementFinal.test.ts -t "^final reinforcement pair seed[01]$" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledReinforcementFinal.test.ts', '-t', '^final reinforcement pair seed[01]$', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M293 probe 0 full 7 {"means":["500","500"],"p":["1/2","1/2"],"chosen":0,"draws":2}
+M293 probe 0 full 8 {"means":["667","500"],"p":["2/3","1/3"],"chosen":1,"draws":2}
+M293 probe 0 full 9 {"means":["667","667"],"p":["1/2","1/2"],"chosen":1,"draws":2}
+M293 probe 0 full 10 {"means":["667","750"],"p":["1/2","1/2"],"chosen":1,"draws":2}
+M293 probe 0 full 11 {"means":["667","800"],"p":["1/2","1/2"],"chosen":0,"draws":2}
+M293 probe 0 withheld 7 {"means":["500","500"],"p":["1/2","1/2"],"chosen":0,"draws":2}
+M293 probe 0 withheld 8 {"means":["500","500"],"p":["1/2","1/2"],"chosen":1,"draws":2}
+M293 probe 0 withheld 9 {"means":["500","500"],"p":["1/2","1/2"],"chosen":0,"draws":2}
+M293 probe 0 withheld 10 {"means":["500","500"],"p":["1/2","1/2"],"chosen":1,"draws":2}
+M293 probe 0 withheld 11 {"means":["500","500"],"p":["1/2","1/2"],"chosen":0,"draws":2}
+M293 PAIR PASS 0 {"shared":10,"pa":"2/3","choices":[0,1,1,1,0],"control":[0,1,0,1,0],"changed":true}
+ ✓ src/test/assembledReinforcementFinal.test.ts > final reinforcement pair seed0 297296ms
+M293 probe 1 full 7 {"means":["500","500"],"p":["1/2","1/2"],"chosen":1,"draws":2}
+M293 probe 1 full 8 {"means":["500","667"],"p":["1/3","2/3"],"chosen":1,"draws":3}
+M293 probe 1 full 9 {"means":["500","750"],"p":["1/3","2/3"],"chosen":0,"draws":2}
+M293 probe 1 full 10 {"means":["667","750"],"p":["1/2","1/2"],"chosen":1,"draws":3}
+M293 probe 1 full 11 {"means":["667","800"],"p":["1/2","1/2"],"chosen":1,"draws":2}
+M293 probe 1 withheld 7 {"means":["500","500"],"p":["1/2","1/2"],"chosen":1,"draws":2}
+M293 probe 1 withheld 8 {"means":["500","500"],"p":["1/2","1/2"],"chosen":1,"draws":2}
+M293 probe 1 withheld 9 {"means":["500","500"],"p":["1/2","1/2"],"chosen":0,"draws":2}
+M293 probe 1 withheld 10 {"means":["500","500"],"p":["1/2","1/2"],"chosen":1,"draws":2}
+M293 probe 1 withheld 11 {"means":["500","500"],"p":["1/2","1/2"],"chosen":1,"draws":2}
+M293 PAIR PASS 1 {"shared":10,"pa":"2/3","choices":[1,1,0,1,1],"control":[1,1,0,1,1],"changed":false}
+ ✓ src/test/assembledReinforcementFinal.test.ts > final reinforcement pair seed1 175728ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 12 skipped (14)
+   Start at  13:23:36
+   Duration  537.88s (transform 3.47s, setup 0ms, collect 64.50s, tests 473.02s, environment 0ms, prepare 94ms)
+
+
+EXIT 0; 538.398s
+
+COMMAND npx vitest run src/test/assembledReinforcementFinal.test.ts -t "^(final reinforcement pair seed[23]|correspondence final reinforcement)$" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledReinforcementFinal.test.ts', '-t', '^(final reinforcement pair seed[23]|correspondence final reinforcement)$', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M293 probe 2 full 7 {"means":["500","500"],"p":["1/2","1/2"],"chosen":1,"draws":2}
+M293 probe 2 full 8 {"means":["500","667"],"p":["1/3","2/3"],"chosen":0,"draws":3}
+M293 probe 2 full 9 {"means":["667","667"],"p":["1/2","1/2"],"chosen":1,"draws":2}
+M293 probe 2 full 10 {"means":["667","750"],"p":["1/2","1/2"],"chosen":0,"draws":2}
+M293 probe 2 full 11 {"means":["750","750"],"p":["1/2","1/2"],"chosen":1,"draws":2}
+M293 probe 2 withheld 7 {"means":["500","500"],"p":["1/2","1/2"],"chosen":1,"draws":2}
+M293 probe 2 withheld 8 {"means":["500","500"],"p":["1/2","1/2"],"chosen":0,"draws":2}
+M293 probe 2 withheld 9 {"means":["500","500"],"p":["1/2","1/2"],"chosen":1,"draws":3}
+M293 probe 2 withheld 10 {"means":["500","500"],"p":["1/2","1/2"],"chosen":1,"draws":2}
+M293 probe 2 withheld 11 {"means":["500","500"],"p":["1/2","1/2"],"chosen":1,"draws":2}
+M293 PAIR PASS 2 {"shared":10,"pa":"2/3","choices":[1,0,1,0,1],"control":[1,0,1,1,1],"changed":true}
+ ✓ src/test/assembledReinforcementFinal.test.ts > final reinforcement pair seed2 191086ms
+M293 probe 3 full 7 {"means":["500","500"],"p":["1/2","1/2"],"chosen":1,"draws":3}
+M293 probe 3 full 8 {"means":["500","667"],"p":["1/3","2/3"],"chosen":0,"draws":3}
+M293 probe 3 full 9 {"means":["667","667"],"p":["1/2","1/2"],"chosen":0,"draws":2}
+M293 probe 3 full 10 {"means":["750","667"],"p":["1/2","1/2"],"chosen":1,"draws":2}
+M293 probe 3 full 11 {"means":["750","750"],"p":["1/2","1/2"],"chosen":1,"draws":2}
+M293 probe 3 withheld 7 {"means":["500","500"],"p":["1/2","1/2"],"chosen":1,"draws":3}
+M293 probe 3 withheld 8 {"means":["500","500"],"p":["1/2","1/2"],"chosen":0,"draws":3}
+M293 probe 3 withheld 9 {"means":["500","500"],"p":["1/2","1/2"],"chosen":1,"draws":2}
+M293 probe 3 withheld 10 {"means":["500","500"],"p":["1/2","1/2"],"chosen":0,"draws":2}
+M293 probe 3 withheld 11 {"means":["500","500"],"p":["1/2","1/2"],"chosen":1,"draws":2}
+M293 PAIR PASS 3 {"shared":12,"pa":"2/3","choices":[1,0,0,1,1],"control":[1,0,1,0,1],"changed":true}
+M463 correspondence 9 7329 8 0 []
+ ✓ src/test/assembledReinforcementFinal.test.ts > final reinforcement pair seed3 183061ms
+ ✓ src/test/assembledReinforcementFinal.test.ts > correspondence final reinforcement 63777ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 11 skipped (14)
+   Start at  13:32:40
+   Duration  502.86s (transform 3.49s, setup 0ms, collect 64.57s, tests 437.92s, environment 0ms, prepare 96ms)
+
+
+EXIT 0; 503.375s
+
+COMMAND git diff --stat 9c818c1bc -- src docs/formal reference
+ARGV ['git', 'diff', '--stat', '9c818c1bc', '--', 'src', 'docs/formal', 'reference']
+
+EXIT 0; 0.042s
+
+COMMAND git status --short -- src docs/formal reference
+ARGV ['git', 'status', '--short', '--', 'src', 'docs/formal', 'reference']
+?? src/test/assembledReinforcementFinal.test.ts
+?? src/test/fixtures/assembledReinforcementFinal.ts
+
+EXIT 0; 0.045s
+
+COMMAND npm run check:boundaries
+ARGV ['npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.211s
+
+COMMAND npm run evidence:verify
+ARGV ['npm', 'run', 'evidence:verify']
+
+> characterlab@0.1.0 evidence:verify
+> node scripts/restore-evidence.mjs --verify
+
+already verified: docs/planning/campaign3-history-universe-rev1/units.jsonl
+already verified: docs/planning/campaign3-history-universe-rev1/occurrences.jsonl
+already verified: docs/planning/BIOLOGICAL_SYSTEM_RESULT_REV1.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M261_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M268_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M325_REWARD_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M248_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M267_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M328_PRIORITY_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M246_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M329_ACQUIRED_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M249_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M330_ALTERNATIVES_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M250_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M331_CORRECTIONS_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M332_OUTCOME_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M253_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M336_CONFIDENCE_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M254_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M337_CAUSAL_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M255_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M338_EXPECTATION_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M263_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M269_WORKSPACE_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M341_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M269_INTENTION_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M342_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M275_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M344_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M274_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M278_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M346_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M277_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M279_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M347_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M280_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M348_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M281_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M349_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M285_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M351_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M286_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M352_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M353_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M287_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M354_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M357_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M358_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M359_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M360_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M361_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M362_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M293_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M364_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M365_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M366_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M289_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M290_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M367_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M291_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M368_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M371_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M372_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M375_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M376_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M377_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M378_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M379_ORIGINAL.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M380_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M381_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M382_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M383_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M384_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M386_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M387_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M389_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M390_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M391_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M392_OBSERVERS.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M393_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M394_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M395_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M396_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M398_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M403_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M404_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M405_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M406_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M407_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M408_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M409_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M410_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M411_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M412_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M413_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M414_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M415_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M416_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M417_ORIGINAL.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M418_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M419_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M420_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M421_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M435_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M439_CONFIDENCE_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M447_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M448_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M449_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M450_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M451_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M452_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M454_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M455_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M456_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M457_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M459_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M461_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M462_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M463_EVIDENCE.json
+
+EXIT 0; 6.125s
+
+COMMAND npm run check:research
+ARGV ['npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4521}
+
+EXIT 0; 3.427s
+
+COMMAND git diff --cached --check
+ARGV ['git', 'diff', '--cached', '--check']
+
+EXIT 0; 0.064s
+
+COMMAND npm run check:git-size
+ARGV ['npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.770s

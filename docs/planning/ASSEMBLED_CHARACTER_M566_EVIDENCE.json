@@ -1,0 +1,404 @@
+{
+  "candidate": "0.186",
+  "production": "063bdd72",
+  "finalFrom": "M422",
+  "classes": {
+    "C1": "final",
+    "C2": "foundation",
+    "C3": "foundation",
+    "C4": "static",
+    "C5": "historical",
+    "C6": "final",
+    "C7": "historical"
+  },
+  "conditions": [
+    {
+      "n": 1,
+      "need": "one model/state/scheduler/trace/run identity/checkpoint; variants change identity",
+      "register": [
+        "S2",
+        "S4",
+        "V1"
+      ],
+      "witnesses": [
+        {
+          "file": "assembledDeterminismFinal",
+          "final": [
+            "M423"
+          ],
+          "historical": [],
+          "kind": "assembled-final",
+          "role": "M423: M115 determinism on final"
+        },
+        {
+          "file": "assembledCharacter",
+          "final": [
+            "M422"
+          ],
+          "historical": [
+            "M2A"
+          ],
+          "kind": "foundation",
+          "role": "M1 entry and frozen C2 control (V1)"
+        },
+        {
+          "file": "assembledAdmission",
+          "final": [],
+          "historical": [
+            "M21A",
+            "M21B",
+            "M2A",
+            "M3",
+            "M4"
+          ],
+          "kind": "assembled",
+          "role": "M2a: authoritative changes alter identity; repeat/restore"
+        }
+      ],
+      "class": "final",
+      "historicalAssembledToReplay": [
+        "assembledAdmission"
+      ]
+    },
+    {
+      "n": 2,
+      "need": "one mutation authority per persistent state family",
+      "register": [
+        "FND4",
+        "U1"
+      ],
+      "witnesses": [
+        {
+          "file": "state",
+          "final": [
+            "M422"
+          ],
+          "historical": [
+            "M121",
+            "M122",
+            "M123",
+            "M179",
+            "M2A",
+            "M41",
+            "M42",
+            "M43",
+            "M44",
+            "M45",
+            "M46",
+            "M47",
+            "M5",
+            "M6"
+          ],
+          "kind": "foundation",
+          "role": "C0 ownership"
+        },
+        {
+          "file": "semanticStateAuthority",
+          "final": [
+            "M422"
+          ],
+          "historical": [
+            "M121",
+            "M122",
+            "M123",
+            "M130",
+            "M131",
+            "M132",
+            "M134",
+            "M137",
+            "M145",
+            "M22",
+            "M24",
+            "M44",
+            "M49",
+            "M50",
+            "M51"
+          ],
+          "kind": "foundation",
+          "role": "C1 authority"
+        },
+        {
+          "file": "assembledAdmission",
+          "final": [],
+          "historical": [
+            "M21A",
+            "M21B",
+            "M2A",
+            "M3",
+            "M4"
+          ],
+          "kind": "assembled",
+          "role": "M2a: duplicate/overlap authority rejects"
+        }
+      ],
+      "class": "foundation",
+      "historicalAssembledToReplay": [
+        "assembledAdmission"
+      ]
+    },
+    {
+      "n": 3,
+      "need": "accepted phase order, both perception lanes, phase150 sentinel",
+      "register": [
+        "FND3",
+        "V3"
+      ],
+      "witnesses": [
+        {
+          "file": "scheduler",
+          "final": [
+            "M422"
+          ],
+          "historical": [
+            "M115",
+            "M121",
+            "M122",
+            "M123",
+            "M179",
+            "M2A",
+            "M41",
+            "M42",
+            "M43",
+            "M44",
+            "M45",
+            "M46",
+            "M47",
+            "M48"
+          ],
+          "kind": "foundation",
+          "role": "C0 scheduler"
+        },
+        {
+          "file": "semanticPhaseOrdering",
+          "final": [
+            "M422"
+          ],
+          "historical": [
+            "M121",
+            "M122",
+            "M123",
+            "M133",
+            "M135",
+            "M145",
+            "M22",
+            "M3",
+            "M44",
+            "M49",
+            "M4",
+            "M50",
+            "M51"
+          ],
+          "kind": "foundation",
+          "role": "C1 phase order"
+        },
+        {
+          "file": "observationIntegration",
+          "final": [
+            "M422"
+          ],
+          "historical": [
+            "M3",
+            "M44",
+            "M45",
+            "M46",
+            "M47",
+            "M48"
+          ],
+          "kind": "foundation",
+          "role": "C1 lanes"
+        }
+      ],
+      "class": "foundation",
+      "historicalAssembledToReplay": []
+    },
+    {
+      "n": 4,
+      "need": "no scenario-name switch selecting a replacement pipeline",
+      "register": [
+        "S2"
+      ],
+      "witnesses": [],
+      "static": {
+        "scenarioTokens": [],
+        "researchRuntimeImports": [
+          "m1Control.ts"
+        ]
+      },
+      "class": "static",
+      "historicalAssembledToReplay": []
+    },
+    {
+      "n": 5,
+      "need": "every valid configuration admissible; specific rejections; a valid non-preset configuration",
+      "register": [
+        "A1",
+        "A2",
+        "A3",
+        "U3"
+      ],
+      "witnesses": [
+        {
+          "file": "assembledAdmission",
+          "final": [],
+          "historical": [
+            "M21A",
+            "M21B",
+            "M2A",
+            "M3",
+            "M4"
+          ],
+          "kind": "assembled",
+          "role": "M2a non-preset and rejections"
+        },
+        {
+          "file": "assembledConfigurationAdmission",
+          "final": [],
+          "historical": [
+            "M21B"
+          ],
+          "kind": "assembled",
+          "role": "M21b declarations"
+        },
+        {
+          "file": "assembledConfiguration",
+          "final": [],
+          "historical": [
+            "M21B",
+            "M22"
+          ],
+          "kind": "assembled",
+          "role": "M21b configurable tasks"
+        },
+        {
+          "file": "assembledConfigurationConsumers",
+          "final": [],
+          "historical": [
+            "M21B"
+          ],
+          "kind": "assembled",
+          "role": "M21b consumers"
+        }
+      ],
+      "class": "historical",
+      "historicalAssembledToReplay": [
+        "assembledAdmission",
+        "assembledConfigurationAdmission",
+        "assembledConfiguration",
+        "assembledConfigurationConsumers"
+      ]
+    },
+    {
+      "n": 6,
+      "need": "one actual loop with retained learning affecting a later decision",
+      "register": [
+        "U4"
+      ],
+      "witnesses": [
+        {
+          "file": "assembledReinforcementFinal",
+          "final": [
+            "M463",
+            "M464"
+          ],
+          "historical": [],
+          "kind": "assembled-final",
+          "role": "M463/M464: chosen action gates feedback, changing later choice"
+        },
+        {
+          "file": "assembledInteraction",
+          "final": [],
+          "historical": [
+            "M3",
+            "M4"
+          ],
+          "kind": "assembled",
+          "role": "M3 loop"
+        }
+      ],
+      "class": "final",
+      "historicalAssembledToReplay": [
+        "assembledInteraction"
+      ]
+    },
+    {
+      "n": 7,
+      "need": "retained experience x later bodily/social condition changes appraisal/decision, controlled comparison",
+      "register": [
+        "U4"
+      ],
+      "witnesses": [
+        {
+          "file": "assembledInteraction",
+          "final": [],
+          "historical": [
+            "M3",
+            "M4"
+          ],
+          "kind": "assembled",
+          "role": "M3: learning x later body, unit control"
+        },
+        {
+          "file": "assembledBody",
+          "final": [],
+          "historical": [
+            "M3",
+            "M4",
+            "M5"
+          ],
+          "kind": "assembled",
+          "role": "M3 body owner"
+        },
+        {
+          "file": "assembledSocial",
+          "final": [],
+          "historical": [
+            "M110",
+            "M161",
+            "M19",
+            "M20",
+            "M22"
+          ],
+          "kind": "assembled",
+          "role": "received social belief to choice"
+        }
+      ],
+      "class": "historical",
+      "historicalAssembledToReplay": [
+        "assembledInteraction",
+        "assembledBody",
+        "assembledSocial"
+      ]
+    }
+  ],
+  "registerUnresolved": [
+    {
+      "id": "U1",
+      "classification": "UNRESOLVED",
+      "row": "| UNRESOLVED | U1 — common keys, evidence and causal correspondence | M1/M3/M4/M5/M6/M7/M14/M17/M18/M19/M20; original contracts and frozen comparisons in C/F ro"
+    },
+    {
+      "id": "U2",
+      "classification": "UNRESOLVED",
+      "row": "| UNRESOLVED | U2 — remaining selector semantics and reduction boundaries | `biologicalDynamics.ts`, `biologicalIntegration.ts`, `importanceUrgency.ts`, `intent"
+    },
+    {
+      "id": "U3",
+      "classification": "UNRESOLVED",
+      "row": "| UNRESOLVED | U3 — admitted configuration versus research scaffolding | M2/M4/M9/M12/M15/M16/M17; many components have closed actor/action/category domains and"
+    },
+    {
+      "id": "U4",
+      "classification": "UNRESOLVED",
+      "row": "| UNRESOLVED | U4 — interaction acceptance and trace defect | [Work order][ref2] assembled criteria 6–9; [obligations][ref27], RO-C3-011. | One real causal loop"
+    }
+  ],
+  "replay": [
+    "assembledAdmission",
+    "assembledConfigurationAdmission",
+    "assembledConfiguration",
+    "assembledConfigurationConsumers",
+    "assembledInteraction",
+    "assembledBody",
+    "assembledSocial"
+  ]
+}

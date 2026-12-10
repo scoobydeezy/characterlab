@@ -1,0 +1,136 @@
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+src/assembled/effectEvidence.ts(61,190): error TS2339: Property 'newValue' does not exist on type 'PatchOperation'.
+  Property 'newValue' does not exist on type 'RemovePatchOperation'.
+src/assembled/habitExecution.ts(37,212): error TS18048: 'reward' is possibly 'undefined'.
+src/assembled/habitExecution.ts(37,328): error TS18048: 'reward' is possibly 'undefined'.
+src/assembled/harm.ts(23,87): error TS2551: Property 'value' does not exist on type 'CanonicalValue'. Did you mean 'valueOf'?
+  Property 'value' does not exist on type 'false'.
+src/assembled/harm.ts(24,155): error TS2551: Property 'value' does not exist on type 'CanonicalValue'. Did you mean 'valueOf'?
+  Property 'value' does not exist on type 'false'.
+src/assembled/rewardExperience.ts(60,875): error TS2345: Argument of type '(boolean | undefined)[]' is not assignable to parameter of type 'readonly CanonicalValue[]'.
+  Type 'boolean | undefined' is not assignable to type 'CanonicalValue'.
+    Type 'undefined' is not assignable to type 'CanonicalValue'.
+src/assembled/rewardExperience.ts(62,174): error TS2322: Type 'CanonicalValue | undefined' is not assignable to type 'CanonicalValue'.
+  Type 'undefined' is not assignable to type 'CanonicalValue'.
+src/assembled/rewardExperience.ts(62,215): error TS2322: Type 'boolean | undefined' is not assignable to type 'CanonicalValue'.
+  Type 'undefined' is not assignable to type 'CanonicalValue'.
+src/test/fixtures/assembledCostlyReward.ts(19,216): error TS2554: Expected 2 arguments, but got 1.
+
+EXIT 2; 24.432s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCostlyReward.test.ts", "-t", "^costly378 main 0$", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledCostlyReward.test.ts (29 tests | 1 failed | 28 skipped) 54347ms
+   × costly378 main 0 54346ms
+     → inhibition: expected false to be true // Object.is equality
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledCostlyReward.test.ts > costly378 main 0
+AssertionError: inhibition: expected false to be true // Object.is equality
+
+- Expected
++ Received
+
+- true
++ false
+
+ ❯ capture src/test/assembledCostlyReward.test.ts:40:111
+
+ ❯ src/test/assembledCostlyReward.test.ts:55:107
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 28 skipped (29)
+   Start at  21:39:30
+   Duration  119.17s (transform 3.48s, setup 0ms, collect 64.48s, tests 54.35s, environment 0ms, prepare 97ms)
+
+
+EXIT 1; 119.736s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCostlyReward.test.ts", "src/test/assembledHarm.test.ts", "-t", "^costly378 main 0$|^harm378", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M378 main 0 9 1/4 0/1 1 1/4
+M378 main 0 10 1/4 0/1 1 1/4
+M378 main 0 11 1/4 377/432 0 2/5
+M378 main 0 12 2/5 377/432 0 1/2
+M378 main 0 13 1/2 73/96 0 4/7
+M378 main 0 14 4/7 73/96 0 5/8
+M378 main 0 15 5/8 0/1 1 5/8
+M378 main 0 16 5/8 0/1 1 5/8
+ ✓ src/test/assembledCostlyReward.test.ts (29 tests | 28 skipped) 187686ms
+   ✓ costly378 main 0 187685ms
+ ✓ src/test/assembledHarm.test.ts (6 tests | 5 skipped) 12896ms
+   ✓ harm378 domains ownership and consumed prior evidence 12895ms
+
+ Test Files  2 passed (2)
+      Tests  2 passed | 33 skipped (35)
+   Start at  21:42:17
+   Duration  324.98s (transform 3.51s, setup 0ms, collect 123.70s, tests 200.58s, environment 0ms, prepare 188ms)
+
+
+EXIT 0; 325.512s
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+src/test/assembledHarm.test.ts(40,65): error TS2353: Object literal may only specify known properties, and 'expected' does not exist in type 'RemovePatchOperation'.
+
+EXIT 2; 24.242s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCostlyReward.test.ts", "src/test/assembledHarm.test.ts", "-t", "^costly378 main 0$|^harm378", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M378 main 0 9 1/4 0/1 1 1/4
+M378 main 0 10 1/4 0/1 1 1/4
+M378 main 0 11 1/4 377/432 0 2/5
+M378 main 0 12 2/5 377/432 0 1/2
+M378 main 0 13 1/2 73/96 0 4/7
+M378 main 0 14 4/7 73/96 0 5/8
+M378 main 0 15 5/8 0/1 1 5/8
+M378 main 0 16 5/8 0/1 1 5/8
+ ✓ src/test/assembledCostlyReward.test.ts (29 tests | 28 skipped) 199583ms
+   ✓ costly378 main 0 199582ms
+ ✓ src/test/assembledHarm.test.ts (6 tests | 5 skipped) 13191ms
+   ✓ harm378 domains ownership and consumed prior evidence 13190ms
+
+ Test Files  2 passed (2)
+      Tests  2 passed | 33 skipped (35)
+   Start at  21:50:00
+   Duration  341.13s (transform 3.43s, setup 0ms, collect 127.61s, tests 212.77s, environment 0ms, prepare 194ms)
+
+
+EXIT 0; 341.657s
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.521s
+
+Preservation/integrity PASS; archives added=['evidence-archives/ASSEMBLED_CHARACTER_M378_EVIDENCE.json.gz']
+EXIT 0; 0.482s
+
+$ node scripts/check-reference-boundary.mjs
+Reference boundary check passed.
+
+EXIT 0; 3.378s
+
+$ node scripts/check-research-obligations.mjs
+PASS: research obligation references and dispositions {"active":2,"conditional":16,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.395s
+
+$ git diff --cached --check
+
+EXIT 0; 0.043s
+
+$ node scripts/check-git-file-sizes.mjs
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.337s
+
+PASS types/behavior, preservation, boundaries/research and staged checks. Verification 867.735s +30s closing = 897.735s/1800; longest 341.657s/600.

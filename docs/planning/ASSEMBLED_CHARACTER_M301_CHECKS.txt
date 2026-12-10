@@ -1,0 +1,120 @@
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledDefiningCarry.test.ts", "-t", "^definingCurrent (16|17) ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledDefiningCarry.test.ts > definingCurrent 16 High SignificanceFirst
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledDefiningCarry.test.ts > definingCurrent 16 High SignificanceFirst
+CURRENT DEFINING case16 historical PASS {"kind":"Qualifies","direction":"MovingCloser"}; actual early3 and16 consumed.
+CURRENT DEFINING case16 retention/current PASS {"retained":[2,3,6,7,10,11,14,15],"current":{"kind":"Qualifies","direction":"MovingCloser"}}
+CURRENT DEFINING CASE PASS {"index":16,"historical":{"kind":"Qualifies","direction":"MovingCloser"},"current":{"kind":"Qualifies","direction":"MovingCloser"},"retained":[2,3,6,7,10,11,14,15],"selected":[15],"elapsedMs":187431}
+
+stdout | src/test/assembledDefiningCarry.test.ts > definingCurrent 17 Low SignificanceFirst
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+ ✓ src/test/assembledDefiningCarry.test.ts > definingCurrent 16 High SignificanceFirst 187433ms
+stdout | src/test/assembledDefiningCarry.test.ts > definingCurrent 17 Low SignificanceFirst
+CURRENT DEFINING case17 historical PASS {"kind":"Qualifies","direction":"MovingFarther"}; actual early3 and16 consumed.
+CURRENT DEFINING case17 retention/current PASS {"retained":[3],"current":{"kind":"Qualifies","direction":"MovingFarther"}}
+CURRENT DEFINING CASE PASS {"index":17,"historical":{"kind":"Qualifies","direction":"MovingFarther"},"current":{"kind":"Qualifies","direction":"MovingFarther"},"retained":[3],"selected":[3],"elapsedMs":134341}
+
+ ✓ src/test/assembledDefiningCarry.test.ts > definingCurrent 17 Low SignificanceFirst 134342ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 82 skipped (84)
+   Start at  20:55:49
+   Duration  389.63s (transform 3.76s, setup 0ms, collect 67.44s, tests 321.78s, environment 0ms, prepare 104ms)
+
+
+EXIT 0; 390.201s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledDefiningCarry.test.ts", "-t", "^definingCurrent (18|19) ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledDefiningCarry.test.ts > definingCurrent 18 Low SharedProtection
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledDefiningCarry.test.ts > definingCurrent 18 Low SharedProtection
+CURRENT DEFINING case18 historical PASS {"kind":"Qualifies","direction":"MovingFarther"}; actual early3 and16 consumed.
+CURRENT DEFINING case18 retention/current PASS {"retained":[15],"current":{"kind":"Qualifies","direction":"MovingFarther"}}
+CURRENT DEFINING CASE PASS {"index":18,"historical":{"kind":"Qualifies","direction":"MovingFarther"},"current":{"kind":"Qualifies","direction":"MovingFarther"},"retained":[15],"selected":[15],"elapsedMs":147478}
+
+stdout | src/test/assembledDefiningCarry.test.ts > definingCurrent 19 Low UseOnly
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+ ✓ src/test/assembledDefiningCarry.test.ts > definingCurrent 18 Low SharedProtection 147480ms
+stdout | src/test/assembledDefiningCarry.test.ts > definingCurrent 19 Low UseOnly
+CURRENT DEFINING case19 historical PASS {"kind":"Qualifies","direction":"MovingFarther"}; actual early3 and16 consumed.
+CURRENT DEFINING case19 retention/current PASS {"retained":[15],"current":{"kind":"Qualifies","direction":"MovingFarther"}}
+CURRENT DEFINING CASE PASS {"index":19,"historical":{"kind":"Qualifies","direction":"MovingFarther"},"current":{"kind":"Qualifies","direction":"MovingFarther"},"retained":[15],"selected":[15],"elapsedMs":146126}
+
+ ✓ src/test/assembledDefiningCarry.test.ts > definingCurrent 19 Low UseOnly 146126ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 82 skipped (84)
+   Start at  21:02:19
+   Duration  361.00s (transform 3.77s, setup 0ms, collect 67.01s, tests 293.61s, environment 0ms, prepare 106ms)
+
+
+EXIT 0; 361.568s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledDefiningCarry.test.ts", "-t", "^definingCurrent (20|21) ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledDefiningCarry.test.ts > definingCurrent 20 Low AgeOnly
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+stdout | src/test/assembledDefiningCarry.test.ts > definingCurrent 20 Low AgeOnly
+CURRENT DEFINING case20 historical PASS {"kind":"Qualifies","direction":"MovingFarther"}; actual early3 and16 consumed.
+CURRENT DEFINING case20 retention/current PASS {"retained":[15],"current":{"kind":"Qualifies","direction":"MovingFarther"}}
+CURRENT DEFINING CASE PASS {"index":20,"historical":{"kind":"Qualifies","direction":"MovingFarther"},"current":{"kind":"Qualifies","direction":"MovingFarther"},"retained":[15],"selected":[15],"elapsedMs":146435}
+
+stdout | src/test/assembledDefiningCarry.test.ts > definingCurrent 21 Low SignificanceFirst
+M295 receiving {"rules":"rules/assembled-character/0.167-candidate","registry":"assembled-character-registry/0.167-candidate","slots":63,"originalInputsUnchanged":true,"addedPhysical":[["1600","1"],["455","2"],["455","3"],["455","4"]],"activation":0}
+
+ ✓ src/test/assembledDefiningCarry.test.ts > definingCurrent 20 Low AgeOnly 146437ms
+stdout | src/test/assembledDefiningCarry.test.ts > definingCurrent 21 Low SignificanceFirst
+CURRENT DEFINING case21 historical PASS {"kind":"Qualifies","direction":"MovingFarther"}; actual early3 and16 consumed.
+CURRENT DEFINING case21 retention/current PASS {"retained":[3],"current":{"kind":"Qualifies","direction":"MovingFarther"}}
+CURRENT DEFINING CASE PASS {"index":21,"historical":{"kind":"Qualifies","direction":"MovingFarther"},"current":{"kind":"Qualifies","direction":"MovingFarther"},"retained":[3],"selected":[3],"elapsedMs":181981}
+
+ ✓ src/test/assembledDefiningCarry.test.ts > definingCurrent 21 Low SignificanceFirst 181981ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 82 skipped (84)
+   Start at  21:08:21
+   Duration  396.79s (transform 4.10s, setup 0ms, collect 67.96s, tests 328.42s, environment 0ms, prepare 104ms)
+
+
+EXIT 0; 397.358s
+
+PASS exact original specs/hashes, current versions, complete indices16..21, full5001 and source/original-evidence preservation.
+
+COMMAND npm.cmd run check:research
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+EXIT 0; 3.979s
+
+COMMAND git add docs/planning/CURRENT.md docs/planning/ASSEMBLED_CHARACTER_M301_RESULT.md docs/planning/ASSEMBLED_CHARACTER_M301_CHECKS.txt docs/planning/ASSEMBLED_CHARACTER_M301_CASES.json
+warning: in the working copy of 'docs/planning/ASSEMBLED_CHARACTER_M301_CASES.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/planning/ASSEMBLED_CHARACTER_M301_CHECKS.txt', LF will be replaced by CRLF the next time Git touches it
+EXIT 0; 0.081s
+
+COMMAND git diff --cached --check
+EXIT 0; 0.050s
+
+COMMAND npm.cmd run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+EXIT 0; 0.846s
+PASS research, preservation, document/artifact and staged checks. Verification1154.083s +30s closing = 1184.083s/1800; longest397.358s/600.

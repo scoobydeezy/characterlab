@@ -1,0 +1,171 @@
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.140s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledTemporalCompletionCarry.test.ts", "-t", "^temporal347 cohort 2 ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledTemporalCompletionCarry.test.ts > temporal347 cohort 2 HorizonRelative/falseReceipt
+M347 HorizonRelative falseReceipt [{"at":1,"choice":-1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Open","progress":0,"physical":0}]},{"at":2,"choice":0,"goals":[{"status":"Fulfilled","progress":1,"physical":0},{"status":"Open","progress":0,"physical":0}]},{"at":3,"choice":1,"goals":[{"status":"Fulfilled","progress":1,"physical":0},{"status":"Open","progress":1,"physical":0}]},{"at":4,"choice":1,"goals":[{"status":"Fulfilled","progress":1,"physical":0},{"status":"Open","progress":2,"physical":0}]},{"at":5,"choice":1,"goals":[{"status":"Fulfilled","progress":1,"physical":0},{"status":"Fulfilled","progress":3,"physical":0}]},{"at":6,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":0},{"status":"Fulfilled","progress":3,"physical":0}]},{"at":7,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":0},{"status":"Fulfilled","progress":3,"physical":0}]},{"at":8,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":0},{"status":"Fulfilled","progress":3,"physical":0}]}]
+
+ ✓ src/test/assembledTemporalCompletionCarry.test.ts > temporal347 cohort 2 HorizonRelative/falseReceipt 56288ms
+stdout | src/test/assembledTemporalCompletionCarry.test.ts > temporal347 cohort 2 HorizonRelative/trueReceipt
+M347 HorizonRelative trueReceipt [{"at":1,"choice":-1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Open","progress":0,"physical":0}]},{"at":2,"choice":0,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":0,"physical":0}]},{"at":3,"choice":1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":1,"physical":1}]},{"at":4,"choice":1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":2,"physical":2}]},{"at":5,"choice":1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":6,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":7,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":8,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Fulfilled","progress":3,"physical":3}]}]
+
+ ✓ src/test/assembledTemporalCompletionCarry.test.ts > temporal347 cohort 2 HorizonRelative/trueReceipt 54900ms
+stdout | src/test/assembledTemporalCompletionCarry.test.ts > temporal347 cohort 2 HorizonRelative/forecastCorrection
+M347 HorizonRelative forecastCorrection [{"at":1,"choice":-1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Open","progress":0,"physical":0}]},{"at":2,"choice":0,"goals":[{"status":"Open","progress":0,"physical":1},{"status":"Open","progress":0,"physical":0}]},{"at":3,"choice":0,"goals":[{"status":"Open","progress":0,"physical":2},{"status":"Open","progress":0,"physical":0}]},{"at":4,"choice":0,"goals":[{"status":"Open","progress":0,"physical":3},{"status":"Open","progress":0,"physical":0}]},{"at":5,"choice":1,"goals":[{"status":"DeadlineMissed","progress":0,"physical":3},{"status":"Open","progress":0,"physical":1}]},{"at":6,"choice":1,"goals":[{"status":"DeadlineMissed","progress":0,"physical":3},{"status":"Open","progress":0,"physical":2}]},{"at":7,"choice":1,"goals":[{"status":"DeadlineMissed","progress":0,"physical":3},{"status":"Open","progress":0,"physical":3}]},{"at":8,"choice":-1,"goals":[{"status":"DeadlineMissed","progress":0,"physical":3},{"status":"DeadlineMissed","progress":0,"physical":3}]}]
+
+ ✓ src/test/assembledTemporalCompletionCarry.test.ts > temporal347 cohort 2 HorizonRelative/forecastCorrection 65147ms
+stdout | src/test/assembledTemporalCompletionCarry.test.ts > temporal347 cohort 2 HorizonRelative/unknownFuture
+M347 HorizonRelative unknownFuture [{"at":1,"choice":-1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Open","progress":0,"physical":0}]},{"at":2,"choice":0,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":0,"physical":0}]},{"at":3,"choice":1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":1,"physical":1}]},{"at":4,"choice":1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":2,"physical":2}]},{"at":5,"choice":1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":6,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":7,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":8,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Fulfilled","progress":3,"physical":3}]}]
+
+ ✓ src/test/assembledTemporalCompletionCarry.test.ts > temporal347 cohort 2 HorizonRelative/unknownFuture 51126ms
+stdout | src/test/assembledTemporalCompletionCarry.test.ts > temporal347 cohort 2 HorizonRelative/unavailableFuture
+M347 HorizonRelative unavailableFuture [{"at":1,"choice":-1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Open","progress":0,"physical":0}]},{"at":2,"choice":0,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":0,"physical":0}]},{"at":3,"choice":1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":1,"physical":1}]},{"at":4,"choice":1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":2,"physical":2}]},{"at":5,"choice":1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":6,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":7,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":8,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Fulfilled","progress":3,"physical":3}]}]
+
+ ✓ src/test/assembledTemporalCompletionCarry.test.ts > temporal347 cohort 2 HorizonRelative/unavailableFuture 51620ms
+stdout | src/test/assembledTemporalCompletionCarry.test.ts > temporal347 cohort 2 HorizonRelative/blockedLong
+M347 HorizonRelative blockedLong [{"at":1,"choice":-1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Open","progress":0,"physical":0}]},{"at":2,"choice":0,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":0,"physical":0}]},{"at":3,"choice":1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":0,"physical":0}]},{"at":4,"choice":1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":0,"physical":0}]},{"at":5,"choice":1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":0,"physical":0}]},{"at":6,"choice":1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":0,"physical":0}]},{"at":7,"choice":1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":0,"physical":0}]},{"at":8,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"DeadlineMissed","progress":0,"physical":0}]}]
+
+ ✓ src/test/assembledTemporalCompletionCarry.test.ts > temporal347 cohort 2 HorizonRelative/blockedLong 59710ms
+stdout | src/test/assembledTemporalCompletionCarry.test.ts > temporal347 cohort 2 HorizonRelative/deniedAdoption
+M347 HorizonRelative deniedAdoption [{"at":1,"choice":-1,"goals":[{"status":"Absent","progress":0,"physical":0},{"status":"Absent","progress":0,"physical":0}]},{"at":2,"choice":-1,"goals":[{"status":"Absent","progress":0,"physical":0},{"status":"Absent","progress":0,"physical":0}]},{"at":3,"choice":-1,"goals":[{"status":"Absent","progress":0,"physical":0},{"status":"Absent","progress":0,"physical":0}]},{"at":4,"choice":-1,"goals":[{"status":"Absent","progress":0,"physical":0},{"status":"Absent","progress":0,"physical":0}]},{"at":5,"choice":-1,"goals":[{"status":"Absent","progress":0,"physical":0},{"status":"Absent","progress":0,"physical":0}]},{"at":6,"choice":-1,"goals":[{"status":"Absent","progress":0,"physical":0},{"status":"Absent","progress":0,"physical":0}]},{"at":7,"choice":-1,"goals":[{"status":"Absent","progress":0,"physical":0},{"status":"Absent","progress":0,"physical":0}]},{"at":8,"choice":-1,"goals":[{"status":"Absent","progress":0,"physical":0},{"status":"Absent","progress":0,"physical":0}]}]
+
+ ✓ src/test/assembledTemporalCompletionCarry.test.ts > temporal347 cohort 2 HorizonRelative/deniedAdoption 19237ms
+
+ Test Files  1 passed (1)
+      Tests  7 passed | 20 skipped (27)
+   Start at  23:20:23
+   Duration  422.43s (transform 3.60s, setup 0ms, collect 63.94s, tests 358.03s, environment 0ms, prepare 108ms)
+
+
+EXIT 0; 422.993s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledTemporalCompletionCarry.test.ts", "-t", "^temporal347 cohort 3 ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledTemporalCompletionCarry.test.ts > temporal347 cohort 3 HorizonRelative/hiddenAdoption
+M347 HorizonRelative hiddenAdoption [{"at":1,"choice":-1,"goals":[{"status":"Absent","progress":0,"physical":0},{"status":"Absent","progress":0,"physical":0}]},{"at":2,"choice":-1,"goals":[{"status":"Absent","progress":0,"physical":0},{"status":"Absent","progress":0,"physical":0}]},{"at":3,"choice":-1,"goals":[{"status":"Absent","progress":0,"physical":0},{"status":"Absent","progress":0,"physical":0}]},{"at":4,"choice":-1,"goals":[{"status":"Absent","progress":0,"physical":0},{"status":"Absent","progress":0,"physical":0}]},{"at":5,"choice":-1,"goals":[{"status":"Absent","progress":0,"physical":0},{"status":"Absent","progress":0,"physical":0}]},{"at":6,"choice":-1,"goals":[{"status":"Absent","progress":0,"physical":0},{"status":"Absent","progress":0,"physical":0}]},{"at":7,"choice":-1,"goals":[{"status":"Absent","progress":0,"physical":0},{"status":"Absent","progress":0,"physical":0}]},{"at":8,"choice":-1,"goals":[{"status":"Absent","progress":0,"physical":0},{"status":"Absent","progress":0,"physical":0}]}]
+
+ ✓ src/test/assembledTemporalCompletionCarry.test.ts > temporal347 cohort 3 HorizonRelative/hiddenAdoption 22000ms
+stdout | src/test/assembledTemporalCompletionCarry.test.ts > temporal347 cohort 3 HorizonRelative/expiredShort
+M347 HorizonRelative expiredShort [{"at":1,"choice":-1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Open","progress":0,"physical":0}]},{"at":2,"choice":1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Open","progress":1,"physical":1}]},{"at":3,"choice":1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Open","progress":2,"physical":2}]},{"at":4,"choice":1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":5,"choice":-1,"goals":[{"status":"DeadlineMissed","progress":0,"physical":0},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":6,"choice":-1,"goals":[{"status":"DeadlineMissed","progress":0,"physical":0},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":7,"choice":-1,"goals":[{"status":"DeadlineMissed","progress":0,"physical":0},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":8,"choice":-1,"goals":[{"status":"DeadlineMissed","progress":0,"physical":0},{"status":"Fulfilled","progress":3,"physical":3}]}]
+
+ ✓ src/test/assembledTemporalCompletionCarry.test.ts > temporal347 cohort 3 HorizonRelative/expiredShort 44953ms
+stdout | src/test/assembledTemporalCompletionCarry.test.ts > temporal347 cohort 3 NoTemporalBias/shortWeak
+M347 NoTemporalBias shortWeak [{"at":1,"choice":-1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Open","progress":0,"physical":0}]},{"at":2,"choice":1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Open","progress":1,"physical":1}]},{"at":3,"choice":1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Open","progress":2,"physical":2}]},{"at":4,"choice":1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":5,"choice":-1,"goals":[{"status":"DeadlineMissed","progress":0,"physical":0},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":6,"choice":-1,"goals":[{"status":"DeadlineMissed","progress":0,"physical":0},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":7,"choice":-1,"goals":[{"status":"DeadlineMissed","progress":0,"physical":0},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":8,"choice":-1,"goals":[{"status":"DeadlineMissed","progress":0,"physical":0},{"status":"Fulfilled","progress":3,"physical":3}]}]
+
+ ✓ src/test/assembledTemporalCompletionCarry.test.ts > temporal347 cohort 3 NoTemporalBias/shortWeak 51290ms
+stdout | src/test/assembledTemporalCompletionCarry.test.ts > temporal347 cohort 3 NoTemporalBias/longWeak
+M347 NoTemporalBias longWeak [{"at":1,"choice":-1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Open","progress":0,"physical":0}]},{"at":2,"choice":0,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":0,"physical":0}]},{"at":3,"choice":1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":1,"physical":1}]},{"at":4,"choice":1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":2,"physical":2}]},{"at":5,"choice":1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":6,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":7,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":8,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Fulfilled","progress":3,"physical":3}]}]
+
+ ✓ src/test/assembledTemporalCompletionCarry.test.ts > temporal347 cohort 3 NoTemporalBias/longWeak 51440ms
+
+ Test Files  1 passed (1)
+      Tests  4 passed | 23 skipped (27)
+   Start at  23:27:36
+   Duration  234.61s (transform 3.61s, setup 0ms, collect 64.49s, tests 169.68s, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 235.179s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledTemporalCompletionCarry.test.ts", "-t", "^temporal347 (complete correspondence|classified findings|current source)", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledTemporalCompletionCarry.test.ts > temporal347 complete correspondence and controls 33543ms
+ ✓ src/test/assembledTemporalCompletionCarry.test.ts > temporal347 classified findings from captured dice
+ ✓ src/test/assembledTemporalCompletionCarry.test.ts > temporal347 current source and procedural correspondence 59308ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 24 skipped (27)
+   Start at  23:31:40
+   Duration  159.85s (transform 3.62s, setup 0ms, collect 66.34s, tests 92.88s, environment 0ms, prepare 328ms)
+
+
+EXIT 0; 160.899s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledTemporalCompletionCarry.test.ts", "-t", "^temporal347 (main repeat|correction continuation)", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledTemporalCompletionCarry.test.ts > temporal347 main repeat continuation and rollback 100754ms
+ ✓ src/test/assembledTemporalCompletionCarry.test.ts > temporal347 correction continuation and old policy carry 143493ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 25 skipped (27)
+   Start at  23:34:35
+   Duration  310.01s (transform 3.62s, setup 0ms, collect 65.33s, tests 244.25s, environment 0ms, prepare 101ms)
+
+
+EXIT 0; 310.571s
+
+PASS 125 lossless blocks/120237384 decoded bytes; production/formal/control trees unchanged at133043a5.
+EXIT 0; 0.356s
+
+Lossless archive: compressed/decoded SHA, length and exact original bytes verified before index removal; originals restored at exact paths.
+[
+  {
+    "path": "docs/planning/ASSEMBLED_CHARACTER_M277_EVIDENCE.json",
+    "bytes": 2608429,
+    "sha256": "b3a6775354be6d3475fd8ad21378ca88058eda53341b7fcb2a557c551d5d32f3",
+    "archive": {
+      "path": "evidence-archives/ASSEMBLED_CHARACTER_M277_EVIDENCE.json.gz",
+      "bytes": 1895132,
+      "sha256": "4e1d97c7fad80d393058a7493db035f47f2389109c1d8822e387edd569a7105b"
+    }
+  },
+  {
+    "path": "docs/planning/ASSEMBLED_CHARACTER_M279_EVIDENCE.json",
+    "bytes": 2410710,
+    "sha256": "32964c83ec36eb055f42898ad876684b7132879ba563c3bd48f14739941024a5",
+    "archive": {
+      "path": "evidence-archives/ASSEMBLED_CHARACTER_M279_EVIDENCE.json.gz",
+      "bytes": 1310530,
+      "sha256": "919ccb3a9bc6f110e2bfd477431fe50d41ca51a30a78ca8cb61f8a2d59f9e991"
+    }
+  },
+  {
+    "path": "docs/planning/ASSEMBLED_CHARACTER_M347_EVIDENCE.json",
+    "bytes": 2439271,
+    "sha256": "9683ea4f4c14e464e5598add57a720b5df11468cc4fbe623cd892becd2cb6e66",
+    "archive": {
+      "path": "evidence-archives/ASSEMBLED_CHARACTER_M347_EVIDENCE.json.gz",
+      "bytes": 1317162,
+      "sha256": "063cf118a019595011493887da8310cfccdc321e780fa2a459e19507ad873a2b"
+    }
+  }
+]
+EXIT 0; 0.495s
+
+COMMAND ['npm.cmd', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+EXIT 0; 4.531s
+
+COMMAND ['npm.cmd', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+EXIT 0; 4.099s
+
+COMMAND git diff --cached --check
+EXIT 0; 0.124s
+
+COMMAND npm.cmd run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+EXIT 0; 0.852s
+PASS preservation, document/artifact limits and staged checks. Verification 1164.239s +30s closing = 1194.239s/1800; longest 422.993s/600.

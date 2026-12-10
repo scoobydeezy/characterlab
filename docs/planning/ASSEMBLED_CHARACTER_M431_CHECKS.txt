@@ -1,0 +1,206 @@
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 27.84s
+
+COMMAND npx vitest run src/test/assembledAttentionSingleReplay.test.ts -t "^primary120|^gate120 facet|^reference120" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledAttentionSingleReplay.test.ts', '-t', '^primary120|^gate120 facet|^reference120', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledAttentionSingleReplay.test.ts > primary120: current selected encoding changes later actual judgment with semantic belief fixed
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[{"at":"1","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"2","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"3","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]}],"oldSlots":47,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":2,"removedTemplateAdaptation":[]}
+M430 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","encoding":"0.7","fixedEdgesTransferred":0,"budget":"historical-shared/UnitBudget","distinctDetectors":0}
+
+stdout | src/test/assembledAttentionSingleReplay.test.ts > primary120: current selected encoding changes later actual judgment with semantic belief fixed
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[{"at":"1","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"2","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"3","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]}],"oldSlots":47,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":2,"removedTemplateAdaptation":[]}
+M430 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","encoding":"0.7","fixedEdgesTransferred":0,"budget":"historical-shared/UnitBudget","distinctDetectors":0}
+
+stdout | src/test/assembledAttentionSingleReplay.test.ts > primary120: current selected encoding changes later actual judgment with semantic belief fixed
+M120 PRIMARY native0.89 selected A/B vs B-only; global1/2; actual contextual1/0; acquisition->recall->workspace->appraisal; full queues exhausted
+
+stdout | src/test/assembledAttentionSingleReplay.test.ts > gate120 facet120: permitted appearance classification differs without changing role encoding or judgment
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[{"at":"1","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"2","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"3","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]}],"oldSlots":47,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":2,"removedTemplateAdaptation":[]}
+M430 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","encoding":"0.7","fixedEdgesTransferred":0,"budget":"historical-shared/UnitBudget","distinctDetectors":0}
+
+stdout | src/test/assembledAttentionSingleReplay.test.ts > gate120 facet120: permitted appearance classification differs without changing role encoding or judgment
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[{"at":"1","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"2","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"3","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]}],"oldSlots":47,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":2,"removedTemplateAdaptation":[]}
+M430 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","encoding":"0.7","fixedEdgesTransferred":0,"budget":"historical-shared/UnitBudget","distinctDetectors":0}
+
+stdout | src/test/assembledAttentionSingleReplay.test.ts > gate120 facet120: permitted appearance classification differs without changing role encoding or judgment
+M120 FACET native perceived classification present/absent; exact encoding factors, later judgment1 unchanged
+
+stdout | src/test/assembledAttentionSingleReplay.test.ts > reference120: current version and adopted feedback remain explicit
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[{"at":"1","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"2","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"3","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]}],"oldSlots":47,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":2,"removedTemplateAdaptation":[]}
+M430 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","encoding":"0.7","fixedEdgesTransferred":0,"budget":"historical-shared/UnitBudget","distinctDetectors":0}
+M120 REFERENCE rules/assembled-character/0.186-candidate/65slots; formation feedback TRUE; encoding=0516617373656d626c65642d656e636f64696e672f302e37
+
+ ✓ src/test/assembledAttentionSingleReplay.test.ts (11 tests | 8 skipped) 116984ms
+   ✓ primary120: current selected encoding changes later actual judgment with semantic belief fixed 60057ms
+   ✓ gate120 facet120: permitted appearance classification differs without changing role encoding or judgment 53821ms
+   ✓ reference120: current version and adopted feedback remain explicit 3105ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 8 skipped (11)
+   Start at  11:54:45
+   Duration  185.79s (transform 3.44s, setup 0ms, collect 68.47s, tests 116.98s, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 186.329s
+
+COMMAND npx vitest run src/test/assembledAttentionSingleReplay.test.ts -t "^gate120 controls|^gate120 continuation|^gate120 inherited" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledAttentionSingleReplay.test.ts', '-t', '^gate120 controls|^gate120 continuation|^gate120 inherited', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledAttentionSingleReplay.test.ts > gate120 controls120: permission selection hidden role and disabled attention remain distinct
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[{"at":"1","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"2","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"3","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]}],"oldSlots":47,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":2,"removedTemplateAdaptation":[]}
+M430 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","encoding":"0.7","fixedEdgesTransferred":0,"budget":"historical-shared/UnitBudget","distinctDetectors":0}
+
+stdout | src/test/assembledAttentionSingleReplay.test.ts > gate120 controls120: permission selection hidden role and disabled attention remain distinct
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[{"at":"1","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"2","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"3","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]}],"oldSlots":47,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":2,"removedTemplateAdaptation":[]}
+M430 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","encoding":"0.7","fixedEdgesTransferred":0,"budget":"historical-shared/UnitBudget","distinctDetectors":0}
+
+stdout | src/test/assembledAttentionSingleReplay.test.ts > gate120 controls120: permission selection hidden role and disabled attention remain distinct
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[{"at":"1","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"2","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"3","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]}],"oldSlots":47,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":2,"removedTemplateAdaptation":[]}
+M430 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","encoding":"0.7","fixedEdgesTransferred":0,"budget":"historical-shared/UnitBudget","distinctDetectors":0}
+
+stdout | src/test/assembledAttentionSingleReplay.test.ts > gate120 controls120: permission selection hidden role and disabled attention remain distinct
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[{"at":"1","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"2","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"3","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]}],"oldSlots":47,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":2,"removedTemplateAdaptation":[]}
+M430 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","encoding":"0.7","fixedEdgesTransferred":0,"budget":"historical-shared/UnitBudget","distinctDetectors":0}
+
+stdout | src/test/assembledAttentionSingleReplay.test.ts > gate120 controls120: permission selection hidden role and disabled attention remain distinct
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[{"at":"1","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"2","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"3","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]}],"oldSlots":47,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":2,"removedTemplateAdaptation":[]}
+M430 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","encoding":"0.7","fixedEdgesTransferred":0,"budget":"historical-shared/UnitBudget","distinctDetectors":0}
+
+stdout | src/test/assembledAttentionSingleReplay.test.ts > gate120 controls120: permission selection hidden role and disabled attention remain distinct
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[{"at":"1","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"2","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"3","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]}],"oldSlots":47,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":2,"removedTemplateAdaptation":[]}
+M430 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","encoding":"0.7","fixedEdgesTransferred":0,"budget":"historical-shared/UnitBudget","distinctDetectors":0}
+
+stdout | src/test/assembledAttentionSingleReplay.test.ts > gate120 controls120: permission selection hidden role and disabled attention remain distinct
+M120 CONTROLS admitted belief1/2 with capacity0/no episodes; denied no encoding; hidden role invariant; actual Target243/1000 vs27/100
+
+stdout | src/test/assembledAttentionSingleReplay.test.ts > gate120 continuation120: full-byte duplicate and save3 continuation
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[{"at":"1","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"2","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"3","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]}],"oldSlots":47,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":2,"removedTemplateAdaptation":[]}
+M430 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","encoding":"0.7","fixedEdgesTransferred":0,"budget":"historical-shared/UnitBudget","distinctDetectors":0}
+
+stdout | src/test/assembledAttentionSingleReplay.test.ts > gate120 continuation120: full-byte duplicate and save3 continuation
+M120 CONTINUATION exact run identity/state/outputs/trace/save at every settled boundary through full queue
+
+stdout | src/test/assembledAttentionSingleReplay.test.ts > gate120 inherited120: retain original indirect reminder null with actual recall operands
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[{"at":"1","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"2","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"3","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]}],"oldSlots":47,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":2,"removedTemplateAdaptation":[]}
+M430 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","encoding":"0.7","fixedEdgesTransferred":0,"budget":"historical-shared/UnitBudget","distinctDetectors":0}
+
+stdout | src/test/assembledAttentionSingleReplay.test.ts > gate120 inherited120: retain original indirect reminder null with actual recall operands
+M120 inherited recall mode=main at=0304 gain=060201 scores=070107040234060202060201060602 selected=0701070202340238
+M120 inherited recall mode=main at=0306 gain=060201 scores=070207040234060a0606020106160607040260060202060201060602 selected=0701070202340261
+M120 inherited recall mode=main at=0308 gain=060201 scores=070207040234061a0c06020106320c07040260060203060201060803 selected=07010702023402a301
+
+ ❯ src/test/assembledAttentionSingleReplay.test.ts (11 tests | 1 failed | 8 skipped) 263640ms
+   ✓ gate120 controls120: permission selection hidden role and disabled attention remain distinct 141544ms
+   ✓ gate120 continuation120: full-byte duplicate and save3 continuation 94832ms
+   × gate120 inherited120: retain original indirect reminder null with actual recall operands 27263ms
+     → expected { kind: 'rational', …(2) } to deeply equal { kind: 'rational', …(2) }
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledAttentionSingleReplay.test.ts > gate120 inherited120: retain original indirect reminder null with actual recall operands
+AssertionError: expected { kind: 'rational', …(2) } to deeply equal { kind: 'rational', …(2) }
+
+- Expected
++ Received
+
+  Object {
+    "denominator": 1n,
+    "kind": "rational",
+-   "numerator": 0n,
++   "numerator": 1n,
+  }
+
+ ❯ src/test/assembledAttentionReceiving.test.ts:69:472
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 2 passed | 8 skipped (11)
+   Start at  11:58:09
+   Duration  345.24s (transform 3.90s, setup 0ms, collect 81.23s, tests 263.64s, environment 0ms, prepare 102ms)
+
+
+EXIT 1; 345.825s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 32.757s
+
+COMMAND npx vitest run src/test/assembledAttentionSingleReplay.test.ts -t "^gate120 inherited" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledAttentionSingleReplay.test.ts', '-t', '^gate120 inherited', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledAttentionSingleReplay.test.ts > gate120 inherited120: retain original indirect reminder null with actual recall operands
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[{"at":"1","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"2","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"3","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]}],"oldSlots":47,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":2,"removedTemplateAdaptation":[]}
+M430 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","encoding":"0.7","fixedEdgesTransferred":0,"budget":"historical-shared/UnitBudget","distinctDetectors":0}
+
+stdout | src/test/assembledAttentionSingleReplay.test.ts > gate120 inherited120: retain original indirect reminder null with actual recall operands
+M120 inherited recall mode=main at=0304 gain=060201 scores=070107040234060202060201060602 selected=0701070202340238
+M120 inherited recall mode=main at=0306 gain=060201 scores=070207040234060a0606020106160607040260060202060201060602 selected=0701070202340261
+M120 inherited recall mode=main at=0308 gain=060201 scores=070207040234061a0c06020106320c07040260060203060201060803 selected=07010702023402a301
+M431 CURRENT CUE {"scores":[{"id":"52","base":"13/12","pull":"1/1","score":"25/12"},{"id":"96","base":"1/3","pull":"1/1","score":"4/3"}],"winner":["52"],"judgment":"1/1","graphNodes":0,"access":[{"direct":"1/1","spread":"0/1","quantized":"1/1"}]}
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[{"at":"1","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"2","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"3","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]}],"oldSlots":47,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":2,"removedTemplateAdaptation":[]}
+M430 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","encoding":"0.7","fixedEdgesTransferred":0,"budget":"historical-shared/UnitBudget","distinctDetectors":0}
+
+stdout | src/test/assembledAttentionSingleReplay.test.ts > gate120 inherited120: retain original indirect reminder null with actual recall operands
+M120 inherited recall mode=unknown at=0304 gain=060201 scores=0700 selected=0700
+M120 inherited recall mode=unknown at=0306 gain=060201 scores=07010704025e060202060201060602 selected=07010702025e025f
+M120 inherited recall mode=unknown at=0308 gain=060201 scores=07010704025e060a06060201061606 selected=07010702025e02a101
+M431 CURRENT CUE {"scores":[{"id":"94","base":"5/6","pull":"1/1","score":"11/6"}],"winner":["94"],"judgment":"0/1","graphNodes":0,"access":[{"direct":"1/1","spread":"0/1","quantized":"1/1"}]}
+M120 INHERITED complete histories/actual joins; original0.89 null retained; current recognized-track correspondence captured
+
+ ✓ src/test/assembledAttentionSingleReplay.test.ts (11 tests | 10 skipped) 66947ms
+   ✓ gate120 inherited120: retain original indirect reminder null with actual recall operands 66946ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 10 skipped (11)
+   Start at  12:05:59
+   Duration  159.70s (transform 3.79s, setup 0ms, collect 92.39s, tests 66.95s, environment 0ms, prepare 104ms)
+
+
+EXIT 0; 160.254s
+
+PASS preservation: current production/formal, frozen dependency closure/baseline and original scenario fixtures unchanged.
+
+COMMAND npm run check:boundaries
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 3.905s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4489}
+
+EXIT 0; 3.846s
+
+COMMAND npm run check:git-size
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.774s
+
+PASS document/evidence bounds, staged whitespace and intended paths.

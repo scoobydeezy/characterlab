@@ -1,0 +1,91 @@
+
+COMMAND npx vitest run src/test/assembledEnactedCoercion.test.ts -t "identity414 native main(1|2|3)"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledEnactedCoercion.test.ts', '-t', 'identity414 native main(1|2|3)']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledEnactedCoercion.test.ts (81 tests | 78 skipped) 330409ms
+   ✓ identity414 native main1 116345ms
+   ✓ identity414 native main2 107155ms
+   ✓ identity414 native main3 106908ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 78 skipped (81)
+   Start at  22:46:46
+   Duration  395.59s (transform 3.83s, setup 0ms, collect 64.70s, tests 330.41s, environment 0ms, prepare 126ms)
+
+
+EXIT 0; 396.122s
+
+COMMAND npx vitest run src/test/assembledEnactedCoercion.test.ts -t "identity414 native main(4|5|7)"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledEnactedCoercion.test.ts', '-t', 'identity414 native main(4|5|7)']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledEnactedCoercion.test.ts (81 tests | 78 skipped) 333842ms
+   ✓ identity414 native main4 116734ms
+   ✓ identity414 native main5 107434ms
+   ✓ identity414 native main7 109673ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 78 skipped (81)
+   Start at  22:53:30
+   Duration  399.24s (transform 3.87s, setup 0ms, collect 64.94s, tests 333.84s, environment 0ms, prepare 125ms)
+
+
+EXIT 0; 399.768s
+
+COMMAND npx vitest run src/test/assembledEnactedCoercion.test.ts -t "identity414 (captured|final support)"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledEnactedCoercion.test.ts', '-t', 'identity414 (captured|final support)']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledEnactedCoercion.test.ts (81 tests | 79 skipped) 182532ms
+   ✓ identity414 captured probability and qualification 81764ms
+   ✓ identity414 final support and null disposition 100767ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 79 skipped (81)
+   Start at  23:00:17
+   Duration  247.46s (transform 3.75s, setup 0ms, collect 64.44s, tests 182.53s, environment 0ms, prepare 126ms)
+
+
+EXIT 0; 247.991s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.183s
+
+ARTIFACT CHECK: receipts, canonical payload lengths/hashes, decoded bytes, raw budget and exact gzip round-trip PASS.
+EXIT 0; 4.762s
+
+COMMAND npm run check:boundaries
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.077s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4472}
+
+EXIT 0; 3.808s
+
+COMMAND npm run check:git-size
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.778s

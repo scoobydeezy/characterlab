@@ -1,0 +1,154 @@
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.355s
+
+COMMAND npx vitest run src/test/assembledEnactedCoercion.test.ts -t "identity413 (native instruction0|predecessor)"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledEnactedCoercion.test.ts', '-t', 'identity413 (native instruction0|predecessor)']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledEnactedCoercion.test.ts (75 tests | 73 skipped) 165252ms
+   ✓ identity413 native instruction0 129552ms
+   ✓ identity413 predecessor fractional control 35699ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 73 skipped (75)
+   Start at  22:07:19
+   Duration  230.37s (transform 3.78s, setup 0ms, collect 64.64s, tests 165.25s, environment 0ms, prepare 123ms)
+
+
+EXIT 0; 230.906s
+
+COMMAND npx vitest run src/test/assembledEnactedCoercion.test.ts -t "identity413 (native main0|composed)"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledEnactedCoercion.test.ts', '-t', 'identity413 (native main0|composed)']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledEnactedCoercion.test.ts (77 tests | 75 skipped) 339921ms
+   ✓ identity413 native main0 231258ms
+   ✓ identity413 composed self and cost motives 108662ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 75 skipped (77)
+   Start at  22:14:07
+   Duration  405.39s (transform 3.75s, setup 0ms, collect 64.96s, tests 339.92s, environment 0ms, prepare 127ms)
+
+
+EXIT 0; 405.928s
+
+COMMAND npx vitest run src/test/assembledEnactedCoercion.test.ts -t "identity413 native (main6|correction0)"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledEnactedCoercion.test.ts', '-t', 'identity413 native (main6|correction0)']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledEnactedCoercion.test.ts (77 tests | 75 skipped) 228041ms
+   ✓ identity413 native main6 120691ms
+   ✓ identity413 native correction0 107349ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 75 skipped (77)
+   Start at  22:21:11
+   Duration  294.85s (transform 3.96s, setup 0ms, collect 66.31s, tests 228.04s, environment 0ms, prepare 134ms)
+
+
+EXIT 0; 295.395s
+
+COMMAND npx vitest run src/test/assembledEnactedCoercion.test.ts -t "identity413 (captured|authenticated|distinct)"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledEnactedCoercion.test.ts', '-t', 'identity413 (captured|authenticated|distinct)']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledEnactedCoercion.test.ts (78 tests | 75 skipped) 85004ms
+   ✓ identity413 captured probability and qualification 44976ms
+   ✓ identity413 authenticated cost basis gate 34366ms
+   ✓ identity413 distinct motive ownership 5661ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 75 skipped (78)
+   Start at  22:26:16
+   Duration  151.79s (transform 3.76s, setup 0ms, collect 66.31s, tests 85.00s, environment 0ms, prepare 124ms)
+
+
+EXIT 0; 152.326s
+
+COMMAND npx vitest run src/test/assembledEnactedCoercion.test.ts -t "identity413 repeat rollback"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledEnactedCoercion.test.ts', '-t', 'identity413 repeat rollback']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledEnactedCoercion.test.ts (78 tests | 77 skipped) 247394ms
+   ✓ identity413 repeat rollback and no-declaration carry 247393ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 77 skipped (78)
+   Start at  22:29:14
+   Duration  313.63s (transform 3.80s, setup 0ms, collect 65.76s, tests 247.39s, environment 0ms, prepare 130ms)
+
+
+EXIT 0; 314.169s
+
+COMMAND npx vitest run src/test/assembledEnactedCoercion.test.ts -t "identity413 final support"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledEnactedCoercion.test.ts', '-t', 'identity413 final support']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledEnactedCoercion.test.ts (79 tests | 78 skipped) 67153ms
+   ✓ identity413 final support and null disposition 67152ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 78 skipped (79)
+   Start at  22:36:03
+   Duration  132.30s (transform 3.76s, setup 0ms, collect 64.68s, tests 67.15s, environment 0ms, prepare 123ms)
+
+
+EXIT 0; 132.83s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.846s
+
+COMMAND npm run check:git-size
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.791s
+
+ARTIFACT CHECK: receipts, canonical payload lengths/hashes, decoded bytes, raw budget and exact gzip round-trip PASS.
+EXIT 0; 4.935s
+
+COMMAND npm run check:boundaries
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.104s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4471}
+
+EXIT 0; 3.878s
+
+COMMAND npm run check:git-size
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.789s

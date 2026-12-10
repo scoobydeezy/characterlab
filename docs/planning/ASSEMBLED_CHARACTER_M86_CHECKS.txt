@@ -1,0 +1,323 @@
+
+M86_START plan-size ['npm.cmd', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+M86_CHECK plan-size exit=0 seconds=0.75 timeout=False
+
+M86_START types-production ['node', 'node_modules/typescript/bin/tsc', '--noEmit', '-p', 'tsconfig.json']
+
+M86_CHECK types-production exit=0 seconds=16.83 timeout=False
+
+M86_START types-tests ['node', 'node_modules/typescript/bin/tsc', '--noEmit', '-p', 'tsconfig.json']
+src/test/assembledReasonEvidence.test.ts(22,185): error TS2345: Argument of type 'CanonicalValue' is not assignable to parameter of type '{ readonly kind: "record"; readonly schema: RecordSchema; readonly fields: ReadonlyMap<bigint, CanonicalValue>; }'.
+  Type 'boolean' is not assignable to type '{ readonly kind: "record"; readonly schema: RecordSchema; readonly fields: ReadonlyMap<bigint, CanonicalValue>; }'.
+src/test/assembledReasonEvidence.test.ts(23,11): error TS2345: Argument of type 'CanonicalValue' is not assignable to parameter of type '{ readonly kind: "record"; readonly schema: RecordSchema; readonly fields: ReadonlyMap<bigint, CanonicalValue>; }'.
+  Type 'boolean' is not assignable to type '{ readonly kind: "record"; readonly schema: RecordSchema; readonly fields: ReadonlyMap<bigint, CanonicalValue>; }'.
+src/test/assembledReasonEvidence.test.ts(40,139): error TS2345: Argument of type 'CanonicalValue' is not assignable to parameter of type '{ readonly kind: "record"; readonly schema: RecordSchema; readonly fields: ReadonlyMap<bigint, CanonicalValue>; }'.
+  Type 'boolean' is not assignable to type '{ readonly kind: "record"; readonly schema: RecordSchema; readonly fields: ReadonlyMap<bigint, CanonicalValue>; }'.
+src/test/fixtures/assembledReasonEvidence.ts(51,103): error TS2345: Argument of type 'CanonicalValue' is not assignable to parameter of type '{ readonly kind: "record"; readonly schema: RecordSchema; readonly fields: ReadonlyMap<bigint, CanonicalValue>; }'.
+  Type 'boolean' is not assignable to type '{ readonly kind: "record"; readonly schema: RecordSchema; readonly fields: ReadonlyMap<bigint, CanonicalValue>; }'.
+src/test/fixtures/assembledReasonEvidence.ts(51,136): error TS2345: Argument of type 'CanonicalValue' is not assignable to parameter of type '{ readonly kind: "record"; readonly schema: RecordSchema; readonly fields: ReadonlyMap<bigint, CanonicalValue>; }'.
+  Type 'boolean' is not assignable to type '{ readonly kind: "record"; readonly schema: RecordSchema; readonly fields: ReadonlyMap<bigint, CanonicalValue>; }'.
+src/test/fixtures/assembledReasonEvidence.ts(51,175): error TS2345: Argument of type 'CanonicalValue' is not assignable to parameter of type '{ readonly kind: "record"; readonly schema: RecordSchema; readonly fields: ReadonlyMap<bigint, CanonicalValue>; }'.
+  Type 'boolean' is not assignable to type '{ readonly kind: "record"; readonly schema: RecordSchema; readonly fields: ReadonlyMap<bigint, CanonicalValue>; }'.
+
+M86_CHECK types-tests exit=2 seconds=16.81 timeout=False
+
+M86_REPAIR: test type check requires explicit record readers for canonical values. Added the known record schema readers; no scenario/gate/production change.
+
+M86_START types-repaired ['node', 'node_modules/typescript/bin/tsc', '--noEmit', '-p', 'tsconfig.json']
+
+M86_CHECK types-repaired exit=0 seconds=16.63 timeout=False
+
+M86_START native ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledReasonEvidence.test.ts', '-t', 'M86 native', '--maxWorkers=1', '--minWorkers=1']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledReasonEvidence.test.ts (9 tests | 1 failed | 8 skipped) 102597ms
+   × M86 native: collective support joins the actual decision without double counting 102596ms
+     → expected '0902070b07040a8b03010201010bea070b8d0…' to be '0902070b07040a8b03010201010bea070b8d0…' // Object.is equality
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledReasonEvidence.test.ts > M86 native: collective support joins the actual decision without double counting
+AssertionError: expected '0902070b07040a8b03010201010bea070b8d0…' to be '0902070b07040a8b03010201010bea070b8d0…' // Object.is equality
+
+Expected: "0902070b07040a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e650b9008050a436f6d6d69746d656e740bea070b8d080b8e08050e636f6e74656e742f7461736b2d610201068204f90206000106ee01970706000106aca722df921502080300030203000aa803010101010808030406020803060602080308060208030a060208030c060208030e06020803100602080312060208070b07040a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f0b9008050a436f6d6d69746d656e740bea070b8d080b8e08050e636f6e74656e742f7461736b2d62020106060806000106000106000106060802040300030003000aa8030101010108040302060204030406020403060602040308060204"
+Received: "0902070b07040a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e650b9008050a436f6d6d69746d656e740bea070b8d080b8e08050e636f6e74656e742f7461736b2d61020106f201b50106000106ee01970706000106849a10c3930a02080300030203000aa803010101010808030406020803060602080308060208030a060208030c060208030e06020803100602080312060208070b07040a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f0b9008050a436f6d6d69746d656e740bea070b8d080b8e08050e636f6e74656e742f7461736b2d62020106060806000106000106000106060802040300030003000aa8030101010108040302060204030406020403060602040308060204"
+
+ ❯ src/test/assembledReasonEvidence.test.ts:15:47
+     13|  expect(a.produced).toHaveLength(2);expect(b.produced).toHaveLength(3)…
+     14|  expect(b.samples).toHaveLength(2);expect(typeof b.frozen[3]!=='boolea…
+     15|  expect(key(set(a.ns.map(nativeProjection)))).toBe(key(set(b.ns.map(na…
+       |                                               ^
+     16|  expect(f(b.data,2n),'permitted evidence changes native probabilities'…
+     17|  const draws=transcript(a.data);expect(draws.length,'live shared non-A…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 8 skipped (9)
+   Start at  11:19:06
+   Duration  106.69s (transform 2.52s, setup 0ms, collect 3.76s, tests 102.60s, environment 0ms, prepare 102ms)
+
+
+M86_CHECK native exit=1 seconds=107.22 timeout=False
+
+M86_DIAGNOSTIC_PLAN: native source/SEM/execution liveness passed, but same/collective nuclei differ. Existing priority basis enlarges the aggregate: expected subset-residual interaction under unchanged weighted Jaccard. Move the already planned original-producer/compiler comparison before the unchanged failing assertion and print actual coverage/base/dice/probability projections. Repeat only the identical three fixed runs; no changed inputs/gates/laws. Stop after diagnosis if the original compiler agrees. Remaining controls do not establish acceptance of a failed gate.
+
+M86_START native-diagnosis ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledReasonEvidence.test.ts', '-t', 'M86 native', '--maxWorkers=1', '--minWorkers=1']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledReasonEvidence.test.ts > M86 native: collective support joins the actual decision without double counting
+M86 ORIGINAL PASS actual producer strengths/bases/support; all-source Aggregate matches native; panel-only Aggregate17/29,d6 vs Pairwise37/61,d8 under original dice
+M86 DIAGNOSTIC {"same":{"bases":["121/181","3/8"],"dice":["8","4"],"probabilities":"07020aa503010201010a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e650201066e400aa503010201010a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f0201061240","drawCount":0,"coverage":[{"label":{"kind":"text","value":"reading1"},"role":"1","magnitude":"3/4","overlap":"0/1","effective":"3/4","atoms":1},{"label":{"kind":"text","value":"reading2"},"role":"1","magnitude":"2/3","overlap":"0/1","effective":"2/3","atoms":1},{"label":{"kind":"text","value":"primary"},"role":"1","magnitude":"3/5","overlap":"0/1","effective":"3/5","atoms":2},{"label":{"kind":"text","value":"primary"},"role":"2","magnitude":"119/800","overlap":"0/1","effective":"119/800","atoms":19},{"label":{"kind":"text","value":"primary"},"role":"1","magnitude":"3/5","overlap":"0/1","effective":"3/5","atoms":2}]},"collective":{"bases":["257/377","3/8"],"dice":["8","4"],"probabilities":"07020aa503010201010a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e650201066e400aa503010201010a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f0201061240","drawCount":0,"coverage":[{"label":{"kind":"text","value":"reading1"},"role":"1","magnitude":"3/4","overlap":"0/1","effective":"3/4","atoms":1},{"label":{"kind":"text","value":"reading2"},"role":"1","magnitude":"2/3","overlap":"0/1","effective":"2/3","atoms":1},{"label":{"kind":"text","value":"primary"},"role":"1","magnitude":"3/5","overlap":"0/1","effective":"3/5","atoms":2},{"label":{"kind":"text","value":"combined"},"role":"1","magnitude":"1/4","overlap":"1/2","effective":"1/8","atoms":2},{"label":{"kind":"text","value":"primary"},"role":"2","magnitude":"119/800","overlap":"0/1","effective":"119/800","atoms":19},{"label":{"kind":"text","value":"primary"},"role":"1","magnitude":"3/5","overlap":"0/1","effective":"3/5","atoms":2}]},"deniedProbabilities":"07020aa503010201010a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e650201062e200aa503010201010a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f0201061220","nativeProbabilitiesSame":true,"permittedChangesProbabilities":true}
+
+ ❯ src/test/assembledReasonEvidence.test.ts (9 tests | 1 failed | 8 skipped) 103575ms
+   × M86 native: collective support joins the actual decision without double counting 103574ms
+     → expected '0902070b07040a8b03010201010bea070b8d0…' to be '0902070b07040a8b03010201010bea070b8d0…' // Object.is equality
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledReasonEvidence.test.ts > M86 native: collective support joins the actual decision without double counting
+AssertionError: expected '0902070b07040a8b03010201010bea070b8d0…' to be '0902070b07040a8b03010201010bea070b8d0…' // Object.is equality
+
+Expected: "0902070b07040a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e650b9008050a436f6d6d69746d656e740bea070b8d080b8e08050e636f6e74656e742f7461736b2d610201068204f90206000106ee01970706000106aca722df921502080300030203000aa803010101010808030406020803060602080308060208030a060208030c060208030e06020803100602080312060208070b07040a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f0b9008050a436f6d6d69746d656e740bea070b8d080b8e08050e636f6e74656e742f7461736b2d62020106060806000106000106000106060802040300030003000aa8030101010108040302060204030406020403060602040308060204"
+Received: "0902070b07040a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e650b9008050a436f6d6d69746d656e740bea070b8d080b8e08050e636f6e74656e742f7461736b2d61020106f201b50106000106ee01970706000106849a10c3930a02080300030203000aa803010101010808030406020803060602080308060208030a060208030c060208030e06020803100602080312060208070b07040a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f0b9008050a436f6d6d69746d656e740bea070b8d080b8e08050e636f6e74656e742f7461736b2d62020106060806000106000106000106060802040300030003000aa8030101010108040302060204030406020403060602040308060204"
+
+ ❯ src/test/assembledReasonEvidence.test.ts:20:47
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 8 skipped (9)
+   Start at  11:22:14
+   Duration  107.65s (transform 2.50s, setup 0ms, collect 3.76s, tests 103.58s, environment 0ms, prepare 100ms)
+
+
+M86_CHECK native-diagnosis exit=1 seconds=108.16 timeout=False
+
+M86_START checkpoint-types ['node', 'node_modules/typescript/bin/tsc', '--noEmit', '-p', 'tsconfig.json']
+src/test/assembledReasonEvidence.test.ts(18,508): error TS2352: Conversion of type 'boolean | { readonly kind: "unsigned"; readonly value: bigint; } | { readonly kind: "signed"; readonly value: bigint; } | { readonly kind: "bytes"; readonly value: Uint8Array<ArrayBufferLike>; } | ... 6 more ... | { ...; }' to type '{ entries: unknown[]; }' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Property 'entries' is missing in type '{ readonly kind: "typedIdentifier"; readonly namespaceId: bigint; readonly payload: CanonicalValue; }' but required in type '{ entries: unknown[]; }'.
+
+M86_CHECK checkpoint-types exit=2 seconds=16.59 timeout=False
+
+M86_CHECKPOINT_REPAIR: diagnostic map-size assertion used a mutable array cast. Replace with a strict canonical map kind check; diagnostic semantics unchanged, no behavioral rerun.
+
+M86_START checkpoint-types-repaired ['node', 'node_modules/typescript/bin/tsc', '--noEmit', '-p', 'tsconfig.json']
+
+M86_CHECK checkpoint-types-repaired exit=0 seconds=16.44 timeout=False
+
+M86_START checkpoint-boundaries ['node', 'scripts/check-reference-boundary.mjs']
+Reference boundary check passed.
+
+M86_CHECK checkpoint-boundaries exit=0 seconds=2.46 timeout=False
+
+M86_START checkpoint-research ['node', 'scripts/check-research-obligations.mjs']
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4319}
+
+M86_CHECK checkpoint-research exit=0 seconds=3.38 timeout=False
+
+M86_START checkpoint-size ['npm.cmd', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+M86_CHECK checkpoint-size exit=0 seconds=0.74 timeout=False
+
+M86_START amendment-size ['npm.cmd', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+M86_CHECK amendment-size exit=0 seconds=1.16 timeout=False
+
+M86_START coverage-types ['node', 'node_modules/typescript/bin/tsc', '--noEmit', '-p', 'tsconfig.json']
+src/assembled/reasons.ts(89,24): error TS2367: This comparison appears to be unintentional because the types 'CanonicalValue[]' and 'string' have no overlap.
+
+M86_CHECK coverage-types exit=2 seconds=17.32 timeout=False
+
+M86_REPAIR: type check caught new law parameter shadowed by existing coverage-witness array. Rename parameter coverageLaw; no behavioral run occurred or gates changed.
+
+M86_START coverage-types-repaired ['node', 'node_modules/typescript/bin/tsc', '--noEmit', '-p', 'tsconfig.json']
+
+M86_CHECK coverage-types-repaired exit=0 seconds=16.59 timeout=False
+
+M86_START coverage-native ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledReasonEvidence.test.ts', '-t', 'M86 native', '--maxWorkers=1', '--minWorkers=1']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledReasonEvidence.test.ts > M86 native: collective support joins the actual decision without double counting
+M86 ORIGINAL PASS actual producer strengths/bases/support; all-source Aggregate matches native; panel-only Aggregate17/29,d6 vs Pairwise37/61,d8 under original dice
+
+stdout | src/test/assembledReasonEvidence.test.ts > M86 native: collective support joins the actual decision without double counting
+M86 NATIVE PASS same/collective probabilities equal; independent permitted evidence changes probabilities; automatic zero draws; matched0.76 source bytes retain residual1/8; candidate0.77 residual0; denied agrees with retained0.75 probabilities
+
+ ✓ src/test/assembledReasonEvidence.test.ts (10 tests | 9 skipped) 138806ms
+   ✓ M86 native: collective support joins the actual decision without double counting 138806ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 9 skipped (10)
+   Start at  12:23:25
+   Duration  143.18s (transform 2.55s, setup 0ms, collect 3.83s, tests 138.81s, environment 0ms, prepare 288ms)
+
+
+M86_CHECK coverage-native exit=0 seconds=144.07 timeout=False
+
+M86_START coverage-controls ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledReasonEvidence.test.ts', '-t', 'M86 (privacy|persistence|admission|coverage)', '--maxWorkers=1', '--minWorkers=1']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledReasonEvidence.test.ts > M86 privacy and missing support: denied/absent/zero sources never become motivation
+M86 PRIVACY PASS hidden diagnostic unchanged cognition; absent second channel suppresses dependent descriptions; zero samples reject all three sources
+
+stdout | src/test/assembledReasonEvidence.test.ts > M86 persistence and rollback: one transaction and exact continued save
+M86 PERSISTENCE PASS repeat9/restore9->10->11->101; failure after actual source compilation rolls whole instant back
+
+stdout | src/test/assembledReasonEvidence.test.ts > M86 admission: governed descriptions and original evidence domain stay closed
+M86 ADMISSION PASS old model rejects reading input; duplicate/reserved labels and invalid channels/readings reject
+
+stdout | src/test/assembledReasonEvidence.test.ts > M86 coverage: weighted partial overlap, empty evidence and sign partitions
+M86 COMPONENT PASS weighted partial contributions3/4,1/3,1/8; empty basis overlap0; negative partition remains independent; component operands never enter a character
+
+ ✓ src/test/assembledReasonEvidence.test.ts (10 tests | 6 skipped) 216662ms
+   ✓ M86 privacy and missing support: denied/absent/zero sources never become motivation 120528ms
+   ✓ M86 persistence and rollback: one transaction and exact continued save 76844ms
+   ✓ M86 admission: governed descriptions and original evidence domain stay closed 1869ms
+   ✓ M86 coverage: weighted partial overlap, empty evidence and sign partitions 17420ms
+
+ Test Files  1 passed (1)
+      Tests  4 passed | 6 skipped (10)
+   Start at  12:26:30
+   Duration  220.76s (transform 2.52s, setup 0ms, collect 3.77s, tests 216.66s, environment 0ms, prepare 100ms)
+
+
+M86_CHECK coverage-controls exit=0 seconds=221.26 timeout=False
+
+M86_START retained-m85 ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledReasonSources.test.ts', '-t', 'M85', '--maxWorkers=1', '--minWorkers=1']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledReasonSources.test.ts (0 test)
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledReasonSources.test.ts [ src/test/assembledReasonSources.test.ts ]
+TypeError: bodyId is not a function
+ ❯ src/assembled/memory.ts:35:29
+
+ ❯ src/assembled/retainedAttribution.ts:10:31
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  no tests
+   Start at  12:30:20
+   Duration  2.41s (transform 1.38s, setup 0ms, collect 0ms, tests 0ms, environment 0ms, prepare 101ms)
+
+
+M86_CHECK retained-m85 exit=1 seconds=2.94 timeout=False
+
+M86_REPAIR: retained M85 failed during module collection (bodyId undefined), before tests. New model -> reasonEvidence -> recognition -> body -> retainedAttribution -> memory created an early initialization cycle. Remove reasonEvidence recognition import; runtime passes the exact existing BODY_OBSERVER string when constructing the handler, after module initialization. No identifier/schema/law/fixture change. Rerun retained M85 and M86 functional/continuation checks because the shared constructor changed; original budget remains.
+
+M86_START observer-types ['node', 'node_modules/typescript/bin/tsc', '--noEmit', '-p', 'tsconfig.json']
+
+M86_CHECK observer-types exit=0 seconds=16.46 timeout=False
+
+M86_START retained-m85-repaired ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledReasonSources.test.ts', '-t', 'M85', '--maxWorkers=1', '--minWorkers=1']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledReasonSources.test.ts > M85 native: duplicate descriptions carry real evidence but no extra decision weight
+M85 ORIGINAL {"aggregateNuclei":2,"perFactNuclei":4,"aggregateProb":["23/32","9/32"],"perFactProb":["1/2","1/2"],"actualCapturedSources":true}
+M85 NATIVE PASS source0.74->0.75: same strengths/nuclei/probabilities; real repeated descriptions discounted; matched natural draws=2; chosen intent reaches execution
+
+stdout | src/test/assembledReasonSources.test.ts > M85 grammar: closed descriptions, producer support and prior admission
+M85 GRAMMAR PASS closed tuples/identities/roles/projections/old admission; empty-basis repetition rejected, no invented citation
+
+stdout | src/test/assembledReasonSources.test.ts > M85 continuation and privacy: exact replay and hidden truth cannot alter source meaning
+M85 CONTINUATION/PRIVACY PASS exact repeat9/restore9->10->11->101; identical evidence/reasons/probabilities and draws under hidden diagnostic change
+
+stdout | src/test/assembledReasonSources.test.ts > M85 math: the shared compiler preserves existing Value and native strength domains
+M85 MATH PASS actual retained Value/Commitment operands and raw strength4 preserve old compilation; no authored operand entered a run
+
+ ✓ src/test/assembledReasonSources.test.ts (9 tests | 5 skipped) 219225ms
+   ✓ M85 native: duplicate descriptions carry real evidence but no extra decision weight 104971ms
+   ✓ M85 grammar: closed descriptions, producer support and prior admission 3473ms
+   ✓ M85 continuation and privacy: exact replay and hidden truth cannot alter source meaning 89832ms
+   ✓ M85 math: the shared compiler preserves existing Value and native strength domains 20948ms
+
+ Test Files  1 passed (1)
+      Tests  4 passed | 5 skipped (9)
+   Start at  12:32:00
+   Duration  223.30s (transform 2.50s, setup 0ms, collect 3.74s, tests 219.23s, environment 0ms, prepare 102ms)
+
+
+M86_CHECK retained-m85-repaired exit=0 seconds=223.80 timeout=False
+
+M86_START final-m86 ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledReasonEvidence.test.ts', '-t', 'M86', '--maxWorkers=1', '--minWorkers=1']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledReasonEvidence.test.ts > M86 native: collective support joins the actual decision without double counting
+M86 ORIGINAL PASS actual producer strengths/bases/support; all-source Aggregate matches native; panel-only Aggregate17/29,d6 vs Pairwise37/61,d8 under original dice
+
+stdout | src/test/assembledReasonEvidence.test.ts > M86 native: collective support joins the actual decision without double counting
+M86 NATIVE PASS same/collective probabilities equal; independent permitted evidence changes probabilities; automatic zero draws; matched0.76 source bytes retain residual1/8; candidate0.77 residual0; denied agrees with retained0.75 probabilities
+
+stdout | src/test/assembledReasonEvidence.test.ts > M86 privacy and missing support: denied/absent/zero sources never become motivation
+M86 PRIVACY PASS hidden diagnostic unchanged cognition; absent second channel suppresses dependent descriptions; zero samples reject all three sources
+
+stdout | src/test/assembledReasonEvidence.test.ts > M86 persistence and rollback: one transaction and exact continued save
+M86 PERSISTENCE PASS repeat9/restore9->10->11->101; failure after actual source compilation rolls whole instant back
+
+stdout | src/test/assembledReasonEvidence.test.ts > M86 admission: governed descriptions and original evidence domain stay closed
+M86 ADMISSION PASS old model rejects reading input; duplicate/reserved labels and invalid channels/readings reject
+
+stdout | src/test/assembledReasonEvidence.test.ts > M86 coverage: weighted partial overlap, empty evidence and sign partitions
+M86 COMPONENT PASS weighted partial contributions3/4,1/3,1/8; empty basis overlap0; negative partition remains independent; component operands never enter a character
+
+ ✓ src/test/assembledReasonEvidence.test.ts (10 tests | 5 skipped) 270838ms
+   ✓ M86 native: collective support joins the actual decision without double counting 137860ms
+   ✓ M86 privacy and missing support: denied/absent/zero sources never become motivation 52641ms
+   ✓ M86 persistence and rollback: one transaction and exact continued save 77114ms
+   ✓ M86 admission: governed descriptions and original evidence domain stay closed 1891ms
+   ✓ M86 coverage: weighted partial overlap, empty evidence and sign partitions 1331ms
+
+ Test Files  1 passed (1)
+      Tests  5 passed | 5 skipped (10)
+   Start at  12:35:53
+   Duration  274.94s (transform 2.51s, setup 0ms, collect 3.76s, tests 270.84s, environment 0ms, prepare 102ms)
+
+
+M86_CHECK final-m86 exit=0 seconds=275.44 timeout=False
+
+M86_START final-boundaries ['node', 'scripts/check-reference-boundary.mjs']
+Reference boundary check passed.
+
+M86_CHECK final-boundaries exit=0 seconds=2.47 timeout=False
+
+M86_START final-research ['node', 'scripts/check-research-obligations.mjs']
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4319}
+
+M86_CHECK final-research exit=0 seconds=3.48 timeout=False
+
+M86_START final-size ['npm.cmd', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+M86_CHECK final-size exit=0 seconds=0.75 timeout=False

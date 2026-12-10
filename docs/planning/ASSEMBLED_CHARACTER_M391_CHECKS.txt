@@ -1,0 +1,419 @@
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.203s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.066s
+
+COMMAND npx vitest run src/test/assembledAttributedKnowledge.test.ts -t "person391 primary" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledAttributedKnowledge.test.ts', '-t', 'person391 primary', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledAttributedKnowledge.test.ts (7 tests | 2 failed | 5 skipped) 62747ms
+   × person391 primary main 32404ms
+     → actual ordinary communication intent required: expected 1 to be 3 // Object.is equality
+   × person391 primary changed 30342ms
+     → actual ordinary communication intent required: expected 1 to be 3 // Object.is equality
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledAttributedKnowledge.test.ts > person391 primary main
+ FAIL  src/test/assembledAttributedKnowledge.test.ts > person391 primary changed
+AssertionError: actual ordinary communication intent required: expected 1 to be 3 // Object.is equality
+
+- Expected
++ Received
+
+- 3
++ 1
+
+ ❯ src/test/assembledAttributedKnowledge.test.ts:23:77
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 5 skipped (7)
+   Start at  08:45:35
+   Duration  128.65s (transform 3.60s, setup 0ms, collect 65.56s, tests 62.75s, environment 0ms, prepare 101ms)
+
+
+EXIT 1; 129.19s
+
+COMMAND npx vitest run src/test/assembledAttributedKnowledge.test.ts -t "person391 primary" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledAttributedKnowledge.test.ts', '-t', 'person391 primary', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledAttributedKnowledge.test.ts (7 tests | 2 failed | 5 skipped) 5296ms
+   × person391 primary main 3691ms
+     → strategy source time/phase/dependencies
+   × person391 primary changed 1604ms
+     → strategy source time/phase/dependencies
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledAttributedKnowledge.test.ts > person391 primary main
+ FAIL  src/test/assembledAttributedKnowledge.test.ts > person391 primary changed
+SchedulerContractError: strategy source time/phase/dependencies
+ ❯ Module.invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ src/assembled/inputs.ts:95:276
+ ❯ Module.compileCharacterInputs src/assembled/inputs.ts:95:30
+ ❯ Module.createCharacterRun src/assembled/character.ts:43:63
+ ❯ Module.start src/test/fixtures/assembledGeneralHabit.ts:36:253
+ ❯ src/test/assembledAttributedKnowledge.test.ts:18:26
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 5 skipped (7)
+   Start at  08:48:53
+   Duration  70.65s (transform 3.52s, setup 0ms, collect 65.04s, tests 5.30s, environment 0ms, prepare 99ms)
+
+
+EXIT 1; 71.182s
+
+COMMAND npx vitest run src/test/assembledAttributedKnowledge.test.ts -t "person391 primary" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledAttributedKnowledge.test.ts', '-t', 'person391 primary', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledAttributedKnowledge.test.ts (7 tests | 1 failed | 5 skipped) 71442ms
+   ✓ person391 primary main 40860ms
+   × person391 primary changed 30581ms
+     → actual reasons must be live: expected 0 to be greater than 0
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledAttributedKnowledge.test.ts > person391 primary changed
+AssertionError: actual reasons must be live: expected 0 to be greater than 0
+ ❯ src/test/assembledAttributedKnowledge.test.ts:22:236
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 1 passed | 5 skipped (7)
+   Start at  08:51:08
+   Duration  136.66s (transform 3.53s, setup 0ms, collect 64.88s, tests 71.44s, environment 0ms, prepare 98ms)
+
+
+EXIT 1; 137.209s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 24.908s
+
+COMMAND npx vitest run src/test/assembledAttributedKnowledge.test.ts -t "person391 primary" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledAttributedKnowledge.test.ts', '-t', 'person391 primary', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledAttributedKnowledge.test.ts (7 tests | 2 failed | 5 skipped) 4146ms
+   × person391 primary main 2588ms
+     → reappraisal distinct threat task/action reference
+   × person391 primary changed 1557ms
+     → reappraisal distinct threat task/action reference
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledAttributedKnowledge.test.ts > person391 primary main
+ FAIL  src/test/assembledAttributedKnowledge.test.ts > person391 primary changed
+SchedulerContractError: reappraisal distinct threat task/action reference
+ ❯ Module.invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ require src/assembled/reappraisal.ts:32:44
+ ❯ Module.compileReappraisal src/assembled/reappraisal.ts:45:72
+ ❯ Module.compileCharacterModel src/assembled/model.ts:396:39
+ ❯ Module.prepareCharacterModel src/assembled/character.ts:28:110
+ ❯ Module.start src/test/fixtures/assembledGeneralHabit.ts:36:218
+ ❯ src/test/assembledAttributedKnowledge.test.ts:18:26
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 5 skipped (7)
+   Start at  09:00:34
+   Duration  69.34s (transform 3.56s, setup 0ms, collect 64.88s, tests 4.15s, environment 0ms, prepare 102ms)
+
+
+EXIT 1; 69.894s
+
+COMMAND npx vitest run src/test/assembledAttributedKnowledge.test.ts -t "person391 primary" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledAttributedKnowledge.test.ts', '-t', 'person391 primary', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledAttributedKnowledge.test.ts (7 tests | 2 failed | 5 skipped) 3385ms
+   × person391 primary main 2024ms
+     → requires list
+   × person391 primary changed 1360ms
+     → requires list
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledAttributedKnowledge.test.ts > person391 primary main
+ FAIL  src/test/assembledAttributedKnowledge.test.ts > person391 primary changed
+SchedulerContractError: requires list
+ ❯ invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ Module.dataItems src/campaign2/canonicalData.ts:23:50
+ ❯ Module.fixture src/test/fixtures/assembledAttributedKnowledge.ts:18:80
+ ❯ src/test/assembledAttributedKnowledge.test.ts:18:10
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 5 skipped (7)
+   Start at  09:03:37
+   Duration  68.91s (transform 3.53s, setup 0ms, collect 65.21s, tests 3.38s, environment 0ms, prepare 100ms)
+
+
+EXIT 1; 69.459s
+
+COMMAND npx vitest run src/test/assembledAttributedKnowledge.test.ts -t "person391 primary" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledAttributedKnowledge.test.ts', '-t', 'person391 primary', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledAttributedKnowledge.test.ts (7 tests | 2 failed | 5 skipped) 4289ms
+   × person391 primary main 2673ms
+     → reappraisal distinct threat task/action reference
+   × person391 primary changed 1616ms
+     → reappraisal distinct threat task/action reference
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledAttributedKnowledge.test.ts > person391 primary main
+ FAIL  src/test/assembledAttributedKnowledge.test.ts > person391 primary changed
+SchedulerContractError: reappraisal distinct threat task/action reference
+ ❯ Module.invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ require src/assembled/reappraisal.ts:32:44
+ ❯ Module.compileReappraisal src/assembled/reappraisal.ts:45:72
+ ❯ Module.compileCharacterModel src/assembled/model.ts:396:39
+ ❯ Module.prepareCharacterModel src/assembled/character.ts:28:110
+ ❯ Module.start src/test/fixtures/assembledGeneralHabit.ts:36:218
+ ❯ src/test/assembledAttributedKnowledge.test.ts:18:26
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 5 skipped (7)
+   Start at  09:05:19
+   Duration  70.41s (transform 3.53s, setup 0ms, collect 65.81s, tests 4.29s, environment 0ms, prepare 99ms)
+
+
+EXIT 1; 70.949s
+
+COMMAND npx vitest run src/test/assembledAttributedKnowledge.test.ts -t "person391 primary" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledAttributedKnowledge.test.ts', '-t', 'person391 primary', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledAttributedKnowledge.test.ts (7 tests | 2 failed | 5 skipped) 4181ms
+   × person391 primary main 2631ms
+     → reward action/task/habit association
+   × person391 primary changed 1550ms
+     → reward action/task/habit association
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledAttributedKnowledge.test.ts > person391 primary main
+ FAIL  src/test/assembledAttributedKnowledge.test.ts > person391 primary changed
+SchedulerContractError: reward action/task/habit association
+ ❯ Module.invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ Module.compileCharacterModel src/assembled/model.ts:419:285
+ ❯ Module.prepareCharacterModel src/assembled/character.ts:28:110
+ ❯ Module.start src/test/fixtures/assembledGeneralHabit.ts:36:218
+ ❯ src/test/assembledAttributedKnowledge.test.ts:18:26
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 5 skipped (7)
+   Start at  09:07:25
+   Duration  69.13s (transform 3.54s, setup 0ms, collect 64.63s, tests 4.18s, environment 0ms, prepare 99ms)
+
+
+EXIT 1; 69.666s
+
+COMMAND npx vitest run src/test/assembledAttributedKnowledge.test.ts -t "person391 primary" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledAttributedKnowledge.test.ts', '-t', 'person391 primary', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledAttributedKnowledge.test.ts (7 tests | 2 failed | 5 skipped) 4216ms
+   × person391 primary main 2658ms
+     → person knowledge disclosure action
+   × person391 primary changed 1557ms
+     → person knowledge disclosure action
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledAttributedKnowledge.test.ts > person391 primary main
+ FAIL  src/test/assembledAttributedKnowledge.test.ts > person391 primary changed
+SchedulerContractError: person knowledge disclosure action
+ ❯ Module.invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ Module.compileCharacterModel src/assembled/model.ts:428:524
+ ❯ Module.prepareCharacterModel src/assembled/character.ts:28:110
+ ❯ Module.start src/test/fixtures/assembledGeneralHabit.ts:36:218
+ ❯ src/test/assembledAttributedKnowledge.test.ts:18:26
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 5 skipped (7)
+   Start at  09:10:27
+   Duration  69.76s (transform 3.53s, setup 0ms, collect 65.23s, tests 4.22s, environment 0ms, prepare 100ms)
+
+
+EXIT 1; 70.309s
+
+COMMAND npx vitest run src/test/assembledAttributedKnowledge.test.ts -t "person391 primary" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledAttributedKnowledge.test.ts', '-t', 'person391 primary', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledAttributedKnowledge.test.ts (7 tests | 1 failed | 5 skipped) 73530ms
+   ✓ person391 primary main 41947ms
+   × person391 primary changed 31582ms
+     → actual reasons must be live: expected 0 to be greater than 0
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledAttributedKnowledge.test.ts > person391 primary changed
+AssertionError: actual reasons must be live: expected 0 to be greater than 0
+ ❯ src/test/assembledAttributedKnowledge.test.ts:22:236
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 1 passed | 5 skipped (7)
+   Start at  09:12:42
+   Duration  139.77s (transform 3.52s, setup 0ms, collect 65.91s, tests 73.53s, environment 0ms, prepare 100ms)
+
+
+EXIT 1; 140.323s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.007s
+
+COMMAND npx vitest run src/test/assembledAttributedKnowledge.test.ts src/test/assembledAttributedCorrespondence.test.ts -t "person391 (primary|exact)" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledAttributedKnowledge.test.ts', 'src/test/assembledAttributedCorrespondence.test.ts', '-t', 'person391 (primary|exact)', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledAttributedKnowledge.test.ts (21 tests | 19 skipped) 84141ms
+   ✓ person391 primary main 43463ms
+   ✓ person391 primary changed 40677ms
+ ✓ src/test/assembledAttributedCorrespondence.test.ts (1 test) 663ms
+   ✓ person391 exact attributed correspondence 663ms
+
+ Test Files  2 passed (2)
+      Tests  3 passed | 19 skipped (22)
+   Start at  09:17:00
+   Duration  153.37s (transform 3.55s, setup 0ms, collect 67.97s, tests 84.80s, environment 0ms, prepare 194ms)
+
+
+EXIT 0; 153.894s
+
+COMMAND npx vitest run src/test/assembledAttributedKnowledge.test.ts -t "person391 (control|privacy)" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledAttributedKnowledge.test.ts', '-t', 'person391 (control|privacy)', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledAttributedKnowledge.test.ts (21 tests | 8 skipped) 470041ms
+   ✓ person391 control unknown 44822ms
+   ✓ person391 control ignorance 38028ms
+   ✓ person391 control ownUnknown 38087ms
+   ✓ person391 control ownFalse 37801ms
+   ✓ person391 control failed 38018ms
+   ✓ person391 control denied 38159ms
+   ✓ person391 control hiddenTruth 38005ms
+   ✓ person391 control hiddenTarget 38012ms
+   ✓ person391 control changedFailed 37728ms
+   ✓ person391 control targetAbsent 37893ms
+   ✓ person391 control deniedOwnChange 37941ms
+   ✓ person391 control noNewReport 38315ms
+   ✓ person391 privacy and probability 7229ms
+
+ Test Files  1 passed (1)
+      Tests  13 passed | 8 skipped (21)
+   Start at  09:19:49
+   Duration  535.80s (transform 3.53s, setup 0ms, collect 65.38s, tests 470.04s, environment 0ms, prepare 98ms)
+
+
+EXIT 0; 536.328s
+
+COMMAND npm run check:boundaries
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.099s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4449}
+
+EXIT 0; 3.776s
+
+COMMAND npm run check:git-size
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.775s

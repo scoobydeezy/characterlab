@@ -1,0 +1,45 @@
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledSkillCurrentAcceptance.test.ts", "-t", "^acceptance355", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledSkillCurrentAcceptance.test.ts > acceptance355 current Family12.8 all-eight-clause receipt and preservation
+M355 current Family12.8 ACCEPTED: eight clauses,40 saves,16899 trace rows,52 originals/20 native histories.
+
+ ✓ src/test/assembledSkillCurrentAcceptance.test.ts > acceptance355 current Family12.8 all-eight-clause receipt and preservation 940ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  08:08:25
+   Duration  1.26s (transform 31ms, setup 0ms, collect 32ms, tests 941ms, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 1.758s
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.291s
+
+Preservation/integrity PASS; archives added=[]
+EXIT 0; 0.134s
+
+$ node scripts/check-reference-boundary.mjs
+Reference boundary check passed.
+
+EXIT 0; 3.542s
+
+$ node scripts/check-research-obligations.mjs
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.421s
+
+$ git diff --cached --check
+
+EXIT 0; 0.040s
+
+$ node scripts/check-git-file-sizes.mjs
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.347s
+
+PASS types/behavior, preservation, boundaries/research and staged checks. Verification 33.533s +30s closing = 63.533s/300; longest 24.291s/120.

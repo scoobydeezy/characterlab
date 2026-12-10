@@ -529,3 +529,7 @@ Values native closure (2026-10-04): VER-C3-VALUES-PUBLIC-001 qualifies the bound
 Records1520..1529/schema1 permanently allocated by VALUES_INTEGRATION_PUBLIC_ALLOCATION_TABLE.json under values-integration-public/0.1-candidate. Four disjoint writers, existing1516/1517 Value roots preserved; Refold omits1517. No namespace allocation. Counters1529/10; qualification remains OPEN.
 
 Values integrated native closure: VER-C3-VALUES-INTEGRATION-001; records1520..1529 unchanged; counters1529/0.
+
+M398 assembled0.178: receiving-local EvidenceAtom399/3 carries VariantTag4 and
+complete safe SELF_OBS evidence; no new type/namespace allocation or counter.
+See ASSEMBLED_SELF_MOTIVATION_CONTRACT.md;399/1 and399/2 remain unchanged.

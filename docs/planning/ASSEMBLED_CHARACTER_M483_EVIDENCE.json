@@ -1,0 +1,2998 @@
+{
+  "candidate": "0.186",
+  "production": "063bdd726b",
+  "plan": "1681e4d2",
+  "restore-8": {
+    "pass": true,
+    "checkpoint": "dfe823d2f1a6f5927e9b3f7d1cdcde70d4d4b8e9aef256afd94c5b30b538335f",
+    "suffixes": 26,
+    "terminal": "39330803eb4ab21ed49f3744604c72cce61edb971bc947ed9b93ccce17370de5"
+  },
+  "restore-11": {
+    "pass": true,
+    "checkpoint": "f558d028e01ca7daa2e918dcbad55bfaed922409fe7cba1f101860f126467944",
+    "suffixes": 23,
+    "terminal": "39330803eb4ab21ed49f3744604c72cce61edb971bc947ed9b93ccce17370de5"
+  },
+  "actualWorld": {
+    "pass": true,
+    "rows": [
+      {
+        "at": 9,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "at": 10,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "at": 11,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "2/5"
+      },
+      {
+        "at": 12,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "2/5",
+        "after": "1/2"
+      },
+      {
+        "at": 13,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/2",
+        "after": "4/7"
+      },
+      {
+        "at": 14,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "4/7",
+        "after": "5/8"
+      },
+      {
+        "at": 15,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "5/8",
+        "after": "5/8"
+      },
+      {
+        "at": 16,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "5/8",
+        "after": "5/8"
+      }
+    ],
+    "diagnosticIsWorldOutput": true
+  },
+  "restore-16": {
+    "pass": true,
+    "checkpoint": "fd84784257766f91f9154a188107403ff717ddc14cd9080dcff9cd67c0657b28",
+    "suffixes": 18,
+    "terminal": "39330803eb4ab21ed49f3744604c72cce61edb971bc947ed9b93ccce17370de5"
+  },
+  "rollback": {
+    "pass": true,
+    "afterMutation": true,
+    "clockStateOutputTraceUnchanged": true,
+    "faultedSaveRejected": true,
+    "snapshotIsolated": true,
+    "checkpoint": {
+      "sha256": "9a16df01b6d0784bc37aa9562a090c22a4f1d4407ac27a6b2da24dcf8a7833c8",
+      "length": 379304,
+      "deflateBase64": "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"
+    },
+    "completeContinuation": true
+  },
+  "completeCohort": {
+    "pass": true,
+    "rows": [
+      {
+        "name": "main",
+        "seed": 0,
+        "sequence": "BBAAAABB",
+        "costly": 4,
+        "finalMean": "5/8",
+        "modes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "effective": [
+          "0/1",
+          "0/1",
+          "1/1",
+          "1/1",
+          "1/1",
+          "1/1",
+          "0/1",
+          "0/1"
+        ],
+        "analytical": [
+          "0/1",
+          "0/1",
+          "377/432",
+          "377/432",
+          "73/96",
+          "73/96",
+          "0/1",
+          "0/1"
+        ],
+        "terminal": "39330803eb4ab21ed49f3744604c72cce61edb971bc947ed9b93ccce17370de5"
+      },
+      {
+        "name": "noLoad",
+        "seed": 0,
+        "sequence": "BBBBBBBB",
+        "costly": 0,
+        "finalMean": "1/4",
+        "modes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "effective": [
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1"
+        ],
+        "analytical": [
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1"
+        ],
+        "terminal": "5936fdd36c17a035b98afe227deab70ad9bfe586a78298f3b9e48cb868b62ebc"
+      },
+      {
+        "name": "withheld",
+        "seed": 0,
+        "sequence": "BBAAAABB",
+        "costly": 4,
+        "finalMean": "1/4",
+        "modes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "effective": [
+          "0/1",
+          "0/1",
+          "1/1",
+          "1/1",
+          "1/1",
+          "1/1",
+          "0/1",
+          "0/1"
+        ],
+        "analytical": [
+          "0/1",
+          "0/1",
+          "377/432",
+          "377/432",
+          "377/432",
+          "377/432",
+          "0/1",
+          "0/1"
+        ],
+        "terminal": "2fb2fb69c4866b85f6a8fe5c85a3d02dd374aededab0d146baa6b8e5a5c5e537"
+      },
+      {
+        "name": "main",
+        "seed": 1,
+        "sequence": "BBAAAABB",
+        "costly": 4,
+        "finalMean": "5/8",
+        "modes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "effective": [
+          "0/1",
+          "0/1",
+          "1/1",
+          "1/1",
+          "1/1",
+          "1/1",
+          "0/1",
+          "0/1"
+        ],
+        "analytical": [
+          "0/1",
+          "0/1",
+          "377/432",
+          "377/432",
+          "73/96",
+          "73/96",
+          "0/1",
+          "0/1"
+        ],
+        "terminal": "b85daa51d7a21ad2913ba53d67d8ef3d8a185d45313e023fb9998fdcc4f64237"
+      },
+      {
+        "name": "noLoad",
+        "seed": 1,
+        "sequence": "BBBBBBBB",
+        "costly": 0,
+        "finalMean": "1/4",
+        "modes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "effective": [
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1"
+        ],
+        "analytical": [
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1"
+        ],
+        "terminal": "2b21443804f969bb1c35072be35282c39a5f85ac3eca46b812215ac58e28bdfe"
+      },
+      {
+        "name": "withheld",
+        "seed": 1,
+        "sequence": "BBAAAABB",
+        "costly": 4,
+        "finalMean": "1/4",
+        "modes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "effective": [
+          "0/1",
+          "0/1",
+          "1/1",
+          "1/1",
+          "1/1",
+          "1/1",
+          "0/1",
+          "0/1"
+        ],
+        "analytical": [
+          "0/1",
+          "0/1",
+          "377/432",
+          "377/432",
+          "377/432",
+          "377/432",
+          "0/1",
+          "0/1"
+        ],
+        "terminal": "9498dae0e90b988509e47ec28bb662517fc58077b6861a05dda9c97577ef00d2"
+      },
+      {
+        "name": "main",
+        "seed": 2,
+        "sequence": "BBAAAABB",
+        "costly": 4,
+        "finalMean": "5/8",
+        "modes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "effective": [
+          "0/1",
+          "0/1",
+          "1/1",
+          "1/1",
+          "1/1",
+          "1/1",
+          "0/1",
+          "0/1"
+        ],
+        "analytical": [
+          "0/1",
+          "0/1",
+          "377/432",
+          "377/432",
+          "73/96",
+          "73/96",
+          "0/1",
+          "0/1"
+        ],
+        "terminal": "485086046efcc2e96fdcc1dd8a8ceb095f71161fc1c7e51200bdf3717f27355f"
+      },
+      {
+        "name": "noLoad",
+        "seed": 2,
+        "sequence": "BBBBBBBB",
+        "costly": 0,
+        "finalMean": "1/4",
+        "modes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "effective": [
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1"
+        ],
+        "analytical": [
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1"
+        ],
+        "terminal": "8924230418c125339a8cadf7672dff749d2de2f2f4e6399c662bec13a4bea432"
+      },
+      {
+        "name": "withheld",
+        "seed": 2,
+        "sequence": "BBAAAABB",
+        "costly": 4,
+        "finalMean": "1/4",
+        "modes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "effective": [
+          "0/1",
+          "0/1",
+          "1/1",
+          "1/1",
+          "1/1",
+          "1/1",
+          "0/1",
+          "0/1"
+        ],
+        "analytical": [
+          "0/1",
+          "0/1",
+          "377/432",
+          "377/432",
+          "377/432",
+          "377/432",
+          "0/1",
+          "0/1"
+        ],
+        "terminal": "25357483b73595d6d8522485683de614b9fed1330edf407552d9be09b306cf4e"
+      },
+      {
+        "name": "main",
+        "seed": 3,
+        "sequence": "BBAAAABB",
+        "costly": 4,
+        "finalMean": "5/8",
+        "modes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "effective": [
+          "0/1",
+          "0/1",
+          "1/1",
+          "1/1",
+          "1/1",
+          "1/1",
+          "0/1",
+          "0/1"
+        ],
+        "analytical": [
+          "0/1",
+          "0/1",
+          "377/432",
+          "377/432",
+          "73/96",
+          "73/96",
+          "0/1",
+          "0/1"
+        ],
+        "terminal": "5553082942a97de044611fcb88a98c0bff97c75e11f3f7f5d93c2b06daae7d2f"
+      },
+      {
+        "name": "noLoad",
+        "seed": 3,
+        "sequence": "BBBBBBBB",
+        "costly": 0,
+        "finalMean": "1/4",
+        "modes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "effective": [
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1"
+        ],
+        "analytical": [
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1"
+        ],
+        "terminal": "88821eb8086870e353ad0360a2f04727c341e5e7755a3b6883d7e21f648a5897"
+      },
+      {
+        "name": "withheld",
+        "seed": 3,
+        "sequence": "BBAAAABB",
+        "costly": 4,
+        "finalMean": "1/4",
+        "modes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "effective": [
+          "0/1",
+          "0/1",
+          "1/1",
+          "1/1",
+          "1/1",
+          "1/1",
+          "0/1",
+          "0/1"
+        ],
+        "analytical": [
+          "0/1",
+          "0/1",
+          "377/432",
+          "377/432",
+          "377/432",
+          "377/432",
+          "0/1",
+          "0/1"
+        ],
+        "terminal": "36d0893f08cc48c686ad1610dc9ae20a2ef772039ee9c9792470efc3ba40e149"
+      },
+      {
+        "name": "main",
+        "seed": 4,
+        "sequence": "BBAAAABB",
+        "costly": 4,
+        "finalMean": "5/8",
+        "modes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "effective": [
+          "0/1",
+          "0/1",
+          "1/1",
+          "1/1",
+          "1/1",
+          "1/1",
+          "0/1",
+          "0/1"
+        ],
+        "analytical": [
+          "0/1",
+          "0/1",
+          "377/432",
+          "377/432",
+          "73/96",
+          "73/96",
+          "0/1",
+          "0/1"
+        ],
+        "terminal": "261f6e199ad77003e33275fea56665e73899c057e8fdbbbdfd9fb0956db8ffd3"
+      },
+      {
+        "name": "noLoad",
+        "seed": 4,
+        "sequence": "BBBBBBBB",
+        "costly": 0,
+        "finalMean": "1/4",
+        "modes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "effective": [
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1"
+        ],
+        "analytical": [
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1"
+        ],
+        "terminal": "50e9cfa40790fd7fae91f8ae7f1d35e3518484d011ca9f24e74e495718c3feb4"
+      },
+      {
+        "name": "withheld",
+        "seed": 4,
+        "sequence": "BBAAAABB",
+        "costly": 4,
+        "finalMean": "1/4",
+        "modes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "effective": [
+          "0/1",
+          "0/1",
+          "1/1",
+          "1/1",
+          "1/1",
+          "1/1",
+          "0/1",
+          "0/1"
+        ],
+        "analytical": [
+          "0/1",
+          "0/1",
+          "377/432",
+          "377/432",
+          "377/432",
+          "377/432",
+          "0/1",
+          "0/1"
+        ],
+        "terminal": "fe2c0237449ab44cfc2c19e4c3df226f18d55768192145827f438e1ef9c61d1a"
+      },
+      {
+        "name": "main",
+        "seed": 5,
+        "sequence": "BBAAAABB",
+        "costly": 4,
+        "finalMean": "5/8",
+        "modes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "effective": [
+          "0/1",
+          "0/1",
+          "1/1",
+          "1/1",
+          "1/1",
+          "1/1",
+          "0/1",
+          "0/1"
+        ],
+        "analytical": [
+          "0/1",
+          "0/1",
+          "377/432",
+          "377/432",
+          "73/96",
+          "73/96",
+          "0/1",
+          "0/1"
+        ],
+        "terminal": "184988e4977794817162a1e97bb2bbab919b100a7acbcc480650b9c69cd95391"
+      },
+      {
+        "name": "noLoad",
+        "seed": 5,
+        "sequence": "BBBBBBBB",
+        "costly": 0,
+        "finalMean": "1/4",
+        "modes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "effective": [
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1"
+        ],
+        "analytical": [
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1"
+        ],
+        "terminal": "6b97585e49aaee647e6571df505c4687602911c2aa59bdda1541dc0d886a06a0"
+      },
+      {
+        "name": "withheld",
+        "seed": 5,
+        "sequence": "BBAAAABB",
+        "costly": 4,
+        "finalMean": "1/4",
+        "modes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "effective": [
+          "0/1",
+          "0/1",
+          "1/1",
+          "1/1",
+          "1/1",
+          "1/1",
+          "0/1",
+          "0/1"
+        ],
+        "analytical": [
+          "0/1",
+          "0/1",
+          "377/432",
+          "377/432",
+          "377/432",
+          "377/432",
+          "0/1",
+          "0/1"
+        ],
+        "terminal": "3ff52ae1d9ace4f7f7c05996517841acd13c28ee316f2fc840424fef4914a507"
+      },
+      {
+        "name": "main",
+        "seed": 6,
+        "sequence": "BBAAAABB",
+        "costly": 4,
+        "finalMean": "5/8",
+        "modes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "effective": [
+          "0/1",
+          "0/1",
+          "1/1",
+          "1/1",
+          "1/1",
+          "1/1",
+          "0/1",
+          "0/1"
+        ],
+        "analytical": [
+          "0/1",
+          "0/1",
+          "377/432",
+          "377/432",
+          "73/96",
+          "73/96",
+          "0/1",
+          "0/1"
+        ],
+        "terminal": "0a8197f3d4ae04648a12093e0c38871725409cee2d80ce70c34f68755ec4ed67"
+      },
+      {
+        "name": "noLoad",
+        "seed": 6,
+        "sequence": "BBBBBBBB",
+        "costly": 0,
+        "finalMean": "1/4",
+        "modes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "effective": [
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1"
+        ],
+        "analytical": [
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1"
+        ],
+        "terminal": "bdb58dab763ea5887f32f2df4e8817e7f34858354bc1a9b7654948af9927f710"
+      },
+      {
+        "name": "withheld",
+        "seed": 6,
+        "sequence": "BBAAAABB",
+        "costly": 4,
+        "finalMean": "1/4",
+        "modes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "effective": [
+          "0/1",
+          "0/1",
+          "1/1",
+          "1/1",
+          "1/1",
+          "1/1",
+          "0/1",
+          "0/1"
+        ],
+        "analytical": [
+          "0/1",
+          "0/1",
+          "377/432",
+          "377/432",
+          "377/432",
+          "377/432",
+          "0/1",
+          "0/1"
+        ],
+        "terminal": "38dbd965be792a740d38b1ca94d505526c084b0157423ea34db79a0dc752c33d"
+      },
+      {
+        "name": "main",
+        "seed": 7,
+        "sequence": "BBAAAABB",
+        "costly": 4,
+        "finalMean": "5/8",
+        "modes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "effective": [
+          "0/1",
+          "0/1",
+          "1/1",
+          "1/1",
+          "1/1",
+          "1/1",
+          "0/1",
+          "0/1"
+        ],
+        "analytical": [
+          "0/1",
+          "0/1",
+          "377/432",
+          "377/432",
+          "73/96",
+          "73/96",
+          "0/1",
+          "0/1"
+        ],
+        "terminal": "94a504929c5faa3736de28b622407a98aeb4295f767163d9d5e0fccf22f9eec1"
+      },
+      {
+        "name": "noLoad",
+        "seed": 7,
+        "sequence": "BBBBBBBB",
+        "costly": 0,
+        "finalMean": "1/4",
+        "modes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "effective": [
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1"
+        ],
+        "analytical": [
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1"
+        ],
+        "terminal": "f165bd66bfeef5cb33e0f1e40a360221c7f7307270c8b85a8cb5cf2d78f5e65b"
+      },
+      {
+        "name": "withheld",
+        "seed": 7,
+        "sequence": "BBAAAABB",
+        "costly": 4,
+        "finalMean": "1/4",
+        "modes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "effective": [
+          "0/1",
+          "0/1",
+          "1/1",
+          "1/1",
+          "1/1",
+          "1/1",
+          "0/1",
+          "0/1"
+        ],
+        "analytical": [
+          "0/1",
+          "0/1",
+          "377/432",
+          "377/432",
+          "377/432",
+          "377/432",
+          "0/1",
+          "0/1"
+        ],
+        "terminal": "7fa8766510bb95b22bf1b7312792e36a582e1a48f86c538aec80cab2325af73e"
+      }
+    ],
+    "worldRows": [
+      {
+        "name": "main",
+        "seed": 0,
+        "at": 9,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "main",
+        "seed": 0,
+        "at": 10,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "main",
+        "seed": 0,
+        "at": 11,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "2/5"
+      },
+      {
+        "name": "main",
+        "seed": 0,
+        "at": 12,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "2/5",
+        "after": "1/2"
+      },
+      {
+        "name": "main",
+        "seed": 0,
+        "at": 13,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/2",
+        "after": "4/7"
+      },
+      {
+        "name": "main",
+        "seed": 0,
+        "at": 14,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "4/7",
+        "after": "5/8"
+      },
+      {
+        "name": "main",
+        "seed": 0,
+        "at": 15,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "5/8",
+        "after": "5/8"
+      },
+      {
+        "name": "main",
+        "seed": 0,
+        "at": 16,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "5/8",
+        "after": "5/8"
+      },
+      {
+        "name": "noLoad",
+        "seed": 0,
+        "at": 9,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 0,
+        "at": 10,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 0,
+        "at": 11,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 0,
+        "at": 12,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 0,
+        "at": 13,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 0,
+        "at": 14,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 0,
+        "at": 15,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 0,
+        "at": 16,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 0,
+        "at": 9,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 0,
+        "at": 10,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 0,
+        "at": 11,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 0,
+        "at": 12,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 0,
+        "at": 13,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 0,
+        "at": 14,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 0,
+        "at": 15,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 0,
+        "at": 16,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "main",
+        "seed": 1,
+        "at": 9,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "main",
+        "seed": 1,
+        "at": 10,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "main",
+        "seed": 1,
+        "at": 11,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "2/5"
+      },
+      {
+        "name": "main",
+        "seed": 1,
+        "at": 12,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "2/5",
+        "after": "1/2"
+      },
+      {
+        "name": "main",
+        "seed": 1,
+        "at": 13,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/2",
+        "after": "4/7"
+      },
+      {
+        "name": "main",
+        "seed": 1,
+        "at": 14,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "4/7",
+        "after": "5/8"
+      },
+      {
+        "name": "main",
+        "seed": 1,
+        "at": 15,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "5/8",
+        "after": "5/8"
+      },
+      {
+        "name": "main",
+        "seed": 1,
+        "at": 16,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "5/8",
+        "after": "5/8"
+      },
+      {
+        "name": "noLoad",
+        "seed": 1,
+        "at": 9,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 1,
+        "at": 10,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 1,
+        "at": 11,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 1,
+        "at": 12,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 1,
+        "at": 13,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 1,
+        "at": 14,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 1,
+        "at": 15,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 1,
+        "at": 16,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 1,
+        "at": 9,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 1,
+        "at": 10,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 1,
+        "at": 11,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 1,
+        "at": 12,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 1,
+        "at": 13,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 1,
+        "at": 14,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 1,
+        "at": 15,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 1,
+        "at": 16,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "main",
+        "seed": 2,
+        "at": 9,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "main",
+        "seed": 2,
+        "at": 10,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "main",
+        "seed": 2,
+        "at": 11,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "2/5"
+      },
+      {
+        "name": "main",
+        "seed": 2,
+        "at": 12,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "2/5",
+        "after": "1/2"
+      },
+      {
+        "name": "main",
+        "seed": 2,
+        "at": 13,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/2",
+        "after": "4/7"
+      },
+      {
+        "name": "main",
+        "seed": 2,
+        "at": 14,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "4/7",
+        "after": "5/8"
+      },
+      {
+        "name": "main",
+        "seed": 2,
+        "at": 15,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "5/8",
+        "after": "5/8"
+      },
+      {
+        "name": "main",
+        "seed": 2,
+        "at": 16,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "5/8",
+        "after": "5/8"
+      },
+      {
+        "name": "noLoad",
+        "seed": 2,
+        "at": 9,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 2,
+        "at": 10,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 2,
+        "at": 11,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 2,
+        "at": 12,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 2,
+        "at": 13,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 2,
+        "at": 14,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 2,
+        "at": 15,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 2,
+        "at": 16,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 2,
+        "at": 9,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 2,
+        "at": 10,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 2,
+        "at": 11,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 2,
+        "at": 12,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 2,
+        "at": 13,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 2,
+        "at": 14,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 2,
+        "at": 15,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 2,
+        "at": 16,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "main",
+        "seed": 3,
+        "at": 9,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "main",
+        "seed": 3,
+        "at": 10,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "main",
+        "seed": 3,
+        "at": 11,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "2/5"
+      },
+      {
+        "name": "main",
+        "seed": 3,
+        "at": 12,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "2/5",
+        "after": "1/2"
+      },
+      {
+        "name": "main",
+        "seed": 3,
+        "at": 13,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/2",
+        "after": "4/7"
+      },
+      {
+        "name": "main",
+        "seed": 3,
+        "at": 14,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "4/7",
+        "after": "5/8"
+      },
+      {
+        "name": "main",
+        "seed": 3,
+        "at": 15,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "5/8",
+        "after": "5/8"
+      },
+      {
+        "name": "main",
+        "seed": 3,
+        "at": 16,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "5/8",
+        "after": "5/8"
+      },
+      {
+        "name": "noLoad",
+        "seed": 3,
+        "at": 9,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 3,
+        "at": 10,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 3,
+        "at": 11,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 3,
+        "at": 12,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 3,
+        "at": 13,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 3,
+        "at": 14,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 3,
+        "at": 15,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 3,
+        "at": 16,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 3,
+        "at": 9,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 3,
+        "at": 10,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 3,
+        "at": 11,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 3,
+        "at": 12,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 3,
+        "at": 13,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 3,
+        "at": 14,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 3,
+        "at": 15,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 3,
+        "at": 16,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "main",
+        "seed": 4,
+        "at": 9,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "main",
+        "seed": 4,
+        "at": 10,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "main",
+        "seed": 4,
+        "at": 11,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "2/5"
+      },
+      {
+        "name": "main",
+        "seed": 4,
+        "at": 12,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "2/5",
+        "after": "1/2"
+      },
+      {
+        "name": "main",
+        "seed": 4,
+        "at": 13,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/2",
+        "after": "4/7"
+      },
+      {
+        "name": "main",
+        "seed": 4,
+        "at": 14,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "4/7",
+        "after": "5/8"
+      },
+      {
+        "name": "main",
+        "seed": 4,
+        "at": 15,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "5/8",
+        "after": "5/8"
+      },
+      {
+        "name": "main",
+        "seed": 4,
+        "at": 16,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "5/8",
+        "after": "5/8"
+      },
+      {
+        "name": "noLoad",
+        "seed": 4,
+        "at": 9,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 4,
+        "at": 10,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 4,
+        "at": 11,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 4,
+        "at": 12,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 4,
+        "at": 13,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 4,
+        "at": 14,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 4,
+        "at": 15,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 4,
+        "at": 16,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 4,
+        "at": 9,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 4,
+        "at": 10,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 4,
+        "at": 11,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 4,
+        "at": 12,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 4,
+        "at": 13,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 4,
+        "at": 14,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 4,
+        "at": 15,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 4,
+        "at": 16,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "main",
+        "seed": 5,
+        "at": 9,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "main",
+        "seed": 5,
+        "at": 10,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "main",
+        "seed": 5,
+        "at": 11,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "2/5"
+      },
+      {
+        "name": "main",
+        "seed": 5,
+        "at": 12,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "2/5",
+        "after": "1/2"
+      },
+      {
+        "name": "main",
+        "seed": 5,
+        "at": 13,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/2",
+        "after": "4/7"
+      },
+      {
+        "name": "main",
+        "seed": 5,
+        "at": 14,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "4/7",
+        "after": "5/8"
+      },
+      {
+        "name": "main",
+        "seed": 5,
+        "at": 15,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "5/8",
+        "after": "5/8"
+      },
+      {
+        "name": "main",
+        "seed": 5,
+        "at": 16,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "5/8",
+        "after": "5/8"
+      },
+      {
+        "name": "noLoad",
+        "seed": 5,
+        "at": 9,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 5,
+        "at": 10,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 5,
+        "at": 11,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 5,
+        "at": 12,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 5,
+        "at": 13,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 5,
+        "at": 14,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 5,
+        "at": 15,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 5,
+        "at": 16,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 5,
+        "at": 9,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 5,
+        "at": 10,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 5,
+        "at": 11,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 5,
+        "at": 12,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 5,
+        "at": 13,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 5,
+        "at": 14,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 5,
+        "at": 15,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 5,
+        "at": 16,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "main",
+        "seed": 6,
+        "at": 9,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "main",
+        "seed": 6,
+        "at": 10,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "main",
+        "seed": 6,
+        "at": 11,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "2/5"
+      },
+      {
+        "name": "main",
+        "seed": 6,
+        "at": 12,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "2/5",
+        "after": "1/2"
+      },
+      {
+        "name": "main",
+        "seed": 6,
+        "at": 13,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/2",
+        "after": "4/7"
+      },
+      {
+        "name": "main",
+        "seed": 6,
+        "at": 14,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "4/7",
+        "after": "5/8"
+      },
+      {
+        "name": "main",
+        "seed": 6,
+        "at": 15,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "5/8",
+        "after": "5/8"
+      },
+      {
+        "name": "main",
+        "seed": 6,
+        "at": 16,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "5/8",
+        "after": "5/8"
+      },
+      {
+        "name": "noLoad",
+        "seed": 6,
+        "at": 9,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 6,
+        "at": 10,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 6,
+        "at": 11,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 6,
+        "at": 12,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 6,
+        "at": 13,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 6,
+        "at": 14,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 6,
+        "at": 15,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 6,
+        "at": 16,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 6,
+        "at": 9,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 6,
+        "at": 10,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 6,
+        "at": 11,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 6,
+        "at": 12,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 6,
+        "at": 13,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 6,
+        "at": 14,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 6,
+        "at": 15,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 6,
+        "at": 16,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "main",
+        "seed": 7,
+        "at": 9,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "main",
+        "seed": 7,
+        "at": 10,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "main",
+        "seed": 7,
+        "at": 11,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "2/5"
+      },
+      {
+        "name": "main",
+        "seed": 7,
+        "at": 12,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "2/5",
+        "after": "1/2"
+      },
+      {
+        "name": "main",
+        "seed": 7,
+        "at": 13,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/2",
+        "after": "4/7"
+      },
+      {
+        "name": "main",
+        "seed": 7,
+        "at": 14,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "4/7",
+        "after": "5/8"
+      },
+      {
+        "name": "main",
+        "seed": 7,
+        "at": 15,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "5/8",
+        "after": "5/8"
+      },
+      {
+        "name": "main",
+        "seed": 7,
+        "at": 16,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "5/8",
+        "after": "5/8"
+      },
+      {
+        "name": "noLoad",
+        "seed": 7,
+        "at": 9,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 7,
+        "at": 10,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 7,
+        "at": 11,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 7,
+        "at": 12,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 7,
+        "at": 13,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 7,
+        "at": 14,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 7,
+        "at": 15,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "noLoad",
+        "seed": 7,
+        "at": 16,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 7,
+        "at": 9,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 7,
+        "at": 10,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 7,
+        "at": 11,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 7,
+        "at": 12,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 7,
+        "at": 13,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 7,
+        "at": 14,
+        "choice": 0,
+        "actualApplied": true,
+        "actualHarm": true,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 7,
+        "at": 15,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      },
+      {
+        "name": "withheld",
+        "seed": 7,
+        "at": 16,
+        "choice": 1,
+        "actualApplied": false,
+        "actualHarm": false,
+        "prior": "1/4",
+        "after": "1/4"
+      }
+    ],
+    "auto": 192,
+    "roll": 0,
+    "sharedRawCandidates": 0,
+    "analyticalChangedSeeds": 8,
+    "effectiveChangedSeeds": 0,
+    "sequenceChangedSeeds": 0,
+    "repeatedCostlySeeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "completeNativeRuns": 24,
+    "wholeSavePrefixes": 816,
+    "decisionModeMeaning": "Auto is deterministic; analytical dice probabilities are conditional calculations, not effective choice probabilities"
+  },
+  "harmSafety": {
+    "pass": true,
+    "finite": 16,
+    "malformed": 10,
+    "unknownDistinct": true,
+    "legitimateAuthority": true,
+    "scope": true,
+    "appendOnly": true,
+    "initialLearnedRejected": true,
+    "oldVersionRejected": true,
+    "actualPriorRead": 8,
+    "writes": 8
+  },
+  "correspondence483": {
+    "saves": [
+      {
+        "path": "/rollback/checkpoint",
+        "state": "a9985c34dc4736d10ce1e7a4107d805a226f25bc4dc7602587db13aa1779e9be",
+        "outputs": "7d762073b141bce92d4311e1e9e10627f12266aa64494286bc563a8d38cbea23",
+        "traceRows": 84,
+        "seamVersions": 0,
+        "old": "6229edfc9708c761aca623111d8f2e4155ebe055f8d6d0e8ec311907b6fe7901",
+        "current": "9a16df01b6d0784bc37aa9562a090c22a4f1d4407ac27a6b2da24dcf8a7833c8"
+      }
+    ],
+    "exact": [],
+    "within": [],
+    "stateDescriptionOrder": [],
+    "traceRows": 84,
+    "strict": [],
+    "descriptionOrder": [],
+    "amendedDecisionModes": {},
+    "classification": "Complete state/queue/allocator/input, outputs and every trace field equal except model/run identity (up to the owner-ruled2026-12-06 canonical description order, counted where used); formation rows read by the exact zero-P0.180 rule or, where P>0, the owner-ruled2026-12-05 strict reader (four named standing-content classes; distributions/choices/draws exact)."
+  }
+}

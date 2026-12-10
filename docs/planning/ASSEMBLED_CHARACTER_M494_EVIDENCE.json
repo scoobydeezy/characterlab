@@ -1,0 +1,113 @@
+{
+  "candidate": "0.186",
+  "plan": "6c4b67fc",
+  "integrity": [
+    {
+      "milestone": "M488",
+      "archived": false,
+      "bytes": 9272,
+      "sha256": "c844f54240dea7bcee733f7cdc2e91350cb0452ae98495031301769b7309516c",
+      "correspondence": "logged values (M151 saved no evidence)",
+      "traceRows": 0,
+      "strict": 0,
+      "descriptionOrder": 0,
+      "commands": 11,
+      "retainedFailures": 0,
+      "finalCommandPassed": true
+    },
+    {
+      "milestone": "M489",
+      "archived": true,
+      "bytes": 4821211,
+      "sha256": "5395db31b27058b3d8aa293d94668784470db26de7a3b7513965178baca9f2ec",
+      "correspondence": "correspondence489",
+      "traceRows": 5501,
+      "strict": 0,
+      "descriptionOrder": 0,
+      "commands": 13,
+      "retainedFailures": 0,
+      "finalCommandPassed": true
+    },
+    {
+      "milestone": "M490",
+      "archived": true,
+      "bytes": 1829214,
+      "sha256": "4fae5d7cac11e80d40d76d83a98fbc75a850d6721e327e93377445f7a09effc5",
+      "correspondence": "correspondence490",
+      "traceRows": 500,
+      "strict": 0,
+      "descriptionOrder": 0,
+      "commands": 20,
+      "retainedFailures": 1,
+      "finalCommandPassed": true
+    },
+    {
+      "milestone": "M491",
+      "archived": true,
+      "bytes": 1677740,
+      "sha256": "7ad1bcee45b65e019ad9879e42b0df9fa0bd230f7be8dc3e5479656d90752c46",
+      "correspondence": "correspondence491",
+      "traceRows": 499,
+      "strict": 0,
+      "descriptionOrder": 0,
+      "commands": 13,
+      "retainedFailures": 0,
+      "finalCommandPassed": true
+    },
+    {
+      "milestone": "M492",
+      "archived": true,
+      "bytes": 1500431,
+      "sha256": "cd7cc46323fd1ec7ae7914d8ac47b48b83cb8b7b90e92ed9e1a267954a37a822",
+      "correspondence": "correspondence492",
+      "traceRows": 501,
+      "strict": 0,
+      "descriptionOrder": 0,
+      "commands": 12,
+      "retainedFailures": 1,
+      "finalCommandPassed": true
+    },
+    {
+      "milestone": "M493",
+      "archived": false,
+      "bytes": 554342,
+      "sha256": "a427cf12120bd5b8abc779cd7439293e624fe2f8421d5beae42f523d64f1bdb4",
+      "correspondence": "correspondence493",
+      "traceRows": 501,
+      "strict": 0,
+      "descriptionOrder": 0,
+      "commands": 16,
+      "retainedFailures": 2,
+      "finalCommandPassed": true
+    }
+  ],
+  "clauses": {
+    "12.11-1 affection without respect": "M489 (M393 lenses), M493 (M396 affection1/respect0 changes contact)",
+    "12.11-2 respect without affection": "M489 (respect gives automatic advice), M493 (M396 respect role)",
+    "12.11-3 trust without comfort": "M491 (M395 trust1 with comfort0; entrust/approach consumers)",
+    "12.11-4 familiarity without liking": "M491 (M395 familiarity1 with neutral0 or adverse-1 valence)",
+    "12.11-5 attachment after repeated meaningful dependence": "M492 (M396 bond1/2 then1; self-sufficient help gives0)",
+    "12.11-6 betrayal": "M490 (M394 promise/failure/intent/control), M493 (M396 four incident arms)",
+    "12.11-7 later attribution correction": "M490 (cause/intent 2x2, harm retained), M493 (M396 incidents)",
+    "12.11-8 grief after loss": "M492 (main/temporary/uncertain/corrected), M493 (otherTarget/practical/missingCue)",
+    "12.11-9 changing reliance after commitment history": "M491 (trust1,1/2,1/2; reversed0,1/2,1/2)",
+    "12.11-10 relationship specificity": "M489/M491 other target, M493 (M396 otherTarget does not revise the first)"
+  },
+  "member": {
+    "PHEN-REL-001:3 setup": "M488 (M151): equal person estimate2/3 at4 with own history2 vs0; later contact, rupture and absence probes",
+    "PHEN-REL-001:4 interventions": "M488: only admitted dyadic history (history/witness/denied), later explanation (positive/negative) or contact opportunity varies",
+    "PHEN-REL-001:5 history-dependent response": "M488: P47/72 vs25/72 at matched estimate; rupture kept after explanation3/4, cleared by cooperation; M492/M493 attachment/grief separately",
+    "PHEN-REL-001:6 alternatives": "M488 comparison151: original LatestInteraction fold, stored vs refolded equal, person-only differs at4/7/9, StickyRupture retained",
+    "PHEN-REL-001:7 own evidence only": "M488 boundary151 denied history absent, hidden kind exact; M489 witness has no own history",
+    "PHEN-REL-001:8 horizon": "M488: acquisition1/2, matched probe4, breach5, explanation6, repair8, absence10/11, persistence through101",
+    "PHEN-REL-001:9 frozen comparison": "exact estimate equality (2/3) and exact native distributions at4/7/9",
+    "PHEN-REL-001:10 trace": "M488 relationship reports (count, rupture, comfort, missing contact), person means, probabilities and modes"
+  },
+  "tracked": [
+    "PHEN-REL-001:11",
+    "PHEN-REL-001:12"
+  ],
+  "retainedFailures": 4,
+  "traceRows": 7502,
+  "descriptionOrderUses": 0
+}

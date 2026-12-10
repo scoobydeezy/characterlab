@@ -1,0 +1,157 @@
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 25.607s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledInterferenceReceiving.test.ts", "-t", "^currentInterference admission", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ × src/test/assembledInterferenceReceiving.test.ts > currentInterference admission and original-source inventory 5929ms
+   → recognition mapping path
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledInterferenceReceiving.test.ts > currentInterference admission and original-source inventory
+SchedulerContractError: recognition mapping path
+ ❯ Module.invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ Module.demand src/assembled/recognition.ts:16:50
+ ❯ Module.validateSymbolKnowledge src/assembled/recognitionSymbols.ts:22:90
+ ❯ validateLocal src/assembled/recognitionState.ts:25:47
+ ❯ Object.validateState src/assembled/recognitionState.ts:34:78
+ ❯ Object.validateState src/assembled/identityEligibility.ts:50:52
+ ❯ Object.validateState src/assembled/effectEvidence.ts:50:52
+ ❯ Object.validateState src/assembled/learnedAssociation.ts:64:52
+ ❯ Object.validateState src/assembled/workMaintenance.ts:59:56
+ ❯ Object.validateState src/assembled/itemWorld.ts:34:56
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+Serialized Error: { code: 'INVALID_CONFIGURATION', candidateTransitionData: undefined }
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 13 skipped (14)
+   Start at  09:29:40
+   Duration  71.04s (transform 3.64s, setup 0ms, collect 64.80s, tests 5.93s, environment 0ms, prepare 103ms)
+
+
+EXIT 1; 71.586s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledInterferenceReceiving.test.ts", "-t", "^currentInterference admission", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledInterferenceReceiving.test.ts > currentInterference admission and original-source inventory 13467ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 13 skipped (14)
+   Start at  09:32:07
+   Duration  78.28s (transform 3.57s, setup 0ms, collect 64.49s, tests 13.47s, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 78.801s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledInterferenceReceiving.test.ts", "-t", "^currentInterference hidden causes", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ × src/test/assembledInterferenceReceiving.test.ts > currentInterference hidden causes preserve the reported history 38934ms
+   → requires 426/1
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledInterferenceReceiving.test.ts > currentInterference hidden causes preserve the reported history
+SchedulerContractError: requires 426/1
+ ❯ invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ Module.dataRecord src/campaign2/canonicalData.ts:9:117
+ ❯ src/test/fixtures/assembledComparison.ts:10:221
+ ❯ Module.outputs src/test/fixtures/assembledComparison.ts:10:214
+ ❯ live src/test/assembledInterferenceReceiving.test.ts:41:82
+ ❯ group src/test/assembledInterferenceReceiving.test.ts:101:101
+ ❯ src/test/assembledInterferenceReceiving.test.ts:112:80
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+Serialized Error: { code: 'INVALID_CONFIGURATION', candidateTransitionData: undefined }
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 13 skipped (14)
+   Start at  09:33:36
+   Duration  104.29s (transform 3.57s, setup 0ms, collect 65.03s, tests 38.93s, environment 0ms, prepare 101ms)
+
+
+EXIT 1; 104.842s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledInterferenceReceiving.test.ts", "-t", "^currentInterference hidden causes", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledInterferenceReceiving.test.ts > currentInterference hidden causes preserve the reported history
+currentInterference main/hidden PASS current0.167 three real failures; live prior-only appraisal; exact unique episode supports; original four-law projections; full101; whole safe state/output/history/presentation/draw privacy
+
+ ✓ src/test/assembledInterferenceReceiving.test.ts > currentInterference hidden causes preserve the reported history 167568ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 13 skipped (14)
+   Start at  09:36:20
+   Duration  232.42s (transform 3.59s, setup 0ms, collect 64.43s, tests 167.57s, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 232.952s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledInterferenceReceiving.test.ts", "-t", "^currentInterference clear and blocked", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledInterferenceReceiving.test.ts > currentInterference clear and blocked retain known zero and one
+currentInterference clear/blocked PASS current0.167 three real failures; live prior-only appraisal; exact unique episode supports; original four-law projections; full101
+
+ ✓ src/test/assembledInterferenceReceiving.test.ts > currentInterference clear and blocked retain known zero and one 162543ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 13 skipped (14)
+   Start at  09:40:22
+   Duration  228.75s (transform 3.59s, setup 0ms, collect 65.82s, tests 162.54s, environment 0ms, prepare 101ms)
+
+
+EXIT 0; 229.281s
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.238s
+
+Preservation/integrity PASS; archives added=[]
+EXIT 0; 0.194s
+
+$ node scripts/check-reference-boundary.mjs
+Reference boundary check passed.
+
+EXIT 0; 3.490s
+
+$ node scripts/check-research-obligations.mjs
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.536s
+
+$ git diff --cached --check
+
+EXIT 0; 0.041s
+
+$ node scripts/check-git-file-sizes.mjs
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.343s
+
+PASS types/behavior, preservation, boundaries/research and staged checks. Verification 774.911s +30s closing = 804.911s/1800; longest 232.952s/600.

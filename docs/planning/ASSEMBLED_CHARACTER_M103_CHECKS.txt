@@ -1,0 +1,472 @@
+M103 plan8f663faf. Candidate0.85; reference0.84 retained. Budget1800s total/600s command;2 evidence files/5MiB. Initial plan size/whitespace allowance5s plus15s bookkeeping. One job. Failures preserved.
+CHARGED 20.000
+
+COMMAND ["cmd.exe", "/d", "/c", "npx.cmd", "tsc", "-b", "--pretty", "false"]
+src/assembled/codecs.ts(135,266): error TS2551: Property 'value' does not exist on type 'CanonicalValue'. Did you mean 'valueOf'?
+  Property 'value' does not exist on type 'false'.
+src/assembled/codecs.ts(135,293): error TS2551: Property 'value' does not exist on type 'CanonicalValue'. Did you mean 'valueOf'?
+  Property 'value' does not exist on type 'false'.
+src/assembled/codecs.ts(135,308): error TS2551: Property 'value' does not exist on type 'CanonicalValue'. Did you mean 'valueOf'?
+  Property 'value' does not exist on type 'false'.
+src/assembled/codecs.ts(135,338): error TS2551: Property 'value' does not exist on type 'CanonicalValue'. Did you mean 'valueOf'?
+  Property 'value' does not exist on type 'false'.
+src/assembled/codecs.ts(135,353): error TS2551: Property 'value' does not exist on type 'CanonicalValue'. Did you mean 'valueOf'?
+  Property 'value' does not exist on type 'false'.
+src/assembled/random.ts(14,118): error TS2339: Property 'kind' does not exist on type 'CanonicalValue'.
+  Property 'kind' does not exist on type 'false'.
+
+EXIT 1; elapsed 21.337s
+CHARGED 41.337
+
+COMMAND ["cmd.exe", "/d", "/c", "npx.cmd", "tsc", "-b", "--pretty", "false"]
+src/test/assembledStandingRounding.test.ts(102,141): error TS2683: 'this' implicitly has type 'any' because it does not have a type annotation.
+
+EXIT 1; elapsed 18.694s
+CHARGED 60.031
+
+COMMAND ["cmd.exe", "/d", "/c", "npx.cmd", "vitest", "run", "src/test/assembledStandingRounding.test.ts", "-t", "M103 exact law", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledStandingRounding.test.ts > M103 exact law: symmetric bounded rounding retains integer and zero endpoints
+M103 KERNEL PASS signed mean error<2^-32, normalization, integer/cap/zero/Avoid and threshold boundaries
+
+ ✓ src/test/assembledStandingRounding.test.ts > M103 exact law: symmetric bounded rounding retains integer and zero endpoints
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 8 skipped (9)
+   Start at  10:08:16
+   Duration  4.59s (transform 2.66s, setup 0ms, collect 3.98s, tests 7ms, environment 0ms, prepare 311ms)
+
+
+EXIT 0; elapsed 6.624s
+CHARGED 66.655
+
+COMMAND ["cmd.exe", "/d", "/c", "npx.cmd", "vitest", "run", "src/test/assembledStandingRounding.test.ts", "-t", "M103 native gate|M103 controls", "--reporter=verbose", "--bail=1"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ × src/test/assembledStandingRounding.test.ts > M103 native gate: acquired standing changes rolling probabilities between already-live reasons 53601ms
+   → assembled trace requires exact model/run binding
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 7 skipped (9)
+   Start at  10:08:42
+   Duration  57.91s (transform 2.59s, setup 0ms, collect 3.88s, tests 53.60s, environment 0ms, prepare 140ms)
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledStandingRounding.test.ts > M103 native gate: acquired standing changes rolling probabilities between already-live reasons
+SchedulerContractError: assembled trace requires exact model/run binding
+ ❯ Module.compileCharacterTraceBinding src/assembled/traceBinding.ts:27:1524
+
+ ❯ Module.createCharacterRuntime src/assembled/runtime.ts:108:14
+ ❯ Module.createCharacterRun src/assembled/character.ts:43:122
+ ❯ Module.create src/test/fixtures/assembledStandingRounding.ts:31:60
+ ❯ src/test/assembledStandingRounding.test.ts:32:10
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+Serialized Error: { code: 'INVALID_CONFIGURATION', candidateTransitionData: undefined }
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+EXIT 1; elapsed 59.552s
+CHARGED 126.207
+
+COMMAND ["cmd.exe", "/d", "/c", "npx.cmd", "vitest", "run", "src/test/assembledStandingRounding.test.ts", "-t", "M103 native gate|M103 controls", "--reporter=verbose", "--bail=1"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledStandingRounding.test.ts > M103 native gate: acquired standing changes rolling probabilities between already-live reasons
+M103 PRECONDITION {"mode":"1","oldMode":"1","nuclei":2,"oldNuclei":2,"P":"98775/3572128"}
+
+ × src/test/assembledStandingRounding.test.ts > M103 native gate: acquired standing changes rolling probabilities between already-live reasons 151267ms
+   → expected 1n not to be 1n // Object.is equality
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 7 skipped (9)
+   Start at  10:11:22
+   Duration  155.66s (transform 2.62s, setup 0ms, collect 3.93s, tests 151.27s, environment 0ms, prepare 140ms)
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledStandingRounding.test.ts > M103 native gate: acquired standing changes rolling probabilities between already-live reasons
+AssertionError: expected 1n not to be 1n // Object.is equality
+ ❯ src/test/assembledStandingRounding.test.ts:37:93
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+EXIT 1; elapsed 157.324s
+CHARGED 283.531
+
+COMMAND ["cmd.exe", "/d", "/c", "npx.cmd", "vitest", "run", "src/test/assembledStandingRounding.test.ts", "-t", "M103 diagnostic unchanged", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledStandingRounding.test.ts > M103 diagnostic unchanged failed frame: report consumed operands without another contrast
+M103 UNCHANGED FAILED-FRAME DIAGNOSTIC {"rows":[{"key":"6e74656e742f7461736b2d6104010201","die":"6","strengths":["1/2","226688625/58120167121","139/939","0/1"],"h":"0","x":"1","c":"0","threshold":"67007393"},{"key":"6e74656e742f7461736b2d6204010201","die":"4","strengths":["3/8","-226688625/58120167121","0/1","0/1"],"h":"0","x":"0","c":"0","threshold":"67007393"}],"probabilities":["120381997418081898901/147573952589676412928","27191955171594514027/147573952589676412928"],"mode":"1","contest":"27191955171594514027/73786976294838206464","rollThreshold":"1/2","draws":0}
+
+ ✓ src/test/assembledStandingRounding.test.ts > M103 diagnostic unchanged failed frame: report consumed operands without another contrast 77132ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 9 skipped (10)
+   Start at  10:15:28
+   Duration  81.44s (transform 2.58s, setup 0ms, collect 3.87s, tests 77.13s, environment 0ms, prepare 136ms)
+
+
+EXIT 0; elapsed 83.055s
+CHARGED 366.586
+
+COMMAND ["cmd.exe", "/d", "/c", "npx.cmd", "tsc", "-b", "--pretty", "false"]
+src/test/assembledStandingRounding.test.ts(111,331): error TS2345: Argument of type 'CanonicalValue' is not assignable to parameter of type '{ readonly kind: "record"; readonly schema: RecordSchema; readonly fields: ReadonlyMap<bigint, CanonicalValue>; }'.
+  Type 'boolean' is not assignable to type '{ readonly kind: "record"; readonly schema: RecordSchema; readonly fields: ReadonlyMap<bigint, CanonicalValue>; }'.
+
+EXIT 1; elapsed 18.803s
+CHARGED 385.389
+
+COMMAND ["cmd.exe", "/d", "/c", "npx.cmd", "vitest", "run", "src/test/random.test.ts", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/random.test.ts > Campaign 0B addressed randomness > CV-RNG-001: has checked-in candidate-input, SHA-256, and first-128-bit vectors
+ ✓ src/test/random.test.ts > Campaign 0B addressed randomness > canonicalizes subject bindings and rejects duplicate pairs
+ ✓ src/test/random.test.ts > Campaign 0B addressed randomness > CV-RNG-002: maps every span boundary and rejects values outside the contract
+ ✓ src/test/random.test.ts > Campaign 0B addressed randomness > CV-RNG-003: records index-0, index-1, and fresh index-2 fallback paths exactly
+ ✓ src/test/random.test.ts > Campaign 0B addressed randomness > CV-RNG-004: verifies threshold uniformity and the published integer bounds
+ ✓ src/test/random.test.ts > Campaign 0B addressed randomness > CV-RNG-005: selects exact cumulative intervals in canonical item-ID order
+ ✓ src/test/random.test.ts > Campaign 0B addressed randomness > CV-RNG-006/007: unrelated draws and model identity cannot shift an address
+ ✓ src/test/random.test.ts > Campaign 0B addressed randomness > CV-RNG-008: explicitly couples different addresses and rejects invalid maps
+
+ Test Files  1 passed (1)
+      Tests  8 passed (8)
+   Start at  10:19:08
+   Duration  508ms (transform 74ms, setup 0ms, collect 87ms, tests 37ms, environment 0ms, prepare 139ms)
+
+
+EXIT 0; elapsed 2.101s
+CHARGED 387.490
+
+COMMAND ["cmd.exe", "/d", "/c", "npx.cmd", "vitest", "run", "src/test/assembledReasonReference.test.ts", "-t", "M94 connected", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledReasonReference.test.ts > M94 connected: context and earned standing still influence the actual decision
+M94 CONNECTED PASS context distinct -1/5/-2 changes probability; genuine D3 standing rescues weak reason, B0 ->9/64
+
+ ✓ src/test/assembledReasonReference.test.ts > M94 connected: context and earned standing still influence the actual decision 142707ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 8 skipped (9)
+   Start at  10:19:19
+   Duration  147.02s (transform 2.58s, setup 0ms, collect 3.85s, tests 142.71s, environment 0ms, prepare 135ms)
+
+
+EXIT 0; elapsed 148.652s
+CHARGED 536.142
+
+COMMAND ["cmd.exe", "/d", "/c", "npx.cmd", "tsc", "-b", "--pretty", "false"]
+
+EXIT 0; elapsed 18.685s
+CHARGED 554.827
+METADATA/PRESERVATION PASS: package A12/B2 source/test paths; no frozen trees/baseline changes;132 classifications unchanged;2 active/16 conditional/4 closed; line/CRLF byte/link/evidence caps. Native gate remains FAILED, not an acceptance pass. 0.297s
+CHARGED 555.124
+
+COMMAND ["cmd.exe", "/d", "/c", "npm.cmd", "run", "check:boundaries"]
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; elapsed 3.006s
+CHARGED 558.130
+
+COMMAND ["cmd.exe", "/d", "/c", "npm.cmd", "run", "check:research"]
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":2,"conditional":16,"closed":4,"unowned":0,"verdicts":103,"reports":4334}
+
+EXIT 0; elapsed 3.936s
+CHARGED 562.066
+COMMAND ['cmd.exe', '/d', '/c', 'npm.cmd', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; elapsed 0.821s
+CHARGED 562.887
+COMMAND ['git', 'diff', '--cached', '--check']
+
+EXIT 0; elapsed 0.070s
+CHARGED 562.957
+
+COMMAND ["cmd.exe", "/d", "/c", "npx.cmd", "vitest", "run", "src/test/assembledStandingRounding.test.ts", "-t", "M103 native gate|M103 controls", "--reporter=verbose", "--bail=1"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledStandingRounding.test.ts > M103 native gate: acquired standing changes rolling probabilities between already-live reasons
+M103 PRECONDITION {"mode":"1","oldMode":"1","nuclei":2,"oldNuclei":2,"P":"98775/3572128"}
+
+ × src/test/assembledStandingRounding.test.ts > M103 native gate: acquired standing changes rolling probabilities between already-live reasons 155892ms
+   → expected 1n not to be 1n // Object.is equality
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 8 skipped (10)
+   Start at  11:09:01
+   Duration  160.42s (transform 2.71s, setup 0ms, collect 4.05s, tests 155.90s, environment 0ms, prepare 144ms)
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledStandingRounding.test.ts > M103 native gate: acquired standing changes rolling probabilities between already-live reasons
+AssertionError: expected 1n not to be 1n // Object.is equality
+ ❯ src/test/assembledStandingRounding.test.ts:37:93
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+EXIT 1; elapsed 162.071s
+CHARGED 725.028
+
+COMMAND ["cmd.exe", "/d", "/c", "npx.cmd", "vitest", "run", "src/test/assembledStandingRounding.test.ts", "-t", "M103 configured-boundary diagnosis", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+
+ Test Files  1 failed (1)
+      Tests  no tests
+   Start at  11:13:29
+   Duration  382ms (transform 12ms, setup 0ms, collect 0ms, tests 0ms, environment 0ms, prepare 141ms)
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledStandingRounding.test.ts [ src/test/assembledStandingRounding.test.ts ]
+Error: Transform failed with 1 error:
+C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/src/test/assembledStandingRounding.test.ts:133:0: ERROR: Unexpected end of file
+  Plugin: vite:esbuild
+  File: C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/src/test/assembledStandingRounding.test.ts:133:0
+\x20\x20
+  Unexpected end of file
+  131|   console.info('M103 CONFIGURATION DIAGNOSIS: only approved urgency changed; actual priority I*(1+U)/2 gives9/10, bounded9/19; d6 begins2/5. Predicted4/9/d4 was wrong in both equation and band. No new simulation/contrast.');
+  132|  });
+  133|\x20\x20
+     |  ^
+\x20\x20
+ ❯ failureErrorWithLog ../../../../Documents/GitHub/characterlab/node_modules/esbuild/lib/main.js:1472:15
+ ❯ ../../../../Documents/GitHub/characterlab/node_modules/esbuild/lib/main.js:755:50
+ ❯ responseCallbacks.<computed> ../../../../Documents/GitHub/characterlab/node_modules/esbuild/lib/main.js:622:9
+ ❯ handleIncomingPacket ../../../../Documents/GitHub/characterlab/node_modules/esbuild/lib/main.js:677:12
+ ❯ Socket.readFromStdout ../../../../Documents/GitHub/characterlab/node_modules/esbuild/lib/main.js:600:7
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+Serialized Error: { __vitest_rollup_error__: { plugin: 'vite:esbuild', id: 'C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/src/test/assembledStandingRounding.test.ts', loc: { column: +0, file: 'C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/src/test/assembledStandingRounding.test.ts', length: +0, line: 133, lineText: '', namespace: '', suggestion: '' }, frame: '\nUnexpected end of file\n131|   console.info(\'M103 CONFIGURATION DIAGNOSIS: only approved urgency changed; actual priority I*(1+U)/2 gives9/10, bounded9/19; d6 begins2/5. Predicted4/9/d4 was wrong in both equation and band. No new simulation/contrast.\');\n132|  });\n133|  \n   |  ^\n' } }
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+EXIT 1; elapsed 1.985s
+CHARGED 727.013
+
+COMMAND ["cmd.exe", "/d", "/c", "npx.cmd", "vitest", "run", "src/test/assembledStandingRounding.test.ts", "-t", "M103 configured-boundary diagnosis", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledStandingRounding.test.ts > M103 configured-boundary diagnosis: approved urgency change cannot reach the predicted die band
+M103 CONFIGURATION DIAGNOSIS: only approved urgency changed; actual priority I*(1+U)/2 gives9/10, bounded9/19; d6 begins2/5. Predicted4/9/d4 was wrong in both equation and band. No new simulation/contrast.
+
+ ✓ src/test/assembledStandingRounding.test.ts > M103 configured-boundary diagnosis: approved urgency change cannot reach the predicted die band 52556ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 10 skipped (11)
+   Start at  11:13:47
+   Duration  56.90s (transform 2.63s, setup 0ms, collect 3.93s, tests 52.56s, environment 0ms, prepare 134ms)
+
+
+EXIT 0; elapsed 58.517s
+CHARGED 785.530
+
+COMMAND ["cmd.exe", "/d", "/c", "npx.cmd", "tsc", "-b", "--pretty", "false"]
+
+EXIT 0; elapsed 18.955s
+CHARGED 804.485
+
+COMMAND ["cmd.exe", "/d", "/c", "npm.cmd", "run", "check:research"]
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":2,"conditional":16,"closed":4,"unowned":0,"verdicts":103,"reports":4334}
+
+EXIT 0; elapsed 3.891s
+CHARGED 808.376
+
+METADATA/PRESERVATION PASS: package A12/B3; only declared source/test paths; frozen trees/baseline/corpus unchanged; all F rows and E43/P57/N17/U15 unchanged; only RO009/020 amended, counts2active/16conditional/4closed; line/CRLF byte/link/evidence caps. Native gate remains FAILED.
+{"AGENTS.md": [120, 8516], "docs/planning/CURRENT.md": [64, 4956], "docs/planning/ASSEMBLED_CHARACTER_WORK_ORDER.md": [250, 18817], "docs/planning/ASSEMBLED_CHARACTER_RECONCILIATION.md": [205, 65422]}
+CHARGED 808.801
+
+COMMAND ["cmd.exe", "/d", "/c", "npm.cmd", "run", "check:git-size"]
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; elapsed 0.823s
+CHARGED 809.624
+
+COMMAND ["git", "diff", "--cached", "--check"]
+docs/planning/ASSEMBLED_CHARACTER_M103_CHECKS.txt:254: trailing whitespace.
++\x20\x20
+docs/planning/ASSEMBLED_CHARACTER_M103_CHECKS.txt:258: trailing whitespace.
++  133|\x20\x20
+docs/planning/ASSEMBLED_CHARACTER_M103_CHECKS.txt:260: trailing whitespace.
++\x20\x20
+
+EXIT 2; elapsed 0.071s
+CHARGED 809.695
+
+Receipt formatting: terminal diagnostic trailing spaces are represented losslessly as literal \x20 (tabs as \x09) after staged whitespace check flagged them. No error content or failed result removed.
+
+COMMAND ["git", "diff", "--cached", "--check"]
+
+EXIT 0; elapsed 0.071s
+CHARGED 809.766
+
+COMMAND ["cmd.exe", "/d", "/c", "npm.cmd", "run", "check:git-size"]
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; elapsed 0.835s
+CHARGED 810.601
+
+COMMAND ["cmd.exe", "/d", "/c", "npx.cmd", "vitest", "run", "src/test/assembledStandingRounding.test.ts", "-t", "M103 native gate|M103 controls", "--reporter=verbose", "--bail=1"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledStandingRounding.test.ts > M103 native gate: acquired standing changes rolling probabilities between already-live reasons
+M103 PREFLIGHT PASS urgency0 -> bounded1/3 -> d4; reference23/32, contest9/16; candidate also rolling
+
+stdout | src/test/assembledStandingRounding.test.ts > M103 native gate: acquired standing changes rolling probabilities between already-live reasons
+M103 PRECONDITION {"mode":"2","oldMode":"2","nuclei":2,"oldNuclei":2,"P":"98775/3572128"}
+
+ × src/test/assembledStandingRounding.test.ts > M103 native gate: acquired standing changes rolling probabilities between already-live reasons 156532ms
+   → cognitive record grammar: unsupported receiving record version
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 9 skipped (11)
+   Start at  12:11:27
+   Duration  161.02s (transform 2.71s, setup 0ms, collect 4.04s, tests 156.53s, environment 0ms, prepare 136ms)
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledStandingRounding.test.ts > M103 native gate: acquired standing changes rolling probabilities between already-live reasons
+SchedulerContractError: cognitive record grammar: unsupported receiving record version
+ ❯ Module.invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ fail src/assembled/codecs.ts:30:36
+ ❯ Module.receivingRecord src/assembled/codecs.ts:190:247
+ ❯ replace src/test/fixtures/assembledStandingRounding.ts:38:77
+ ❯ token src/test/fixtures/assembledStandingRounding.ts:59:8
+ ❯ Object.reason src/test/fixtures/assembledStandingRounding.ts:69:103
+ ❯ Module.arbitrationOutput src/assembled/arbitration.ts:21:109
+ ❯ Module.enumerate src/test/fixtures/assembledStandingRounding.ts:72:22
+ ❯ src/test/assembledStandingRounding.test.ts:62:17
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+Serialized Error: { code: 'INVALID_CONFIGURATION', candidateTransitionData: undefined }
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+EXIT 1; elapsed 162.697s
+CHARGED 973.298
+
+COMMAND ["cmd.exe", "/d", "/c", "npx.cmd", "vitest", "run", "src/test/assembledStandingRounding.test.ts", "-t", "M103 native gate|M103 controls", "--reporter=verbose", "--bail=1"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledStandingRounding.test.ts > M103 native gate: acquired standing changes rolling probabilities between already-live reasons
+M103 PREFLIGHT PASS urgency0 -> bounded1/3 -> d4; reference23/32, contest9/16; candidate also rolling
+
+stdout | src/test/assembledStandingRounding.test.ts > M103 native gate: acquired standing changes rolling probabilities between already-live reasons
+M103 PRECONDITION {"mode":"2","oldMode":"2","nuclei":2,"oldNuclei":2,"P":"98775/3572128"}
+M103 NATIVE PASS {"withStanding":["53102651944423378975/73786976294838206464","20684324350414827489/73786976294838206464"],"withoutStanding":["23/32","9/32"],"classes":192,"matchedFaces":2,"roundingDraws":2,"fullProducerConsumer":true,"sampledChoiceClaim":false}
+
+ ✓ src/test/assembledStandingRounding.test.ts > M103 native gate: acquired standing changes rolling probabilities between already-live reasons 174169ms
+stdout | src/test/assembledStandingRounding.test.ts > M103 controls: pressure exclusion, hidden truth, model admission and RNG capabilities
+M103 CONTROLS PASS pressure/hidden/zero-base, successor grammar/map, foreign/repeated/expired/disabled capability and aborted-ledger replay
+
+ ✓ src/test/assembledStandingRounding.test.ts > M103 controls: pressure exclusion, hidden truth, model admission and RNG capabilities 79713ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 9 skipped (11)
+   Start at  12:14:37
+   Duration  258.26s (transform 2.61s, setup 0ms, collect 3.90s, tests 253.88s, environment 0ms, prepare 143ms)
+
+
+EXIT 0; elapsed 259.874s
+CHARGED 1233.172
+
+COMMAND ["cmd.exe", "/d", "/c", "npx.cmd", "vitest", "run", "src/test/assembledStandingRounding.test.ts", "-t", "M103 continuation and rollback", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledStandingRounding.test.ts > M103 continuation and rollback retain every rounding draw and frozen expression
+M103 CONTINUATION PASS11 -> 12,13,14,20,40,101; full saves/state/output/trace/identity; public rollback after actual rounding draw (private ledger covered separately)
+
+ ✓ src/test/assembledStandingRounding.test.ts > M103 continuation and rollback retain every rounding draw and frozen expression 171848ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 10 skipped (11)
+   Start at  12:19:09
+   Duration  176.19s (transform 2.60s, setup 0ms, collect 3.88s, tests 171.85s, environment 0ms, prepare 140ms)
+
+
+EXIT 0; elapsed 177.850s
+CHARGED 1411.022
+
+COMMAND ["cmd.exe", "/d", "/c", "npx.cmd", "tsc", "-b", "--pretty", "false"]
+
+EXIT 0; elapsed 18.633s
+CHARGED 1429.655
+
+COMMAND ["cmd.exe", "/d", "/c", "npm.cmd", "run", "check:research"]
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4334}
+
+EXIT 0; elapsed 3.911s
+CHARGED 1433.566
+
+FINAL METADATA/PRESERVATION PASS: package A12/B3; no production edits in delegated repair; frozen trees/baseline/corpus unchanged; all132 F classifications unchanged E43/P57/N17/U15; only RO009/020 updated, wider triggers/closure requirements unchanged,18conditional/4closed; line/CRLF byte/link/2 evidence file caps.
+{"AGENTS.md": [120, 8496], "docs/planning/CURRENT.md": [64, 5074], "docs/planning/ASSEMBLED_CHARACTER_WORK_ORDER.md": [250, 18827], "docs/planning/ASSEMBLED_CHARACTER_RECONCILIATION.md": [205, 65443]}
+CHARGED 1434.044
+
+COMMAND ["cmd.exe", "/d", "/c", "npm.cmd", "run", "check:git-size"]
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; elapsed 0.832s
+CHARGED 1434.876
+
+COMMAND ["git", "diff", "--cached", "--check"]
+
+EXIT 0; elapsed 0.071s
+CHARGED 1434.947

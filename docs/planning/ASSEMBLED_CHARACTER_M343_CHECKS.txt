@@ -1,0 +1,31 @@
+Initial source-closure review failed: multisourceModelRecipe imports registry.cenc.hex?raw. The reader treated the bundler query as part of the filesystem path. Resolve the underlying path before hashing; no dependency omitted and no simulation check changed. Original AssertionError retained here. EXIT 1; 9.774s
+PASS all9 clauses;30 current histories/144 intention ticks; M313 457 unchanged transitive local dependencies;6 exact archives/no raw duplicates; budgets and production preservation.
+EXIT 0; 42.327s
+
+COMMAND npm.cmd run check:boundaries
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+EXIT 0; 3.882s
+
+COMMAND npm.cmd run check:research
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+EXIT 0; 3.971s
+
+COMMAND git diff --cached --check
+EXIT 0; 0.052s
+
+COMMAND npm.cmd run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+EXIT 0; 0.859s
+PASS preservation, document/artifact limits and staged checks. Verification 60.865s +30s closing = 90.865s/300; longest 42.327s/120.

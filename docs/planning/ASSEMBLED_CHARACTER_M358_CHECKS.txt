@@ -1,0 +1,82 @@
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 25.339s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledInterferenceScopeReceiving.test.ts", "-t", "^currentScope native scope", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledInterferenceScopeReceiving.test.ts > currentScope native scope filtering and goal separation
+currentScope main/otherContext/goalZero PASS actual three failures; fixed acquisition context and later live appraisal; original four laws; full101
+
+stdout | src/test/assembledInterferenceScopeReceiving.test.ts > currentScope native scope filtering and goal separation
+currentScope ADMISSION PASS legacy/new context, no unsupported causal polarity, immutable acquisition, authority, original-support and invalid input checks.
+
+ ✓ src/test/assembledInterferenceScopeReceiving.test.ts > currentScope native scope filtering and goal separation 243482ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 7 skipped (8)
+   Start at  10:10:32
+   Duration  308.85s (transform 3.60s, setup 0ms, collect 64.72s, tests 243.48s, environment 0ms, prepare 299ms)
+
+
+EXIT 0; 309.830s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledInterferenceScopeReceiving.test.ts", "-t", "^currentScope absent acquisition", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledInterferenceScopeReceiving.test.ts > currentScope absent acquisition is not repaired by later context or hidden truth
+currentScope noContext/hidden/recovery PASS actual three failures; fixed acquisition context and later live appraisal; original four laws; full101; complete safe state/output/history/presentation/draw privacy
+
+ ✓ src/test/assembledInterferenceScopeReceiving.test.ts > currentScope absent acquisition is not repaired by later context or hidden truth 249423ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 7 skipped (8)
+   Start at  10:15:55
+   Duration  314.21s (transform 3.58s, setup 0ms, collect 64.36s, tests 249.42s, environment 0ms, prepare 108ms)
+
+
+EXIT 0; 314.743s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledInterferenceScopeReceiving.test.ts", "-t", "^currentScope acquisition and witness", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledInterferenceScopeReceiving.test.ts > currentScope acquisition and witness survive atomic rollback and exact continuation
+currentScope CONTINUATION PASS acquisition/direct witness atomic10; repeat/save12/reached acquisition14 rollback/recovery every later full byte101.
+
+ ✓ src/test/assembledInterferenceScopeReceiving.test.ts > currentScope acquisition and witness survive atomic rollback and exact continuation 209861ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 7 skipped (8)
+   Start at  10:21:18
+   Duration  274.41s (transform 3.54s, setup 0ms, collect 64.15s, tests 209.86s, environment 0ms, prepare 101ms)
+
+
+EXIT 0; 274.939s
+
+Preservation/integrity PASS; archives added=['evidence-archives/ASSEMBLED_CHARACTER_M358_EVIDENCE.json.gz']
+EXIT 0; 0.279s
+
+$ node scripts/check-reference-boundary.mjs
+Reference boundary check passed.
+
+EXIT 0; 3.471s
+
+$ node scripts/check-research-obligations.mjs
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.533s
+
+$ git diff --cached --check
+
+EXIT 0; 0.042s
+
+$ node scripts/check-git-file-sizes.mjs
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.344s
+
+PASS types/behavior, preservation, boundaries/research and staged checks. Verification 932.520s +30s closing = 962.520s/1800; longest 314.743s/600.

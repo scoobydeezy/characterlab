@@ -1,0 +1,1010 @@
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.428s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledTemporalCurrentCarry.test.ts", "-t", "^temporal346 cohort 0 ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledTemporalCurrentCarry.test.ts > temporal346 cohort 0 HorizonRelative/main
+M346 HorizonRelative main [{"at":1,"choice":-1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Open","progress":0,"physical":0}]},{"at":2,"choice":0,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":0,"physical":0}]},{"at":3,"choice":1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":1,"physical":1}]},{"at":4,"choice":1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":2,"physical":2}]},{"at":5,"choice":1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":6,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":7,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":8,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Fulfilled","progress":3,"physical":3}]}]
+
+ ✓ src/test/assembledTemporalCurrentCarry.test.ts > temporal346 cohort 0 HorizonRelative/main 56322ms
+stdout | src/test/assembledTemporalCurrentCarry.test.ts > temporal346 cohort 0 NoTemporalBias/main
+M346 NoTemporalBias main [{"at":1,"choice":-1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Open","progress":0,"physical":0}]},{"at":2,"choice":0,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":0,"physical":0}]},{"at":3,"choice":1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":1,"physical":1}]},{"at":4,"choice":1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":2,"physical":2}]},{"at":5,"choice":1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":6,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":7,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":8,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Fulfilled","progress":3,"physical":3}]}]
+
+ ✓ src/test/assembledTemporalCurrentCarry.test.ts > temporal346 cohort 0 NoTemporalBias/main 56582ms
+stdout | src/test/assembledTemporalCurrentCarry.test.ts > temporal346 cohort 0 HorizonRelative/shortWeak
+M346 HorizonRelative shortWeak [{"at":1,"choice":-1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Open","progress":0,"physical":0}]},{"at":2,"choice":1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Open","progress":1,"physical":1}]},{"at":3,"choice":1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Open","progress":2,"physical":2}]},{"at":4,"choice":0,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":2,"physical":2}]},{"at":5,"choice":1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":6,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":7,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":8,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Fulfilled","progress":3,"physical":3}]}]
+
+ ✓ src/test/assembledTemporalCurrentCarry.test.ts > temporal346 cohort 0 HorizonRelative/shortWeak 55815ms
+stdout | src/test/assembledTemporalCurrentCarry.test.ts > temporal346 cohort 0 HorizonRelative/longWeak
+M346 HorizonRelative longWeak [{"at":1,"choice":-1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Open","progress":0,"physical":0}]},{"at":2,"choice":0,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":0,"physical":0}]},{"at":3,"choice":1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":1,"physical":1}]},{"at":4,"choice":1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":2,"physical":2}]},{"at":5,"choice":1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":6,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":7,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":8,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Fulfilled","progress":3,"physical":3}]}]
+
+ ✓ src/test/assembledTemporalCurrentCarry.test.ts > temporal346 cohort 0 HorizonRelative/longWeak 51866ms
+stdout | src/test/assembledTemporalCurrentCarry.test.ts > temporal346 cohort 0 HorizonRelative/noShort
+M346 HorizonRelative noShort [{"at":1,"choice":-1,"goals":[{"status":"Absent","progress":0,"physical":0},{"status":"Open","progress":0,"physical":0}]},{"at":2,"choice":1,"goals":[{"status":"Absent","progress":0,"physical":0},{"status":"Open","progress":1,"physical":1}]},{"at":3,"choice":1,"goals":[{"status":"Absent","progress":0,"physical":0},{"status":"Open","progress":2,"physical":2}]},{"at":4,"choice":1,"goals":[{"status":"Absent","progress":0,"physical":0},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":5,"choice":-1,"goals":[{"status":"Absent","progress":0,"physical":0},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":6,"choice":-1,"goals":[{"status":"Absent","progress":0,"physical":0},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":7,"choice":-1,"goals":[{"status":"Absent","progress":0,"physical":0},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":8,"choice":-1,"goals":[{"status":"Absent","progress":0,"physical":0},{"status":"Fulfilled","progress":3,"physical":3}]}]
+
+ ✓ src/test/assembledTemporalCurrentCarry.test.ts > temporal346 cohort 0 HorizonRelative/noShort 39383ms
+stdout | src/test/assembledTemporalCurrentCarry.test.ts > temporal346 cohort 0 HorizonRelative/noLong
+M346 HorizonRelative noLong [{"at":1,"choice":-1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Absent","progress":0,"physical":0}]},{"at":2,"choice":0,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Absent","progress":0,"physical":0}]},{"at":3,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Absent","progress":0,"physical":0}]},{"at":4,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Absent","progress":0,"physical":0}]},{"at":5,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Absent","progress":0,"physical":0}]},{"at":6,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Absent","progress":0,"physical":0}]},{"at":7,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Absent","progress":0,"physical":0}]},{"at":8,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Absent","progress":0,"physical":0}]}]
+
+ ✓ src/test/assembledTemporalCurrentCarry.test.ts > temporal346 cohort 0 HorizonRelative/noLong 35294ms
+stdout | src/test/assembledTemporalCurrentCarry.test.ts > temporal346 cohort 0 HorizonRelative/cancelShort
+M346 HorizonRelative cancelShort [{"at":1,"choice":-1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Open","progress":0,"physical":0}]},{"at":2,"choice":-1,"goals":[{"status":"Cancelled","progress":0,"physical":0},{"status":"Open","progress":0,"physical":0}]},{"at":3,"choice":1,"goals":[{"status":"Cancelled","progress":0,"physical":0},{"status":"Open","progress":1,"physical":1}]},{"at":4,"choice":1,"goals":[{"status":"Cancelled","progress":0,"physical":0},{"status":"Open","progress":2,"physical":2}]},{"at":5,"choice":1,"goals":[{"status":"Cancelled","progress":0,"physical":0},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":6,"choice":-1,"goals":[{"status":"Cancelled","progress":0,"physical":0},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":7,"choice":-1,"goals":[{"status":"Cancelled","progress":0,"physical":0},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":8,"choice":-1,"goals":[{"status":"Cancelled","progress":0,"physical":0},{"status":"Fulfilled","progress":3,"physical":3}]}]
+
+ ✓ src/test/assembledTemporalCurrentCarry.test.ts > temporal346 cohort 0 HorizonRelative/cancelShort 47603ms
+
+ Test Files  1 passed (1)
+      Tests  7 passed | 21 skipped (28)
+   Start at  22:56:22
+   Duration  407.74s (transform 3.60s, setup 0ms, collect 64.43s, tests 342.87s, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 408.302s
+
+Source-review correction: initial unchanged-horizon assertion failed. Horizon gained optional scope and PresentFocused in M280; original unscoped length1/2 declarations preserve prior branches. Current all-case replay checks downstream effects; do not claim horizon source unchanged. Counted owners, original fixtures and substrate match0752136a. No production change.
+EXIT 1; 1.000s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledTemporalCurrentCarry.test.ts", "-t", "^temporal346 cohort 1 ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledTemporalCurrentCarry.test.ts > temporal346 cohort 1 HorizonRelative/cancelLong
+M346 HorizonRelative cancelLong [{"at":1,"choice":-1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Open","progress":0,"physical":0}]},{"at":2,"choice":-1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Cancelled","progress":0,"physical":0}]},{"at":3,"choice":0,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Cancelled","progress":0,"physical":0}]},{"at":4,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Cancelled","progress":0,"physical":0}]},{"at":5,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Cancelled","progress":0,"physical":0}]},{"at":6,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Cancelled","progress":0,"physical":0}]},{"at":7,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Cancelled","progress":0,"physical":0}]},{"at":8,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Cancelled","progress":0,"physical":0}]}]
+
+ ✓ src/test/assembledTemporalCurrentCarry.test.ts > temporal346 cohort 1 HorizonRelative/cancelLong 39655ms
+stdout | src/test/assembledTemporalCurrentCarry.test.ts > temporal346 cohort 1 HorizonRelative/shortUnavailable
+M346 HorizonRelative shortUnavailable [{"at":1,"choice":-1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Open","progress":0,"physical":0}]},{"at":2,"choice":1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Open","progress":1,"physical":1}]},{"at":3,"choice":1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Open","progress":2,"physical":2}]},{"at":4,"choice":1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":5,"choice":-1,"goals":[{"status":"DeadlineMissed","progress":0,"physical":0},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":6,"choice":-1,"goals":[{"status":"DeadlineMissed","progress":0,"physical":0},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":7,"choice":-1,"goals":[{"status":"DeadlineMissed","progress":0,"physical":0},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":8,"choice":-1,"goals":[{"status":"DeadlineMissed","progress":0,"physical":0},{"status":"Fulfilled","progress":3,"physical":3}]}]
+
+ ✓ src/test/assembledTemporalCurrentCarry.test.ts > temporal346 cohort 1 HorizonRelative/shortUnavailable 45400ms
+stdout | src/test/assembledTemporalCurrentCarry.test.ts > temporal346 cohort 1 HorizonRelative/longUnavailable
+M346 HorizonRelative longUnavailable [{"at":1,"choice":-1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Open","progress":0,"physical":0}]},{"at":2,"choice":0,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":0,"physical":0}]},{"at":3,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":0,"physical":0}]},{"at":4,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":0,"physical":0}]},{"at":5,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":0,"physical":0}]},{"at":6,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":0,"physical":0}]},{"at":7,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":0,"physical":0}]},{"at":8,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"DeadlineMissed","progress":0,"physical":0}]}]
+
+ ✓ src/test/assembledTemporalCurrentCarry.test.ts > temporal346 cohort 1 HorizonRelative/longUnavailable 40015ms
+stdout | src/test/assembledTemporalCurrentCarry.test.ts > temporal346 cohort 1 HorizonRelative/shortInaccessible
+M346 HorizonRelative shortInaccessible [{"at":1,"choice":-1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Open","progress":0,"physical":0}]},{"at":2,"choice":1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Open","progress":1,"physical":1}]},{"at":3,"choice":1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Open","progress":2,"physical":2}]},{"at":4,"choice":1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":5,"choice":-1,"goals":[{"status":"DeadlineMissed","progress":0,"physical":0},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":6,"choice":-1,"goals":[{"status":"DeadlineMissed","progress":0,"physical":0},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":7,"choice":-1,"goals":[{"status":"DeadlineMissed","progress":0,"physical":0},{"status":"Fulfilled","progress":3,"physical":3}]},{"at":8,"choice":-1,"goals":[{"status":"DeadlineMissed","progress":0,"physical":0},{"status":"Fulfilled","progress":3,"physical":3}]}]
+
+ ✓ src/test/assembledTemporalCurrentCarry.test.ts > temporal346 cohort 1 HorizonRelative/shortInaccessible 42407ms
+stdout | src/test/assembledTemporalCurrentCarry.test.ts > temporal346 cohort 1 HorizonRelative/longInaccessible
+M346 HorizonRelative longInaccessible [{"at":1,"choice":-1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Open","progress":0,"physical":0}]},{"at":2,"choice":0,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":0,"physical":0}]},{"at":3,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":0,"physical":0}]},{"at":4,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":0,"physical":0}]},{"at":5,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":0,"physical":0}]},{"at":6,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":0,"physical":0}]},{"at":7,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"Open","progress":0,"physical":0}]},{"at":8,"choice":-1,"goals":[{"status":"Fulfilled","progress":1,"physical":1},{"status":"DeadlineMissed","progress":0,"physical":0}]}]
+
+ ✓ src/test/assembledTemporalCurrentCarry.test.ts > temporal346 cohort 1 HorizonRelative/longInaccessible 33923ms
+stdout | src/test/assembledTemporalCurrentCarry.test.ts > temporal346 cohort 1 HorizonRelative/missingReceipt
+M346 HorizonRelative missingReceipt [{"at":1,"choice":-1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Open","progress":0,"physical":0}]},{"at":2,"choice":0,"goals":[{"status":"Open","progress":0,"physical":1},{"status":"Open","progress":0,"physical":0}]},{"at":3,"choice":1,"goals":[{"status":"Open","progress":0,"physical":1},{"status":"Open","progress":0,"physical":1}]},{"at":4,"choice":0,"goals":[{"status":"Open","progress":0,"physical":2},{"status":"Open","progress":0,"physical":1}]},{"at":5,"choice":1,"goals":[{"status":"DeadlineMissed","progress":0,"physical":2},{"status":"Open","progress":0,"physical":2}]},{"at":6,"choice":1,"goals":[{"status":"DeadlineMissed","progress":0,"physical":2},{"status":"Open","progress":0,"physical":3}]},{"at":7,"choice":1,"goals":[{"status":"DeadlineMissed","progress":0,"physical":2},{"status":"Open","progress":0,"physical":4}]},{"at":8,"choice":-1,"goals":[{"status":"DeadlineMissed","progress":0,"physical":2},{"status":"DeadlineMissed","progress":0,"physical":4}]}]
+
+ ✓ src/test/assembledTemporalCurrentCarry.test.ts > temporal346 cohort 1 HorizonRelative/missingReceipt 62925ms
+stdout | src/test/assembledTemporalCurrentCarry.test.ts > temporal346 cohort 1 HorizonRelative/hiddenBlocked
+M346 HorizonRelative hiddenBlocked [{"at":1,"choice":-1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Open","progress":0,"physical":0}]},{"at":2,"choice":0,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Open","progress":0,"physical":0}]},{"at":3,"choice":1,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Open","progress":0,"physical":0}]},{"at":4,"choice":0,"goals":[{"status":"Open","progress":0,"physical":0},{"status":"Open","progress":0,"physical":0}]},{"at":5,"choice":1,"goals":[{"status":"DeadlineMissed","progress":0,"physical":0},{"status":"Open","progress":0,"physical":0}]},{"at":6,"choice":1,"goals":[{"status":"DeadlineMissed","progress":0,"physical":0},{"status":"Open","progress":0,"physical":0}]},{"at":7,"choice":1,"goals":[{"status":"DeadlineMissed","progress":0,"physical":0},{"status":"Open","progress":0,"physical":0}]},{"at":8,"choice":-1,"goals":[{"status":"DeadlineMissed","progress":0,"physical":0},{"status":"DeadlineMissed","progress":0,"physical":0}]}]
+
+ ✓ src/test/assembledTemporalCurrentCarry.test.ts > temporal346 cohort 1 HorizonRelative/hiddenBlocked 62411ms
+
+ Test Files  1 passed (1)
+      Tests  7 passed | 21 skipped (28)
+   Start at  23:03:47
+   Duration  391.45s (transform 3.64s, setup 0ms, collect 64.30s, tests 326.74s, environment 0ms, prepare 101ms)
+
+
+EXIT 0; 392.012s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledTemporalCurrentCarry.test.ts", "-t", "^temporal346 (admission|saved-cohortA|current source)", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledTemporalCurrentCarry.test.ts > temporal346 admission and original source identity 3294ms
+ ✓ src/test/assembledTemporalCurrentCarry.test.ts > temporal346 saved-cohortA nonvacuous valuation and meaning 18251ms
+ × src/test/assembledTemporalCurrentCarry.test.ts > temporal346 current source and procedural correspondence
+   → HorizonRelative/main/ticks: expected [ …(8) ] to deeply equal [ …(8) ]
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledTemporalCurrentCarry.test.ts > temporal346 current source and procedural correspondence
+AssertionError: HorizonRelative/main/ticks: expected [ …(8) ] to deeply equal [ …(8) ]
+
+- Expected
++ Received
+
+  Array [
+    Object {
+      "after": Array [
+        Object {
+          "physical": 0,
+          "progress": 0,
+          "status": "Open",
+        },
+        Object {
+          "physical": 0,
+          "progress": 0,
+          "status": "Open",
+        },
+      ],
+      "at": 1,
+      "before": Array [
+        Object {
+          "physical": 0,
+          "progress": 0,
+          "status": "Absent",
+        },
+        Object {
+          "physical": 0,
+          "progress": 0,
+          "status": "Absent",
+        },
+      ],
+      "decisions": Array [],
+      "horizon": Array [],
+      "original": Object {
+        "access": Array [
+          false,
+          false,
+        ],
+        "after": Array [
+          Object {
+            "progress": 0,
+            "status": "Open",
+          },
+          Object {
+            "progress": 0,
+            "status": "Open",
+          },
+        ],
+        "available": Array [
+          false,
+          false,
+        ],
+        "before": Array [
+          Object {
+            "progress": 0,
+            "status": "Absent",
+          },
+          Object {
+            "progress": 0,
+            "status": "Absent",
+          },
+        ],
+        "decision": Object {
+          "bytes": "1c0817294db65011228fd2f05ae48d57d7039c1b7ba3816e7c6da5ded7236582",
+          "choice": -1,
+          "kind": 1,
+          "nuclei": 0,
+          "probability": Array [],
+        },
+        "intent": -1,
+        "receipt": null,
+        "values": Array [
+          "1/1",
+          "1/1",
+        ],
+      },
+      "receipts": Array [],
+      "workspace": Array [],
+    },
+    Object {
+      "after": Array [
+        Object {
+          "physical": 1,
+          "progress": 1,
+          "status": "Fulfilled",
+        },
+        Object {
+          "physical": 0,
+          "progress": 0,
+          "status": "Open",
+        },
+      ],
+      "at": 2,
+      "before": Array [
+        Object {
+          "physical": 0,
+          "progress": 0,
+          "status": "Open",
+        },
+        Object {
+          "physical": 0,
+          "progress": 0,
+          "status": "Open",
+        },
+      ],
+      "decisions": Array [
+        Object {
+          "bytes": "e5161ef2c273588a328b67fa22b5a0832354e2531ee67f2a867170d8bdf34f64",
+          "choice": 0,
+          "kind": 3,
+          "nuclei": 2,
+          "probability": Array [
+-           "2/3",
+-           "1/3",
++           Object {
++             "p": "2/3",
++             "task": 0,
++           },
++           Object {
++             "p": "1/3",
++             "task": 1,
++           },
+          ],
+        },
+      ],
+-     "horizon": Array [],
++     "horizon": Array [
++       Object {
++         "base": "1/1",
++         "factor": "1/1",
++         "task": 0,
++         "value": "1/1",
++       },
++       Object {
++         "base": "1/1",
++         "factor": "1/4",
++         "task": 1,
++         "value": "1/4",
++       },
++     ],
+      "original": Object {
+        "access": Array [
+          true,
+          true,
+        ],
+        "after": Array [
+          Object {
+            "progress": 1,
+            "status": "Fulfilled",
+          },
+          Object {
+            "progress": 0,
+            "status": "Open",
+          },
+        ],
+        "available": Array [
+          true,
+          true,
+        ],
+        "before": Array [
+          Object {
+            "progress": 0,
+            "status": "Open",
+          },
+          Object {
+            "progress": 0,
+            "status": "Open",
+          },
+        ],
+        "decision": Object {
+          "bytes": "10096878ca0d53efa2f049420eeae09ac189c36a647cf17578bff9a85d7f67fc",
+-         "choice": 1,
++         "choice": 0,
+          "kind": 3,
+          "nuclei": 2,
+          "probability": Array [
+-           "1/3",
+-           "2/3",
++           Object {
++             "p": "2/3",
++             "task": 0,
++           },
++           Object {
++             "p": "1/3",
++             "task": 1,
++           },
+          ],
+        },
+        "intent": 0,
+        "receipt": true,
+        "values": Array [
+          "1/1",
+          "1/4",
+        ],
+      },
+      "receipts": Array [
+        Object {
+          "success": true,
+          "task": 0,
+        },
+      ],
+      "workspace": Array [
+        0,
+        1,
+      ],
+    },
+    Object {
+      "after": Array [
+        Object {
+          "physical": 1,
+          "progress": 1,
+          "status": "Fulfilled",
+        },
+        Object {
+          "physical": 1,
+          "progress": 1,
+          "status": "Open",
+        },
+      ],
+      "at": 3,
+      "before": Array [
+        Object {
+          "physical": 1,
+          "progress": 1,
+          "status": "Fulfilled",
+        },
+        Object {
+          "physical": 0,
+          "progress": 0,
+          "status": "Open",
+        },
+      ],
+      "decisions": Array [
+        Object {
+          "bytes": "6a9c61bc2963bf8cd067fcd9a5bb587ddb1a6a19c0a1a2b3fdfdeac437c30cde",
+          "choice": 1,
+          "kind": 3,
+          "nuclei": 1,
+          "probability": Array [
+-           "1/1",
++           Object {
++             "p": "1/1",
++             "task": 1,
++           },
+          ],
+        },
+      ],
+-     "horizon": Array [],
++     "horizon": Array [
++       Object {
++         "base": "1/1",
++         "factor": "1/4",
++         "task": 1,
++         "value": "1/4",
++       },
++     ],
+      "original": Object {
+        "access": Array [
+          true,
+          true,
+        ],
+        "after": Array [
+          Object {
+            "progress": 1,
+            "status": "Fulfilled",
+          },
+          Object {
+            "progress": 1,
+            "status": "Open",
+          },
+        ],
+        "available": Array [
+          true,
+          true,
+        ],
+        "before": Array [
+          Object {
+            "progress": 1,
+            "status": "Fulfilled",
+          },
+          Object {
+            "progress": 0,
+            "status": "Open",
+          },
+        ],
+        "decision": Object {
+          "bytes": "54dc3e764bb855e01e8183fa34187c97bd1870f7d047d8806600e138847374c4",
+          "choice": 1,
+          "kind": 3,
+          "nuclei": 1,
+          "probability": Array [
+-           "1/1",
++           Object {
++             "p": "1/1",
++             "task": 1,
++           },
+          ],
+        },
+        "intent": 1,
+        "receipt": true,
+        "values": Array [
+          "1/1",
+          "1/4",
+        ],
+      },
+      "receipts": Array [
+        Object {
+          "success": true,
+          "task": 1,
+        },
+      ],
+      "workspace": Array [
+        1,
+      ],
+    },
+    Object {
+      "after": Array [
+        Object {
+          "physical": 1,
+          "progress": 1,
+          "status": "Fulfilled",
+        },
+        Object {
+          "physical": 2,
+          "progress": 2,
+          "status": "Open",
+        },
+      ],
+      "at": 4,
+      "before": Array [
+        Object {
+          "physical": 1,
+          "progress": 1,
+          "status": "Fulfilled",
+        },
+        Object {
+          "physical": 1,
+          "progress": 1,
+          "status": "Open",
+        },
+      ],
+      "decisions": Array [
+        Object {
+          "bytes": "a1991b09be99669e00d3f7c7ab59ad360e3913af1e53b51c0e468b031085964c",
+          "choice": 1,
+          "kind": 3,
+          "nuclei": 1,
+          "probability": Array [
+-           "1/1",
++           Object {
++             "p": "1/1",
++             "task": 1,
++           },
+          ],
+        },
+      ],
+-     "horizon": Array [],
++     "horizon": Array [
++       Object {
++         "base": "1/1",
++         "factor": "1/4",
++         "task": 1,
++         "value": "1/4",
++       },
++     ],
+      "original": Object {
+        "access": Array [
+          true,
+          true,
+        ],
+        "after": Array [
+          Object {
+            "progress": 1,
+            "status": "Fulfilled",
+          },
+          Object {
+            "progress": 2,
+            "status": "Open",
+          },
+        ],
+        "available": Array [
+          true,
+          true,
+        ],
+        "before": Array [
+          Object {
+            "progress": 1,
+            "status": "Fulfilled",
+          },
+          Object {
+            "progress": 1,
+            "status": "Open",
+          },
+        ],
+        "decision": Object {
+          "bytes": "de3d7729508ead63197ab46fd5b8dbf60dbb09dd063b8812bda784b81e093b75",
+          "choice": 1,
+          "kind": 3,
+          "nuclei": 1,
+          "probability": Array [
+-           "1/1",
++           Object {
++             "p": "1/1",
++             "task": 1,
++           },
+          ],
+        },
+        "intent": 1,
+        "receipt": true,
+        "values": Array [
+          "1/1",
+          "1/4",
+        ],
+      },
+      "receipts": Array [
+        Object {
+          "success": true,
+          "task": 1,
+        },
+      ],
+      "workspace": Array [
+        1,
+      ],
+    },
+    Object {
+      "after": Array [
+        Object {
+          "physical": 1,
+          "progress": 1,
+          "status": "Fulfilled",
+        },
+        Object {
+          "physical": 3,
+          "progress": 3,
+          "status": "Fulfilled",
+        },
+      ],
+      "at": 5,
+      "before": Array [
+        Object {
+          "physical": 1,
+          "progress": 1,
+          "status": "Fulfilled",
+        },
+        Object {
+          "physical": 2,
+          "progress": 2,
+          "status": "Open",
+        },
+      ],
+      "decisions": Array [
+        Object {
+          "bytes": "042bbc94a0cd4866d97e00eff94df85a5df2f76f38e8378f85f870d969e50174",
+          "choice": 1,
+          "kind": 3,
+          "nuclei": 1,
+          "probability": Array [
+-           "1/1",
++           Object {
++             "p": "1/1",
++             "task": 1,
++           },
+          ],
+        },
+      ],
+-     "horizon": Array [],
++     "horizon": Array [
++       Object {
++         "base": "1/1",
++         "factor": "1/1",
++         "task": 1,
++         "value": "1/1",
++       },
++     ],
+      "original": Object {
+        "access": Array [
+          true,
+          true,
+        ],
+        "after": Array [
+          Object {
+            "progress": 1,
+            "status": "Fulfilled",
+          },
+          Object {
+            "progress": 3,
+            "status": "Fulfilled",
+          },
+        ],
+        "available": Array [
+          true,
+          true,
+        ],
+        "before": Array [
+          Object {
+            "progress": 1,
+            "status": "Fulfilled",
+          },
+          Object {
+            "progress": 2,
+            "status": "Open",
+          },
+        ],
+        "decision": Object {
+          "bytes": "c95f08c29583ba3ec379e12d975d6f84723e5131657ee35e96cb4b29e73dabff",
+          "choice": 1,
+          "kind": 3,
+          "nuclei": 1,
+          "probability": Array [
+-           "1/1",
++           Object {
++             "p": "1/1",
++             "task": 1,
++           },
+          ],
+        },
+        "intent": 1,
+        "receipt": true,
+        "values": Array [
+          "1/1",
+          "1/1",
+        ],
+      },
+      "receipts": Array [
+        Object {
+          "success": true,
+          "task": 1,
+        },
+      ],
+      "workspace": Array [
+        1,
+      ],
+    },
+    Object {
+      "after": Array [
+        Object {
+          "physical": 1,
+          "progress": 1,
+          "status": "Fulfilled",
+        },
+        Object {
+          "physical": 3,
+          "progress": 3,
+          "status": "Fulfilled",
+        },
+      ],
+      "at": 6,
+      "before": Array [
+        Object {
+          "physical": 1,
+          "progress": 1,
+          "status": "Fulfilled",
+        },
+        Object {
+          "physical": 3,
+          "progress": 3,
+          "status": "Fulfilled",
+        },
+      ],
+      "decisions": Array [
+        Object {
+          "bytes": "57b0a027e8f24205a64fe3c78d54991f0483957fae1a01f6ac688880bec15bb8",
+          "choice": -1,
+          "kind": 1,
+          "nuclei": 0,
+          "probability": Array [],
+        },
+      ],
+      "horizon": Array [],
+      "original": Object {
+        "access": Array [
+          true,
+          true,
+        ],
+        "after": Array [
+          Object {
+            "progress": 1,
+            "status": "Fulfilled",
+          },
+          Object {
+            "progress": 3,
+            "status": "Fulfilled",
+          },
+        ],
+        "available": Array [
+          true,
+          true,
+        ],
+        "before": Array [
+          Object {
+            "progress": 1,
+            "status": "Fulfilled",
+          },
+          Object {
+            "progress": 3,
+            "status": "Fulfilled",
+          },
+        ],
+        "decision": Object {
+          "bytes": "8ffe590a05bf6bc463c93a8f4a1b0d35bff47a45a3a23003a3c3c1ffb20e5596",
+          "choice": -1,
+          "kind": 1,
+          "nuclei": 0,
+          "probability": Array [],
+        },
+        "intent": -1,
+        "receipt": null,
+        "values": Array [
+          "1/1",
+          "1/1",
+        ],
+      },
+      "receipts": Array [],
+      "workspace": Array [],
+    },
+    Object {
+      "after": Array [
+        Object {
+          "physical": 1,
+          "progress": 1,
+          "status": "Fulfilled",
+        },
+        Object {
+          "physical": 3,
+          "progress": 3,
+          "status": "Fulfilled",
+        },
+      ],
+      "at": 7,
+      "before": Array [
+        Object {
+          "physical": 1,
+          "progress": 1,
+          "status": "Fulfilled",
+        },
+        Object {
+          "physical": 3,
+          "progress": 3,
+          "status": "Fulfilled",
+        },
+      ],
+      "decisions": Array [
+        Object {
+          "bytes": "924fb3477b520a83c590f72c7e65316c7882b8d51ded07b608ef936df9fb0be9",
+          "choice": -1,
+          "kind": 1,
+          "nuclei": 0,
+          "probability": Array [],
+        },
+      ],
+      "horizon": Array [],
+      "original": Object {
+        "access": Array [
+          true,
+          true,
+        ],
+        "after": Array [
+          Object {
+            "progress": 1,
+            "status": "Fulfilled",
+          },
+          Object {
+            "progress": 3,
+            "status": "Fulfilled",
+          },
+        ],
+        "available": Array [
+          true,
+          true,
+        ],
+        "before": Array [
+          Object {
+            "progress": 1,
+            "status": "Fulfilled",
+          },
+          Object {
+            "progress": 3,
+            "status": "Fulfilled",
+          },
+        ],
+        "decision": Object {
+          "bytes": "3b4f5f11b4d9270cb1c6f96f4d639c626bc29886c6e337372645c4e8f5daa249",
+          "choice": -1,
+          "kind": 1,
+          "nuclei": 0,
+          "probability": Array [],
+        },
+        "intent": -1,
+        "receipt": null,
+        "values": Array [
+          "1/1",
+          "1/1",
+        ],
+      },
+      "receipts": Array [],
+      "workspace": Array [],
+    },
+    Object {
+      "after": Array [
+        Object {
+          "physical": 1,
+          "progress": 1,
+          "status": "Fulfilled",
+        },
+        Object {
+          "physical": 3,
+          "progress": 3,
+          "status": "Fulfilled",
+        },
+      ],
+      "at": 8,
+      "before": Array [
+        Object {
+          "physical": 1,
+          "progress": 1,
+          "status": "Fulfilled",
+        },
+        Object {
+          "physical": 3,
+          "progress": 3,
+          "status": "Fulfilled",
+        },
+      ],
+      "decisions": Array [],
+      "horizon": Array [],
+      "original": Object {
+        "access": Array [
+          true,
+          true,
+        ],
+        "after": Array [
+          Object {
+            "progress": 1,
+            "status": "Fulfilled",
+          },
+          Object {
+            "progress": 3,
+            "status": "Fulfilled",
+          },
+        ],
+        "available": Array [
+          true,
+          true,
+        ],
+        "before": Array [
+          Object {
+            "progress": 1,
+            "status": "Fulfilled",
+          },
+          Object {
+            "progress": 3,
+            "status": "Fulfilled",
+          },
+        ],
+        "decision": Object {
+          "bytes": "a09002121f1d16eeeab209a58ff64d7c7aa8ea61c92fc3dc9ee4d86c7ce666df",
+          "choice": -1,
+          "kind": 1,
+          "nuclei": 0,
+          "probability": Array [],
+        },
+        "intent": -1,
+        "receipt": null,
+        "values": Array [
+          "1/1",
+          "1/1",
+        ],
+      },
+      "receipts": Array [],
+      "workspace": Array [],
+    },
+  ]
+
+ ❯ src/test/assembledTemporalCurrentCarry.test.ts:92:95
+     90|  const prior=JSON.parse(readFileSync('docs/planning/ASSEMBLED_CHARACTE…
+     91|  for(const run of native.slice(0,14)){const name=run.law+'/'+run.name,…
+     92|   for(const field of ['input','initial','parameters','ticks'])expect(a…
+       |                                                                                               ^
+     93|   expect(unzip(a.source)).toEqual(unzip(b.source));expect(unzip(a.regi…
+     94|   const disuse=compareDisuseCarry(decode(unzip(a.save)),decode(unzip(b…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 2 passed | 25 skipped (28)
+   Start at  23:10:30
+   Duration  86.90s (transform 3.80s, setup 0ms, collect 64.97s, tests 21.58s, environment 0ms, prepare 106ms)
+
+
+EXIT 1; 87.493s
+
+Self-approved reader correction: first7 M278 summary arrays precede its documented nested-horizon/action-label repair. Preserve raw saves and all failed comparisons; compare current ticks against raw original outputs with corrected reader, same lifecycle/workspace/receipt fields. No native simulation rerun or law/input change. Full structured diff retained in M346_DIFFERENCES.json.
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledTemporalCurrentCarry.test.ts", "-t", "^temporal346 current source", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ × src/test/assembledTemporalCurrentCarry.test.ts > temporal346 current source and procedural correspondence 3736ms
+   → requires list
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledTemporalCurrentCarry.test.ts > temporal346 current source and procedural correspondence
+SchedulerContractError: requires list
+ ❯ invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ Module.dataItems src/campaign2/canonicalData.ts:23:50
+ ❯ src/test/fixtures/assembledProspectionDisuseCarry.ts:13:65
+ ❯ time src/test/fixtures/assembledProspectionDisuseCarry.ts:13:55
+ ❯ src/test/fixtures/assembledProspectionDisuseCarry.ts:18:55
+ ❯ Module.compareDisuseCarry src/test/fixtures/assembledProspectionDisuseCarry.ts:14:19
+ ❯ src/test/assembledTemporalCurrentCarry.test.ts:100:16
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+Serialized Error: { code: 'INVALID_CONFIGURATION', candidateTransitionData: undefined }
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 27 skipped (28)
+   Start at  23:12:46
+   Duration  68.49s (transform 3.60s, setup 0ms, collect 64.42s, tests 3.74s, environment 0ms, prepare 102ms)
+
+
+EXIT 1; 69.080s
+
+Reader repair: some trace projections are records, not output lists. Match the direct projection or list members without assuming all seams use list envelopes. Procedural producer/read/time requirements remain unchanged; no runtime/source change.
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledTemporalCurrentCarry.test.ts", "-t", "^temporal346 current source", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledTemporalCurrentCarry.test.ts > temporal346 current source and procedural correspondence 69769ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 27 skipped (28)
+   Start at  23:14:18
+   Duration  134.19s (transform 3.60s, setup 0ms, collect 64.06s, tests 69.77s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 134.745s
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.614s
+
+PASS 90 lossless blocks/67299554 decoded bytes; production/formal/control trees unchanged at133043a5.
+EXIT 0; 0.224s
+
+Lossless archive: compressed/decoded SHA, length and exact original bytes verified before index removal; originals restored at exact paths.
+[
+  {
+    "path": "docs/planning/ASSEMBLED_CHARACTER_M278_EVIDENCE.json",
+    "bytes": 2389238,
+    "sha256": "6e9c86eb753f1383186fc0652863abf0a18852afca9ce882b6a724a35ec73549",
+    "archive": {
+      "path": "evidence-archives/ASSEMBLED_CHARACTER_M278_EVIDENCE.json.gz",
+      "bytes": 1488367,
+      "sha256": "a596dbbd0a59a1487c07f7f3c2348ad11d72c3bf534d0e137603aa0f71a15549"
+    }
+  },
+  {
+    "path": "docs/planning/ASSEMBLED_CHARACTER_M346_EVIDENCE.json",
+    "bytes": 2428316,
+    "sha256": "e819ed60155e49394a22dfb2b96b1ee91ee3edf7a1db55d6117db8a127d09267",
+    "archive": {
+      "path": "evidence-archives/ASSEMBLED_CHARACTER_M346_EVIDENCE.json.gz",
+      "bytes": 1490233,
+      "sha256": "847ed43cb866a189c60d8f38dfeb5955e3ca2a2c95384a2ed249df657fa44d4e"
+    }
+  }
+]
+EXIT 0; 0.304s
+
+COMMAND ['npm.cmd', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+EXIT 0; 4.094s
+
+COMMAND ['npm.cmd', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+EXIT 0; 4.140s
+
+Retained source/control blobs versus0752136a: [["src/assembled/countedGoal.ts", "dd329eaa9302164bf37b3f797196985470bfc508"], ["src/assembled/countedGoalExecution.ts", "4ee965fab7e064eb483a5e585653632453486e88"], ["src/substrate/scheduler.ts", "77ab1724fdf9b56c02f85ef6d4676b892c7b3d93"], ["src/substrate/persistence.ts", "1c99492d294287c6949952b0a69d931a28adc4cf"], ["src/substrate/state.ts", "3b3beffb137f56f126881c3334506b5b4ff0565d"], ["src/substrate/random.ts", "905815166b78b3786122cdaea805fbee93202b32"], ["src/substrate/canonicalEncoding.ts", "4e95adea1fc4800f04d42bc376ad12bd79ecc2d2"], ["src/test/assembledTemporalOriginal.test.ts", "ddf2a36fbc0a81dc987691f3a21a92cf570a3683"], ["src/test/fixtures/assembledTemporalOriginal.ts", "3bc45a8acbe00919249ff4628e77fa9013df12ec"], ["src/test/fixtures/assembledCountedGoal.ts", "aa3eba013ffb200f7cc5893dd0f407a90e74a71f"], ["src/test/temporalGoalFixtures.ts", "2bbdcd0e711f485099fde6b8d5a2b87a32e42ed4"]]
+
+COMMAND git diff --cached --check
+EXIT 0; 0.090s
+
+COMMAND npm.cmd run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+EXIT 0; 0.834s
+PASS preservation, document/artifact limits and staged checks. Verification 1151.360s +30s closing = 1181.360s/1800; longest 408.302s/600.

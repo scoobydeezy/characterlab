@@ -1,0 +1,134 @@
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit"]
+
+EXIT 0; 23.531s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledAlternativeOutcomeCarry.test.ts", "-t", "^outcomes332 A ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledAlternativeOutcomeCarry.test.ts > outcomes332 A diversified
+M332 PASS diversified {"means":["1000","1000","1000"],"effects":["Applied","Applied","Applied"],"observerBytes":637563}
+
+ ✓ src/test/assembledAlternativeOutcomeCarry.test.ts > outcomes332 A diversified 139014ms
+stdout | src/test/assembledAlternativeOutcomeCarry.test.ts > outcomes332 A falseTraining
+M332 PASS falseTraining {"means":["1000","1000","1000"],"effects":["Applied","Applied","Applied"],"observerBytes":637563}
+
+ ✓ src/test/assembledAlternativeOutcomeCarry.test.ts > outcomes332 A falseTraining 80620ms
+stdout | src/test/assembledAlternativeOutcomeCarry.test.ts > outcomes332 A deniedFeedback
+M332 PASS deniedFeedback {"means":["1000","1000","1000"],"effects":["Applied","Applied","Applied"],"observerBytes":635214}
+
+ ✓ src/test/assembledAlternativeOutcomeCarry.test.ts > outcomes332 A deniedFeedback 82989ms
+stdout | src/test/assembledAlternativeOutcomeCarry.test.ts > outcomes332 A hiddenBlocked
+M332 PASS hiddenBlocked {"means":["1000","1000","1000"],"effects":["Blocked","Blocked","Blocked"],"observerBytes":635214}
+
+ ✓ src/test/assembledAlternativeOutcomeCarry.test.ts > outcomes332 A hiddenBlocked 76038ms
+
+ Test Files  1 passed (1)
+      Tests  4 passed | 42 skipped (46)
+   Start at  17:54:33
+   Duration  384.44s (transform 3.63s, setup 0ms, collect 5.37s, tests 378.66s, environment 0ms, prepare 112ms)
+
+
+EXIT 0; 385.009s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledAlternativeOutcomeCarry.test.ts", "-t", "^outcomes332 B ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledAlternativeOutcomeCarry.test.ts > outcomes332 B falseSuccess
+M332 PASS falseSuccess {"means":["1000","1000","1000"],"effects":["Blocked","Blocked","Blocked"],"observerBytes":637563}
+
+ ✓ src/test/assembledAlternativeOutcomeCarry.test.ts > outcomes332 B falseSuccess 140493ms
+stdout | src/test/assembledAlternativeOutcomeCarry.test.ts > outcomes332 B trueSuccess
+M332 PASS trueSuccess {"means":["1000","1000","1000"],"effects":["Applied","Applied","Applied"],"observerBytes":637563}
+
+ ✓ src/test/assembledAlternativeOutcomeCarry.test.ts > outcomes332 B trueSuccess 76881ms
+stdout | src/test/assembledAlternativeOutcomeCarry.test.ts > outcomes332 B failure
+M332 PASS failure {"means":["1000","667","750"],"effects":["Blocked","Applied","Applied"],"observerBytes":637756}
+
+ ✓ src/test/assembledAlternativeOutcomeCarry.test.ts > outcomes332 B failure 75972ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 43 skipped (46)
+   Start at  18:01:15
+   Duration  299.28s (transform 3.75s, setup 0ms, collect 5.55s, tests 293.35s, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 299.841s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledAlternativeOutcomeCarry.test.ts", "-t", "^outcomes332 (whole|failed|all22) ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledAlternativeOutcomeCarry.test.ts > outcomes332 whole safe views and pre-outcome meaning
+stdout | src/test/assembledAlternativeOutcomeCarry.test.ts > outcomes332 failed delivery repeat and restore
+M332 repeated9
+
+stdout | src/test/assembledAlternativeOutcomeCarry.test.ts > outcomes332 failed delivery repeat and restore
+M332 restored9
+
+ ✓ src/test/assembledAlternativeOutcomeCarry.test.ts > outcomes332 failed delivery repeat and restore 299628ms
+ ✓ src/test/assembledAlternativeOutcomeCarry.test.ts > outcomes332 all22 correspondence
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 43 skipped (46)
+   Start at  18:06:30
+   Duration  305.60s (transform 3.70s, setup 0ms, collect 5.47s, tests 299.72s, environment 0ms, prepare 104ms)
+
+
+EXIT 0; 306.172s
+
+COMMAND ["npm.cmd", "run", "check:boundaries"]
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 3.827s
+
+COMMAND ["npm.cmd", "run", "check:research"]
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.871s
+
+PASS 28 lossless blocks/40678236 decoded bytes; production/formal/control trees unchanged at133043a5.
+EXIT 0; 0.154s
+
+Lossless archive: compressed/decoded SHA, length and exact original bytes verified before index removal; originals restored at exact paths.
+[
+  {
+    "path": "docs/planning/ASSEMBLED_CHARACTER_M332_OUTCOME_EVIDENCE.json",
+    "bytes": 2289418,
+    "sha256": "a0580162138582815fa2e102690194d4abea7d3a0668bb1d1b746f4b28126781",
+    "archive": {
+      "path": "evidence-archives/ASSEMBLED_CHARACTER_M332_OUTCOME_EVIDENCE.json.gz",
+      "bytes": 1584956,
+      "sha256": "8db02678c1f3bbd6c71bc46ded90751f0b7ffa05dfeaa600a482598febd65435"
+    }
+  }
+]
+EXIT 0; 0.130s
+
+COMMAND ["node", "--input-type=module", "-e", "import fs from 'node:fs';import {restoreOne} from './scripts/restore-evidence.mjs';const m=JSON.parse(fs.readFileSync('evidence-archives/manifest.json'));for(const e of m.files.filter(e=>/M(250|332)_/.test(e.path)))console.log(await restoreOne(process.cwd(),e,true),e.path);"]
+already verified docs/planning/ASSEMBLED_CHARACTER_M250_EVIDENCE.json
+already verified docs/planning/ASSEMBLED_CHARACTER_M332_OUTCOME_EVIDENCE.json
+
+EXIT 0; 0.145s
+
+COMMAND git diff --cached --check
+EXIT 0; 0.055s
+
+COMMAND npm.cmd run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+EXIT 0; 0.850s
+PASS preservation, document/artifact limits and staged checks. Verification 1023.585s +30s closing = 1053.585s/1800; longest 385.009s/600.

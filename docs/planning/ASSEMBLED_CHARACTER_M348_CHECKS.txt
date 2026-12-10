@@ -1,0 +1,119 @@
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.499s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledProcrastinationCurrentCarry.test.ts", "-t", "^postpone348 [1-4]/", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledProcrastinationCurrentCarry.test.ts > postpone348 1/main
+M348 1 main [{"step":1,"choice":-1,"access":false,"goal":{"status":"Open","progress":0,"physical":0}},{"step":2,"choice":0,"access":true,"goal":{"status":"Open","progress":1,"physical":1}},{"step":3,"choice":0,"access":true,"goal":{"status":"Open","progress":2,"physical":2}},{"step":4,"choice":1,"access":true,"goal":{"status":"Open","progress":2,"physical":2}},{"step":5,"choice":1,"access":true,"goal":{"status":"Open","progress":2,"physical":2}},{"step":6,"choice":0,"access":true,"goal":{"status":"Fulfilled","progress":3,"physical":3}},{"step":7,"choice":-1,"access":false,"goal":{"status":"Fulfilled","progress":3,"physical":3}},{"step":8,"choice":-1,"access":false,"goal":{"status":"Fulfilled","progress":3,"physical":3}}]
+
+ ✓ src/test/assembledProcrastinationCurrentCarry.test.ts > postpone348 1/main 68237ms
+stdout | src/test/assembledProcrastinationCurrentCarry.test.ts > postpone348 2/main
+M348 2 main [{"step":1,"choice":-1,"access":false,"goal":{"status":"Open","progress":0,"physical":0}},{"step":2,"choice":0,"access":true,"goal":{"status":"Open","progress":1,"physical":1}},{"step":3,"choice":0,"access":true,"goal":{"status":"Open","progress":2,"physical":2}},{"step":4,"choice":0,"access":true,"goal":{"status":"Fulfilled","progress":3,"physical":3}},{"step":5,"choice":1,"access":false,"goal":{"status":"Fulfilled","progress":3,"physical":3}},{"step":6,"choice":-1,"access":false,"goal":{"status":"Fulfilled","progress":3,"physical":3}},{"step":7,"choice":-1,"access":false,"goal":{"status":"Fulfilled","progress":3,"physical":3}},{"step":8,"choice":-1,"access":false,"goal":{"status":"Fulfilled","progress":3,"physical":3}}]
+
+ ✓ src/test/assembledProcrastinationCurrentCarry.test.ts > postpone348 2/main 59776ms
+stdout | src/test/assembledProcrastinationCurrentCarry.test.ts > postpone348 3/main
+M348 3 main [{"step":1,"choice":-1,"access":false,"goal":{"status":"Open","progress":0,"physical":0}},{"step":2,"choice":0,"access":true,"goal":{"status":"Open","progress":1,"physical":1}},{"step":3,"choice":0,"access":true,"goal":{"status":"Open","progress":2,"physical":2}},{"step":4,"choice":1,"access":true,"goal":{"status":"Open","progress":2,"physical":2}},{"step":5,"choice":1,"access":true,"goal":{"status":"Open","progress":2,"physical":2}},{"step":6,"choice":0,"access":true,"goal":{"status":"Fulfilled","progress":3,"physical":3}},{"step":7,"choice":-1,"access":false,"goal":{"status":"Fulfilled","progress":3,"physical":3}},{"step":8,"choice":-1,"access":false,"goal":{"status":"Fulfilled","progress":3,"physical":3}}]
+
+ ✓ src/test/assembledProcrastinationCurrentCarry.test.ts > postpone348 3/main 65189ms
+stdout | src/test/assembledProcrastinationCurrentCarry.test.ts > postpone348 4/main
+M348 4 main [{"step":1,"choice":-1,"access":false,"goal":{"status":"Open","progress":0,"physical":0}},{"step":2,"choice":0,"access":true,"goal":{"status":"Open","progress":1,"physical":1}},{"step":3,"choice":0,"access":true,"goal":{"status":"Open","progress":2,"physical":2}},{"step":4,"choice":0,"access":true,"goal":{"status":"Fulfilled","progress":3,"physical":3}},{"step":5,"choice":-1,"access":false,"goal":{"status":"Fulfilled","progress":3,"physical":3}},{"step":6,"choice":-1,"access":false,"goal":{"status":"Fulfilled","progress":3,"physical":3}},{"step":7,"choice":-1,"access":false,"goal":{"status":"Fulfilled","progress":3,"physical":3}},{"step":8,"choice":-1,"access":false,"goal":{"status":"Fulfilled","progress":3,"physical":3}}]
+
+ ✓ src/test/assembledProcrastinationCurrentCarry.test.ts > postpone348 4/main 50596ms
+stdout | src/test/assembledProcrastinationCurrentCarry.test.ts > postpone348 1/noAccess
+M348 1 noAccess [{"step":1,"choice":-1,"access":false,"goal":{"status":"Open","progress":0,"physical":0}},{"step":2,"choice":1,"access":false,"goal":{"status":"Open","progress":0,"physical":0}},{"step":3,"choice":1,"access":false,"goal":{"status":"Open","progress":0,"physical":0}},{"step":4,"choice":1,"access":false,"goal":{"status":"Open","progress":0,"physical":0}},{"step":5,"choice":1,"access":false,"goal":{"status":"Open","progress":0,"physical":0}},{"step":6,"choice":-1,"access":false,"goal":{"status":"DeadlineMissed","progress":0,"physical":0}},{"step":7,"choice":-1,"access":false,"goal":{"status":"DeadlineMissed","progress":0,"physical":0}},{"step":8,"choice":-1,"access":false,"goal":{"status":"DeadlineMissed","progress":0,"physical":0}}]
+
+ ✓ src/test/assembledProcrastinationCurrentCarry.test.ts > postpone348 1/noAccess 48824ms
+stdout | src/test/assembledProcrastinationCurrentCarry.test.ts > postpone348 1/lostAccess
+M348 1 lostAccess [{"step":1,"choice":-1,"access":false,"goal":{"status":"Open","progress":0,"physical":0}},{"step":2,"choice":0,"access":true,"goal":{"status":"Open","progress":1,"physical":1}},{"step":3,"choice":1,"access":false,"goal":{"status":"Open","progress":1,"physical":1}},{"step":4,"choice":1,"access":false,"goal":{"status":"Open","progress":1,"physical":1}},{"step":5,"choice":1,"access":true,"goal":{"status":"Open","progress":1,"physical":1}},{"step":6,"choice":0,"access":true,"goal":{"status":"DeadlineMissed","progress":2,"physical":2}},{"step":7,"choice":-1,"access":false,"goal":{"status":"DeadlineMissed","progress":2,"physical":2}},{"step":8,"choice":-1,"access":false,"goal":{"status":"DeadlineMissed","progress":2,"physical":2}}]
+
+ ✓ src/test/assembledProcrastinationCurrentCarry.test.ts > postpone348 1/lostAccess 59212ms
+
+ Test Files  1 passed (1)
+      Tests  6 passed | 15 skipped (21)
+   Start at  23:43:24
+   Duration  416.53s (transform 3.63s, setup 0ms, collect 64.25s, tests 351.84s, environment 0ms, prepare 109ms)
+
+
+EXIT 0; 417.088s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledProcrastinationCurrentCarry.test.ts", "-t", "^postpone348 (admission|repeat continuation|hidden reminder|current source)", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledProcrastinationCurrentCarry.test.ts > postpone348 admission ownership and actual cue provenance 6671ms
+ ✓ src/test/assembledProcrastinationCurrentCarry.test.ts > postpone348 repeat continuation and early-lane rollback 164310ms
+ ✓ src/test/assembledProcrastinationCurrentCarry.test.ts > postpone348 hidden reminder and exact old temporal carry 29292ms
+ ✓ src/test/assembledProcrastinationCurrentCarry.test.ts > postpone348 current source and procedural correspondence 34725ms
+
+ Test Files  1 passed (1)
+      Tests  4 passed | 17 skipped (21)
+   Start at  23:50:32
+   Duration  300.06s (transform 3.63s, setup 0ms, collect 64.63s, tests 235.00s, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 300.615s
+
+PASS 59 lossless blocks/45123254 decoded bytes; production/formal/control trees unchanged at133043a5.
+EXIT 0; 0.170s
+
+Lossless archive: compressed/decoded SHA, length and exact original bytes verified before index removal; originals restored at exact paths.
+[
+  {
+    "path": "docs/planning/ASSEMBLED_CHARACTER_M280_EVIDENCE.json",
+    "bytes": 1296950,
+    "sha256": "6db8aa7f6456c65e49b7d4697272cadc5a9b6f43fbda93e00cdff5698289565b",
+    "archive": {
+      "path": "evidence-archives/ASSEMBLED_CHARACTER_M280_EVIDENCE.json.gz",
+      "bytes": 899717,
+      "sha256": "d47b377651958ccfbd3cdb9515b4914d8a6b2bfb30d4795c38e4c74594a0e34a"
+    }
+  },
+  {
+    "path": "docs/planning/ASSEMBLED_CHARACTER_M348_EVIDENCE.json",
+    "bytes": 1304473,
+    "sha256": "707583563e7869e189680d27b6c22cbd4c8b57f2aea01852628be8fc7b585298",
+    "archive": {
+      "path": "evidence-archives/ASSEMBLED_CHARACTER_M348_EVIDENCE.json.gz",
+      "bytes": 895116,
+      "sha256": "edb0030391bcfbe46b6c14c2a548a043fc06f6d9715c867c5e632ca1126d70da"
+    }
+  }
+]
+EXIT 0; 0.252s
+
+COMMAND ['npm.cmd', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+EXIT 0; 4.074s
+
+COMMAND ['npm.cmd', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+EXIT 0; 3.969s
+
+Packaging source-path correction: workMaintenanceExecution.ts does not exist; workMaintenance.ts contains the implementation. Initial provenance command failed before result/staging; archived bytes and passed checks remain unchanged.
+EXIT 1; 1.000s
+
+Eight preserved producer/consumer/fixture blobs versus32586c99: [["src/assembled/workMaintenance.ts", "6087bcd13e04a3cbec0a1cb0f51e33ae7fd6eb0d"], ["src/assembled/horizon.ts", "2b5f200f28bab10bd9bfcfb196f5fca64a0ba867"], ["src/assembled/horizonExecution.ts", "e7a6ede36e325cccc5b8dea4ec61a04418efbba8"], ["src/assembled/countedGoal.ts", "dd329eaa9302164bf37b3f797196985470bfc508"], ["src/assembled/countedGoalExecution.ts", "4ee965fab7e064eb483a5e585653632453486e88"], ["src/test/assembledProcrastinationOriginal.test.ts", "4060aa33a739e359bd1eff117e8a4c493e3419dc"], ["src/test/fixtures/assembledProcrastinationOriginal.ts", "40a5ecc8fba13de4f27ef1d93e92c5864603cf2a"], ["src/test/procrastinationFixtures.ts", "2b8317040b15fc75738b86ba5173a40d87757920"]]
+
+COMMAND git diff --cached --check
+EXIT 0; 0.077s
+
+COMMAND npm.cmd run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+EXIT 0; 0.839s
+PASS preservation, document/artifact limits and staged checks. Verification 752.583s +30s closing = 782.583s/1800; longest 417.088s/600.

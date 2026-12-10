@@ -1,0 +1,148 @@
+
+COMMAND npx vitest run src/test/assembledUndertakingDomains.test.ts -t "identity409" --bail 1
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledUndertakingDomains.test.ts', '-t', 'identity409', '--bail', '1']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledUndertakingDomains.test.ts (70 tests | 1 failed | 67 skipped) 82070ms
+   × identity409 attendance 82068ms
+     → expected 2n to be 3n // Object.is equality
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledUndertakingDomains.test.ts > identity409 attendance
+AssertionError: expected 2n to be 3n // Object.is equality
+
+- Expected
++ Received
+
+- 3n
++ 2n
+
+ ❯ src/test/assembledUndertakingDomains.test.ts:49:101
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 67 skipped (70)
+   Start at  19:53:59
+   Duration  146.43s (transform 3.75s, setup 0ms, collect 63.88s, tests 82.07s, environment 0ms, prepare 128ms)
+
+
+EXIT 1; 146.987s
+
+COMMAND npx vitest run src/test/assembledUndertakingDomains.test.ts -t "identity409" --bail 1
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledUndertakingDomains.test.ts', '-t', 'identity409', '--bail', '1']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledUndertakingDomains.test.ts (70 tests | 1 failed | 67 skipped) 82530ms
+   × identity409 attendance 82529ms
+     → expected 2n to be 3n // Object.is equality
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledUndertakingDomains.test.ts > identity409 attendance
+AssertionError: expected 2n to be 3n // Object.is equality
+
+- Expected
++ Received
+
+- 3n
++ 2n
+
+ ❯ src/test/assembledUndertakingDomains.test.ts:51:101
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 67 skipped (70)
+   Start at  19:59:43
+   Duration  147.68s (transform 3.73s, setup 0ms, collect 64.65s, tests 82.53s, environment 0ms, prepare 136ms)
+
+
+EXIT 1; 148.23s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 24.875s
+
+COMMAND npx vitest run src/test/assembledUndertakingDomains.test.ts -t identity409 --bail 1
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledUndertakingDomains.test.ts', '-t', 'identity409', '--bail', '1']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledUndertakingDomains.test.ts (70 tests | 1 failed | 67 skipped) 239259ms
+   ✓ identity409 attendance 123528ms
+   ✓ identity409 attendanceDenied 113414ms
+   × identity409 captured privacy and execution gate 2314ms
+     → expected 'ffcb27b919d2e9058d2505ea8219960a64d8e…' to be 'a2d5b464218286e4cb0a7ebdc356c611b6a40…' // Object.is equality
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledUndertakingDomains.test.ts > identity409 captured privacy and execution gate
+AssertionError: expected 'ffcb27b919d2e9058d2505ea8219960a64d8e…' to be 'a2d5b464218286e4cb0a7ebdc356c611b6a40…' // Object.is equality
+
+Expected: "a2d5b464218286e4cb0a7ebdc356c611b6a40f02fbefd76ffdb3540ab6360022"
+Received: "ffcb27b919d2e9058d2505ea8219960a64d8ef2b72c3db8414a9f8b1116cd7a1"
+
+ ❯ src/test/assembledUndertakingDomains.test.ts:69:34
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 2 passed | 67 skipped (70)
+   Start at  20:09:46
+   Duration  304.58s (transform 3.70s, setup 0ms, collect 64.79s, tests 239.26s, environment 0ms, prepare 120ms)
+
+
+EXIT 1; 305.131s
+
+COMMAND npx vitest run src/test/assembledUndertakingDomains.test.ts -t "identity409 (hidden|captured)" --bail 1
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledUndertakingDomains.test.ts', '-t', 'identity409 (hidden|captured)', '--bail', '1']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledUndertakingDomains.test.ts (71 tests | 69 skipped) 129508ms
+   ✓ identity409 hidden 120482ms
+   ✓ identity409 captured privacy and execution gate 9025ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 69 skipped (71)
+   Start at  20:16:13
+   Duration  194.89s (transform 3.71s, setup 0ms, collect 64.62s, tests 129.51s, environment 0ms, prepare 318ms)
+
+
+EXIT 0; 195.889s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 26.522s
+
+ARTIFACT CHECK: receipts, canonical payload lengths/hashes, decoded bytes, raw budget and exact gzip round-trip PASS.
+EXIT 0; 3.843s
+
+COMMAND npm run check:boundaries
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.018s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4467}
+
+EXIT 0; 3.927s

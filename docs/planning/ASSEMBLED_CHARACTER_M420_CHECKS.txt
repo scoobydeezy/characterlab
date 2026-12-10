@@ -1,0 +1,517 @@
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 26.471s
+
+COMMAND npx vitest run src/test/assembledLongitudinalStory.test.ts -t "longitudinal420 primary" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledLongitudinalStory.test.ts', '-t', 'longitudinal420 primary', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledLongitudinalStory.test.ts (9 tests | 1 failed | 8 skipped) 2628ms
+   × longitudinal420 primary 2627ms
+     → strategy receipt conflict
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledLongitudinalStory.test.ts > longitudinal420 primary
+SchedulerContractError: strategy receipt conflict
+ ❯ Module.invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ require src/assembled/strategy.ts:16:44
+ ❯ Module.validateDisplayHistory src/assembled/strategy.ts:25:506
+ ❯ Module.compileCharacterInputs src/assembled/inputs.ts:99:20
+ ❯ Module.createCharacterRun src/assembled/character.ts:45:63
+ ❯ Module.start src/test/fixtures/assembledSkillCarry.ts:46:202
+ ❯ src/test/assembledLongitudinalStory.test.ts:45:10
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 8 skipped (9)
+   Start at  03:09:41
+   Duration  69.01s (transform 3.57s, setup 0ms, collect 66.07s, tests 2.63s, environment 0ms, prepare 104ms)
+
+
+EXIT 1; 69.56s
+
+COMMAND npx vitest run src/test/assembledLongitudinalStory.test.ts -t "longitudinal420 primary" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledLongitudinalStory.test.ts', '-t', 'longitudinal420 primary', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledLongitudinalStory.test.ts (9 tests | 1 failed | 8 skipped) 104579ms
+   × longitudinal420 primary 104578ms
+     → magnitude lies outside its declared lattice domain
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledLongitudinalStory.test.ts > longitudinal420 primary
+SchedulerContractError: magnitude lies outside its declared lattice domain
+ ❯ Object.validateMagnitude src/campaign2/adaptationDomains.ts:97:73
+     95|       }else{
+     96|         const maximum=spec!.value===297n?scales.get(spec!.name):spec!.…
+     97|         if(magnitude<0n||(maximum!==undefined&&magnitude>maximum))thro…
+       |                                                                         ^
+     98|       }
+     99|     },
+ ❯ src/campaign2/adaptationEvaluation.ts:95:23
+ ❯ executeNext src/campaign2/adaptationEvaluation.ts:81:47
+ ❯ Object.execute src/campaign2/adaptationEvaluation.ts:125:32
+ ❯ Object.execute src/assembled/runtime.ts:476:32
+ ❯ Object.execute src/assembled/runtime.ts:503:529
+ ❯ Object.execute src/assembled/runtime.ts:520:278
+ ❯ Object.execute src/assembled/runtime.ts:532:96
+ ❯ Object.execute src/assembled/runtime.ts:540:294
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 8 skipped (9)
+   Start at  03:13:06
+   Duration  170.52s (transform 3.52s, setup 0ms, collect 65.57s, tests 104.58s, environment 0ms, prepare 102ms)
+
+
+EXIT 1; 171.063s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.717s
+
+COMMAND npx vitest run src/test/assembledLongitudinalStory.test.ts -t "longitudinal420 primary" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledLongitudinalStory.test.ts', '-t', 'longitudinal420 primary', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledLongitudinalStory.test.ts (9 tests | 1 failed | 8 skipped) 1806ms
+   × longitudinal420 primary 1805ms
+     → undeclared topology change: references, schemas, phases, ownership and producers are fixed
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledLongitudinalStory.test.ts > longitudinal420 primary
+SchedulerContractError: undeclared topology change: references, schemas, phases, ownership and producers are fixed
+ ❯ Module.invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ Module.compileCharacterModel src/assembled/model.ts:393:145
+ ❯ Module.prepareCharacterModel src/assembled/character.ts:30:110
+ ❯ Module.start src/test/fixtures/assembledSkillCarry.ts:46:167
+ ❯ src/test/assembledLongitudinalStory.test.ts:50:10
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 8 skipped (9)
+   Start at  03:25:08
+   Duration  65.73s (transform 3.48s, setup 0ms, collect 63.60s, tests 1.81s, environment 0ms, prepare 101ms)
+
+
+EXIT 1; 66.272s
+
+COMMAND npx vitest run src/test/assembledLongitudinalStory.test.ts -t "longitudinal420 primary" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledLongitudinalStory.test.ts', '-t', 'longitudinal420 primary', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledLongitudinalStory.test.ts (9 tests | 1 failed | 8 skipped) 1591ms
+   × longitudinal420 primary 1590ms
+     → requires text
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledLongitudinalStory.test.ts > longitudinal420 primary
+SchedulerContractError: requires text
+ ❯ invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ Module.dataText src/campaign2/canonicalData.ts:17:52
+ ❯ declared src/assembled/configurationTopology.ts:11:33
+ ❯ src/assembled/configurationTopology.ts:22:59
+ ❯ Module.configurationTopology src/assembled/configurationTopology.ts:22:20
+ ❯ Module.compileCharacterModel src/assembled/model.ts:386:44
+ ❯ Module.prepareCharacterModel src/assembled/character.ts:30:116
+ ❯ Module.start src/test/fixtures/assembledSkillCarry.ts:46:115
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 8 skipped (9)
+   Start at  03:29:29
+   Duration  66.69s (transform 3.45s, setup 0ms, collect 64.78s, tests 1.59s, environment 0ms, prepare 101ms)
+
+
+EXIT 1; 67.234s
+
+COMMAND npx vitest run src/test/assembledAdaptationCapacity.test.ts --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledAdaptationCapacity.test.ts', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledAdaptationCapacity.test.ts (3 tests | 2 failed) 185ms
+   × capacity420 admits only declared scalar capacities without mutating source or old admission 71ms
+     → requires 171/1
+   × capacity420 preserves unit, domain, finite variant and update-rule topology 30ms
+     → requires 171/1
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledAdaptationCapacity.test.ts > capacity420 admits only declared scalar capacities without mutating source or old admission
+SchedulerContractError: requires 171/1
+ ❯ invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ Module.dataRecord src/campaign2/canonicalData.ts:9:117
+ ❯ src/test/assembledAdaptationCapacity.test.ts:15:83
+ ❯ change src/test/assembledAdaptationCapacity.test.ts:15:67
+ ❯ tol src/test/assembledAdaptationCapacity.test.ts:17:48
+ ❯ src/test/assembledAdaptationCapacity.test.ts:22:22
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  src/test/assembledAdaptationCapacity.test.ts > capacity420 preserves unit, domain, finite variant and update-rule topology
+SchedulerContractError: requires 171/1
+ ❯ invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ Module.dataRecord src/campaign2/canonicalData.ts:9:117
+ ❯ src/test/assembledAdaptationCapacity.test.ts:15:83
+ ❯ change src/test/assembledAdaptationCapacity.test.ts:15:67
+ ❯ src/test/assembledAdaptationCapacity.test.ts:36:13
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 1 passed (3)
+   Start at  03:31:01
+   Duration  1.44s (transform 634ms, setup 0ms, collect 955ms, tests 185ms, environment 0ms, prepare 102ms)
+
+
+EXIT 1; 1.957s
+
+COMMAND npx vitest run src/test/assembledAdaptationCapacity.test.ts --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledAdaptationCapacity.test.ts', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledAdaptationCapacity.test.ts (3 tests) 446ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed (3)
+   Start at  03:31:21
+   Duration  1.66s (transform 624ms, setup 0ms, collect 930ms, tests 446ms, environment 0ms, prepare 101ms)
+
+
+EXIT 0; 2.156s
+
+COMMAND npx vitest run src/test/assembledLongitudinalStory.test.ts -t "longitudinal420 primary" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledLongitudinalStory.test.ts', '-t', 'longitudinal420 primary', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledLongitudinalStory.test.ts (9 tests | 1 failed | 8 skipped) 104469ms
+   × longitudinal420 primary 104468ms
+     → magnitude lies outside its declared lattice domain
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledLongitudinalStory.test.ts > longitudinal420 primary
+SchedulerContractError: magnitude lies outside its declared lattice domain
+ ❯ Object.validateMagnitude src/campaign2/adaptationDomains.ts:97:73
+     95|       }else{
+     96|         const maximum=spec!.value===297n?scales.get(spec!.name):spec!.…
+     97|         if(magnitude<0n||(maximum!==undefined&&magnitude>maximum))thro…
+       |                                                                         ^
+     98|       }
+     99|     },
+ ❯ src/campaign2/adaptationEvaluation.ts:95:23
+ ❯ executeNext src/campaign2/adaptationEvaluation.ts:81:47
+ ❯ Object.execute src/campaign2/adaptationEvaluation.ts:125:32
+ ❯ Object.execute src/assembled/runtime.ts:476:32
+ ❯ Object.execute src/assembled/runtime.ts:503:529
+ ❯ Object.execute src/assembled/runtime.ts:520:278
+ ❯ Object.execute src/assembled/runtime.ts:532:96
+ ❯ Object.execute src/assembled/runtime.ts:540:294
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 8 skipped (9)
+   Start at  03:31:31
+   Duration  168.27s (transform 3.48s, setup 0ms, collect 63.42s, tests 104.47s, environment 0ms, prepare 101ms)
+
+
+EXIT 1; 168.819s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.535s
+
+COMMAND npx vitest run src/test/assembledLongitudinalStory.test.ts -t "longitudinal420 primary" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledLongitudinalStory.test.ts', '-t', 'longitudinal420 primary', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledLongitudinalStory.test.ts (9 tests | 1 failed | 8 skipped) 2796ms
+   × longitudinal420 primary 2795ms
+     → wrong version or duplicate adaptation definition
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledLongitudinalStory.test.ts > longitudinal420 primary
+SchedulerContractError: wrong version or duplicate adaptation definition
+ ❯ Module.invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ Module.compileAdaptationDomains src/campaign2/adaptationDomains.ts:38:61
+ ❯ Module.compileCharacterState src/assembled/state.ts:56:78
+ ❯ Module.prepareCharacterModel src/assembled/character.ts:30:156
+ ❯ Module.start src/test/fixtures/assembledSkillCarry.ts:46:167
+ ❯ src/test/assembledLongitudinalStory.test.ts:50:10
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 8 skipped (9)
+   Start at  03:39:23
+   Duration  67.81s (transform 3.48s, setup 0ms, collect 64.69s, tests 2.80s, environment 0ms, prepare 100ms)
+
+
+EXIT 1; 68.346s
+
+COMMAND npx vitest run src/test/assembledLongitudinalStory.test.ts -t "longitudinal420 (capacity binding|primary)" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledLongitudinalStory.test.ts', '-t', 'longitudinal420 (capacity binding|primary)', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledLongitudinalStory.test.ts (10 tests | 1 failed | 8 skipped) 150167ms
+   × longitudinal420 primary 147694ms
+     → cognitive record grammar: unsupported receiving record version
+   ✓ longitudinal420 capacity binding 2472ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledLongitudinalStory.test.ts > longitudinal420 primary
+SchedulerContractError: cognitive record grammar: unsupported receiving record version
+ ❯ Module.invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ fail src/assembled/codecs.ts:39:36
+ ❯ Module.receivingRecord src/assembled/codecs.ts:227:354
+ ❯ src/test/assembledLongitudinalStory.test.ts:63:48
+ ❯ src/test/assembledLongitudinalStory.test.ts:63:41
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 1 passed | 8 skipped (10)
+   Start at  03:41:23
+   Duration  214.91s (transform 3.45s, setup 0ms, collect 64.38s, tests 150.17s, environment 0ms, prepare 100ms)
+
+
+EXIT 1; 215.458s
+
+COMMAND npx vitest run src/test/assembledLongitudinalStory.test.ts -t "longitudinal420 primary" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledLongitudinalStory.test.ts', '-t', 'longitudinal420 primary', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledLongitudinalStory.test.ts (10 tests | 1 failed | 9 skipped) 112142ms
+   × longitudinal420 primary 112141ms
+     → invalid tolerance challenge
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledLongitudinalStory.test.ts > longitudinal420 primary
+SchedulerContractError: invalid tolerance challenge
+ ❯ fail src/substrate/scheduler.ts:667:9
+    665| 
+    666| function fail(code: SchedulerFailureCode, message: string): never {
+    667|   throw new SchedulerContractError(code, message);
+       |         ^
+    668| }
+    669| 
+ ❯ DeterministicScheduler.#settleNextInstant src/substrate/scheduler.ts:390:11
+ ❯ Object.settleNextInstant src/assembled/character.ts:47:66
+ ❯ src/test/assembledLongitudinalStory.test.ts:52:36
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 9 skipped (10)
+   Start at  03:46:15
+   Duration  175.96s (transform 3.49s, setup 0ms, collect 63.41s, tests 112.14s, environment 0ms, prepare 110ms)
+
+
+EXIT 1; 176.52s
+
+COMMAND npx vitest run src/test/assembledAdaptationCapacity.test.ts -t "extended consumer" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledAdaptationCapacity.test.ts', '-t', 'extended consumer', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledAdaptationCapacity.test.ts (4 tests | 3 skipped) 48ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 3 skipped (4)
+   Start at  03:51:14
+   Duration  1.29s (transform 642ms, setup 0ms, collect 962ms, tests 48ms, environment 0ms, prepare 100ms)
+
+
+EXIT 0; 1.785s
+
+COMMAND npx vitest run src/test/assembledLongitudinalStory.test.ts -t "longitudinal420 primary" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledLongitudinalStory.test.ts', '-t', 'longitudinal420 primary', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledLongitudinalStory.test.ts (10 tests | 1 failed | 9 skipped) 147999ms
+   × longitudinal420 primary 147998ms
+     → requires 411/1
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledLongitudinalStory.test.ts > longitudinal420 primary
+SchedulerContractError: requires 411/1
+ ❯ invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ Module.dataRecord src/campaign2/canonicalData.ts:9:117
+ ❯ src/test/assembledLongitudinalStory.test.ts:64:48
+ ❯ src/test/assembledLongitudinalStory.test.ts:64:41
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 9 skipped (10)
+   Start at  03:51:24
+   Duration  212.31s (transform 3.43s, setup 0ms, collect 63.93s, tests 148.00s, environment 0ms, prepare 99ms)
+
+
+EXIT 1; 212.864s
+
+COMMAND npx vitest run src/test/assembledLongitudinalStory.test.ts -t "longitudinal420 captured primary proof" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledLongitudinalStory.test.ts', '-t', 'longitudinal420 captured primary proof', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledLongitudinalStory.test.ts (11 tests | 10 skipped) 14008ms
+   ✓ longitudinal420 captured primary proof 14007ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 10 skipped (11)
+   Start at  03:56:37
+   Duration  79.30s (transform 3.46s, setup 0ms, collect 64.96s, tests 14.01s, environment 0ms, prepare 99ms)
+
+
+EXIT 0; 79.823s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+src/test/assembledLongitudinalStory.test.ts(71,22): error TS2345: Argument of type 'readonly CanonicalValue[]' is not assignable to parameter of type 'CanonicalValue[]'.
+  The type 'readonly CanonicalValue[]' is 'readonly' and cannot be assigned to the mutable type 'CanonicalValue[]'.
+src/test/assembledLongitudinalStory.test.ts(118,22): error TS2345: Argument of type 'readonly CanonicalValue[]' is not assignable to parameter of type 'CanonicalValue[]'.
+  The type 'readonly CanonicalValue[]' is 'readonly' and cannot be assigned to the mutable type 'CanonicalValue[]'.
+
+EXIT 2; 25.469s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.143s
+
+COMMAND npm run check:boundaries
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 3.963s
+
+COMMAND npm run check:git-size
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.758s
+
+ARTIFACT CHECK: native gates; canonical payload hashes/lengths; frozen predecessors and baseline; raw budget; exact gzip round-trip PASS
+EXIT 0; 7.338s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: CURRENT obligation counts are stale
+    at file:///C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/scripts/check-research-obligations.mjs:75:1
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.20.0
+
+EXIT 1; 3.702s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4478}
+
+EXIT 0; 3.697s

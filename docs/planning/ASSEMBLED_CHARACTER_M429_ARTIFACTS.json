@@ -1,0 +1,40 @@
+{
+  "pass": true,
+  "candidate": "063bdd726b79bf751d5606ef90334f5343e5854c",
+  "rules": "0.186",
+  "member": "PHEN-ATTN-001",
+  "memberComplete": false,
+  "nativeGates": 7,
+  "footprintRuns": 10,
+  "freshKernelControls": 32,
+  "retainedOriginalModels": 43,
+  "retainedOriginalComparisons": 36,
+  "retainedOriginalDependencies": [
+    "src/campaign2",
+    "src/campaign3",
+    "src/substrate",
+    "src/observation",
+    "src/semanticBinding",
+    "package.json",
+    "package-lock.json",
+    "docs/planning/campaign3-general-attention-model-rev2",
+    "docs/planning/general-attention-public-comparisons-rev1",
+    "src/test/assembledAttentionOriginalReplay.test.ts"
+  ],
+  "sourceHashes": {
+    "src/test/assembledAttentionFootprint.test.ts": "096b5e9f19c7e7fdb9e46567a2034273bf9fe0dba53d80c27d524bcf0723e444",
+    "src/test/assembledLearnedAssociation.test.ts": "5566f716fd7559482930fc42bf27aad4549a9a8ebdb235da51bb4097cb659e3c",
+    "src/test/assembledAttentionFinalReplay.test.ts": "5ae1491c0100dc38c2f4224ae3b753a667212c6a381d2ebac68e95eb07201d51",
+    "src/test/fixtures/assembledAttentionFinal.ts": "1c963518437e555a2e283d4d53661bb1a9baadf258bbf22896a9dd822bd224d0",
+    "src/test/fixtures/assembledAttentionFootprint.ts": "f923848c5079a8e4ab24fe7a9e71c7c3b6af2ce34cffdb97e009949a0436b465",
+    "src/test/fixtures/assembledLearnedAssociation.ts": "bb70a607231a03aea76a5a0f6ce0c7da10c54c0c70bbd497375e7060c785561f"
+  },
+  "retainedFailures": [
+    "two M123 probes stopped on diagnostic seam version"
+  ],
+  "productionUnchanged": true,
+  "pending": "M120/M121 role and selection correspondence",
+  "finalMembersPassed": 6,
+  "totalMembers": 21,
+  "wholeAcceptance": false
+}

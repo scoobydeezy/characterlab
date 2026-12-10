@@ -1,0 +1,186 @@
+
+COMMAND npx vitest run src/test/assembledAttributedKnowledge.test.ts -t "person392 persistence" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledAttributedKnowledge.test.ts', '-t', 'person392 persistence', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledAttributedKnowledge.test.ts (25 tests | 24 skipped) 115340ms
+   ✓ person392 persistence rollback and predecessor 115339ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 24 skipped (25)
+   Start at  09:35:13
+   Duration  179.18s (transform 3.58s, setup 0ms, collect 63.48s, tests 115.34s, environment 0ms, prepare 97ms)
+
+
+EXIT 0; 179.71s
+
+COMMAND npx vitest run src/test/assembledAttributedKnowledge.test.ts -t "unknownHidden|person392 (contested|admission)" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledAttributedKnowledge.test.ts', '-t', 'unknownHidden|person392 (contested|admission)', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledAttributedKnowledge.test.ts (25 tests | 21 skipped) 89946ms
+   ✓ person391 control unknownHiddenTruth 45285ms
+   ✓ person391 control unknownHiddenTarget 42534ms
+   ✓ person392 admission 2108ms
+
+ Test Files  1 passed (1)
+      Tests  4 passed | 21 skipped (25)
+   Start at  09:40:25
+   Duration  156.87s (transform 3.85s, setup 0ms, collect 66.55s, tests 89.95s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 157.407s
+
+COMMAND npx vitest run src/test/assembledPersonOriginalCases.test.ts --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledPersonOriginalCases.test.ts', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledPersonOriginalCases.test.ts (3 tests) 50985ms
+   ✓ person392 original rich case prefixes 5418ms
+   ✓ person392 original disposition cases 28988ms
+   ✓ person392 original attribution cases 16578ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed (3)
+   Start at  09:44:03
+   Duration  54.14s (transform 1.85s, setup 0ms, collect 2.84s, tests 50.99s, environment 0ms, prepare 98ms)
+
+
+EXIT 0; 54.64s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+src/test/fixtures/assembledPersonObserversCurrent.ts(12,313): error TS1005: ')' expected.
+
+EXIT 2; 4.24s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 24.922s
+
+COMMAND npx vitest run src/test/assembledPersonObserversCurrent.test.ts -t "person392 observers main$" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledPersonObserversCurrent.test.ts', '-t', 'person392 observers main$', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledPersonObserversCurrent.test.ts (16 tests | 15 skipped) 90538ms
+   ✓ person392 observers main 90537ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 15 skipped (16)
+   Start at  09:48:42
+   Duration  154.59s (transform 3.55s, setup 0ms, collect 63.70s, tests 90.54s, environment 0ms, prepare 98ms)
+
+
+EXIT 0; 155.112s
+
+COMMAND npx vitest run src/test/assembledPersonObserversCurrent.test.ts -t "person392 observers (denied|false|duplicate|missing|silent|swapped|both|reverse|hidden|whole)" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledPersonObserversCurrent.test.ts', '-t', 'person392 observers (denied|false|duplicate|missing|silent|swapped|both|reverse|hidden|whole)', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledPersonObserversCurrent.test.ts (16 tests | 2 failed | 6 skipped) 387759ms
+   ✓ person392 observers denied 45684ms
+   ✓ person392 observers false 43519ms
+   ✓ person392 observers duplicate 43508ms
+   ✓ person392 observers missing 43294ms
+   ✓ person392 observers silent 43515ms
+   ✓ person392 observers swapped 43454ms
+   ✓ person392 observers both 43592ms
+   ✓ person392 observers reverse 45111ms
+   × person392 observers hidden 36077ms
+     → actual private commitment precondition: expected false to be true // Object.is equality
+   × person392 observers whole views 5ms
+     → Cannot read properties of undefined (reading 'views')
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledPersonObserversCurrent.test.ts > person392 observers hidden
+AssertionError: actual private commitment precondition: expected false to be true // Object.is equality
+
+- Expected
++ Received
+
+- true
++ false
+
+ ❯ src/test/assembledPersonObserversCurrent.test.ts:30:122
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  src/test/assembledPersonObserversCurrent.test.ts > person392 observers whole views
+TypeError: Cannot read properties of undefined (reading 'views')
+ ❯ src/test/assembledPersonObserversCurrent.test.ts:45:39
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 8 passed | 6 skipped (16)
+   Start at  09:52:44
+   Duration  451.76s (transform 3.50s, setup 0ms, collect 63.63s, tests 387.76s, environment 0ms, prepare 98ms)
+
+
+EXIT 1; 452.301s
+
+COMMAND npx vitest run src/test/assembledPersonObserversCurrent.test.ts src/test/assembledPersonGoalCurrent.test.ts -t "person392 (observers (hidden|whole)|opposite)" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledPersonObserversCurrent.test.ts', 'src/test/assembledPersonGoalCurrent.test.ts', '-t', 'person392 (observers (hidden|whole)|opposite)', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledPersonObserversCurrent.test.ts (16 tests | 14 skipped) 38938ms
+   ✓ person392 observers hidden 38923ms
+ ✓ src/test/assembledPersonGoalCurrent.test.ts (6 tests | 5 skipped) 30423ms
+   ✓ person392 opposite goal consumer 30422ms
+
+ Test Files  2 passed (2)
+      Tests  3 passed | 19 skipped (22)
+   Start at  10:01:45
+   Duration  194.49s (transform 3.48s, setup 0ms, collect 124.50s, tests 69.36s, environment 0ms, prepare 189ms)
+
+
+EXIT 0; 195.016s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 24.762s
+
+COMMAND exact-byte archive/payload/frozen-tree preservation
+PASS M392 observer archive 2228419 ->1605320 bytes; original SHA256 82ade82bc28928e3fbe48b2ccbaf90faa05a8937771ac1aa2cd886bc0e6ba785; all M389-392 payloads 1506/318216819 decoded bytes; four archives match raw. Frozen trees and production unchanged.
+EXIT 0; 1.027s
+
+COMMAND npm run check:boundaries
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 3.984s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4450}
+
+EXIT 0; 3.919s
+
+COMMAND npm run check:git-size
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.765s

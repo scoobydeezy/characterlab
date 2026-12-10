@@ -1,0 +1,125 @@
+
+COMMAND npx vitest run src/test/assembledEnactedCoercion.test.ts -t "identity415 native (withheld0|noPenalty0|falseZero0)"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledEnactedCoercion.test.ts', '-t', 'identity415 native (withheld0|noPenalty0|falseZero0)']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledEnactedCoercion.test.ts (85 tests | 82 skipped) 352078ms
+   ✓ identity415 native withheld0 123254ms
+   ✓ identity415 native noPenalty0 114365ms
+   ✓ identity415 native falseZero0 114458ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 82 skipped (85)
+   Start at  23:06:06
+   Duration  417.45s (transform 3.80s, setup 0ms, collect 64.87s, tests 352.08s, environment 0ms, prepare 124ms)
+
+
+EXIT 0; 417.985s
+
+COMMAND npx vitest run src/test/assembledEnactedCoercion.test.ts -t "identity415 native (hiddenPower0|explicitHigh0|failedLater0)"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledEnactedCoercion.test.ts', '-t', 'identity415 native (hiddenPower0|explicitHigh0|failedLater0)']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledEnactedCoercion.test.ts (85 tests | 82 skipped) 329527ms
+   ✓ identity415 native hiddenPower0 116451ms
+   ✓ identity415 native explicitHigh0 107330ms
+   ✓ identity415 native failedLater0 105745ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 82 skipped (85)
+   Start at  23:13:19
+   Duration  395.52s (transform 3.80s, setup 0ms, collect 65.49s, tests 329.53s, environment 0ms, prepare 126ms)
+
+
+EXIT 0; 396.046s
+
+COMMAND npx vitest run src/test/assembledEnactedCoercion.test.ts -t "identity415 native (otherDemander0|noDemand0|withheldLater0)"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledEnactedCoercion.test.ts', '-t', 'identity415 native (otherDemander0|noDemand0|withheldLater0)']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledEnactedCoercion.test.ts (85 tests | 82 skipped) 282825ms
+   ✓ identity415 native otherDemander0 119930ms
+   ✓ identity415 native noDemand0 55159ms
+   ✓ identity415 native withheldLater0 107735ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 82 skipped (85)
+   Start at  23:20:02
+   Duration  349.14s (transform 3.76s, setup 0ms, collect 65.82s, tests 282.82s, environment 0ms, prepare 115ms)
+
+
+EXIT 0; 349.658s
+
+COMMAND npx vitest run src/test/assembledEnactedCoercion.test.ts -t "identity415 original controls and privacy"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledEnactedCoercion.test.ts', '-t', 'identity415 original controls and privacy']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledEnactedCoercion.test.ts (85 tests | 84 skipped) 101973ms
+   ✓ identity415 original controls and privacy 101972ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 84 skipped (85)
+   Start at  23:25:58
+   Duration  166.68s (transform 3.85s, setup 0ms, collect 64.25s, tests 101.97s, environment 0ms, prepare 120ms)
+
+
+EXIT 0; 167.208s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.193s
+
+ARTIFACT CHECK: receipts, canonical payload lengths/hashes, decoded bytes, raw budget and exact gzip round-trip PASS.
+EXIT 0; 6.269s
+
+FAMILY PRESERVATION: M397..M415 exact bytes/archive round trips; named unchanged sources and all intervening assembled paths reviewed. PASS
+EXIT 0; 0.687s
+
+CLOSURE BOOKKEEPING REPAIR: first document script had a placeholder-substitution SyntaxError before execution; corrected to ordinary variables. No simulation, evidence or acceptance change. Original diagnostic retained in tool transcript.
+EXIT 1; 0.328s
+Corrected closure document generation PASS.
+
+COMMAND npm run check:boundaries
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 3.937s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4473}
+
+EXIT 0; 3.794s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4473}
+
+EXIT 0; 3.737s
+
+COMMAND npm run check:git-size
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.781s

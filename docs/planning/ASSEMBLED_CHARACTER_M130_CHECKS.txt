@@ -1,0 +1,180 @@
+M130 baseline bde1c1fd; plan before code;1800s cumulative/600 command.15s prepaid bookkeeping.
+CHARGED 15.000
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit"]
+
+EXIT 0; elapsed 18.572s
+CHARGED 33.572
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit"]
+
+EXIT 0; elapsed 18.440s
+CHARGED 52.012
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledRecognitionSeed.test.ts", "-t", "primary130", "--maxWorkers=1", "--no-file-parallelism"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledRecognitionSeed.test.ts (9 tests | 1 failed | 8 skipped) 59948ms
+   × primary130: same model, observations and seed; initial familiarity changes later actual choice 59947ms
+     → duplicate priority display
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledRecognitionSeed.test.ts > primary130: same model, observations and seed; initial familiarity changes later actual choice
+SchedulerContractError: duplicate priority display
+ ❯ Module.invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ src/assembled/inputs.ts:71:390
+ ❯ Module.compileCharacterInputs src/assembled/inputs.ts:71:32
+ ❯ Module.createCharacterRun src/assembled/character.ts:43:63
+ ❯ src/test/assembledRecognitionSeed.test.ts:42:17
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 8 skipped (9)
+   Start at  18:55:08
+   Duration  64.53s (transform 2.83s, setup 0ms, collect 4.25s, tests 59.95s, environment 0ms, prepare 104ms)
+
+
+EXIT 1; elapsed 65.126s
+CHARGED 117.138
+
+FIXTURE REPAIR before rerun: moved current urgency21 collided with inherited priority display4. Remove the inherited4 display, retaining exactly the declared moved importance-empty/urgency1 display in both arms. No laws, seeds, familiarity or comparison values changed. Failed admission retained.
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledRecognitionSeed.test.ts", "-t", "primary130", "--maxWorkers=1", "--no-file-parallelism"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledRecognitionSeed.test.ts > primary130: same model, observations and seed; initial familiarity changes later actual choice
+M130 P(action B), familiar/unfamiliar: 47/72 / 1/1
+M130 PRIMARY PASS one model/fixed input/seed; S0 changes run identity; actual seed -> cue -> recognition -> belief -> appraisal/reasons/choice/attempt; later recognition never backfills; immutable history/full queues
+
+ ✓ src/test/assembledRecognitionSeed.test.ts (9 tests | 8 skipped) 85097ms
+   ✓ primary130: same model, observations and seed; initial familiarity changes later actual choice 85096ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 8 skipped (9)
+   Start at  18:56:58
+   Duration  89.62s (transform 2.79s, setup 0ms, collect 4.18s, tests 85.10s, environment 0ms, prepare 104ms)
+
+
+EXIT 0; elapsed 90.164s
+CHARGED 207.302
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit"]
+
+EXIT 0; elapsed 18.518s
+CHARGED 225.820
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledRecognitionSeed.test.ts", "-t", "boundaries130|continuation130|privacy130", "--maxWorkers=1", "--no-file-parallelism"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledRecognitionSeed.test.ts > boundaries130: closed seeded domain, canonical identity, immutable owner and initial-state restore binding
+M130 BOUNDARIES PASS empty/permuted knowledge; missing/foreign/schema/domain/template rejection; all in-run knowledge writes blocked; seed/S0 changes run, domain changes model; wrong-S0 restore rejects
+
+stdout | src/test/assembledRecognitionSeed.test.ts > continuation130: seed knowledge is traced, persists exactly and rolls back with recognition
+M130 CONTINUATION PASS actual seed reads; repeat/save2/every later boundary/full queue; post-evaluation fault rolls whole instant back; recovered prefix exact
+
+stdout | src/test/assembledRecognitionSeed.test.ts > privacy130: hidden truth cannot supply familiarity; denied encounter cannot earn belief
+M130 PRIVACY PASS hidden outcomes/physical roles inert in all future safe states/outputs; denied encounter emits no learning credit
+
+ ✓ src/test/assembledRecognitionSeed.test.ts (9 tests | 6 skipped) 166206ms
+   ✓ boundaries130: closed seeded domain, canonical identity, immutable owner and initial-state restore binding 63845ms
+   ✓ continuation130: seed knowledge is traced, persists exactly and rolls back with recognition 58761ms
+   ✓ privacy130: hidden truth cannot supply familiarity; denied encounter cannot earn belief 43599ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 6 skipped (9)
+   Start at  18:59:59
+   Duration  170.92s (transform 2.92s, setup 0ms, collect 4.37s, tests 166.21s, environment 0ms, prepare 104ms)
+
+
+EXIT 0; elapsed 171.474s
+CHARGED 397.294
+
+TEST REVIEW: the permutation assertion had reversed unfamiliar singleton voice, a vacuous ordering check. Use familiar coat+voice in reversed construction order and assert cardinality>1; compare canonical initial bytes and full run identity with the normal familiar seed. No production or behavioral comparison changed; rerun boundaries only.
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledRecognitionSeed.test.ts", "src/test/recognition.test.ts", "src/test/semanticStateAuthority.test.ts", "src/test/semanticStatePersistence.test.ts", "-t", "boundaries130|CV-SEM|semantic", "--maxWorkers=1", "--no-file-parallelism"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/recognition.test.ts (10 tests) 28ms
+ ✓ src/test/semanticStateAuthority.test.ts (8 tests) 23ms
+ ✓ src/test/semanticStatePersistence.test.ts (3 tests) 16ms
+stdout | src/test/assembledRecognitionSeed.test.ts > boundaries130: closed seeded domain, canonical identity, immutable owner and initial-state restore binding
+M130 BOUNDARIES PASS empty/permuted knowledge; missing/foreign/schema/domain/template rejection; all in-run knowledge writes blocked; seed/S0 changes run, domain changes model; wrong-S0 restore rejects
+
+ ✓ src/test/assembledRecognitionSeed.test.ts (9 tests | 8 skipped) 63748ms
+   ✓ boundaries130: closed seeded domain, canonical identity, immutable owner and initial-state restore binding 63747ms
+
+ Test Files  4 passed (4)
+      Tests  22 passed | 8 skipped (30)
+   Start at  19:03:22
+   Duration  69.32s (transform 2.86s, setup 0ms, collect 4.39s, tests 63.82s, environment 1ms, prepare 398ms)
+
+
+EXIT 0; elapsed 69.865s
+CHARGED 467.159
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledRoleBinding.test.ts", "-t", "primary129", "--maxWorkers=1", "--no-file-parallelism"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledRoleBinding.test.ts > primary129: co-carrier exclusion changes retained experience and live choice with identical current belief
+M129 probability(action two), separate/shared: 1/2 / 1/1
+M129 PRIMARY PASS actual bindings -> attention -> episode -> recall -> live appraisal/reasons/distribution/attempt; belief1/2; complete queues
+
+ ✓ src/test/assembledRoleBinding.test.ts (10 tests | 9 skipped) 85837ms
+   ✓ primary129: co-carrier exclusion changes retained experience and live choice with identical current belief 85836ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 9 skipped (10)
+   Start at  19:05:29
+   Duration  90.35s (transform 2.79s, setup 0ms, collect 4.17s, tests 85.84s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; elapsed 90.905s
+CHARGED 558.064
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit"]
+
+EXIT 0; elapsed 18.622s
+CHARGED 576.686
+
+COMMAND ["node", "scripts/check-git-file-sizes.mjs"]
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; elapsed 0.379s
+CHARGED 577.065
+
+COMMAND ["node", "scripts/check-reference-boundary.mjs"]
+Reference boundary check passed.
+
+EXIT 0; elapsed 2.717s
+CHARGED 579.782
+
+COMMAND ["node", "scripts/check-research-obligations.mjs"]
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4351}
+
+EXIT 0; elapsed 3.450s
+CHARGED 583.232
+
+COMMAND ["python", "-c", "from pathlib import Path\nimport subprocess,json\ngit=lambda *a:subprocess.check_output(['git',*a],text=True,encoding='utf-8')\nbase='bde1c1fd'\ncode={'src/assembled/'+p for p in ['model.ts','traceBinding.ts','recognition.ts','recognitionState.ts','recognitionExecution.ts','socialExecution.ts']}|{'src/test/assembledRecognitionSeed.test.ts','src/test/fixtures/assembledRecognitionSeed.ts'}\nallowed=code|{'AGENTS.md','docs/planning/CURRENT.md','docs/planning/ASSEMBLED_CHARACTER_WORK_ORDER.md','docs/planning/ASSEMBLED_CHARACTER_RECONCILIATION.md','docs/planning/RESEARCH_OBLIGATIONS.json','docs/planning/ASSEMBLED_CHARACTER_M130_RESULT.md','docs/planning/ASSEMBLED_CHARACTER_M130_CHECKS.txt','docs/formal/ASSEMBLED_CHARACTER_RECOGNITION_SEED_CONTRACT.md'}\nchanged=set(git('diff','--name-only',base).splitlines())|set(git('ls-files','--others','--exclude-standard').splitlines())\nassert changed<=allowed,changed-allowed\nassert changed&code==code\nassert git('diff','f357f55a','--','src')=='','tested source changed'\nassert git('diff',base,'--','src/campaign2','src/campaign3','src/substrate','src/observation','src/semanticBinding','reference')=='','frozen dependency changed'\nfor p in code:\n s=Path(p).read_text(encoding='utf-8')\n if p.startswith('src/assembled/'):assert not any(\"campaign3/\"+x in s for x in ['attentionFactory','attentionRuntime','generalAttentionFactory','generalAttentionRuntime']),'separate pipeline'\nold=git('show',base+':docs/planning/ASSEMBLED_CHARACTER_RECONCILIATION.md')\nnew=Path('docs/planning/ASSEMBLED_CHARACTER_RECONCILIATION.md').read_text(encoding='utf-8')\nrows=lambda s:[x for x in s.splitlines() if ('| C-' in x or '| F-' in x) and '| C-SEM ' not in x]\nassert rows(old)==rows(new),'other C/F rows changed'\nassert '| UNRESOLVED | C-SEM ' in new\nassert 'E46/P54/N17/U15' in new and '15/21' in new and 'families:0/15' in new\nassert len(new.splitlines())<=250 and len(new.replace('\\n','\\r\\n').encode())<=65536\nbefore=json.loads(git('show',base+':docs/planning/RESEARCH_OBLIGATIONS.json'))\nafter=json.loads(Path('docs/planning/RESEARCH_OBLIGATIONS.json').read_text(encoding='utf-8-sig'))\nassert before['obligations']==after['obligations']\nassert after['reportReviews'][:-1]==before['reportReviews']\nassert after['reportReviews'][-1]=={'path':'docs/planning/ASSEMBLED_CHARACTER_M130_RESULT.md','obligations':['RO-C3-014','RO-C3-016','RO-C3-020']}\nfor path,cap in [('AGENTS.md',120),('docs/planning/CURRENT.md',80),('docs/planning/ASSEMBLED_CHARACTER_WORK_ORDER.md',250)]:\n assert len(Path(path).read_text(encoding='utf-8').splitlines())<=cap,path\nevidence=[Path('docs/planning/ASSEMBLED_CHARACTER_M130_'+s) for s in ['RESULT.md','CHECKS.txt']]\nassert sum(p.stat().st_size for p in evidence)<5*1024*1024\nlog=evidence[1].read_text(encoding='utf-8')\ncharge=float([l.split()[1] for l in log.splitlines() if l.startswith('CHARGED ')][-1]);assert charge<1800\nfor token in ['M130 PRIMARY PASS','M130 PRIVACY PASS','M130 CONTINUATION PASS','M130 BOUNDARIES PASS','M129 PRIMARY PASS','src/test/recognition.test.ts','src/test/semanticStateAuthority.test.ts','src/test/semanticStatePersistence.test.ts','Reference boundary check passed.','PASS: research obligation references']:\n assert token in log,token\ncurrent=Path('docs/planning/CURRENT.md').read_text(encoding='utf-8')\nassert '(ASSEMBLED_CHARACTER_M130_CHECKS.txt)' in current and '{{' not in current\nprint('PASS M130 preservation: source f357f55a;8 production/test files; old Campaign0-3/reference dependencies unchanged; C-SEM remains unresolved/partial, other C/F unchanged;15/21,0/15,E46/P54/N17/U15; statuses/document/evidence caps retained; charge',charge)\n"]
+PASS M130 preservation: source f357f55a;8 production/test files; old Campaign0-3/reference dependencies unchanged; C-SEM remains unresolved/partial, other C/F unchanged;15/21,0/15,E46/P54/N17/U15; statuses/document/evidence caps retained; charge 583.232
+
+EXIT 0; elapsed 0.822s
+CHARGED 584.054
+
+COMMAND ["node", "scripts/check-git-file-sizes.mjs"]
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; elapsed 0.376s
+CHARGED 584.430

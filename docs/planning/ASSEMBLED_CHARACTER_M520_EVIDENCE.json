@@ -1,0 +1,210 @@
+{
+  "candidate": "0.186",
+  "plan": "b7eeea6a",
+  "integrity": [
+    {
+      "milestone": "M507",
+      "tests": 9,
+      "commands": 13,
+      "retainedFailures": 0,
+      "log": "429564c88c1a3943e2f1248b6c7229213409acfba3caf4a1007f0f818065a3ce",
+      "evidence": [
+        {
+          "file": "ASSEMBLED_CHARACTER_M507_EVIDENCE.json",
+          "bytes": 757912,
+          "sha256": "fea941062a47d7c91092dd9996dad1eca6870d1e08232b093855f3d373f258e2"
+        }
+      ]
+    },
+    {
+      "milestone": "M467",
+      "tests": 14,
+      "commands": 13,
+      "retainedFailures": 0,
+      "log": "39803259c37f97aa3ebb0321722157d33f47cf745ef9933b4924c31e36563877",
+      "evidence": [
+        {
+          "file": "ASSEMBLED_CHARACTER_M467_EVIDENCE.json",
+          "bytes": 2953834,
+          "sha256": "6c45fe716f78b7bf949725953f814c5cc305802127cc64195c4855868b0e3735"
+        }
+      ]
+    },
+    {
+      "milestone": "M468",
+      "tests": 11,
+      "commands": 12,
+      "retainedFailures": 1,
+      "log": "454808fffd19e4f5d07087e0b0e18c7e2b54c4d9bf458412c9a43854dc37b8ae",
+      "evidence": [
+        {
+          "file": "ASSEMBLED_CHARACTER_M468_EVIDENCE.json",
+          "bytes": 2692154,
+          "sha256": "42063871c77df7c811c82521fc33727fd1fdba3be4b7d67e31c32db00365ab0e"
+        }
+      ]
+    },
+    {
+      "milestone": "M469",
+      "tests": 7,
+      "commands": 11,
+      "retainedFailures": 0,
+      "log": "e3fd9611cd90b26c20ccc38616730064c7a1b85896732e09059431e3ac824485",
+      "evidence": [
+        {
+          "file": "ASSEMBLED_CHARACTER_M469_EVIDENCE.json",
+          "bytes": 993383,
+          "sha256": "5967eef4673e474ff34ff963007cf1c46ec12fcbee0f16f801d4ee02ca038e2e"
+        }
+      ]
+    },
+    {
+      "milestone": "M517",
+      "tests": 11,
+      "commands": 13,
+      "retainedFailures": 0,
+      "log": "ed6563a2c056048609a4581b8509306ae11af657c86800f5c02ddcba9c075ac7",
+      "evidence": [
+        {
+          "file": "ASSEMBLED_CHARACTER_M517_NEED_EVIDENCE.json",
+          "bytes": 409682,
+          "sha256": "ed955b54e3c06f6de3d6473db355d8d2dcb201d0d093eebdc2b2eab56478c0b5"
+        },
+        {
+          "file": "ASSEMBLED_CHARACTER_M517_PRIORITY_EVIDENCE.json",
+          "bytes": 1626637,
+          "sha256": "60eb1c13a0dcd02532f3112e63987b8b7c403aaa226b5890ce452f41c48502b2"
+        }
+      ]
+    },
+    {
+      "milestone": "M518",
+      "tests": 5,
+      "commands": 14,
+      "retainedFailures": 1,
+      "log": "d92dfc36a21a36253b519803890234f05cb2f1253223a239682c36811b02ec4e",
+      "evidence": [
+        {
+          "file": "ASSEMBLED_CHARACTER_M518_ACQUIRED_EVIDENCE.json",
+          "bytes": 1842666,
+          "sha256": "6038cc1236b4ac14b2490c1420437d866ad40f1cb86caa5e2c4197e337859cfe"
+        }
+      ]
+    },
+    {
+      "milestone": "M519",
+      "tests": 29,
+      "commands": 18,
+      "retainedFailures": 2,
+      "log": "d5250ea1fd2a5038c2ef7716ac47bc156ac6ad56690402ceaa2f7b6d5109a819",
+      "evidence": [
+        {
+          "file": "ASSEMBLED_CHARACTER_M519_ITEM_EVIDENCE.json",
+          "bytes": 594280,
+          "sha256": "838a7bcd9795c1fc693e47bb07a078cdf113aa424d63452b716a112095d6e7fc"
+        },
+        {
+          "file": "ASSEMBLED_CHARACTER_M519_CRITERION_EVIDENCE.json",
+          "bytes": 216045,
+          "sha256": "c6c7607a0a2768a4fa1fdf58b346a639f985f5f3a0127cc2f147af765855a0f7"
+        },
+        {
+          "file": "ASSEMBLED_CHARACTER_M519_ROUTE_EVIDENCE.json",
+          "bytes": 826288,
+          "sha256": "1b188e8273572dd3443f64a4bc09ea450733d620a45eb24033ab45de03278cfc"
+        }
+      ]
+    }
+  ],
+  "alternatives": {
+    "m330": [
+      "diversified",
+      "concentrated",
+      "knownFailure",
+      "knownAlternative",
+      "deniedInfo",
+      "absentInfo",
+      "unavailable",
+      "noDemand",
+      "withheldLearning",
+      "withheldInformation",
+      "bothAvailable"
+    ],
+    "m331": [
+      "unseenTraining",
+      "correctedConcentrated",
+      "correctedDiversified",
+      "otherCue",
+      "restoredA"
+    ],
+    "m332": [
+      "diversified",
+      "falseTraining",
+      "deniedFeedback",
+      "hiddenBlocked",
+      "falseSuccess",
+      "trueSuccess",
+      "failure"
+    ],
+    "unique": 22
+  },
+  "correspondence": {
+    "need": {
+      "parts": 12,
+      "saves": 2,
+      "exact": 0,
+      "rows": 1366,
+      "strict": 0,
+      "order": 0
+    },
+    "priority": {
+      "parts": 12,
+      "saves": 0,
+      "exact": 0,
+      "rows": 4392,
+      "strict": 0,
+      "order": 0
+    },
+    "acquired": {
+      "parts": 12,
+      "saves": 0,
+      "exact": 1,
+      "rows": 4176,
+      "strict": 0,
+      "order": 3
+    },
+    "item": {
+      "parts": 7,
+      "saves": 1,
+      "exact": 13,
+      "rows": 1986,
+      "strict": 0,
+      "order": 0
+    },
+    "criterion": {
+      "parts": 4,
+      "saves": 1,
+      "exact": 0,
+      "rows": 961,
+      "strict": 0,
+      "order": 0
+    },
+    "route": {
+      "parts": 8,
+      "saves": 1,
+      "exact": 16,
+      "rows": 2787,
+      "strict": 0,
+      "order": 0
+    }
+  },
+  "clauses": {
+    "12.2-1 body state / experienced pressure": "M507 (M319 eight profiles: mediated sensing, alias/fine resolution, denied and unavailable)",
+    "12.2-2 general importance / current urgency": "M517 (M328 four histories, 24 live decisions consumed; zero/absent/denied/gap boundaries; repeat/restore1/5)",
+    "12.2-3 bodily Need / psychological motive": "M517 (M327 direct Need without task adoption; M328 independent task importance/urgency path)",
+    "12.2-4 motive / Reason": "M517 (M327 no Reason without a response; known zero/unknown); M467 (M330 unavailable/no-demand controls)",
+    "12.2-5 several motives / one action": "M517 (M327 independent Need/Commitment grounds change probabilities); M518 (M329 ten acquired cases: source identity, joint scalar receiving)",
+    "12.2-6 one motive / several actions": "M467–M469 (all22 learned alternatives); M519 (M333 seven item arms and five criterion mappings, M334 eight route cases)"
+  },
+  "retainedFailures": 4
+}

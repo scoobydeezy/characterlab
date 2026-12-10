@@ -1,0 +1,281 @@
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+src/assembled/coercion.ts(67,261): error TS2339: Property 'newValue' does not exist on type 'PatchOperation'.
+  Property 'newValue' does not exist on type 'RemovePatchOperation'.
+src/assembled/coercion.ts(68,101): error TS2339: Property 'newValue' does not exist on type 'PatchOperation'.
+  Property 'newValue' does not exist on type 'RemovePatchOperation'.
+src/assembled/coercion.ts(69,78): error TS2339: Property 'newValue' does not exist on type 'PatchOperation'.
+  Property 'newValue' does not exist on type 'RemovePatchOperation'.
+src/assembled/coercion.ts(94,270): error TS18048: 'app' is possibly 'undefined'.
+src/assembled/coercion.ts(94,317): error TS18048: 'app' is possibly 'undefined'.
+src/assembled/coercion.ts(95,248): error TS18048: 'app' is possibly 'undefined'.
+src/assembled/coercion.ts(97,454): error TS18048: 'app' is possibly 'undefined'.
+src/assembled/coercion.ts(97,466): error TS18048: 'app' is possibly 'undefined'.
+src/assembled/coercion.ts(97,488): error TS18048: 'app' is possibly 'undefined'.
+src/assembled/coercion.ts(98,284): error TS18048: 'app' is possibly 'undefined'.
+
+EXIT 2; 25.777s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+src/test/assembledEnactedCoercion.test.ts(29,43): error TS2345: Argument of type '{ name: string; frames: Frame[]; declaration: { resource: { readonly kind: "typedIdentifier"; readonly namespaceId: bigint; readonly payload: CanonicalValue; }; refuse: { readonly kind: "typedIdentifier"; readonly namespaceId: bigint; readonly payload: CanonicalValue; }; comply: { readonly kind: "typedIdentifier"; r...' is not assignable to parameter of type '{ contexts: { readonly kind: "typedIdentifier"; readonly namespaceId: bigint; readonly payload: CanonicalValue; }[]; definitions: CanonicalValue[]; ... 25 more ...; task: CanonicalValue; }'.
+  Types of property 'name' are incompatible.
+    Type 'string' is not assignable to type 'Case'.
+
+EXIT 2; 26.178s
+
+COMMAND npx vitest run src/test/assembledEnactedCoercion.test.ts -t "identity411 native main0"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledEnactedCoercion.test.ts', '-t', 'identity411 native main0']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledEnactedCoercion.test.ts (71 tests | 1 failed | 70 skipped) 5994ms
+   × identity411 native main0 5993ms
+     → strategy task/routes
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledEnactedCoercion.test.ts > identity411 native main0
+SchedulerContractError: strategy task/routes
+ ❯ Module.invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ require src/assembled/strategy.ts:16:44
+ ❯ src/assembled/strategy.ts:20:66
+ ❯ Module.compileStrategy src/assembled/strategy.ts:20:34
+ ❯ Module.compileCharacterModel src/assembled/model.ts:391:33
+ ❯ Module.prepareCharacterModel src/assembled/character.ts:30:110
+ ❯ Module.start src/test/fixtures/assembledUndertakingMeaning.ts:49:191
+ ❯ src/test/assembledEnactedCoercion.test.ts:29:31
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 70 skipped (71)
+   Start at  21:18:53
+   Duration  74.76s (transform 3.82s, setup 0ms, collect 68.30s, tests 5.99s, environment 0ms, prepare 130ms)
+
+
+EXIT 1; 75.324s
+
+COMMAND npx vitest run src/test/assembledEnactedCoercion.test.ts -t "identity411 native main0"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledEnactedCoercion.test.ts', '-t', 'identity411 native main0']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledEnactedCoercion.test.ts (71 tests | 1 failed | 70 skipped) 7173ms
+   × identity411 native main0 7172ms
+     → identity context time/phase/duplicate/opportunity
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledEnactedCoercion.test.ts > identity411 native main0
+SchedulerContractError: identity context time/phase/duplicate/opportunity
+ ❯ Module.invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ src/assembled/inputs.ts:128:338
+ ❯ Module.compileCharacterInputs src/assembled/inputs.ts:128:32
+ ❯ Module.createCharacterRun src/assembled/character.ts:45:63
+ ❯ Module.start src/test/fixtures/assembledUndertakingMeaning.ts:49:226
+ ❯ src/test/assembledEnactedCoercion.test.ts:29:31
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 70 skipped (71)
+   Start at  21:20:49
+   Duration  73.58s (transform 3.84s, setup 0ms, collect 65.94s, tests 7.17s, environment 0ms, prepare 127ms)
+
+
+EXIT 1; 74.15s
+
+COMMAND npx vitest run src/test/assembledEnactedCoercion.test.ts -t "identity411 native main0"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledEnactedCoercion.test.ts', '-t', 'identity411 native main0']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledEnactedCoercion.test.ts (71 tests | 70 skipped) 232761ms
+   ✓ identity411 native main0 232760ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 70 skipped (71)
+   Start at  21:22:29
+   Duration  298.88s (transform 3.79s, setup 0ms, collect 65.60s, tests 232.76s, environment 0ms, prepare 120ms)
+
+
+EXIT 0; 299.403s
+
+COMMAND npx vitest run src/test/assembledEnactedCoercion.test.ts -t "identity411 native (main1|withheld0)"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledEnactedCoercion.test.ts', '-t', 'identity411 native (main1|withheld0)']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledEnactedCoercion.test.ts (73 tests | 71 skipped) 236181ms
+   ✓ identity411 native main1 115124ms
+   ✓ identity411 native withheld0 121057ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 71 skipped (73)
+   Start at  21:27:45
+   Duration  301.90s (transform 3.84s, setup 0ms, collect 65.24s, tests 236.18s, environment 0ms, prepare 128ms)
+
+
+EXIT 0; 302.443s
+
+COMMAND npx vitest run src/test/assembledEnactedCoercion.test.ts -t "identity411 (captured|admission)"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledEnactedCoercion.test.ts', '-t', 'identity411 (captured|admission)']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledEnactedCoercion.test.ts (73 tests | 71 skipped) 40414ms
+   ✓ identity411 captured probability and qualification 33658ms
+   ✓ identity411 admission and arithmetic 6755ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 71 skipped (73)
+   Start at  21:32:57
+   Duration  105.30s (transform 3.74s, setup 0ms, collect 64.40s, tests 40.41s, environment 0ms, prepare 127ms)
+
+
+EXIT 0; 105.831s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+src/test/assembledEnactedCoercion.test.ts(29,43): error TS2345: Argument of type '{ caseName: string; frames: Frame[]; declaration: { resource: { readonly kind: "typedIdentifier"; readonly namespaceId: bigint; readonly payload: CanonicalValue; }; refuse: { readonly kind: "typedIdentifier"; readonly namespaceId: bigint; readonly payload: CanonicalValue; }; comply: { readonly kind: "typedIdentifier...' is not assignable to parameter of type '{ contexts: { readonly kind: "typedIdentifier"; readonly namespaceId: bigint; readonly payload: CanonicalValue; }[]; definitions: CanonicalValue[]; ... 25 more ...; task: CanonicalValue; }'.
+  Types of property 'declaration' are incompatible.
+    Type '{ resource: { readonly kind: "typedIdentifier"; readonly namespaceId: bigint; readonly payload: CanonicalValue; }; refuse: { readonly kind: "typedIdentifier"; readonly namespaceId: bigint; readonly payload: CanonicalValue; }; comply: { readonly kind: "typedIdentifier"; readonly namespaceId: bigint; readonly payload:...' is not assignable to type 'CanonicalValue'.
+src/test/assembledEnactedCoercion.test.ts(80,34): error TS2345: Argument of type '{ caseName: string; frames: Frame[]; declaration: { resource: { readonly kind: "typedIdentifier"; readonly namespaceId: bigint; readonly payload: CanonicalValue; }; refuse: { readonly kind: "typedIdentifier"; readonly namespaceId: bigint; readonly payload: CanonicalValue; }; comply: { readonly kind: "typedIdentifier...' is not assignable to parameter of type '{ contexts: { readonly kind: "typedIdentifier"; readonly namespaceId: bigint; readonly payload: CanonicalValue; }[]; definitions: CanonicalValue[]; ... 25 more ...; task: CanonicalValue; }'.
+  Types of property 'declaration' are incompatible.
+    Type '{ resource: { readonly kind: "typedIdentifier"; readonly namespaceId: bigint; readonly payload: CanonicalValue; }; refuse: { readonly kind: "typedIdentifier"; readonly namespaceId: bigint; readonly payload: CanonicalValue; }; comply: { readonly kind: "typedIdentifier"; readonly namespaceId: bigint; readonly payload:...' is not assignable to type 'CanonicalValue'.
+src/test/assembledEnactedCoercion.test.ts(95,41): error TS2345: Argument of type '{ caseName: string; frames: Frame[]; declaration: { resource: { readonly kind: "typedIdentifier"; readonly namespaceId: bigint; readonly payload: CanonicalValue; }; refuse: { readonly kind: "typedIdentifier"; readonly namespaceId: bigint; readonly payload: CanonicalValue; }; comply: { readonly kind: "typedIdentifier...' is not assignable to parameter of type '{ contexts: { readonly kind: "typedIdentifier"; readonly namespaceId: bigint; readonly payload: CanonicalValue; }[]; definitions: CanonicalValue[]; ... 25 more ...; task: CanonicalValue; }'.
+  Types of property 'declaration' are incompatible.
+    Type '{ resource: { readonly kind: "typedIdentifier"; readonly namespaceId: bigint; readonly payload: CanonicalValue; }; refuse: { readonly kind: "typedIdentifier"; readonly namespaceId: bigint; readonly payload: CanonicalValue; }; comply: { readonly kind: "typedIdentifier"; readonly namespaceId: bigint; readonly payload:...' is not assignable to type 'CanonicalValue'.
+
+EXIT 2; 25.536s
+
+COMMAND npx vitest run src/test/assembledEnactedCoercion.test.ts -t "identity411 repeat rollback"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledEnactedCoercion.test.ts', '-t', 'identity411 repeat rollback']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledEnactedCoercion.test.ts (73 tests | 1 failed | 72 skipped) 21186ms
+   × identity411 repeat rollback and no-declaration carry 21185ms
+     → failed runs cannot continue or retry
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledEnactedCoercion.test.ts > identity411 repeat rollback and no-declaration carry
+SchedulerContractError: failed runs cannot continue or retry
+ ❯ fail src/substrate/scheduler.ts:667:9
+    665| 
+    666| function fail(code: SchedulerFailureCode, message: string): never {
+    667|   throw new SchedulerContractError(code, message);
+       |         ^
+    668| }
+    669| 
+ ❯ DeterministicScheduler.#settleNextInstant src/substrate/scheduler.ts:333:36
+ ❯ DeterministicScheduler.settleNextInstant src/substrate/scheduler.ts:324:17
+ ❯ Object.settleNextInstant src/assembled/runtime.ts:618:229
+ ❯ Object.settleNextInstant src/assembled/character.ts:47:80
+ ❯ Object.settleNextInstant src/test/fixtures/assembledMemoryFinal.ts:19:143
+ ❯ src/test/assembledEnactedCoercion.test.ts:97:603
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 72 skipped (73)
+   Start at  21:36:02
+   Duration  86.43s (transform 3.71s, setup 0ms, collect 64.83s, tests 21.19s, environment 0ms, prepare 129ms)
+
+
+EXIT 1; 86.98s
+
+COMMAND npx vitest run src/test/assembledEnactedCoercion.test.ts -t "identity411 repeat rollback"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledEnactedCoercion.test.ts', '-t', 'identity411 repeat rollback']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledEnactedCoercion.test.ts (73 tests | 72 skipped) 231982ms
+   ✓ identity411 repeat rollback and no-declaration carry 231981ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 72 skipped (73)
+   Start at  21:38:01
+   Duration  298.85s (transform 3.84s, setup 0ms, collect 66.33s, tests 231.98s, environment 0ms, prepare 140ms)
+
+
+EXIT 0; 299.4s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.416s
+
+COMMAND npx vitest run src/test/enactedCoercion.test.ts
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/enactedCoercion.test.ts']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/enactedCoercion.test.ts (12 tests) 2206ms
+   ✓ all candidate complete prefixes restore originals and replay the next transaction 1159ms
+
+ Test Files  1 passed (1)
+      Tests  12 passed (12)
+   Start at  21:43:54
+   Duration  3.80s (transform 731ms, setup 0ms, collect 1.20s, tests 2.21s, environment 0ms, prepare 123ms)
+
+
+EXIT 0; 4.292s
+
+COMMAND npm run check:boundaries
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.045s
+
+COMMAND npm run check:git-size
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.77s
+
+ARTIFACT CHECK: receipts, canonical payload lengths/hashes, decoded bytes, raw budget and exact gzip round-trip PASS.
+EXIT 0; 3.293s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4469}
+
+EXIT 0; 3.893s
+
+COMMAND npm run check:git-size
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.78s

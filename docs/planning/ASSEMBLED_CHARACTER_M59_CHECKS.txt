@@ -1,0 +1,570 @@
+
+=== types-1 ===
+
+M59_CHECK types-1 exit=0 seconds=16.16
+
+=== witness-1 ===
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledEmbarrassment.test.ts (3 tests | 1 failed | 2 skipped) 97779ms
+   × witness: contextual appraisal changes coupled choices and permits continuing with positive affect 97778ms
+     → cognitive record grammar: coupled draw in unrelated record
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledEmbarrassment.test.ts > witness: contextual appraisal changes coupled choices and permits continuing with positive affect
+SchedulerContractError: cognitive record grammar: coupled draw in unrelated record
+ ❯ Module.invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ fail src/assembled/codecs.ts:24:36
+ ❯ visit src/assembled/codecs.ts:81:65
+ ❯ visit src/assembled/codecs.ts:99:52
+ ❯ validate src/assembled/codecs.ts:103:2
+ ❯ Module.decodeCognitive src/assembled/codecs.ts:110:111
+ ❯ state src/test/assembledEmbarrassment.test.ts:64:48
+ ❯ history src/test/assembledEmbarrassment.test.ts:65:24
+ ❯ live src/test/assembledEmbarrassment.test.ts:73:23
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 2 skipped (3)
+   Start at  18:55:50
+   Duration  101.56s (transform 2.30s, setup 0ms, collect 3.48s, tests 97.78s, environment 0ms, prepare 99ms)
+
+
+M59_CHECK witness-1 exit=1 seconds=102.09
+
+=== witness-2 ===
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledEmbarrassment.test.ts (3 tests | 1 failed | 2 skipped) 100071ms
+   × witness: contextual appraisal changes coupled choices and permits continuing with positive affect 100070ms
+     → unknown record schema 151/1
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledEmbarrassment.test.ts > witness: contextual appraisal changes coupled choices and permits continuing with positive affect
+CanonicalEncodingError: unknown record schema 151/1
+ ❯ fail src/substrate/canonicalEncoding.ts:430:9
+    428| 
+    429| function fail(message: string): never {
+    430|   throw new CanonicalEncodingError(message);
+       |         ^
+    431| }
+    432| 
+ ❯ Reader.readRecord src/substrate/canonicalEncoding.ts:348:18
+ ❯ Reader.readValue src/substrate/canonicalEncoding.ts:257:36
+ ❯ Reader.readSet src/substrate/canonicalEncoding.ts:334:25
+ ❯ Reader.readValue src/substrate/canonicalEncoding.ts:256:33
+ ❯ Module.canonicalDecode src/substrate/canonicalEncoding.ts:107:24
+ ❯ state src/test/assembledEmbarrassment.test.ts:65:48
+ ❯ history src/test/assembledEmbarrassment.test.ts:66:24
+ ❯ live src/test/assembledEmbarrassment.test.ts:74:23
+ ❯ src/test/assembledEmbarrassment.test.ts:81:120
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 2 skipped (3)
+   Start at  18:58:02
+   Duration  103.85s (transform 2.31s, setup 0ms, collect 3.48s, tests 100.07s, environment 0ms, prepare 99ms)
+
+
+M59_CHECK witness-2 exit=1 seconds=104.38
+
+=== post-choice-diagnostic ===
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledEmbarrassment.test.ts (4 tests | 1 failed | 3 skipped) 98997ms
+   × persistence: post-choice save containing qualified identity restores exactly 98996ms
+     → expected 1n not to be 1n // Object.is equality
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledEmbarrassment.test.ts > persistence: post-choice save containing qualified identity restores exactly
+AssertionError: expected 1n not to be 1n // Object.is equality
+ ❯ live src/test/assembledEmbarrassment.test.ts:77:74
+     75|  expect(personHistory(history(r))).toHaveLength(2);expect(personMean(h…
+     76|  const nuclei=items(f(rec(f(decisions(r)[0],3n),408n),3n),'list').map(…
+     77|  expect(uint(f(rec(f(rec(f(decisions(r)[0],4n),419n),2n),420n),8n))).n…
+       |                                                                          ^
+     78|  expect(nuclei.map(n=>f(n,6n))).toEqual([signed(mismatch?2:0),signed(0…
+     79| }
+ ❯ src/test/assembledEmbarrassment.test.ts:124:105
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 3 skipped (4)
+   Start at  19:00:42
+   Duration  102.78s (transform 2.31s, setup 0ms, collect 3.48s, tests 99.00s, environment 0ms, prepare 99ms)
+
+
+M59_CHECK post-choice-diagnostic exit=1 seconds=103.31
+
+=== post-choice-diagnostic-2 ===
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledEmbarrassment.test.ts (4 tests | 1 failed | 3 skipped) 99998ms
+   × persistence: post-choice save containing qualified identity restores exactly 99998ms
+     → cognitive record grammar: coupled draw in unrelated record
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledEmbarrassment.test.ts > persistence: post-choice save containing qualified identity restores exactly
+SchedulerContractError: cognitive record grammar: coupled draw in unrelated record
+ ❯ Module.invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ fail src/assembled/codecs.ts:24:36
+ ❯ visit src/assembled/codecs.ts:81:65
+ ❯ visit src/assembled/codecs.ts:99:52
+ ❯ visit src/assembled/codecs.ts:98:41
+ ❯ validate src/assembled/codecs.ts:103:2
+ ❯ Module.decodeCognitive src/assembled/codecs.ts:110:111
+ ❯ Module.restoreCharacterRun src/assembled/character.ts:53:17
+ ❯ src/test/assembledEmbarrassment.test.ts:125:10
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 3 skipped (4)
+   Start at  19:04:08
+   Duration  103.77s (transform 2.32s, setup 0ms, collect 3.48s, tests 100.00s, environment 0ms, prepare 98ms)
+
+
+M59_CHECK post-choice-diagnostic-2 exit=1 seconds=104.3
+
+=== types-2 ===
+
+M59_CHECK types-2 exit=0 seconds=16.19
+
+=== independent-controls-repair ===
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledEmbarrassment.test.ts > controls: gated recognition, unknown and timing; original contextual projections and alternatives
+M59_CONTROL {"o":{"mismatch":false},"status":"Known","amount":0}
+
+stdout | src/test/assembledEmbarrassment.test.ts > controls: gated recognition, unknown and timing; original contextual projections and alternatives
+M59_CONTROL {"o":{"seen":false},"status":"Known","amount":0}
+
+stdout | src/test/assembledEmbarrassment.test.ts > controls: gated recognition, unknown and timing; original contextual projections and alternatives
+M59_CONTROL {"o":{"judgment":false},"status":"Known","amount":0}
+
+stdout | src/test/assembledEmbarrassment.test.ts > controls: gated recognition, unknown and timing; original contextual projections and alternatives
+M59_CONTROL {"o":{"unknown":0},"status":"Unavailable"}
+
+stdout | src/test/assembledEmbarrassment.test.ts > controls: gated recognition, unknown and timing; original contextual projections and alternatives
+M59_CONTROL {"o":{"unknown":1},"status":"Unavailable"}
+
+stdout | src/test/assembledEmbarrassment.test.ts > controls: gated recognition, unknown and timing; original contextual projections and alternatives
+M59_CONTROL {"o":{"unknown":2},"status":"Unavailable"}
+
+stdout | src/test/assembledEmbarrassment.test.ts > controls: gated recognition, unknown and timing; original contextual projections and alternatives
+M59_CONTROL {"o":{"denied":true},"status":"Unavailable"}
+
+stdout | src/test/assembledEmbarrassment.test.ts > controls: gated recognition, unknown and timing; original contextual projections and alternatives
+M59_CONTROL {"o":{"signal":"appearance/stripe"},"status":"Unavailable"}
+
+stdout | src/test/assembledEmbarrassment.test.ts > controls: gated recognition, unknown and timing; original contextual projections and alternatives
+M59_CONTROL {"o":{"signal":"appearance/plain"},"status":"Unavailable"}
+
+stdout | src/test/assembledEmbarrassment.test.ts > controls: gated recognition, unknown and timing; original contextual projections and alternatives
+M59_CONTROL {"o":{"late":true},"status":"Unavailable"}
+
+stdout | src/test/assembledEmbarrassment.test.ts > boundaries: owner, append-only receipt, admission and reached learning rollback
+M59 owner/append-only/report grammar/bootstrap/receipt/after-person140 rollback PASS
+
+ ❯ src/test/assembledEmbarrassment.test.ts (4 tests | 2 failed | 1 skipped) 248772ms
+   × controls: gated recognition, unknown and timing; original contextual projections and alternatives 222543ms
+     → SimInstant must be in [0, Int64.MaxValue]
+   ✓ boundaries: owner, append-only receipt, admission and reached learning rollback 9502ms
+   × persistence: post-choice save containing qualified identity restores exactly 16726ms
+     → requires 403/1
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledEmbarrassment.test.ts > controls: gated recognition, unknown and timing; original contextual projections and alternatives
+TimeContractError: SimInstant must be in [0, Int64.MaxValue]
+ ❯ fail src/substrate/time.ts:234:9
+    232| 
+    233| function fail(code: TimeFailureCode, message: string): never {
+    234|   throw new TimeContractError(code, message);
+       |         ^
+    235| }
+    236| 
+ ❯ Module.simInstant src/substrate/time.ts:93:69
+ ❯ src/test/assembledEmbarrassment.test.ts:101:21
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  src/test/assembledEmbarrassment.test.ts > persistence: post-choice save containing qualified identity restores exactly
+SchedulerContractError: requires 403/1
+ ❯ invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ Module.dataRecord src/campaign2/canonicalData.ts:9:117
+ ❯ src/test/fixtures/assembledComparison.ts:10:172
+ ❯ Module.outputs src/test/fixtures/assembledComparison.ts:10:165
+ ❯ src/test/assembledEmbarrassment.test.ts:123:18
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 1 passed | 1 skipped (4)
+   Start at  19:08:52
+   Duration  252.54s (transform 2.28s, setup 0ms, collect 3.45s, tests 248.77s, environment 0ms, prepare 98ms)
+
+
+M59_CHECK independent-controls-repair exit=1 seconds=253.07
+
+=== types-3 ===
+
+M59_CHECK types-3 exit=0 seconds=16.23
+
+=== independent-controls-corrected ===
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledEmbarrassment.test.ts > controls: gated recognition, unknown and timing; original contextual projections and alternatives
+M59_CONTROL {"o":{"mismatch":false},"status":"Known","amount":0}
+
+stdout | src/test/assembledEmbarrassment.test.ts > controls: gated recognition, unknown and timing; original contextual projections and alternatives
+M59_CONTROL {"o":{"seen":false},"status":"Known","amount":0}
+
+stdout | src/test/assembledEmbarrassment.test.ts > controls: gated recognition, unknown and timing; original contextual projections and alternatives
+M59_CONTROL {"o":{"judgment":false},"status":"Known","amount":0}
+
+stdout | src/test/assembledEmbarrassment.test.ts > controls: gated recognition, unknown and timing; original contextual projections and alternatives
+M59_CONTROL {"o":{"unknown":0},"status":"Unavailable"}
+
+stdout | src/test/assembledEmbarrassment.test.ts > controls: gated recognition, unknown and timing; original contextual projections and alternatives
+M59_CONTROL {"o":{"unknown":1},"status":"Unavailable"}
+
+stdout | src/test/assembledEmbarrassment.test.ts > controls: gated recognition, unknown and timing; original contextual projections and alternatives
+M59_CONTROL {"o":{"unknown":2},"status":"Unavailable"}
+
+stdout | src/test/assembledEmbarrassment.test.ts > controls: gated recognition, unknown and timing; original contextual projections and alternatives
+M59_CONTROL {"o":{"denied":true},"status":"Unavailable"}
+
+stdout | src/test/assembledEmbarrassment.test.ts > controls: gated recognition, unknown and timing; original contextual projections and alternatives
+M59_CONTROL {"o":{"signal":"appearance/stripe"},"status":"Unavailable"}
+
+stdout | src/test/assembledEmbarrassment.test.ts > controls: gated recognition, unknown and timing; original contextual projections and alternatives
+M59_CONTROL {"o":{"signal":"appearance/plain"},"status":"Unavailable"}
+
+stdout | src/test/assembledEmbarrassment.test.ts > controls: gated recognition, unknown and timing; original contextual projections and alternatives
+M59_CONTROL {"o":{"late":true},"status":"Unavailable"}
+
+stdout | src/test/assembledEmbarrassment.test.ts > controls: gated recognition, unknown and timing; original contextual projections and alternatives
+M59_NATIVE Balanced ["1/1","1/1"]
+
+stdout | src/test/assembledEmbarrassment.test.ts > controls: gated recognition, unknown and timing; original contextual projections and alternatives
+M59_NATIVE NoMismatch ["0/1","0/1"]
+
+stdout | src/test/assembledEmbarrassment.test.ts > controls: gated recognition, unknown and timing; original contextual projections and alternatives
+M59_NATIVE Unseen ["0/1","0/1"]
+
+stdout | src/test/assembledEmbarrassment.test.ts > controls: gated recognition, unknown and timing; original contextual projections and alternatives
+M59_NATIVE UnknownJudgment []
+
+stdout | src/test/assembledEmbarrassment.test.ts > controls: gated recognition, unknown and timing; original contextual projections and alternatives
+M59_NATIVE Nonnegative ["0/1","0/1"]
+M59 epistemic/timing/no-base and five native contextual projections PASS; Latest/JudgmentOnly preserved
+
+stdout | src/test/assembledEmbarrassment.test.ts > persistence: post-choice save containing qualified identity restores exactly
+M59 post-choice full-state save/restore and malformed metadata/nested record/whole-save corruption PASS
+
+ ✓ src/test/assembledEmbarrassment.test.ts (4 tests | 2 skipped) 283045ms
+   ✓ controls: gated recognition, unknown and timing; original contextual projections and alternatives 258687ms
+   ✓ persistence: post-choice save containing qualified identity restores exactly 24358ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 2 skipped (4)
+   Start at  19:14:38
+   Duration  286.88s (transform 2.31s, setup 0ms, collect 3.48s, tests 283.05s, environment 0ms, prepare 104ms)
+
+
+M59_CHECK independent-controls-corrected exit=0 seconds=287.39
+
+=== retained-M58-controls ===
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledLoss.test.ts > controls: report isolation, correction, recognition and no manufactured history
+M58_CONTROLS uncertain/unknown/known0, hidden/denied/unrecognized/foreign, own-history, correction/no-message and immutable history PASS
+
+ ✓ src/test/assembledLoss.test.ts (5 tests | 4 skipped) 239041ms
+   ✓ controls: report isolation, correction, recognition and no manufactured history 239040ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 4 skipped (5)
+   Start at  19:20:58
+   Duration  242.76s (transform 2.23s, setup 0ms, collect 3.38s, tests 239.04s, environment 0ms, prepare 99ms)
+
+
+M59_CHECK retained-M58-controls exit=0 seconds=243.26
+
+=== boundary ===
+Reference boundary check passed.
+
+M59_CHECK boundary exit=0 seconds=2.27
+
+=== research ===
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4318}
+
+M59_CHECK research exit=0 seconds=3.25
+
+M59 preservation guards PASS:105 frozen HEAD blobs/Git-normalized working bytes; historical trees and all previous retained tests unchanged; document/evidence caps. seconds=9.95
+M59 validation seconds including guard=1261.85
+
+=== approved-mixed-witness ===
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledEmbarrassment.test.ts (4 tests | 1 failed | 3 skipped) 111641ms
+   × witness: contextual appraisal changes coupled choices and permits continuing with positive affect 111640ms
+     → expected 1n not to be 1n // Object.is equality
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledEmbarrassment.test.ts > witness: contextual appraisal changes coupled choices and permits continuing with positive affect
+AssertionError: expected 1n not to be 1n // Object.is equality
+ ❯ live src/test/assembledEmbarrassment.test.ts:70:74
+     68|  expect(personHistory(history(r))).toHaveLength(2);expect(personMean(h…
+     69|  const nuclei=items(f(rec(f(decisions(r)[0],3n),408n),3n),'list').map(…
+     70|  expect(uint(f(rec(f(rec(f(decisions(r)[0],4n),419n),2n),420n),8n))).n…
+       |                                                                          ^
+     71|  expect(nuclei.map(n=>f(n,6n))).toEqual([signed(mismatch?1:0),signed(0…
+     72| }
+ ❯ src/test/assembledEmbarrassment.test.ts:75:131
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 3 skipped (4)
+   Start at  20:42:22
+   Duration  116.02s (transform 2.57s, setup 0ms, collect 3.83s, tests 111.64s, environment 0ms, prepare 325ms)
+
+
+M59_CHECK approved-mixed-witness exit=1 seconds=117.63
+
+=== approved-test-types ===
+
+M59_CHECK approved-test-types exit=0 seconds=18.61
+
+M59 preservation guards PASS:105 frozen HEAD blobs/Git-normalized working bytes; historical trees and all previous retained tests unchanged; document/evidence caps. seconds=10.85
+M59 validation seconds including guard=1408.94
+
+=== unchanged-calibration-diagnostic ===
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledEmbarrassment.test.ts > witness: contextual appraisal changes coupled choices and permits continuing with positive affect
+M59_CALIBRATION {"mismatch":true,"definitions":[{"kind":"record","schema":{"typeId":"440","schemaVersion":"1","name":"TaskArbitrationDefinition","fields":[{"id":"1","name":"ThetaRoll","required":true},{"id":"2","name":"ThetaPlayer","required":true}]},"fields":[["1",{"kind":"rational","numerator":"1","denominator":"2"}],["2",{"kind":"rational","numerator":"1","denominator":"2"}]]},{"kind":"record","schema":{"typeId":"437","schemaVersion":"1","name":"ReasonDiceDefinition","fields":[{"id":"1","name":"BaseDieThresholds","required":true},{"id":"2","name":"ActivationThreshold","required":true},{"id":"3","name":"StandingModifier","required":true},{"id":"4","name":"SituationalModifier","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"438","schemaVersion":"1","name":"BaseDieThresholds","fields":[{"id":"1","name":"D4","required":true},{"id":"2","name":"D6","required":true},{"id":"3","name":"D8","required":true},{"id":"4","name":"D10","required":true},{"id":"5","name":"D12","required":true}]},"fields":[["1",{"kind":"rational","numerator":"1","denominator":"5"}],["2",{"kind":"rational","numerator":"2","denominator":"5"}],["3",{"kind":"rational","numerator":"3","denominator":"5"}],["4",{"kind":"rational","numerator":"4","denominator":"5"}],["5",{"kind":"rational","numerator":"1","denominator":"1"}]]}],["2",{"kind":"rational","numerator":"37","denominator":"100"}],["3",{"kind":"record","schema":{"typeId":"439","schemaVersion":"1","name":"ModifierDefinition","fields":[{"id":"1","name":"Unit","required":true},{"id":"2","name":"MaximumMagnitude","required":true}]},"fields":[["1",{"kind":"rational","numerator":"1","denominator":"4"}],["2",{"kind":"unsigned","value":"3"}]]}],["4",{"kind":"record","schema":{"typeId":"439","schemaVersion":"1","name":"ModifierDefinition","fields":[{"id":"1","name":"Unit","required":true},{"id":"2","name":"MaximumMagnitude","required":true}]},"fields":[["1",{"kind":"rational","numerator":"1","denominator":"10"}],["2",{"kind":"unsigned","value":"3"}]]}]]}],"nuclei":{"kind":"list","items":[{"kind":"record","schema":{"typeId":"407","schemaVersion":"1","name":"CompiledReasonNucleus","fields":[{"id":"1","name":"Key","required":true},{"id":"2","name":"RoleSummary","required":true},{"id":"3","name":"Relevance","required":true},{"id":"4","name":"BaseDie","required":true},{"id":"5","name":"StandingModifier","required":true},{"id":"6","name":"SituationalModifier","required":true},{"id":"7","name":"Distribution","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"404","schemaVersion":"1","name":"ReasonNucleusKey","fields":[{"id":"1","name":"CandidateKey","required":true},{"id":"2","name":"MotiveChannel","required":true},{"id":"3","name":"TaskReferent","required":true},{"id":"4","name":"Direction","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"395","schemaVersion":"1","name":"ProceduralCandidateKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"ProtocolActionDefinitionId","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1027","payload":{"kind":"text","value":"definition/protocol-contact-one"}}]]}],["2",{"kind":"typedIdentifier","namespaceId":"1040","payload":{"kind":"text","value":"Commitment"}}],["3",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"content/task-a"}}}}],["4",{"kind":"unsigned","value":"1"}]]}],["2",{"kind":"record","schema":{"typeId":"406","schemaVersion":"1","name":"ReasonRoleSummary","fields":[{"id":"1","name":"BaseNet","required":true},{"id":"2","name":"StandingNet","required":true},{"id":"3","name":"SituationalNet","required":true},{"id":"4","name":"CoverageResults","required":true}]},"fields":[["1",{"kind":"rational","numerator":"1","denominator":"2"}],["2",{"kind":"rational","numerator":"0","denominator":"1"}],["3",{"kind":"rational","numerator":"1","denominator":"3"}],["4",{"kind":"list","items":[{"kind":"record","schema":{"typeId":"405","schemaVersion":"1","name":"CoverageResult","fields":[{"id":"1","name":"SourceKey","required":true},{"id":"2","name":"RawMagnitude","required":true},{"id":"3","name":"OverlapWithPrior","required":true},{"id":"4","name":"IndependentFraction","required":true},{"id":"5","name":"EffectiveMagnitude","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"401","schemaVersion":"1","name":"TaskRawSignalKey","fields":[{"id":"1","name":"CandidateKey","required":true},{"id":"2","name":"TaskCommitmentKey","required":true},{"id":"3","name":"SourceRole","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"395","schemaVersion":"1","name":"ProceduralCandidateKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"ProtocolActionDefinitionId","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1027","payload":{"kind":"text","value":"definition/protocol-contact-one"}}]]}],["2",{"kind":"record","schema":{"typeId":"371","schemaVersion":"1","name":"TaskCommitmentKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"TaskReferent","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"content/task-a"}}}}]]}],["3",{"kind":"unsigned","value":"1"}]]}],["2",{"kind":"rational","numerator":"1","denominator":"1"}],["3",{"kind":"rational","numerator":"0","denominator":"1"}],["4",{"kind":"rational","numerator":"1","denominator":"1"}],["5",{"kind":"rational","numerator":"1","denominator":"1"}]]},{"kind":"record","schema":{"typeId":"405","schemaVersion":"1","name":"CoverageResult","fields":[{"id":"1","name":"SourceKey","required":true},{"id":"2","name":"RawMagnitude","required":true},{"id":"3","name":"OverlapWithPrior","required":true},{"id":"4","name":"IndependentFraction","required":true},{"id":"5","name":"EffectiveMagnitude","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"401","schemaVersion":"1","name":"TaskRawSignalKey","fields":[{"id":"1","name":"CandidateKey","required":true},{"id":"2","name":"TaskCommitmentKey","required":true},{"id":"3","name":"SourceRole","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"395","schemaVersion":"1","name":"ProceduralCandidateKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"ProtocolActionDefinitionId","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1027","payload":{"kind":"text","value":"definition/protocol-contact-one"}}]]}],["2",{"kind":"record","schema":{"typeId":"371","schemaVersion":"1","name":"TaskCommitmentKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"TaskReferent","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"content/task-a"}}}}]]}],["3",{"kind":"unsigned","value":"2"}]]}],["2",{"kind":"rational","numerator":"1","denominator":"2"}],["3",{"kind":"rational","numerator":"0","denominator":"1"}],["4",{"kind":"rational","numerator":"1","denominator":"1"}],["5",{"kind":"rational","numerator":"1","denominator":"2"}]]}]}]]}],["3",{"kind":"rational","numerator":"5","denominator":"6"}],["4",{"kind":"unsigned","value":"6"}],["5",{"kind":"signed","value":"0"}],["6",{"kind":"signed","value":"3"}],["7",{"kind":"record","schema":{"typeId":"424","schemaVersion":"1","name":"ExactScoreDistribution","fields":[{"id":"1","name":"Masses","required":true}]},"fields":[["1",{"kind":"map","entries":[[{"kind":"signed","value":"4"},{"kind":"rational","numerator":"1","denominator":"6"}],[{"kind":"signed","value":"5"},{"kind":"rational","numerator":"1","denominator":"6"}],[{"kind":"signed","value":"6"},{"kind":"rational","numerator":"1","denominator":"6"}],[{"kind":"signed","value":"7"},{"kind":"rational","numerator":"1","denominator":"6"}],[{"kind":"signed","value":"8"},{"kind":"rational","numerator":"1","denominator":"6"}],[{"kind":"signed","value":"9"},{"kind":"rational","numerator":"1","denominator":"6"}]]}]]}]]},{"kind":"record","schema":{"typeId":"407","schemaVersion":"1","name":"CompiledReasonNucleus","fields":[{"id":"1","name":"Key","required":true},{"id":"2","name":"RoleSummary","required":true},{"id":"3","name":"Relevance","required":true},{"id":"4","name":"BaseDie","required":true},{"id":"5","name":"StandingModifier","required":true},{"id":"6","name":"SituationalModifier","required":true},{"id":"7","name":"Distribution","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"404","schemaVersion":"1","name":"ReasonNucleusKey","fields":[{"id":"1","name":"CandidateKey","required":true},{"id":"2","name":"MotiveChannel","required":true},{"id":"3","name":"TaskReferent","required":true},{"id":"4","name":"Direction","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"395","schemaVersion":"1","name":"ProceduralCandidateKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"ProtocolActionDefinitionId","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1027","payload":{"kind":"text","value":"definition/protocol-contact-two"}}]]}],["2",{"kind":"typedIdentifier","namespaceId":"1040","payload":{"kind":"text","value":"Commitment"}}],["3",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"content/task-b"}}}}],["4",{"kind":"unsigned","value":"1"}]]}],["2",{"kind":"record","schema":{"typeId":"406","schemaVersion":"1","name":"ReasonRoleSummary","fields":[{"id":"1","name":"BaseNet","required":true},{"id":"2","name":"StandingNet","required":true},{"id":"3","name":"SituationalNet","required":true},{"id":"4","name":"CoverageResults","required":true}]},"fields":[["1",{"kind":"rational","numerator":"1","denominator":"2"}],["2",{"kind":"rational","numerator":"0","denominator":"1"}],["3",{"kind":"rational","numerator":"0","denominator":"1"}],["4",{"kind":"list","items":[{"kind":"record","schema":{"typeId":"405","schemaVersion":"1","name":"CoverageResult","fields":[{"id":"1","name":"SourceKey","required":true},{"id":"2","name":"RawMagnitude","required":true},{"id":"3","name":"OverlapWithPrior","required":true},{"id":"4","name":"IndependentFraction","required":true},{"id":"5","name":"EffectiveMagnitude","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"401","schemaVersion":"1","name":"TaskRawSignalKey","fields":[{"id":"1","name":"CandidateKey","required":true},{"id":"2","name":"TaskCommitmentKey","required":true},{"id":"3","name":"SourceRole","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"395","schemaVersion":"1","name":"ProceduralCandidateKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"ProtocolActionDefinitionId","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1027","payload":{"kind":"text","value":"definition/protocol-contact-two"}}]]}],["2",{"kind":"record","schema":{"typeId":"371","schemaVersion":"1","name":"TaskCommitmentKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"TaskReferent","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"content/task-b"}}}}]]}],["3",{"kind":"unsigned","value":"1"}]]}],["2",{"kind":"rational","numerator":"1","denominator":"1"}],["3",{"kind":"rational","numerator":"0","denominator":"1"}],["4",{"kind":"rational","numerator":"1","denominator":"1"}],["5",{"kind":"rational","numerator":"1","denominator":"1"}]]}]}]]}],["3",{"kind":"rational","numerator":"1","denominator":"2"}],["4",{"kind":"unsigned","value":"6"}],["5",{"kind":"signed","value":"0"}],["6",{"kind":"signed","value":"0"}],["7",{"kind":"record","schema":{"typeId":"424","schemaVersion":"1","name":"ExactScoreDistribution","fields":[{"id":"1","name":"Masses","required":true}]},"fields":[["1",{"kind":"map","entries":[[{"kind":"signed","value":"1"},{"kind":"rational","numerator":"1","denominator":"6"}],[{"kind":"signed","value":"2"},{"kind":"rational","numerator":"1","denominator":"6"}],[{"kind":"signed","value":"3"},{"kind":"rational","numerator":"1","denominator":"6"}],[{"kind":"signed","value":"4"},{"kind":"rational","numerator":"1","denominator":"6"}],[{"kind":"signed","value":"5"},{"kind":"rational","numerator":"1","denominator":"6"}],[{"kind":"signed","value":"6"},{"kind":"rational","numerator":"1","denominator":"6"}]]}]]}]]}]},"arbitration":{"kind":"record","schema":{"typeId":"420","schemaVersion":"1","name":"ChosenDecisionData","fields":[{"id":"1","name":"CandidateKey","required":true},{"id":"2","name":"Probabilities","required":true},{"id":"3","name":"Margin","required":true},{"id":"4","name":"Contest","required":true},{"id":"5","name":"ConflictMass","required":true},{"id":"6","name":"Stake","required":true},{"id":"7","name":"AuthorshipPotential","required":true},{"id":"8","name":"ResolutionMode","required":true},{"id":"9","name":"ReasonDraws","required":true},{"id":"10","name":"TieBreak","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"395","schemaVersion":"1","name":"ProceduralCandidateKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"ProtocolActionDefinitionId","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1027","payload":{"kind":"text","value":"definition/protocol-contact-one"}}]]}],["2",{"kind":"list","items":[{"kind":"record","schema":{"typeId":"421","schemaVersion":"1","name":"OptionProbability","fields":[{"id":"1","name":"CandidateKey","required":true},{"id":"2","name":"Probability","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"395","schemaVersion":"1","name":"ProceduralCandidateKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"ProtocolActionDefinitionId","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1027","payload":{"kind":"text","value":"definition/protocol-contact-one"}}]]}],["2",{"kind":"rational","numerator":"7","denominator":"8"}]]},{"kind":"record","schema":{"typeId":"421","schemaVersion":"1","name":"OptionProbability","fields":[{"id":"1","name":"CandidateKey","required":true},{"id":"2","name":"Probability","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"395","schemaVersion":"1","name":"ProceduralCandidateKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"ProtocolActionDefinitionId","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1027","payload":{"kind":"text","value":"definition/protocol-contact-two"}}]]}],["2",{"kind":"rational","numerator":"1","denominator":"8"}]]}]}],["3",{"kind":"rational","numerator":"3","denominator":"4"}],["4",{"kind":"rational","numerator":"1","denominator":"4"}],["5",{"kind":"rational","numerator":"7","denominator":"2"}],["6",{"kind":"rational","numerator":"7","denominator":"9"}],["7",{"kind":"rational","numerator":"7","denominator":"36"}],["8",{"kind":"unsigned","value":"1"}],["9",{"kind":"list","items":[]}],["10",{"kind":"record","schema":{"typeId":"423","schemaVersion":"1","name":"DecisionTieBreak","fields":[{"id":"1","name":"VariantTag","required":true},{"id":"2","name":"Leaders","required":false},{"id":"3","name":"Draw","required":false},{"id":"4","name":"SelectedKey","required":false}]},"fields":[["1",{"kind":"unsigned","value":"1"}]]}]]},"raw":{"kind":"record","schema":{"typeId":"403","schemaVersion":"2","name":"TaskRawSignalContext","fields":[{"id":"1","name":"OccurrenceId","required":true},{"id":"2","name":"CandidateOptions","required":true},{"id":"3","name":"Signals","required":true},{"id":"4","name":"NonIdentitySemanticPressure","required":true},{"id":"5","name":"ValueSignals","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1133","payload":{"kind":"unsigned","value":"62"}}],["2",{"kind":"record","schema":{"typeId":"398","schemaVersion":"1","name":"TaskCandidateOptions","fields":[{"id":"1","name":"CandidateOptionsOccurrenceId","required":true},{"id":"2","name":"MotiveContext","required":true},{"id":"3","name":"Candidates","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1132","payload":{"kind":"unsigned","value":"61"}}],["2",{"kind":"record","schema":{"typeId":"394","schemaVersion":"1","name":"TaskMotiveContext","fields":[{"id":"1","name":"MotiveContextOccurrenceId","required":true},{"id":"2","name":"Concern","required":true},{"id":"3","name":"Motives","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1131","payload":{"kind":"unsigned","value":"60"}}],["2",{"kind":"record","schema":{"typeId":"388","schemaVersion":"1","name":"TaskConcern","fields":[{"id":"1","name":"ConcernOccurrenceId","required":true},{"id":"2","name":"Appraisal","required":true},{"id":"3","name":"Responses","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1130","payload":{"kind":"unsigned","value":"59"}}],["2",{"kind":"record","schema":{"typeId":"384","schemaVersion":"1","name":"TaskAppraisal","fields":[{"id":"1","name":"AppraisalOccurrenceId","required":true},{"id":"2","name":"Workspace","required":true},{"id":"3","name":"Assessments","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1129","payload":{"kind":"unsigned","value":"58"}}],["2",{"kind":"record","schema":{"typeId":"381","schemaVersion":"1","name":"TaskWorkspace","fields":[{"id":"1","name":"WorkspaceOccurrenceId","required":true},{"id":"2","name":"CharacterId","required":true},{"id":"3","name":"AgendaDefinitionId","required":true},{"id":"4","name":"Tasks","required":true},{"id":"5","name":"Forecast","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1128","payload":{"kind":"unsigned","value":"57"}}],["2",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["3",{"kind":"typedIdentifier","namespaceId":"1027","payload":{"kind":"text","value":"definition/task-workspace"}}],["4",{"kind":"list","items":[{"kind":"record","schema":{"typeId":"379","schemaVersion":"1","name":"WorkspaceTaskItem","fields":[{"id":"1","name":"TaskCommitmentKey","required":true},{"id":"2","name":"TaskSpecRef","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"371","schemaVersion":"1","name":"TaskCommitmentKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"TaskReferent","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"content/task-a"}}}}]]}],["2",{"kind":"typedIdentifier","namespaceId":"1027","payload":{"kind":"text","value":"definition/task-a"}}]]},{"kind":"record","schema":{"typeId":"379","schemaVersion":"1","name":"WorkspaceTaskItem","fields":[{"id":"1","name":"TaskCommitmentKey","required":true},{"id":"2","name":"TaskSpecRef","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"371","schemaVersion":"1","name":"TaskCommitmentKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"TaskReferent","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"content/task-b"}}}}]]}],["2",{"kind":"typedIdentifier","namespaceId":"1027","payload":{"kind":"text","value":"definition/task-b"}}]]},{"kind":"record","schema":{"typeId":"379","schemaVersion":"1","name":"WorkspaceTaskItem","fields":[{"id":"1","name":"TaskCommitmentKey","required":true},{"id":"2","name":"TaskSpecRef","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"371","schemaVersion":"1","name":"TaskCommitmentKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"TaskReferent","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"content/configurable-garden"}}}}]]}],["2",{"kind":"typedIdentifier","namespaceId":"1027","payload":{"kind":"text","value":"definition/configurable-garden"}}]]}]}],["5",{"kind":"record","schema":{"typeId":"380","schemaVersion":"1","name":"WorkspaceForecast","fields":[{"id":"1","name":"VariantTag","required":true},{"id":"2","name":"PredictionValue","required":false}]},"fields":[["1",{"kind":"unsigned","value":"2"}],["2",{"kind":"record","schema":{"typeId":"361","schemaVersion":"1","name":"MeasurementPrediction","fields":[{"id":"1","name":"ExpectedReading","required":true},{"id":"2","name":"EvidenceBasis","required":true}]},"fields":[["1",{"kind":"rational","numerator":"3","denominator":"1"}],["2",{"kind":"set","items":[{"kind":"record","schema":{"typeId":"237","schemaVersion":"1","name":"CharacterEvidenceRef","fields":[{"id":"1","name":"VariantTag","required":true},{"id":"2","name":"ObservationId","required":false},{"id":"3","name":"FeatureObservationId","required":false},{"id":"4","name":"EventFeatureObservationId","required":false},{"id":"5","name":"PerceivedBindingId","required":false},{"id":"6","name":"ClassificationEvidenceId","required":false},{"id":"7","name":"EventClassificationEvidenceId","required":false},{"id":"8","name":"RecognitionCueEvidenceId","required":false},{"id":"9","name":"RecognitionResolutionId","required":false},{"id":"10","name":"CausalRoleEvidenceId","required":false}]},"fields":[["1",{"kind":"unsigned","value":"1"}],["2",{"kind":"typedIdentifier","namespaceId":"1115","payload":{"kind":"unsigned","value":"13"}}]]}]}]]}]]}]]}],["3",{"kind":"list","items":[{"kind":"record","schema":{"typeId":"383","schemaVersion":"1","name":"TaskAppraisalItem","fields":[{"id":"1","name":"TaskCommitmentKey","required":true},{"id":"2","name":"Assessment","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"371","schemaVersion":"1","name":"TaskCommitmentKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"TaskReferent","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"content/task-a"}}}}]]}],["2",{"kind":"record","schema":{"typeId":"382","schemaVersion":"1","name":"TaskAssessment","fields":[{"id":"1","name":"VariantTag","required":true},{"id":"2","name":"Distance","required":false}]},"fields":[["1",{"kind":"unsigned","value":"2"}],["2",{"kind":"rational","numerator":"1","denominator":"1"}]]}]]},{"kind":"record","schema":{"typeId":"383","schemaVersion":"1","name":"TaskAppraisalItem","fields":[{"id":"1","name":"TaskCommitmentKey","required":true},{"id":"2","name":"Assessment","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"371","schemaVersion":"1","name":"TaskCommitmentKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"TaskReferent","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"content/task-b"}}}}]]}],["2",{"kind":"record","schema":{"typeId":"382","schemaVersion":"1","name":"TaskAssessment","fields":[{"id":"1","name":"VariantTag","required":true},{"id":"2","name":"Distance","required":false}]},"fields":[["1",{"kind":"unsigned","value":"2"}],["2",{"kind":"rational","numerator":"4","denominator":"1"}]]}]]},{"kind":"record","schema":{"typeId":"383","schemaVersion":"1","name":"TaskAppraisalItem","fields":[{"id":"1","name":"TaskCommitmentKey","required":true},{"id":"2","name":"Assessment","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"371","schemaVersion":"1","name":"TaskCommitmentKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"TaskReferent","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"content/configurable-garden"}}}}]]}],["2",{"kind":"record","schema":{"typeId":"382","schemaVersion":"1","name":"TaskAssessment","fields":[{"id":"1","name":"VariantTag","required":true},{"id":"2","name":"Distance","required":false}]},"fields":[["1",{"kind":"unsigned","value":"4"}],["2",{"kind":"rational","numerator":"3","denominator":"1"}]]}]]}]}]]}],["3",{"kind":"list","items":[{"kind":"record","schema":{"typeId":"387","schemaVersion":"1","name":"TaskConcernItem","fields":[{"id":"1","name":"TaskCommitmentKey","required":true},{"id":"2","name":"Response","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"371","schemaVersion":"1","name":"TaskCommitmentKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"TaskReferent","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"content/task-a"}}}}]]}],["2",{"kind":"record","schema":{"typeId":"386","schemaVersion":"1","name":"TaskConcernResponse","fields":[{"id":"1","name":"VariantTag","required":true},{"id":"2","name":"Intensity","required":false}]},"fields":[["1",{"kind":"unsigned","value":"1"}]]}]]},{"kind":"record","schema":{"typeId":"387","schemaVersion":"1","name":"TaskConcernItem","fields":[{"id":"1","name":"TaskCommitmentKey","required":true},{"id":"2","name":"Response","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"371","schemaVersion":"1","name":"TaskCommitmentKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"TaskReferent","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"content/task-b"}}}}]]}],["2",{"kind":"record","schema":{"typeId":"386","schemaVersion":"1","name":"TaskConcernResponse","fields":[{"id":"1","name":"VariantTag","required":true},{"id":"2","name":"Intensity","required":false}]},"fields":[["1",{"kind":"unsigned","value":"1"}]]}]]},{"kind":"record","schema":{"typeId":"387","schemaVersion":"1","name":"TaskConcernItem","fields":[{"id":"1","name":"TaskCommitmentKey","required":true},{"id":"2","name":"Response","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"371","schemaVersion":"1","name":"TaskCommitmentKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"TaskReferent","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"content/configurable-garden"}}}}]]}],["2",{"kind":"record","schema":{"typeId":"386","schemaVersion":"1","name":"TaskConcernResponse","fields":[{"id":"1","name":"VariantTag","required":true},{"id":"2","name":"Intensity","required":false}]},"fields":[["1",{"kind":"unsigned","value":"1"}]]}]]}]}]]}],["3",{"kind":"list","items":[{"kind":"record","schema":{"typeId":"393","schemaVersion":"1","name":"TaskMotiveItem","fields":[{"id":"1","name":"TaskCommitmentKey","required":true},{"id":"2","name":"RawPressure","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"371","schemaVersion":"1","name":"TaskCommitmentKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"TaskReferent","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"content/task-a"}}}}]]}],["2",{"kind":"rational","numerator":"1","denominator":"1"}]]},{"kind":"record","schema":{"typeId":"393","schemaVersion":"1","name":"TaskMotiveItem","fields":[{"id":"1","name":"TaskCommitmentKey","required":true},{"id":"2","name":"RawPressure","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"371","schemaVersion":"1","name":"TaskCommitmentKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"TaskReferent","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"content/task-b"}}}}]]}],["2",{"kind":"rational","numerator":"1","denominator":"1"}]]}]}]]}],["3",{"kind":"list","items":[{"kind":"record","schema":{"typeId":"397","schemaVersion":"1","name":"ProceduralCandidate","fields":[{"id":"1","name":"Key","required":true},{"id":"2","name":"Origins","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"395","schemaVersion":"1","name":"ProceduralCandidateKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"ProtocolActionDefinitionId","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1027","payload":{"kind":"text","value":"definition/protocol-contact-one"}}]]}],["2",{"kind":"set","items":[{"kind":"record","schema":{"typeId":"396","schemaVersion":"1","name":"ProceduralCandidateOrigin","fields":[{"id":"1","name":"TaskCommitmentKey","required":true},{"id":"2","name":"PlanInstructionDefinitionId","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"371","schemaVersion":"1","name":"TaskCommitmentKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"TaskReferent","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"content/task-a"}}}}]]}],["2",{"kind":"typedIdentifier","namespaceId":"1027","payload":{"kind":"text","value":"definition/task-instruction-one"}}]]}]}]]},{"kind":"record","schema":{"typeId":"397","schemaVersion":"1","name":"ProceduralCandidate","fields":[{"id":"1","name":"Key","required":true},{"id":"2","name":"Origins","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"395","schemaVersion":"1","name":"ProceduralCandidateKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"ProtocolActionDefinitionId","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1027","payload":{"kind":"text","value":"definition/protocol-contact-two"}}]]}],["2",{"kind":"set","items":[{"kind":"record","schema":{"typeId":"396","schemaVersion":"1","name":"ProceduralCandidateOrigin","fields":[{"id":"1","name":"TaskCommitmentKey","required":true},{"id":"2","name":"PlanInstructionDefinitionId","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"371","schemaVersion":"1","name":"TaskCommitmentKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"TaskReferent","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"content/task-b"}}}}]]}],["2",{"kind":"typedIdentifier","namespaceId":"1027","payload":{"kind":"text","value":"definition/task-instruction-two"}}]]}]}]]}]}]]}],["3",{"kind":"set","items":[{"kind":"record","schema":{"typeId":"402","schemaVersion":"1","name":"TaskRawSignal","fields":[{"id":"1","name":"Key","required":true},{"id":"2","name":"SignedStrength","required":true},{"id":"3","name":"EvidenceBasis","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"401","schemaVersion":"1","name":"TaskRawSignalKey","fields":[{"id":"1","name":"CandidateKey","required":true},{"id":"2","name":"TaskCommitmentKey","required":true},{"id":"3","name":"SourceRole","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"395","schemaVersion":"1","name":"ProceduralCandidateKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"ProtocolActionDefinitionId","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1027","payload":{"kind":"text","value":"definition/protocol-contact-one"}}]]}],["2",{"kind":"record","schema":{"typeId":"371","schemaVersion":"1","name":"TaskCommitmentKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"TaskReferent","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"content/task-a"}}}}]]}],["3",{"kind":"unsigned","value":"1"}]]}],["2",{"kind":"rational","numerator":"1","denominator":"1"}],["3",{"kind":"record","schema":{"typeId":"400","schemaVersion":"1","name":"ReasonEvidenceBasis","fields":[{"id":"1","name":"Weights","required":true}]},"fields":[["1",{"kind":"map","entries":[]}]]}]]},{"kind":"record","schema":{"typeId":"402","schemaVersion":"1","name":"TaskRawSignal","fields":[{"id":"1","name":"Key","required":true},{"id":"2","name":"SignedStrength","required":true},{"id":"3","name":"EvidenceBasis","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"401","schemaVersion":"1","name":"TaskRawSignalKey","fields":[{"id":"1","name":"CandidateKey","required":true},{"id":"2","name":"TaskCommitmentKey","required":true},{"id":"3","name":"SourceRole","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"395","schemaVersion":"1","name":"ProceduralCandidateKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"ProtocolActionDefinitionId","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1027","payload":{"kind":"text","value":"definition/protocol-contact-one"}}]]}],["2",{"kind":"record","schema":{"typeId":"371","schemaVersion":"1","name":"TaskCommitmentKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"TaskReferent","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"content/task-a"}}}}]]}],["3",{"kind":"unsigned","value":"2"}]]}],["2",{"kind":"rational","numerator":"1","denominator":"2"}],["3",{"kind":"record","schema":{"typeId":"400","schemaVersion":"1","name":"ReasonEvidenceBasis","fields":[{"id":"1","name":"Weights","required":true}]},"fields":[["1",{"kind":"map","entries":[[{"kind":"record","schema":{"typeId":"399","schemaVersion":"1","name":"ReasonEvidenceAtom","fields":[{"id":"1","name":"VariantTag","required":true},{"id":"2","name":"ObservationReference","required":false},{"id":"3","name":"QualificationOccurrenceId","required":false}]},"fields":[["1",{"kind":"unsigned","value":"1"}],["2",{"kind":"record","schema":{"typeId":"237","schemaVersion":"1","name":"CharacterEvidenceRef","fields":[{"id":"1","name":"VariantTag","required":true},{"id":"2","name":"ObservationId","required":false},{"id":"3","name":"FeatureObservationId","required":false},{"id":"4","name":"EventFeatureObservationId","required":false},{"id":"5","name":"PerceivedBindingId","required":false},{"id":"6","name":"ClassificationEvidenceId","required":false},{"id":"7","name":"EventClassificationEvidenceId","required":false},{"id":"8","name":"RecognitionCueEvidenceId","required":false},{"id":"9","name":"RecognitionResolutionId","required":false},{"id":"10","name":"CausalRoleEvidenceId","required":false}]},"fields":[["1",{"kind":"unsigned","value":"1"}],["2",{"kind":"typedIdentifier","namespaceId":"1115","payload":{"kind":"unsigned","value":"15"}}]]}]]},{"kind":"rational","numerator":"1","denominator":"1"}],[{"kind":"record","schema":{"typeId":"399","schemaVersion":"1","name":"ReasonEvidenceAtom","fields":[{"id":"1","name":"VariantTag","required":true},{"id":"2","name":"ObservationReference","required":false},{"id":"3","name":"QualificationOccurrenceId","required":false}]},"fields":[["1",{"kind":"unsigned","value":"1"}],["2",{"kind":"record","schema":{"typeId":"237","schemaVersion":"1","name":"CharacterEvidenceRef","fields":[{"id":"1","name":"VariantTag","required":true},{"id":"2","name":"ObservationId","required":false},{"id":"3","name":"FeatureObservationId","required":false},{"id":"4","name":"EventFeatureObservationId","required":false},{"id":"5","name":"PerceivedBindingId","required":false},{"id":"6","name":"ClassificationEvidenceId","required":false},{"id":"7","name":"EventClassificationEvidenceId","required":false},{"id":"8","name":"RecognitionCueEvidenceId","required":false},{"id":"9","name":"RecognitionResolutionId","required":false},{"id":"10","name":"CausalRoleEvidenceId","required":false}]},"fields":[["1",{"kind":"unsigned","value":"1"}],["2",{"kind":"typedIdentifier","namespaceId":"1115","payload":{"kind":"unsigned","value":"36"}}]]}]]},{"kind":"rational","numerator":"1","denominator":"1"}]]}]]}]]},{"kind":"record","schema":{"typeId":"402","schemaVersion":"1","name":"TaskRawSignal","fields":[{"id":"1","name":"Key","required":true},{"id":"2","name":"SignedStrength","required":true},{"id":"3","name":"EvidenceBasis","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"401","schemaVersion":"1","name":"TaskRawSignalKey","fields":[{"id":"1","name":"CandidateKey","required":true},{"id":"2","name":"TaskCommitmentKey","required":true},{"id":"3","name":"SourceRole","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"395","schemaVersion":"1","name":"ProceduralCandidateKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"ProtocolActionDefinitionId","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1027","payload":{"kind":"text","value":"definition/protocol-contact-two"}}]]}],["2",{"kind":"record","schema":{"typeId":"371","schemaVersion":"1","name":"TaskCommitmentKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"TaskReferent","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"content/task-b"}}}}]]}],["3",{"kind":"unsigned","value":"1"}]]}],["2",{"kind":"rational","numerator":"1","denominator":"1"}],["3",{"kind":"record","schema":{"typeId":"400","schemaVersion":"1","name":"ReasonEvidenceBasis","fields":[{"id":"1","name":"Weights","required":true}]},"fields":[["1",{"kind":"map","entries":[]}]]}]]}]}],["4",{"kind":"map","entries":[[{"kind":"record","schema":{"typeId":"395","schemaVersion":"1","name":"ProceduralCandidateKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"ProtocolActionDefinitionId","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1027","payload":{"kind":"text","value":"definition/protocol-contact-one"}}]]},{"kind":"rational","numerator":"3","denominator":"5"}],[{"kind":"record","schema":{"typeId":"395","schemaVersion":"1","name":"ProceduralCandidateKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"ProtocolActionDefinitionId","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1027","payload":{"kind":"text","value":"definition/protocol-contact-two"}}]]},{"kind":"rational","numerator":"1","denominator":"2"}]]}],["5",{"kind":"set","items":[]}]]}}
+
+ ❯ src/test/assembledEmbarrassment.test.ts (4 tests | 1 failed | 3 skipped) 108486ms
+   × witness: contextual appraisal changes coupled choices and permits continuing with positive affect 108485ms
+     → expected 1n not to be 1n // Object.is equality
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledEmbarrassment.test.ts > witness: contextual appraisal changes coupled choices and permits continuing with positive affect
+AssertionError: expected 1n not to be 1n // Object.is equality
+ ❯ live src/test/assembledEmbarrassment.test.ts:70:74
+     68|  expect(personHistory(history(r))).toHaveLength(2);expect(personMean(h…
+     69|  const nuclei=items(f(rec(f(decisions(r)[0],3n),408n),3n),'list').map(…
+     70|  expect(uint(f(rec(f(rec(f(decisions(r)[0],4n),419n),2n),420n),8n))).n…
+       |                                                                          ^
+     71|  expect(nuclei.map(n=>f(n,6n))).toEqual([signed(mismatch?1:0),signed(0…
+     72| }
+ ❯ src/test/assembledEmbarrassment.test.ts:80:3
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 3 skipped (4)
+   Start at  20:48:59
+   Duration  112.38s (transform 2.38s, setup 0ms, collect 3.58s, tests 108.49s, environment 0ms, prepare 102ms)
+
+
+M59_CHECK unchanged-calibration-diagnostic exit=1 seconds=112.95
+
+M59 exact arithmetic reconciliation PASS:36 score pairs; P(withdraw)=7/8, P(continue)=1/8, contest1/4 < thetaRoll1/2; U1 and U1/2 both modifier3. These are analytical probabilities, not sampled outcomes.
+
+=== diagnostic-types ===
+
+M59_CHECK diagnostic-types exit=0 seconds=17.94
+
+M59 preservation guards PASS:105 frozen HEAD blobs/Git-normalized working bytes; historical trees and all previous retained tests unchanged; document/evidence caps. seconds=10.07
+M59 validation seconds including guard=1549.9
+
+M59_COMPETING_PREFLIGHT {"source": "retained actual M59_CALIBRATION definitions", "importance": "3/5 vs 1", "base": "3/8 vs 1/2", "activation": "37/100", "U": "3/10", "boundedSituation": "3/13", "modifier": 2, "thetaRoll": "1/2", "arms": [{"mismatch": true, "scores": "d4+2 vs d6", "withdrawProbability": "2/3", "contest": "2/3"}, {"mismatch": false, "scores": "d4+0 vs d6", "withdrawProbability": "1/3", "contest": "2/3"}], "simulationRuns": 0}
+
+=== competing-preparation-types ===
+
+M59_CHECK competing-preparation-types exit=0 seconds=18.51
+
+M59 preservation guards PASS:105 frozen HEAD blobs/Git-normalized working bytes; historical trees and all previous retained tests unchanged; document/evidence caps. seconds=10.09
+M59 validation seconds including guard=1578.5
+
+=== competing-goal-witness ===
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledEmbarrassment.test.ts > witness: contextual appraisal changes coupled choices and permits continuing with positive affect
+M59_PREFLIGHT_LIVE {"mismatch":true,"importance":"3/5 vs 1","dice":[4,6],"modifier":2,"contest":"2/3"}
+
+stdout | src/test/assembledEmbarrassment.test.ts > witness: contextual appraisal changes coupled choices and permits continuing with positive affect
+M59_PREFLIGHT_LIVE {"mismatch":false,"importance":"3/5 vs 1","dice":[4,6],"modifier":0,"contest":"2/3"}
+
+stdout | src/test/assembledEmbarrassment.test.ts > witness: contextual appraisal changes coupled choices and permits continuing with positive affect
+M59_CELL {"seed":0,"exposed":"definition/protocol-contact-two","noMismatch":"definition/protocol-contact-two","shared":2}
+
+stdout | src/test/assembledEmbarrassment.test.ts > witness: contextual appraisal changes coupled choices and permits continuing with positive affect
+M59_CELL {"seed":1,"exposed":"definition/protocol-contact-two","noMismatch":"definition/protocol-contact-two","shared":2}
+
+stdout | src/test/assembledEmbarrassment.test.ts > witness: contextual appraisal changes coupled choices and permits continuing with positive affect
+M59_CELL {"seed":2,"exposed":"definition/protocol-contact-two","noMismatch":"definition/protocol-contact-two","shared":2}
+
+stdout | src/test/assembledEmbarrassment.test.ts > witness: contextual appraisal changes coupled choices and permits continuing with positive affect
+M59_CELL {"seed":3,"exposed":"definition/protocol-contact-two","noMismatch":"definition/protocol-contact-two","shared":2}
+
+stdout | src/test/assembledEmbarrassment.test.ts > witness: contextual appraisal changes coupled choices and permits continuing with positive affect
+M59_CELL {"seed":4,"exposed":"definition/protocol-contact-two","noMismatch":"definition/protocol-contact-two","shared":2}
+
+stdout | src/test/assembledEmbarrassment.test.ts > witness: contextual appraisal changes coupled choices and permits continuing with positive affect
+M59_CELL {"seed":5,"exposed":"definition/protocol-contact-two","noMismatch":"definition/protocol-contact-two","shared":2}
+
+stdout | src/test/assembledEmbarrassment.test.ts > witness: contextual appraisal changes coupled choices and permits continuing with positive affect
+M59_CELL {"seed":6,"exposed":"definition/protocol-contact-two","noMismatch":"definition/protocol-contact-two","shared":2}
+
+stdout | src/test/assembledEmbarrassment.test.ts > witness: contextual appraisal changes coupled choices and permits continuing with positive affect
+M59_CELL {"seed":7,"exposed":"definition/protocol-contact-one","noMismatch":"definition/protocol-contact-one","shared":2}
+
+ ❯ src/test/assembledEmbarrassment.test.ts (4 tests | 1 failed | 3 skipped) 270425ms
+   × witness: contextual appraisal changes coupled choices and permits continuing with positive affect 270424ms
+     → expected 0 to be greater than 0
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledEmbarrassment.test.ts > witness: contextual appraisal changes coupled choices and permits continuing with positive affect
+AssertionError: expected 0 to be greater than 0
+ ❯ src/test/assembledEmbarrassment.test.ts:101:25
+     99|   console.info('M59_CELL '+JSON.stringify({seed,exposed:choice(a),noMi…
+    100|  }
+    101|  expect(changed.length).toBeGreaterThan(0);expect(continued.length).to…
+       |                         ^
+    102| },590000);
+    103| it('controls: gated recognition, unknown and timing; original contextu…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 3 skipped (4)
+   Start at  08:06:29
+   Duration  274.41s (transform 2.43s, setup 0ms, collect 3.65s, tests 270.43s, environment 0ms, prepare 102ms)
+
+
+M59_CHECK competing-goal-witness exit=1 seconds=274.96
+
+M59 retained-cell reconciliation: changed=[]; positive-affect continuation=[0, 1, 2, 3, 4, 5, 6]; shared reason draws=16. Terminal assertion failure remains; no M59 completion.
+
+=== final-research ===
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4318}
+
+M59_CHECK final-research exit=0 seconds=3.48
+
+M59 preservation guards PASS:105 frozen HEAD blobs/Git-normalized working bytes; historical trees and all previous retained tests unchanged; document/evidence caps. seconds=10.04
+M59 validation seconds including guard=1866.98
+
+=== fixed-cohort-draw-diagnostic ===
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledEmbarrassment.test.ts > diagnostic: reconcile fixed M59 coupled faces and scores with retained choices
+M59_FIXED_DRAWS {"seed":0,"faces":["3","6"],"positive":"Continue","neutral":"Continue","tie":null}
+M59_FIXED_DRAWS {"seed":1,"faces":["2","6"],"positive":"Continue","neutral":"Continue","tie":null}
+
+stdout | src/test/assembledEmbarrassment.test.ts > diagnostic: reconcile fixed M59 coupled faces and scores with retained choices
+M59_FIXED_DRAWS {"seed":2,"faces":["2","6"],"positive":"Continue","neutral":"Continue","tie":null}
+M59_FIXED_DRAWS {"seed":3,"faces":["2","6"],"positive":"Continue","neutral":"Continue","tie":null}
+M59_FIXED_DRAWS {"seed":4,"faces":["3","6"],"positive":"Continue","neutral":"Continue","tie":null}
+M59_FIXED_DRAWS {"seed":5,"faces":["1","6"],"positive":"Continue","neutral":"Continue","tie":null}
+M59_FIXED_DRAWS {"seed":6,"faces":["1","6"],"positive":"Continue","neutral":"Continue","tie":null}
+M59_FIXED_DRAWS {"seed":7,"faces":["4","2"],"positive":"Withdraw","neutral":"Withdraw","tie":null}
+
+ ✓ src/test/assembledEmbarrassment.test.ts (5 tests | 4 skipped) 7ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 4 skipped (5)
+   Start at  17:39:25
+   Duration  4.23s (transform 2.48s, setup 0ms, collect 3.71s, tests 7ms, environment 0ms, prepare 319ms)
+
+
+M59_CHECK fixed-cohort-draw-diagnostic exit=0 seconds=5.78
+
+=== fixed-draw-diagnostic-types ===
+
+M59_CHECK fixed-draw-diagnostic-types exit=0 seconds=17.01
+
+M59 preservation guards PASS:105 frozen HEAD blobs/Git-normalized working bytes; historical trees and all previous retained tests unchanged; document/evidence caps. seconds=10.72
+M59 validation seconds including guard=1900.49
+
+=== approved-exhaustive-decision-proof ===
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledEmbarrassment.test.ts > exhaustive: all48 coupled face/tie cases through assembled arbitration
+M59_EXHAUSTIVE {"pairs":48,"changed":16,"continued":16,"neutralContinued":32,"scope":"production arbitration seam; controlled faces; original full-run0/8 retained"}
+
+ ✓ src/test/assembledEmbarrassment.test.ts (6 tests | 5 skipped) 693ms
+   ✓ exhaustive: all48 coupled face/tie cases through assembled arbitration 693ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 5 skipped (6)
+   Start at  17:52:02
+   Duration  4.58s (transform 2.37s, setup 0ms, collect 3.58s, tests 693ms, environment 0ms, prepare 101ms)
+
+
+M59_CHECK approved-exhaustive-decision-proof exit=0 seconds=5.12
+
+=== exhaustive-proof-types ===
+
+M59_CHECK exhaustive-proof-types exit=0 seconds=16.15
+
+=== final-amended-research ===
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4318}
+
+M59_CHECK final-amended-research exit=0 seconds=3.48
+
+M59 preservation guards PASS:105 frozen HEAD blobs/Git-normalized working bytes; historical trees and all previous retained tests unchanged; document/evidence caps. seconds=9.88
+M59 validation seconds including guard=1935.12
+
+=== final-amended-staged-size ===
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+M59_CHECK final-amended-staged-size exit=0 seconds=0.76

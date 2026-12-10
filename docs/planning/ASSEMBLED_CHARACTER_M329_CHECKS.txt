@@ -1,0 +1,124 @@
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit"]
+
+EXIT 0; 23.887s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledAcquiredCarry.test.ts", "-t", "^acquired329 primary ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledAcquiredCarry.test.ts > acquired329 primary histories retain grounds and coverage
+M329 acquired primary4 PASS independent grounds/ancestry/covered duplicates/current execution
+
+ ✓ src/test/assembledAcquiredCarry.test.ts > acquired329 primary histories retain grounds and coverage 179012ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 14 skipped (15)
+   Start at  17:02:45
+   Duration  184.82s (transform 3.65s, setup 0ms, collect 5.42s, tests 179.01s, environment 0ms, prepare 116ms)
+
+
+EXIT 0; 185.400s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledAcquiredCarry.test.ts", "-t", "^acquired329 controls ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledAcquiredCarry.test.ts > acquired329 controls classify negative history and preserve evidence boundaries
+M329 acquired controls PASS; negative0.159 control isolates activation difference
+
+ ✓ src/test/assembledAcquiredCarry.test.ts > acquired329 controls classify negative history and preserve evidence boundaries 269642ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 14 skipped (15)
+   Start at  17:05:58
+   Duration  275.41s (transform 3.60s, setup 0ms, collect 5.33s, tests 269.64s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 275.979s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledAcquiredCarry.test.ts", "-t", "^acquired329 (repeat|rollback) ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledAcquiredCarry.test.ts > acquired329 repeat and save6 continue exactly
+M329 acquired exact repeat/save6 continuation PASS
+
+ ✓ src/test/assembledAcquiredCarry.test.ts > acquired329 repeat and save6 continue exactly 171101ms
+stdout | src/test/assembledAcquiredCarry.test.ts > acquired329 rollback admission and joint scalar receiving
+M329 rollback/admission/joint scalar PASS
+
+ ✓ src/test/assembledAcquiredCarry.test.ts > acquired329 rollback admission and joint scalar receiving 97068ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 13 skipped (15)
+   Start at  17:10:57
+   Duration  273.88s (transform 3.59s, setup 0ms, collect 5.33s, tests 268.17s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 274.461s
+
+COMMAND ["npm.cmd", "run", "check:boundaries"]
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.138s
+
+COMMAND ["npm.cmd", "run", "check:research"]
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.992s
+
+PASS 39 lossless blocks/36059552 decoded bytes; production/formal/control trees unchanged at133043a5.
+EXIT 0; 0.148s
+
+Lossless archive: compressed/decoded SHA, length and exact original bytes verified before index removal; originals restored at exact paths.
+[
+  {
+    "path": "docs/planning/ASSEMBLED_CHARACTER_M246_EVIDENCE.json",
+    "bytes": 2383671,
+    "sha256": "5d0259472c14e739cf5d0702ff40c6bc991df2ae339fc660ba7b5ee4d447cf4d",
+    "archive": {
+      "path": "evidence-archives/ASSEMBLED_CHARACTER_M246_EVIDENCE.json.gz",
+      "bytes": 1745868,
+      "sha256": "1514e4d53f406aeda5b01c9650f045ef88956d70768653b0280076f27accc948"
+    }
+  },
+  {
+    "path": "docs/planning/ASSEMBLED_CHARACTER_M329_ACQUIRED_EVIDENCE.json",
+    "bytes": 1836658,
+    "sha256": "18c4b616612c4a74a176cd11777a5d45fda7b1901af7f31886bb9f972e5553b5",
+    "archive": {
+      "path": "evidence-archives/ASSEMBLED_CHARACTER_M329_ACQUIRED_EVIDENCE.json.gz",
+      "bytes": 1328633,
+      "sha256": "cfb3d56968b76dd12a587efa29c7b1b72a6511adf4c94b12f8697c905b7ab98d"
+    }
+  }
+]
+EXIT 0; 0.307s
+
+COMMAND ["node", "--input-type=module", "-e", "import fs from 'node:fs';import {restoreOne} from './scripts/restore-evidence.mjs';const m=JSON.parse(fs.readFileSync('evidence-archives/manifest.json'));for(const e of m.files.filter(e=>/M(246|267|329)_/.test(e.path)))console.log(await restoreOne(process.cwd(),e,true),e.path);"]
+already verified docs/planning/ASSEMBLED_CHARACTER_M267_EVIDENCE.json
+already verified docs/planning/ASSEMBLED_CHARACTER_M246_EVIDENCE.json
+already verified docs/planning/ASSEMBLED_CHARACTER_M329_ACQUIRED_EVIDENCE.json
+
+EXIT 0; 0.173s
+
+COMMAND git diff --cached --check
+EXIT 0; 0.095s
+
+COMMAND npm.cmd run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+EXIT 0; 0.854s
+PASS preservation, document/artifact limits and staged checks. Verification 769.434s +30s closing = 799.434s/1800; longest 275.979s/600.

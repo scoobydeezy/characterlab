@@ -1,0 +1,276 @@
+
+COMMAND npx tsc -b --pretty false
+ARGV ['node', 'node_modules/typescript/bin/tsc', '-b', '--pretty', 'false']
+
+EXIT 0; 28.357s
+
+COMMAND npx vitest run src/test/assembledSkillFamilyFinalReplay.test.ts -t "^native451_1[0-4]$" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledSkillFamilyFinalReplay.test.ts', '-t', '^native451_1[0-4]$', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledSkillFamilyFinalReplay.test.ts > native451_10
+M451 native 10 incompetent-confident [{"at":4,"sourceAt":1,"K":"0/1","engaged":true,"success":false,"practice":false,"anchor":"0/1","anchorAt":0,"count":0,"beliefBefore":"unknown","beliefAfter":"1/1","skillBytes":null},{"at":5,"sourceAt":2,"K":"0/1","engaged":true,"success":false,"practice":false,"anchor":"0/1","anchorAt":0,"count":0,"beliefBefore":"1/1","beliefAfter":"1/1","skillBytes":null}]
+
+ ✓ src/test/assembledSkillFamilyFinalReplay.test.ts > native451_10 49198ms
+stdout | src/test/assembledSkillFamilyFinalReplay.test.ts > native451_11
+M451 native 11 practice-1 [{"at":4,"sourceAt":1,"K":"0/1","engaged":true,"success":false,"practice":true,"anchor":"1/2","anchorAt":4,"count":1,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"2549cdf9d56c80ec682e1c5f8a6be69871c9275824e30eb83af2243c97e0d57c"},{"at":5,"sourceAt":2,"K":"1/2","engaged":true,"success":true,"practice":true,"anchor":"1/1","anchorAt":5,"count":2,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"5fa1a6e05bdd40881fc70545a51c5825e477cbe04ce1438568d5df3d239f9cc8"},{"at":6,"sourceAt":3,"K":"1/1","engaged":true,"success":true,"practice":false,"anchor":"1/1","anchorAt":5,"count":2,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"5fa1a6e05bdd40881fc70545a51c5825e477cbe04ce1438568d5df3d239f9cc8"}]
+
+ ✓ src/test/assembledSkillFamilyFinalReplay.test.ts > native451_11 55795ms
+stdout | src/test/assembledSkillFamilyFinalReplay.test.ts > native451_12
+M451 native 12 impair-law-1 [{"at":4,"sourceAt":1,"K":"1/2","engaged":true,"success":true,"practice":false,"anchor":"1/2","anchorAt":3,"count":1,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"2dbc94b5d0d80c86528c857b4f1fddc1d630354248efb965e3ed329ac03341c6"}]
+
+ ✓ src/test/assembledSkillFamilyFinalReplay.test.ts > native451_12 36185ms
+stdout | src/test/assembledSkillFamilyFinalReplay.test.ts > native451_13
+M451 native 13 blocked [{"at":4,"sourceAt":1,"K":"1/2","engaged":false,"success":false,"practice":false,"anchor":"1/2","anchorAt":3,"count":1,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"2dbc94b5d0d80c86528c857b4f1fddc1d630354248efb965e3ed329ac03341c6"},{"at":5,"sourceAt":2,"K":"1/2","engaged":false,"success":false,"practice":false,"anchor":"1/2","anchorAt":3,"count":1,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"2dbc94b5d0d80c86528c857b4f1fddc1d630354248efb965e3ed329ac03341c6"},{"at":6,"sourceAt":3,"K":"1/2","engaged":false,"success":false,"practice":false,"anchor":"1/2","anchorAt":3,"count":1,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"2dbc94b5d0d80c86528c857b4f1fddc1d630354248efb965e3ed329ac03341c6"},{"at":7,"sourceAt":4,"K":"1/4","engaged":false,"success":false,"practice":false,"anchor":"1/2","anchorAt":3,"count":1,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"2dbc94b5d0d80c86528c857b4f1fddc1d630354248efb965e3ed329ac03341c6"},{"at":8,"sourceAt":5,"K":"1/4","engaged":false,"success":false,"practice":false,"anchor":"1/2","anchorAt":3,"count":1,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"2dbc94b5d0d80c86528c857b4f1fddc1d630354248efb965e3ed329ac03341c6"},{"at":9,"sourceAt":6,"K":"1/4","engaged":false,"success":false,"practice":false,"anchor":"1/2","anchorAt":3,"count":1,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"2dbc94b5d0d80c86528c857b4f1fddc1d630354248efb965e3ed329ac03341c6"}]
+
+ ✓ src/test/assembledSkillFamilyFinalReplay.test.ts > native451_13 86393ms
+stdout | src/test/assembledSkillFamilyFinalReplay.test.ts > native451_14
+M451 native 14 no-feedback [{"at":4,"sourceAt":1,"K":"1/2","engaged":true,"success":true,"practice":false,"anchor":"1/2","anchorAt":3,"count":1,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"2dbc94b5d0d80c86528c857b4f1fddc1d630354248efb965e3ed329ac03341c6"},{"at":5,"sourceAt":2,"K":"1/2","engaged":true,"success":true,"practice":true,"anchor":"1/1","anchorAt":5,"count":2,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"5fa1a6e05bdd40881fc70545a51c5825e477cbe04ce1438568d5df3d239f9cc8"},{"at":6,"sourceAt":3,"K":"1/1","engaged":true,"success":true,"practice":true,"anchor":"1/1","anchorAt":6,"count":3,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"09e7aa0362d1f6b247985bba7ae3e755d055cdc6b3bf92b9da7ae84f967153a6"},{"at":7,"sourceAt":4,"K":"1/1","engaged":true,"success":false,"practice":false,"anchor":"1/1","anchorAt":6,"count":3,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"09e7aa0362d1f6b247985bba7ae3e755d055cdc6b3bf92b9da7ae84f967153a6"},{"at":8,"sourceAt":5,"K":"1/1","engaged":true,"success":true,"practice":false,"anchor":"1/1","anchorAt":6,"count":3,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"09e7aa0362d1f6b247985bba7ae3e755d055cdc6b3bf92b9da7ae84f967153a6"},{"at":9,"sourceAt":6,"K":"1/1","engaged":true,"success":true,"practice":false,"anchor":"1/1","anchorAt":6,"count":3,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"09e7aa0362d1f6b247985bba7ae3e755d055cdc6b3bf92b9da7ae84f967153a6"}]
+
+ ✓ src/test/assembledSkillFamilyFinalReplay.test.ts > native451_14 81137ms
+
+ Test Files  1 passed (1)
+      Tests  5 passed | 11 skipped (16)
+   Start at  20:15:44
+   Duration  373.23s (transform 3.53s, setup 0ms, collect 64.15s, tests 308.71s, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 373.768s
+
+COMMAND npx vitest run src/test/assembledSkillFamilyFinalReplay.test.ts -t "^native451_1[5-9]$" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose
+ARGV ['npx', 'vitest', 'run', 'src/test/assembledSkillFamilyFinalReplay.test.ts', '-t', '^native451_1[5-9]$', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledSkillFamilyFinalReplay.test.ts > native451_15
+M451 native 15 saturation [{"at":4,"sourceAt":1,"K":"1/1","engaged":true,"success":true,"practice":true,"anchor":"1/1","anchorAt":4,"count":3,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"62b8d59fdf97f5798a03b6f1479eed393e9e5ae5137ddb923d138b523c225dda"},{"at":5,"sourceAt":2,"K":"1/1","engaged":true,"success":true,"practice":true,"anchor":"1/1","anchorAt":5,"count":4,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"c7f9c755ca50d33c3ab4d7378339fec7206bb963f03eb32d104240ce3f03499f"},{"at":6,"sourceAt":3,"K":"1/1","engaged":true,"success":true,"practice":true,"anchor":"1/1","anchorAt":6,"count":5,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"f572407692db4cf82f50c96c43c389acea0a69a12de0762e90c5c9c62175b66e"},{"at":7,"sourceAt":4,"K":"1/1","engaged":true,"success":true,"practice":true,"anchor":"1/1","anchorAt":7,"count":6,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"d03997daa8753823ec577956c8695e6a9dc6a8481346fe611d3e8618aef63e7d"},{"at":8,"sourceAt":5,"K":"1/1","engaged":true,"success":true,"practice":true,"anchor":"1/1","anchorAt":8,"count":7,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"d70dc29895aaac598ed71dbd8c64f28b0fac226c6f0384f88f21210ccd9f77ec"},{"at":9,"sourceAt":6,"K":"1/1","engaged":true,"success":true,"practice":true,"anchor":"1/1","anchorAt":9,"count":8,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"5852602d7cdf591262eeddb9c7bcb1019c6cbc3877cc7e9a9a4f8b27293e0b60"},{"at":10,"sourceAt":7,"K":"1/1","engaged":true,"success":true,"practice":true,"anchor":"1/1","anchorAt":10,"count":9,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"094f230fdd90e1b99bddde8208e0ce215b136ebd146c2a1bf56cd64a92927182"},{"at":11,"sourceAt":8,"K":"1/1","engaged":true,"success":true,"practice":true,"anchor":"1/1","anchorAt":11,"count":10,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"940cd6712d8ab7ac5e0ed975bfde6c5c8f74f81f7c6b6a6251fcbe2457458740"}]
+
+ ✓ src/test/assembledSkillFamilyFinalReplay.test.ts > native451_15 111873ms
+stdout | src/test/assembledSkillFamilyFinalReplay.test.ts > native451_16
+M451 native 16 contradiction-k0.5-p1-e1 [{"at":4,"sourceAt":1,"K":"1/2","engaged":true,"success":true,"practice":false,"anchor":"1/2","anchorAt":3,"count":1,"beliefBefore":"unknown","beliefAfter":"1/1","skillBytes":"2dbc94b5d0d80c86528c857b4f1fddc1d630354248efb965e3ed329ac03341c6"},{"at":5,"sourceAt":2,"K":"1/2","engaged":true,"success":true,"practice":false,"anchor":"1/2","anchorAt":3,"count":1,"beliefBefore":"1/1","beliefAfter":"1/2","skillBytes":"2dbc94b5d0d80c86528c857b4f1fddc1d630354248efb965e3ed329ac03341c6"},{"at":6,"sourceAt":3,"K":"1/2","engaged":true,"success":true,"practice":false,"anchor":"1/2","anchorAt":3,"count":1,"beliefBefore":"1/2","beliefAfter":"1/2","skillBytes":"2dbc94b5d0d80c86528c857b4f1fddc1d630354248efb965e3ed329ac03341c6"}]
+
+ ✓ src/test/assembledSkillFamilyFinalReplay.test.ts > native451_16 59333ms
+stdout | src/test/assembledSkillFamilyFinalReplay.test.ts > native451_17
+M451 native 17 threshold-0.4375 [{"at":4,"sourceAt":1,"K":"1/2","engaged":true,"success":true,"practice":false,"anchor":"1/2","anchorAt":3,"count":1,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"2dbc94b5d0d80c86528c857b4f1fddc1d630354248efb965e3ed329ac03341c6"}]
+
+ ✓ src/test/assembledSkillFamilyFinalReplay.test.ts > native451_17 37780ms
+stdout | src/test/assembledSkillFamilyFinalReplay.test.ts > native451_18
+M451 native 18 threshold-0.5 [{"at":4,"sourceAt":1,"K":"1/2","engaged":true,"success":true,"practice":false,"anchor":"1/2","anchorAt":3,"count":1,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"2dbc94b5d0d80c86528c857b4f1fddc1d630354248efb965e3ed329ac03341c6"}]
+
+ ✓ src/test/assembledSkillFamilyFinalReplay.test.ts > native451_18 36573ms
+stdout | src/test/assembledSkillFamilyFinalReplay.test.ts > native451_19
+M451 native 19 threshold-0.5625 [{"at":4,"sourceAt":1,"K":"1/2","engaged":true,"success":false,"practice":false,"anchor":"1/2","anchorAt":3,"count":1,"beliefBefore":"unknown","beliefAfter":"unknown","skillBytes":"2dbc94b5d0d80c86528c857b4f1fddc1d630354248efb965e3ed329ac03341c6"}]
+
+ ✓ src/test/assembledSkillFamilyFinalReplay.test.ts > native451_19 36179ms
+
+ Test Files  1 passed (1)
+      Tests  5 passed | 11 skipped (16)
+   Start at  21:57:57
+   Duration  347.68s (transform 3.66s, setup 0ms, collect 65.54s, tests 281.74s, environment 0ms, prepare 116ms)
+
+
+EXIT 0; 351.452s
+
+COMMAND npx vitest run src/test/assembledSkillFamilyFinalReplay.test.ts -t "^coverage451" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose
+ARGV ['npx', 'vitest', 'run', 'src/test/assembledSkillFamilyFinalReplay.test.ts', '-t', '^coverage451', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledSkillFamilyFinalReplay.test.ts > coverage451: all histories and named behavioral distinctions 55979ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 15 skipped (16)
+   Start at  22:04:09
+   Duration  120.85s (transform 3.55s, setup 0ms, collect 64.30s, tests 55.98s, environment 0ms, prepare 318ms)
+
+
+EXIT 0; 125.130s
+
+COMMAND npx vitest run src/test/assembledSkillFinalEvidence.test.ts -t "^correspondence451" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose
+ARGV ['npx', 'vitest', 'run', 'src/test/assembledSkillFinalEvidence.test.ts', '-t', '^correspondence451', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledSkillFinalEvidence.test.ts > correspondence451 final last ten skill histories
+current skill correspondence 451 10 4112
+
+ ✓ src/test/assembledSkillFinalEvidence.test.ts > correspondence451 final last ten skill histories 30957ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 2 skipped (3)
+   Start at  22:06:24
+   Duration  32.83s (transform 957ms, setup 0ms, collect 1.53s, tests 30.96s, environment 0ms, prepare 104ms)
+
+
+EXIT 0; 34.483s
+
+COMMAND node -e "const f=require("fs"),r=n=>JSON.parse(f.readFileSync("docs/planning/ASSEMBLED_CHARACTER_M"+n+"_EVIDENCE.json")).comparisons,c=r(451),s=JSON.stringify(c);for(const n of [286,353])if(JSON.stringify(r(n))!==s)throw Error("M"+n+" differs");console.log("PASS comparisons equal M286/M353",c.length,c.filter(x=>x.changes.length).length,c.reduce((n,x)=>n+x.changes.length,0))"
+ARGV ['node', '-e', 'const f=require("fs"),r=n=>JSON.parse(f.readFileSync("docs/planning/ASSEMBLED_CHARACTER_M"+n+"_EVIDENCE.json")).comparisons,c=r(451),s=JSON.stringify(c);for(const n of [286,353])if(JSON.stringify(r(n))!==s)throw Error("M"+n+" differs");console.log("PASS comparisons equal M286/M353",c.length,c.filter(x=>x.changes.length).length,c.reduce((n,x)=>n+x.changes.length,0))']
+PASS comparisons equal M286/M353 52 34 277
+
+EXIT 0; 0.079s
+
+COMMAND git diff --stat a779a776f -- src ":!src/test" formal reference scripts
+ARGV ['git', 'diff', '--stat', 'a779a776f', '--', 'src', ':!src/test', 'formal', 'reference', 'scripts']
+
+EXIT 0; 0.049s
+
+COMMAND npm run check:boundaries
+ARGV ['npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.619s
+
+COMMAND npm run check:research
+ARGV ['npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4508}
+
+EXIT 0; 3.980s
+
+COMMAND npm run evidence:verify
+ARGV ['npm', 'run', 'evidence:verify']
+
+> characterlab@0.1.0 evidence:verify
+> node scripts/restore-evidence.mjs --verify
+
+already verified: docs/planning/campaign3-history-universe-rev1/units.jsonl
+already verified: docs/planning/campaign3-history-universe-rev1/occurrences.jsonl
+already verified: docs/planning/BIOLOGICAL_SYSTEM_RESULT_REV1.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M261_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M268_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M325_REWARD_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M248_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M267_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M328_PRIORITY_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M246_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M329_ACQUIRED_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M249_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M330_ALTERNATIVES_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M250_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M331_CORRECTIONS_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M332_OUTCOME_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M253_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M336_CONFIDENCE_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M254_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M337_CAUSAL_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M255_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M338_EXPECTATION_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M263_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M269_WORKSPACE_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M341_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M269_INTENTION_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M342_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M275_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M344_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M274_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M278_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M346_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M277_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M279_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M347_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M280_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M348_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M281_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M349_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M285_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M351_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M286_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M352_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M353_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M287_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M354_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M357_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M358_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M359_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M360_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M361_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M362_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M293_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M364_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M365_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M366_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M289_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M290_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M367_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M291_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M368_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M371_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M372_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M375_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M376_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M377_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M378_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M379_ORIGINAL.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M380_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M381_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M382_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M383_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M384_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M386_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M387_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M389_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M390_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M391_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M392_OBSERVERS.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M393_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M394_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M395_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M396_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M398_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M403_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M404_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M405_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M406_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M407_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M408_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M409_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M410_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M411_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M412_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M413_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M414_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M415_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M416_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M417_ORIGINAL.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M418_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M419_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M420_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M421_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M435_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M439_CONFIDENCE_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M447_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M448_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M449_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M450_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M451_EVIDENCE.json
+
+EXIT 0; 6.448s
+
+COMMAND npm run check:research
+ARGV ['npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4509}
+
+EXIT 0; 3.893s
+
+COMMAND npm run check:git-size
+ARGV ['npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.756s

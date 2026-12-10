@@ -1,0 +1,305 @@
+M145 baseline b019a04e; verification cap1800s/600s command.
+CHARGED 0.000
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit"]
+src/test/assembledSemanticFinal.test.ts(225,117): error TS2339: Property 'observerSymbolCandidateMappingId' does not exist on type 'RecognitionCueSource'.
+  Property 'observerSymbolCandidateMappingId' does not exist on type '{ readonly kind: "retained-template-match"; readonly recognitionTemplateId: string; }'.
+
+EXIT 2; elapsed 18.768s
+CHARGED 18.768
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit"]
+
+EXIT 0; elapsed 18.680s
+CHARGED 37.448
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledSemanticFinal.test.ts", "-t", "primary145|histories145|lanes145|lifecycle145", "--maxWorkers=1", "--no-file-parallelism", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledSemanticFinal.test.ts > primary145: partial cue access drives withdrawal, unchanged history and actual choice
+M145 P(action B), visible/hidden contradiction: 1/1 / 47/72
+M145 PRIMARY PASS partial permission -> explicit withdrawal -> withheld report attribution -> actual probability/execution; later correction preserves earlier evidence/history; full queues
+
+ ✓ src/test/assembledSemanticFinal.test.ts > primary145: partial cue access drives withdrawal, unchanged history and actual choice 84034ms
+stdout | src/test/assembledSemanticFinal.test.ts > histories145: no-cue persistence and unique replacement preserve the original report recipients
+M145 HISTORIES PASS absent cues retain identification; unique replacement and correction keep one track and exact revision chain; earlier wrongly attributed report never transfers; live choice/full queues
+
+ ✓ src/test/assembledSemanticFinal.test.ts > histories145: no-cue persistence and unique replacement preserve the original report recipients 32706ms
+stdout | src/test/assembledSemanticFinal.test.ts > lanes145: current recognition controls consequence report attribution and same-instant correction is append-only
+M145 PRIMARY PASS same kernels/owners across current and consequence; distinct immutable envelopes; actual126 read of21 resolution; ordered21->127 correction; current cue -> report recipient -> live actual choice/execution P47/72 vs1; full queues
+
+ ✓ src/test/assembledSemanticFinal.test.ts > lanes145: current recognition controls consequence report attribution and same-instant correction is append-only 65658ms
+stdout | src/test/assembledSemanticFinal.test.ts > lifecycle145: explicit lifecycle preserves history and changes later choice only through current recognition
+M145 selected acquisition times retired=false: 2
+
+stdout | src/test/assembledSemanticFinal.test.ts > lifecycle145: explicit lifecycle preserves history and changes later choice only through current recognition
+M145 selected acquisition times retired=true: 1
+
+stdout | src/test/assembledSemanticFinal.test.ts > lifecycle145: explicit lifecycle preserves history and changes later choice only through current recognition
+M145 selected acquisition times retired=true: 1
+
+stdout | src/test/assembledSemanticFinal.test.ts > lifecycle145: explicit lifecycle preserves history and changes later choice only through current recognition
+M145 selected acquisition times retired=false: 2
+M145 PRIMARY PASS explicit track/event ends; fresh ordinals; event continuation/split; exact support; old recognition/memory retained and actually consumed; live actual P(B)47/72 vs1; split-only/retirement equivalence; complete queues
+
+ ✓ src/test/assembledSemanticFinal.test.ts > lifecycle145: explicit lifecycle preserves history and changes later choice only through current recognition 76327ms
+
+ Test Files  1 passed (1)
+      Tests  4 passed | 11 skipped (15)
+   Start at  11:28:21
+   Duration  263.42s (transform 2.90s, setup 0ms, collect 4.35s, tests 258.73s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; elapsed 263.967s
+CHARGED 301.415
+
+Pre-execution test review: use a well-typed self-revision for the cycle negative, not a malformed optional value; assert phase130 zero actual state reads and exact consequence envelope instead of an unrelated root number. Enforce shared ModelIdentity across adapted scenarios. Add the already-declared ambiguity case as a native run, not only a captured-request control. No production/law/input changes to the four passed comparisons.
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledSemanticFinal.test.ts", "-t", "continuation145|retirement145|privacy145|files145", "--maxWorkers=1", "--no-file-parallelism", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledSemanticFinal.test.ts > continuation145: same-instant corrections survive restore and later-lane failure rolls back both lanes
+M145 CONTINUATION PASS exact repeat/save2/all later boundaries; failed consequence restores both lanes and same-instant history; exact recovered finish
+
+ ✓ src/test/assembledSemanticFinal.test.ts > continuation145: same-instant corrections survive restore and later-lane failure rolls back both lanes 154289ms
+stdout | src/test/assembledSemanticFinal.test.ts > privacy145: denied current evidence allocates no experience and hidden truth is inert in both lanes
+M145 PRIVACY PASS identical permitted evidence despite hidden truth; denied current has zero ExperienceId allocation/envelope and no recognition effect; consequence remains live
+
+ ✓ src/test/assembledSemanticFinal.test.ts > privacy145: denied current evidence allocates no experience and hidden truth is inert in both lanes 64463ms
+stdout | src/test/assembledSemanticFinal.test.ts > retirement145: retirement and continuation restore exactly and a later fault rolls back endings
+M145 CONTINUATION PASS repeat/save2/all later prefixes; post-retirement rollback and recovered whole continuation
+
+ ✓ src/test/assembledSemanticFinal.test.ts > retirement145: retirement and continuation restore exactly and a later fault rolls back endings 76506ms
+stdout | src/test/assembledSemanticFinal.test.ts > files145: malformed or contradictory lifecycle and foreign/future/reused/absent files reject
+M145 BOUNDARIES PASS strict flags; retired/future/foreign files; no end twice/reuse/wrong owner; immutable attachment; absent prior
+
+ ✓ src/test/assembledSemanticFinal.test.ts > files145: malformed or contradictory lifecycle and foreign/future/reused/absent files reject 17288ms
+
+ Test Files  1 passed (1)
+      Tests  4 passed | 11 skipped (15)
+   Start at  11:33:41
+   Duration  317.27s (transform 2.89s, setup 0ms, collect 4.36s, tests 312.55s, environment 0ms, prepare 107ms)
+
+
+EXIT 0; elapsed 317.838s
+CHARGED 619.253
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledSemanticFinal.test.ts", "src/test/recognition.test.ts", "src/test/semanticRecognitionState.test.ts", "src/test/semanticPhaseOrdering.test.ts", "src/test/semanticPhaseRollbackCause.test.ts", "src/test/semanticStatePersistence.test.ts", "src/test/semanticStateAuthority.test.ts", "src/test/semanticSchemaRegistry.test.ts", "src/test/semanticCodecs.test.ts", "-t", "knowledge145|contracts145|SEM-001|CV-SEM|distinguishes", "--maxWorkers=1", "--no-file-parallelism", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ × src/test/assembledSemanticFinal.test.ts > knowledge145: actual frozen knowledge admits exact replacement operations and rejects stale or foreign authority 60412ms
+   → expected [Function] to throw error including 'duplicate candidate' but got 'recognition candidate catalog must be…'
+stdout | src/test/assembledSemanticFinal.test.ts > contracts145: native freeze operands, strict lane cutoffs and public source phase boundary
+M145 CONTRACTS PASS actual frozen current/consequence operands immutable; strict before/at/after cutoffs; public late/sentinel/duplicate rejection; phase130 safe/150 non-schedulable
+
+ ✓ src/test/assembledSemanticFinal.test.ts > contracts145: native freeze operands, strict lane cutoffs and public source phase boundary 21605ms
+ ✓ src/test/recognition.test.ts > SEM-001F append-only recognition-resolution conformance > CV-SEM-061 traces unfamiliar, contradicted, and ambiguous evaluations without fake identities
+ ✓ src/test/recognition.test.ts > SEM-001F append-only recognition-resolution conformance > CV-SEM-062 permits correct, wrong, or unresolved recognition over identical immutable perception
+ ✓ src/test/recognition.test.ts > SEM-001F append-only recognition-resolution conformance > CV-SEM-063 implements exact unique uncontradicted support without order-based ties
+ ✓ src/test/recognition.test.ts > SEM-001F append-only recognition-resolution conformance > CV-SEM-064 requires observer-owned catalog and symbol mapping without truth-kind filtering
+ ✓ src/test/recognition.test.ts > SEM-001F append-only recognition-resolution conformance > CV-SEM-065 appends replacement and withdrawal while no-cue and same-candidate evaluations preserve current resolution
+ ✓ src/test/recognition.test.ts > SEM-001F append-only recognition-resolution conformance > CV-SEM-066 preserves false continuity and false discontinuity under recognition changes
+ ✓ src/test/recognition.test.ts > SEM-001F append-only recognition-resolution conformance > CV-SEM-067 enforces typed same-track, same-experience evidence closure
+ ✓ src/test/recognition.test.ts > SEM-001F append-only recognition-resolution conformance > CV-SEM-068 enforces sole rule authority and continuant-only recognition
+ ✓ src/test/recognition.test.ts > SEM-001F append-only recognition-resolution conformance > CV-SEM-069 preserves semantic opacity, replay, history closure, and allocator rollback
+ ✓ src/test/recognition.test.ts > SEM-001F append-only recognition-resolution conformance > CV-SEM-070 emits only append-only recognition resolution and no downstream mutation
+ ✓ src/test/semanticStateAuthority.test.ts > SEM-001I.3 semantic mutation authority > registers exactly one owner for every writable leaf of roots 241..244
+ ✓ src/test/semanticStateAuthority.test.ts > SEM-001I.3 semantic mutation authority > rejects a second owner for an already-owned family and an uncovered leaf
+ ✓ src/test/semanticStateAuthority.test.ts > SEM-001I.3 semantic mutation authority > projects both perceptual file states onto their registered leaves
+ ✓ src/test/semanticStateAuthority.test.ts > SEM-001I.3 semantic mutation authority > keeps the membership leaf a mutation projection of the canonical set
+ ✓ src/test/semanticStateAuthority.test.ts > SEM-001I.3 semantic mutation authority > admits writes only from the owning authority
+ ✓ src/test/semanticStateAuthority.test.ts > SEM-001I.3 semantic mutation authority > enforces the accepted lifecycle in removal permission and leaf values
+ ✓ src/test/semanticStateAuthority.test.ts > SEM-001I.3 semantic mutation authority > carries ownership, removal, and leaf grammar into ModelIdentity
+ ✓ src/test/semanticStateAuthority.test.ts > SEM-001I.3 semantic mutation authority > addresses recognition knowledge by its accepted uniqueness keys
+ ✓ src/test/semanticPhaseOrdering.test.ts > SEM-001H two-lane semantic phase conformance > CV-SEM-081 registers the exact two-lane phases and non-schedulable settlement sentinel
+ ✓ src/test/semanticPhaseOrdering.test.ts > SEM-001H two-lane semantic phase conformance > CV-SEM-082 fixes the current lane chain and rejects truth at or after its entry cutoff
+ ✓ src/test/semanticPhaseOrdering.test.ts > SEM-001H two-lane semantic phase conformance > CV-SEM-083 fixes the consequence lane, admits phase-110 truth, and prevents reopening after phase 120
+ ✓ src/test/semanticPhaseOrdering.test.ts > SEM-001H two-lane semantic phase conformance > CV-SEM-084 conditionally reserves ExperienceId and forbids successful orphan or duplicate envelopes
+ ✓ src/test/semanticPhaseOrdering.test.ts > SEM-001H two-lane semantic phase conformance > CV-SEM-085 freezes one immutable envelope before separate companion causal-role evidence
+ ✓ src/test/semanticPhaseOrdering.test.ts > SEM-001H two-lane semantic phase conformance > CV-SEM-086 canonically schedules independent same-phase classifier work without creating a read edge
+ ✓ src/test/semanticPhaseOrdering.test.ts > SEM-001H two-lane semantic phase conformance > CV-SEM-087 freezes recognition inputs and permits consequence correction without rewriting phase-21 history
+ ✓ src/test/semanticPhaseOrdering.test.ts > SEM-001H two-lane semantic phase conformance > CV-SEM-088 keeps phase-130 perceived-outcome learning separate from truth-side automatic adaptation
+ ✓ src/test/semanticPhaseOrdering.test.ts > SEM-001H two-lane semantic phase conformance > CV-SEM-089 proves temporal availability without granting ORD-001 belief permission
+ ✓ src/test/semanticPhaseOrdering.test.ts > SEM-001H two-lane semantic phase conformance > CV-SEM-090 rejects barrier events and rolls reservations/allocators back on settlement failure
+ ✓ src/test/semanticStatePersistence.test.ts > SEM-001I.3 semantic state persistence and observer isolation > CV-SEM-097 saves, loads, and replays semantic state roots byte-identically
+ ✓ src/test/semanticStatePersistence.test.ts > SEM-001I.3 semantic state persistence and observer isolation > CV-SEM-097 rolls state, allocators, trace, and outputs back together on staged failure
+ ✓ src/test/semanticStatePersistence.test.ts > SEM-001I.3 semantic state persistence and observer isolation > CV-SEM-098 lets another observer perturb global ordinals without changing this observer
+ ✓ src/test/semanticCodecs.test.ts > SEM-001I.3 canonical semantic codecs > CV-SEM-096 enforces the accepted type and field registry
+ ✓ src/test/semanticCodecs.test.ts > SEM-001I.3 canonical semantic codecs > CV-SEM-096 rejects unadmitted contract versions before emission
+ ✓ src/test/semanticCodecs.test.ts > SEM-001I.3 canonical semantic codecs > CV-SEM-096 refuses to decode a record schema version the registry does not admit
+ ✓ src/test/semanticCodecs.test.ts > SEM-001I.3 canonical semantic codecs > CV-SEM-096 validates every union tag/payload contract before the record is built
+ ✓ src/test/semanticCodecs.test.ts > SEM-001I.3 canonical semantic codecs > CV-SEM-096 enforces multi-field and mutually exclusive union payloads
+ ✓ src/test/semanticCodecs.test.ts > SEM-001I.3 canonical semantic codecs > CV-SEM-096 gives CharacterEvidenceRef exactly one payload field per reference kind
+ ✓ src/test/semanticCodecs.test.ts > SEM-001I.3 canonical semantic codecs > CV-SEM-096 round-trips every lifecycle record byte-identically
+ ✓ src/test/semanticCodecs.test.ts > SEM-001I.3 canonical semantic codecs > CV-SEM-096 encodes state roots independently of map and set construction order
+ ✓ src/test/semanticCodecs.test.ts > SEM-001I.3 canonical semantic codecs > CV-SEM-096 keeps equal ordinals in different occurrence namespaces distinct
+ ✓ src/test/semanticCodecs.test.ts > SEM-001I.3 canonical semantic codecs > CV-SEM-096 keeps observer ownership inside the canonical identity value
+ ✓ src/test/semanticRecognitionState.test.ts > SEM-001I.3 recognition-knowledge state identity > CV-SEM-099 permits at most one active mapping per (ObserverId, PerceivedIdentitySymbolId)
+ ✓ src/test/semanticRecognitionState.test.ts > SEM-001I.3 recognition-knowledge state identity > CV-SEM-099 replaces mapping A with B without remapping or mutating A
+ ✓ src/test/semanticRecognitionState.test.ts > SEM-001I.3 recognition-knowledge state identity > CV-SEM-099 carries an allocated mapping occurrence rather than a derived key
+ ✓ src/test/semanticRecognitionState.test.ts > SEM-001I.3 recognition-knowledge state identity > CV-SEM-100 permits at most one active catalog entry per (ObserverId, CandidateSemanticReferentId)
+ ✓ src/test/semanticRecognitionState.test.ts > SEM-001I.3 recognition-knowledge state identity > SEM-001I.1 keeps persistent resolution state self-sufficient
+ ✓ src/test/semanticSchemaRegistry.test.ts > accepted SEM-001I.2 allocation closure > CV-SEM-091 allocates one append-only collision-free record range
+ ✓ src/test/semanticSchemaRegistry.test.ts > accepted SEM-001I.2 allocation closure > CV-SEM-092 gives every schema positive unique fields and explicit optionality
+ ✓ src/test/semanticSchemaRegistry.test.ts > accepted SEM-001I.2 allocation closure > CV-SEM-093 separates every typed namespace even when ordinals match
+ ✓ src/test/semanticSchemaRegistry.test.ts > accepted SEM-001I.2 allocation closure > CV-SEM-094 closes finite registries without renumbering causal roles
+ ✓ src/test/semanticSchemaRegistry.test.ts > accepted SEM-001I.2 allocation closure > CV-SEM-095 governs each tagged union and commits its matrix into manifest identity
+ ✓ src/test/semanticPhaseRollbackCause.test.ts > distinguishes the retained assertion false-positive from an orphan-envelope rollback
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledSemanticFinal.test.ts > knowledge145: actual frozen knowledge admits exact replacement operations and rejects stale or foreign authority
+AssertionError: expected [Function] to throw error including 'duplicate candidate' but got 'recognition candidate catalog must be…'
+
+Expected: "duplicate candidate"
+Received: "recognition candidate catalog must be canonical"
+
+ ❯ src/test/assembledSemanticFinal.test.ts:238:120
+    236|  expect(()=>original(model,{...base,identitySymbolMappings:activeB},ne…
+    237|  expect(()=>original(model,{...base,identitySymbolMappings:[...request…
+    238|  expect(()=>original(model,{...base,candidateCatalog:[...request.candi…
+       |                                                                                                                        ^
+    239|  expect(()=>original(model,{...base,cueEvidence:[{...cue,observerId:'f…
+    240|  expect(()=>original(model,{...base,identitySymbolMappings:request.ide…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed | 8 passed (9)
+      Tests  1 failed | 53 passed | 13 skipped (67)
+   Start at  11:39:10
+   Duration  89.24s (transform 2.99s, setup 0ms, collect 4.75s, tests 82.16s, environment 2ms, prepare 867ms)
+
+
+EXIT 1; elapsed 89.814s
+CHARGED 709.067
+
+M145 self-approved test repair: the duplicate-catalog counterexample was noncanonical and correctly failed the earlier ordering guard. Sort the same entries so the intended duplicate guard is reached. Preserve3973aaff; rerun only knowledge145, whose later assertions had not run. Other53 checks passed unchanged.
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledSemanticFinal.test.ts", "-t", "knowledge145", "--maxWorkers=1", "--no-file-parallelism", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ × src/test/assembledSemanticFinal.test.ts > knowledge145: actual frozen knowledge admits exact replacement operations and rejects stale or foreign authority 68642ms
+   → expected [Function] to throw an error
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledSemanticFinal.test.ts > knowledge145: actual frozen knowledge admits exact replacement operations and rejects stale or foreign authority
+AssertionError: expected [Function] to throw an error
+ ❯ src/test/assembledSemanticFinal.test.ts:256:129
+    254|   const v=rec(entry.value,entry.path.fieldId===1n?228n:229n);
+    255|   for(const invalid of[{...v,schema:{...v.schema,schemaVersion:2n}},{.…
+    256|    expect(()=>component.stateModel.validateState(new AuthoritativeStat…
+       |                                                                                                                                 ^
+    257|   }
+    258|  }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 14 skipped (15)
+   Start at  11:41:17
+   Duration  73.35s (transform 2.90s, setup 0ms, collect 4.36s, tests 68.64s, environment 0ms, prepare 115ms)
+
+
+EXIT 1; elapsed 73.951s
+CHARGED 783.018
+
+M145 self-approved test repair: AuthoritativeState.entries returns fresh copied leaves. Comparing object identity across separate enumerations injected no mutation. Reuse one enumeration and assert the intended leaf changes before each rejection check. Preserve0fd21853; no production/schema/acceptance change. Rerun only knowledge145 and final types.
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledSemanticFinal.test.ts", "-t", "knowledge145", "--maxWorkers=1", "--no-file-parallelism", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ × src/test/assembledSemanticFinal.test.ts > knowledge145: actual frozen knowledge admits exact replacement operations and rejects stale or foreign authority 98198ms
+   → expected { kind: 'no-update', …(1) } to deeply equal { kind: 'no-update', …(1) }
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledSemanticFinal.test.ts > knowledge145: actual frozen knowledge admits exact replacement operations and rejects stale or foreign authority
+SchedulerContractError: expected { kind: 'no-update', …(1) } to deeply equal { kind: 'no-update', …(1) }
+ ❯ fail src/substrate/scheduler.ts:667:9
+    665|\x20
+    666| function fail(code: SchedulerFailureCode, message: string): never {
+    667|   throw new SchedulerContractError(code, message);
+       |         ^
+    668| }
+    669|\x20
+ ❯ DeterministicScheduler.#settleNextInstant src/substrate/scheduler.ts:390:11
+ ❯ Object.settleNextInstant src/assembled/character.ts:45:66
+ ❯ advance src/test/assembledSemanticFinal.test.ts:36:42
+ ❯ through src/test/assembledSemanticFinal.test.ts:37:109
+ ❯ src/test/assembledSemanticFinal.test.ts:278:6
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+Serialized Error: { code: 'TRANSITION_FAILURE', candidateTransitionData: undefined }
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 14 skipped (15)
+   Start at  11:43:35
+   Duration  102.90s (transform 2.90s, setup 0ms, collect 4.35s, tests 98.20s, environment 0ms, prepare 102ms)
+
+
+EXIT 1; elapsed 103.480s
+CHARGED 886.498
+
+M145 scoped ambiguity assertion: current0.108 evaluates every perceived carrier. Only the declared focal track receives two cues; additional carriers correctly have no qualifying candidates. Compare focal by its actual captured track, require two cues and ambiguity there, and require NoQualifyingCandidate on the others. Preserve failed all-carriers assertion; no source evidence/parameters/laws/gate changed. Raw-log trailing spaces escaped losslessly as literal x20/x09 tokens.
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledSemanticFinal.test.ts", "-t", "knowledge145", "--maxWorkers=1", "--no-file-parallelism", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledSemanticFinal.test.ts > knowledge145: actual frozen knowledge admits exact replacement operations and rejects stale or foreign authority
+M145 native recognition carrier focal cues 2 result { kind: 'no-update', reason: 'AmbiguousCandidates' }
+M145 native recognition carrier additional cues 0 result { kind: 'no-update', reason: 'NoQualifyingCandidate' }
+
+stdout | src/test/assembledSemanticFinal.test.ts > knowledge145: actual frozen knowledge admits exact replacement operations and rejects stale or foreign authority
+M145 KNOWLEDGE PASS actual request replacement/stale/duplicate/ambiguity/foreign controls; original cue/history immutable; S0 changes run not model; wrong-S0 restore rejects; live empty knowledge stays unknown; no online acquisition claim
+
+ ✓ src/test/assembledSemanticFinal.test.ts > knowledge145: actual frozen knowledge admits exact replacement operations and rejects stale or foreign authority 115820ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 14 skipped (15)
+   Start at  11:46:24
+   Duration  120.53s (transform 2.91s, setup 0ms, collect 4.36s, tests 115.82s, environment 0ms, prepare 104ms)
+
+
+EXIT 0; elapsed 121.097s
+CHARGED 1007.595
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit"]
+
+EXIT 0; elapsed 18.795s
+CHARGED 1026.390
+
+Bookkeeping allowance15s covers intermediate Git-size/whitespace and document-cap checks.
+CHARGED 1041.390
+
+COMMAND ["node", "scripts/check-reference-boundary.mjs"]
+Reference boundary check passed.
+
+EXIT 0; elapsed 2.709s
+CHARGED 1044.099
+
+COMMAND ["node", "scripts/check-research-obligations.mjs"]
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4366}
+
+EXIT 0; elapsed 3.424s
+CHARGED 1047.523
+
+COMMAND ["python", "-c", "from pathlib import Path\nimport subprocess,json\ngit=lambda *a:subprocess.check_output(['git',*a],text=True,encoding='utf-8')\nbase='b019a04e'\ncode={'src/test/assembledSemanticFinal.test.ts','src/test/fixtures/assembledSemanticFinal.ts'}\nallowed=code|{'AGENTS.md','docs/planning/CURRENT.md','docs/planning/ASSEMBLED_CHARACTER_WORK_ORDER.md','docs/planning/ASSEMBLED_CHARACTER_RECONCILIATION.md','docs/planning/RESEARCH_OBLIGATIONS.json','docs/planning/ASSEMBLED_CHARACTER_M145_RESULT.md','docs/planning/ASSEMBLED_CHARACTER_M145_CHECKS.txt','docs/formal/ASSEMBLED_CHARACTER_CARRIER_OBSERVATION_CONTRACT.md'}\nchanged=set(git('diff','--name-only',base).splitlines())|set(git('ls-files','--others','--exclude-standard').splitlines())\nassert changed<=allowed,changed-allowed\nassert changed&code==code\nassert git('diff','ccd63f46','--','src')=='','tested source changed'\nassert git('diff',base,'--','src/assembled','src/campaign2','src/campaign3','src/substrate','src/observation','src/semanticBinding','reference')=='','frozen dependency changed'\nfor p in code:\n s=Path(p).read_text(encoding='utf-8')\n if p.startswith('src/assembled/'):assert not any(\"campaign3/\"+x in s for x in ['attentionFactory','attentionRuntime','generalAttentionFactory','generalAttentionRuntime']),'separate pipeline'\nold=git('show',base+':docs/planning/ASSEMBLED_CHARACTER_RECONCILIATION.md')\nnew=Path('docs/planning/ASSEMBLED_CHARACTER_RECONCILIATION.md').read_text(encoding='utf-8')\nrows=lambda s:[x for x in s.splitlines() if ('| C-' in x or '| F-' in x) and '| C-SEM ' not in x]\nassert rows(old)==rows(new),'other C/F rows changed'\nassert '| EQUIVALENT (mapped domain) | C-SEM ' in new\nassert 'E46/P54/N17/U15' in new and '16/21' in new and 'families:0/15' in new\nassert len(new.splitlines())<=250 and len(new.replace('\\n','\\r\\n').encode())<=65536\nbefore=json.loads(git('show',base+':docs/planning/RESEARCH_OBLIGATIONS.json'))\nafter=json.loads(Path('docs/planning/RESEARCH_OBLIGATIONS.json').read_text(encoding='utf-8-sig'))\nassert before['obligations']==after['obligations']\nassert after['reportReviews'][:-1]==before['reportReviews']\nassert after['reportReviews'][-1]=={'path':'docs/planning/ASSEMBLED_CHARACTER_M145_RESULT.md','obligations':['RO-C3-003','RO-C3-004','RO-C3-005','RO-C3-006','RO-C3-007','RO-C3-014','RO-C3-016','RO-C3-020']}\nfor path,cap in [('AGENTS.md',120),('docs/planning/CURRENT.md',80),('docs/planning/ASSEMBLED_CHARACTER_WORK_ORDER.md',250)]:\n assert len(Path(path).read_text(encoding='utf-8').splitlines())<=cap,path\nevidence=[Path('docs/planning/ASSEMBLED_CHARACTER_M145_'+s) for s in ['RESULT.md','CHECKS.txt']]\nassert sum(p.stat().st_size for p in evidence)<5*1024*1024\nlog=evidence[1].read_text(encoding='utf-8')\ncharge=float([l.split()[1] for l in log.splitlines() if l.startswith('CHARGED ')][-1]);assert charge<1800\nfor token in ['M145 PRIMARY PASS','M145 HISTORIES PASS','M145 CONTINUATION PASS','M145 PRIVACY PASS','M145 BOUNDARIES PASS','M145 KNOWLEDGE PASS','M145 CONTRACTS PASS','src/test/semanticRecognitionState.test.ts','src/test/semanticStatePersistence.test.ts','src/test/semanticPhaseOrdering.test.ts','Reference boundary check passed.','PASS: research obligation references']:\n assert token in log,token\ncurrent=Path('docs/planning/CURRENT.md').read_text(encoding='utf-8')\nassert '(ASSEMBLED_CHARACTER_M145_CHECKS.txt)' in current and '{{' not in current\nprint('PASS M145 preservation: source ccd63f46;2 production/test files; old Campaign0-3/reference dependencies unchanged; C-SEM mapped finite domain, other C/F unchanged;16/21,0/15,E46/P54/N17/U15; statuses/document/evidence caps retained; charge',charge)\n\nfinal=Path('src/test/assembledSemanticFinal.test.ts').read_text(encoding='utf-8')\nearly=git('show','663cc955:src/test/assembledSemanticFinal.test.ts')\nassert final.split(\"it('knowledge145\")[0]==early.split(\"it('knowledge145\")[0],'passed native test prefix changed'\nphase=git('show','e62eea20:src/test/assembledSemanticFinal.test.ts')\nassert final.split(\"it('contracts145\")[1]==phase.split(\"it('contracts145\")[1],'passed phase test changed'\nassert Path('src/test/fixtures/assembledSemanticFinal.ts').read_text(encoding='utf-8')==git('show','663cc955:src/test/fixtures/assembledSemanticFinal.ts'),'passed fixture changed'\nprint('PASS source correspondence: eight passed native cases/shared helpers/fixture unchanged from663cc955; phase case unchanged frome62eea20; final knowledge case independently rerun.')\n"]
+PASS M145 preservation: source ccd63f46;2 production/test files; old Campaign0-3/reference dependencies unchanged; C-SEM mapped finite domain, other C/F unchanged;16/21,0/15,E46/P54/N17/U15; statuses/document/evidence caps retained; charge 1047.523
+PASS source correspondence: eight passed native cases/shared helpers/fixture unchanged from663cc955; phase case unchanged frome62eea20; final knowledge case independently rerun.
+
+EXIT 0; elapsed 0.906s
+CHARGED 1048.429
+
+COMMAND ["node", "scripts/check-git-file-sizes.mjs"]
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; elapsed 0.364s
+CHARGED 1048.793

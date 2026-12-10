@@ -1,0 +1,75 @@
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 27.257s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledReinforcementPrivacy.test.ts", "-t", "^reinforcement366 (falseSuccess|trueSuccess|false success comparison)$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledReinforcementPrivacy.test.ts > reinforcement366 falseSuccess
+M366 PRIVACY falseSuccess {"choices":[1,0,1,0,1],"means":[["500","500"],["500","667"],["667","667"],["667","750"],["750","750"]],"effects":["Blocked","Blocked","Blocked","Blocked","Blocked"],"safeBytes":793096}
+
+ ✓ src/test/assembledReinforcementPrivacy.test.ts > reinforcement366 falseSuccess 132377ms
+stdout | src/test/assembledReinforcementPrivacy.test.ts > reinforcement366 trueSuccess
+M366 PRIVACY trueSuccess {"choices":[1,0,1,0,1],"means":[["500","500"],["500","667"],["667","667"],["667","750"],["750","750"]],"effects":["Applied","Applied","Applied","Applied","Applied"],"safeBytes":793096}
+
+stdout | src/test/assembledReinforcementPrivacy.test.ts > reinforcement366 false success comparison
+M366 COMPLETE FALSE-SUCCESS SAFE PAIR PASS
+
+ ✓ src/test/assembledReinforcementPrivacy.test.ts > reinforcement366 trueSuccess 119060ms
+ ✓ src/test/assembledReinforcementPrivacy.test.ts > reinforcement366 false success comparison
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 42 skipped (45)
+   Start at  13:59:10
+   Duration  321.35s (transform 3.89s, setup 0ms, collect 69.50s, tests 251.47s, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 321.887s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledReinforcementPrivacy.test.ts", "-t", "^reinforcement366 hiddenFailure$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledReinforcementPrivacy.test.ts > reinforcement366 hiddenFailure
+M366 PRIVACY hiddenFailure {"choices":[1,0,1,1,1],"means":[["500","500"],["500","500"],["500","500"],["500","500"],["500","500"]],"effects":["Blocked","Blocked","Blocked","Blocked","Blocked"],"safeBytes":785195}
+
+ ✓ src/test/assembledReinforcementPrivacy.test.ts > reinforcement366 hiddenFailure 122317ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 44 skipped (45)
+   Start at  14:04:41
+   Duration  192.77s (transform 4.09s, setup 0ms, collect 70.09s, tests 122.32s, environment 0ms, prepare 104ms)
+
+
+EXIT 0; 193.317s
+
+$ ["python", "-c", "from pathlib import Path\nimport json,subprocess,hashlib\nsha=lambda b:hashlib.sha256(b).hexdigest()\nfolder=Path('docs/planning')\ne293=json.loads((folder/'ASSEMBLED_CHARACTER_M293_EVIDENCE.json').read_text())\ne364=json.loads((folder/'ASSEMBLED_CHARACTER_M364_EVIDENCE.json').read_text())\ne365=json.loads((folder/'ASSEMBLED_CHARACTER_M365_EVIDENCE.json').read_text())\np=folder/'ASSEMBLED_CHARACTER_M366_EVIDENCE.json';e=json.loads(p.read_text())\nassert set(e)=={'candidate','production','plan','falseSuccess','trueSuccess','hiddenFailure','falseSuccessComparison'},list(e)\nfor name in ['falseSuccess','trueSuccess','hiddenFailure']:\n r=e[name];assert r['clock']=='101' and r['savedViewMatchesPublic'] and len(r['probes'])==5\n assert all(v['motive']=='1/1' and v['admitted']==[True,True] for v in r['probes'])\n assert all(v['effects']==[{'action':v['chosen'],'status':'Applied' if name=='trueSuccess' else 'Blocked'}] for v in r['probes'])\nassert e['falseSuccessComparison']['completeSafeBytesEqual']\nassert e['falseSuccess']['safe']==e['trueSuccess']['safe']\nassert e['hiddenFailure']['hiddenTruthSafeEqual']\nassert e['hiddenFailure']['final']==e293['2-withheld']['acquired']\nassert e['hiddenFailure']['priorTerminalSha256']==e293['2-withheld']['terminal']['sha256']\nassert e365['failure']['restored7'] and e365['failure']['d4ProbabilityPlateau']\noriginals={}\nfor x in e293['preservedOriginalArtifacts']:\n path=x['path'];raw=subprocess.check_output(['git','show',x['exactBytes'].split('/',1)[1]+':'+path]) if x['exactBytes'].startswith('git/') else Path(path).read_bytes()\n assert sha(raw)==x['sha256'],path;originals[path]=raw\ndef original(name):\n path='docs/planning/'+name+'.json';raw=originals.get(path,Path(path).read_bytes());return json.loads(raw),raw\nplan,pb=original('REINFORCEMENT_PLAN_REV1');result,rb=original('REINFORCEMENT_RESULT_REV1');views,vb=original('REINFORCEMENT_VIEWS_REV1')\nassert result['status']=='PASS' and result['runs']==31 and result['models']==5 and result['newModels']==0\nassert (result['prefixes'],result['advancing'],result['terminal'])==(279,248,31)\nassert len(plan['runs'])==len(result['results'])==len(views['views'])==31\nassert result['planSha256']==views['planSha256']==sha(pb)\nrowkey=lambda r:(r['law'],r['name'],r['seed'])\nrr={rowkey(r):r for r in result['results']};vv={rowkey(r):r for r in views['views']}\nassert len(rr)==len(vv)==31\ncompact=lambda v:json.dumps(v,ensure_ascii=False,separators=(',',':')).encode()\nmapping=[]\nfor r in plan['runs']:\n k=rowkey(r);res=rr[k];view=vv[k]\n assert res['runIdentity']==r['runIdentity'] and res['modelIdentity']==r['modelIdentity']\n assert len(res['prefixHashes'])==9 and res['prefixHashes'][-1]==res['saveSha256']\n assert sha(compact(view['snapshot']))==res['snapshotSha256'] and sha(compact(view['safe']))==res['safeSha256']\n if r['law']!='MeanHistory':\n  disposition='retained serious component alternative under M2 single MeanHistory reference; not native law replay'\n  native='M365/noLearning is an additional update ablation, not this alternate law' if r['law']=='NoLearning' else 'not selected reference law'\n elif r['name'] in ['full','withheld']:\n  bundle=e293 if r['seed']<4 else e364;native=f\"M{293 if r['seed']<4 else 364}/{r['seed']}-{r['name']}\"\n  assert len(bundle[f\"{r['seed']}-{r['name']}\"]['probes'])==5\n  disposition='equivalent bounded acquired-feedback meaning; current addressed cohort, not cross-version sampled winners'\n else:\n  bundle=e365 if r['name'] in ['noDemand','unavailable','unseenTraining','failure'] else e\n  assert r['name'] in bundle and bundle[r['name']]['clock']=='101'\n  native=f\"M{365 if bundle is e365 else 366}/{r['name']}\"\n  disposition='equivalent original control meaning; current failure explicitly retains d4 probability plateau' if r['name']=='failure' else 'equivalent original control meaning through ordinary shared perception/decision'\n mapping.append({'law':r['law'],'case':r['name'],'seed':r['seed'],'originalRunSha256':sha(bytes.fromhex(r['runIdentity'])),'originalSaveSha256':res['saveSha256'],'prefixes':9,'native':native,'disposition':disposition})\nassert sum(m['law']=='MeanHistory' and m['case'] in ['full','withheld'] for m in mapping)==16\nassert sum(m['law']!='MeanHistory' for m in mapping)==8\nassert sum(m['law']=='MeanHistory' and m['case'] not in ['full','withheld'] for m in mapping)==7\na=subprocess.check_output(['git','show','7166e957:src/test/fixtures/assembledReinforcementControls.ts']).decode()\nb=Path('src/test/fixtures/assembledReinforcementControls.ts').read_text()\nb=b.replace(\"|'failure'|'falseSuccess'|'trueSuccess'|'hiddenFailure';\",\"|'failure';\")\nb=b.replace(\"   if(controlCase==='hiddenFailure'&&t>=7n&&t<=11n)p[1]=false;\\n\",'')\nb=b.replace(\"   if(['falseSuccess','trueSuccess'].includes(controlCase)&&t>=7n&&t<=11n)p[2]=list([signed(0),signed(1000)]);\\n\",'')\nb=b.replace(\"['failure','falseSuccess','hiddenFailure'].includes(controlCase)\",\"controlCase==='failure'\")\nassert a==b,'existing M365 fixture semantics changed'\nassert not subprocess.check_output(['git','diff','7166e957','--','src/test/assembledReinforcementControls.test.ts','src/test/assembledReinforcementCurrent.test.ts','src/test/fixtures/assembledReinforcementCurrent.ts'])\nfor path,wanted in e293['retainedControls']['gitBlobSha256'].items():\n raw=subprocess.check_output(['git','show',e293['retainedControls']['baseline']+':'+path])\n assert sha(raw)==wanted and Path(path).read_bytes().replace(b'\\r\\n',b'\\n')==raw.replace(b'\\r\\n',b'\\n'),path\nassert e293['0-full']['restored'] and e293['repeat']['pass']\ncohort=e364['combinedCohort'];assert cohort['runs']==16 and cohort['freeProbes']==80 and cohort['sharedDraws']==84\nassert cohort['changedSeeds']==[0,2,3,4,5,6,7] and cohort['unchangedSeeds']==[1]\nsources=['src/test/fixtures/assembledReinforcementControls.ts','src/test/assembledReinforcementPrivacy.test.ts']\ne['reconciliation']={'pass':True,'originalMatrix':mapping,'originalTotals':{'models':5,'runs':31,'prefixes':279,'advancing':248,'terminal':31},'originalHashes':{'plan':sha(pb),'result':sha(rb),'views':sha(vb)},'evidenceHashes':{f'M{n}':sha((folder/f'ASSEMBLED_CHARACTER_M{n}_EVIDENCE.json').read_bytes()) for n in [293,364,365]},'currentReferenceRuns':23,'additionalNoLearningAblation':1,'nativeCohort':{k:cohort[k] for k in ['runs','freeProbes','sharedDraws','changedSeeds','unchangedSeeds']},'sourceHashesLF':{n:sha(Path(n).read_text().encode()) for n in sources},'originalArtifactCount':len(originals),'retainedDependencyPins':len(e293['retainedControls']['gitBlobSha256']),'priorFixtureBranchesUnchanged':True,'repeatAndSave6Retained':True,'save7FailureContinuationRetained':True,'disposition':'current bounded BRIEF12.9-6 demonstrated; no complete Family12.9 or whole-model acceptance','limits':['expectation-mediated, not independent habit necessity','d4 plateaus, no monotonic frequency','no physiological dependence, craving, escalating doses or general addiction','no alternate native law selector','no cross-version draw/winner equality']}\np.write_text(json.dumps(e,indent=2)+'\\n',encoding='utf-8',newline='\\n')\nprint(json.dumps({'pass':True,'originalCases':len(mapping),'prefixes':279,'nativeReferenceRuns':23,'additionalNoLearningAblation':1,'changedSeeds':cohort['changedSeeds'],'nullSeeds':[1]}))\n"]
+{"pass": true, "originalCases": 31, "prefixes": 279, "nativeReferenceRuns": 23, "additionalNoLearningAblation": 1, "changedSeeds": [0, 2, 3, 4, 5, 6, 7], "nullSeeds": [1]}
+
+EXIT 0; 0.954s
+
+Preservation/integrity PASS; archives added=['evidence-archives/ASSEMBLED_CHARACTER_M366_EVIDENCE.json.gz']
+EXIT 0; 0.276s
+
+$ node scripts/check-reference-boundary.mjs
+Reference boundary check passed.
+
+EXIT 0; 4.022s
+
+$ node scripts/check-research-obligations.mjs
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.584s
+
+$ git diff --cached --check
+
+EXIT 0; 0.043s
+
+$ node scripts/check-git-file-sizes.mjs
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.343s
+
+PASS types/behavior, preservation, boundaries/research and staged checks. Verification 551.683s +30s closing = 581.683s/1800; longest 321.887s/600.

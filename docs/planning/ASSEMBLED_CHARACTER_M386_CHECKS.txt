@@ -1,0 +1,124 @@
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCostlyRewardControls.test.ts", "-t", "^costly384 control (noGoal|harmless)$"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledCostlyRewardControls.test.ts > costly384 control noGoal
+costly control noGoal 9 1 1 0/1 1/4 1/4
+costly control noGoal 10 1 1 0/1 1/4 1/4
+costly control noGoal 11 0 1 1/1 1/4 2/5
+costly control noGoal 12 0 1 1/1 2/5 1/2
+costly control noGoal 13 0 1 1/1 1/2 4/7
+
+stdout | src/test/assembledCostlyRewardControls.test.ts > costly384 control noGoal
+costly control noGoal 14 0 1 1/1 4/7 5/8
+costly control noGoal 15 0 1 1/1 5/8 2/3
+costly control noGoal 16 0 1 1/1 2/3 7/10
+
+SUCCESS: The process with PID 18404 (child process of PID 27320) has been terminated.
+SUCCESS: The process with PID 9000 (child process of PID 27320) has been terminated.
+SUCCESS: The process with PID 9604 (child process of PID 27320) has been terminated.
+SUCCESS: The process with PID 27376 (child process of PID 27320) has been terminated.
+SUCCESS: The process with PID 27168 (child process of PID 27320) has been terminated.
+SUCCESS: The process with PID 4344 (child process of PID 27320) has been terminated.
+SUCCESS: The process with PID 9552 (child process of PID 27320) has been terminated.
+SUCCESS: The process with PID 11148 (child process of PID 27320) has been terminated.
+SUCCESS: The process with PID 22684 (child process of PID 27320) has been terminated.
+SUCCESS: The process with PID 14240 (child process of PID 27320) has been terminated.
+SUCCESS: The process with PID 11220 (child process of PID 27320) has been terminated.
+SUCCESS: The process with PID 8640 (child process of PID 27320) has been terminated.
+SUCCESS: The process with PID 4736 (child process of PID 27320) has been terminated.
+SUCCESS: The process with PID 28900 (child process of PID 27320) has been terminated.
+SUCCESS: The process with PID 23424 (child process of PID 27320) has been terminated.
+SUCCESS: The process with PID 16904 (child process of PID 27320) has been terminated.
+SUCCESS: The process with PID 27320 (child process of PID 21264) has been terminated.
+
+EXIT 124; 600.121s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCostlyRewardControls.test.ts", "-t", "^costly384 control (harmless|failed)$", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+costly control harmless 9 1 1 0/1 0/1 0/1
+costly control harmless 10 1 1 0/1 0/1 0/1
+costly control harmless 11 0 1 1/1 0/1 0/1
+costly control harmless 12 0 1 1/1 0/1 0/1
+costly control harmless 13 0 1 1/1 0/1 0/1
+costly control harmless 14 0 1 1/1 0/1 0/1
+costly control harmless 15 1 1 0/1 0/1 0/1
+costly control harmless 16 1 1 0/1 0/1 0/1
+costly control failed 9 1 1 0/1 1/4 1/4
+costly control failed 10 1 1 0/1 1/4 1/4
+costly control failed 11 0 1 1/1 1/4 1/5
+costly control failed 12 1 1 0/1 1/5 1/5
+costly control failed 13 1 1 0/1 1/5 1/5
+costly control failed 14 1 1 0/1 1/5 1/5
+costly control failed 15 1 1 0/1 1/5 1/5
+costly control failed 16 1 1 0/1 1/5 1/5
+ ✓ src/test/assembledCostlyRewardControls.test.ts (78 tests | 76 skipped) 362801ms
+   ✓ costly384 control harmless 186416ms
+   ✓ costly384 control failed 176383ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 76 skipped (78)
+   Start at  09:04:24
+   Duration  428.66s (transform 3.81s, setup 0ms, collect 65.45s, tests 362.80s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 429.209s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCostlyRewardControls.test.ts", "-t", "^costly384 control (trueReports|falseReports)$", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+costly control trueReports 9 1 1 0/1 1/4 1/4
+costly control trueReports 10 1 1 0/1 1/4 1/4
+costly control trueReports 11 0 1 1/1 1/4 2/5
+costly control trueReports 12 0 1 1/1 2/5 1/2
+costly control trueReports 13 0 1 1/1 1/2 4/7
+costly control trueReports 14 0 1 1/1 4/7 5/8
+costly control trueReports 15 1 1 0/1 5/8 5/8
+costly control trueReports 16 1 1 0/1 5/8 5/8
+costly control falseReports 9 1 1 0/1 1/4 1/4
+costly control falseReports 10 1 1 0/1 1/4 1/4
+costly control falseReports 11 0 1 1/1 1/4 2/5
+costly control falseReports 12 0 1 1/1 2/5 1/2
+costly control falseReports 13 0 1 1/1 1/2 4/7
+costly control falseReports 14 0 1 1/1 4/7 5/8
+costly control falseReports 15 1 1 0/1 5/8 5/8
+costly control falseReports 16 1 1 0/1 5/8 5/8
+ ✓ src/test/assembledCostlyRewardControls.test.ts (78 tests | 76 skipped) 378024ms
+   ✓ costly384 control trueReports 193328ms
+   ✓ costly384 control falseReports 184695ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 76 skipped (78)
+   Start at  09:12:18
+   Duration  444.45s (transform 3.82s, setup 0ms, collect 66.00s, tests 378.02s, environment 0ms, prepare 100ms)
+
+
+EXIT 0; 444.991s
+
+Preservation/integrity PASS
+EXIT 0; 0.434s
+
+$ node scripts/check-reference-boundary.mjs
+Reference boundary check passed.
+
+EXIT 0; 4.301s
+
+$ node scripts/check-research-obligations.mjs
+PASS: research obligation references and dispositions {"active":2,"conditional":16,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.594s
+
+$ git diff --cached --check
+
+EXIT 0; 0.041s
+
+$ node scripts/check-git-file-sizes.mjs
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.338s
+
+CHECKPOINT five complete controls; first command cap FAIL preserved (0.121s termination overhead); subsequent checks, preservation, boundaries/research and staged checks PASS. Verification 1483.029s +30s closing = 1513.029s/1800; longest 600.121s/600.

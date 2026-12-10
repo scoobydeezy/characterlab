@@ -1,0 +1,229 @@
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 33.378s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledReinforcementCohort.test.ts", "-t", "^pair364_seed4$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed4
+M293 probe 4 full 7 {"means":["500","500"],"p":["1/2","1/2"],"chosen":0,"draws":2}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed4
+M293 probe 4 full 8 {"means":["667","500"],"p":["2/3","1/3"],"chosen":0,"draws":2}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed4
+M293 probe 4 full 9 {"means":["750","500"],"p":["2/3","1/3"],"chosen":0,"draws":2}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed4
+M293 probe 4 full 10 {"means":["800","500"],"p":["2/3","1/3"],"chosen":1,"draws":2}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed4
+M293 probe 4 full 11 {"means":["800","667"],"p":["1/2","1/2"],"chosen":1,"draws":2}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed4
+M293 probe 4 withheld 7 {"means":["500","500"],"p":["1/2","1/2"],"chosen":0,"draws":2}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed4
+M293 probe 4 withheld 8 {"means":["500","500"],"p":["1/2","1/2"],"chosen":0,"draws":2}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed4
+M293 probe 4 withheld 9 {"means":["500","500"],"p":["1/2","1/2"],"chosen":1,"draws":3}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed4
+M293 probe 4 withheld 10 {"means":["500","500"],"p":["1/2","1/2"],"chosen":1,"draws":2}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed4
+M293 probe 4 withheld 11 {"means":["500","500"],"p":["1/2","1/2"],"chosen":1,"draws":2}
+M293 PAIR PASS 4 {"shared":10,"pa":"2/3","choices":[0,0,0,1,1],"control":[0,0,1,1,1],"changed":true}
+
+ ✓ src/test/assembledReinforcementCohort.test.ts > pair364_seed4 207440ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 17 skipped (18)
+   Start at  13:03:59
+   Duration  277.61s (transform 3.78s, setup 0ms, collect 69.79s, tests 207.44s, environment 0ms, prepare 105ms)
+
+
+EXIT 0; 278.267s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledReinforcementCohort.test.ts", "-t", "^pair364_seed5$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed5
+M293 probe 5 full 7 {"means":["500","500"],"p":["1/2","1/2"],"chosen":0,"draws":2}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed5
+M293 probe 5 full 8 {"means":["667","500"],"p":["2/3","1/3"],"chosen":0,"draws":2}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed5
+M293 probe 5 full 9 {"means":["750","500"],"p":["2/3","1/3"],"chosen":0,"draws":3}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed5
+M293 probe 5 full 10 {"means":["800","500"],"p":["2/3","1/3"],"chosen":0,"draws":2}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed5
+M293 probe 5 full 11 {"means":["833","500"],"p":["2/3","1/3"],"chosen":0,"draws":3}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed5
+M293 probe 5 withheld 7 {"means":["500","500"],"p":["1/2","1/2"],"chosen":0,"draws":2}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed5
+M293 probe 5 withheld 8 {"means":["500","500"],"p":["1/2","1/2"],"chosen":1,"draws":2}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed5
+M293 probe 5 withheld 9 {"means":["500","500"],"p":["1/2","1/2"],"chosen":0,"draws":2}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed5
+M293 probe 5 withheld 10 {"means":["500","500"],"p":["1/2","1/2"],"chosen":0,"draws":3}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed5
+M293 probe 5 withheld 11 {"means":["500","500"],"p":["1/2","1/2"],"chosen":0,"draws":3}
+M293 PAIR PASS 5 {"shared":11,"pa":"2/3","choices":[0,0,0,0,0],"control":[0,1,0,0,0],"changed":true}
+
+ ✓ src/test/assembledReinforcementCohort.test.ts > pair364_seed5 224091ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 17 skipped (18)
+   Start at  13:08:45
+   Duration  298.34s (transform 3.59s, setup 0ms, collect 73.87s, tests 224.09s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 298.887s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledReinforcementCohort.test.ts", "-t", "^pair364_seed6$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed6
+M293 probe 6 full 7 {"means":["500","500"],"p":["1/2","1/2"],"chosen":1,"draws":2}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed6
+M293 probe 6 full 8 {"means":["500","667"],"p":["1/3","2/3"],"chosen":0,"draws":3}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed6
+M293 probe 6 full 9 {"means":["667","667"],"p":["1/2","1/2"],"chosen":0,"draws":2}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed6
+M293 probe 6 full 10 {"means":["750","667"],"p":["1/2","1/2"],"chosen":0,"draws":2}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed6
+M293 probe 6 full 11 {"means":["800","667"],"p":["1/2","1/2"],"chosen":1,"draws":2}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed6
+M293 probe 6 withheld 7 {"means":["500","500"],"p":["1/2","1/2"],"chosen":1,"draws":2}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed6
+M293 probe 6 withheld 8 {"means":["500","500"],"p":["1/2","1/2"],"chosen":0,"draws":3}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed6
+M293 probe 6 withheld 9 {"means":["500","500"],"p":["1/2","1/2"],"chosen":1,"draws":2}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed6
+M293 probe 6 withheld 10 {"means":["500","500"],"p":["1/2","1/2"],"chosen":0,"draws":2}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed6
+M293 probe 6 withheld 11 {"means":["500","500"],"p":["1/2","1/2"],"chosen":0,"draws":2}
+M293 PAIR PASS 6 {"shared":11,"pa":"2/3","choices":[1,0,0,0,1],"control":[1,0,1,0,0],"changed":true}
+
+ ✓ src/test/assembledReinforcementCohort.test.ts > pair364_seed6 207162ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 17 skipped (18)
+   Start at  13:13:52
+   Duration  275.92s (transform 3.61s, setup 0ms, collect 68.38s, tests 207.16s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 276.460s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledReinforcementCohort.test.ts", "-t", "^pair364_seed7$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed7
+M293 probe 7 full 7 {"means":["500","500"],"p":["1/2","1/2"],"chosen":1,"draws":2}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed7
+M293 probe 7 full 8 {"means":["500","667"],"p":["1/3","2/3"],"chosen":0,"draws":2}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed7
+M293 probe 7 full 9 {"means":["667","667"],"p":["1/2","1/2"],"chosen":1,"draws":2}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed7
+M293 probe 7 full 10 {"means":["667","750"],"p":["1/2","1/2"],"chosen":1,"draws":2}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed7
+M293 probe 7 full 11 {"means":["667","800"],"p":["1/2","1/2"],"chosen":1,"draws":3}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed7
+M293 probe 7 withheld 7 {"means":["500","500"],"p":["1/2","1/2"],"chosen":1,"draws":2}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed7
+M293 probe 7 withheld 8 {"means":["500","500"],"p":["1/2","1/2"],"chosen":0,"draws":2}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed7
+M293 probe 7 withheld 9 {"means":["500","500"],"p":["1/2","1/2"],"chosen":1,"draws":3}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed7
+M293 probe 7 withheld 10 {"means":["500","500"],"p":["1/2","1/2"],"chosen":1,"draws":2}
+
+stdout | src/test/assembledReinforcementCohort.test.ts > pair364_seed7
+M293 probe 7 withheld 11 {"means":["500","500"],"p":["1/2","1/2"],"chosen":0,"draws":2}
+M293 PAIR PASS 7 {"shared":10,"pa":"2/3","choices":[1,0,1,1,1],"control":[1,0,1,1,0],"changed":true}
+
+ ✓ src/test/assembledReinforcementCohort.test.ts > pair364_seed7 218115ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 17 skipped (18)
+   Start at  13:18:53
+   Duration  294.91s (transform 3.75s, setup 0ms, collect 76.42s, tests 218.12s, environment 0ms, prepare 105ms)
+
+
+EXIT 0; 295.464s
+
+$ ["python", "-c", "from pathlib import Path\nimport json,subprocess,hashlib\nsha=lambda b:hashlib.sha256(b).hexdigest()\noldp=Path('docs/planning/ASSEMBLED_CHARACTER_M293_EVIDENCE.json');newp=Path('docs/planning/ASSEMBLED_CHARACTER_M364_EVIDENCE.json')\nold=json.loads(oldp.read_text());new=json.loads(newp.read_text());cohort=[];runs=[]\nfor i in range(8):\n e=old if i<4 else new;p=e['pair-'+str(i)]\n assert all(p[k] for k in ['firstProbabilityEqual','firstResolutionEqual','firstExpressionEqual'])\n assert p['nextProbability']=='2/3' and p['shared']>=10\n assert len(p['choices'])==len(p['withheldChoices'])==5\n assert p['changed']==(p['choices']!=p['withheldChoices'])\n cohort.append({'seed':i,**p})\n for arm in ['full','withheld']:\n  v=e[f'{i}-{arm}'];assert v['seed']==i and v['arm']==arm and len(v['probes'])==5 and v['terminal']['length']>0\n  assert [p['at'] for p in v['probes']]==[7,8,9,10,11]\n  for p in v['probes']:\n   assert p['motive']=='1/1' and p['admitted']==[True,True]\n   assert p['effects']==[{'action':p['chosen'],'status':'Applied'}]\n   if arm=='withheld':assert p['after']==v['acquired']\n  runs.append(v)\nassert any(v['changed'] for v in cohort)\nfor field in ['registry','initial']:assert len({r[field] for r in runs})==1,field\nassert len({r['header']['sha256'] for r in runs})==1\nfor arm in ['full','withheld']:assert len({r['inputs'] for r in runs if r['arm']==arm})==1\noldsrc=subprocess.check_output(['git','show','5e1dcebf:src/test/assembledReinforcementCurrent.test.ts']).decode()\nnewsrc=Path('src/test/assembledReinforcementCurrent.test.ts').read_text()\na=oldsrc.split(\"it.each([0,1,2,3])('pair293_seed%s',async(seed)=>{\")[1].split('},560000);')[0].strip()\nb=newsrc.split('export async function reinforcementPair(seed:number){')[1].split(\"}\\nit.each([0,1,2,3])\")[0].strip()\nassert a==b\narm=lambda s:s.split('async function arm(seed:number,arm:Arm){')[1].split('\\n}\\n')[0]\nassert arm(oldsrc)==arm(newsrc)\nassert not subprocess.check_output(['git','diff','5e1dcebf','--','src/test/fixtures/assembledReinforcementCurrent.ts'])\noriginals=[]\nfor x in old['preservedOriginalArtifacts']:\n p=x['path'];kind=x['exactBytes'];data=subprocess.check_output(['git','show',kind.split('/',1)[1]+':'+p]) if kind.startswith('git/') else Path(p).read_bytes()\n assert sha(data)==x['sha256'],p;originals.append(x)\nfor p,wanted in old['retainedControls']['gitBlobSha256'].items():\n baseline=subprocess.check_output(['git','show',old['retainedControls']['baseline']+':'+p]);assert sha(baseline)==wanted,p\n current=Path(p).read_bytes().replace(b'\\r\\n',b'\\n');assert current==baseline.replace(b'\\r\\n',b'\\n'),p\nassert old['0-full']['restored'] and old['repeat']['pass']\npaths=['src/test/assembledReinforcementCurrent.test.ts','src/test/assembledReinforcementCohort.test.ts','src/test/fixtures/assembledReinforcementCurrent.ts']\nnew['combinedCohort']={'sourceEvidence':oldp.as_posix(),'sourceSha256':sha(oldp.read_bytes()),'rows':cohort,'changedSeeds':[x['seed'] for x in cohort if x['changed']],'unchangedSeeds':[x['seed'] for x in cohort if not x['changed']],'sharedDraws':sum(x['shared'] for x in cohort),'runs':16,'freeProbes':80,'singleRegistryInitialHeader':True,'sourceByArmIdentical':True,'pairBodySha256LF':sha(a.encode()),'armBodySha256LF':sha(arm(oldsrc).encode()),'retainedSave6ContinuationAndIndependentRepeat':True,'preservedOriginalArtifacts':originals,'retainedControls':old['retainedControls'],'sourceHashesLF':{p:sha(Path(p).read_text().encode()) for p in paths},'remaining':'original negative-control receiving and reconciliation; no Family12.9 acceptance'}\nnewp.write_text(json.dumps(new,indent=2)+'\\n',encoding='utf-8',newline='\\n')\nprint(json.dumps({k:v for k,v in new['combinedCohort'].items() if k in ['changedSeeds','unchangedSeeds','sharedDraws','runs','freeProbes']},indent=2))\n"]
+{
+  "changedSeeds": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "unchangedSeeds": [
+    1
+  ],
+  "sharedDraws": 84,
+  "runs": 16,
+  "freeProbes": 80
+}
+
+EXIT 0; 0.948s
+
+Preservation/integrity PASS; archives added=['evidence-archives/ASSEMBLED_CHARACTER_M293_EVIDENCE.json.gz', 'evidence-archives/ASSEMBLED_CHARACTER_M364_EVIDENCE.json.gz']
+EXIT 0; 0.749s
+
+$ node scripts/check-reference-boundary.mjs
+Reference boundary check passed.
+
+EXIT 0; 3.582s
+
+$ node scripts/check-research-obligations.mjs
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.563s
+
+$ git diff --cached --check
+
+EXIT 0; 0.092s
+
+$ node scripts/check-git-file-sizes.mjs
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.349s
+
+PASS types/behavior, preservation, boundaries/research and staged checks. Verification 1191.739s +30s closing = 1221.739s/1800; longest 298.887s/600.

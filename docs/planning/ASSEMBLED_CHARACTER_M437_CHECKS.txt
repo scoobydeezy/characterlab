@@ -1,0 +1,121 @@
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.827s
+
+COMMAND npx vitest run src/test/assembledDecisionFinalReplay.test.ts -t "M317 (regimes|original initial)"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledDecisionFinalReplay.test.ts', '-t', 'M317 (regimes|original initial)']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledDecisionFinalReplay.test.ts > M317 regimes and original alternatives retain exact receiving correspondence on0.167
+M317 REGIME PASS {"regime":"settled","mode":1,"AProbability":"7/8","uniformCases":32,"AWins":{"1":32,"2":28,"3":32,"4":32,"5":32},"decorativeDifferences":0,"authoritativeDraws":0,"fullCalendar101":true}
+
+stdout | src/test/assembledDecisionFinalReplay.test.ts > M317 regimes and original alternatives retain exact receiving correspondence on0.167
+M317 REGIME PASS {"regime":"quiet","mode":2,"AProbability":"23/32","uniformCases":32,"AWins":{"1":23,"2":23,"3":32,"4":32},"decorativeDifferences":9,"authoritativeDraws":2,"fullCalendar101":true}
+
+stdout | src/test/assembledDecisionFinalReplay.test.ts > M317 regimes and original alternatives retain exact receiving correspondence on0.167
+M317 REGIME PASS {"regime":"balanced","mode":3,"AProbability":"1/2","uniformCases":32,"AWins":{"1":16,"2":16,"3":32,"4":32,"5":16},"decorativeDifferences":16,"authoritativeDraws":2,"fullCalendar101":true}
+
+stdout | src/test/assembledDecisionFinalReplay.test.ts > M317 original initial-state correspondence
+M317 RECEIVER PASS all original initial entries/inputs exact; only physical455/3,4 and1600/1 added; no donor symbol mappings.
+
+ ✓ src/test/assembledDecisionFinalReplay.test.ts (12 tests | 10 skipped) 95213ms
+   ✓ M317 regimes and original alternatives retain exact receiving correspondence on0.167 94151ms
+   ✓ M317 original initial-state correspondence 1062ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 10 skipped (12)
+   Start at  14:43:41
+   Duration  161.00s (transform 3.46s, setup 0ms, collect 65.34s, tests 95.21s, environment 0ms, prepare 123ms)
+
+
+EXIT 0; 161.528s
+
+COMMAND npx vitest run src/test/assembledDecisionFinalReplay.test.ts -t "M317 significance"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledDecisionFinalReplay.test.ts', '-t', 'M317 significance']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledDecisionFinalReplay.test.ts > M317 significance preserves matched dice and winner while changing presentation mode
+M317 SIGNIFICANCE PASS acquired personal history vs witnessed;standing-2/0;P1/2 both;stake1/3 vs5/7;Quiet/Player;matched2 face draws and winner;no rounding;full calendars101
+
+ ✓ src/test/assembledDecisionFinalReplay.test.ts (12 tests | 11 skipped) 141528ms
+   ✓ M317 significance preserves matched dice and winner while changing presentation mode 141527ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 11 skipped (12)
+   Start at  14:46:50
+   Duration  206.67s (transform 3.46s, setup 0ms, collect 64.69s, tests 141.53s, environment 0ms, prepare 128ms)
+
+
+EXIT 0; 207.208s
+
+COMMAND npx vitest run src/test/assembledDecisionFinalReplay.test.ts -t "M317 history"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledDecisionFinalReplay.test.ts', '-t', 'M317 history']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledDecisionFinalReplay.test.ts > M317 history keeps frozen intent separate from visible and unknown outcomes
+M317 HISTORY PASS all4 permission cells;frozen meaning identical;visible failure differs from unknown;IntentEqualsOutcome fails;hidden entry equal;closure/join negatives;all calendars101
+
+ ✓ src/test/assembledDecisionFinalReplay.test.ts (12 tests | 11 skipped) 149810ms
+   ✓ M317 history keeps frozen intent separate from visible and unknown outcomes 149809ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 11 skipped (12)
+   Start at  14:50:33
+   Duration  215.36s (transform 3.46s, setup 0ms, collect 65.02s, tests 149.81s, environment 0ms, prepare 129ms)
+
+
+EXIT 0; 215.907s
+
+COMMAND npx vitest run src/test/assembledDecisionFinalReplay.test.ts -t "M317 (player|continuation|current reason draw)"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledDecisionFinalReplay.test.ts', '-t', 'M317 (player|continuation|current reason draw)']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledDecisionFinalReplay.test.ts > M317 player view exposes authoritative faces without private draw records
+M317 PLAYER PASS exact native0.5 faces/modifiers/contributions/tie;private draw rejected;Auto/Quiet suppressed;read-only;calendar101
+
+stdout | src/test/assembledDecisionFinalReplay.test.ts > M317 continuation preserves every settled byte and public view after save9
+M317 CONTINUATION PASS9 -> 10,11,12,13,14,20,40,101;state/output/trace/save/identity/history/player exact;exhausted
+
+stdout | src/test/assembledDecisionFinalReplay.test.ts > M317 current reason draw rolls back atomically and recovers from public save
+M317 ROLLBACK PASS fault after actual reason-face draw at10; public state/output/trace unchanged; public save9 recovery matches independent run through101 including frozen history/player.
+
+ ✓ src/test/assembledDecisionFinalReplay.test.ts (12 tests | 9 skipped) 232865ms
+   ✓ M317 player view exposes authoritative faces without private draw records 35582ms
+   ✓ M317 continuation preserves every settled byte and public view after save9 135393ms
+   ✓ M317 current reason draw rolls back atomically and recovers from public save 61890ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 9 skipped (12)
+   Start at  14:57:37
+   Duration  299.42s (transform 3.45s, setup 0ms, collect 66.03s, tests 232.87s, environment 0ms, prepare 125ms)
+
+
+EXIT 0; 299.962s
+
+COMMAND npm run check:boundaries
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.03s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4495}
+
+EXIT 0; 3.925s
+
+PASS production/formal, original M317/kernel and frozen dependencies unchanged; doc/evidence/staged size limits. Verification 918.387s plus30s closure allowance; no extensions.

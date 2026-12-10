@@ -1,0 +1,113 @@
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.283s
+
+COMMAND npx vitest run src/test/assembledRelationshipIncidents.test.ts -t "relationship394 native main$" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledRelationshipIncidents.test.ts', '-t', 'relationship394 native main$', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledRelationshipIncidents.test.ts (19 tests | 18 skipped) 91601ms
+   ✓ relationship394 native main 91600ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 18 skipped (19)
+   Start at  12:01:05
+   Duration  156.76s (transform 3.54s, setup 0ms, collect 64.80s, tests 91.60s, environment 0ms, prepare 100ms)
+
+
+EXIT 0; 157.288s
+
+COMMAND npx vitest run src/test/assembledRelationshipIncidents.test.ts -t "relationship394 (native (main|noCorrection|noPromise|negativePromise|samePromise|witness|foreignIncident)$|original|finite)" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledRelationshipIncidents.test.ts', '-t', 'relationship394 (native (main|noCorrection|noPromise|negativePromise|samePromise|witness|foreignIncident)$|original|finite)', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledRelationshipIncidents.test.ts (22 tests | 12 skipped) 381421ms
+   ✓ relationship394 native main 92022ms
+   ✓ relationship394 native noCorrection 44838ms
+   ✓ relationship394 native noPromise 42864ms
+   ✓ relationship394 native negativePromise 42600ms
+   ✓ relationship394 native samePromise 42927ms
+   ✓ relationship394 native witness 42909ms
+   ✓ relationship394 native foreignIncident 43107ms
+   ✓ relationship394 original attribution programs 12612ms
+   ✓ relationship394 original betrayal programs 17248ms
+
+ Test Files  1 passed (1)
+      Tests  10 passed | 12 skipped (22)
+   Start at  12:04:29
+   Duration  446.85s (transform 3.63s, setup 0ms, collect 65.07s, tests 381.42s, environment 0ms, prepare 99ms)
+
+
+EXIT 0; 447.376s
+
+COMMAND npx vitest run src/test/assembledRelationshipIncidents.test.ts -t "relationship394 (native (hidden|denied|deniedChanged|unknownIntent|unknownControl|controlOnly|missingLink)$|receiving|preservation|admission)" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledRelationshipIncidents.test.ts', '-t', 'relationship394 (native (hidden|denied|deniedChanged|unknownIntent|unknownControl|controlOnly|missingLink)$|receiving|preservation|admission)', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledRelationshipIncidents.test.ts (25 tests | 15 skipped) 397749ms
+   ✓ relationship394 native hidden 46916ms
+   ✓ relationship394 native denied 42480ms
+   ✓ relationship394 native deniedChanged 42163ms
+   ✓ relationship394 native unknownIntent 41370ms
+   ✓ relationship394 native unknownControl 43459ms
+   ✓ relationship394 native controlOnly 42864ms
+   ✓ relationship394 native missingLink 42963ms
+   ✓ relationship394 receiving privacy and retained harm 3438ms
+   ✓ relationship394 preservation 87460ms
+   ✓ relationship394 admission and sources 4634ms
+
+ Test Files  1 passed (1)
+      Tests  10 passed | 15 skipped (25)
+   Start at  12:12:22
+   Duration  463.11s (transform 3.62s, setup 0ms, collect 65.00s, tests 397.75s, environment 0ms, prepare 99ms)
+
+
+EXIT 0; 463.652s
+
+COMMAND npx vitest run src/test/assembledRelationshipIncidents.test.ts -t "relationship394 (native (causeOnly|intentOnly)$|isolated|fresh-clock)" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledRelationshipIncidents.test.ts', '-t', 'relationship394 (native (causeOnly|intentOnly)$|isolated|fresh-clock)', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledRelationshipIncidents.test.ts (29 tests | 25 skipped) 95545ms
+   ✓ relationship394 native causeOnly 48672ms
+   ✓ relationship394 native intentOnly 43599ms
+   ✓ relationship394 fresh-clock bootstrap 3205ms
+
+ Test Files  1 passed (1)
+      Tests  4 passed | 25 skipped (29)
+   Start at  12:20:20
+   Duration  162.88s (transform 3.79s, setup 0ms, collect 66.99s, tests 95.54s, environment 0ms, prepare 99ms)
+
+
+EXIT 0; 163.414s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.146s
+
+COMMAND npm run check:boundaries
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 3.915s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":2,"conditional":16,"closed":4,"unowned":0,"verdicts":103,"reports":4452}
+
+EXIT 0; 3.836s

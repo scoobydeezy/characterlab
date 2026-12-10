@@ -1,0 +1,326 @@
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 26.228s
+
+COMMAND npx vitest run src/test/assembledLongitudinalCurrent.test.ts -t "longitudinal419 current false" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledLongitudinalCurrent.test.ts', '-t', 'longitudinal419 current false', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledLongitudinalCurrent.test.ts (8 tests | 1 failed | 7 skipped) 35479ms
+   × longitudinal419 current false 35478ms
+     → cognitive record grammar: duplicate description identity
+     → only an active quiescent run can produce a continuation save
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledLongitudinalCurrent.test.ts > longitudinal419 current false
+SchedulerContractError: cognitive record grammar: duplicate description identity
+ ❯ Module.invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ fail src/assembled/codecs.ts:39:36
+ ❯ validateDescriptions src/assembled/codecs.ts:89:73
+ ❯ visit src/assembled/codecs.ts:172:59
+ ❯ validate src/assembled/codecs.ts:190:2
+ ❯ decodeCognitive src/assembled/codecs.ts:197:111
+ ❯ Module.validateCharacterRecordRoles src/assembled/codecs.ts:222:8
+ ❯ Object.validateRecordRoles src/assembled/model.ts:387:108
+ ❯ Object.execute src/assembled/execution.ts:322:18
+ ❯ src/assembled/runtime.ts:311:33
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  src/test/assembledLongitudinalCurrent.test.ts > longitudinal419 current false
+SaveContractError: only an active quiescent run can produce a continuation save
+ ❯ saveFail src/substrate/persistence.ts:267:9
+    265| 
+    266| function saveFail(message: string): never {
+    267|   throw new SaveContractError(message);
+       |         ^
+    268| }
+    269| 
+ ❯ Module.createCanonicalSave src/substrate/persistence.ts:91:46
+ ❯ Object.save src/assembled/runtime.ts:621:14
+ ❯ Object.save src/assembled/character.ts:53:20
+ ❯ evidence src/test/assembledLongitudinalCurrent.test.ts:28:242
+ ❯ src/test/assembledLongitudinalCurrent.test.ts:29:246
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 7 skipped (8)
+   Start at  02:36:35
+   Duration  100.65s (transform 3.51s, setup 0ms, collect 64.83s, tests 35.48s, environment 0ms, prepare 103ms)
+
+
+EXIT 1; 101.206s
+
+COMMAND npx vitest run src/test/assembledLongitudinalCurrent.test.ts -t "longitudinal419 current false" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledLongitudinalCurrent.test.ts', '-t', 'longitudinal419 current false', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledLongitudinalCurrent.test.ts (8 tests | 1 failed | 7 skipped) 35625ms
+   × longitudinal419 current false 35624ms
+     → cognitive record grammar: duplicate description identity
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledLongitudinalCurrent.test.ts > longitudinal419 current false
+SchedulerContractError: cognitive record grammar: duplicate description identity
+ ❯ Module.invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ fail src/assembled/codecs.ts:39:36
+ ❯ validateDescriptions src/assembled/codecs.ts:89:73
+ ❯ visit src/assembled/codecs.ts:172:59
+ ❯ validate src/assembled/codecs.ts:190:2
+ ❯ decodeCognitive src/assembled/codecs.ts:197:111
+ ❯ validateCharacterRecordRoles src/assembled/codecs.ts:222:8
+ ❯ Module.<anonymous> src/test/assembledLongitudinalCurrent.test.ts:20:127
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 7 skipped (8)
+   Start at  02:42:28
+   Duration  100.40s (transform 3.50s, setup 0ms, collect 64.44s, tests 35.62s, environment 0ms, prepare 101ms)
+
+
+EXIT 1; 100.953s
+
+COMMAND npx vitest run src/test/assembledLongitudinalCurrent.test.ts -t "longitudinal419 current false" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledLongitudinalCurrent.test.ts', '-t', 'longitudinal419 current false', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledLongitudinalCurrent.test.ts (8 tests | 1 failed | 7 skipped) 2775ms
+   × longitudinal419 current false 2775ms
+     → assembled trace requires exact model/run binding
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledLongitudinalCurrent.test.ts > longitudinal419 current false
+SchedulerContractError: assembled trace requires exact model/run binding
+ ❯ Module.compileCharacterTraceBinding src/assembled/traceBinding.ts:41:3563
+
+ ❯ Module.createCharacterRuntime src/assembled/runtime.ts:148:21
+ ❯ Module.createCharacterRun src/assembled/character.ts:45:122
+ ❯ Module.start src/test/fixtures/assembledSkillCarry.ts:46:202
+ ❯ src/test/assembledLongitudinalCurrent.test.ts:36:10
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 7 skipped (8)
+   Start at  02:46:11
+   Duration  69.28s (transform 3.47s, setup 0ms, collect 66.18s, tests 2.78s, environment 0ms, prepare 102ms)
+
+
+EXIT 1; 69.812s
+
+COMMAND npx vitest run src/test/assembledStandingCoexistence.test.ts --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledStandingCoexistence.test.ts', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledStandingCoexistence.test.ts (1 test | 1 failed) 6ms
+   × longitudinal419 preserves distinct relationship and dispositional standing 5ms
+     → unknown record schema 403/4
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledStandingCoexistence.test.ts > longitudinal419 preserves distinct relationship and dispositional standing
+CanonicalEncodingError: unknown record schema 403/4
+ ❯ fail src/substrate/canonicalEncoding.ts:430:9
+    428| 
+    429| function fail(message: string): never {
+    430|   throw new CanonicalEncodingError(message);
+       |         ^
+    431| }
+    432| 
+ ❯ Reader.readRecord src/substrate/canonicalEncoding.ts:348:18
+ ❯ Reader.readValue src/substrate/canonicalEncoding.ts:257:36
+ ❯ Module.canonicalDecode src/substrate/canonicalEncoding.ts:107:24
+ ❯ unpack src/test/assembledStandingCoexistence.test.ts:16:146
+ ❯ src/test/assembledStandingCoexistence.test.ts:16:216
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed (1)
+   Start at  02:47:42
+   Duration  2.92s (transform 1.71s, setup 0ms, collect 2.63s, tests 6ms, environment 0ms, prepare 102ms)
+
+
+EXIT 1; 3.454s
+
+COMMAND npx vitest run src/test/assembledStandingCoexistence.test.ts src/test/assembledLongitudinalCurrent.test.ts -t "longitudinal419" --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledStandingCoexistence.test.ts', 'src/test/assembledLongitudinalCurrent.test.ts', '-t', 'longitudinal419', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledLongitudinalCurrent.test.ts (8 tests | 5 skipped) 308317ms
+   ✓ longitudinal419 current false 82811ms
+   ✓ longitudinal419 current true 76285ms
+   ✓ longitudinal419 continuation 149221ms
+ ❯ src/test/assembledStandingCoexistence.test.ts (1 test | 1 failed) 11ms
+   × longitudinal419 preserves distinct relationship and dispositional standing 10ms
+     → requires 403/1
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledStandingCoexistence.test.ts > longitudinal419 preserves distinct relationship and dispositional standing
+SchedulerContractError: requires 403/1
+ ❯ invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ Module.dataRecord src/campaign2/canonicalData.ts:9:117
+ ❯ src/test/assembledStandingCoexistence.test.ts:17:212
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed | 1 passed (2)
+      Tests  1 failed | 3 passed | 5 skipped (9)
+   Start at  02:48:32
+   Duration  374.51s (transform 3.48s, setup 0ms, collect 65.51s, tests 308.33s, environment 0ms, prepare 214ms)
+
+
+EXIT 1; 375.065s
+
+COMMAND npx vitest run src/test/assembledStandingCoexistence.test.ts --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledStandingCoexistence.test.ts', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledStandingCoexistence.test.ts (1 test | 1 failed) 74ms
+   × longitudinal419 preserves distinct relationship and dispositional standing 73ms
+     → expected false to be true // Object.is equality
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledStandingCoexistence.test.ts > longitudinal419 preserves distinct relationship and dispositional standing
+AssertionError: expected false to be true // Object.is equality
+
+- Expected
++ Received
+
+- true
++ false
+
+ ❯ src/test/assembledStandingCoexistence.test.ts:28:137
+     26|  const compiled=compileDescribedReasons(fixed.output,f(taskDice,4n),3,…
+     27|  expect(compiled.nuclei.length).toBeGreaterThan(0);
+     28|  expect(compiled.nuclei.some(v=>{const h=readQ(f(rec(f(rec(v,407n),2n)…
+       |                                                                                                                                         ^
+     29|  const noStanding=(v:Parameters<typeof rec>[0])=>u(f(rec(f(rec(v,402n)…
+     30|  const bare=record(raw.schema,new Map([...raw.fields].map(([n,v])=>[n,…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed (1)
+   Start at  02:55:29
+   Duration  3.19s (transform 1.82s, setup 0ms, collect 2.78s, tests 74ms, environment 0ms, prepare 124ms)
+
+
+EXIT 1; 3.73s
+
+COMMAND npx vitest run src/test/assembledStandingCoexistence.test.ts --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledStandingCoexistence.test.ts', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledStandingCoexistence.test.ts (1 test) 85ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  02:55:59
+   Duration  3.06s (transform 1.74s, setup 0ms, collect 2.67s, tests 85ms, environment 0ms, prepare 105ms)
+
+
+EXIT 0; 3.588s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 26.746s
+
+COMMAND npx vitest run src/test/longitudinalPublic.test.ts src/test/longitudinalRoutine.test.ts src/test/longitudinalGoal.test.ts src/test/longitudinalGoalHorizon.test.ts src/test/longitudinalPersonalLoss.test.ts --maxWorkers=1 --no-file-parallelism
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/longitudinalPublic.test.ts', 'src/test/longitudinalRoutine.test.ts', 'src/test/longitudinalGoal.test.ts', 'src/test/longitudinalGoalHorizon.test.ts', 'src/test/longitudinalPersonalLoss.test.ts', '--maxWorkers=1', '--no-file-parallelism']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/longitudinalPublic.test.ts (8 tests) 152900ms
+   ✓ acquires all three families publicly and retains learned state after actual episode expiry 12486ms
+   ✓ full and compact history match learned projections under both laws; episodic-only and shared-slot fail 52857ms
+   ✓ matches isolated family projections and preserves target-only interference and later relearning 38400ms
+   ✓ keeps fixed displays independent of truth and distinguishes absence, false claims and denied participation 15776ms
+   ✓ standing changes effective later choice while the preserved predecessor fails that gate 6350ms
+   ✓ audits every declared read and sole owner, and restores an authenticated complete prefix 3470ms
+   ✓ rejects forged saves, injected learned state, malformed originals and getters 3134ms
+   ✓ rolls back every reached stage and commit, including actual practice/memory writes and RNG 20425ms
+ ✓ src/test/longitudinalRoutine.test.ts (10 tests) 45983ms
+   ✓ stored and derived summaries give identical behavior across every instant and eight seeds 371ms
+   ✓ native biography and acquired receiving history both survive the real episode-expiry gap 28978ms
+   ✓ a positive acquired biography permits actual goal-supported resumption after native episode expiry 4827ms
+   ✓ joined fault/publication checks and original-prefix replay cover the real acquisition successor 11446ms
+ ✓ src/test/longitudinalPersonalLoss.test.ts (10 tests) 2372ms
+   ✓ hidden physical loss and false reports discriminate truth from belief/appraisal/action across all seeds 753ms
+   ✓ chosen support and independent failed execution stay distinct without manufacturing observational feedback 361ms
+   ✓ all original prefixes and immediate successors reproduce exact complete state; changed profile is rejected 646ms
+ ✓ src/test/longitudinalGoal.test.ts (7 tests) 102919ms
+   ✓ an actually adopted goal and acquired standing survive actual recent episode expiry 4916ms
+   ✓ current goal changes leave every native source save and acquired history unchanged 20104ms
+   ✓ NoFeedback preserves acquired biography and goal but removes its later reason modifier 17008ms
+   ✓ keeping episodes is distinct from keeping a goal or standing; opportunity loss is not retirement 13793ms
+   ✓ publication is guarded across the native join and fault rollback reproduces original source 9278ms
+   ✓ joined restore binds source plus goal state and reproduces the gap successor 37813ms
+ ✓ src/test/longitudinalGoalHorizon.test.ts (1 test) 54838ms
+   ✓ the complete sixteen-instant horizon preserves the replacement ledger and terminal replay 54837ms
+
+ Test Files  5 passed (5)
+      Tests  36 passed (36)
+   Start at  02:56:50
+   Duration  363.92s (transform 1.06s, setup 0ms, collect 3.29s, tests 359.01s, environment 1ms, prepare 499ms)
+
+
+EXIT 0; 364.438s
+
+COMMAND npm run check:boundaries
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.261s
+
+ARTIFACT CHECK: native gates; canonical payload hashes/lengths; frozen predecessors and baseline; raw budget; exact gzip round-trip PASS
+EXIT 0; 2.862s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4477}
+
+EXIT 0; 3.964s

@@ -1,0 +1,79 @@
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit"]
+
+EXIT 0; 23.573s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledGoalItemCarry.test.ts", "-t", "^goal333i ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledGoalItemCarry.test.ts > goal333i native capable 71116ms
+ ✓ src/test/assembledGoalItemCarry.test.ts > goal333i native incompetent 15784ms
+ ✓ src/test/assembledGoalItemCarry.test.ts > goal333i native obstructed 15476ms
+ ✓ src/test/assembledGoalItemCarry.test.ts > goal333i native denied 15502ms
+ ✓ src/test/assembledGoalItemCarry.test.ts > goal333i native hiddenIncompetent 13575ms
+ ✓ src/test/assembledGoalItemCarry.test.ts > goal333i native hiddenObstructed 13633ms
+ ✓ src/test/assembledGoalItemCarry.test.ts > goal333i native external 8803ms
+ ✓ src/test/assembledGoalItemCarry.test.ts > goal333i original correspondence privacy and boundaries 3418ms
+ ✓ src/test/assembledGoalItemCarry.test.ts > goal333i rollback repeat and continuation 25889ms
+
+ Test Files  1 passed (1)
+      Tests  9 passed | 11 skipped (20)
+   Start at  18:13:50
+   Duration  188.99s (transform 3.66s, setup 0ms, collect 5.44s, tests 183.20s, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 189.540s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCriterionCarry.test.ts", "-t", "^goal333c ", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledCriterionCarry.test.ts > goal333c reuse current external 59609ms
+ ✓ src/test/assembledCriterionCarry.test.ts > goal333c native externalHidden 7726ms
+ ✓ src/test/assembledCriterionCarry.test.ts > goal333c native absentExternal 7247ms
+ ✓ src/test/assembledCriterionCarry.test.ts > goal333c native falseCriterion 8353ms
+ ✓ src/test/assembledCriterionCarry.test.ts > goal333c native adoptionCriterion 8555ms
+ ✓ src/test/assembledCriterionCarry.test.ts > goal333c hidden privacy and retained evidence 1348ms
+ ✓ src/test/assembledCriterionCarry.test.ts > goal333c repeat and continuation 15751ms
+
+ Test Files  1 passed (1)
+      Tests  7 passed | 11 skipped (18)
+   Start at  18:17:12
+   Duration  114.32s (transform 3.64s, setup 0ms, collect 5.40s, tests 108.59s, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 114.873s
+
+COMMAND ["npm.cmd", "run", "check:boundaries"]
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 3.986s
+
+COMMAND ["npm.cmd", "run", "check:research"]
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.867s
+
+PASS 48 lossless blocks/11967502 decoded bytes; production/formal/control trees unchanged at133043a5.
+EXIT 0; 0.097s
+
+COMMAND git diff --cached --check
+EXIT 0; 0.054s
+
+COMMAND npm.cmd run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+EXIT 0; 0.850s
+PASS preservation, document/artifact limits and staged checks. Verification 336.840s +30s closing = 366.840s/1800; longest 189.540s/600.

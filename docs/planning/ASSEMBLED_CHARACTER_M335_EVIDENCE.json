@@ -1,0 +1,780 @@
+{
+  "milestone": "M335",
+  "decision": "ACCEPT full pinned Family12.2 on current0.167",
+  "production": "133043a5",
+  "rules": "rules/assembled-character/0.167-candidate",
+  "authority": "Owner2026-11-30 full current Family12.2 bounded self-approval",
+  "historicalAcceptance": "M251/0.155 preserved",
+  "baselineSha256": "a91ef1478342cee363e7f303c8ae0f2d143d5ff056879eec12e9d521b07b4da9",
+  "familySourceSha256": "1011e6641b116cd051f8b0dd9eaa9bb0c015d8408cbdf245f9c2be215b028ed4",
+  "clauses": [
+    {
+      "id": "BRIEF-12.2-1",
+      "pinnedText": "body state from experienced pressure;",
+      "status": "EQUIVALENT required distinction; adopted activation differences retained",
+      "evidence": [
+        "M319"
+      ],
+      "obligations": [
+        "RO-C3-019",
+        "RO-C3-008",
+        "RO-C3-020",
+        "RO-C3-001"
+      ]
+    },
+    {
+      "id": "BRIEF-12.2-2",
+      "pinnedText": "general importance from current urgency;",
+      "status": "EQUIVALENT required distinction; adopted activation differences retained",
+      "evidence": [
+        "M328"
+      ],
+      "obligations": [
+        "RO-C3-019",
+        "RO-C3-008",
+        "RO-C3-020",
+        "RO-C3-001",
+        "RO-C3-010",
+        "RO-C3-012",
+        "RO-C3-014",
+        "RO-C3-015",
+        "RO-C3-021"
+      ]
+    },
+    {
+      "id": "BRIEF-12.2-3",
+      "pinnedText": "direct bodily Need from psychological motive;",
+      "status": "EQUIVALENT required distinction; adopted activation differences retained",
+      "evidence": [
+        "M327",
+        "M328"
+      ],
+      "obligations": [
+        "RO-C3-019",
+        "RO-C3-008",
+        "RO-C3-020",
+        "RO-C3-001"
+      ]
+    },
+    {
+      "id": "BRIEF-12.2-4",
+      "pinnedText": "motive from Reason;",
+      "status": "EQUIVALENT required distinction; adopted activation differences retained",
+      "evidence": [
+        "M327",
+        "M328",
+        "M330",
+        "M331",
+        "M332"
+      ],
+      "obligations": [
+        "RO-C3-019",
+        "RO-C3-008",
+        "RO-C3-020",
+        "RO-C3-001"
+      ]
+    },
+    {
+      "id": "BRIEF-12.2-5",
+      "pinnedText": "multiple motives supporting the same action;",
+      "status": "EQUIVALENT required distinction; adopted activation differences retained",
+      "evidence": [
+        "M327",
+        "M329"
+      ],
+      "obligations": [
+        "RO-C3-019",
+        "RO-C3-008",
+        "RO-C3-020",
+        "RO-C3-001"
+      ]
+    },
+    {
+      "id": "BRIEF-12.2-6",
+      "pinnedText": "one motive producing several possible actions.",
+      "status": "EQUIVALENT required distinction; adopted activation differences retained",
+      "evidence": [
+        "M327",
+        "M330",
+        "M331",
+        "M332",
+        "M333",
+        "M334"
+      ],
+      "obligations": [
+        "RO-C3-019",
+        "RO-C3-008",
+        "RO-C3-020",
+        "RO-C3-001",
+        "RO-C3-010",
+        "RO-C3-012",
+        "RO-C3-014",
+        "RO-C3-015"
+      ]
+    }
+  ],
+  "gates": {
+    "bodyCases": 8,
+    "bodyDecisions": 19,
+    "directNeedCases": 9,
+    "priorityHistories": 4,
+    "priorityDecisions": 24,
+    "priorityBoundaries": 7,
+    "acquiredCases": 10,
+    "negative159Control": true,
+    "substitutionCases": [
+      "absentInfo",
+      "bothAvailable",
+      "concentrated",
+      "correctedConcentrated",
+      "correctedDiversified",
+      "deniedFeedback",
+      "deniedInfo",
+      "diversified",
+      "failure",
+      "falseSuccess",
+      "falseTraining",
+      "hiddenBlocked",
+      "knownAlternative",
+      "knownFailure",
+      "noDemand",
+      "otherCue",
+      "restoredA",
+      "trueSuccess",
+      "unavailable",
+      "unseenTraining",
+      "withheldInformation",
+      "withheldLearning"
+    ],
+    "privacyPairs": 4,
+    "candidateOrigins": [
+      {
+        "case": "diversified",
+        "at": 9,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "diversified",
+        "at": 10,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "diversified",
+        "at": 11,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "concentrated",
+        "at": 9,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "concentrated",
+        "at": 10,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "concentrated",
+        "at": 11,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "knownFailure",
+        "at": 9,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "knownFailure",
+        "at": 10,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "knownFailure",
+        "at": 11,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "knownAlternative",
+        "at": 9,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "knownAlternative",
+        "at": 10,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "knownAlternative",
+        "at": 11,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "deniedInfo",
+        "at": 9,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "deniedInfo",
+        "at": 10,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "deniedInfo",
+        "at": 11,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "absentInfo",
+        "at": 9,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "absentInfo",
+        "at": 10,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "absentInfo",
+        "at": 11,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "unavailable",
+        "at": 9,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "unavailable",
+        "at": 10,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "unavailable",
+        "at": 11,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "noDemand",
+        "at": 9,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "noDemand",
+        "at": 10,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "noDemand",
+        "at": 11,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "withheldLearning",
+        "at": 9,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "withheldLearning",
+        "at": 10,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "withheldLearning",
+        "at": 11,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "withheldInformation",
+        "at": 9,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "withheldInformation",
+        "at": 10,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "withheldInformation",
+        "at": 11,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "bothAvailable",
+        "at": 9,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "bothAvailable",
+        "at": 10,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "bothAvailable",
+        "at": 11,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "unseenTraining",
+        "at": 9,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "unseenTraining",
+        "at": 10,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "unseenTraining",
+        "at": 11,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "correctedConcentrated",
+        "at": 9,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "correctedConcentrated",
+        "at": 10,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "correctedConcentrated",
+        "at": 11,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "correctedDiversified",
+        "at": 9,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "correctedDiversified",
+        "at": 10,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "correctedDiversified",
+        "at": 11,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "otherCue",
+        "at": 9,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "otherCue",
+        "at": 10,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "otherCue",
+        "at": 11,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "restoredA",
+        "at": 9,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "restoredA",
+        "at": 10,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "restoredA",
+        "at": 11,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "falseTraining",
+        "at": 9,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "falseTraining",
+        "at": 10,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "falseTraining",
+        "at": 11,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "deniedFeedback",
+        "at": 9,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "deniedFeedback",
+        "at": 10,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "deniedFeedback",
+        "at": 11,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "hiddenBlocked",
+        "at": 9,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "hiddenBlocked",
+        "at": 10,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "hiddenBlocked",
+        "at": 11,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "falseSuccess",
+        "at": 9,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "falseSuccess",
+        "at": 10,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "falseSuccess",
+        "at": 11,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "trueSuccess",
+        "at": 9,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "trueSuccess",
+        "at": 10,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "trueSuccess",
+        "at": 11,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "failure",
+        "at": 9,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "failure",
+        "at": 10,
+        "sameOriginsAndReasonActions": true
+      },
+      {
+        "case": "failure",
+        "at": 11,
+        "sameOriginsAndReasonActions": true
+      }
+    ],
+    "goalScenarioNames": [
+      "absentExternal",
+      "adoptionCriterion",
+      "denied",
+      "duplicate",
+      "expiry",
+      "external",
+      "falseCriterion",
+      "fulfilled",
+      "hiddenCause",
+      "hiddenExternal",
+      "hiddenSuccess",
+      "main",
+      "noAdoption",
+      "noDisplay",
+      "noOutcome",
+      "retained"
+    ],
+    "routeInstants": 30,
+    "checkpointAndRollbackReceipts": [
+      {
+        "milestone": 327,
+        "sha256": "d874482ae1c7bb6b352af669b35d29e3d089924ed005fda1216466a621dcb98f",
+        "secondsIncludingClosing": 224.141,
+        "longest": 161.281
+      },
+      {
+        "milestone": 328,
+        "sha256": "c1a589580c007a6a358e44388cd038725ba5f22c09d3c32eace24347dbce15ec",
+        "secondsIncludingClosing": 624.695,
+        "longest": 316.152
+      },
+      {
+        "milestone": 329,
+        "sha256": "960ed59765805447ff3ef2eaf6b96aac9031d8d4689032084d9858d73b97612a",
+        "secondsIncludingClosing": 799.434,
+        "longest": 275.979
+      },
+      {
+        "milestone": 330,
+        "sha256": "9ffe6afd8ca293c66107c165412740fa1ca0ca0c4674d6c19ea564dcd57b12a5",
+        "secondsIncludingClosing": 1464.296,
+        "longest": 412.181
+      },
+      {
+        "milestone": 331,
+        "sha256": "3708588bfcc3eb450fe1dc2a138102e38c70005433ba9ed26e9486cb1eaec27b",
+        "secondsIncludingClosing": 506.124,
+        "longest": 442.984
+      },
+      {
+        "milestone": 332,
+        "sha256": "bd6860baa17355443af582a93745e044cae796f14e02df8d96262bdf3061bb41",
+        "secondsIncludingClosing": 1053.585,
+        "longest": 385.009
+      },
+      {
+        "milestone": 333,
+        "sha256": "619e0f0e367fa50f6ade151bd9d9a2e52bfdebb1999eeaab8d3a74d6929d47bb",
+        "secondsIncludingClosing": 366.84,
+        "longest": 189.54
+      },
+      {
+        "milestone": 334,
+        "sha256": "09951735010fe5cb20697b53af6029dd8c7540314e7e11e59ea6673922be4765",
+        "secondsIncludingClosing": 322.7,
+        "longest": 259.724
+      }
+    ]
+  },
+  "lawDisposition": {
+    "activation": "Global0 adopted M273; historical BelowThreshold retained. Positive pressure without response still distinguishes motive from Reason.",
+    "negativeHistory": "Activation-policy change -> new attempt -> permitted receipt -> acquired source at8; not a same-history probability comparison",
+    "otherDefaults": "0.85/SourceCoverage, Factored, MeanHistory/Residual, SeparateGoalPlan unchanged; no per-case pass selector."
+  },
+  "preservation": {
+    "frozenAgainstM251Base": [
+      "src/campaign2",
+      "src/campaign3",
+      "src/substrate",
+      "src/semanticBinding",
+      "src/observation",
+      "src/test/substitutionFixtures.ts",
+      "src/test/goalStrategyFixtures.ts"
+    ],
+    "unchangedMechanisms": [
+      "src/assembled/itemWorld.ts",
+      "src/assembled/itemProbe.ts",
+      "src/assembled/strategy.ts",
+      "src/assembled/priority.ts",
+      "src/assembled/receiptReasonSources.ts",
+      "src/assembled/rewardExperience.ts"
+    ],
+    "newTestPaths": [
+      "src/test/assembledAcquiredCarry.test.ts",
+      "src/test/assembledAlternativeCorrectionCarry.test.ts",
+      "src/test/assembledAlternativeOutcomeCarry.test.ts",
+      "src/test/assembledAlternativesCarry.test.ts",
+      "src/test/assembledCriterionCarry.test.ts",
+      "src/test/assembledGoalItemCarry.test.ts",
+      "src/test/assembledGoalRouteCarry.test.ts",
+      "src/test/assembledNeedCarry.test.ts",
+      "src/test/assembledPriorityCarry.test.ts",
+      "src/test/fixtures/assembledAlternativesCarry.ts"
+    ],
+    "archives": {
+      "files": 10,
+      "decodedMachineJsonBytes": 24083429,
+      "compressedBytes": 17062411,
+      "entries": [
+        {
+          "path": "docs/planning/ASSEMBLED_CHARACTER_M248_EVIDENCE.json",
+          "bytes": 1603504,
+          "sha256": "defa085a71c0f5049afa2bbafb1677a0f6a8f9c24721d8d6bc29a0e2543c8aa3",
+          "archive": {
+            "path": "evidence-archives/ASSEMBLED_CHARACTER_M248_EVIDENCE.json.gz",
+            "bytes": 1127696,
+            "sha256": "10969ca57f3345c22bfa30d6b2bcd19bd7ad74e60469f48c093c260fbe29ece5"
+          }
+        },
+        {
+          "path": "docs/planning/ASSEMBLED_CHARACTER_M267_EVIDENCE.json",
+          "bytes": 3521693,
+          "sha256": "f04b253b88c681a326211d93a530eb2c81e7eb81fb2384ca85d1e513037786d9",
+          "archive": {
+            "path": "evidence-archives/ASSEMBLED_CHARACTER_M267_EVIDENCE.json.gz",
+            "bytes": 2517695,
+            "sha256": "8337f5b270646ac4fe3a1284d76ccd9393d2b9fe1a9adc95bac02742cb7bb6a1"
+          }
+        },
+        {
+          "path": "docs/planning/ASSEMBLED_CHARACTER_M328_PRIORITY_EVIDENCE.json",
+          "bytes": 1622962,
+          "sha256": "eb53bda551cb90cced3c553342857def5d4662c284d8b4c3254dae96d789c27c",
+          "archive": {
+            "path": "evidence-archives/ASSEMBLED_CHARACTER_M328_PRIORITY_EVIDENCE.json.gz",
+            "bytes": 1143060,
+            "sha256": "6763148c6467efa85395ecc4cd8e30ecdac8eb3694208baa72ffc78ac13784a0"
+          }
+        },
+        {
+          "path": "docs/planning/ASSEMBLED_CHARACTER_M246_EVIDENCE.json",
+          "bytes": 2383671,
+          "sha256": "5d0259472c14e739cf5d0702ff40c6bc991df2ae339fc660ba7b5ee4d447cf4d",
+          "archive": {
+            "path": "evidence-archives/ASSEMBLED_CHARACTER_M246_EVIDENCE.json.gz",
+            "bytes": 1745868,
+            "sha256": "1514e4d53f406aeda5b01c9650f045ef88956d70768653b0280076f27accc948"
+          }
+        },
+        {
+          "path": "docs/planning/ASSEMBLED_CHARACTER_M329_ACQUIRED_EVIDENCE.json",
+          "bytes": 1836658,
+          "sha256": "18c4b616612c4a74a176cd11777a5d45fda7b1901af7f31886bb9f972e5553b5",
+          "archive": {
+            "path": "evidence-archives/ASSEMBLED_CHARACTER_M329_ACQUIRED_EVIDENCE.json.gz",
+            "bytes": 1328633,
+            "sha256": "cfb3d56968b76dd12a587efa29c7b1b72a6511adf4c94b12f8697c905b7ab98d"
+          }
+        },
+        {
+          "path": "docs/planning/ASSEMBLED_CHARACTER_M249_EVIDENCE.json",
+          "bytes": 2904611,
+          "sha256": "01c52c750cb4aada375b69685676c47622c1e695838dccf5b5fa222a997bf0af",
+          "archive": {
+            "path": "evidence-archives/ASSEMBLED_CHARACTER_M249_EVIDENCE.json.gz",
+            "bytes": 2060687,
+            "sha256": "c92e1c54342bc34fd8b3d372dbedd7e85ba1a399cec1f57df71c2a79cfaf3a35"
+          }
+        },
+        {
+          "path": "docs/planning/ASSEMBLED_CHARACTER_M330_ALTERNATIVES_EVIDENCE.json",
+          "bytes": 2935135,
+          "sha256": "4733e2c5b0cf590c671cfe944bc78354819a9f7d56f1427ab464695eec34b178",
+          "archive": {
+            "path": "evidence-archives/ASSEMBLED_CHARACTER_M330_ALTERNATIVES_EVIDENCE.json.gz",
+            "bytes": 2080050,
+            "sha256": "408c7bf1855d8735af2638c3817e408c6e46c77a97e0d810b437adfa6dfb7f80"
+          }
+        },
+        {
+          "path": "docs/planning/ASSEMBLED_CHARACTER_M250_EVIDENCE.json",
+          "bytes": 3618466,
+          "sha256": "b29499054a35412bd43b55fbfcf96ae1bc07e612472f754137d4534cba611055",
+          "archive": {
+            "path": "evidence-archives/ASSEMBLED_CHARACTER_M250_EVIDENCE.json.gz",
+            "bytes": 2516809,
+            "sha256": "22891dbd88e1e91a1e337eef10d7a14e00afd15edcbe48df00b8908f7f473c54"
+          }
+        },
+        {
+          "path": "docs/planning/ASSEMBLED_CHARACTER_M331_CORRECTIONS_EVIDENCE.json",
+          "bytes": 1367311,
+          "sha256": "d1516aff606d0c4f44a9651c199014c5ee8c550fc68e880915d7b8fe09a9a401",
+          "archive": {
+            "path": "evidence-archives/ASSEMBLED_CHARACTER_M331_CORRECTIONS_EVIDENCE.json.gz",
+            "bytes": 956957,
+            "sha256": "b4ee1ed4474c0cf28da1211b8135f7aeef0c1ad767b8f81f93b70715e22e3090"
+          }
+        },
+        {
+          "path": "docs/planning/ASSEMBLED_CHARACTER_M332_OUTCOME_EVIDENCE.json",
+          "bytes": 2289418,
+          "sha256": "a0580162138582815fa2e102690194d4abea7d3a0668bb1d1b746f4b28126781",
+          "archive": {
+            "path": "evidence-archives/ASSEMBLED_CHARACTER_M332_OUTCOME_EVIDENCE.json.gz",
+            "bytes": 1584956,
+            "sha256": "8db02678c1f3bbd6c71bc46ded90751f0b7ffa05dfeaa600a482598febd65435"
+          }
+        }
+      ],
+      "roundTrip": "Verified by the existing restoreOne at each package; unchanged raw/archive hashes re-bound here."
+    },
+    "sources": {
+      "docs/planning/ASSEMBLED_CHARACTER_M319_BODY_EVIDENCE.json": {
+        "bytes": 756604,
+        "sha256": "deaab2859c677cc715917583a1ddbf37b88d32968e08f59e0b0150d8ccee1c10"
+      },
+      "docs/planning/ASSEMBLED_CHARACTER_M327_NEED_EVIDENCE.json": {
+        "bytes": 404469,
+        "sha256": "11090ddcca2b9e6025b965e61fb4e078cc43c11705180a96ef86b11314609767"
+      },
+      "docs/planning/ASSEMBLED_CHARACTER_M328_PRIORITY_EVIDENCE.json": {
+        "bytes": 1622962,
+        "sha256": "eb53bda551cb90cced3c553342857def5d4662c284d8b4c3254dae96d789c27c"
+      },
+      "docs/planning/ASSEMBLED_CHARACTER_M329_ACQUIRED_EVIDENCE.json": {
+        "bytes": 1836658,
+        "sha256": "18c4b616612c4a74a176cd11777a5d45fda7b1901af7f31886bb9f972e5553b5"
+      },
+      "docs/planning/ASSEMBLED_CHARACTER_M330_ALTERNATIVES_EVIDENCE.json": {
+        "bytes": 2935135,
+        "sha256": "4733e2c5b0cf590c671cfe944bc78354819a9f7d56f1427ab464695eec34b178"
+      },
+      "docs/planning/ASSEMBLED_CHARACTER_M331_CORRECTIONS_EVIDENCE.json": {
+        "bytes": 1367311,
+        "sha256": "d1516aff606d0c4f44a9651c199014c5ee8c550fc68e880915d7b8fe09a9a401"
+      },
+      "docs/planning/ASSEMBLED_CHARACTER_M332_OUTCOME_EVIDENCE.json": {
+        "bytes": 2289418,
+        "sha256": "a0580162138582815fa2e102690194d4abea7d3a0668bb1d1b746f4b28126781"
+      },
+      "docs/planning/ASSEMBLED_CHARACTER_M333_ITEM_EVIDENCE.json": {
+        "bytes": 591076,
+        "sha256": "210f5651e4e7644246ed833c20780da399ed50571dd3b89efb018c493995d31b"
+      },
+      "docs/planning/ASSEMBLED_CHARACTER_M333_CRITERION_EVIDENCE.json": {
+        "bytes": 214172,
+        "sha256": "bea8e7919f204609db784e711255c3dfec31e08f2ad909669e2d60eafe466aee"
+      },
+      "docs/planning/ASSEMBLED_CHARACTER_M334_ROUTE_EVIDENCE.json": {
+        "bytes": 822696,
+        "sha256": "71ac8971932c11bff15a27bf3f89ff3d33cdfad71fd5d8d659fe278e0dd68812"
+      },
+      "docs/planning/ASSEMBLED_CHARACTER_M251_EVIDENCE.json": {
+        "bytes": 23317,
+        "sha256": "f01509d9040c2c948926038f7aa732fcfe71f70daaa33fe30190e2ef83fca740"
+      },
+      "docs/planning/ASSEMBLED_CHARACTER_M241_EVIDENCE.json": {
+        "bytes": 635098,
+        "sha256": "15614ec86c30292eccedccbe268d163aeeba2173bafe278727a35cea13a2bc4f"
+      },
+      "docs/planning/ASSEMBLED_CHARACTER_M243_EVIDENCE.json": {
+        "bytes": 212319,
+        "sha256": "74d76cc7a2ed9f832246af6692e249cabe413a94b3b5770270b459e195bcd87e"
+      },
+      "docs/planning/ASSEMBLED_CHARACTER_M242_EVIDENCE.json": {
+        "bytes": 880230,
+        "sha256": "f7e2ae053ebf389c9c7c36d120838457a890859ac56382ab5e68a45b08579dc2"
+      },
+      "docs/planning/ASSEMBLED_CHARACTER_M249_EVIDENCE.json": {
+        "bytes": 2904611,
+        "sha256": "01c52c750cb4aada375b69685676c47622c1e695838dccf5b5fa222a997bf0af"
+      },
+      "docs/planning/ASSEMBLED_CHARACTER_M250_EVIDENCE.json": {
+        "bytes": 3618466,
+        "sha256": "b29499054a35412bd43b55fbfcf96ae1bc07e612472f754137d4534cba611055"
+      }
+    }
+  },
+  "denominator": {
+    "members": 21,
+    "families": 15,
+    "clauses": 132,
+    "E": 88,
+    "P": 21,
+    "N": 10,
+    "U": 13,
+    "acceptedFamilies": 9
+  },
+  "obligations": {
+    "active": 0,
+    "conditional": 18,
+    "unowned": 0,
+    "closed": 4
+  },
+  "runtimeExperiments": false,
+  "limits": "Pinned six distinctions only; no physiology ontology/option discovery/general peer/UI/whole-character/final whole-candidate acceptance."
+}

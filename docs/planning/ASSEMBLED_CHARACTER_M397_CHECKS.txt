@@ -1,0 +1,240 @@
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+src/assembled/selfBelief.ts(49,44): error TS2345: Argument of type 'number' is not assignable to parameter of type 'RecordSchema'.
+src/assembled/selfBelief.ts(49,215): error TS2345: Argument of type 'number' is not assignable to parameter of type 'RecordSchema'.
+
+EXIT 2; 25.715s
+
+COMMAND npx vitest run src/test/assembledSelfMotivation.test.ts -t "identity397 native positive"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledSelfMotivation.test.ts', '-t', 'identity397 native positive']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledSelfMotivation.test.ts (34 tests | 1 failed | 33 skipped) 2782ms
+   × identity397 native positive 2781ms
+     → communication declaration
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledSelfMotivation.test.ts > identity397 native positive
+SchedulerContractError: communication declaration
+ ❯ Module.invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ require src/assembled/communication.ts:21:44
+ ❯ Module.compileCommunication src/assembled/communication.ts:23:86
+ ❯ Module.compileCharacterModel src/assembled/model.ts:396:43
+ ❯ Module.prepareCharacterModel src/assembled/character.ts:28:110
+ ❯ Module.start src/test/fixtures/assembledGeneralHabit.ts:36:218
+ ❯ src/test/assembledSelfMotivation.test.ts:39:10
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 33 skipped (34)
+   Start at  14:03:12
+   Duration  68.87s (transform 3.71s, setup 0ms, collect 65.63s, tests 2.78s, environment 0ms, prepare 134ms)
+
+
+EXIT 1; 69.429s
+
+REPAIR before rerun: use existing person topic in four-field learned disclosure declaration (not a malformed three-field declaration); extended time-domain constant corrected; safe trace filtering guards list shape. No law or contrast change.
+
+COMMAND npx vitest run src/test/assembledSelfMotivation.test.ts -t "identity397 native positive"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledSelfMotivation.test.ts', '-t', 'identity397 native positive']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledSelfMotivation.test.ts (34 tests | 33 skipped) 43399ms
+   ✓ identity397 native positive 43398ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 33 skipped (34)
+   Start at  14:05:17
+   Duration  110.95s (transform 3.65s, setup 0ms, collect 67.10s, tests 43.40s, environment 0ms, prepare 130ms)
+
+
+EXIT 0; 111.486s
+
+COMMAND npx vitest run src/test/assembledSelfMotivation.test.ts -t "identity397 native (negative|inactive|unknown|hidden|pressure|trivial)|identity397 consumer gate"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledSelfMotivation.test.ts', '-t', 'identity397 native (negative|inactive|unknown|hidden|pressure|trivial)|identity397 consumer gate']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledSelfMotivation.test.ts (34 tests | 27 skipped) 242037ms
+   ✓ identity397 native negative 43761ms
+   ✓ identity397 native inactive 41520ms
+   ✓ identity397 native unknown 41075ms
+   ✓ identity397 native hidden 41000ms
+   ✓ identity397 native pressure 36389ms
+   ✓ identity397 native trivial 36466ms
+   ✓ identity397 consumer gate 1825ms
+
+ Test Files  1 passed (1)
+      Tests  7 passed | 27 skipped (34)
+   Start at  14:07:20
+   Duration  308.58s (transform 3.64s, setup 0ms, collect 66.08s, tests 242.04s, environment 0ms, prepare 119ms)
+
+
+EXIT 0; 309.108s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+src/test/assembledSelfMotivation.test.ts(57,144): error TS2339: Property 'kind' does not exist on type 'CanonicalValue'.
+  Property 'kind' does not exist on type 'false'.
+
+EXIT 2; 25.353s
+
+REPAIR: narrow one local trace projection before reading kind; test-only TypeScript correction, no assertion change.
+
+COMMAND npx vitest run src/test/assembledSelfMotivation.test.ts -t "identity397 preservation|identity397 original Mean|identity397 old declaration carry"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledSelfMotivation.test.ts', '-t', 'identity397 preservation|identity397 original Mean|identity397 old declaration carry']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledSelfMotivation.test.ts (36 tests | 33 skipped) 147405ms
+   ✓ identity397 preservation 99026ms
+   ✓ identity397 original Mean and isolation 343ms
+   ✓ identity397 old declaration carry 48035ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 33 skipped (36)
+   Start at  14:14:00
+   Duration  213.19s (transform 3.65s, setup 0ms, collect 65.32s, tests 147.41s, environment 0ms, prepare 126ms)
+
+
+EXIT 0; 213.723s
+
+COMMAND npx vitest run src/test/assembledSelfMotivation.test.ts -t "identity397 cohort [0-3] "
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledSelfMotivation.test.ts', '-t', 'identity397 cohort [0-3] ']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledSelfMotivation.test.ts (53 tests | 2 failed | 45 skipped) 312542ms
+   ✓ identity397 cohort 0 full 44980ms
+   ✓ identity397 cohort 0 partial 42542ms
+   ✓ identity397 cohort 1 full 42728ms
+   ✓ identity397 cohort 1 partial 42318ms
+   × identity397 cohort 2 full 27469ms
+     → reason descriptions: priority source strength association
+   ✓ identity397 cohort 2 partial 42602ms
+   × identity397 cohort 3 full 27214ms
+     → reason descriptions: priority source strength association
+   ✓ identity397 cohort 3 partial 42687ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledSelfMotivation.test.ts > identity397 cohort 2 full
+ FAIL  src/test/assembledSelfMotivation.test.ts > identity397 cohort 3 full
+SchedulerContractError: reason descriptions: priority source strength association
+ ❯ Module.invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ reject src/assembled/reasons.ts:32:32
+ ❯ src/assembled/reasons.ts:138:38
+ ❯ Module.prioritySourceBasis src/assembled/reasons.ts:134:39
+ ❯ Object.execute src/assembled/execution.ts:292:205
+ ❯ src/assembled/runtime.ts:307:33
+ ❯ DeterministicScheduler.#settleNextInstant src/substrate/scheduler.ts:373:26
+ ❯ Object.settleNextInstant src/assembled/character.ts:45:66
+ ❯ finish src/test/assembledSelfMotivation.test.ts:37:71
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 6 passed | 45 skipped (53)
+   Start at  14:17:54
+   Duration  381.40s (transform 3.70s, setup 0ms, collect 68.37s, tests 312.54s, environment 0ms, prepare 129ms)
+
+
+EXIT 1; 381.944s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.012s
+
+COMMAND npm run check:boundaries
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.05s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: CURRENT obligation counts are stale
+    at file:///C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/scripts/check-research-obligations.mjs:75:1
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.20.0
+
+EXIT 1; 3.891s
+
+COMMAND npm run check:git-size
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.78s
+
+REPAIR: CURRENT now explicitly records the two activated research obligations; checker requires the literal current count.
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: CURRENT obligation counts are stale
+    at file:///C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/scripts/check-research-obligations.mjs:75:1
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.20.0
+
+EXIT 1; 3.741s

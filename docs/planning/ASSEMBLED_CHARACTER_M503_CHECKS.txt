@@ -1,0 +1,303 @@
+
+COMMAND npx tsc -b --pretty false
+ARGV ['node', 'node_modules/typescript/bin/tsc', '-b', '--pretty', 'false']
+ENV CHARACTER_MEMORY_PACKAGE=M503
+
+EXIT 0; 28.373s
+
+COMMAND npx vitest run src/test/assembledDefiningFinalReplay.test.ts -t "^definingCurrent (48|49) " --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledDefiningFinalReplay.test.ts', '-t', '^definingCurrent (48|49) ', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+ENV CHARACTER_MEMORY_PACKAGE=M503
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":54,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+CURRENT DEFINING case48 historical PASS {"kind":"DoesNotQualify","reason":"SameDistance"}; actual early3 and16 consumed.
+CURRENT DEFINING case48 retention/current PASS {"retained":[15],"current":{"kind":"DoesNotQualify","reason":"SameDistance"}}
+CURRENT DEFINING CASE PASS {"index":48,"historical":{"kind":"DoesNotQualify","reason":"SameDistance"},"current":{"kind":"DoesNotQualify","reason":"SameDistance"},"retained":[15],"selected":[15],"elapsedMs":181617}
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":54,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+ ✓ src/test/assembledDefiningFinalReplay.test.ts > definingCurrent 48 Wide SignificanceFirst 181611ms
+CURRENT DEFINING case49 historical PASS {"kind":"DoesNotQualify","reason":"SameDistance"}; actual early3 and16 consumed.
+CURRENT DEFINING case49 retention/current PASS {"retained":[],"current":{"kind":"DoesNotQualify","reason":"SameDistance"}}
+CURRENT DEFINING CASE PASS {"index":49,"historical":{"kind":"DoesNotQualify","reason":"SameDistance"},"current":{"kind":"DoesNotQualify","reason":"SameDistance"},"retained":[],"selected":[],"elapsedMs":132109}
+ ✓ src/test/assembledDefiningFinalReplay.test.ts > definingCurrent 49 Wide SignificanceFirst 132105ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 82 skipped (84)
+   Start at  17:29:49
+   Duration  380.70s (transform 3.54s, setup 0ms, collect 66.60s, tests 313.72s, environment 0ms, prepare 95ms)
+
+
+EXIT 0; 381.225s
+
+COMMAND npx vitest run src/test/assembledDefiningFinalReplay.test.ts -t "^definingCurrent (50|51) " --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledDefiningFinalReplay.test.ts', '-t', '^definingCurrent (50|51) ', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+ENV CHARACTER_MEMORY_PACKAGE=M503
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":54,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+CURRENT DEFINING case50 historical PASS {"kind":"DoesNotQualify","reason":"SameDistance"}; actual early3 and16 consumed.
+CURRENT DEFINING case50 retention/current PASS {"retained":[2,3,6,7,10,11,14,15],"current":{"kind":"DoesNotQualify","reason":"SameDistance"}}
+CURRENT DEFINING CASE PASS {"index":50,"historical":{"kind":"DoesNotQualify","reason":"SameDistance"},"current":{"kind":"DoesNotQualify","reason":"SameDistance"},"retained":[2,3,6,7,10,11,14,15],"selected":[15],"elapsedMs":183938}
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":54,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+ ✓ src/test/assembledDefiningFinalReplay.test.ts > definingCurrent 50 Wide SignificanceFirst 183935ms
+CURRENT DEFINING case51 historical PASS {"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"}; actual early3 and16 consumed.
+CURRENT DEFINING case51 retention/current PASS {"retained":[15],"current":{"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"}}
+CURRENT DEFINING CASE PASS {"index":51,"historical":{"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"},"current":{"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"},"retained":[15],"selected":[15],"elapsedMs":129200}
+ ✓ src/test/assembledDefiningFinalReplay.test.ts > definingCurrent 51 Absent SignificanceFirst 129198ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 82 skipped (84)
+   Start at  17:36:11
+   Duration  379.62s (transform 3.54s, setup 0ms, collect 66.13s, tests 313.13s, environment 0ms, prepare 96ms)
+
+
+EXIT 0; 380.160s
+
+COMMAND npx vitest run src/test/assembledDefiningFinalReplay.test.ts -t "^definingCurrent (52|53) " --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledDefiningFinalReplay.test.ts', '-t', '^definingCurrent (52|53) ', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+ENV CHARACTER_MEMORY_PACKAGE=M503
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":54,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+CURRENT DEFINING case52 historical PASS {"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"}; actual early3 and16 consumed.
+CURRENT DEFINING case52 retention/current PASS {"retained":[15],"current":{"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"}}
+CURRENT DEFINING CASE PASS {"index":52,"historical":{"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"},"current":{"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"},"retained":[15],"selected":[15],"elapsedMs":143408}
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":54,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+ ✓ src/test/assembledDefiningFinalReplay.test.ts > definingCurrent 52 Absent SharedProtection 143406ms
+CURRENT DEFINING case53 historical PASS {"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"}; actual early3 and16 consumed.
+CURRENT DEFINING case53 retention/current PASS {"retained":[15],"current":{"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"}}
+CURRENT DEFINING CASE PASS {"index":53,"historical":{"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"},"current":{"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"},"retained":[15],"selected":[15],"elapsedMs":141778}
+ ✓ src/test/assembledDefiningFinalReplay.test.ts > definingCurrent 53 Absent UseOnly 141774ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 82 skipped (84)
+   Start at  17:42:31
+   Duration  352.47s (transform 3.53s, setup 0ms, collect 66.93s, tests 285.18s, environment 0ms, prepare 95ms)
+
+
+EXIT 0; 352.995s
+
+COMMAND npx vitest run src/test/assembledDefiningFinalReplay.test.ts -t "^definingCurrent (54|55) " --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledDefiningFinalReplay.test.ts', '-t', '^definingCurrent (54|55) ', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+ENV CHARACTER_MEMORY_PACKAGE=M503
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":54,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+CURRENT DEFINING case54 historical PASS {"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"}; actual early3 and16 consumed.
+CURRENT DEFINING case54 retention/current PASS {"retained":[15],"current":{"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"}}
+CURRENT DEFINING CASE PASS {"index":54,"historical":{"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"},"current":{"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"},"retained":[15],"selected":[15],"elapsedMs":144143}
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":54,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+ ✓ src/test/assembledDefiningFinalReplay.test.ts > definingCurrent 54 Absent AgeOnly 144143ms
+CURRENT DEFINING case55 historical PASS {"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"}; actual early3 and16 consumed.
+CURRENT DEFINING case55 retention/current PASS {"retained":[15],"current":{"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"}}
+CURRENT DEFINING CASE PASS {"index":55,"historical":{"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"},"current":{"kind":"QualificationUnavailable","reason":"AssessmentUnavailable","cause":"Absent"},"retained":[15],"selected":[15],"elapsedMs":176374}
+ ✓ src/test/assembledDefiningFinalReplay.test.ts > definingCurrent 55 Absent SignificanceFirst 176370ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 82 skipped (84)
+   Start at  17:48:24
+   Duration  388.24s (transform 3.51s, setup 0ms, collect 67.35s, tests 320.51s, environment 0ms, prepare 94ms)
+
+
+EXIT 0; 388.758s
+
+COMMAND git diff --stat c19cc9ce -- src docs/formal reference
+ARGV ['git', 'diff', '--stat', 'c19cc9ce', '--', 'src', 'docs/formal', 'reference']
+
+EXIT 0; 0.032s
+
+COMMAND git status --short
+ARGV ['git', 'status', '--short']
+?? docs/planning/ASSEMBLED_CHARACTER_M503_CASES.json
+?? docs/planning/ASSEMBLED_CHARACTER_M503_CHECKS.txt
+
+EXIT 0; 0.107s
+
+COMMAND npm run check:boundaries
+ARGV ['npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.335s
+
+COMMAND npm run evidence:verify
+ARGV ['npm', 'run', 'evidence:verify']
+
+> characterlab@0.1.0 evidence:verify
+> node scripts/restore-evidence.mjs --verify
+
+already verified: docs/planning/campaign3-history-universe-rev1/units.jsonl
+already verified: docs/planning/campaign3-history-universe-rev1/occurrences.jsonl
+already verified: docs/planning/BIOLOGICAL_SYSTEM_RESULT_REV1.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M261_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M268_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M325_REWARD_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M248_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M267_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M328_PRIORITY_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M246_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M329_ACQUIRED_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M249_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M330_ALTERNATIVES_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M250_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M331_CORRECTIONS_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M332_OUTCOME_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M253_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M336_CONFIDENCE_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M254_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M337_CAUSAL_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M255_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M338_EXPECTATION_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M263_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M269_WORKSPACE_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M341_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M269_INTENTION_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M342_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M275_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M344_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M274_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M278_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M346_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M277_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M279_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M347_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M280_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M348_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M281_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M349_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M285_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M351_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M286_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M352_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M353_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M287_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M354_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M357_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M358_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M359_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M360_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M361_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M362_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M293_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M364_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M365_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M366_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M289_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M290_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M367_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M291_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M368_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M371_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M372_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M375_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M376_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M377_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M378_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M379_ORIGINAL.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M380_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M381_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M382_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M383_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M384_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M386_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M387_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M389_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M390_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M391_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M392_OBSERVERS.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M393_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M394_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M395_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M396_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M398_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M403_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M404_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M405_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M406_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M407_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M408_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M409_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M410_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M411_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M412_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M413_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M414_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M415_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M416_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M417_ORIGINAL.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M418_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M419_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M420_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M421_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M435_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M439_CONFIDENCE_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M447_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M448_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M449_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M450_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M451_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M452_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M454_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M455_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M456_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M457_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M459_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M461_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M462_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M463_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M464_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M465_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M466_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M467_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M468_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M471_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M472_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M473_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M474_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M475_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M477_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M478_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M479_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M480_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M481_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M482_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M484_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M485_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M489_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M490_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M491_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M492_EVIDENCE.json
+
+EXIT 0; 6.845s
+
+COMMAND npm run check:research
+ARGV ['npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4561}
+
+EXIT 0; 3.404s
+
+COMMAND git diff --cached --check
+ARGV ['git', 'diff', '--cached', '--check']
+
+EXIT 0; 0.051s
+
+COMMAND npm run check:git-size
+ARGV ['npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.732s

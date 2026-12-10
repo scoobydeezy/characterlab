@@ -1,0 +1,178 @@
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCostlyRewardOriginal.test.ts", "-t", "^costly original50 group 0$", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+costly original 1 main MeanHistory 0
+costly original 2 main MeanHistory 1
+costly original 3 main MeanHistory 2
+costly original 4 main MeanHistory 3
+costly original 5 main MeanHistory 4
+costly original 6 main MeanHistory 5
+costly original 7 main MeanHistory 6
+costly original 8 main MeanHistory 7
+costly original 9 noLoad MeanHistory 0
+costly original 10 noLoad MeanHistory 1
+ ✓ src/test/assembledCostlyRewardOriginal.test.ts (6 tests | 5 skipped) 90635ms
+   ✓ costly original50 group 0 90635ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 5 skipped (6)
+   Start at  21:59:09
+   Duration  92.08s (transform 742ms, setup 0ms, collect 1.13s, tests 90.64s, environment 0ms, prepare 97ms)
+
+
+EXIT 0; 92.575s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCostlyRewardOriginal.test.ts", "-t", "^costly original50 group [1-4]$|^costly original50 complete$", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+costly original 11 noLoad MeanHistory 2
+costly original 12 noLoad MeanHistory 3
+costly original 13 noLoad MeanHistory 4
+costly original 14 noLoad MeanHistory 5
+costly original 15 noLoad MeanHistory 6
+costly original 16 noLoad MeanHistory 7
+costly original 17 withheld MeanHistory 0
+costly original 18 withheld MeanHistory 1
+costly original 19 withheld MeanHistory 2
+costly original 20 withheld MeanHistory 3
+costly original 21 withheld MeanHistory 4
+costly original 22 withheld MeanHistory 5
+costly original 23 withheld MeanHistory 6
+costly original 24 withheld MeanHistory 7
+costly original 25 unseen MeanHistory 7
+costly original 26 otherCue MeanHistory 7
+costly original 27 unavailable MeanHistory 7
+costly original 28 noGoal MeanHistory 7
+costly original 29 noBenefit MeanHistory 7
+costly original 30 harmless MeanHistory 7
+costly original 31 failed MeanHistory 7
+costly original 32 trueReports MeanHistory 7
+costly original 33 falseReports MeanHistory 7
+costly original 34 hiddenDenied MeanHistory 7
+costly original 35 main LatestHistory 7
+costly original 36 noLoad LatestHistory 7
+costly original 37 withheld LatestHistory 7
+costly original 38 main BeliefAccess 7
+costly original 39 noLoad BeliefAccess 7
+costly original 40 withheld BeliefAccess 7
+costly original 41 otherCue BeliefAccess 7
+costly original 42 main NoControl 7
+costly original 43 noLoad NoControl 7
+costly original 44 withheld NoControl 7
+costly original 45 main NoLearning 7
+costly original 46 noLoad NoLearning 7
+costly original 47 withheld NoLearning 7
+costly original 48 main RewardOnly 7
+costly original 49 noLoad RewardOnly 7
+costly original 50 withheld RewardOnly 7
+ ✓ src/test/assembledCostlyRewardOriginal.test.ts (6 tests | 1 skipped) 340124ms
+   ✓ costly original50 group 1 83911ms
+   ✓ costly original50 group 2 81105ms
+   ✓ costly original50 group 3 95260ms
+   ✓ costly original50 group 4 79831ms
+
+ Test Files  1 passed (1)
+      Tests  5 passed | 1 skipped (6)
+   Start at  22:01:12
+   Duration  341.61s (transform 761ms, setup 0ms, collect 1.15s, tests 340.12s, environment 0ms, prepare 99ms)
+
+
+EXIT 0; 342.098s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCostlyReward.test.ts", "-t", "^costly379 boundary restore (8|11)$|^costly379 actual harm and ordering records$", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledCostlyReward.test.ts (35 tests | 1 failed | 32 skipped) 365600ms
+   ✓ costly379 boundary restore 8 180608ms
+   ✓ costly379 boundary restore 11 178604ms
+   × costly379 actual harm and ordering records 6386ms
+     → requires list
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledCostlyReward.test.ts > costly379 actual harm and ordering records
+SchedulerContractError: requires list
+ ❯ invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ Module.dataItems src/campaign2/canonicalData.ts:23:50
+ ❯ src/test/assembledCostlyReward.test.ts:102:32
+ ❯ src/test/assembledCostlyReward.test.ts:102:21
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 2 passed | 32 skipped (35)
+   Start at  22:07:26
+   Duration  429.88s (transform 3.49s, setup 0ms, collect 63.87s, tests 365.60s, environment 0ms, prepare 100ms)
+
+
+EXIT 1; 430.410s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCostlyReward.test.ts", "-t", "^costly379 boundary restore 16$|^costly379 rollback and snapshot isolation$|^costly379 actual harm and ordering records$", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledCostlyReward.test.ts (35 tests | 32 skipped) 346779ms
+   ✓ costly379 boundary restore 16 183452ms
+   ✓ costly379 rollback and snapshot isolation 157026ms
+   ✓ costly379 actual harm and ordering records 6299ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 32 skipped (35)
+   Start at  22:16:52
+   Duration  410.27s (transform 3.48s, setup 0ms, collect 63.07s, tests 346.78s, environment 0ms, prepare 101ms)
+
+
+EXIT 0; 410.794s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCostlyReward.test.ts", "-t", "^costly379 old reward branch every prefix$", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledCostlyReward.test.ts (35 tests | 34 skipped) 135436ms
+   ✓ costly379 old reward branch every prefix 135435ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 34 skipped (35)
+   Start at  22:24:46
+   Duration  200.56s (transform 3.52s, setup 0ms, collect 64.77s, tests 135.44s, environment 0ms, prepare 97ms)
+
+
+EXIT 0; 201.084s
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.696s
+
+Preservation/integrity PASS; archives added=['evidence-archives/ASSEMBLED_CHARACTER_M379_ORIGINAL.json.gz']
+EXIT 0; 0.260s
+
+$ node scripts/check-reference-boundary.mjs
+Reference boundary check passed.
+
+EXIT 0; 3.516s
+
+$ node scripts/check-research-obligations.mjs
+PASS: research obligation references and dispositions {"active":2,"conditional":16,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.379s
+
+$ git diff --cached --check
+
+EXIT 0; 0.042s
+
+$ node scripts/check-git-file-sizes.mjs
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.332s
+
+PASS types/behavior, preservation, boundaries/research and staged checks. Verification 1509.186s +30s closing = 1539.186s/1800; longest 430.410s/600.

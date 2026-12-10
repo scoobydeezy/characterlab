@@ -1,0 +1,99 @@
+{
+  "candidate": "0.186",
+  "plan": "df3f235e",
+  "integrity": [
+    {
+      "milestone": "M555",
+      "tests": 15,
+      "laterPassedAfterFailure": [],
+      "commands": 12,
+      "retainedFailures": 0,
+      "log": "627b34ff3fb540fcb151ebd86fd1987106f0ca168b6574180492596d05898c22",
+      "correspondence555": {
+        "file": "ASSEMBLED_CHARACTER_M555_EVIDENCE.json",
+        "bytes": 1404271,
+        "sha256": "68421de8fa995b95ad5fc88a99d6c2cded6246142db2b10c0b2d0c059adf8aed"
+      }
+    },
+    {
+      "milestone": "M556",
+      "tests": 7,
+      "laterPassedAfterFailure": [],
+      "commands": 12,
+      "retainedFailures": 0,
+      "log": "4998c145db91b5d756db2aceeb2ea3e13c3ad2be4c88b561249c58f346007959",
+      "publicSuites": {
+        "files": 4,
+        "tests": 127
+      },
+      "correspondence556": {
+        "file": "ASSEMBLED_CHARACTER_M556_EVIDENCE.json",
+        "bytes": 739721,
+        "sha256": "2ecd4ded18b55f31cd777d096ea842aee7af3e9ccb72f48453410a82f4995924"
+      },
+      "correspondence556original": {
+        "file": "ASSEMBLED_CHARACTER_M556_ORIGINAL.json",
+        "bytes": 3037034,
+        "sha256": "9ad53ac91d011fb7d2d7d5f5ba7f93972234d6feed32d915fc0cadcbdbf67bcf"
+      }
+    },
+    {
+      "milestone": "M557",
+      "tests": 12,
+      "laterPassedAfterFailure": [],
+      "commands": 12,
+      "retainedFailures": 0,
+      "log": "02143f4d0175c4bb63fd6d9bbd547ac82f59371e92115232cf0f711e136bec9b",
+      "correspondence557": {
+        "file": "ASSEMBLED_CHARACTER_M557_EVIDENCE.json",
+        "bytes": 1284625,
+        "sha256": "b35cc8312eee73cae54c74fbb4a88f1420badf9ddca290382dc553b08bf83673"
+      }
+    }
+  ],
+  "correspondence": {
+    "M555": {
+      "records": 15,
+      "blocks": 26,
+      "saves": 8,
+      "rows": 2920,
+      "terminal": 6,
+      "historicalExcluded": 0,
+      "retained": 0
+    },
+    "M556": {
+      "records": 4,
+      "blocks": 14,
+      "saves": 4,
+      "rows": 1860,
+      "terminal": 0,
+      "historicalExcluded": 4,
+      "retained": 0
+    },
+    "M557": {
+      "records": 14,
+      "blocks": 57,
+      "saves": 4,
+      "rows": 1616,
+      "terminal": 7,
+      "historicalExcluded": 0,
+      "retained": 0
+    },
+    "M556_ORIGINAL": {
+      "records": 3,
+      "blocks": 677
+    }
+  },
+  "clauses": {
+    "12.13-1 truthful disclosure": "M557 (M418 purpose truth and disclose: learned favorable consequence, live reasons, recipient receives true)",
+    "12.13-2 concealment": "M557 (M418 purpose withhold: governed non-speaking action, no assertion, empty recipient histories)",
+    "12.13-3 lying": "M557 (M418 purpose contrary and contested), M555 (M416 control unknown) and M556 (M417 original lying, known-false controls)",
+    "12.13-4 failed attempted lie": "M555 (M416 affect failed and control failed: intent survives, no semantic evidence) and M556 (original intent-as-delivery alternatives)",
+    "12.13-5 reassurance while distressed": "M555 (M416 affect reassurance: actual shared U, false reassuring statement)",
+    "12.13-6 accidental leakage": "M555 (M416 review cue independent of topic) and M557 (M418 display positive, zero, disabled, denied)",
+    "12.13-7 misunderstood explanation": "M555 (M416 native contrary conventions, control noContext) and M556 (M417 native correction, original interpretation)",
+    "12.13-8 different observer evidence": "M555 (M416 separate semantic/cue access) and M557 (M418 display denied leaves the other cue intact)",
+    "12.13-9 later belief without private access": "M556 (M417 native correction false/true: probes 0,1/2 -> 1/3,2/3; hidden source identical) and M555 (M416 ports and captured liveness, control hidden)"
+  },
+  "retainedFailures": 0
+}

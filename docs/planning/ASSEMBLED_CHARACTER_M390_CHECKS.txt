@@ -1,0 +1,117 @@
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 24.334s
+
+COMMAND npx vitest run src/test/assembledPersonInferenceRich.test.ts -t "person390 native" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledPersonInferenceRich.test.ts', '-t', 'person390 native', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+
+EXIT 1; 153.525s
+
+COMMAND npx vitest run src/test/assembledPersonInferenceRich.test.ts -t "person390 native" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledPersonInferenceRich.test.ts', '-t', 'person390 native', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+
+EXIT 1; 150.187s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+src/test/assembledPersonInferenceRich.test.ts(53,35): error TS2345: Argument of type '{ dueAt: bigint; payload: CanonicalValue; }[]' is not assignable to parameter of type 'readonly Pick<ScheduledEvent, "dueAt" | "payload">[]'.
+  Type '{ dueAt: bigint; payload: CanonicalValue; }' is not assignable to type 'Pick<ScheduledEvent, "dueAt" | "payload">'.
+    Types of property 'dueAt' are incompatible.
+      Type 'bigint' is not assignable to type 'SimInstant'.
+        Type 'bigint' is not assignable to type '{ readonly [instantBrand]: true; }'.
+
+EXIT 2; 24.877s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 24.536s
+
+COMMAND npx vitest run src/test/assembledPersonInferenceRich.test.ts -t "person390 native" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledPersonInferenceRich.test.ts', '-t', 'person390 native', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledPersonInferenceRich.test.ts (15 tests | 7 skipped) 264077ms
+   ✓ person390 native fear 34588ms
+   ✓ person390 native goal 33894ms
+   ✓ person390 native mirror 32249ms
+   ✓ person390 native hub 32214ms
+   ✓ person390 native hearsay 33967ms
+   ✓ person390 native denied 32266ms
+   ✓ person390 native hiddenTrue 32488ms
+   ✓ person390 native hiddenFalse 32410ms
+
+ Test Files  1 passed (1)
+      Tests  8 passed | 7 skipped (15)
+   Start at  08:21:59
+   Duration  329.34s (transform 3.47s, setup 0ms, collect 64.93s, tests 264.08s, environment 0ms, prepare 99ms)
+
+
+EXIT 0; 329.857s
+
+COMMAND npx vitest run src/test/assembledPersonInferenceRich.test.ts src/test/assembledPersonInferenceCorrespondence.test.ts src/test/assembledPersonInferenceCarry.test.ts -t "person390 (privacy|persistence|receiving|finite|predecessor)" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledPersonInferenceRich.test.ts', 'src/test/assembledPersonInferenceCorrespondence.test.ts', 'src/test/assembledPersonInferenceCarry.test.ts', '-t', 'person390 (privacy|persistence|receiving|finite|predecessor)', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledPersonInferenceRich.test.ts (16 tests | 13 skipped) 70999ms
+   ✓ person390 persistence rollback admission 64294ms
+   ✓ person390 receiving exactness 6682ms
+ ✓ src/test/assembledPersonInferenceCorrespondence.test.ts (1 test) 177ms
+ ✓ src/test/assembledPersonInferenceCarry.test.ts (6 tests | 5 skipped) 32410ms
+   ✓ person390 predecessor carry 32409ms
+
+ Test Files  3 passed (3)
+      Tests  5 passed | 18 skipped (23)
+   Start at  08:27:49
+   Duration  228.98s (transform 3.59s, setup 0ms, collect 124.50s, tests 103.59s, environment 0ms, prepare 283ms)
+
+
+EXIT 0; 229.494s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 24.684s
+
+Preservation: {"blobs": 78, "decodedBytes": 71644163, "archives": [{"path": "docs/planning/ASSEMBLED_CHARACTER_M389_EVIDENCE.json", "bytes": 3105390, "sha256": "20ae1929ade3d2947b5e3d25e7c95ff1648f4a358bc2b5404cee79536844ca6e", "archive": {"path": "evidence-archives/ASSEMBLED_CHARACTER_M389_EVIDENCE.json.gz", "bytes": 2365345, "sha256": "b44931618d9bc56e2e5b757fe1e63b4b57e1681f0242de53ab181dd9da5bea8c"}}, {"path": "docs/planning/ASSEMBLED_CHARACTER_M390_EVIDENCE.json", "bytes": 3709515, "sha256": "e12b3ecee3be85c62c00a5331f320448d4fe254b5c7b7d23fd438403d7edc81a", "archive": {"path": "evidence-archives/ASSEMBLED_CHARACTER_M390_EVIDENCE.json.gz", "bytes": 2785342, "sha256": "e538ed6fb2e7f71fb6be579a87f54067621bf95f3b1b1313666bcd0e2c04d449"}}], "evidenceFiles": 5, "evidenceBytes": 3853936}
+EXIT 0; 0.439s
+
+COMMAND npm run check:boundaries
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 3.968s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4448}
+
+EXIT 0; 3.854s
+
+COMMAND npm run check:git-size
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.76s

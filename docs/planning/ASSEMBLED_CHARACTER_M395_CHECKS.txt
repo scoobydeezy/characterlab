@@ -1,0 +1,167 @@
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.289s
+
+COMMAND npx vitest run src/test/assembledRelationshipValence.test.ts -t "relationship395 native neutral$" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledRelationshipValence.test.ts', '-t', 'relationship395 native neutral$', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledRelationshipValence.test.ts (19 tests | 1 failed | 18 skipped) 91117ms
+   × relationship395 native neutral 91116ms
+     → familiar despite outcome value: expected false to be true // Object.is equality
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledRelationshipValence.test.ts > relationship395 native neutral
+AssertionError: familiar despite outcome value: expected false to be true // Object.is equality
+
+- Expected
++ Received
+
+- true
++ false
+
+ ❯ src/test/assembledRelationshipValence.test.ts:57:318
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 18 skipped (19)
+   Start at  12:30:43
+   Duration  157.08s (transform 3.75s, setup 0ms, collect 65.60s, tests 91.12s, environment 0ms, prepare 104ms)
+
+
+EXIT 1; 157.632s
+
+COMMAND npx vitest run src/test/assembledRelationshipValence.test.ts -t "relationship395 native neutral$" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledRelationshipValence.test.ts', '-t', 'relationship395 native neutral$', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledRelationshipValence.test.ts (19 tests | 1 failed | 18 skipped) 4539ms
+   × relationship395 native neutral 4538ms
+     → claimAppearance is not defined
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledRelationshipValence.test.ts > relationship395 native neutral
+SchedulerContractError: claimAppearance is not defined
+ ❯ fail src/substrate/scheduler.ts:667:9
+    665| 
+    666| function fail(code: SchedulerFailureCode, message: string): never {
+    667|   throw new SchedulerContractError(code, message);
+       |         ^
+    668| }
+    669| 
+ ❯ DeterministicScheduler.#settleNextInstant src/substrate/scheduler.ts:425:11
+ ❯ Object.settleNextInstant src/assembled/character.ts:45:66
+ ❯ src/test/assembledRelationshipValence.test.ts:46:35
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 18 skipped (19)
+   Start at  12:40:14
+   Duration  69.41s (transform 3.60s, setup 0ms, collect 64.56s, tests 4.54s, environment 0ms, prepare 99ms)
+
+
+EXIT 1; 69.961s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+src/test/assembledRelationshipValence.test.ts(72,311): error TS1005: ',' expected.
+
+EXIT 2; 4.432s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.203s
+
+COMMAND npx vitest run src/test/assembledRelationshipValence.test.ts -t "relationship395 (native neutral$|original|finite)" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledRelationshipValence.test.ts', '-t', 'relationship395 (native neutral$|original|finite)', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledRelationshipValence.test.ts (22 tests | 18 skipped) 114601ms
+   ✓ relationship395 native neutral 94973ms
+   ✓ relationship395 original familiar-valence programs 7690ms
+   ✓ relationship395 original reliance programs 11911ms
+
+ Test Files  1 passed (1)
+      Tests  4 passed | 18 skipped (22)
+   Start at  12:46:33
+   Duration  182.62s (transform 3.64s, setup 0ms, collect 67.67s, tests 114.60s, environment 0ms, prepare 100ms)
+
+
+EXIT 0; 183.159s
+
+COMMAND npx vitest run src/test/assembledRelationshipValence.test.ts -t "relationship395 native (positive|adverse|appearanceChanged|otherTarget|witness|absent|hidden|denied|deniedChanged|trust|reverse|threat|calm)$" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledRelationshipValence.test.ts', '-t', 'relationship395 native (positive|adverse|appearanceChanged|otherTarget|witness|absent|hidden|denied|deniedChanged|trust|reverse|threat|calm)$', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+
+EXIT 124; 600.106s
+
+COMMAND npx vitest run src/test/assembledRelationshipValence.test.ts -t "relationship395 (native calm$|receiving|preservation|admission)" --maxWorkers=1 --minWorkers=1 --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledRelationshipValence.test.ts', '-t', 'relationship395 (native calm$|receiving|preservation|admission)', '--maxWorkers=1', '--minWorkers=1', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledRelationshipValence.test.ts (25 tests | 21 skipped) 147204ms
+   ✓ relationship395 native calm 48258ms
+   ✓ relationship395 receiving and whole-memory provenance 2370ms
+   ✓ relationship395 preservation 92036ms
+   ✓ relationship395 admission and fresh bootstrap 4539ms
+
+ Test Files  1 passed (1)
+      Tests  4 passed | 21 skipped (25)
+   Start at  13:00:09
+   Duration  212.67s (transform 3.67s, setup 0ms, collect 65.11s, tests 147.20s, environment 0ms, prepare 99ms)
+
+
+EXIT 0; 213.192s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.252s
+
+COMMAND canonical payloads, no duplicate appearance writes, archive roundtrip, frozen-source preservation
+{"pass": true, "files": 3, "rawBytes": 2118347, "payloads": 398, "decodedBytes": 37468191, "noDuplicateAppearanceWriteInEntireTrace": true, "frozenSourcePreserved": true, "archives": [{"path": "docs/planning/ASSEMBLED_CHARACTER_M395_EVIDENCE.json", "bytes": 1913765, "sha256": "74d8c7200e5003f2b38e1f28be20270ab836a1d7ac2de2c6e5ecc4fa495236b3", "archive": {"path": "evidence-archives/ASSEMBLED_CHARACTER_M395_EVIDENCE.json.gz", "bytes": 1397567, "sha256": "d009a7bd9a67059fb511186778d627a776cb0136a9291579eeccb7c530e7f090"}}]}
+EXIT 0; 3.952s
+
+COMMAND npm run check:boundaries
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.675s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":2,"conditional":16,"closed":4,"unowned":0,"verdicts":103,"reports":4453}
+
+EXIT 0; 4.604s
+
+COMMAND npm run check:git-size
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.799s

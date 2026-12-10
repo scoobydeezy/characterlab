@@ -1,27 +1,25 @@
-# Current research entry point
-
-**Updated2026-10-11. Replace this index; chronology belongs in CAMPAIGN3_LOG.md.**
-
-**Campaign3 bounded exit acceptance; see the final validation receipt.**
-
-| Counter | Value |
-|---|---|
-| Highest permanently allocated record type | **1529** |
-| Allocated since last verdict/corpus member | **0** |
+# Current status — assembled character accepted
+The bounded assembled character is accepted on rules/registry0.186:
+**21/21 corpus members;15/15 families;132/132 clauses;all nine conditions.**
+Production063bdd726b79bf751d5606ef90334f5343e5854c is unchanged.
+[Final acceptance](ASSEMBLED_CHARACTER_M570_RESULT.md);
+[reconciliation](ASSEMBLED_CHARACTER_RECONCILIATION.md);
+[work order](ASSEMBLED_CHARACTER_WORK_ORDER.md).
 | Research obligations | **0 active / 18 conditional / 0 unowned** |
-| Closed obligations | **4: RO-C3-018 /019 /021 /022** |
-| Corpus /named verdict entries | **0.29.0 -21 members /109 verdicts** |
-| Brief clauses /families | **132 /15** |
-| Brief clause dispositions | **132 bounded /0 partial /0 blocked** |
-| Public wrapper inventory | **56 producers /59 factories; extension checked** |
 
-Start CAMPAIGN3_VALUES_INTEGRATION_QUALIFICATION.md and CAMPAIGN3_VALUES_EXIT_REFRESH.md.
-VER-C3-VALUES-INTEGRATION-001 closes the three HQ012 Values integration gates:
-5 profiles/125 runs/625 Save132 prefixes/6500 stages;47 affected/328 reference tests/build.
-Physical outcome, admitted evidence, goal lifecycle, Value and later appraisal stay separate.
-Stored/Refold and overlap equalities remain; no law selected or comparator retired.
-The frozen phase41 test failure and corrected50 receipt both remain accounted.
-Final acceptance is bound by campaign3-values-exit-refresh-rev1/validation.json.
-HQ011 source restrictions, all18 conditional obligations and all21 corpus scopes survive.
-Next dedicated inspection UI between Campaigns3 and4; no UI or reduction work started.
-Counters1529/0; no owner ruling.
+M568 closes structural admission with two non-presets,13 renamed identities,
+full22-instant repeat/restore and nine specific rejection reasons.
+M569 checks all previously excluded standing content in the two nonzero-P LONG
+saves; no unclassified difference or production change remains.
+M570 accepts conditions1–9 and resolves O6,R3,U1–U4 against final evidence.
+Original controls, failed comparisons, historical versions and debt triggers remain.
+
+## Limits and next work
+One holder, declared finite configuration domains and controlled perceived peers.
+No unlimited-domain or autonomous multi-character claim.
+Owner2026-12-10 returns RO-C3-009 to CONDITIONAL: [M571 amendment](ASSEMBLED_CHARACTER_M571_RESULT.md).
+Current blockers resolved; broader whole-biography and identity-reduction limits
+remain. No obligation is closed; historical acceptance/rulings are preserved.
+UI, Campaign4, publishing and reductions require separate authorization.
+No active implementation milestone or validation job remains.
+Further work starts with a newly authorized bounded card; do not resume old TODOs.

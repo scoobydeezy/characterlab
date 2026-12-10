@@ -1,0 +1,216 @@
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.890s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledFamily129Current.test.ts", "-t", "^family129 joint relief harm owner$", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledFamily129Current.test.ts (9 tests | 1 failed | 8 skipped) 16214ms
+   × family129 joint relief harm owner 16213ms
+     → expected [] to have a length of 1 but got +0
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledFamily129Current.test.ts > family129 joint relief harm owner
+AssertionError: expected [] to have a length of 1 but got +0
+
+- Expected
++ Received
+
+- 1
++ 0
+
+ ❯ src/test/assembledFamily129Current.test.ts:71:30
+     69|   prefixes.push({at:n,more,save:hash(save)});if(!more)break;expect(i).…
+     70|   const s=restoreAuthoritativeState(decode(x.r.snapshot().state)),h=ha…
+     71|   if(n===4||n===5){expect(h).toHaveLength(n-3);expect(r).toHaveLength(…
+       |                              ^
+     72|    expect(r.map(v=>uint(items(items(items(v,'list')[0],'list')[4],'lis…
+     73|    const mutations=items(decode(x.r.snapshot().trace),'list').map(v=>r…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 8 skipped (9)
+   Start at  09:48:53
+   Duration  80.04s (transform 3.49s, setup 0ms, collect 63.49s, tests 16.21s, environment 0ms, prepare 99ms)
+
+
+EXIT 1; 80.604s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledFamily129Current.test.ts", "-t", "^family129 joint saved diagnosis$", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledFamily129Current.test.ts (10 tests | 1 failed | 9 skipped) 575ms
+   × family129 joint saved diagnosis 574ms
+     → requires list
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledFamily129Current.test.ts > family129 joint saved diagnosis
+SchedulerContractError: requires list
+ ❯ invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ Module.dataItems src/campaign2/canonicalData.ts:23:50
+ ❯ src/test/assembledFamily129Current.test.ts:86:36
+ ❯ src/test/assembledFamily129Current.test.ts:86:25
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 9 skipped (10)
+   Start at  09:51:08
+   Duration  74.15s (transform 3.80s, setup 0ms, collect 73.19s, tests 575ms, environment 0ms, prepare 106ms)
+
+
+EXIT 1; 74.730s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledFamily129Current.test.ts", "-t", "^family129 joint saved diagnosis$", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+JOINT DIAG [{"kind":"record","schema":{"typeId":"384","schemaVersion":"1","name":"TaskAppraisal","fields":[{"id":"1","name":"AppraisalOccurrenceId","required":true},{"id":"2","name":"Workspace","required":true},{"id":"3","name":"Assessments","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1129","payload":{"kind":"unsigned","value":"177"}}],["2",{"kind":"record","schema":{"typeId":"381","schemaVersion":"1","name":"TaskWorkspace","fields":[{"id":"1","name":"WorkspaceOccurrenceId","required":true},{"id":"2","name":"CharacterId","required":true},{"id":"3","name":"AgendaDefinitionId","required":true},{"id":"4","name":"Tasks","required":true},{"id":"5","name":"Forecast","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1128","payload":{"kind":"unsigned","value":"176"}}],["2",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["3",{"kind":"typedIdentifier","namespaceId":"1027","payload":{"kind":"text","value":"definition/task-workspace"}}],["4",{"kind":"list","items":[{"kind":"record","schema":{"typeId":"379","schemaVersion":"1","name":"WorkspaceTaskItem","fields":[{"id":"1","name":"TaskCommitmentKey","required":true},{"id":"2","name":"TaskSpecRef","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"371","schemaVersion":"1","name":"TaskCommitmentKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"TaskReferent","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"content/task-a"}}}}]]}],["2",{"kind":"typedIdentifier","namespaceId":"1027","payload":{"kind":"text","value":"definition/task-a"}}]]},{"kind":"record","schema":{"typeId":"379","schemaVersion":"1","name":"WorkspaceTaskItem","fields":[{"id":"1","name":"TaskCommitmentKey","required":true},{"id":"2","name":"TaskSpecRef","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"371","schemaVersion":"1","name":"TaskCommitmentKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"TaskReferent","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"content/task-b"}}}}]]}],["2",{"kind":"typedIdentifier","namespaceId":"1027","payload":{"kind":"text","value":"definition/task-b"}}]]},{"kind":"record","schema":{"typeId":"379","schemaVersion":"1","name":"WorkspaceTaskItem","fields":[{"id":"1","name":"TaskCommitmentKey","required":true},{"id":"2","name":"TaskSpecRef","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"371","schemaVersion":"1","name":"TaskCommitmentKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"TaskReferent","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"content/configurable-garden"}}}}]]}],["2",{"kind":"typedIdentifier","namespaceId":"1027","payload":{"kind":"text","value":"definition/configurable-garden"}}]]}]}],["5",{"kind":"record","schema":{"typeId":"380","schemaVersion":"1","name":"WorkspaceForecast","fields":[{"id":"1","name":"VariantTag","required":true},{"id":"2","name":"PredictionValue","required":false}]},"fields":[["1",{"kind":"unsigned","value":"2"}],["2",{"kind":"record","schema":{"typeId":"361","schemaVersion":"1","name":"MeasurementPrediction","fields":[{"id":"1","name":"ExpectedReading","required":true},{"id":"2","name":"EvidenceBasis","required":true}]},"fields":[["1",{"kind":"rational","numerator":"3","denominator":"1"}],["2",{"kind":"set","items":[{"kind":"record","schema":{"typeId":"237","schemaVersion":"1","name":"CharacterEvidenceRef","fields":[{"id":"1","name":"VariantTag","required":true},{"id":"2","name":"ObservationId","required":false},{"id":"3","name":"FeatureObservationId","required":false},{"id":"4","name":"EventFeatureObservationId","required":false},{"id":"5","name":"PerceivedBindingId","required":false},{"id":"6","name":"ClassificationEvidenceId","required":false},{"id":"7","name":"EventClassificationEvidenceId","required":false},{"id":"8","name":"RecognitionCueEvidenceId","required":false},{"id":"9","name":"RecognitionResolutionId","required":false},{"id":"10","name":"CausalRoleEvidenceId","required":false}]},"fields":[["1",{"kind":"unsigned","value":"1"}],["2",{"kind":"typedIdentifier","namespaceId":"1115","payload":{"kind":"unsigned","value":"7"}}]]}]}]]}]]}]]}],["3",{"kind":"list","items":[{"kind":"record","schema":{"typeId":"383","schemaVersion":"1","name":"TaskAppraisalItem","fields":[{"id":"1","name":"TaskCommitmentKey","required":true},{"id":"2","name":"Assessment","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"371","schemaVersion":"1","name":"TaskCommitmentKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"TaskReferent","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"content/task-a"}}}}]]}],["2",{"kind":"record","schema":{"typeId":"382","schemaVersion":"1","name":"TaskAssessment","fields":[{"id":"1","name":"VariantTag","required":true},{"id":"2","name":"Distance","required":false}]},"fields":[["1",{"kind":"unsigned","value":"2"}],["2",{"kind":"rational","numerator":"1","denominator":"1"}]]}]]},{"kind":"record","schema":{"typeId":"383","schemaVersion":"1","name":"TaskAppraisalItem","fields":[{"id":"1","name":"TaskCommitmentKey","required":true},{"id":"2","name":"Assessment","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"371","schemaVersion":"1","name":"TaskCommitmentKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"TaskReferent","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"content/task-b"}}}}]]}],["2",{"kind":"record","schema":{"typeId":"382","schemaVersion":"1","name":"TaskAssessment","fields":[{"id":"1","name":"VariantTag","required":true},{"id":"2","name":"Distance","required":false}]},"fields":[["1",{"kind":"unsigned","value":"2"}],["2",{"kind":"rational","numerator":"7","denominator":"1"}]]}]]},{"kind":"record","schema":{"typeId":"383","schemaVersion":"1","name":"TaskAppraisalItem","fields":[{"id":"1","name":"TaskCommitmentKey","required":true},{"id":"2","name":"Assessment","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"371","schemaVersion":"1","name":"TaskCommitmentKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"TaskReferent","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"content/configurable-garden"}}}}]]}],["2",{"kind":"record","schema":{"typeId":"382","schemaVersion":"1","name":"TaskAssessment","fields":[{"id":"1","name":"VariantTag","required":true},{"id":"2","name":"Distance","required":false}]},"fields":[["1",{"kind":"unsigned","value":"4"}],["2",{"kind":"rational","numerator":"3","denominator":"1"}]]}]]}]}]]},{"kind":"list","items":[{"kind":"text","value":"assembled-relief-craving/0.1/appraisal"},{"kind":"unsigned","value":"4"},{"kind":"text","value":"Unavailable"},{"kind":"list","items":[]},{"kind":"list","items":[]},{"kind":"rational","numerator":"5","denominator":"6"},true,false,{"kind":"list","items":[{"kind":"text","value":"assembled-relief-craving/0.1/observation"},{"kind":"typedIdentifier","namespaceId":"1115","payload":{"kind":"unsigned","value":"170"}},{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}},{"kind":"signed","value":"4"},{"kind":"list","items":[{"kind":"unsigned","value":"1"}]},true,false,true,false]},{"kind":"list","items":[]},{"kind":"record","schema":{"typeId":"461","schemaVersion":"1","name":"EmbodiedLevelObservation","fields":[{"id":"1","name":"ObservationId","required":true},{"id":"2","name":"ObserverId","required":true},{"id":"3","name":"ObservationChannelId","required":true},{"id":"4","name":"OccurredAt","required":true},{"id":"5","name":"FiniteLevelInterval","required":true},{"id":"6","name":"TransformationVersion","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1115","payload":{"kind":"unsigned","value":"166"}}],["2",{"kind":"typedIdentifier","namespaceId":"1000","payload":{"kind":"text","value":"observer/bridge-subject"}}],["3",{"kind":"typedIdentifier","namespaceId":"1005","payload":{"kind":"text","value":"channel/assembled-body-level"}}],["4",{"kind":"signed","value":"4"}],["5",{"kind":"record","schema":{"typeId":"462","schemaVersion":"1","name":"FiniteLevelInterval","fields":[{"id":"1","name":"Lower","required":true},{"id":"2","name":"Upper","required":true}]},"fields":[["1",{"kind":"rational","numerator":"0","denominator":"1"}],["2",{"kind":"rational","numerator":"10","denominator":"1"}]]}],["6",{"kind":"text","value":"embodied-level-observation/0.2-candidate"}]]},{"kind":"record","schema":{"typeId":"227","schemaVersion":"1","name":"PreRecognitionSemanticExperience","fields":[{"id":"1","name":"ExperienceId","required":true},{"id":"2","name":"ObserverId","required":true},{"id":"3","name":"OccurredAt","required":true},{"id":"4","name":"PerceptualEventReferentIds","required":true},{"id":"5","name":"PerceivedBindings","required":true},{"id":"6","name":"PerceptualClassifications","required":true},{"id":"7","name":"PerceptualEventClassifications","required":true},{"id":"8","name":"SupportingObservationIds","required":true},{"id":"9","name":"TransformationVersion","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1106","payload":{"kind":"unsigned","value":"167"}}],["2",{"kind":"typedIdentifier","namespaceId":"1000","payload":{"kind":"text","value":"observer/bridge-subject"}}],["3",{"kind":"unsigned","value":"4"}],["4",{"kind":"set","items":[]}],["5",{"kind":"set","items":[]}],["6",{"kind":"set","items":[]}],["7",{"kind":"set","items":[]}],["8",{"kind":"set","items":[{"kind":"record","schema":{"typeId":"216","schemaVersion":"1","name":"SupportingObservationId","fields":[{"id":"1","name":"ObserverId","required":true},{"id":"2","name":"ObservationId","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1000","payload":{"kind":"text","value":"observer/bridge-subject"}}],["2",{"kind":"typedIdentifier","namespaceId":"1115","payload":{"kind":"unsigned","value":"166"}}]]}]}],["9",{"kind":"text","value":"semantic-binding/0.1-candidate#SEM-001H"}]]},{"kind":"list","items":[{"kind":"text","value":"assembled-body-selection/0.1"},{"kind":"signed","value":"4"},{"kind":"unsigned","value":"1"},{"kind":"typedIdentifier","namespaceId":"1115","payload":{"kind":"unsigned","value":"166"}},{"kind":"text","value":"Selected"}]}]},{"kind":"list","items":[{"kind":"text","value":"assembled-action-reward/candidates"},{"kind":"unsigned","value":"4"},{"kind":"rational","numerator":"1","denominator":"1"},{"kind":"list","items":[{"kind":"text","value":"assembled-habit/0.1"},{"kind":"typedIdentifier","namespaceId":"1164","payload":{"kind":"unsigned","value":"175"}},{"kind":"unsigned","value":"4"},{"kind":"list","items":[true]}]},{"kind":"list","items":[{"kind":"list","items":[{"kind":"typedIdentifier","namespaceId":"1027","payload":{"kind":"text","value":"definition/protocol-contact-one"}},{"kind":"list","items":[]},{"kind":"list","items":[]},{"kind":"rational","numerator":"0","denominator":"1"},true,true,true]}]},{"kind":"list","items":[{"kind":"text","value":"general-habit/origins"},{"kind":"list","items":[]}]}]},{"kind":"record","schema":{"typeId":"409","schemaVersion":"1","name":"DecisionResolution","fields":[{"id":"1","name":"OccurrenceId","required":true},{"id":"2","name":"OccurredAt","required":true},{"id":"3","name":"ReasonContext","required":true},{"id":"4","name":"Result","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1135","payload":{"kind":"unsigned","value":"184"}}],["2",{"kind":"signed","value":"4"}],["3",{"kind":"record","schema":{"typeId":"408","schemaVersion":"1","name":"TaskReasonContext","fields":[{"id":"1","name":"OccurrenceId","required":true},{"id":"2","name":"RawSignalContext","required":true},{"id":"3","name":"ActiveNuclei","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1134","payload":{"kind":"unsigned","value":"183"}}],["2",{"kind":"record","schema":{"typeId":"403","schemaVersion":"4","name":"RawWithNeed","fields":[{"id":"1","name":"OccurrenceId","required":true},{"id":"2","name":"CandidateOptions","required":true},{"id":"3","name":"Signals","required":true},{"id":"4","name":"NonIdentitySemanticPressure","required":true},{"id":"5","name":"ValueSignals","required":true},{"id":"6","name":"Descriptions","required":true},{"id":"7","name":"NeedDescriptions","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1133","payload":{"kind":"unsigned","value":"182"}}],["2",{"kind":"record","schema":{"typeId":"398","schemaVersion":"1","name":"TaskCandidateOptions","fields":[{"id":"1","name":"CandidateOptionsOccurrenceId","required":true},{"id":"2","name":"MotiveContext","required":true},{"id":"3","name":"Candidates","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1132","payload":{"kind":"unsigned","value":"181"}}],["2",{"kind":"record","schema":{"typeId":"394","schemaVersion":"1","name":"TaskMotiveContext","fields":[{"id":"1","name":"MotiveContextOccurrenceId","required":true},{"id":"2","name":"Concern","required":true},{"id":"3","name":"Motives","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1131","payload":{"kind":"unsigned","value":"180"}}],["2",{"kind":"record","schema":{"typeId":"388","schemaVersion":"1","name":"TaskConcern","fields":[{"id":"1","name":"ConcernOccurrenceId","required":true},{"id":"2","name":"Appraisal","required":true},{"id":"3","name":"Responses","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1130","payload":{"kind":"unsigned","value":"179"}}],["2",{"kind":"record","schema":{"typeId":"384","schemaVersion":"1","name":"TaskAppraisal","fields":[{"id":"1","name":"AppraisalOccurrenceId","required":true},{"id":"2","name":"Workspace","required":true},{"id":"3","name":"Assessments","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1129","payload":{"kind":"unsigned","value":"177"}}],["2",{"kind":"record","schema":{"typeId":"381","schemaVersion":"1","name":"TaskWorkspace","fields":[{"id":"1","name":"WorkspaceOccurrenceId","required":true},{"id":"2","name":"CharacterId","required":true},{"id":"3","name":"AgendaDefinitionId","required":true},{"id":"4","name":"Tasks","required":true},{"id":"5","name":"Forecast","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1128","payload":{"kind":"unsigned","value":"176"}}],["2",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["3",{"kind":"typedIdentifier","namespaceId":"1027","payload":{"kind":"text","value":"definition/task-workspace"}}],["4",{"kind":"list","items":[{"kind":"record","schema":{"typeId":"379","schemaVersion":"1","name":"WorkspaceTaskItem","fields":[{"id":"1","name":"TaskCommitmentKey","required":true},{"id":"2","name":"TaskSpecRef","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"371","schemaVersion":"1","name":"TaskCommitmentKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"TaskReferent","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"content/task-a"}}}}]]}],["2",{"kind":"typedIdentifier","namespaceId":"1027","payload":{"kind":"text","value":"definition/task-a"}}]]},{"kind":"record","schema":{"typeId":"379","schemaVersion":"1","name":"WorkspaceTaskItem","fields":[{"id":"1","name":"TaskCommitmentKey","required":true},{"id":"2","name":"TaskSpecRef","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"371","schemaVersion":"1","name":"TaskCommitmentKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"TaskReferent","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"content/task-b"}}}}]]}],["2",{"kind":"typedIdentifier","namespaceId":"1027","payload":{"kind":"text","value":"definition/task-b"}}]]},{"kind":"record","schema":{"typeId":"379","schemaVersion":"1","name":"WorkspaceTaskItem","fields":[{"id":"1","name":"TaskCommitmentKey","required":true},{"id":"2","name":"TaskSpecRef","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"371","schemaVersion":"1","name":"TaskCommitmentKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"TaskReferent","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"content/configurable-garden"}}}}]]}],["2",{"kind":"typedIdentifier","namespaceId":"1027","payload":{"kind":"text","value":"definition/configurable-garden"}}]]}]}],["5",{"kind":"record","schema":{"typeId":"380","schemaVersion":"1","name":"WorkspaceForecast","fields":[{"id":"1","name":"VariantTag","required":true},{"id":"2","name":"PredictionValue","required":false}]},"fields":[["1",{"kind":"unsigned","value":"2"}],["2",{"kind":"record","schema":{"typeId":"361","schemaVersion":"1","name":"MeasurementPrediction","fields":[{"id":"1","name":"ExpectedReading","required":true},{"id":"2","name":"EvidenceBasis","required":true}]},"fields":[["1",{"kind":"rational","numerator":"3","denominator":"1"}],["2",{"kind":"set","items":[{"kind":"record","schema":{"typeId":"237","schemaVersion":"1","name":"CharacterEvidenceRef","fields":[{"id":"1","name":"VariantTag","required":true},{"id":"2","name":"ObservationId","required":false},{"id":"3","name":"FeatureObservationId","required":false},{"id":"4","name":"EventFeatureObservationId","required":false},{"id":"5","name":"PerceivedBindingId","required":false},{"id":"6","name":"ClassificationEvidenceId","required":false},{"id":"7","name":"EventClassificationEvidenceId","required":false},{"id":"8","name":"RecognitionCueEvidenceId","required":false},{"id":"9","name":"RecognitionResolutionId","required":false},{"id":"10","name":"CausalRoleEvidenceId","required":false}]},"fields":[["1",{"kind":"unsigned","value":"1"}],["2",{"kind":"typedIdentifier","namespaceId":"1115","payload":{"kind":"unsigned","value":"7"}}]]}]}]]}]]}]]}],["3",{"kind":"list","items":[{"kind":"record","schema":{"typeId":"383","schemaVersion":"1","name":"TaskAppraisalItem","fields":[{"id":"1","name":"TaskCommitmentKey","required":true},{"id":"2","name":"Assessment","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"371","schemaVersion":"1","name":"TaskCommitmentKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"TaskReferent","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"content/task-a"}}}}]]}],["2",{"kind":"record","schema":{"typeId":"382","schemaVersion":"1","name":"TaskAssessment","fields":[{"id":"1","name":"VariantTag","required":true},{"id":"2","name":"Distance","required":false}]},"fields":[["1",{"kind":"unsigned","value":"2"}],["2",{"kind":"rational","numerator":"1","denominator":"1"}]]}]]},{"kind":"record","schema":{"typeId":"383","schemaVersion":"1","name":"TaskAppraisalItem","fields":[{"id":"1","name":"TaskCommitmentKey","required":true},{"id":"2","name":"Assessment","required":true}]},"fields":[["1",{"kind":"record","schema":{"typeId":"371","schemaVersion":"1","name":"TaskCommitmentKey","fields":[{"id":"1","name":"CharacterId","required":true},{"id":"2","name":"TaskReferent","required":true}]},"fields":[["1",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","value":"character/bridge-subject"}}}}],["2",{"kind":"typedIdentifier","namespaceId":"1002","payload":{"kind":"typedIdentifier","namespaceId":"1037","payload":{"kind":"typedIdentifier","namespaceId":"1038","payload":{"kind":"text","v
+ ✓ src/test/assembledFamily129Current.test.ts (10 tests | 9 skipped) 567ms
+   ✓ family129 joint saved diagnosis 566ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 9 skipped (10)
+   Start at  09:52:59
+   Duration  64.68s (transform 3.63s, setup 0ms, collect 63.79s, tests 567ms, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 65.236s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledFamily129Current.test.ts", "-t", "^family129 joint saved diagnosis$", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledFamily129Current.test.ts (10 tests | 1 failed | 9 skipped) 555ms
+   × family129 joint saved diagnosis 554ms
+     → Do not know how to serialize a BigInt
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledFamily129Current.test.ts > family129 joint saved diagnosis
+TypeError: Do not know how to serialize a BigInt
+ ❯ put src/test/assembledFamily129Current.test.ts:20:200
+
+ ❯ src/test/assembledFamily129Current.test.ts:88:2
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 9 skipped (10)
+   Start at  09:54:45
+   Duration  64.84s (transform 3.48s, setup 0ms, collect 63.98s, tests 555ms, environment 0ms, prepare 98ms)
+
+
+EXIT 1; 65.384s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledFamily129Current.test.ts", "-t", "^family129 joint saved diagnosis$", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+Saved compact joint diagnosis
+ ✓ src/test/assembledFamily129Current.test.ts (10 tests | 9 skipped) 555ms
+   ✓ family129 joint saved diagnosis 554ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 9 skipped (10)
+   Start at  09:56:18
+   Duration  64.76s (transform 3.47s, setup 0ms, collect 63.89s, tests 555ms, environment 0ms, prepare 105ms)
+
+
+EXIT 0; 65.274s
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 25.506s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledFamily129Current.test.ts", "-t", "^family129 joint relief harm owner$", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledFamily129Current.test.ts (10 tests | 1 failed | 9 skipped) 16753ms
+   × family129 joint relief harm owner 16753ms
+     → Cannot read properties of undefined (reading 'kind')
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledFamily129Current.test.ts > family129 joint relief harm owner
+TypeError: Cannot read properties of undefined (reading 'kind')
+ ❯ encodeValue src/substrate/canonicalEncoding.ts:136:17
+    134|   if (value === true) return output.push(Tag.True), undefined;
+    135| 
+    136|   switch (value.kind) {
+       |                 ^
+    137|     case 'unsigned':
+    138|       output.push(Tag.Unsigned, ...encodeUnsigned(value.value));
+ ❯ Module.canonicalEncode src/substrate/canonicalEncoding.ts:101:3
+ ❯ Module.dataKey src/campaign2/canonicalData.ts:6:57
+ ❯ src/test/assembledFamily129Current.test.ts:73:75
+ ❯ src/test/assembledFamily129Current.test.ts:73:26
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 9 skipped (10)
+   Start at  09:59:34
+   Duration  80.39s (transform 3.48s, setup 0ms, collect 63.30s, tests 16.75s, environment 0ms, prepare 102ms)
+
+
+EXIT 1; 80.948s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledFamily129Current.test.ts", "-t", "^family129 joint relief harm owner$", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledFamily129Current.test.ts (10 tests | 9 skipped) 338935ms
+   ✓ family129 joint relief harm owner 338934ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 9 skipped (10)
+   Start at  10:01:24
+   Duration  403.44s (transform 3.47s, setup 0ms, collect 64.07s, tests 338.93s, environment 0ms, prepare 100ms)
+
+
+EXIT 0; 403.989s
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.637s
+
+Finite family integrity and acceptance: 27 artifacts, 3636 nested blocks, 1015935820 decoded bytes (multiplicity); 996885878 unique decoded bytes; raw 60576976; archived 36964628 bytes. PASS
+EXIT 0; 3.192s
+
+Preservation/integrity PASS
+EXIT 0; 0.200s
+
+$ node scripts/check-reference-boundary.mjs
+Reference boundary check passed.
+
+EXIT 0; 3.571s
+
+$ node scripts/check-research-obligations.mjs
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4446}
+
+EXIT 0; 3.432s
+
+$ git diff --cached --check
+
+EXIT 0; 0.062s
+
+$ node scripts/check-git-file-sizes.mjs
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.339s
+
+PASS declared checks/retained controls, preservation, boundaries/research and staged checks. Verification 921.994s +30s closing = 951.994s/1800; longest 403.989s/600.

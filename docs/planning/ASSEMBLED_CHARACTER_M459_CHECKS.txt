@@ -1,0 +1,372 @@
+
+COMMAND npx tsc -b --pretty false
+ARGV ['node', 'node_modules/typescript/bin/tsc', '-b', '--pretty', 'false']
+
+EXIT 0; 26.953s
+
+COMMAND npx vitest run src/test/assembledMultiFinalReplay.test.ts -t "^multi459 primary" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledMultiFinalReplay.test.ts', '-t', '^multi459 primary', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":60,"currentSlots":63,"addedInitial":[["1600","1"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+ × src/test/assembledMultiFinalReplay.test.ts > multi459 primary acquired families retain independent shared and covered sources 2753ms
+   → item location complete location state
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 10 skipped (11)
+   Start at  08:15:19
+   Duration  68.90s (transform 3.22s, setup 0ms, collect 65.61s, tests 2.75s, environment 0ms, prepare 301ms)
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledMultiFinalReplay.test.ts > multi459 primary acquired families retain independent shared and covered sources
+SchedulerContractError: item location complete location state
+ ❯ Module.invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ require src/assembled/itemWorld.ts:17:44
+ ❯ local src/assembled/itemWorld.ts:33:95
+ ❯ Object.validateState src/assembled/itemWorld.ts:34:86
+ ❯ Object.restoreState src/assembled/state.ts:142:167
+ ❯ Object.initialState src/assembled/state.ts:144:26
+ ❯ Module.createCharacterRun src/assembled/character.ts:45:24
+ ❯ Module.start src/test/fixtures/assembledMultiFinal.ts:17:288
+ ❯ native src/test/assembledMultiFinalReplay.test.ts:42:105
+ ❯ src/test/assembledMultiFinalReplay.test.ts:58:83
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+Serialized Error: { code: 'INVALID_CONFIGURATION', candidateTransitionData: undefined }
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+EXIT 1; 69.866s
+
+COMMAND npx tsc -b --pretty false
+ARGV ['node', 'node_modules/typescript/bin/tsc', '-b', '--pretty', 'false']
+
+EXIT 0; 26.574s
+
+COMMAND npx vitest run src/test/assembledMultiFinalReplay.test.ts -t "^multi459 primary" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledMultiFinalReplay.test.ts', '-t', '^multi459 primary', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":60,"currentSlots":63,"addedInitial":[["1600","1"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":60,"currentSlots":63,"addedInitial":[["1600","1"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":60,"currentSlots":63,"addedInitial":[["1600","1"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":60,"currentSlots":63,"addedInitial":[["1600","1"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+M459 PRIMARY PASS four acquired source arrangements; M246 semantics; predicted probabilities; alternatives/DescriptionDice; original kernel; actual execution
+ ✓ src/test/assembledMultiFinalReplay.test.ts > multi459 primary acquired families retain independent shared and covered sources 137207ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 10 skipped (11)
+   Start at  08:17:28
+   Duration  203.69s (transform 3.22s, setup 0ms, collect 66.12s, tests 137.21s, environment 0ms, prepare 95ms)
+
+
+EXIT 0; 204.217s
+
+COMMAND npx vitest run src/test/assembledMultiFinalReplay.test.ts -t "^multi459 controls" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledMultiFinalReplay.test.ts', '-t', '^multi459 controls', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":60,"currentSlots":63,"addedInitial":[["1600","1"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":60,"currentSlots":63,"addedInitial":[["1600","1"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":60,"currentSlots":63,"addedInitial":[["1600","1"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":60,"currentSlots":63,"addedInitial":[["1600","1"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":60,"currentSlots":63,"addedInitial":[["1600","1"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":60,"currentSlots":63,"addedInitial":[["1600","1"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":60,"currentSlots":63,"addedInitial":[["1600","1"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+ × src/test/assembledMultiFinalReplay.test.ts > multi459 controls value linkage privacy sign unknown zero and historical correspondence 151758ms
+   → negative M246 source semantics: expected '[["05077072696d617279","0b90080505566…' to be '[["05077072696d617279","0b9008050a436…' // Object.is equality
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 10 skipped (11)
+   Start at  08:21:03
+   Duration  216.62s (transform 3.20s, setup 0ms, collect 64.43s, tests 151.76s, environment 0ms, prepare 95ms)
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledMultiFinalReplay.test.ts > multi459 controls value linkage privacy sign unknown zero and historical correspondence
+AssertionError: negative M246 source semantics: expected '[["05077072696d617279","0b90080505566…' to be '[["05077072696d617279","0b9008050a436…' // Object.is equality
+
+Expected: "[["05077072696d617279","0b9008050a436f6d6d69746d656e74","07030a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e650b9008050a436f6d6d69746d656e740bea070b8d080b8e08050e636f6e74656e742f7461736b2d61","1","1","1",2],["05077072696d617279","0b9008050a436f6d6d69746d656e74","07030a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f0b9008050a436f6d6d69746d656e740bea070b8d080b8e08050e636f6e74656e742f7461736b2d62","1","1","1",2],["05077072696d617279","0b9008050a436f6d6d69746d656e74","07030a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f0b9008050a436f6d6d69746d656e740bea070b8d080b8e08050e636f6e74656e742f7461736b2d62","2","11","45",5],["050c726563656970744669727374","0b9008050a436f6d6d69746d656e74","07030a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e650b9008050a436f6d6d69746d656e740bea070b8d080b8e08050e636f6e74656e742f7461736b2d61","1","-3","4",1]]"
+Received: "[["05077072696d617279","0b9008050556616c7565","07030a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e650b9008050556616c75650bea070b8d080b8e08050e636f6e74656e742f7461736b2d61","1","1","2",1],["05077072696d617279","0b9008050a436f6d6d69746d656e74","07030a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e650b9008050a436f6d6d69746d656e740bea070b8d080b8e08050e636f6e74656e742f7461736b2d61","1","1","1",2],["05077072696d617279","0b9008050a436f6d6d69746d656e74","07030a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f0b9008050a436f6d6d69746d656e740bea070b8d080b8e08050e636f6e74656e742f7461736b2d62","1","1","1",2],["05077072696d617279","0b9008050a436f6d6d69746d656e74","07030a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f0b9008050a436f6d6d69746d656e740bea070b8d080b8e08050e636f6e74656e742f7461736b2d62","2","11","45",5],["050c726563656970744669727374","0b9008050a436f6d6d69746d656e74","07030a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e650b9008050a436f6d6d69746d656e740bea070b8d080b8e08050e636f6e74656e742f7461736b2d61","1","-3","4",1]]"
+
+ ❯ predicted src/test/assembledMultiFinalReplay.test.ts:51:189
+
+ ❯ src/test/assembledMultiFinalReplay.test.ts:77:176
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+EXIT 1; 217.159s
+
+COMMAND npx tsc -b --pretty false
+ARGV ['node', 'node_modules/typescript/bin/tsc', '-b', '--pretty', 'false']
+
+EXIT 0; 26.659s
+
+COMMAND npx vitest run src/test/assembledMultiFinalReplay.test.ts -t "^multi459 controls" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledMultiFinalReplay.test.ts', '-t', '^multi459 controls', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":60,"currentSlots":63,"addedInitial":[["1600","1"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":60,"currentSlots":63,"addedInitial":[["1600","1"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":60,"currentSlots":63,"addedInitial":[["1600","1"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":60,"currentSlots":63,"addedInitial":[["1600","1"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":60,"currentSlots":63,"addedInitial":[["1600","1"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":60,"currentSlots":63,"addedInitial":[["1600","1"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":60,"currentSlots":63,"addedInitial":[["1600","1"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":60,"currentSlots":63,"addedInitial":[["1600","1"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+M459 CONTROLS PASS M246 semantics/predicted probabilities; Value-only change; hidden exact; missing/zero/opposite/absent distinctions
+ ✓ src/test/assembledMultiFinalReplay.test.ts > multi459 controls value linkage privacy sign unknown zero and historical correspondence 186932ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 10 skipped (11)
+   Start at  10:21:50
+   Duration  252.35s (transform 3.23s, setup 0ms, collect 64.95s, tests 186.93s, environment 0ms, prepare 96ms)
+
+
+EXIT 0; 252.869s
+
+COMMAND npx vitest run src/test/assembledMultiFinalReplay.test.ts -t "^multi459 persistence" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledMultiFinalReplay.test.ts', '-t', '^multi459 persistence', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":60,"currentSlots":63,"addedInitial":[["1600","1"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+M459 PERSISTENCE PASS repeat/save6 every settled byte through101; acquired S0 rejection; strict later evidence 12
+ ✓ src/test/assembledMultiFinalReplay.test.ts > multi459 persistence repeat restore and learned-state rejection 116781ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 10 skipped (11)
+   Start at  10:26:09
+   Duration  183.13s (transform 3.27s, setup 0ms, collect 65.97s, tests 116.78s, environment 0ms, prepare 96ms)
+
+
+EXIT 0; 183.704s
+
+COMMAND npx vitest run src/test/assembledMultiFinalReplay.test.ts -t "^(multi459 (rollback|joint)|comparison459)" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledMultiFinalReplay.test.ts', '-t', '^(multi459 (rollback|joint)|comparison459)', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":60,"currentSlots":63,"addedInitial":[["1600","1"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+M459 ROLLBACK/ADMISSION PASS fault intercepted at receiving, exact prior instant restored; malformed bindings and wrong scalar phase reject
+ ✓ src/test/assembledMultiFinalReplay.test.ts > multi459 rollback and admission follow-up 25010ms
+M459 JOINT SCALAR PASS action and scalar probe8; actual R0+D observation; shared settlement; exact save6->8
+M459 COMPARISON [["first",["06ca07c004","06b601c004"],true],["last",["06ca07c004","06b601c004"],true],["collective",["06ca07c004","06b601c004"],true],["duplicate",["06ca07c004","06b601c004"],true],["unlinked",["060202","060202"],true],["hidden",["06ca07c004","06b601c004"],true],["denied",["063248","065e48"],true],["zero",["06aa05b003","06b601b003"],true],["negative",["06ca019001","06569001"],false],["none",["06aa05b003","06b601b003"],true]]
+ ✓ src/test/assembledMultiFinalReplay.test.ts > multi459 joint scalar observation and action settle together 59580ms
+ ✓ src/test/assembledMultiFinalReplay.test.ts > comparison459 final MULTI receipts against accepted M246 and M223
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 8 skipped (11)
+   Start at  10:29:16
+   Duration  150.67s (transform 3.37s, setup 0ms, collect 65.71s, tests 84.61s, environment 0ms, prepare 98ms)
+
+
+EXIT 0; 151.193s
+
+COMMAND git diff --stat a0163df67 -- src
+ARGV ['git', 'diff', '--stat', 'a0163df67', '--', 'src']
+
+EXIT 0; 0.042s
+
+COMMAND git status --short -- src docs/formal reference
+ARGV ['git', 'status', '--short', '--', 'src', 'docs/formal', 'reference']
+?? src/test/assembledMultiFinalReplay.test.ts
+?? src/test/fixtures/assembledMultiFinal.ts
+
+EXIT 0; 0.046s
+
+COMMAND npm run check:boundaries
+ARGV ['npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 3.463s
+
+COMMAND npm run evidence:verify
+ARGV ['npm', 'run', 'evidence:verify']
+
+> characterlab@0.1.0 evidence:verify
+> node scripts/restore-evidence.mjs --verify
+
+already verified: docs/planning/campaign3-history-universe-rev1/units.jsonl
+already verified: docs/planning/campaign3-history-universe-rev1/occurrences.jsonl
+already verified: docs/planning/BIOLOGICAL_SYSTEM_RESULT_REV1.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M261_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M268_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M325_REWARD_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M248_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M267_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M328_PRIORITY_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M246_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M329_ACQUIRED_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M249_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M330_ALTERNATIVES_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M250_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M331_CORRECTIONS_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M332_OUTCOME_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M253_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M336_CONFIDENCE_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M254_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M337_CAUSAL_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M255_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M338_EXPECTATION_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M263_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M269_WORKSPACE_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M341_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M269_INTENTION_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M342_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M275_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M344_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M274_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M278_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M346_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M277_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M279_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M347_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M280_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M348_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M281_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M349_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M285_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M351_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M286_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M352_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M353_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M287_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M354_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M357_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M358_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M359_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M360_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M361_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M362_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M293_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M364_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M365_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M366_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M289_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M290_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M367_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M291_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M368_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M371_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M372_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M375_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M376_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M377_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M378_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M379_ORIGINAL.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M380_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M381_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M382_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M383_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M384_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M386_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M387_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M389_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M390_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M391_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M392_OBSERVERS.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M393_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M394_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M395_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M396_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M398_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M403_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M404_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M405_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M406_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M407_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M408_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M409_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M410_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M411_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M412_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M413_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M414_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M415_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M416_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M417_ORIGINAL.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M418_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M419_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M420_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M421_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M435_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M439_CONFIDENCE_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M447_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M448_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M449_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M450_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M451_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M452_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M454_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M455_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M456_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M457_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M459_EVIDENCE.json
+
+EXIT 0; 6.341s
+
+COMMAND npm run check:research
+ARGV ['npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+file:///C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/scripts/check-research-obligations.mjs:14
+ const need=(ok,message)=>{if(!ok)throw Error(message);};
+                                        ^
+
+Error: invalid evidence: docs/planning/ASSEMBLED_CHARACTER_M459_RESULT.md
+    at need (file:///C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/scripts/check-research-obligations.mjs:14:41)
+    at evidence (file:///C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/scripts/check-research-obligations.mjs:19:3)
+    at reviews (file:///C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/scripts/check-research-obligations.mjs:40:20)
+    at check (file:///C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/scripts/check-research-obligations.mjs:52:2)
+    at file:///C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/scripts/check-research-obligations.mjs:57:14
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v24.20.0
+
+EXIT 1; 3.460s
+
+COMMAND npm run check:research
+ARGV ['npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4517}
+
+EXIT 0; 3.312s
+
+COMMAND git diff --cached --check
+ARGV ['git', 'diff', '--cached', '--check']
+
+EXIT 0; 0.066s
+
+COMMAND npm run check:git-size
+ARGV ['npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 1.075s

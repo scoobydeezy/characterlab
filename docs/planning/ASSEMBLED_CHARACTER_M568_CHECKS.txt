@@ -1,0 +1,132 @@
+
+COMMAND node node_modules/typescript/bin/tsc --noEmit
+
+EXIT 0; 29.973s
+
+COMMAND node node_modules/vitest/vitest.mjs run src/test/assembledAdmissionFinal.test.ts -t ^admission568 rejects --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledAdmissionFinal.test.ts > admission568 rejects invalid final declarations with specific reasons before any run
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":52,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+
+ × src/test/assembledAdmissionFinal.test.ts > admission568 rejects invalid final declarations with specific reasons before any run 2839ms
+   → capacity: expected undefined to be an instance of Error
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledAdmissionFinal.test.ts > admission568 rejects invalid final declarations with specific reasons before any run
+AssertionError: capacity: expected undefined to be an instance of Error
+ ❯ src/test/assembledAdmissionFinal.test.ts:63:177
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 7 skipped (8)
+   Start at  08:00:40
+   Duration  69.58s (transform 3.63s, setup 0ms, collect 66.19s, tests 2.84s, environment 0ms, prepare 316ms)
+
+
+EXIT 1; 70.562s
+
+NOTE before rerun: capacity6 was incorrectly treated as invalid. Workspace-domain contract0.45 admits0..32 (model.workspaceLimit32). Correct negative to33; legal6 failure retained. No model/criterion change.
+
+COMMAND node node_modules/vitest/vitest.mjs run src/test/assembledAdmissionFinal.test.ts -t ^admission568 rejects --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+
+NOTE documentation correction: workspace-domain contract is 0.6, introduced at rules0.49, not0.45. Bound0..32 confirmed in the formal contract and final compiler.
+stdout | src/test/assembledAdmissionFinal.test.ts > admission568 rejects invalid final declarations with specific reasons before any run
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":52,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+
+ ✓ src/test/assembledAdmissionFinal.test.ts > admission568 rejects invalid final declarations with specific reasons before any run 2601ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 7 skipped (8)
+   Start at  08:02:41
+   Duration  69.98s (transform 3.58s, setup 0ms, collect 67.05s, tests 2.60s, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 70.514s
+
+COMMAND node node_modules/vitest/vitest.mjs run src/test/assembledAdmissionFinal.test.ts -t ^admission568 interval --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledAdmissionFinal.test.ts > admission568 interval non-preset full repeat and continuation
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":52,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+
+ ✓ src/test/assembledAdmissionFinal.test.ts > admission568 interval non-preset full repeat and continuation 161701ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 7 skipped (8)
+   Start at  08:04:11
+   Duration  228.09s (transform 3.58s, setup 0ms, collect 66.02s, tests 161.70s, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 228.637s
+
+COMMAND node node_modules/vitest/vitest.mjs run src/test/assembledAdmissionFinal.test.ts -t ^admission568 renamed --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledAdmissionFinal.test.ts > admission568 renamed non-preset full repeat and continuation
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":52,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+
+ ✓ src/test/assembledAdmissionFinal.test.ts > admission568 renamed non-preset full repeat and continuation 177284ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 7 skipped (8)
+   Start at  08:08:21
+   Duration  244.03s (transform 3.63s, setup 0ms, collect 66.37s, tests 177.29s, environment 0ms, prepare 105ms)
+
+
+EXIT 0; 244.587s
+
+COMMAND node node_modules/vitest/vitest.mjs run src/test/assembledAdmission.test.ts src/test/assembledConfigurationAdmission.test.ts src/test/assembledConfigurationConsumers.test.ts -t rejects .*before publishing|rejects unsupported|M21b --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledAdmission.test.ts > M2a invariant admission and one continuing successor > rejects minimum before publishing a model
+ ✓ src/test/assembledAdmission.test.ts > M2a invariant admission and one continuing successor > rejects reversed interval before publishing a model
+ ✓ src/test/assembledAdmission.test.ts > M2a invariant admission and one continuing successor > rejects window before publishing a model
+ ✓ src/test/assembledAdmission.test.ts > M2a invariant admission and one continuing successor > rejects gain before publishing a model
+ ✓ src/test/assembledAdmission.test.ts > M2a invariant admission and one continuing successor > rejects pressure before publishing a model
+ ✓ src/test/assembledAdmission.test.ts > M2a invariant admission and one continuing successor > rejects capacity before publishing a model
+ ✓ src/test/assembledAdmission.test.ts > M2a invariant admission and one continuing successor > rejects work limit before publishing a model 316ms
+ ✓ src/test/assembledAdmission.test.ts > M2a invariant admission and one continuing successor > rejects reference before publishing a model
+ ✓ src/test/assembledAdmission.test.ts > M2a invariant admission and one continuing successor > rejects duplicate registry before publishing a model
+ ✓ src/test/assembledAdmission.test.ts > M2a invariant admission and one continuing successor > rejects overlapping authority before publishing a model 341ms
+ ✓ src/test/assembledAdmission.test.ts > M2a invariant admission and one continuing successor > rejects undeclared topology before publishing a model 397ms
+ ✓ src/test/assembledAdmission.test.ts > M2a invariant admission and one continuing successor > rejects unsupported versions/schema and executable or mutable source substitution 3018ms
+ ✓ src/test/assembledConfigurationConsumers.test.ts > M21b complete consumer domains > requires complete strategy/body mappings and admits three-task priority/horizon/feedback/social 1605ms
+ ✓ src/test/assembledConfigurationConsumers.test.ts > M21b complete consumer domains > reserves all declared projection slots regardless of visibility or absent rows 4127ms
+ ✓ src/test/assembledConfigurationAdmission.test.ts > M21b governed configuration declarations > admits three ordinary named tasks/actions and independently renamed identities 2474ms
+ ✓ src/test/assembledConfigurationAdmission.test.ts > M21b governed configuration declarations > rejects cardinality, missing target coverage and foreign action references 2241ms
+ ✓ src/test/assembledConfigurationAdmission.test.ts > M21b governed configuration declarations > normalizes only dynamic declarations and task target sets; unknown model versions remain closed 1699ms
+
+ Test Files  3 passed (3)
+      Tests  17 passed | 6 skipped (23)
+   Start at  08:12:50
+   Duration  24.88s (transform 2.92s, setup 0ms, collect 6.17s, tests 17.84s, environment 1ms, prepare 291ms)
+
+
+EXIT 0; 25.398s
+
+COMMAND node node_modules/typescript/bin/tsc --noEmit
+
+EXIT 0; 29.275s
+
+COMMAND node scripts/check-reference-boundary.mjs
+Reference boundary check passed.
+
+EXIT 0; 4.145s
+
+COMMAND node scripts/check-research-obligations.mjs
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4589}
+
+EXIT 0; 3.620s
+
+PRESERVATION production/formal/package diff empty against063bdd72.

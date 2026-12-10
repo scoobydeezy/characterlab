@@ -1,0 +1,83 @@
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.073s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledRepeatedStakeholderReceiving.test.ts", "-t", "^currentRepeated (admission|hidden repeated)", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledRepeatedStakeholderReceiving.test.ts > currentRepeated admission allows disjoint reports and rejects actual main witness conflicts
+currentRepeated ADMISSION PASS disjoint main/passive reports11/15 accepted; genuine same-instant witness/report and historical gate reject; unchanged original sources,55-slot prefix,seed,S0.
+
+ ✓ src/test/assembledRepeatedStakeholderReceiving.test.ts > currentRepeated admission allows disjoint reports and rejects actual main witness conflicts 9712ms
+stdout | src/test/assembledRepeatedStakeholderReceiving.test.ts > currentRepeated hidden repeated blockers preserve all cognition and passive outcomes
+currentRepeated PRIVACY PASS two actual failures with private blocker1/2; denied main/passive cause and claim produce identical all state/safe outputs/history, two own outcomes, no causal belief, full101.
+
+ ✓ src/test/assembledRepeatedStakeholderReceiving.test.ts > currentRepeated hidden repeated blockers preserve all cognition and passive outcomes 189476ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 7 skipped (9)
+   Start at  10:49:11
+   Duration  263.60s (transform 3.45s, setup 0ms, collect 64.06s, tests 199.19s, environment 0ms, prepare 110ms)
+
+
+EXIT 0; 264.122s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledRepeatedStakeholderReceiving.test.ts", "-t", "^currentRepeated repeated execution", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledRepeatedStakeholderReceiving.test.ts > currentRepeated repeated execution and later nonrecipient evidence transfer to current candidate
+currentRepeated CONNECTION PASS real competent attempts10/12; nonempty matched first draws, Auto retry; main prior1/2 ->3/4 versus1/2, passive episodes remain separate. A-only report changes A, never B later outcome12 or any non-A state/history through101. Original agency projectors/folds agree, meaningful alternatives differ.
+
+ ✓ src/test/assembledRepeatedStakeholderReceiving.test.ts > currentRepeated repeated execution and later nonrecipient evidence transfer to current candidate 226949ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 8 skipped (9)
+   Start at  10:54:15
+   Duration  292.33s (transform 3.44s, setup 0ms, collect 65.01s, tests 226.95s, environment 0ms, prepare 101ms)
+
+
+EXIT 0; 292.858s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledRepeatedStakeholderReceiving.test.ts", "-t", "^currentRepeated repeated knowledge", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledRepeatedStakeholderReceiving.test.ts > currentRepeated repeated knowledge exact continuation and reached second learning rollback
+currentRepeated CONTINUATION PASS independent repeat11, reached12 passive140 rollback, save11 recovery/save12 and every later complete byte through101 preserve both causal histories.
+
+ ✓ src/test/assembledRepeatedStakeholderReceiving.test.ts > currentRepeated repeated knowledge exact continuation and reached second learning rollback 212564ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 8 skipped (9)
+   Start at  10:59:37
+   Duration  276.39s (transform 3.44s, setup 0ms, collect 63.46s, tests 212.57s, environment 0ms, prepare 101ms)
+
+
+EXIT 0; 276.908s
+
+Preservation/integrity PASS; archives added=['evidence-archives/ASSEMBLED_CHARACTER_M360_EVIDENCE.json.gz']
+EXIT 0; 0.263s
+
+$ node scripts/check-reference-boundary.mjs
+Reference boundary check passed.
+
+EXIT 0; 3.355s
+
+$ node scripts/check-research-obligations.mjs
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.386s
+
+$ git diff --cached --check
+
+EXIT 0; 0.042s
+
+$ node scripts/check-git-file-sizes.mjs
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.343s
+
+PASS types/behavior, preservation, boundaries/research and staged checks. Verification 865.350s +30s closing = 895.350s/1800; longest 292.858s/600.

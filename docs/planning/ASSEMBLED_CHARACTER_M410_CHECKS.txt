@@ -1,0 +1,125 @@
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.018s
+
+COMMAND npx vitest run src/test/assembledUndertakingMeaning.test.ts -t "identity410 native (0|1)$" --bail 1
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledUndertakingMeaning.test.ts', '-t', 'identity410 native (0|1)$', '--bail', '1']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledUndertakingMeaning.test.ts (79 tests | 77 skipped) 370071ms
+   ✓ identity410 native 0 251281ms
+   ✓ identity410 native 1 118788ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 77 skipped (79)
+   Start at  20:23:33
+   Duration  435.08s (transform 3.76s, setup 0ms, collect 64.49s, tests 370.07s, environment 0ms, prepare 121ms)
+
+
+EXIT 0; 435.613s
+
+COMMAND npx vitest run src/test/assembledUndertakingMeaning.test.ts -t "identity410 native (2|3)$" --bail 1
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledUndertakingMeaning.test.ts', '-t', 'identity410 native (2|3)$', '--bail', '1']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledUndertakingMeaning.test.ts (79 tests | 77 skipped) 247084ms
+   ✓ identity410 native 2 128884ms
+   ✓ identity410 native 3 118200ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 77 skipped (79)
+   Start at  20:31:02
+   Duration  312.02s (transform 3.74s, setup 0ms, collect 64.45s, tests 247.08s, environment 0ms, prepare 118ms)
+
+
+EXIT 0; 312.558s
+
+COMMAND npx vitest run src/test/assembledUndertakingMeaning.test.ts -t "identity410 native (4|5)$" --bail 1
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledUndertakingMeaning.test.ts', '-t', 'identity410 native (4|5)$', '--bail', '1']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledUndertakingMeaning.test.ts (79 tests | 77 skipped) 250421ms
+   ✓ identity410 native 4 131866ms
+   ✓ identity410 native 5 118553ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 77 skipped (79)
+   Start at  20:37:09
+   Duration  316.86s (transform 3.75s, setup 0ms, collect 65.97s, tests 250.42s, environment 0ms, prepare 121ms)
+
+
+EXIT 0; 317.401s
+
+COMMAND npx vitest run src/test/assembledUndertakingMeaning.test.ts -t "identity410 (native (6|7)$|captured|exact repeat)" --bail 1
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledUndertakingMeaning.test.ts', '-t', 'identity410 (native (6|7)$|captured|exact repeat)', '--bail', '1']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledUndertakingMeaning.test.ts (79 tests | 75 skipped) 379393ms
+   ✓ identity410 native 6 130004ms
+   ✓ identity410 native 7 117809ms
+   ✓ identity410 captured causal and probability gate 35609ms
+   ✓ identity410 exact repeat 95970ms
+
+ Test Files  1 passed (1)
+      Tests  4 passed | 75 skipped (79)
+   Start at  20:42:55
+   Duration  445.19s (transform 3.77s, setup 0ms, collect 65.31s, tests 379.39s, environment 0ms, prepare 122ms)
+
+
+EXIT 0; 445.72s
+
+ARTIFACT CHECK: receipts, canonical payload lengths/hashes, decoded bytes, raw budget and exact gzip round-trip PASS.
+EXIT 0; 8.134s
+
+COMMAND npm run check:boundaries
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.246s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: CURRENT obligation counts are stale
+    at file:///C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/scripts/check-research-obligations.mjs:75:1
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.20.0
+
+EXIT 1; 3.764s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4468}
+
+EXIT 0; 3.781s

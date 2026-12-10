@@ -1,0 +1,108 @@
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.094s
+
+COMMAND npx vitest run src/test/assembledObserverIdentity.test.ts -t "identity400 native (main|absent|private|hidden|correct)$"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledObserverIdentity.test.ts', '-t', 'identity400 native (main|absent|private|hidden|correct)$']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledObserverIdentity.test.ts (67 tests | 62 skipped) 235602ms
+   ✓ identity400 native main 48614ms
+   ✓ identity400 native absent 46460ms
+   ✓ identity400 native private 46697ms
+   ✓ identity400 native hidden 46860ms
+   ✓ identity400 native correct 46970ms
+
+ Test Files  1 passed (1)
+      Tests  5 passed | 62 skipped (67)
+   Start at  15:40:47
+   Duration  300.46s (transform 3.63s, setup 0ms, collect 64.40s, tests 235.60s, environment 0ms, prepare 129ms)
+
+
+EXIT 0; 300.998s
+
+COMMAND npx vitest run src/test/assembledObserverIdentity.test.ts -t "identity400 native (goal|blind0|blind2|pressure|trivial)$|identity400 isolation|identity400 original"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledObserverIdentity.test.ts', '-t', 'identity400 native (goal|blind0|blind2|pressure|trivial)$|identity400 isolation|identity400 original']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledObserverIdentity.test.ts (67 tests | 60 skipped) 229286ms
+   ✓ identity400 native goal 50056ms
+   ✓ identity400 native blind0 47022ms
+   ✓ identity400 native blind2 46943ms
+   ✓ identity400 native pressure 41425ms
+   ✓ identity400 native trivial 41458ms
+   ✓ identity400 original learner and boundary controls 2367ms
+
+ Test Files  1 passed (1)
+      Tests  7 passed | 60 skipped (67)
+   Start at  15:46:11
+   Duration  294.81s (transform 3.66s, setup 0ms, collect 65.06s, tests 229.29s, environment 0ms, prepare 129ms)
+
+
+EXIT 0; 295.336s
+
+COMMAND npx vitest run src/test/assembledObserverIdentity.test.ts -t "identity400 preservation|identity400 prior consumer carry"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledObserverIdentity.test.ts', '-t', 'identity400 preservation|identity400 prior consumer carry']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledObserverIdentity.test.ts (67 tests | 65 skipped) 163710ms
+   ✓ identity400 preservation 117792ms
+   ✓ identity400 prior consumer carry 45918ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 65 skipped (67)
+   Start at  15:51:24
+   Duration  229.48s (transform 3.73s, setup 0ms, collect 65.29s, tests 163.71s, environment 0ms, prepare 137ms)
+
+
+EXIT 0; 230.017s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.376s
+
+COMMAND npm run check:git-size
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.785s
+
+COMMAND npm run check:boundaries
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.05s
+
+COMMAND npm run check:research
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4458}
+
+EXIT 0; 3.743s
+
+COMMAND npm run check:git-size
+ARGV ['cmd', '/d', '/c', 'npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.791s

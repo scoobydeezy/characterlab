@@ -1,0 +1,163 @@
+
+M197 types exit=2 elapsed=20.686s cap=120
+src/test/assembledAgencyCompetence.test.ts(17,144): error TS4104: The type 'readonly CanonicalValue[]' is 'readonly' and cannot be assigned to the mutable type 'CanonicalValue[]'.
+src/test/assembledAgencyCompetence.test.ts(17,236): error TS2345: Argument of type '{ snapshot: Readonly<{ clock: SimInstant; status: RunStatus; state: Uint8Array<ArrayBufferLike>; outputs: Uint8Array<ArrayBufferLike>; trace: Uint8Array<...>; }>; state: AuthoritativeState; out: CanonicalValue[]; traces: CanonicalValue[]; } | undefined' is not assignable to parameter of type '{ snapshot: Readonly<{ clock: SimInstant; status: RunStatus; state: Uint8Array<ArrayBufferLike>; outputs: Uint8Array<ArrayBufferLike>; trace: Uint8Array<...>; }>; state: AuthoritativeState; out: CanonicalValue[]; traces: CanonicalValue[]; }'.
+  Type 'undefined' is not assignable to type '{ snapshot: Readonly<{ clock: SimInstant; status: RunStatus; state: Uint8Array<ArrayBufferLike>; outputs: Uint8Array<ArrayBufferLike>; trace: Uint8Array<...>; }>; state: AuthoritativeState; out: CanonicalValue[]; traces: CanonicalValue[]; }'.
+src/test/assembledAgencyCompetence.test.ts(18,39): error TS2345: Argument of type 'CanonicalValue' is not assignable to parameter of type '{ readonly kind: "record"; readonly schema: RecordSchema; readonly fields: ReadonlyMap<bigint, CanonicalValue>; }'.
+  Type 'boolean' is not assignable to type '{ readonly kind: "record"; readonly schema: RecordSchema; readonly fields: ReadonlyMap<bigint, CanonicalValue>; }'.
+src/test/assembledAgencyCompetence.test.ts(20,53): error TS2532: Object is possibly 'undefined'.
+src/test/assembledAgencyCompetence.test.ts(20,152): error TS2532: Object is possibly 'undefined'.
+src/test/assembledAgencyCompetence.test.ts(21,78): error TS2532: Object is possibly 'undefined'.
+src/test/assembledAgencyCompetence.test.ts(22,39): error TS2532: Object is possibly 'undefined'.
+src/test/assembledAgencyCompetence.test.ts(22,113): error TS2345: Argument of type 'CanonicalValue' is not assignable to parameter of type '{ readonly kind: "record"; readonly schema: RecordSchema; readonly fields: ReadonlyMap<bigint, CanonicalValue>; }'.
+  Type 'boolean' is not assignable to type '{ readonly kind: "record"; readonly schema: RecordSchema; readonly fields: ReadonlyMap<bigint, CanonicalValue>; }'.
+src/test/assembledAgencyCompetence.test.ts(26,34): error TS2532: Object is possibly 'undefined'.
+src/test/assembledAgencyCompetence.test.ts(26,51): error TS2532: Object is possibly 'undefined'.
+src/test/assembledAgencyCompetence.test.ts(27,374): error TS2532: Object is possibly 'undefined'.
+src/test/assembledAgencyCompetence.test.ts(27,565): error TS2532: Object is possibly 'undefined'.
+src/test/assembledAgencyCompetence.test.ts(34,14): error TS2532: Object is possibly 'undefined'.
+src/test/assembledAgencyCompetence.test.ts(34,112): error TS2345: Argument of type 'CanonicalValue' is not assignable to parameter of type '{ readonly kind: "record"; readonly schema: RecordSchema; readonly fields: ReadonlyMap<bigint, CanonicalValue>; }'.
+  Type 'boolean' is not assignable to type '{ readonly kind: "record"; readonly schema: RecordSchema; readonly fields: ReadonlyMap<bigint, CanonicalValue>; }'.
+src/test/assembledAgencyCompetence.test.ts(35,156): error TS2532: Object is possibly 'undefined'.
+src/test/assembledAgencyCompetence.test.ts(36,35): error TS2532: Object is possibly 'undefined'.
+src/test/assembledAgencyCompetence.test.ts(40,11): error TS2532: Object is possibly 'undefined'.
+src/test/assembledAgencyCompetence.test.ts(40,39): error TS2345: Argument of type 'CanonicalValue' is not assignable to parameter of type '{ readonly kind: "record"; readonly schema: RecordSchema; readonly fields: ReadonlyMap<bigint, CanonicalValue>; }'.
+  Type 'boolean' is not assignable to type '{ readonly kind: "record"; readonly schema: RecordSchema; readonly fields: ReadonlyMap<bigint, CanonicalValue>; }'.
+src/test/assembledAgencyCompetence.test.ts(40,127): error TS2345: Argument of type 'CanonicalValue' is not assignable to parameter of type '{ readonly kind: "record"; readonly schema: RecordSchema; readonly fields: ReadonlyMap<bigint, CanonicalValue>; }'.
+  Type 'boolean' is not assignable to type '{ readonly kind: "record"; readonly schema: RecordSchema; readonly fields: ReadonlyMap<bigint, CanonicalValue>; }'.
+src/test/assembledAgencyCompetence.test.ts(40,157): error TS2532: Object is possibly 'undefined'.
+src/test/assembledAgencyCompetence.test.ts(45,71): error TS2532: Object is possibly 'undefined'.
+src/test/assembledAgencyCompetence.test.ts(45,144): error TS2532: Object is possibly 'undefined'.
+src/test/assembledAgencyCompetence.test.ts(46,23): error TS2532: Object is possibly 'undefined'.
+src/test/assembledAgencyCompetence.test.ts(46,90): error TS2532: Object is possibly 'undefined'.
+src/test/assembledAgencyCompetence.test.ts(55,93): error TS2532: Object is possibly 'undefined'.
+src/test/assembledAgencyCompetence.test.ts(55,207): error TS2532: Object is possibly 'undefined'.
+src/test/assembledAgencyCompetence.test.ts(56,9): error TS2532: Object is possibly 'undefined'.
+src/test/assembledAgencyCompetence.test.ts(60,32): error TS2532: Object is possibly 'undefined'.
+src/test/assembledAgencyCompetence.test.ts(65,9): error TS2532: Object is possibly 'undefined'.
+
+M197 types-repair exit=0 elapsed=20.413s cap=120
+
+M197 four-cell exit=1 elapsed=65.399s cap=600
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledAgencyCompetence.test.ts (8 tests | 1 failed | 7 skipped) 59851ms
+   × M197 four real skill and obstruction cells preserve outcome-only privacy 59850ms
+     → expected [ …(47) ] to have a length of 46 but got 47
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledAgencyCompetence.test.ts > M197 four real skill and obstruction cells preserve outcome-only privacy
+AssertionError: expected [ …(47) ] to have a length of 46 but got 47
+
+- Expected
++ Received
+
+- 46
++ 47
+
+ ❯ Module.promote src/test/fixtures/assembledDecisionCurrent.ts:25:16
+     23| export function promote(b:ReturnType<typeof prior.fixture>|ReturnType<…
+     24|  const slots=[...items(decode(b.s.registry),'list')],known=items(decod…
+     25|  expect(slots).toHaveLength(46);expect(known).toHaveLength(55);
+       |                ^
+     26|  const body=items(slots[6],'list'),ret=items(slots[8],'list'),access=i…
+     27|  expect(body).toHaveLength(7);expect(ret).toHaveLength(4);expect(acces…
+ ❯ Module.fixture src/test/fixtures/assembledAgencyCompetence.ts:14:17
+ ❯ start src/test/assembledAgencyCompetence.test.ts:27:69
+ ❯ src/test/assembledAgencyCompetence.test.ts:44:38
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 7 skipped (8)
+   Start at  13:13:14
+   Duration  64.86s (transform 3.14s, setup 0ms, collect 4.70s, tests 59.85s, environment 0ms, prepare 104ms)
+
+
+M197 four-cell-transfer-repair exit=0 elapsed=383.153s cap=600
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledAgencyCompetence.test.ts > M197 four real skill and obstruction cells preserve outcome-only privacy
+M197 MATRIX PASS actual practiced K1/2 versus untrained0, common belief1/difficulty1/2; intrinsic T/T/F/F, physical T/F/F/F. Same whole decision/intent/expression/plan and actual draws; all failed outcome-only views identical through101. Original agency projection agrees; failed expressions retained. Draw count 0
+
+ ✓ src/test/assembledAgencyCompetence.test.ts (8 tests | 7 skipped) 377526ms
+   ✓ M197 four real skill and obstruction cells preserve outcome-only privacy 377526ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 7 skipped (8)
+   Start at  13:14:58
+   Duration  382.60s (transform 3.16s, setup 0ms, collect 4.71s, tests 377.53s, environment 0ms, prepare 102ms)
+
+
+M197 denied exit=0 elapsed=231.210s cap=600
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledAgencyCompetence.test.ts > M197 denied success and failure do not become observer knowledge
+M197 DENIED PASS actual success versus blocked failure remains absent to both denied stakeholders through101.
+
+ ✓ src/test/assembledAgencyCompetence.test.ts (8 tests | 7 skipped) 225627ms
+   ✓ M197 denied success and failure do not become observer knowledge 225627ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 7 skipped (8)
+   Start at  13:21:40
+   Duration  230.68s (transform 3.13s, setup 0ms, collect 4.68s, tests 225.63s, environment 0ms, prepare 104ms)
+
+
+M197 continuation exit=1 elapsed=107.966s cap=600
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledAgencyCompetence.test.ts (8 tests | 1 failed | 7 skipped) 102392ms
+   × M197 current acquired-skill continuation and stakeholder rollback 102391ms
+     → promise resolved "true" instead of rejecting
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledAgencyCompetence.test.ts > M197 current acquired-skill continuation and stakeholder rollback
+AssertionError: promise resolved "true" instead of rejecting
+
+- Expected: 
+[Error: rejected promise]
+
++ Received: 
+true
+
+ ❯ src/test/assembledAgencyCompetence.test.ts:62:28
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 7 skipped (8)
+   Start at  13:25:42
+   Duration  107.42s (transform 3.13s, setup 0ms, collect 4.68s, tests 102.39s, environment 0ms, prepare 105ms)
+
+
+M197 continuation-calendar-repair exit=0 elapsed=273.348s cap=600
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledAgencyCompetence.test.ts > M197 current acquired-skill continuation and stakeholder rollback
+M197 CONTINUATION PASS acquired skill repeat12, reached14 evidence rollback, public save12 recovery every later full byte through101.
+
+ ✓ src/test/assembledAgencyCompetence.test.ts (8 tests | 7 skipped) 267682ms
+   ✓ M197 current acquired-skill continuation and stakeholder rollback 267681ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 7 skipped (8)
+   Start at  13:28:25
+   Duration  272.79s (transform 3.14s, setup 0ms, collect 4.71s, tests 267.68s, environment 0ms, prepare 103ms)
+
+
+M197 final-types exit=0 elapsed=20.629s cap=120
+
+M197 final-preservation exit=0 elapsed=8.264s cap=60
+Reference boundary check passed.
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4417}
+PASS: Git index contains no files at or above50,000,000 bytes.
+M197 PRESERVATION PASS 12.14 competence/obstruction comparison and explicit family gaps; E71/P35/N13/U13;21/15/132 and other family/member dispositions retained;8 pinned blobs; frozen control closure and arbitration untouched;2 test paths; production unchanged;2 evidence files; research/boundary/document/evidence/staged-size/whitespace pass.

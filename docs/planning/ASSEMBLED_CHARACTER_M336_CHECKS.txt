@@ -1,0 +1,130 @@
+
+COMMAND ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.981s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledBeliefConfidenceCarry.test.ts", "-t", "confidence336 primary", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledBeliefConfidenceCarry.test.ts > confidence336 primary: native confidence stays separate from truth and correction
+M336 PRIMARY 1/C8/9 ->8/9/C9/10 ->8/17/C17/18; actual joint appraisal, reasons and execution; complete queue
+
+ ✓ src/test/assembledBeliefConfidenceCarry.test.ts > confidence336 primary: native confidence stays separate from truth and correction 153590ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 14 skipped (15)
+   Start at  18:45:11
+   Duration  159.66s (transform 3.70s, setup 0ms, collect 5.49s, tests 153.59s, environment 0ms, prepare 287ms)
+
+
+EXIT 0; 160.577s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledBeliefConfidenceCarry.test.ts", "-t", "confidence336 boundaries", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledBeliefConfidenceCarry.test.ts > confidence336 boundaries: accurate uncertainty, denied and unknown
+M336 BOUNDARIES mean0/C1/2 accurate; denial/no-opportunity retain1/C8/9; unknown remains absent
+
+ ✓ src/test/assembledBeliefConfidenceCarry.test.ts > confidence336 boundaries: accurate uncertainty, denied and unknown 273584ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 14 skipped (15)
+   Start at  18:48:01
+   Duration  279.36s (transform 3.64s, setup 0ms, collect 5.41s, tests 273.58s, environment 0ms, prepare 104ms)
+
+
+EXIT 0; 279.934s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledBeliefConfidenceCarry.test.ts", "-t", "confidence336 privacy", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledBeliefConfidenceCarry.test.ts > confidence336 privacy and continuation 521407ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 14 skipped (15)
+   Start at  18:52:50
+   Duration  527.26s (transform 3.66s, setup 0ms, collect 5.43s, tests 521.41s, environment 0ms, prepare 104ms)
+
+
+EXIT 0; 527.832s
+
+COMMAND ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledBeliefConfidenceCarry.test.ts", "-t", "confidence336 old version", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledBeliefConfidenceCarry.test.ts > confidence336 old version and formula boundaries
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 14 skipped (15)
+   Start at  19:01:53
+   Duration  6.01s (transform 3.83s, setup 0ms, collect 5.63s, tests 64ms, environment 0ms, prepare 104ms)
+
+
+EXIT 0; 6.596s
+
+PASS 21 lossless blocks/26211776 decoded bytes; production/formal/control trees unchanged at133043a5.
+EXIT 0; 0.124s
+
+COMMAND ["npm.cmd", "run", "check:boundaries"]
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 4.116s
+
+COMMAND ["npm.cmd", "run", "check:research"]
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 4.178s
+
+Lossless archive: compressed/decoded SHA, length and exact original bytes verified before index removal; originals restored at exact paths.
+[
+  {
+    "path": "docs/planning/ASSEMBLED_CHARACTER_M253_EVIDENCE.json",
+    "bytes": 1506006,
+    "sha256": "376a3d00bf4a7cedcdaffcd030e1d66c5309827306006e9cce843c59234530ee",
+    "archive": {
+      "path": "evidence-archives/ASSEMBLED_CHARACTER_M253_EVIDENCE.json.gz",
+      "bytes": 1103314,
+      "sha256": "b58fccad4f38dfcf984c4b005cc30f3a2265f14a2ffb7223823e7b46146317bd"
+    }
+  },
+  {
+    "path": "docs/planning/ASSEMBLED_CHARACTER_M336_CONFIDENCE_EVIDENCE.json",
+    "bytes": 1392516,
+    "sha256": "a50f629cfe805753b7dc6c18150644a0259cbc22efe3fdbd6cd455af38be16d8",
+    "archive": {
+      "path": "evidence-archives/ASSEMBLED_CHARACTER_M336_CONFIDENCE_EVIDENCE.json.gz",
+      "bytes": 1015948,
+      "sha256": "55eaed3bc331b3b509d141ce7b490c5e599a67b87fcfcfca15ef92e7dcff846f"
+    }
+  }
+]
+EXIT 0; 0.260s
+
+COMMAND ["node", "--input-type=module", "-e", "import fs from 'node:fs'; import {restoreOne} from './scripts/restore-evidence.mjs';const m=JSON.parse(fs.readFileSync('evidence-archives/manifest.json')); for(const e of m.files.filter(e=>/M(253|336)_/.test(e.path))) console.log(await restoreOne(process.cwd(),e,true),e.path);"]
+already verified docs/planning/ASSEMBLED_CHARACTER_M253_EVIDENCE.json
+already verified docs/planning/ASSEMBLED_CHARACTER_M336_CONFIDENCE_EVIDENCE.json
+
+EXIT 0; 0.110s
+
+COMMAND git diff --cached --check
+EXIT 0; 0.081s
+
+COMMAND npm.cmd run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+EXIT 0; 0.860s
+PASS preservation, document/artifact limits and staged checks. Verification 1009.649s +30s closing = 1039.649s/1800; longest 527.832s/600.

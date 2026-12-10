@@ -1,0 +1,155 @@
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledRelapseOriginal.test.ts", "-t", "relapse original31 frozen group 0", "--maxWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+
+⎯⎯⎯⎯⎯⎯ Unhandled Errors ⎯⎯⎯⎯⎯⎯
+
+Vitest caught 1 unhandled error during the test run.
+This might cause false positive tests. Resolve unhandled errors to make sure your tests are not affected.
+
+⎯⎯⎯⎯⎯⎯ Unhandled Error ⎯⎯⎯⎯⎯⎯⎯
+RangeError: options.minThreads and options.maxThreads must not conflict
+ ❯ new Tinypool ../../../../Documents/GitHub/characterlab/node_modules/tinypool/dist/index.js:745:120
+ ❯ createForksPool ../../../../Documents/GitHub/characterlab/node_modules/vitest/dist/chunks/resolveConfig.rBxzbVsl.js:6756:16
+ ❯ forks ../../../../Documents/GitHub/characterlab/node_modules/vitest/dist/chunks/resolveConfig.rBxzbVsl.js:7664:20
+ ❯ ../../../../Documents/GitHub/characterlab/node_modules/vitest/dist/chunks/resolveConfig.rBxzbVsl.js:7690:27
+ ❯ executeTests ../../../../Documents/GitHub/characterlab/node_modules/vitest/dist/chunks/resolveConfig.rBxzbVsl.js:7681:5
+ ❯ ../../../../Documents/GitHub/characterlab/node_modules/vitest/dist/chunks/cli-api.DqsSTaIi.js:10818:9
+ ❯ Vitest.runFiles ../../../../Documents/GitHub/characterlab/node_modules/vitest/dist/chunks/cli-api.DqsSTaIi.js:10840:12
+ ❯ Vitest.start ../../../../Documents/GitHub/characterlab/node_modules/vitest/dist/chunks/cli-api.DqsSTaIi.js:10682:7
+ ❯ startVitest ../../../../Documents/GitHub/characterlab/node_modules/vitest/dist/chunks/cli-api.DqsSTaIi.js:11848:7
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+
+ Test Files  no tests
+      Tests  no tests
+     Errors  1 error
+   Start at  19:25:34
+   Duration  33ms (transform 0ms, setup 0ms, collect 0ms, tests 0ms, environment 0ms, prepare 0ms)
+
+
+EXIT 1; 0.533s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledRelapseOriginal.test.ts", "-t", "relapse original31 frozen group 0", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+original relapse complete 1 main 0 1 1
+original relapse complete 2 noLoad 0 1 1
+original relapse complete 3 main 1 1 1
+original relapse complete 4 noLoad 1 1 1
+original relapse complete 5 main 2 1 1
+original relapse complete 6 noLoad 2 1 1
+original relapse complete 7 main 3 1 1
+original relapse complete 8 noLoad 3 1 1
+ ✓ src/test/assembledRelapseOriginal.test.ts (5 tests | 4 skipped) 199164ms
+   ✓ relapse original31 frozen group 0 199163ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 4 skipped (5)
+   Start at  19:25:44
+   Duration  200.62s (transform 744ms, setup 0ms, collect 1.13s, tests 199.16s, environment 0ms, prepare 105ms)
+
+
+EXIT 0; 201.117s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledRelapseOriginal.test.ts", "-t", "relapse original31 frozen group 1", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+original relapse complete 9 main 4 1 1
+original relapse complete 10 noLoad 4 1 1
+original relapse complete 11 main 5 1 1
+original relapse complete 12 noLoad 5 1 1
+original relapse complete 13 main 6 1 1
+original relapse complete 14 noLoad 6 1 1
+original relapse complete 15 main 7 1 1
+original relapse complete 16 noLoad 7 1 1
+ ✓ src/test/assembledRelapseOriginal.test.ts (5 tests | 4 skipped) 198657ms
+   ✓ relapse original31 frozen group 1 198656ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 4 skipped (5)
+   Start at  19:29:28
+   Duration  200.10s (transform 738ms, setup 0ms, collect 1.12s, tests 198.66s, environment 0ms, prepare 97ms)
+
+
+EXIT 0; 200.599s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledRelapseOriginal.test.ts", "-t", "relapse original31 (frozen group [23]|complete)", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+original relapse complete 17 main 7 1 2
+original relapse complete 18 main 7 2 1
+original relapse complete 19 main 7 3 1
+original relapse complete 20 main 7 4 1
+original relapse complete 21 main 7 5 1
+original relapse complete 22 main 7 6 1
+original relapse complete 23 otherCue 7 1 1
+original relapse complete 24 unseenTraining 7 1 1
+original relapse complete 25 noGoal 7 1 1
+original relapse complete 26 negativeBelief 7 1 1
+original relapse complete 27 hiddenReward 7 1 1
+original relapse complete 28 retired 7 1 1
+original relapse complete 29 lost 7 1 1
+original relapse complete 30 deniedCard 7 1 1
+original relapse complete 31 lost 7 4 1
+ ✓ src/test/assembledRelapseOriginal.test.ts (5 tests | 2 skipped) 379427ms
+   ✓ relapse original31 frozen group 2 209780ms
+   ✓ relapse original31 frozen group 3 169643ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 2 skipped (5)
+   Start at  19:33:04
+   Duration  380.88s (transform 743ms, setup 0ms, collect 1.12s, tests 379.43s, environment 0ms, prepare 97ms)
+
+
+EXIT 0; 381.392s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledRelapse.test.ts", "-t", "relapse372 boundary restore", "--maxWorkers=1", "--minWorkers=1", "--disableConsoleIntercept"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledRelapse.test.ts (27 tests | 24 skipped) 361856ms
+   ✓ relapse372 boundary restore 9 122509ms
+   ✓ relapse372 boundary restore 12 119796ms
+   ✓ relapse372 boundary restore 13 119551ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 24 skipped (27)
+   Start at  19:39:41
+   Duration  426.52s (transform 3.46s, setup 0ms, collect 64.26s, tests 361.86s, environment 0ms, prepare 98ms)
+
+
+EXIT 0; 427.048s
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.570s
+
+Preservation/integrity PASS; archives added=[]
+EXIT 0; 0.187s
+
+$ node scripts/check-reference-boundary.mjs
+Reference boundary check passed.
+
+EXIT 0; 3.482s
+
+$ node scripts/check-research-obligations.mjs
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.437s
+
+$ git diff --cached --check
+
+EXIT 0; 0.043s
+
+$ node scripts/check-git-file-sizes.mjs
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.339s
+
+PASS types/behavior, preservation, boundaries/research and staged checks. Verification 1242.747s +30s closing = 1272.747s/1800; longest 427.048s/600.

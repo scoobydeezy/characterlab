@@ -1,0 +1,306 @@
+
+COMMAND npx tsc -b --pretty false
+ARGV ['node', 'node_modules/typescript/bin/tsc', '-b', '--pretty', 'false']
+ENV CHARACTER_MEMORY_PACKAGE=M507
+
+EXIT 0; 28.431s
+
+COMMAND npx vitest run src/test/assembledEmbodimentFinal.test.ts -t "^final507 trajectory319 fast" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledEmbodimentFinal.test.ts', '-t', '^final507 trajectory319 fast', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+ENV CHARACTER_MEMORY_PACKAGE=M507
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M319 TRAJECTORY fast [{"t":1,"level":"79/1","reads":["268","455"],"joins":[],"absence":[],"interval":"0ace0301020101068c0101020106a00101","sample":"0acd03010601010bdb08020102010be80705176f627365727665722f6272696467652d7375626a65637403010bed07051c6368616e6e656c2f617373656d626c65642d626f64792d6c6576656c0401030205010ace0301020101068c0101020106a0010106010528656d626f646965642d6c6576656c2d6f62736572766174696f6e2f302e322d63616e646964617465","rows":[],"net":[]},{"t":31,"level":"49/1","reads":["268","455"],"joins":[true],"absence":[],"interval":"0ace03010201010650010201066401","sample":"0acd03010601010bdb0802b80302010be80705176f627365727665722f6272696467652d7375626a65637403010bed07051c6368616e6e656c2f617373656d626c65642d626f64792d6c6576656c0401033e05010ace0301020101065001020106640106010528656d626f646965642d6c6576656c2d6f62736572766174696f6e2f302e322d63616e646964617465","rows":[["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d61","7/10","1/6","49/120","49/120"],["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62","7/10","1/6","49/120","49/120"]],"net":["49/169"]},{"t":41,"level":"69/1","reads":["268","455"],"joins":[true],"absence":[],"interval":"0ace03010201010678010201068c0101","sample":"0acd03010601010bdb0802d90302010be80705176f627365727665722f6272696467652d7375626a65637403010bed07051c6368616e6e656c2f617373656d626c65642d626f64792d6c6576656c0401035205010ace03010201010678010201068c010106010528656d626f646965642d6c6576656c2d6f62736572766174696f6e2f302e322d63616e646964617465","rows":[["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d61","7/10","0/1","7/20","7/20"],["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62","7/10","0/1","7/20","7/20"]],"net":["7/27"]},{"t":61,"level":"49/1","reads":["268","455"],"joins":[true],"absence":[],"interval":"0ace03010201010650010201066401","sample":"0acd03010601010bdb0802fa0302010be80705176f627365727665722f6272696467652d7375626a65637403010bed07051c6368616e6e656c2f617373656d626c65642d626f64792d6c6576656c0401037a05010ace0301020101065001020106640106010528656d626f646965642d6c6576656c2d6f62736572766174696f6e2f302e322d63616e646964617465","rows":[["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d61","7/10","1/6","49/120","49/120"],["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62","7/10","1/6","49/120","49/120"]],"net":["49/169"]}]
+ ✓ src/test/assembledEmbodimentFinal.test.ts > final507 trajectory319 fast full current receiving path 279707ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 40 skipped (41)
+   Start at  19:52:08
+   Duration  345.60s (transform 3.67s, setup 0ms, collect 65.44s, tests 279.71s, environment 0ms, prepare 95ms)
+
+
+EXIT 0; 346.145s
+
+COMMAND npx vitest run src/test/assembledEmbodimentFinal.test.ts -t "^final507 trajectory319 (slow|no-delivery)" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledEmbodimentFinal.test.ts', '-t', '^final507 trajectory319 (slow|no-delivery)', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+ENV CHARACTER_MEMORY_PACKAGE=M507
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M319 TRAJECTORY slow [{"t":1,"level":"159/2","reads":["268","455"],"joins":[],"absence":[],"interval":"0ace0301020101068c0101020106a00101","sample":"0acd03010601010bdb08020102010be80705176f627365727665722f6272696467652d7375626a65637403010bed07051c6368616e6e656c2f617373656d626c65642d626f64792d6c6576656c0401030205010ace0301020101068c0101020106a0010106010528656d626f646965642d6c6576656c2d6f62736572766174696f6e2f302e322d63616e646964617465","rows":[],"net":[]},{"t":31,"level":"129/2","reads":["268","455"],"joins":[true],"absence":[],"interval":"0ace03010201010678010201068c0101","sample":"0acd03010601010bdb0802b80302010be80705176f627365727665722f6272696467652d7375626a65637403010bed07051c6368616e6e656c2f617373656d626c65642d626f64792d6c6576656c0401033e05010ace03010201010678010201068c010106010528656d626f646965642d6c6576656c2d6f62736572766174696f6e2f302e322d63616e646964617465","rows":[["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d61","7/10","0/1","7/20","7/20"],["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62","7/10","0/1","7/20","7/20"]],"net":["7/27"]},{"t":41,"level":"179/2","reads":["268","455"],"joins":[true],"absence":[],"interval":"0ace030102010106a00101020106b40101","sample":"0acd03010601010bdb0802d90302010be80705176f627365727665722f6272696467652d7375626a65637403010bed07051c6368616e6e656c2f617373656d626c65642d626f64792d6c6576656c0401035205010ace030102010106a00101020106b4010106010528656d626f646965642d6c6576656c2d6f62736572766174696f6e2f302e322d63616e646964617465","rows":[["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d61","7/10","0/1","7/20","7/20"],["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62","7/10","0/1","7/20","7/20"]],"net":["7/27"]},{"t":61,"level":"159/2","reads":["268","455"],"joins":[true],"absence":[],"interval":"0ace0301020101068c0101020106a00101","sample":"0acd03010601010bdb0802fa0302010be80705176f627365727665722f6272696467652d7375626a65637403010bed07051c6368616e6e656c2f617373656d626c65642d626f64792d6c6576656c0401037a05010ace0301020101068c0101020106a0010106010528656d626f646965642d6c6576656c2d6f62736572766174696f6e2f302e322d63616e646964617465","rows":[["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d61","7/10","0/1","7/20","7/20"],["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62","7/10","0/1","7/20","7/20"]],"net":["7/27"]}]
+ ✓ src/test/assembledEmbodimentFinal.test.ts > final507 trajectory319 slow full current receiving path 99513ms
+M319 TRAJECTORY no-delivery [{"t":1,"level":"79/1","reads":["268","455"],"joins":[],"absence":[],"interval":"0ace0301020101068c0101020106a00101","sample":"0acd03010601010bdb08020102010be80705176f627365727665722f6272696467652d7375626a65637403010bed07051c6368616e6e656c2f617373656d626c65642d626f64792d6c6576656c0401030205010ace0301020101068c0101020106a0010106010528656d626f646965642d6c6576656c2d6f62736572766174696f6e2f302e322d63616e646964617465","rows":[],"net":[]},{"t":31,"level":"49/1","reads":["268","455"],"joins":[true],"absence":[],"interval":"0ace03010201010650010201066401","sample":"0acd03010601010bdb0802b80302010be80705176f627365727665722f6272696467652d7375626a65637403010bed07051c6368616e6e656c2f617373656d626c65642d626f64792d6c6576656c0401033e05010ace0301020101065001020106640106010528656d626f646965642d6c6576656c2d6f62736572766174696f6e2f302e322d63616e646964617465","rows":[["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d61","7/10","1/6","49/120","49/120"],["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62","7/10","1/6","49/120","49/120"]],"net":["49/169"]},{"t":41,"level":"39/1","reads":["268","455"],"joins":[true],"absence":[],"interval":"0ace0301020101063c010201065001","sample":"0acd03010601010bdb0802d90302010be80705176f627365727665722f6272696467652d7375626a65637403010bed07051c6368616e6e656c2f617373656d626c65642d626f64792d6c6576656c0401035205010ace0301020101063c01020106500106010528656d626f646965642d6c6576656c2d6f62736572766174696f6e2f302e322d63616e646964617465","rows":[["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d61","7/10","1/3","7/15","7/15"],["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62","7/10","1/3","7/15","7/15"]],"net":["7/22"]},{"t":61,"level":"19/1","reads":["268","455"],"joins":[true],"absence":[],"interval":"0ace03010201010614010201062801","sample":"0acd03010601010bdb0802fa0302010be80705176f627365727665722f6272696467652d7375626a65637403010bed07051c6368616e6e656c2f617373656d626c65642d626f64792d6c6576656c0401037a05010ace0301020101061401020106280106010528656d626f646965642d6c6576656c2d6f62736572766174696f6e2f302e322d63616e646964617465","rows":[["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d61","7/10","2/3","7/12","7/12"],["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62","7/10","2/3","7/12","7/12"]],"net":["7/19"]}]
+ ✓ src/test/assembledEmbodimentFinal.test.ts > final507 trajectory319 no-delivery full current receiving path 90796ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 39 skipped (41)
+   Start at  19:57:55
+   Duration  257.07s (transform 3.67s, setup 0ms, collect 66.35s, tests 190.31s, environment 0ms, prepare 96ms)
+
+
+EXIT 0; 257.597s
+
+COMMAND npx vitest run src/test/assembledEmbodimentFinal.test.ts -t "^final507 boundary319 (alias41|alias49|fine41)" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledEmbodimentFinal.test.ts', '-t', '^final507 boundary319 (alias41|alias49|fine41)', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+ENV CHARACTER_MEMORY_PACKAGE=M507
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M319 SENSING alias41 [{"t":10,"level":"41/1","reads":["268","455"],"joins":[true],"absence":[],"interval":"0ace03010201010650010201067801","sample":"0acd03010601010bdb0802b70202010be80705176f627365727665722f6272696467652d7375626a65637403010bed07051c6368616e6e656c2f617373656d626c65642d626f64792d6c6576656c0401031405010ace0301020101065001020106780106010528656d626f646965642d6c6576656c2d6f62736572766174696f6e2f302e322d63616e646964617465","rows":[["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08051b636f6e74656e742f636f6e666967757261626c652d67617264656e","7/10","0/1","7/20","7/20"],["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d61","7/10","0/1","7/20","7/20"],["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62","7/10","0/1","7/20","7/20"]],"net":["7/27"]},{"t":12,"level":"39/1","reads":["268","455"],"joins":[true],"absence":[],"interval":"0ace03010201010628010201065001","sample":"0acd03010601010bdb0802f60202010be80705176f627365727665722f6272696467652d7375626a65637403010bed07051c6368616e6e656c2f617373656d626c65642d626f64792d6c6576656c0401031805010ace0301020101062801020106500106010528656d626f646965642d6c6576656c2d6f62736572766174696f6e2f302e322d63616e646964617465","rows":[["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08051b636f6e74656e742f636f6e666967757261626c652d67617264656e","7/10","1/3","7/15","7/15"],["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d61","7/10","1/3","7/15","7/15"],["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62","7/10","1/3","7/15","7/15"]],"net":["7/22"]}]
+ ✓ src/test/assembledEmbodimentFinal.test.ts > final507 boundary319 alias41 current sensing 88270ms
+M319 SENSING alias49 [{"t":10,"level":"49/1","reads":["268","455"],"joins":[true],"absence":[],"interval":"0ace03010201010650010201067801","sample":"0acd03010601010bdb0802b70202010be80705176f627365727665722f6272696467652d7375626a65637403010bed07051c6368616e6e656c2f617373656d626c65642d626f64792d6c6576656c0401031405010ace0301020101065001020106780106010528656d626f646965642d6c6576656c2d6f62736572766174696f6e2f302e322d63616e646964617465","rows":[["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08051b636f6e74656e742f636f6e666967757261626c652d67617264656e","7/10","0/1","7/20","7/20"],["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d61","7/10","0/1","7/20","7/20"],["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62","7/10","0/1","7/20","7/20"]],"net":["7/27"]},{"t":12,"level":"47/1","reads":["268","455"],"joins":[true],"absence":[],"interval":"0ace03010201010650010201067801","sample":"0acd03010601010bdb0802f60202010be80705176f627365727665722f6272696467652d7375626a65637403010bed07051c6368616e6e656c2f617373656d626c65642d626f64792d6c6576656c0401031805010ace0301020101065001020106780106010528656d626f646965642d6c6576656c2d6f62736572766174696f6e2f302e322d63616e646964617465","rows":[["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08051b636f6e74656e742f636f6e666967757261626c652d67617264656e","7/10","0/1","7/20","7/20"],["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d61","7/10","0/1","7/20","7/20"],["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62","7/10","0/1","7/20","7/20"]],"net":["7/27"]}]
+ ✓ src/test/assembledEmbodimentFinal.test.ts > final507 boundary319 alias49 current sensing 78054ms
+M319 SENSING fine41 [{"t":10,"level":"41/1","reads":["268","455"],"joins":[true],"absence":[],"interval":"0ace03010201010650010201066401","sample":"0acd03010601010bdb0802b70202010be80705176f627365727665722f6272696467652d7375626a65637403010bed07051c6368616e6e656c2f617373656d626c65642d626f64792d6c6576656c0401031405010ace0301020101065001020106640106010528656d626f646965642d6c6576656c2d6f62736572766174696f6e2f302e322d63616e646964617465","rows":[["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08051b636f6e74656e742f636f6e666967757261626c652d67617264656e","7/10","1/6","49/120","49/120"],["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d61","7/10","1/6","49/120","49/120"],["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62","7/10","1/6","49/120","49/120"]],"net":["49/169"]},{"t":12,"level":"39/1","reads":["268","455"],"joins":[true],"absence":[],"interval":"0ace0301020101063c010201065001","sample":"0acd03010601010bdb0802f60202010be80705176f627365727665722f6272696467652d7375626a65637403010bed07051c6368616e6e656c2f617373656d626c65642d626f64792d6c6576656c0401031805010ace0301020101063c01020106500106010528656d626f646965642d6c6576656c2d6f62736572766174696f6e2f302e322d63616e646964617465","rows":[["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08051b636f6e74656e742f636f6e666967757261626c652d67617264656e","7/10","1/3","7/15","7/15"],["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d61","7/10","1/3","7/15","7/15"],["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62","7/10","1/3","7/15","7/15"]],"net":["7/22"]}]
+ ✓ src/test/assembledEmbodimentFinal.test.ts > final507 boundary319 fine41 current sensing 79476ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 38 skipped (41)
+   Start at  20:02:13
+   Duration  312.07s (transform 3.68s, setup 0ms, collect 65.89s, tests 245.80s, environment 0ms, prepare 99ms)
+
+
+EXIT 0; 312.600s
+
+COMMAND npx vitest run src/test/assembledEmbodimentFinal.test.ts -t "^final507 boundary319 (denied|unavailable)" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledEmbodimentFinal.test.ts', '-t', '^final507 boundary319 (denied|unavailable)', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+ENV CHARACTER_MEMORY_PACKAGE=M507
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M319 SENSING denied [{"t":10,"level":null,"reads":["268"],"joins":[true],"absence":["0acf03010501010bdb0802b70202010be80705176f627365727665722f6272696467652d7375626a65637403010bed07051c6368616e6e656c2f617373656d626c65642d626f64792d6c6576656c0401031405010528656d626f646965642d6c6576656c2d6f62736572766174696f6e2f302e322d63616e646964617465"],"interval":null,"sample":null,"rows":[["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08051b636f6e74656e742f636f6e666967757261626c652d67617264656e","050b556e617661696c61626c65"],["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d61","050b556e617661696c61626c65"],["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62","050b556e617661696c61626c65"]],"net":["0/1"]},{"t":12,"level":null,"reads":["268"],"joins":[true],"absence":["0acf03010501010bdb0802b70202010be80705176f627365727665722f6272696467652d7375626a65637403010bed07051c6368616e6e656c2f617373656d626c65642d626f64792d6c6576656c0401031405010528656d626f646965642d6c6576656c2d6f62736572766174696f6e2f302e322d63616e646964617465","0acf03010501010bdb0802f50202010be80705176f627365727665722f6272696467652d7375626a65637403010bed07051c6368616e6e656c2f617373656d626c65642d626f64792d6c6576656c0401031805010528656d626f646965642d6c6576656c2d6f62736572766174696f6e2f302e322d63616e646964617465"],"interval":null,"sample":null,"rows":[["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08051b636f6e74656e742f636f6e666967757261626c652d67617264656e","050b556e617661696c61626c65"],["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d61","050b556e617661696c61626c65"],["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62","050b556e617661696c61626c65"]],"net":["0/1"]}]
+ ✓ src/test/assembledEmbodimentFinal.test.ts > final507 boundary319 denied current sensing 84234ms
+M319 SENSING unavailable [{"t":10,"level":null,"reads":["268"],"joins":[true],"absence":["0acf03010501010bdb0802b70202010be80705176f627365727665722f6272696467652d7375626a65637403010bed07051c6368616e6e656c2f617373656d626c65642d626f64792d6c6576656c0401031405010528656d626f646965642d6c6576656c2d6f62736572766174696f6e2f302e322d63616e646964617465"],"interval":null,"sample":null,"rows":[["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08051b636f6e74656e742f636f6e666967757261626c652d67617264656e","050b556e617661696c61626c65"],["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d61","050b556e617661696c61626c65"],["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62","050b556e617661696c61626c65"]],"net":["0/1"]},{"t":12,"level":null,"reads":["268"],"joins":[true],"absence":["0acf03010501010bdb0802b70202010be80705176f627365727665722f6272696467652d7375626a65637403010bed07051c6368616e6e656c2f617373656d626c65642d626f64792d6c6576656c0401031405010528656d626f646965642d6c6576656c2d6f62736572766174696f6e2f302e322d63616e646964617465","0acf03010501010bdb0802f50202010be80705176f627365727665722f6272696467652d7375626a65637403010bed07051c6368616e6e656c2f617373656d626c65642d626f64792d6c6576656c0401031805010528656d626f646965642d6c6576656c2d6f62736572766174696f6e2f302e322d63616e646964617465"],"interval":null,"sample":null,"rows":[["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08051b636f6e74656e742f636f6e666967757261626c652d67617264656e","050b556e617661696c61626c65"],["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d61","050b556e617661696c61626c65"],["0af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d62","050b556e617661696c61626c65"]],"net":["0/1"]}]
+ ✓ src/test/assembledEmbodimentFinal.test.ts > final507 boundary319 unavailable current sensing 75247ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 39 skipped (41)
+   Start at  20:07:25
+   Duration  225.41s (transform 3.64s, setup 0ms, collect 65.56s, tests 159.48s, environment 0ms, prepare 104ms)
+
+
+EXIT 0; 225.940s
+
+COMMAND npx vitest run src/test/assembledEmbodimentFinal.test.ts -t "^final507 compareReserve319 " --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledEmbodimentFinal.test.ts', '-t', '^final507 compareReserve319 ', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+ENV CHARACTER_MEMORY_PACKAGE=M507
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M319 CAUSAL fast [{"t":"31","consumed":[{"context":true,"chosen":true,"executed":true}],"decisions":[{"status":"3","probabilities":["1/1"]}]},{"t":"41","consumed":[{"context":true,"chosen":true,"executed":true}],"decisions":[{"status":"3","probabilities":["1/1"]}]},{"t":"61","consumed":[{"context":true,"chosen":true,"executed":true}],"decisions":[{"status":"3","probabilities":["1/1"]}]}]
+M319 CAUSAL slow [{"t":"31","consumed":[{"context":true,"chosen":true,"executed":true}],"decisions":[{"status":"3","probabilities":["1/1"]}]},{"t":"41","consumed":[{"context":true,"chosen":true,"executed":true}],"decisions":[{"status":"3","probabilities":["1/1"]}]},{"t":"61","consumed":[{"context":true,"chosen":true,"executed":true}],"decisions":[{"status":"3","probabilities":["1/1"]}]}]
+M319 CAUSAL no-delivery [{"t":"31","consumed":[{"context":true,"chosen":true,"executed":true}],"decisions":[{"status":"3","probabilities":["1/1"]}]},{"t":"41","consumed":[{"context":true,"chosen":true,"executed":true}],"decisions":[{"status":"3","probabilities":["1/1"]}]},{"t":"61","consumed":[{"context":true,"chosen":true,"executed":true}],"decisions":[{"status":"3","probabilities":["1/1"]}]}]
+M319 CAUSAL alias41 [{"t":"10","consumed":[{"context":true,"chosen":true,"executed":true}],"decisions":[{"status":"3","probabilities":["1/1"]}]},{"t":"12","consumed":[{"context":true,"chosen":true,"executed":true}],"decisions":[{"status":"3","probabilities":["1/1"]}]}]
+M319 CAUSAL alias49 [{"t":"10","consumed":[{"context":true,"chosen":true,"executed":true}],"decisions":[{"status":"3","probabilities":["1/1"]}]},{"t":"12","consumed":[{"context":true,"chosen":true,"executed":true}],"decisions":[{"status":"3","probabilities":["1/1"]}]}]
+M319 CAUSAL fine41 [{"t":"10","consumed":[{"context":true,"chosen":true,"executed":true}],"decisions":[{"status":"3","probabilities":["1/1"]}]},{"t":"12","consumed":[{"context":true,"chosen":true,"executed":true}],"decisions":[{"status":"3","probabilities":["1/1"]}]}]
+M319 CAUSAL denied [{"t":"10","consumed":[{"context":true,"chosen":true,"executed":true}],"decisions":[{"status":"3","probabilities":["1/1"]}]},{"t":"12","consumed":[{"context":true,"chosen":true,"executed":true}],"decisions":[{"status":"3","probabilities":["1/1"]}]}]
+M319 CAUSAL unavailable [{"t":"10","consumed":[{"context":true,"chosen":true,"executed":true}],"decisions":[{"status":"3","probabilities":["1/1"]}]},{"t":"12","consumed":[{"context":true,"chosen":true,"executed":true}],"decisions":[{"status":"3","probabilities":["1/1"]}]}]
+M319 RESERVE current five-clause gate PASS; tolerance remains open
+ ✓ src/test/assembledEmbodimentFinal.test.ts > final507 compareReserve319 finite current reserve gate 28907ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 40 skipped (41)
+   Start at  20:11:11
+   Duration  95.66s (transform 3.66s, setup 0ms, collect 66.44s, tests 28.91s, environment 0ms, prepare 97ms)
+
+
+EXIT 0; 96.173s
+
+COMMAND git diff --stat 0a43741a0 -- src docs/formal reference
+ARGV ['git', 'diff', '--stat', '0a43741a0', '--', 'src', 'docs/formal', 'reference']
+
+EXIT 0; 0.032s
+
+COMMAND git status --short
+ARGV ['git', 'status', '--short']
+?? docs/planning/ASSEMBLED_CHARACTER_M507_CHECKS.txt
+?? docs/planning/ASSEMBLED_CHARACTER_M507_EVIDENCE.json
+?? docs/planning/ASSEMBLED_CHARACTER_M507_RESULT.md
+?? src/test/assembledEmbodimentFinal.test.ts
+
+EXIT 0; 0.119s
+
+COMMAND npm run check:boundaries
+ARGV ['npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 3.860s
+
+COMMAND npm run evidence:verify
+ARGV ['npm', 'run', 'evidence:verify']
+
+> characterlab@0.1.0 evidence:verify
+> node scripts/restore-evidence.mjs --verify
+
+already verified: docs/planning/campaign3-history-universe-rev1/units.jsonl
+already verified: docs/planning/campaign3-history-universe-rev1/occurrences.jsonl
+already verified: docs/planning/BIOLOGICAL_SYSTEM_RESULT_REV1.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M261_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M268_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M325_REWARD_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M248_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M267_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M328_PRIORITY_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M246_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M329_ACQUIRED_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M249_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M330_ALTERNATIVES_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M250_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M331_CORRECTIONS_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M332_OUTCOME_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M253_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M336_CONFIDENCE_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M254_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M337_CAUSAL_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M255_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M338_EXPECTATION_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M263_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M269_WORKSPACE_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M341_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M269_INTENTION_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M342_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M275_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M344_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M274_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M278_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M346_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M277_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M279_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M347_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M280_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M348_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M281_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M349_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M285_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M351_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M286_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M352_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M353_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M287_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M354_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M357_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M358_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M359_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M360_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M361_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M362_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M293_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M364_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M365_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M366_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M289_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M290_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M367_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M291_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M368_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M371_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M372_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M375_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M376_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M377_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M378_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M379_ORIGINAL.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M380_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M381_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M382_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M383_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M384_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M386_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M387_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M389_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M390_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M391_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M392_OBSERVERS.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M393_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M394_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M395_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M396_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M398_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M403_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M404_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M405_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M406_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M407_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M408_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M409_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M410_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M411_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M412_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M413_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M414_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M415_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M416_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M417_ORIGINAL.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M418_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M419_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M420_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M421_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M435_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M439_CONFIDENCE_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M447_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M448_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M449_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M450_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M451_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M452_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M454_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M455_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M456_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M457_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M459_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M461_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M462_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M463_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M464_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M465_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M466_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M467_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M468_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M471_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M472_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M473_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M474_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M475_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M477_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M478_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M479_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M480_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M481_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M482_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M484_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M485_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M489_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M490_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M491_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M492_EVIDENCE.json
+
+EXIT 0; 6.757s
+
+COMMAND npm run check:research
+ARGV ['npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4565}
+
+EXIT 0; 3.428s
+
+COMMAND git diff --cached --check
+ARGV ['git', 'diff', '--cached', '--check']
+
+EXIT 0; 0.055s
+
+COMMAND npm run check:git-size
+ARGV ['npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.740s

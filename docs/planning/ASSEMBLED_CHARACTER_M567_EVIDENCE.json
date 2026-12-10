@@ -1,0 +1,47 @@
+{
+  "candidate": "0.186",
+  "production": "063bdd72",
+  "C6": {
+    "class": "final",
+    "witness": "M463/M464 assembledReinforcementFinal"
+  },
+  "C7": {
+    "class": "final",
+    "witness": "M488 final primary151",
+    "matched": "2/3",
+    "probabilities": {
+      "ownHistory": [
+        "47/72",
+        "25/72"
+      ],
+      "none": [
+        "25/72",
+        "47/72"
+      ]
+    },
+    "receiver": "finalCandidate, no source edit"
+  },
+  "M3": {
+    "class": "historical",
+    "unchangedOnFinalProduction": {
+      "passed": 5,
+      "timedOutThenPassed": "binds the declared calibration"
+    },
+    "liftFailures": [
+      "expected false to be true",
+      "unsupported assembled model version bundle",
+      "relationship standing unit1/4 cap3 required",
+      "task/spec cardinality mismatch"
+    ]
+  },
+  "inputs": [
+    {
+      "path": "docs/planning/ASSEMBLED_CHARACTER_M488_EVIDENCE.json",
+      "sha256": "c844f54240dea7bcee733f7cdc2e91350cb0452ae98495031301769b7309516c"
+    },
+    {
+      "path": "docs/planning/ASSEMBLED_CHARACTER_M566_EVIDENCE.json",
+      "sha256": "211eff3cddb80aeb5c154da2e8e998afdeadb23657f2045c5047bc9a87527563"
+    }
+  ]
+}

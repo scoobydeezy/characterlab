@@ -1,0 +1,291 @@
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+src/test/assembledAbsenceCurrent.test.ts(32,59): error TS2769: No overload matches this call.
+  Overload 1 of 3, '(callbackfn: (previousValue: 0 | 1, currentValue: 0 | 1, currentIndex: number, array: (0 | 1)[]) => 0 | 1, initialValue: 0 | 1): 0 | 1', gave the following error.
+    Type 'number' is not assignable to type '0 | 1'.
+  Overload 2 of 3, '(callbackfn: (previousValue: 0 | 1, currentValue: 0 | 1, currentIndex: number, array: (0 | 1)[]) => 0 | 1, initialValue: 0 | 1): 0 | 1', gave the following error.
+    Type 'number' is not assignable to type '0 | 1'.
+src/test/assembledAbsenceCurrent.test.ts(46,145): error TS2769: No overload matches this call.
+  Overload 1 of 3, '(callbackfn: (previousValue: 0 | 1, currentValue: 0 | 1, currentIndex: number, array: readonly (0 | 1)[]) => 0 | 1, initialValue: 0 | 1): 0 | 1', gave the following error.
+    Type 'number' is not assignable to type '0 | 1'.
+  Overload 2 of 3, '(callbackfn: (previousValue: 0 | 1, currentValue: 0 | 1, currentIndex: number, array: readonly (0 | 1)[]) => 0 | 1, initialValue: 0 | 1): 0 | 1', gave the following error.
+    Type 'number' is not assignable to type '0 | 1'.
+
+EXIT 2; 24.553s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledAbsenceCurrent.test.ts", "-t", "^absence369 acquiredAbsent$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ × src/test/assembledAbsenceCurrent.test.ts > absence369 acquiredAbsent 1932ms
+   → absence physical level requires rate0
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledAbsenceCurrent.test.ts > absence369 acquiredAbsent
+Error: absence physical level requires rate0
+ ❯ Module.fixture src/test/fixtures/assembledAbsenceCurrent.ts:14:59
+
+ ❯ src/test/assembledAbsenceCurrent.test.ts:40:22
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 15 skipped (16)
+   Start at  16:15:36
+   Duration  68.10s (transform 3.44s, setup 0ms, collect 65.85s, tests 1.93s, environment 0ms, prepare 102ms)
+
+
+EXIT 1; 68.642s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledAbsenceCurrent.test.ts", "-t", "^absence369 acquiredAbsent$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ × src/test/assembledAbsenceCurrent.test.ts > absence369 acquiredAbsent 3670ms
+   → unknown record schema 454/1
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledAbsenceCurrent.test.ts > absence369 acquiredAbsent
+CanonicalEncodingError: unknown record schema 454/1
+ ❯ fail src/substrate/canonicalEncoding.ts:430:9
+    428| 
+    429| function fail(message: string): never {
+    430|   throw new CanonicalEncodingError(message);
+       |         ^
+    431| }
+    432| 
+ ❯ Reader.readRecord src/substrate/canonicalEncoding.ts:348:18
+ ❯ Reader.readValue src/substrate/canonicalEncoding.ts:257:36
+ ❯ Reader.readRecord src/substrate/canonicalEncoding.ts:359:34
+ ❯ Reader.readValue src/substrate/canonicalEncoding.ts:257:36
+ ❯ Reader.readSet src/substrate/canonicalEncoding.ts:334:25
+ ❯ Reader.readValue src/substrate/canonicalEncoding.ts:256:33
+ ❯ Module.canonicalDecode src/substrate/canonicalEncoding.ts:107:24
+ ❯ Module.decodeCampaign2 src/campaign2/codecs.ts:154:15
+ ❯ Module.challengeAbsence src/campaign3/absenceDeficit.ts:17:40
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 15 skipped (16)
+   Start at  16:17:13
+   Duration  69.09s (transform 3.44s, setup 0ms, collect 65.10s, tests 3.67s, environment 0ms, prepare 100ms)
+
+
+EXIT 1; 69.642s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledAbsenceCurrent.test.ts", "-t", "^absence369 acquiredAbsent$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ × src/test/assembledAbsenceCurrent.test.ts > absence369 acquiredAbsent 3826ms
+   → expected 1n to be 2n // Object.is equality
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledAbsenceCurrent.test.ts > absence369 acquiredAbsent
+AssertionError: expected 1n to be 2n // Object.is equality
+
+- Expected
++ Received
+
+- 2n
++ 1n
+
+ ❯ src/test/assembledAbsenceCurrent.test.ts:46:96
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 15 skipped (16)
+   Start at  16:18:51
+   Duration  69.77s (transform 3.41s, setup 0ms, collect 65.62s, tests 3.83s, environment 0ms, prepare 110ms)
+
+
+EXIT 1; 70.316s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledAbsenceCurrent.test.ts", "-t", "^absence369 (acquiredAbsent|naiveAbsent|acquiredPresent)$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledAbsenceCurrent.test.ts > absence369 acquiredAbsent
+M369 PASS acquiredAbsent [{"law":"LinearGap","d":4,"reference":"54/1","level":"50/1","gap":"4/1","response":"2/5"},{"law":"ThresholdGap","d":4,"reference":"54/1","level":"50/1","gap":"4/1","response":"1/5"},{"law":"FixedReference","d":4,"reference":"50/1","level":"50/1","gap":"0/1","response":"0/1"}]
+
+ ✓ src/test/assembledAbsenceCurrent.test.ts > absence369 acquiredAbsent 9334ms
+stdout | src/test/assembledAbsenceCurrent.test.ts > absence369 naiveAbsent
+M369 PASS naiveAbsent [{"law":"LinearGap","d":0,"reference":"50/1","level":"50/1","gap":"0/1","response":"0/1"},{"law":"ThresholdGap","d":0,"reference":"50/1","level":"50/1","gap":"0/1","response":"0/1"},{"law":"FixedReference","d":0,"reference":"50/1","level":"50/1","gap":"0/1","response":"0/1"}]
+
+ ✓ src/test/assembledAbsenceCurrent.test.ts > absence369 naiveAbsent 3867ms
+stdout | src/test/assembledAbsenceCurrent.test.ts > absence369 acquiredPresent
+M369 PASS acquiredPresent [{"law":"LinearGap","d":4,"reference":"54/1","level":"54/1","gap":"0/1","response":"0/1"},{"law":"ThresholdGap","d":4,"reference":"54/1","level":"54/1","gap":"0/1","response":"0/1"},{"law":"FixedReference","d":4,"reference":"50/1","level":"54/1","gap":"0/1","response":"0/1"}]
+
+ ✓ src/test/assembledAbsenceCurrent.test.ts > absence369 acquiredPresent 4316ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed | 13 skipped (16)
+   Start at  16:20:22
+   Duration  83.28s (transform 3.43s, setup 0ms, collect 65.43s, tests 17.52s, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 83.804s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledAbsenceCurrent.test.ts", "-t", "^absence369 (naivePresent|spaced|acquiredShortfall|naiveShortfall|otherLeaves|otherKey|repeat|finite and comparisons)$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledAbsenceCurrent.test.ts > absence369 naivePresent
+M369 PASS naivePresent [{"law":"LinearGap","d":0,"reference":"50/1","level":"54/1","gap":"0/1","response":"0/1"},{"law":"ThresholdGap","d":0,"reference":"50/1","level":"54/1","gap":"0/1","response":"0/1"},{"law":"FixedReference","d":0,"reference":"50/1","level":"54/1","gap":"0/1","response":"0/1"}]
+
+ ✓ src/test/assembledAbsenceCurrent.test.ts > absence369 naivePresent 6006ms
+stdout | src/test/assembledAbsenceCurrent.test.ts > absence369 spaced
+M369 PASS spaced [{"law":"LinearGap","d":2,"reference":"52/1","level":"50/1","gap":"2/1","response":"1/5"},{"law":"ThresholdGap","d":2,"reference":"52/1","level":"50/1","gap":"2/1","response":"0/1"},{"law":"FixedReference","d":2,"reference":"50/1","level":"50/1","gap":"0/1","response":"0/1"}]
+
+ ✓ src/test/assembledAbsenceCurrent.test.ts > absence369 spaced 4338ms
+stdout | src/test/assembledAbsenceCurrent.test.ts > absence369 acquiredShortfall
+M369 PASS acquiredShortfall [{"law":"LinearGap","d":4,"reference":"54/1","level":"48/1","gap":"6/1","response":"3/5"},{"law":"ThresholdGap","d":4,"reference":"54/1","level":"48/1","gap":"6/1","response":"2/5"},{"law":"FixedReference","d":4,"reference":"50/1","level":"48/1","gap":"2/1","response":"1/5"}]
+
+ ✓ src/test/assembledAbsenceCurrent.test.ts > absence369 acquiredShortfall 4434ms
+stdout | src/test/assembledAbsenceCurrent.test.ts > absence369 naiveShortfall
+M369 PASS naiveShortfall [{"law":"LinearGap","d":0,"reference":"50/1","level":"48/1","gap":"2/1","response":"1/5"},{"law":"ThresholdGap","d":0,"reference":"50/1","level":"48/1","gap":"2/1","response":"0/1"},{"law":"FixedReference","d":0,"reference":"50/1","level":"48/1","gap":"2/1","response":"1/5"}]
+
+ ✓ src/test/assembledAbsenceCurrent.test.ts > absence369 naiveShortfall 3901ms
+stdout | src/test/assembledAbsenceCurrent.test.ts > absence369 otherLeaves
+M369 PASS otherLeaves [{"law":"LinearGap","d":4,"reference":"54/1","level":"50/1","gap":"4/1","response":"2/5"},{"law":"ThresholdGap","d":4,"reference":"54/1","level":"50/1","gap":"4/1","response":"1/5"},{"law":"FixedReference","d":4,"reference":"50/1","level":"50/1","gap":"0/1","response":"0/1"}]
+
+ ✓ src/test/assembledAbsenceCurrent.test.ts > absence369 otherLeaves 7223ms
+stdout | src/test/assembledAbsenceCurrent.test.ts > absence369 otherKey
+M369 PASS otherKey [{"law":"LinearGap","d":0,"reference":"50/1","level":"50/1","gap":"0/1","response":"0/1"},{"law":"ThresholdGap","d":0,"reference":"50/1","level":"50/1","gap":"0/1","response":"0/1"},{"law":"FixedReference","d":0,"reference":"50/1","level":"50/1","gap":"0/1","response":"0/1"}]
+
+ ✓ src/test/assembledAbsenceCurrent.test.ts > absence369 otherKey 4353ms
+ ✓ src/test/assembledAbsenceCurrent.test.ts > absence369 repeat 3822ms
+ ✓ src/test/assembledAbsenceCurrent.test.ts > absence369 finite and comparisons
+
+ Test Files  1 passed (1)
+      Tests  8 passed | 8 skipped (16)
+   Start at  16:21:56
+   Duration  100.61s (transform 3.43s, setup 0ms, collect 66.07s, tests 34.22s, environment 0ms, prepare 101ms)
+
+
+EXIT 0; 101.136s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledAbsenceCurrent.test.ts", "-t", "^absence369 all-prefix continuation$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ × src/test/assembledAbsenceCurrent.test.ts > absence369 all-prefix continuation 3719ms
+   → cognitive record grammar: unsupported receiving record version
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledAbsenceCurrent.test.ts > absence369 all-prefix continuation
+SchedulerContractError: cognitive record grammar: unsupported receiving record version
+ ❯ Module.invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ fail src/assembled/codecs.ts:38:36
+ ❯ Module.receivingRecord src/assembled/codecs.ts:218:344
+ ❯ src/test/assembledAbsenceCurrent.test.ts:78:144
+ ❯ src/test/assembledAbsenceCurrent.test.ts:78:137
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+Serialized Error: { code: 'INVALID_CONFIGURATION', candidateTransitionData: undefined }
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 16 skipped (17)
+   Start at  16:25:00
+   Duration  69.38s (transform 3.43s, setup 0ms, collect 65.35s, tests 3.72s, environment 0ms, prepare 101ms)
+
+
+EXIT 1; 69.943s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledAbsenceCurrent.test.ts", "-t", "^absence369 all-prefix continuation$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ × src/test/assembledAbsenceCurrent.test.ts > absence369 all-prefix continuation 3755ms
+   → requires 171/1
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledAbsenceCurrent.test.ts > absence369 all-prefix continuation
+SchedulerContractError: requires 171/1
+ ❯ invalidModel src/campaign2/canonicalData.ts:7:59
+      5| export type IdentityValue=Extract<CanonicalValue,{kind:'typedIdentifie…
+      6| export const dataKey=(value:CanonicalValue)=>bytesToHex(canonicalEncod…
+      7| export function invalidModel(message:string):never {throw new Schedule…
+       |                                                           ^
+      8| export function dataRecord(value:CanonicalValue,typeId:bigint):RecordV…
+      9|   if(typeof value==='boolean'||value.kind!=='record'||value.schema.typ…
+ ❯ Module.dataRecord src/campaign2/canonicalData.ts:9:117
+ ❯ src/test/assembledAbsenceCurrent.test.ts:79:144
+ ❯ src/test/assembledAbsenceCurrent.test.ts:79:137
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+Serialized Error: { code: 'INVALID_CONFIGURATION', candidateTransitionData: undefined }
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 16 skipped (17)
+   Start at  16:26:39
+   Duration  69.81s (transform 3.43s, setup 0ms, collect 65.73s, tests 3.76s, environment 0ms, prepare 104ms)
+
+
+EXIT 1; 70.352s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledAbsenceCurrent.test.ts", "-t", "^absence369 all-prefix continuation$", "--maxWorkers=1", "--minWorkers=1", "--fileParallelism=false", "--reporter=verbose"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledAbsenceCurrent.test.ts > absence369 all-prefix continuation 205733ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 16 skipped (17)
+   Start at  16:29:09
+   Duration  271.68s (transform 3.40s, setup 0ms, collect 65.61s, tests 205.73s, environment 0ms, prepare 100ms)
+
+
+EXIT 0; 272.201s
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.255s
+
+Preservation/integrity PASS; archives added=[]
+EXIT 0; 0.141s
+
+$ node scripts/check-reference-boundary.mjs
+Reference boundary check passed.
+
+EXIT 0; 3.325s
+
+$ node scripts/check-research-obligations.mjs
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.368s
+
+$ git diff --cached --check
+docs/planning/ASSEMBLED_CHARACTER_M369_CHECKS.txt:53: trailing whitespace.
++    428| 
+docs/planning/ASSEMBLED_CHARACTER_M369_CHECKS.txt:58: trailing whitespace.
++    432| 
+
+EXIT 2; 0.041s
+
+$ git diff --cached --check
+
+EXIT 0; 0.041s
+
+$ node scripts/check-git-file-sizes.mjs
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.345s
+
+PASS types/behavior, preservation, boundaries/research and staged checks. Verification 862.105s +30s closing = 892.105s/1800; longest 272.201s/600.

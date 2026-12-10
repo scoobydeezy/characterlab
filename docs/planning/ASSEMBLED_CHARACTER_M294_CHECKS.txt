@@ -1,0 +1,60 @@
+M294 exact-byte archive pilot; plan4f6a5214; 2026-11-29
+{
+  "path": "docs/planning/ASSEMBLED_CHARACTER_M261_EVIDENCE.json",
+  "bytes": 5722105,
+  "sha256": "8fc0b30f4c1bb59fbea766a323ce3096aea8483edf83223e161708b09dd99913",
+  "archive": {
+    "path": "evidence-archives/ASSEMBLED_CHARACTER_M261_EVIDENCE.json.gz",
+    "bytes": 4291157,
+    "sha256": "f96c9ee3e6a6b7a4523e218fd47c35f825b5d0e64ffe260a2ab394f692393123"
+  }
+}
+PASS committed blob equals checkout; gzip round trip; corrupt/truncated gzip rejected.
+Archive preparation/verification: 0.306s
+PASS existing restoreOne: archive integrity; absent original restored at exact path; byte equality; original failures preserved. 0.1502379s
+
+COMMAND node scripts/restore-evidence.mjs --verify
+already verified: docs/planning/campaign3-history-universe-rev1/units.jsonl
+already verified: docs/planning/campaign3-history-universe-rev1/occurrences.jsonl
+already verified: docs/planning/BIOLOGICAL_SYSTEM_RESULT_REV1.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M261_EVIDENCE.json
+EXIT 0; 2.842s
+
+COMMAND node scripts/check-research-obligations.mjs
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: CURRENT obligation counts are stale
+    at file:///C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/scripts/check-research-obligations.mjs:75:1
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.20.0
+EXIT 1; 3.808s
+
+REPAIR: prior planning commit4f6a5214 replaced CURRENT machine-read table with prose. Restore required row; registry counts unchanged. No simulation or archive rerun invalidated.
+
+COMMAND node scripts/check-research-obligations.mjs (after CURRENT repair)
+PASS: research obligation references and dispositions {"active":0,"conditional":18,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+EXIT 0; 3.427s
+
+COMMAND git diff --cached --check
+EXIT 0; 0.144s
+
+COMMAND npm.cmd run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+EXIT 0; 1.301s
+PASS document limits; three new evidence artifacts <5MiB; restored original ignored; production/formal/reference unchanged. Total verification <60s including closing allowance.

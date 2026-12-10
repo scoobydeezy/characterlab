@@ -1,0 +1,643 @@
+
+COMMAND npx tsc -b --pretty false
+ARGV ['node', 'node_modules/typescript/bin/tsc', '-b', '--pretty', 'false']
+
+EXIT 0; 27.209s
+
+COMMAND npx vitest run src/test/assembledToleranceFinal.test.ts -t "^final466 m325 tolerance325 " --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledToleranceFinal.test.ts', '-t', '^final466 m325 tolerance325 ', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M466 M325 TOLERANCE Reciprocal {"effects":[{"at":4,"magnitude":2,"requested":"40/1","potential":"40/3"},{"at":5,"magnitude":3,"requested":"40/1","potential":"10/1"},{"at":6,"magnitude":4,"requested":"40/1","potential":"8/1"},{"at":7,"magnitude":5,"requested":"40/1","potential":"20/3"}],"views":[{"at":3,"factors":["7/10","5/6","77/120","77/120"],"net":["77/197"]},{"at":5,"factors":["7/10","2/3","7/12","7/12"],"net":["7/19"]},{"at":7,"factors":["7/10","1/3","7/15","7/15"],"net":["7/22"]}]}
+M466 M325 TOLERANCE Unattenuated {"effects":[{"at":4,"magnitude":2,"requested":"40/1","potential":"40/1"},{"at":5,"magnitude":3,"requested":"40/1","potential":"40/1"},{"at":6,"magnitude":4,"requested":"40/1","potential":"40/1"},{"at":7,"magnitude":5,"requested":"40/1","potential":"40/1"}],"views":[{"at":3,"factors":["7/10","5/6","77/120","77/120"],"net":["77/197"]},{"at":5,"factors":["7/10","1/6","49/120","49/120"],"net":["49/169"]},{"at":7,"factors":["7/10","0/1","7/20","7/20"],"net":["7/27"]}]}
+ ✓ src/test/assembledToleranceFinal.test.ts > final466 m325 tolerance325 independent action earns and receives tolerance 173979ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 34 skipped (35)
+   Start at  16:13:40
+   Duration  239.48s (transform 3.63s, setup 0ms, collect 65.13s, tests 173.98s, environment 0ms, prepare 94ms)
+
+
+EXIT 0; 240.006s
+
+COMMAND npx vitest run src/test/assembledToleranceFinal.test.ts -t "^final466 m325 (continuation325|hidden325) " --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledToleranceFinal.test.ts', '-t', '^final466 m325 (continuation325|hidden325) ', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledToleranceFinal.test.ts > final466 m325 continuation325 earned adaptation and pending receipt 151622ms
+ ✓ src/test/assembledToleranceFinal.test.ts > final466 m325 hidden325 unseen later reserve stays outside cognition 73069ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 33 skipped (35)
+   Start at  16:17:46
+   Duration  290.08s (transform 3.63s, setup 0ms, collect 65.03s, tests 224.69s, environment 0ms, prepare 94ms)
+
+
+EXIT 0; 290.591s
+
+COMMAND npx vitest run src/test/assembledRewardZeroFinal.test.ts src/test/assembledAbsenceFinal.test.ts -t "^final466 m(325 reward325 observed zero|369 (acquiredAbsent|naiveAbsent|acquiredPresent|naivePresent|spaced|acquiredShortfall|naiveShortfall|otherLeaves|otherKey|finite and comparisons)$)" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledRewardZeroFinal.test.ts', 'src/test/assembledAbsenceFinal.test.ts', '-t', '^final466 m(325 reward325 observed zero|369 (acquiredAbsent|naiveAbsent|acquiredPresent|naivePresent|spaced|acquiredShortfall|naiveShortfall|otherLeaves|otherKey|finite and comparisons)$)', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M466 M369 PASS acquiredAbsent [{"law":"LinearGap","d":4,"reference":"54/1","level":"50/1","gap":"4/1","response":"2/5"},{"law":"ThresholdGap","d":4,"reference":"54/1","level":"50/1","gap":"4/1","response":"1/5"},{"law":"FixedReference","d":4,"reference":"50/1","level":"50/1","gap":"0/1","response":"0/1"}]
+ ✓ src/test/assembledAbsenceFinal.test.ts > final466 m369 acquiredAbsent 9363ms
+M466 M369 PASS naiveAbsent [{"law":"LinearGap","d":0,"reference":"50/1","level":"50/1","gap":"0/1","response":"0/1"},{"law":"ThresholdGap","d":0,"reference":"50/1","level":"50/1","gap":"0/1","response":"0/1"},{"law":"FixedReference","d":0,"reference":"50/1","level":"50/1","gap":"0/1","response":"0/1"}]
+ ✓ src/test/assembledAbsenceFinal.test.ts > final466 m369 naiveAbsent 4050ms
+M466 M369 PASS acquiredPresent [{"law":"LinearGap","d":4,"reference":"54/1","level":"54/1","gap":"0/1","response":"0/1"},{"law":"ThresholdGap","d":4,"reference":"54/1","level":"54/1","gap":"0/1","response":"0/1"},{"law":"FixedReference","d":4,"reference":"50/1","level":"54/1","gap":"0/1","response":"0/1"}]
+ ✓ src/test/assembledAbsenceFinal.test.ts > final466 m369 acquiredPresent 4563ms
+M466 M369 PASS naivePresent [{"law":"LinearGap","d":0,"reference":"50/1","level":"54/1","gap":"0/1","response":"0/1"},{"law":"ThresholdGap","d":0,"reference":"50/1","level":"54/1","gap":"0/1","response":"0/1"},{"law":"FixedReference","d":0,"reference":"50/1","level":"54/1","gap":"0/1","response":"0/1"}]
+ ✓ src/test/assembledAbsenceFinal.test.ts > final466 m369 naivePresent 4022ms
+M466 M369 PASS spaced [{"law":"LinearGap","d":2,"reference":"52/1","level":"50/1","gap":"2/1","response":"1/5"},{"law":"ThresholdGap","d":2,"reference":"52/1","level":"50/1","gap":"2/1","response":"0/1"},{"law":"FixedReference","d":2,"reference":"50/1","level":"50/1","gap":"0/1","response":"0/1"}]
+ ✓ src/test/assembledAbsenceFinal.test.ts > final466 m369 spaced 4523ms
+M466 M369 PASS acquiredShortfall [{"law":"LinearGap","d":4,"reference":"54/1","level":"48/1","gap":"6/1","response":"3/5"},{"law":"ThresholdGap","d":4,"reference":"54/1","level":"48/1","gap":"6/1","response":"2/5"},{"law":"FixedReference","d":4,"reference":"50/1","level":"48/1","gap":"2/1","response":"1/5"}]
+ ✓ src/test/assembledAbsenceFinal.test.ts > final466 m369 acquiredShortfall 4551ms
+M466 M369 PASS naiveShortfall [{"law":"LinearGap","d":0,"reference":"50/1","level":"48/1","gap":"2/1","response":"1/5"},{"law":"ThresholdGap","d":0,"reference":"50/1","level":"48/1","gap":"2/1","response":"0/1"},{"law":"FixedReference","d":0,"reference":"50/1","level":"48/1","gap":"2/1","response":"1/5"}]
+ ✓ src/test/assembledAbsenceFinal.test.ts > final466 m369 naiveShortfall 4025ms
+M466 M369 PASS otherLeaves [{"law":"LinearGap","d":4,"reference":"54/1","level":"50/1","gap":"4/1","response":"2/5"},{"law":"ThresholdGap","d":4,"reference":"54/1","level":"50/1","gap":"4/1","response":"1/5"},{"law":"FixedReference","d":4,"reference":"50/1","level":"50/1","gap":"0/1","response":"0/1"}]
+ ✓ src/test/assembledAbsenceFinal.test.ts > final466 m369 otherLeaves 7276ms
+M466 M369 PASS otherKey [{"law":"LinearGap","d":0,"reference":"50/1","level":"50/1","gap":"0/1","response":"0/1"},{"law":"ThresholdGap","d":0,"reference":"50/1","level":"50/1","gap":"0/1","response":"0/1"},{"law":"FixedReference","d":0,"reference":"50/1","level":"50/1","gap":"0/1","response":"0/1"}]
+ ✓ src/test/assembledAbsenceFinal.test.ts > final466 m369 otherKey 4544ms
+ ✓ src/test/assembledAbsenceFinal.test.ts > final466 m369 finite and comparisons
+M466 M325 observed zero/native weak reason/current reference correspondence PASS
+ ✓ src/test/assembledRewardZeroFinal.test.ts > final466 m325 reward325 observed zero changes weak receiving without disclosing physical success 99650ms
+
+ Test Files  2 passed (2)
+      Tests  11 passed | 39 skipped (50)
+   Start at  16:22:42
+   Duration  273.91s (transform 3.69s, setup 0ms, collect 126.57s, tests 146.72s, environment 0ms, prepare 183ms)
+
+
+EXIT 0; 274.522s
+
+COMMAND npx vitest run src/test/assembledAbsenceFinal.test.ts -t "^(final466 m369 all-prefix continuation|correspondence466)" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledAbsenceFinal.test.ts', '-t', '^(final466 m369 all-prefix continuation|correspondence466)', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ✓ src/test/assembledAbsenceFinal.test.ts > final466 m369 all-prefix continuation 207221ms
+ × src/test/assembledAbsenceFinal.test.ts > correspondence466 final tolerance and absence against accepted M325/M369 0.167
+   → m325/zero-sober complete state: expected '97edd8e4cfd5514025a7b685296010a175084…' to be '89eb478cd9f9172af9b6c97d9e1bddad2da7c…' // Object.is equality
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 1 passed | 15 skipped (17)
+   Start at  16:27:21
+   Duration  272.42s (transform 3.39s, setup 0ms, collect 64.81s, tests 207.29s, environment 0ms, prepare 93ms)
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledAbsenceFinal.test.ts > correspondence466 final tolerance and absence against accepted M325/M369 0.167
+AssertionError: m325/zero-sober complete state: expected '97edd8e4cfd5514025a7b685296010a175084…' to be '89eb478cd9f9172af9b6c97d9e1bddad2da7c…' // Object.is equality
+
+Expected: "89eb478cd9f9172af9b6c97d9e1bddad2da7cbb78290983b9851ff03c242e93e"
+Received: "97edd8e4cfd5514025a7b685296010a175084da481233bcdcdf5c3ac7399478a"
+
+ ❯ Module.correspondParts src/test/fixtures/finalSaveCorrespondence.ts:104:46
+    102|  * byte-exact; trace rows and outputs follow exactly the same rules as…
+    103| export function correspondParts(old:{state:Uint8Array;outputs:Uint8Arr…
+    104|  expect(hash(now.state),p+' complete state').toBe(hash(old.state));
+       |                                              ^
+    105|  const r=correspondRows(items(decode(old.trace),'list'),items(decode(n…
+    106|  return {path:p,state:hash(now.state),traceRows:items(decode(now.trace…
+ ❯ src/test/assembledAbsenceFinal.test.ts:105:14
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+EXIT 1; 272.957s
+
+COMMAND node node_modules/vite-node/vite-node.mjs C:/Users/scoob/AppData/Local/Temp/claude/s/706221644289/scratchpad/diag466.ts
+ARGV ['node', 'node_modules/vite-node/vite-node.mjs', 'C:/Users/scoob/AppData/Local/Temp/claude/s/706221644289/scratchpad/diag466.ts']
+zero-sober entries 40 40 onlyOld [] onlyNew [] changed 1
+   415/2 07020522617373656d626c65642d6964656e746974792d656c69676962696c6974792f302e31070107070526617373656d626c65642d70726f74656374696f6e2f302e312f7175616c696669636174696f6e0bf208025307050523617373656d626c65642d70726f74656374696f6e2f302e312f65787072657373696f6e0aaa03020401010bf108024502010aa903010201010bf008 => 07020522617373656d626c65642d6964656e746974792d656c69676962696c6974792f302e31070107070526617373656d626c65642d70726f74656374696f6e2f302e312f7175616c696669636174696f6e0bf208025307050523617373656d626c65642d70726f74656374696f6e2f302e312f65787072657373696f6e0aaa03020401010bf108024502010aa903010201010bf008
+zero-slow entries 40 40 onlyOld [] onlyNew [] changed 1
+   415/2 07020522617373656d626c65642d6964656e746974792d656c69676962696c6974792f302e31070107070526617373656d626c65642d70726f74656374696f6e2f302e312f7175616c696669636174696f6e0bf208025307050523617373656d626c65642d70726f74656374696f6e2f302e312f65787072657373696f6e0aaa03020401010bf108024502010aa903010201010bf008 => 07020522617373656d626c65642d6964656e746974792d656c69676962696c6974792f302e31070107070526617373656d626c65642d70726f74656374696f6e2f302e312f7175616c696669636174696f6e0bf208025307050523617373656d626c65642d70726f74656374696f6e2f302e312f65787072657373696f6e0aaa03020401010bf108024502010aa903010201010bf008
+
+EXIT 0; 1.084s
+
+COMMAND npx tsc -b --pretty false
+ARGV ['node', 'node_modules/typescript/bin/tsc', '-b', '--pretty', 'false']
+
+EXIT 0; 27.001s
+
+COMMAND npx vitest run src/test/assembledAbsenceFinal.test.ts -t "^correspondence466" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledAbsenceFinal.test.ts', '-t', '^correspondence466', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ × src/test/assembledAbsenceFinal.test.ts > correspondence466 final tolerance and absence against accepted M325/M369 0.167 15851ms
+   → m369 acquiredAbsent semantic values: expected { terminalAssessment: [ …(3) ], …(6) } to deeply equal { …(6) }
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 16 skipped (17)
+   Start at  16:41:55
+   Duration  80.74s (transform 3.33s, setup 0ms, collect 64.56s, tests 15.85s, environment 0ms, prepare 95ms)
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledAbsenceFinal.test.ts > correspondence466 final tolerance and absence against accepted M325/M369 0.167
+AssertionError: m369 acquiredAbsent semantic values: expected { terminalAssessment: [ …(3) ], …(6) } to deeply equal { …(6) }
+
+- Expected
++ Received
+
+  Object {
+    "initial": "a6d65df69a07a434681e93cc31f46e0a751bbfaccc1dce406aebebab025b4a7b",
+    "inputs": "58440c626b72277c51b1635c16b608f140193fe6142b4d3cfbfd918b6cf4c6f6",
+    "patches": 18,
+    "probes": Array [
+      Array [
+        Object {
+          "d": 0,
+          "gap": "0/1",
+          "law": "LinearGap",
+          "level": "50/1",
+          "reference": "50/1",
+          "response": "0/1",
+        },
+        Object {
+          "d": 0,
+          "gap": "0/1",
+          "law": "ThresholdGap",
+          "level": "50/1",
+          "reference": "50/1",
+          "response": "0/1",
+        },
+        Object {
+          "d": 0,
+          "gap": "0/1",
+          "law": "FixedReference",
+          "level": "50/1",
+          "reference": "50/1",
+          "response": "0/1",
+        },
+      ],
+      Array [
+        Object {
+          "d": 1,
+          "gap": "1/1",
+          "law": "LinearGap",
+          "level": "50/1",
+          "reference": "51/1",
+          "response": "1/10",
+        },
+        Object {
+          "d": 1,
+          "gap": "1/1",
+          "law": "ThresholdGap",
+          "level": "50/1",
+          "reference": "51/1",
+          "response": "0/1",
+        },
+        Object {
+          "d": 1,
+          "gap": "0/1",
+          "law": "FixedReference",
+          "level": "50/1",
+          "reference": "50/1",
+          "response": "0/1",
+        },
+      ],
+      Array [
+        Object {
+          "d": 2,
+          "gap": "2/1",
+          "law": "LinearGap",
+          "level": "50/1",
+          "reference": "52/1",
+          "response": "1/5",
+        },
+        Object {
+          "d": 2,
+          "gap": "2/1",
+          "law": "ThresholdGap",
+          "level": "50/1",
+          "reference": "52/1",
+          "response": "0/1",
+        },
+        Object {
+          "d": 2,
+          "gap": "0/1",
+          "law": "FixedReference",
+          "level": "50/1",
+          "reference": "50/1",
+          "response": "0/1",
+        },
+      ],
+      Array [
+        Object {
+          "d": 3,
+          "gap": "3/1",
+          "law": "LinearGap",
+          "level": "50/1",
+          "reference": "53/1",
+          "response": "3/10",
+        },
+        Object {
+          "d": 3,
+          "gap": "3/1",
+          "law": "ThresholdGap",
+          "level": "50/1",
+          "reference": "53/1",
+          "response": "1/10",
+        },
+        Object {
+          "d": 3,
+          "gap": "0/1",
+          "law": "FixedReference",
+          "level": "50/1",
+          "reference": "50/1",
+          "response": "0/1",
+        },
+      ],
+      Array [
+        Object {
+          "d": 4,
+          "gap": "4/1",
+          "law": "LinearGap",
+          "level": "50/1",
+          "reference": "54/1",
+          "response": "2/5",
+        },
+        Object {
+          "d": 4,
+          "gap": "4/1",
+          "law": "ThresholdGap",
+          "level": "50/1",
+          "reference": "54/1",
+          "response": "1/5",
+        },
+        Object {
+          "d": 4,
+          "gap": "0/1",
+          "law": "FixedReference",
+          "level": "50/1",
+          "reference": "50/1",
+          "response": "0/1",
+        },
+      ],
+    ],
+    "protected5": Object {},
+    "restored": true,
++   "terminalAssessment": Array [
++     Object {
++       "d": 4,
++       "gap": "4/1",
++       "law": "LinearGap",
++       "level": "50/1",
++       "reference": "54/1",
++       "response": "2/5",
++     },
++     Object {
++       "d": 4,
++       "gap": "4/1",
++       "law": "ThresholdGap",
++       "level": "50/1",
++       "reference": "54/1",
++       "response": "1/5",
++     },
++     Object {
++       "d": 4,
++       "gap": "0/1",
++       "law": "FixedReference",
++       "level": "50/1",
++       "reference": "50/1",
++       "response": "0/1",
++     },
++   ],
+  }
+
+ ❯ src/test/assembledAbsenceFinal.test.ts:108:78
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+EXIT 1; 81.265s
+
+COMMAND npx vitest run src/test/assembledAbsenceFinal.test.ts -t "^correspondence466" --maxWorkers=1 --minWorkers=1 --fileParallelism=false --reporter=verbose --disableConsoleIntercept
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledAbsenceFinal.test.ts', '-t', '^correspondence466', '--maxWorkers=1', '--minWorkers=1', '--fileParallelism=false', '--reporter=verbose', '--disableConsoleIntercept']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+M466 correspondence 27 2 2502 9 18 [] {"acquiredAbsent/trace5":false,"acquiredAbsent/protected5/outputs":true,"naiveAbsent/trace5":false,"naiveAbsent/protected5/outputs":true,"acquiredPresent/trace5":false,"acquiredPresent/protected5/outputs":true,"naivePresent/trace5":false,"naivePresent/protected5/outputs":true,"spaced/trace5":false,"spaced/protected5/outputs":true,"acquiredShortfall/trace5":false,"acquiredShortfall/protected5/outputs":true,"naiveShortfall/trace5":false,"naiveShortfall/protected5/outputs":true,"otherLeaves/trace5":false,"otherLeaves/protected5/outputs":true,"otherKey/trace5":false,"otherKey/protected5/outputs":true}
+ ✓ src/test/assembledAbsenceFinal.test.ts > correspondence466 final tolerance and absence against accepted M325/M369 0.167 18093ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 16 skipped (17)
+   Start at  16:43:38
+   Duration  83.43s (transform 3.31s, setup 0ms, collect 64.98s, tests 18.09s, environment 0ms, prepare 94ms)
+
+
+EXIT 0; 83.957s
+
+COMMAND node node_modules/vite-node/vite-node.mjs C:/Users/scoob/AppData/Local/Temp/claude/s/706221644289/scratchpad/diag466.ts
+ARGV ['node', 'node_modules/vite-node/vite-node.mjs', 'C:/Users/scoob/AppData/Local/Temp/claude/s/706221644289/scratchpad/diag466.ts']
+zero-sober entries 40 40 onlyOld [] onlyNew [] changed 1
+   415/2 len 5485->5485 first 2240  OLD one.....................character/bridge-subject.......definition/protocol-contact-two...............experiencedPleasure.....Commitment................................character/bridge-subject.......definition/protocol-contact-one....................character/bridge-subject.............content/task-a  NEW one.....................character/bridge-subject.......definition/protocol-contact-two...............protectiveGoal.....Commitment................................character/bridge-subject.......definition/protocol-contact-two....................character/bridge-subject.............content/task-b.....
+zero-slow entries 40 40 onlyOld [] onlyNew [] changed 1
+   415/2 len 5485->5485 first 2240  OLD one.....................character/bridge-subject.......definition/protocol-contact-two...............experiencedPleasure.....Commitment................................character/bridge-subject.......definition/protocol-contact-one....................character/bridge-subject.............content/task-a  NEW one.....................character/bridge-subject.......definition/protocol-contact-two...............protectiveGoal.....Commitment................................character/bridge-subject.......definition/protocol-contact-two....................character/bridge-subject.............content/task-b.....
+
+EXIT 0; 1.043s
+
+COMMAND node node_modules/vite-node/vite-node.mjs C:/Users/scoob/AppData/Local/Temp/claude/s/706221644289/scratchpad/diag466b.ts
+ARGV ['node', 'node_modules/vite-node/vite-node.mjs', 'C:/Users/scoob/AppData/Local/Temp/claude/s/706221644289/scratchpad/diag466b.ts']
+top list["assembled-identity-eligibility/0.1",list[list["assembled-protection/0.1/qualification",id(83),list["assembled-protection/0.1/expression",r426,57,..5],..7]]]
+415[1][0][2][1].426:2.425:2.409:3.408:2.403:6 list len 2 SAME MULTISET, reordered idx [0,1]
+    0 OLD list["experiencedPleasure",id("Commitment"),r402]  NEW list["protectiveGoal",id("Commitment"),r402]
+    1 OLD list["protectiveGoal",id("Commitment"),r402]  NEW list["experiencedPleasure",id("Commitment"),r402]
+
+EXIT 0; 1.056s
+
+COMMAND node node_modules/vite-node/vite-node.mjs C:/Users/scoob/AppData/Local/Temp/claude/s/706221644289/scratchpad/diag466c.ts
+ARGV ['node', 'node_modules/vite-node/vite-node.mjs', 'C:/Users/scoob/AppData/Local/Temp/claude/s/706221644289/scratchpad/diag466c.ts']
+{"assembled-formation/0.1/reasons=>assembled-relationship-people/0.1/appraisal":9,"assembled-relationship-people/0.1/appraisal=>assembled-embarrassment/0.1/reasons":9,"assembled-embarrassment/0.1/reasons=>assembled-action-memory/0.1/reasons":9,"assembled-action-memory/0.1/reasons=>assembled-reason-evidence/0.1/produced":9,"assembled-reason-evidence/0.1/produced=>assembled-receipt-reasons/0.1":9,"assembled-receipt-reasons/0.1=>assembled-numeric-reward/0.2/reasons":9,"assembled-numeric-reward/0.2/reasons=>assembled-protection/0.1":9,"assembled-protection/0.1=>assembled-formation/0.1/reasons":9}
+zero-sober outputs 680 680 differ 102 afterSortingDescriptions 72 | trace 797 797 nonformation rows differ 49 afterSorting 0 fields {"4":43,"12":40,"13":27,"16":1,"17":1,"18":30} formationRows 18
+{"assembled-formation/0.1/reasons=>assembled-relationship-people/0.1/appraisal":9,"assembled-relationship-people/0.1/appraisal=>assembled-embarrassment/0.1/reasons":9,"assembled-embarrassment/0.1/reasons=>assembled-action-memory/0.1/reasons":9,"assembled-action-memory/0.1/reasons=>assembled-reason-evidence/0.1/produced":9,"assembled-reason-evidence/0.1/produced=>assembled-receipt-reasons/0.1":9,"assembled-receipt-reasons/0.1=>assembled-numeric-reward/0.2/reasons":9,"assembled-numeric-reward/0.2/reasons=>assembled-protection/0.1":9,"assembled-protection/0.1=>assembled-formation/0.1/reasons":9}
+zero-slow outputs 679 679 differ 102 afterSortingDescriptions 72 | trace 796 796 nonformation rows differ 48 afterSorting 0 fields {"4":42,"12":39,"13":27,"16":1,"17":1,"18":30} formationRows 18
+
+EXIT 0; 13.734s
+
+COMMAND node node_modules/vite-node/vite-node.mjs C:/Users/scoob/AppData/Local/Temp/claude/s/706221644289/scratchpad/diag466d.ts
+ARGV ['node', 'node_modules/vite-node/vite-node.mjs', 'C:/Users/scoob/AppData/Local/Temp/claude/s/706221644289/scratchpad/diag466d.ts']
+zero-sober stateEqualAfterCanonicalDescriptionOrder true stateEqualRaw false formationP ["0/1","undefined/undefined"] formationRows 18 rowsWhereFormationOutputDiffersFromInput 12
+zero-slow stateEqualAfterCanonicalDescriptionOrder true stateEqualRaw false formationP ["0/1","undefined/undefined"] formationRows 18 rowsWhereFormationOutputDiffersFromInput 12
+
+EXIT 0; 9.642s
+
+COMMAND node -e "for(const f of ['diag466.ts','diag466b.ts','diag466c.ts','diag466d.ts'])console.log('=== '+f+'\n'+require('fs').readFileSync('C:/Users/scoob/AppData/Local/Temp/claude/s/706221644289/scratchpad/'+f,'utf8'))"
+ARGV ['node', '-e', "for(const f of ['diag466.ts','diag466b.ts','diag466c.ts','diag466d.ts'])console.log('=== '+f+'\\n'+require('fs').readFileSync('C:/Users/scoob/AppData/Local/Temp/claude/s/706221644289/scratchpad/'+f,'utf8'))"]
+=== diag466.ts
+import {readFileSync} from 'node:fs';
+import {inflateSync} from 'node:zlib';
+import {decodeCognitive as decode} from 'C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/src/assembled/codecs';
+import {restoreAuthoritativeState,statePathValue} from 'C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/src/substrate/state';
+import {canonicalEncode as enc} from 'C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/src/substrate/canonicalEncoding';
+import {dataKey as key} from 'C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/src/campaign2/canonicalData';
+const root='C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/docs/planning/';
+const old=JSON.parse(readFileSync(root+'ASSEMBLED_CHARACTER_M325_REWARD_EVIDENCE.json','utf8')),now=JSON.parse(readFileSync(root+'ASSEMBLED_CHARACTER_M466_EVIDENCE.json','utf8')).m325;
+const inf=(b:any)=>new Uint8Array(inflateSync(Buffer.from(b.deflate,'base64')));
+for(const k of ['zero-sober','zero-slow']){
+ const a=restoreAuthoritativeState(decode(inf(old[k].state))),b=restoreAuthoritativeState(decode(inf(now[k].state)));
+ const ma=new Map(a.entries().map(e=>[key(statePathValue(e.path)),e])),mb=new Map(b.entries().map(e=>[key(statePathValue(e.path)),e]));
+ const only=(x:Map<string,any>,y:Map<string,any>)=>[...x.keys()].filter(p=>!y.has(p)).map(p=>{const e=x.get(p);return e.path.rootStateTypeId+'/'+e.path.fieldId+' '+enc(e.value).length+'B';});
+ const diff=[...ma.keys()].filter(p=>mb.has(p)&&key(ma.get(p).value)!==key(mb.get(p).value)).map(p=>{const x=key(ma.get(p).value),y=key(mb.get(p).value);let i=0;while(x[i]===y[i])i++;const txt=(h:string)=>Buffer.from(h.slice(Math.max(0,i-200)&~1,i+400),'hex').toString('latin1').replace(/[^ -~]/g,'.');return ma.get(p).path.rootStateTypeId+'/'+ma.get(p).path.fieldId+' len '+x.length/2+'->'+y.length/2+' first '+i/2+'  OLD '+txt(x)+'  NEW '+txt(y);});
+ console.log(k,'entries',ma.size,mb.size,'onlyOld',JSON.stringify(only(ma,mb)),'onlyNew',JSON.stringify(only(mb,ma)),'changed',diff.length);for(const d of diff)console.log('  ',d);
+}
+
+=== diag466b.ts
+import {readFileSync} from 'node:fs';
+import {inflateSync} from 'node:zlib';
+import {decodeCognitive as decode} from 'C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/src/assembled/codecs';
+import {restoreAuthoritativeState,statePathValue} from 'C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/src/substrate/state';
+import {dataKey as key} from 'C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/src/campaign2/canonicalData';
+const root='C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/docs/planning/';
+const old=JSON.parse(readFileSync(root+'ASSEMBLED_CHARACTER_M325_REWARD_EVIDENCE.json','utf8')),now=JSON.parse(readFileSync(root+'ASSEMBLED_CHARACTER_M466_EVIDENCE.json','utf8')).m325;
+const inf=(b:any)=>new Uint8Array(inflateSync(Buffer.from(b.deflate,'base64')));
+const brief=(v:any):string=>typeof v==='boolean'?String(v):v.kind==='text'?JSON.stringify(v.value):v.kind==='list'||v.kind==='set'?v.kind+'['+v.items.slice(0,3).map(brief).join(',')+(v.items.length>3?',..'+v.items.length:'')+']':v.kind==='record'?'r'+v.schema.typeId:v.kind==='typedIdentifier'?'id('+brief(v.payload)+')':v.kind==='rational'?v.numerator+'/'+v.denominator:v.kind==='signed'||v.kind==='unsigned'?String(v.value):v.kind;
+function walk(a:any,b:any,p:string){if(key(a)===key(b))return;
+ if(typeof a!=='boolean'&&typeof b!=='boolean'&&a.kind===b.kind&&(a.kind==='list'||a.kind==='set')&&a.items.length===b.items.length){
+  const ka=a.items.map(key),kb=b.items.map(key),sameMultiset=JSON.stringify([...ka].sort())===JSON.stringify([...kb].sort());
+  const diffIdx=ka.map((k:string,i:number)=>k===kb[i]?-1:i).filter((i:number)=>i>=0);
+  if(sameMultiset){console.log(p,a.kind,'len',a.items.length,'SAME MULTISET, reordered idx',JSON.stringify(diffIdx));for(const i of diffIdx)console.log('   ',i,'OLD',brief(a.items[i]),' NEW',brief(b.items[i]));return;}
+  for(const i of diffIdx)walk(a.items[i],b.items[i],p+'['+i+']');return;}
+ if(typeof a!=='boolean'&&a.kind==='record'&&b.kind==='record'){for(const [k,x] of a.fields)walk(x,b.fields.get(k),p+'.'+a.schema.typeId+':'+k);return;}
+ console.log(p,'LEAF',brief(a),'=>',brief(b));}
+for(const k of ['zero-sober']){const a=restoreAuthoritativeState(decode(inf(old[k].state))),b=restoreAuthoritativeState(decode(inf(now[k].state)));
+ const ea=a.entries().find(e=>e.path.rootStateTypeId===415n&&e.path.fieldId===2n)!,eb=b.entries().find(e=>e.path.rootStateTypeId===415n&&e.path.fieldId===2n)!;console.log('top',brief(ea.value));walk(ea.value,eb.value,'415');}
+
+=== diag466c.ts
+import {readFileSync} from 'node:fs';
+import {inflateSync} from 'node:zlib';
+import {decodeCognitive as decode} from 'C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/src/assembled/codecs';
+import {dataKey as key} from 'C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/src/campaign2/canonicalData';
+const root='C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/docs/planning/';
+const old=JSON.parse(readFileSync(root+'ASSEMBLED_CHARACTER_M325_REWARD_EVIDENCE.json','utf8')),now=JSON.parse(readFileSync(root+'ASSEMBLED_CHARACTER_M466_EVIDENCE.json','utf8')).m325;
+const inf=(b:any)=>new Uint8Array(inflateSync(Buffer.from(b.deflate,'base64')));
+// normalize: sort field6 (descriptions) of every 403 record
+function norm(v:any):any{if(typeof v==='boolean')return v;
+ if(v.kind==='record'){const fields=new Map([...v.fields].map(([k,x]:any)=>[k,norm(x)]));if(v.schema.typeId===403n&&fields.has(6n)){const d=fields.get(6n);if(d.kind==='list')fields.set(6n,{...d,items:[...d.items].sort((a:any,b:any)=>key(a)<key(b)?-1:1)});}return {...v,fields};}
+ if(v.kind==='list'||v.kind==='set')return {...v,items:v.items.map(norm)};
+ if(v.kind==='map')return {...v,entries:v.entries.map(([k,x]:any)=>[norm(k),norm(x)])};
+ if(v.kind==='typedIdentifier')return {...v,payload:norm(v.payload)};return v;}
+const SEAM='seam/assembled-formation';
+for(const k of ['zero-sober','zero-slow']){
+ const oa=decode(inf(old[k].outputs)) as any,ob=decode(inf(now[k].outputs)) as any,ta=decode(inf(old[k].trace)) as any,tb=decode(inf(now[k].trace)) as any;
+ let outRaw=0,outNorm=0;const kinds:Record<string,number>={};const lab=(v:any)=>v.kind==='record'?'r'+v.schema.typeId:v.kind==='list'&&v.items[0]?.kind==='text'?v.items[0].value:v.kind;for(let i=0;i<oa.items.length;i++){if(key(oa.items[i])!==key(ob.items[i])){outRaw++;if(key(norm(oa.items[i]))!==key(norm(ob.items[i]))){outNorm++;const l=lab(oa.items[i])+(lab(oa.items[i])===lab(ob.items[i])?'':'=>'+lab(ob.items[i]));kinds[l]=(kinds[l]??0)+1;}}}console.log(JSON.stringify(kinds));
+ let rows=0,rowsNorm=0,fieldsHit:Record<string,number>={};const formationIdx:number[]=[];
+ for(let i=0;i<ta.items.length;i++){const a=ta.items[i],b=tb.items[i];const isF=key(a.fields.get(5n)).includes(Buffer.from(SEAM).toString('hex'));if(isF){formationIdx.push(i);continue;}
+  let d=false,dn=false;for(const [f,x] of a.fields){if(f===2n||f===3n)continue;if(key(x)!==key(b.fields.get(f))){d=true;fieldsHit[String(f)]=(fieldsHit[String(f)]??0)+1;if(key(norm(x))!==key(norm(b.fields.get(f))))dn=true;}}if(d)rows++;if(dn)rowsNorm++;}
+ console.log(k,'outputs',oa.items.length,ob.items.length,'differ',outRaw,'afterSortingDescriptions',outNorm,'| trace',ta.items.length,tb.items.length,'nonformation rows differ',rows,'afterSorting',rowsNorm,'fields',JSON.stringify(fieldsHit),'formationRows',formationIdx.length);
+}
+
+=== diag466d.ts
+import {readFileSync} from 'node:fs';
+import {inflateSync} from 'node:zlib';
+import {decodeCognitive as decode} from 'C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/src/assembled/codecs';
+import {dataKey as key} from 'C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/src/campaign2/canonicalData';
+import {canonicalEncode as enc} from 'C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/src/substrate/canonicalEncoding';
+const root='C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/docs/planning/';
+const old=JSON.parse(readFileSync(root+'ASSEMBLED_CHARACTER_M325_REWARD_EVIDENCE.json','utf8')),now=JSON.parse(readFileSync(root+'ASSEMBLED_CHARACTER_M466_EVIDENCE.json','utf8')).m325;
+const inf=(b:any)=>new Uint8Array(inflateSync(Buffer.from(b.deflate,'base64')));
+const id=(v:any)=>{const a=v.items;return key({kind:'list',items:[a[0],a[1],a[2].fields.get(1n)]} as any);};
+function norm(v:any):any{if(typeof v==='boolean')return v;
+ if(v.kind==='record'){const fields=new Map([...v.fields].map(([k,x]:any)=>[k,norm(x)]));if(v.schema.typeId===403n&&v.schema.schemaVersion>=3n&&fields.has(6n)){const d=fields.get(6n);fields.set(6n,{...d,items:[...d.items].sort((a:any,b:any)=>id(a)<id(b)?-1:id(a)>id(b)?1:0)});}return {...v,fields};}
+ if(v.kind==='list'||v.kind==='set')return {...v,items:v.items.map(norm)};
+ if(v.kind==='map')return {...v,entries:v.entries.map(([k,x]:any)=>[norm(k),norm(x)])};
+ if(v.kind==='typedIdentifier')return {...v,payload:norm(v.payload)};return v;}
+const SEAM=Buffer.from('seam/assembled-formation').toString('hex');
+for(const k of ['zero-sober','zero-slow']){
+ const sa=decode(inf(old[k].state)),sb=decode(inf(now[k].state));
+ const ta=decode(inf(old[k].trace)) as any,tb=decode(inf(now[k].trace)) as any;
+ const Ps=tb.items.filter((t:any)=>key(t.fields.get(5n)).includes(SEAM)).map((t:any)=>{const o=t.fields.get(13n).items[1];return o.items[1].numerator+'/'+o.items[1].denominator;});
+ const reordered=tb.items.filter((t:any)=>key(t.fields.get(5n)).includes(SEAM)).filter((t:any)=>{const i=t.fields.get(12n).items[0],o=t.fields.get(13n).items[0];return key(i)!==key(o);}).length;
+ console.log(k,'stateEqualAfterCanonicalDescriptionOrder',key(norm(sa))===key(norm(sb)),'stateEqualRaw',key(sa)===key(sb),'formationP',JSON.stringify([...new Set(Ps)]),'formationRows',Ps.length,'rowsWhereFormationOutputDiffersFromInput',reordered);
+}
+
+
+EXIT 0; 0.051s
+
+COMMAND git diff --stat 83bf9a6c3 -- src docs/formal reference
+ARGV ['git', 'diff', '--stat', '83bf9a6c3', '--', 'src', 'docs/formal', 'reference']
+ src/test/fixtures/finalSaveCorrespondence.ts | 65 +++++++++++++++++++++-------
+ 1 file changed, 50 insertions(+), 15 deletions(-)
+warning: in the working copy of 'src/test/fixtures/finalSaveCorrespondence.ts', LF will be replaced by CRLF the next time Git touches it
+
+EXIT 0; 0.044s
+
+COMMAND git status --short -- src docs/formal reference
+ARGV ['git', 'status', '--short', '--', 'src', 'docs/formal', 'reference']
+ M src/test/fixtures/finalSaveCorrespondence.ts
+?? src/test/assembledAbsenceFinal.test.ts
+?? src/test/assembledRewardZeroFinal.test.ts
+?? src/test/assembledToleranceFinal.test.ts
+
+EXIT 0; 0.048s
+
+COMMAND npm run check:boundaries
+ARGV ['npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+EXIT 0; 3.672s
+
+COMMAND npm run evidence:verify
+ARGV ['npm', 'run', 'evidence:verify']
+
+> characterlab@0.1.0 evidence:verify
+> node scripts/restore-evidence.mjs --verify
+
+already verified: docs/planning/campaign3-history-universe-rev1/units.jsonl
+already verified: docs/planning/campaign3-history-universe-rev1/occurrences.jsonl
+already verified: docs/planning/BIOLOGICAL_SYSTEM_RESULT_REV1.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M261_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M268_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M325_REWARD_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M248_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M267_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M328_PRIORITY_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M246_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M329_ACQUIRED_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M249_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M330_ALTERNATIVES_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M250_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M331_CORRECTIONS_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M332_OUTCOME_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M253_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M336_CONFIDENCE_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M254_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M337_CAUSAL_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M255_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M338_EXPECTATION_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M263_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M269_WORKSPACE_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M341_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M269_INTENTION_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M342_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M275_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M344_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M274_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M278_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M346_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M277_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M279_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M347_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M280_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M348_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M281_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M349_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M285_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M351_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M286_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M352_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M353_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M287_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M354_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M357_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M358_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M359_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M360_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M361_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M362_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M293_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M364_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M365_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M366_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M289_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M290_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M367_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M291_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M368_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M371_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M372_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M375_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M376_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M377_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M378_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M379_ORIGINAL.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M380_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M381_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M382_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M383_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M384_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M386_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M387_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M389_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M390_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M391_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M392_OBSERVERS.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M393_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M394_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M395_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M396_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M398_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M403_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M404_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M405_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M406_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M407_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M408_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M409_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M410_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M411_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M412_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M413_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M414_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M415_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M416_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M417_ORIGINAL.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M418_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M419_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M420_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M421_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M435_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M439_CONFIDENCE_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M447_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M448_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M449_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M450_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M451_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M452_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M454_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M455_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M456_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M457_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M459_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M461_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M462_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M463_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M464_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M465_EVIDENCE.json
+already verified: docs/planning/ASSEMBLED_CHARACTER_M466_EVIDENCE.json
+
+EXIT 0; 6.161s
+
+COMMAND npm run check:research
+ARGV ['npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4524}
+
+EXIT 0; 3.390s
+
+COMMAND git diff --cached --check
+ARGV ['git', 'diff', '--cached', '--check']
+
+EXIT 0; 0.054s
+
+COMMAND npm run check:git-size
+ARGV ['npm', 'run', 'check:git-size']
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.746s

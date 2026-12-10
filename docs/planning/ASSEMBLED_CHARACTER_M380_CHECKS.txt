@@ -1,0 +1,125 @@
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCostlyReward.test.ts", "-t", "^costly378 (noLoad 0|withheld 0)$"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledCostlyReward.test.ts > costly378 noLoad 0
+M378 noLoad 0 9 1/4 0/1 1 1/4
+M378 noLoad 0 10 1/4 0/1 1 1/4
+M378 noLoad 0 11 1/4 0/1 1 1/4
+M378 noLoad 0 12 1/4 0/1 1 1/4
+M378 noLoad 0 13 1/4 0/1 1 1/4
+M378 noLoad 0 14 1/4 0/1 1 1/4
+M378 noLoad 0 15 1/4 0/1 1 1/4
+M378 noLoad 0 16 1/4 0/1 1 1/4
+
+stdout | src/test/assembledCostlyReward.test.ts > costly378 withheld 0
+M378 withheld 0 9 1/4 0/1 1 1/4
+M378 withheld 0 10 1/4 0/1 1 1/4
+M378 withheld 0 11 1/4 377/432 0 1/4
+M378 withheld 0 12 1/4 377/432 0 1/4
+M378 withheld 0 13 1/4 377/432 0 1/4
+M378 withheld 0 14 1/4 377/432 0 1/4
+M378 withheld 0 15 1/4 0/1 1 1/4
+M378 withheld 0 16 1/4 0/1 1 1/4
+
+ ✓ src/test/assembledCostlyReward.test.ts (35 tests | 33 skipped) 356385ms
+   ✓ costly378 noLoad 0 179383ms
+   ✓ costly378 withheld 0 177000ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 33 skipped (35)
+   Start at  22:36:01
+   Duration  420.95s (transform 3.50s, setup 0ms, collect 64.07s, tests 356.38s, environment 0ms, prepare 121ms)
+
+
+EXIT 0; 421.479s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCostlyReward.test.ts", "-t", "^costly378 (main 1|noLoad 1)$"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledCostlyReward.test.ts > costly378 main 1
+M378 main 1 9 1/4 0/1 1 1/4
+M378 main 1 10 1/4 0/1 1 1/4
+M378 main 1 11 1/4 377/432 0 2/5
+M378 main 1 12 2/5 377/432 0 1/2
+M378 main 1 13 1/2 73/96 0 4/7
+M378 main 1 14 4/7 73/96 0 5/8
+M378 main 1 15 5/8 0/1 1 5/8
+M378 main 1 16 5/8 0/1 1 5/8
+
+stdout | src/test/assembledCostlyReward.test.ts > costly378 noLoad 1
+M378 noLoad 1 9 1/4 0/1 1 1/4
+M378 noLoad 1 10 1/4 0/1 1 1/4
+M378 noLoad 1 11 1/4 0/1 1 1/4
+M378 noLoad 1 12 1/4 0/1 1 1/4
+M378 noLoad 1 13 1/4 0/1 1 1/4
+M378 noLoad 1 14 1/4 0/1 1 1/4
+M378 noLoad 1 15 1/4 0/1 1 1/4
+M378 noLoad 1 16 1/4 0/1 1 1/4
+
+ ✓ src/test/assembledCostlyReward.test.ts (35 tests | 33 skipped) 357145ms
+   ✓ costly378 main 1 189846ms
+   ✓ costly378 noLoad 1 167298ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 33 skipped (35)
+   Start at  22:43:18
+   Duration  422.36s (transform 3.43s, setup 0ms, collect 64.66s, tests 357.15s, environment 0ms, prepare 126ms)
+
+
+EXIT 0; 422.888s
+
+$ ["node", "node_modules/vitest/vitest.mjs", "run", "src/test/assembledCostlyReward.test.ts", "-t", "^costly378 withheld 1$"]
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledCostlyReward.test.ts > costly378 withheld 1
+M378 withheld 1 9 1/4 0/1 1 1/4
+M378 withheld 1 10 1/4 0/1 1 1/4
+M378 withheld 1 11 1/4 377/432 0 1/4
+M378 withheld 1 12 1/4 377/432 0 1/4
+M378 withheld 1 13 1/4 377/432 0 1/4
+M378 withheld 1 14 1/4 377/432 0 1/4
+M378 withheld 1 15 1/4 0/1 1 1/4
+M378 withheld 1 16 1/4 0/1 1 1/4
+
+ ✓ src/test/assembledCostlyReward.test.ts (35 tests | 34 skipped) 191150ms
+   ✓ costly378 withheld 1 191149ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 34 skipped (35)
+   Start at  22:50:32
+   Duration  255.93s (transform 3.46s, setup 0ms, collect 64.29s, tests 191.15s, environment 0ms, prepare 122ms)
+
+
+EXIT 0; 256.460s
+
+$ ["node", "node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.json"]
+
+EXIT 0; 24.309s
+
+Preservation/integrity PASS; archives added=['evidence-archives/ASSEMBLED_CHARACTER_M380_EVIDENCE.json.gz']
+EXIT 0; 0.424s
+
+$ node scripts/check-reference-boundary.mjs
+Reference boundary check passed.
+
+EXIT 0; 3.610s
+
+$ node scripts/check-research-obligations.mjs
+PASS: research obligation references and dispositions {"active":2,"conditional":16,"closed":4,"unowned":0,"verdicts":103,"reports":4445}
+
+EXIT 0; 3.539s
+
+$ git diff --cached --check
+
+EXIT 0; 0.043s
+
+$ node scripts/check-git-file-sizes.mjs
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.340s
+
+PASS types/behavior, preservation, boundaries/research and staged checks. Verification 1133.092s +30s closing = 1163.092s/1800; longest 422.888s/600.

@@ -1,0 +1,224 @@
+
+COMMAND npx tsc --noEmit -p tsconfig.json
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit', '-p', 'tsconfig.json']
+
+EXIT 0; 26.296s
+
+COMMAND npx vitest run src/test/assembledBiographyFinalReplay.test.ts -t "^M435 native" --maxWorkers=1 --no-file-parallelism --reporter=verbose
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledBiographyFinalReplay.test.ts', '-t', '^M435 native', '--maxWorkers=1', '--no-file-parallelism', '--reporter=verbose']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ × src/test/assembledBiographyFinalReplay.test.ts > M435 native: uninterrupted full calendar preserves lossless continuation reference 958ms
+   → Cannot read properties of undefined (reading 'kind')
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledBiographyFinalReplay.test.ts > M435 native: uninterrupted full calendar preserves lossless continuation reference
+TypeError: Cannot read properties of undefined (reading 'kind')
+ ❯ encodeValue src/substrate/canonicalEncoding.ts:136:17
+    134|   if (value === true) return output.push(Tag.True), undefined;
+    135| 
+    136|   switch (value.kind) {
+       |                 ^
+    137|     case 'unsigned':
+    138|       output.push(Tag.Unsigned, ...encodeUnsigned(value.value));
+ ❯ Module.canonicalEncode src/substrate/canonicalEncoding.ts:101:3
+ ❯ Module.dataKey src/campaign2/canonicalData.ts:6:57
+ ❯ src/test/fixtures/assembledSkillCarry.ts:31:111
+ ❯ Module.promote src/test/fixtures/assembledSkillCarry.ts:31:53
+ ❯ Module.finalCandidate src/test/fixtures/assembledFinalCandidate.ts:10:10
+ ❯ Module.receiveRoles src/test/fixtures/assembledAttentionRolesFinal.ts:13:10
+ ❯ source src/test/fixtures/assembledBiographyFinal.ts:20:25
+ ❯ Module.start src/test/fixtures/assembledBiographyFinal.ts:22:39
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 8 skipped (9)
+   Start at  13:37:57
+   Duration  66.41s (transform 3.43s, setup 0ms, collect 65.12s, tests 959ms, environment 0ms, prepare 110ms)
+
+
+EXIT 1; 66.959s
+
+COMMAND npx vitest run src/test/assembledBiographyFinalReplay.test.ts -t "^M435 native" --maxWorkers=1 --no-file-parallelism --reporter=verbose
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledBiographyFinalReplay.test.ts', '-t', '^M435 native', '--maxWorkers=1', '--no-file-parallelism', '--reporter=verbose']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledBiographyFinalReplay.test.ts > M435 native: uninterrupted full calendar preserves lossless continuation reference
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[{"at":"7","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"8","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"10","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"9","fields":["unobserved delivery"]}],"oldSlots":46,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":2,"removedTemplateAdaptation":[]}
+M430 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","encoding":"0.7","fixedEdgesTransferred":0,"budget":"historical-shared/UnitBudget","distinctDetectors":0}
+
+ × src/test/assembledBiographyFinalReplay.test.ts > M435 native: uninterrupted full calendar preserves lossless continuation reference 411798ms
+   → Invalid string length
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledBiographyFinalReplay.test.ts > M435 native: uninterrupted full calendar preserves lossless continuation reference
+RangeError: Invalid string length
+ ❯ Module.put src/test/fixtures/assembledBiographyFinal.ts:27:75
+
+ ❯ src/test/assembledBiographyFinalReplay.test.ts:11:71
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 8 skipped (9)
+   Start at  13:40:21
+   Duration  477.76s (transform 3.41s, setup 0ms, collect 65.44s, tests 411.80s, environment 0ms, prepare 104ms)
+
+
+EXIT 1; 478.296s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+src/test/fixtures/assembledBiographyFinal.ts(60,9): error TS2352: Conversion of type '{ snapshot: () => { clock: bigint; status: RunStatus; state: Uint8Array<any>; outputs: Uint8Array<any>; trace: Uint8Array<any>; }; save: () => Uint8Array<...>; runIdentity: () => Uint8Array<...>; settleNextInstant: () => never; diagnostic: () => undefined; }' to type 'Readonly<{ settleNextInstant(): Promise<boolean>; snapshot(): Readonly<{ clock: SimInstant; status: RunStatus; state: Uint8Array<ArrayBufferLike>; outputs: Uint8Array<...>; trace: Uint8Array<...>; }>; ... 5 more ...; diagnostic(): Uint8Array<...> | undefined; }>' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Type '{ snapshot: () => { clock: bigint; status: RunStatus; state: Uint8Array<any>; outputs: Uint8Array<any>; trace: Uint8Array<any>; }; save: () => Uint8Array<...>; runIdentity: () => Uint8Array<...>; settleNextInstant: () => never; diagnostic: () => undefined; }' is missing the following properties from type 'Readonly<{ settleNextInstant(): Promise<boolean>; snapshot(): Readonly<{ clock: SimInstant; status: RunStatus; state: Uint8Array<ArrayBufferLike>; outputs: Uint8Array<...>; trace: Uint8Array<...>; }>; ... 5 more ...; diagnostic(): Uint8Array<...> | undefined; }>': identityBeliefView, decisionHistory, decisionPresentation
+
+EXIT 2; 25.941s
+
+COMMAND npx vitest run src/test/assembledBiographyFinalReplay.test.ts -t "M435 native"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledBiographyFinalReplay.test.ts', '-t', 'M435 native']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledBiographyFinalReplay.test.ts > M435 native: uninterrupted full calendar preserves lossless continuation reference
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[{"at":"7","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"8","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"10","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"9","fields":["unobserved delivery"]}],"oldSlots":46,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":2,"removedTemplateAdaptation":[]}
+M430 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","encoding":"0.7","fixedEdgesTransferred":0,"budget":"historical-shared/UnitBudget","distinctDetectors":0}
+
+ ❯ src/test/assembledBiographyFinalReplay.test.ts (9 tests | 1 failed | 8 skipped) 463226ms
+   × M435 native: uninterrupted full calendar preserves lossless continuation reference 463225ms
+     → expected 15712806 to be less than 5242880
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledBiographyFinalReplay.test.ts > M435 native: uninterrupted full calendar preserves lossless continuation reference
+AssertionError: expected 15712806 to be less than 5242880
+ ❯ Module.put src/test/fixtures/assembledBiographyFinal.ts:44:33
+     42|  // Preserve material output even if the declared size limit requires …
+     43|  if(existsSync(file))expect(readFileSync(file,'utf8')).toBe(raw);else …
+     44|  expect(Buffer.byteLength(raw)).toBeLessThan(5*1024*1024);
+       |                                 ^
+     45|  console.info('M435 LOSSLESS '+JSON.stringify({storedBytes:Buffer.byte…
+     46| }
+ ❯ src/test/assembledBiographyFinalReplay.test.ts:11:71
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 8 skipped (9)
+   Start at  13:56:07
+   Duration  528.61s (transform 3.39s, setup 0ms, collect 64.77s, tests 463.23s, environment 0ms, prepare 126ms)
+
+
+EXIT 1; 529.169s
+
+M435 LOSSLESS REPACK PASS {"oldArtifactSha256": "f86cee1fe117446c289bfb65fd9a84cdad888d80bc1b88894798c086936e1ac3", "oldArtifactBytes": 15712806, "newArtifactSha256": "bf7715c12b6dcf5571e5416937da383b35817b7876d6ebc7011271433ac1a7a1", "newArtifactBytes": 5125678, "exactFieldBytes": 1194577817, "frames": 33, "chunks": 1803, "source": {"candidate": "063bdd726b79bf751d5606ef90334f5343e5854c", "rules": "rules/assembled-character/0.186-candidate", "registry": "020dd82e662440fbe7dd355f02388fb90c4a8102402291240b15e8ed3502898b", "parameters": "b0955535cb7e5deedfeb142c17466a5ac83943392f845395636b822320a5a168", "content": "519e82021f41bc3cce56e7b50f2016d36e411c6fb3186d701b92d960f139136b", "initial": "497b2806a0e88cef09232b4eb58a0dbd33ddd0d7e88f2140578ba40ed2e55d11", "inputs": "e10775eaaa866d2879a47b537aad63e81233c5819fa87d256d21945e459bdc26", "seed": "66687aadf862bd776c8fc18b8e9f8e20089714856ee233b3902a591d0d5f2925"}, "clocks": ["18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "41", "42", "43", "44", "45", "46", "47", "60", "101", "101:exhausted"]}
+EXIT 0; 2.963s
+
+COMMAND npx vitest run src/test/assembledBiographyFinalReplay.test.ts -t "M435 (history|alternatives)"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledBiographyFinalReplay.test.ts', '-t', 'M435 (history|alternatives)']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+ ❯ src/test/assembledBiographyFinalReplay.test.ts (0 test)
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/assembledBiographyFinalReplay.test.ts [ src/test/assembledBiographyFinalReplay.test.ts ]
+Error: Transform failed with 1 error:
+C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/src/test/fixtures/assembledBiographyFinal.ts:60:0: ERROR: Unexpected "export"
+  Plugin: vite:esbuild
+  File: C:/Users/scoob/.codex/worktrees/assembled-character/characterlab/src/test/fixtures/assembledBiographyFinal.ts:60:0
+  
+  Unexpected "export"
+  58 |   })};
+  59 |  // A read-only view of captured native bytes, never a simulation or restored run.
+  60 |  export function observed(v:SavedFrame):Run{
+     |  ^
+  61 |   const snapshot=()=>({clock:BigInt(v.clock) as ReturnType<Run['snapshot']>['clock'],status:v.status,state:unhex(v.state),outputs:unhex(v.outputs),trace:unhex(v.trace)});
+  62 |   const unavailable=()=>{throw Error('captured evidence is read-only');};
+  
+ ❯ failureErrorWithLog ../../../../Documents/GitHub/characterlab/node_modules/esbuild/lib/main.js:1472:15
+ ❯ ../../../../Documents/GitHub/characterlab/node_modules/esbuild/lib/main.js:755:50
+ ❯ responseCallbacks.<computed> ../../../../Documents/GitHub/characterlab/node_modules/esbuild/lib/main.js:622:9
+ ❯ handleIncomingPacket ../../../../Documents/GitHub/characterlab/node_modules/esbuild/lib/main.js:677:12
+ ❯ Socket.readFromStdout ../../../../Documents/GitHub/characterlab/node_modules/esbuild/lib/main.js:600:7
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  no tests
+   Start at  14:07:35
+   Duration  465ms (transform 59ms, setup 0ms, collect 0ms, tests 0ms, environment 0ms, prepare 117ms)
+
+
+EXIT 1; 0.968s
+
+COMMAND npx vitest run src/test/assembledBiographyFinalReplay.test.ts -t "M435 (history|alternatives)"
+ARGV ['node', 'node_modules/vitest/vitest.mjs', 'run', 'src/test/assembledBiographyFinalReplay.test.ts', '-t', 'M435 (history|alternatives)']
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/assembled-character/characterlab
+
+stdout | src/test/assembledBiographyFinalReplay.test.ts > M435 history: all qualifications, frozen meanings, source reads and contradictory biography
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[{"at":"7","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"8","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"10","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"9","fields":["unobserved delivery"]}],"oldSlots":46,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":2,"removedTemplateAdaptation":[]}
+M430 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","encoding":"0.7","fixedEdgesTransferred":0,"budget":"historical-shared/UnitBudget","distinctDetectors":0}
+M435 HISTORY OBSERVED {"rows":[{"at":"10","chosen":"A","contribution":"25/1883","P":"25/1883","authorship":"5/7"},{"at":"12","chosen":"A","contribution":"7912850953204136744320556367595/596578259599463899369508949721088","P":"2261919037620058187830462892285/85225465657066271338501278531584","authorship":"1582570190640827348864111273519/2217763046838155759737951485952"},{"at":"14","chosen":"B","contribution":"-7902907602462352811994659010955/596410246257761768212340223770624","P":"265879670604591595416941192118480408065/20006564349587106355148981250294380756992","authorship":"1580581520492470562398931802191/2217138461924764937592342839296"},{"at":"16","chosen":"B","contribution":"-7912841251455254954490206891275/596578095728624577309950389256192","P":"38347942125467325666706847680253170838163970095/1480179724815693047045743766220627272924424260550656","authorship":"1582568250291050990898041378255/2217762437652879469553718919168"},{"at":"18","chosen":"A","contribution":"None","P":"38347942125467325666706847680253170838163970095/1480179724815693047045743766220627272924424260550656","authorship":"1584559358735279450452330775567/2218387329520091678226266456064"},{"at":"20","chosen":"B","contribution":"-7922796793676397252261653877835/596746191640904661442865676681216","P":"-147418737506267188466947093414649659496731463342055009897535/11125310020236510512998813956129472429553405385833634557067264","authorship":"1584559358735279450452330775567/2218387329520091678226266456064"},{"at":"22","chosen":"B","contribution":"-123638600094963562875884092525/9321540440231059401057939488768","P":"-1108259159589388828290583544429137235404664201739016512839442755171615/41798221508185145356073043004149251346527662572686583848425236071448576","authorship":"24727720018992712575176818505/34652566692308771007650332672"},{"at":"24","chosen":"A","contribution":"15435404322005810325265375715/1164864403040462795998171758592","P":"-1041155227768306535621151911132519878773022038873716834422526116707941420720105/78496657015718142565718796861584691025846718438310541195987710674479460892278784","authorship":"3087080864401162065053075143/4330350940670865412632608768"},{"at":"26","chosen":"B","contribution":"-123638448504919523541584390965/9321537879749194993877336981504","P":"-252365611433820908398988284449674769621395692505202536468962976839564099037404384368415/9513384057298875625925071773160087879644484018845649913891631930056951109125339325923328","authorship":"24727689700983904708316878193/34652557173788828973521698816"},{"at":"28","chosen":"B","contribution":"-7902917329971991938562895798745/596410410684364595724620155322368","P":"-1624410120323472171832903700948662110688228395821915208952238066200590572841738876480071474226215/40836659744254362232272798937700148363850976830047436879544778430911338401761294425636145507336192","authorship":"1580583465994398387712579159749/2217139073176076564032045187072"},{"at":"30","chosen":"B","contribution":"-7892995835782510404946769645325/596242643625290166616264731000832","P":"-8129413950195730290824674916659156569764590312501694511366953776654421800082521192944901770745508168826635/153338519052582949170510400404533894584283693140221480544678309211735854769985319813227439848674198550478848","authorship":"1578599167156502080989353929065/2216515403811487608238902345728"},{"at":"32","chosen":"A","contribution":"15396672167687401307775438405/1164209223616341602220929712128","P":"-11452134603601893491412929240350112587584598531439317372042553530241098309459507541574482739437016576524560524466555/287806292339860768377621650684225853664903390627427608722585161740963270987451862627131136456354085924754548680818688","authorship":"3079334433537480261555087681/4327915329428779190412378112"},{"at":"34","chosen":"B","contribution":"-123327909263334535085050484095/9316288757948458066289723703296","P":"-57307920562265790574504352394770808868558266820187720219929799880969275823479042213910524944634818421117335782519197478193445/1080690214245548633920910354277977745054906370124638778573422793572676181561227054376171604302095781160303768186486557323034624","authorship":"24665581852666907017010096819/34633043709845569019664400384"},{"at":"36","chosen":"B","contribution":"-58733571512397146370315/4441104528110213698420736","P":"-2099820599839670781451017851318155860714170119688217100220611951562192622453018063811859858720437879771241082691199033079924286308235/31693495933227844149729689079111075513289058893499482302796506154888915199473901650443715366297137256421189556032923490943123522060288","authorship":"11746714302479429274063/16509682260632764678144"},{"at":"38","chosen":"A","contribution":"15377360541891846563122348475/1163882195250232383360032833536","P":"-7152820669978390279309730941668621038621058617320095449341466977122435842785874715704342081079420573300717204518380193716899271498112049645/134852364567971386788212430356519607180656756457933497469212452146737421779354194681853034243625989533894591380555709287602765225307664285696","authorship":"3075472108378369312624469695/4326699610595659417695289344"},{"at":"40","chosen":"A","contribution":"1576615382663030359487418513893/119214959370770019657803102158848","P":"-64499238951513302259119045872817846947127765263536588245397819103955450110057563320936884354926585913446698217888490166568934314725839351619237455229/1619896708395641715276597194500287068453214574674499655538765645888479743583089236245577857920426810979309087402030173719804480419431717814291688062976","authorship":"1576615382663030359487418513893/2215891438118401852375522344960"},{"at":"42","chosen":"A","contribution":"7892966914056192408769702740705/596242154394615795234966354264064","P":"-323338284534488107919293123942025641287282679496486358753768946817412475393156046455015396904390526740697948271975158420693074696263327052400420864907905315559/12165165320933620091849178240954747276442447922243763085569446090238182673104471356184349640537671404143967877569570884989115539425985629801773207962258480562176","authorship":"1578593382811238481753940548141/2216513585110095893066789421056"},{"at":"44","chosen":"A","contribution":"None","P":"-323338284534488107919293123942025641287282679496486358753768946817412475393156046455015396904390526740697948271975158420693074696263327052400420864907905315559/12165165320933620091849178240954747276442447922243763085569446090238182673104471356184349640537671404143967877569570884989115539425985629801773207962258480562176","authorship":"385882747620354709784770077/541293125967100338224758784"},{"at":"46","chosen":"A","contribution":"None","P":"-323338284534488107919293123942025641287282679496486358753768946817412475393156046455015396904390526740697948271975158420693074696263327052400420864907905315559/12165165320933620091849178240954747276442447922243763085569446090238182673104471356184349640537671404143967877569570884989115539425985629801773207962258480562176","authorship":"1584213349685909573225647421879/2218278770578791850104682708992"}],"qualifications":16,"differences":[]}
+M435 HISTORY PASS19 decisions/16 actual qualifications; full D3 refold; one contrary weakens, sustained contrary reverses; effective draws preserved
+
+stdout | src/test/assembledBiographyFinalReplay.test.ts > M435 alternatives: all six comparisons on three actual full-history checkpoints
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[{"at":"7","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"8","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"10","fields":["explicit lifecycle","person-form feature/two lanes","typed permitted appearance cue","empty additional role lane"]},{"at":"9","fields":["unobserved delivery"]}],"oldSlots":46,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":2,"removedTemplateAdaptation":[]}
+M430 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","encoding":"0.7","fixedEdgesTransferred":0,"budget":"historical-shared/UnitBudget","distinctDetectors":0}
+M435 ALTERNATIVES {"at":"18","P":"38347942125467325666706847680253170838163970095/1480179724815693047045743766220627272924424260550656","outcomes":[{"law":"Earned","mode":"PlayerFacingRoll","probabilities":[["A","147574201315459049055/295147905179352825856"],["B","147573703863893776801/295147905179352825856"]],"resolved":[["0a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e65","147574201315459049055/295147905179352825856"],["0a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f","147573703863893776801/295147905179352825856"]],"cases":128},{"law":"AuthoredTrait","mode":"Auto","probabilities":[["A","274651522871890571719/295147905179352825856"],["B","20496382307462254137/295147905179352825856"]],"resolved":[["0a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e65","1/1"]],"cases":128},{"law":"DisplayOnly","mode":"PlayerFacingRoll","probabilities":[["A","1/2"],["B","1/2"]],"resolved":[["0a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e65","1/2"],["0a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f","1/2"]],"cases":32},{"law":"HistoryOnly","mode":"PlayerFacingRoll","probabilities":[["A","1/2"],["B","1/2"]],"resolved":[["0a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e65","1/2"],["0a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f","1/2"]],"cases":32},{"law":"RecomputedHistory","mode":"PlayerFacingRoll","probabilities":[["A","147574201315459049055/295147905179352825856"],["B","147573703863893776801/295147905179352825856"]],"resolved":[["0a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e65","147574201315459049055/295147905179352825856"],["0a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f","147573703863893776801/295147905179352825856"]],"cases":128},{"law":"Refold","mode":"PlayerFacingRoll","probabilities":[["A","147574201315459049055/295147905179352825856"],["B","147573703863893776801/295147905179352825856"]],"resolved":[["0a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e65","147574201315459049055/295147905179352825856"],["0a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f","147573703863893776801/295147905179352825856"]],"cases":128}]}
+M435 ALTERNATIVES {"at":"44","P":"-323338284534488107919293123942025641287282679496486358753768946817412475393156046455015396904390526740697948271975158420693074696263327052400420864907905315559/12165165320933620091849178240954747276442447922243763085569446090238182673104471356184349640537671404143967877569570884989115539425985629801773207962258480562176","outcomes":[{"law":"Earned","mode":"PlayerFacingRoll","probabilities":[["A","575464756430101721/1152921504606846976"],["B","577456748176745255/1152921504606846976"]],"resolved":[["0a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e65","575464756430101721/1152921504606846976"],["0a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f","577456748176745255/1152921504606846976"]],"cases":128},{"law":"AuthoredTrait","mode":"Auto","probabilities":[["A","274651522871890571719/295147905179352825856"],["B","20496382307462254137/295147905179352825856"]],"resolved":[["0a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e65","1/1"]],"cases":128},{"law":"DisplayOnly","mode":"PlayerFacingRoll","probabilities":[["A","1/2"],["B","1/2"]],"resolved":[["0a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e65","1/2"],["0a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f","1/2"]],"cases":32},{"law":"HistoryOnly","mode":"PlayerFacingRoll","probabilities":[["A","1/2"],["B","1/2"]],"resolved":[["0a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e65","1/2"],["0a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f","1/2"]],"cases":32},{"law":"RecomputedHistory","mode":"PlayerFacingRoll","probabilities":[["A","575464756430101721/1152921504606846976"],["B","577456748176745255/1152921504606846976"]],"resolved":[["0a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e65","575464756430101721/1152921504606846976"],["0a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f","577456748176745255/1152921504606846976"]],"cases":128},{"law":"Refold","mode":"PlayerFacingRoll","probabilities":[["A","575464756430101721/1152921504606846976"],["B","577456748176745255/1152921504606846976"]],"resolved":[["0a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e65","575464756430101721/1152921504606846976"],["0a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f","577456748176745255/1152921504606846976"]],"cases":128}]}
+M435 ALTERNATIVES {"at":"46","P":"-323338284534488107919293123942025641287282679496486358753768946817412475393156046455015396904390526740697948271975158420693074696263327052400420864907905315559/12165165320933620091849178240954747276442447922243763085569446090238182673104471356184349640537671404143967877569570884989115539425985629801773207962258480562176","outcomes":[{"law":"Earned","mode":"PlayerFacingRoll","probabilities":[["A","147596317129299813903/295147905179352825856"],["B","147551588050053011953/295147905179352825856"]],"resolved":[["0a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e65","147596317129299813903/295147905179352825856"],["0a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f","147551588050053011953/295147905179352825856"]],"cases":128},{"law":"AuthoredTrait","mode":"Auto","probabilities":[["A","274651522871890571719/295147905179352825856"],["B","20496382307462254137/295147905179352825856"]],"resolved":[["0a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e65","1/1"]],"cases":128},{"law":"DisplayOnly","mode":"PlayerFacingRoll","probabilities":[["A","1/2"],["B","1/2"]],"resolved":[["0a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e65","1/2"],["0a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f","1/2"]],"cases":32},{"law":"HistoryOnly","mode":"PlayerFacingRoll","probabilities":[["A","1/2"],["B","1/2"]],"resolved":[["0a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e65","1/2"],["0a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f","1/2"]],"cases":32},{"law":"RecomputedHistory","mode":"PlayerFacingRoll","probabilities":[["A","147571992220530355193/295147905179352825856"],["B","147575912958822470663/295147905179352825856"]],"resolved":[["0a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e65","147571992220530355193/295147905179352825856"],["0a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f","147575912958822470663/295147905179352825856"]],"cases":128},{"law":"Refold","mode":"PlayerFacingRoll","probabilities":[["A","147596317129299813903/295147905179352825856"],["B","147551588050053011953/295147905179352825856"]],"resolved":[["0a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e65","147596317129299813903/295147905179352825856"],["0a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f","147551588050053011953/295147905179352825856"]],"cases":128}]}
+M435 ALTERNATIVES PASS18 comparisons; exact weighted arbitration; all16 frozen expressions retained through101
+
+ ✓ src/test/assembledBiographyFinalReplay.test.ts (9 tests | 7 skipped) 114128ms
+   ✓ M435 history: all qualifications, frozen meanings, source reads and contradictory biography 28122ms
+   ✓ M435 alternatives: all six comparisons on three actual full-history checkpoints 86004ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 7 skipped (9)
+   Start at  14:07:49
+   Duration  179.20s (transform 3.48s, setup 0ms, collect 64.58s, tests 114.13s, environment 0ms, prepare 126ms)
+
+
+EXIT 0; 179.732s
+
+COMMAND npx tsc --noEmit
+ARGV ['node', 'node_modules/typescript/bin/tsc', '--noEmit']
+
+EXIT 0; 25.626s
+
+PASS unchanged current production/formal, frozen C0-C3/substrate/perception/baseline, original BIO calendar/key plan and M110 receipts.
+
+COMMAND ['node', '--input-type=module', '-e', "import fs from 'node:fs';import {restoreOne} from './scripts/restore-evidence.mjs';const m=JSON.parse(fs.readFileSync('evidence-archives/manifest.json','utf8'));console.log(await restoreOne(process.cwd(),m.files.find(x=>x.path==='docs/planning/ASSEMBLED_CHARACTER_M435_EVIDENCE.json'),true));"]
+already verified
+
+COMMAND ['cmd', '/d', '/c', 'npm', 'run', 'check:boundaries']
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+
+COMMAND ['cmd', '/d', '/c', 'npm', 'run', 'check:research']
+
+> characterlab@0.1.0 check:research
+> node scripts/check-research-obligations.mjs
+
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4493}
+
+EXIT 0; 7.925s
+
+COMMAND npm run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+PASS doc/evidence limits and intended staged whitespace; closure allowance30s.
