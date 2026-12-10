@@ -1,0 +1,35 @@
+import {freezeSetup,type Setup} from './setup';
+import type {Frame} from './view';
+export type RunRecord={setup:Setup;frames:Frame[];fingerprint:string;save:string};
+export type SavedRun={setup:Setup;save:string};
+export type Experiment={format:'characterlab-experiment/1';scene:'familiar-person-ui/1';current:SavedRun;pinned?:SavedRun};
+export const MAX_ARCHIVE_BYTES=64*1024*1024;
+export function toBase64(bytes:Uint8Array){let s='';for(let i=0;i<bytes.length;i+=8192)s+=String.fromCharCode(...bytes.subarray(i,i+8192));return btoa(s);}
+function object(v:unknown,required:string[],optional:string[]=[]):Record<string,unknown>{
+ if(!v||typeof v!=='object'||Array.isArray(v))throw Error('Expected an experiment object.');
+ const r=v as Record<string,unknown>;
+ if(required.some(k=>!Object.hasOwn(r,k))||Object.keys(r).some(k=>!required.includes(k)&&!optional.includes(k)))throw Error('Unrecognized or missing experiment fields.');
+ return r;
+}
+function saved(v:unknown):SavedRun{
+ const r=object(v,['setup','save']),s=object(r.setup,['reserve','workspace','importanceA','importanceB','reportsVisible','history']);
+ if(['reserve','workspace','importanceA','importanceB'].some(k=>typeof s[k]!=='string'))throw Error('Invalid saved numeric setting.');
+ const setup=freezeSetup(s as unknown as Setup);
+ if(typeof r.save!=='string'||r.save.length===0||r.save.length>MAX_ARCHIVE_BYTES||r.save.length%4!==0||!/^[A-Za-z0-9+/]*={0,2}$/.test(r.save))throw Error('Invalid canonical save encoding.');
+ return {setup,save:r.save};
+}
+export function validateExperiment(value:unknown):Experiment{
+ const r=object(value,['format','scene','current'],['pinned']);
+ if(r.format!=='characterlab-experiment/1'||r.scene!=='familiar-person-ui/1')throw Error('This file uses an unsupported experiment or situation version.');
+ return {format:r.format,scene:r.scene,current:saved(r.current),...(r.pinned!==undefined?{pinned:saved(r.pinned)}:{})};
+}
+export function parseExperiment(text:string){
+ if(text.length>MAX_ARCHIVE_BYTES)throw Error('Experiment exceeds the 64 MiB file limit.');
+ let value:unknown;try{value=JSON.parse(text);}catch{throw Error('Choose a CharacterLab experiment JSON file.');}
+ return validateExperiment(value);
+}
+export function experiment(current:RunRecord,pinned?:RunRecord):Experiment{
+ return {format:'characterlab-experiment/1',scene:'familiar-person-ui/1',current:{setup:current.setup,save:current.save},...(pinned?{pinned:{setup:pinned.setup,save:pinned.save}}:{})};
+}
+/** Pin a detached display and complete save; later run/draft updates cannot alter it. */
+export const pinRun=(run:RunRecord):RunRecord=>structuredClone(run);

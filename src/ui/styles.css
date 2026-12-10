@@ -967,3 +967,33 @@ input:focus-visible{outline:3px solid #458b71;outline-offset:3px}
 @media(max-width:680px){.knowledge-panel{padding:14px}.knowledge-inspector{padding:12px}.knowledge-title h2{font-size:1rem}.view-toolbar{align-items:flex-start}.instant-picker label{font-size:.7rem}.evidence-link{margin-left:0}.knowledge-map{min-height:160px}.knowledge-title .pill{white-space:nowrap}}
 
 .source-edge{fill:none;stroke:#789571;stroke-width:1.5}
+
+/* UI4 keeps experiment actions and comparison inside the same page. */
+.experiment-bar{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.experiment-bar .secondary{padding:9px 12px;font-size:.76rem}
+.pinned-strip{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;margin-top:12px;background:#edf2e7;border:1px solid #dce5d3;border-radius:8px;font-size:.73rem;line-height:1.6;color:#617559}
+.pinned-strip .evidence-link{flex-shrink:0}
+.compare-toggle{border:1px solid #c5d4b8;border-radius:6px;background:#eef4e6;color:#375e35;padding:9px 12px;font:inherit;font-size:.75rem;cursor:pointer}
+.compare-toggle[aria-pressed=true]{background:#365f43;color:white;border-color:#365f43}
+button:disabled{cursor:default;opacity:.5}
+.comparison{border:1px solid #dce5d4;border-radius:12px;padding:22px;background:#fff}
+.comparison-heading{display:flex;justify-content:space-between;gap:12px;margin-bottom:10px}
+.comparison-heading h2{margin-top:5px;font-size:1.25rem}
+.comparison-summary{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin:18px 0;background:#f2f5ec;border-radius:7px;padding:13px;font-size:.77rem;color:#536c48}
+.comparison-summary .evidence-link{margin:0}
+.compared-settings summary{font-size:.77rem;cursor:pointer;color:#547244}
+.coupling-note{margin:18px 0;padding:12px 14px;border-left:3px solid #c0ae80;background:#faf7ed;font-size:.73rem;line-height:1.65;color:#79704f}
+.comparison-table{margin:20px 0 14px}
+.comparison table caption{font-size:.8rem;text-align:left;font-weight:600;color:#42623a;margin:10px 0}
+.comparison tbody th{font-size:.73rem;text-transform:none;letter-spacing:normal;font-weight:500;min-width:120px;white-space:normal}
+.comparison td{font-size:.75rem;white-space:normal;min-width:75px}
+.changed-row{background:#f3f6ec}
+.comparison-histories{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.comparison-histories>section{border:1px solid #e3e9db;border-radius:8px;padding:13px;min-width:0}
+.comparison-histories h3{font-size:.85rem;margin-bottom:7px}
+.comparison-histories ul{padding-left:16px;font-size:.75rem;line-height:1.65;color:#617455}
+.comparison-histories li{margin:8px 0}
+.comparison-integrity{border-top:1px solid #e4eadc;margin-top:18px;padding-top:14px}
+@media(max-width:680px){.comparison{padding:13px}.comparison-histories{grid-template-columns:1fr}.experiment-bar .secondary{flex:1}.comparison td{min-width:60px}.comparison tbody th{min-width:108px}.view-toolbar .instant-picker{flex-wrap:wrap}}
+
+.experiment-bar a.secondary{display:inline-flex;align-items:center;justify-content:center;text-decoration:none}.experiment-bar a[aria-disabled=true]{opacity:.5;cursor:default}.exact-comparison{display:block;margin-top:4px;font-size:.68rem;color:#77836c}

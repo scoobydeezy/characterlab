@@ -1,51 +1,48 @@
-# Current work — UI4 compare and reproduce (before-code card)
+# Current work — UI4 implemented; browser file check open
 
-Owner2026-12-10: complete UI before optimization; no performance/reduction gate.
-[UI plan](CHARACTER_UI_PLAN.md); UI3 baseca9100544, engine0.186.
-Accepted21 members/15 families/132 clauses/nine conditions; obligations0 active/
-18 conditional/0 unowned. No assembly/research requalification in this UI package.
+Owner2026-12-10: finish UI before optimization. Performance is not a UI gate.
+[UI plan](CHARACTER_UI_PLAN.md); [UI4 result](CHARACTER_UI4_RESULT.md);
+[checks](CHARACTER_UI4_CHECKS.txt). Before-code carde99407510; UI3 baseca9100544.
+Engine0.186 accepted:21 members/15 families/132 clauses/nine conditions.
+Obligations0 active/18 conditional/0 unowned; RO009 remains conditional.
+No simulation, contract, fixture, source asset or dependency changed.
 
-## UI4 bounded card
+## What works
 
-1. Pin completed A, edit/run B, compare recorded setup, history, knowledge and
-reason/probability differences inside the existing History/Knowledge views.
-2. Align declared tasks/actions at common committed scenario instants; show first
-observable difference. Same seed alone is not coupling: explicitly unavailable.
-3. Download the current experiment (current run plus optional pinned A), import it
-locally through the public restore boundary, rebuild history, and reproduce results.
+One page: supported editor, two experience presets, worker run/cancel/repeat,
+frozen recorded settings, history, sourced knowledge and A/B inside both views.
+Pin A, change draft, run B. First displayed difference is selectable.
+Native A/B: belief2/3 in both; owned2 versus0, first difference1.
+Live Make1 probabilities47/72 versus25/72; exact delta-11/36.
+Percentages/exact fractions shown. Missing/unknown values stay explicit.
+Same seed never claims shared dice; coupling marked unavailable.
+Complete local archive includes current run and optional pinned A.
+Public restore checks original commitments and full-save equality.
+History rebuilt by the same constructor matches saved bytes.
+Native import/repeat/history equality, next-instant5 continuation, corruption and
+mismatched-setting rejection, pin isolation and import rollback/cancel/stale pass.
+TypeScript/build/boundary pass. Browser first five workflows pass; no console errors.
+At375px content360: no page overflow. Temporary viewport restored.
 
-Existing M488-derived scene only; instants1–4 paused with later events pending.
-Default10/5/1+1, visible person evidence, seed0; participated A versus witnessed B.
-Predeclare: equal2/3 belief, owned2 versus0; Make1 probability47/72 versus25/72;
-first owned-history difference at1. Both decisions/probabilities must be live.
-Unchanged A repeat and restore must match exact save/state and projected history.
-Test next queued instant after4 on original/restored A for exact continuation.
+## UI4 remains open — one concrete gate
 
-Archive v1 carries fixed-scene identifier, validated setup and complete canonical
-save for each run. Original S0/ordered-input/model commitments are enforced by
-public restore using the unchanged versioned scene adapter. No imported display
-projections become trusted state. Unsupported format/scene/setup/save rejected.
-Restore retains the complete save and original queued future; no trace truncation.
-Historical display is rebuilt by the same run constructor, serially, then matched
-to the accepted save. No alternate psychology, decoded-state shortcut or fixture.
-Import failure/cancellation preserves the prior recorded run and pin.
-One worker job; A/B import restores serially. Download remains local, no publication.
+Two documented browser download methods stalled419.955s and432.630s and reset
+the tool despite short requested timeouts. No downloaded path was confirmed.
+First synthetic button replaced with persistent native download link; second
+failure used that link. Stop unchanged transfer retries under AGENTS two-attempt rule.
+This is not evidence that saving works or fails in a normal browser.
+Remaining: actual file download; reopen after reload; verify current B and pinned A,
+history/knowledge; browser file rejection/cancellation. Native equivalents pass.
+Needs working browser transfer support or an owner manual check before UI4 acceptance.
+Do not call the six-workflow release complete or start optimization yet.
+Do not re-run native/corpus checks without a concrete source-change/failure reason.
 
-Expected production/test files (10, maximum12): archive.ts, execution.ts,
-Comparison.tsx, session.ts, worker.ts, App.tsx, view.ts, styles.css;
-characterUiArchive.test.ts, characterUiComparison.test.ts.
-No engine/contracts/source asset/original fixtures/dependencies changed.
-Declared action IDs added to the display projection for semantic alignment;
-dynamic observation/decision IDs are never aligned by position or spelling.
+## Retained card / guardrails
 
-Checks: native A/B live quantities and first difference; A save/repeat/import
-history and exact continuation; malformed/foreign/tampered save and changed setup
-rejection; pin/session isolation and import rollback/cancel/stale response controls.
-TypeScript/build/boundary/Git-size. Browser six workflows: presets, edit, run/cancel,
-inspect, pin/compare, download/import; keyboard/narrow layout and console.
-One serial validation job;600s/command,1800s cumulative including failures/browser.
-20 evidence files/5MiB. Evidence is compact logs/results, not duplicate save blobs.
-Risks: false coupling/alignment, imported metadata mismatch, lost old run on failure,
-stale worker replies, partial import display, browser download/upload wiring.
-Done: all six workflows usable with honest comparisons and verified restore.
-Passing ends UI4; report v1 scope/limits. Optimization remains a subsequent step.
+UI4 capabilities: pin/compare, honest semantic/probability differences, local restore.
+Same M488-derived scene, seed0, instants1–4, complete future queue retained.
+Ten production/test files; at most12, three capabilities;20 evidence files/5MiB.
+One validation job;600s/command,1800s cumulative including both browser stalls.
+Exact budget and failures in check log. No verifier chain or catalog expansion.
+Owner optimization-after-UI ruling remains; old Workbench/Campaign4/publication separate.
+Remaining UI4 verification budget: 463.816s; do not reset on continuation.

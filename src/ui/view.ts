@@ -23,8 +23,8 @@ export function observationReferences(basis:CanonicalValue):string[]{
  }
  return [...new Set(refs)];
 }
-export type Reason={taskId:string;evidenceRefs:string[];action:string;task:string;role:string;strength:Ratio;evidence:number;sourceId:string};
-export type Decision={at:number;id:string;chosen:string;mode:string;options:{action:string;probability:Ratio}[];reasons:Reason[];observedOutcomes:number};
+export type Reason={actionId:string;taskId:string;evidenceRefs:string[];action:string;task:string;role:string;strength:Ratio;evidence:number;sourceId:string};
+export type Decision={chosenId:string;at:number;id:string;chosen:string;mode:string;options:{actionId:string;action:string;probability:Ratio}[];reasons:Reason[];observedOutcomes:number};
 export type Frame={evidence:Evidence[];at:number;events:{id:string;text:string;kind:'observation'|'interaction'}[];estimate:Ratio|null;reports:number;cooperations:number;decisions:Decision[]};
 export function projectFrame(snapshot:{clock:bigint;state:Uint8Array},history:Uint8Array,s:Scenario):Frame{
  const at=Number(snapshot.clock),state=restoreAuthoritativeState(decode(snapshot.state)),{holder,person}=s.bindings,{label}=labelsFor(s);
@@ -39,10 +39,10 @@ export function projectFrame(snapshot:{clock:bigint;state:Uint8Array},history:Ui
  const events=evidence.filter(e=>e.at===at).map(({id,kind,text})=>({id,kind,text}));
  const decisions=items(items(decode(history),'list')[1],'list').filter(v=>time(items(v,'list')[1])===at).map(v=>{
   const row=items(v,'list'),e=items(row[3],'list'),action=(candidate:CanonicalValue)=>label(f(rec(candidate,395n),2n));
-  return {at,id:key(row[0]),chosen:action(e[1]),mode:['','Automatic','Quiet roll','Visible roll'][Number(uint(e[10]))]??'Recorded choice',
-   options:items(e[4],'list').map(p=>{const a=items(p,'list');return {action:action(a[0]),probability:ratio(readQ(a[1]))};}),
+  return {at,id:key(row[0]),chosenId:key(f(rec(e[1],395n),2n)),chosen:action(e[1]),mode:['','Automatic','Quiet roll','Visible roll'][Number(uint(e[10]))]??'Recorded choice',
+   options:items(e[4],'list').map(p=>{const a=items(p,'list');return {actionId:key(f(rec(a[0],395n),2n)),action:action(a[0]),probability:ratio(readQ(a[1]))};}),
    reasons:items(e[2],'list').map(v=>{const a=items(v,'list'),source=rec(a[0],401n),basis=f(rec(a[2],400n),1n);
-    return {taskId:key(f(source,2n)),evidenceRefs:observationReferences(basis),action:action(f(source,1n)),task:label(f(source,2n)),role:({1:'Base',2:'Situation',3:'Standing',4:'Context'} as Record<number,string>)[Number(uint(f(source,3n)))]??'Other',strength:ratio(readQ(a[1])),evidence:typeof basis!=='boolean'&&basis.kind==='map'?basis.entries.length:0,sourceId:key(a[0])};
+    return {actionId:key(f(rec(f(source,1n),395n),2n)),taskId:key(f(source,2n)),evidenceRefs:observationReferences(basis),action:action(f(source,1n)),task:label(f(source,2n)),role:({1:'Base',2:'Situation',3:'Standing',4:'Context'} as Record<number,string>)[Number(uint(f(source,3n)))]??'Other',strength:ratio(readQ(a[1])),evidence:typeof basis!=='boolean'&&basis.kind==='map'?basis.entries.length:0,sourceId:key(a[0])};
    }),observedOutcomes:items(row[4],'list').length};
  });
  return {at,evidence,events,estimate:mean?ratio(mean):null,reports:personHistory(belief).length,cooperations:Number(relationshipFold(relationship).count),decisions};

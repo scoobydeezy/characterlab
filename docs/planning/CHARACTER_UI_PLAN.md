@@ -4,8 +4,8 @@ Create one page for configuring a character, running a short situation, reading 
 history and inspecting what it knows. Compare two setups without changing the
 simulation's psychology or fragmenting the character into behavioral screens.
 
-Status: UI1–2 delivered2026-12-10; editor and live history checks pass.
-See [UI2 result](CHARACTER_UI2_RESULT.md). Owner2026-12-10 moves optimization after UI completion; continue UI3–4.
+Status: UI1–3 delivered2026-12-10; UI4 implemented with browser file acceptance open.
+See [UI4 result](CHARACTER_UI4_RESULT.md). Owner2026-12-10 moves optimization after UI completion; finish the remaining file workflow first.
 Baseline: merged main16044de73, assembled rules/registry0.186; [acceptance](ASSEMBLED_CHARACTER_M570_RESULT.md)
 and [RO009 amendment](ASSEMBLED_CHARACTER_M571_RESULT.md). All21/15/132 and nine
 assembly conditions remain accepted;0 active/18 conditional obligations.

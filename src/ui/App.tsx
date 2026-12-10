@@ -1,9 +1,11 @@
 import {useEffect,useRef,useState} from 'react';
-import {initialSession,RunSession,type Session} from './session';
+import {initialSession,RunSession,completedRun,type Session} from './session';
 import type {Decision,Frame,Evidence} from './view';
 import {END_INSTANT} from './scenario';
 import {Editor} from './Editor';
 import {Knowledge} from './Knowledge';
+import {Comparison} from './Comparison';
+import {experiment,parseExperiment,pinRun,MAX_ARCHIVE_BYTES,type RunRecord} from './archive';
 import {defaultSetup,sameSetup,validateSetup,presetName,type Setup} from './setup';
 const percent=(v:number)=>(100*v).toFixed(1)+'%';
 const seconds=(ms:number)=>(ms/1000).toFixed(2)+' s';
@@ -28,14 +30,25 @@ function HistoryStep({frame}:{frame:Frame}){
 }
 export function App(){
  const [session,setSession]=useState<Session>(initialSession),[draft,setDraft]=useState<Setup>(defaultSetup),controller=useRef<RunSession>();
+ const [downloadUrl,setDownloadUrl]=useState('');
+ const [pinned,setPinned]=useState<RunRecord>(),[comparing,setComparing]=useState(false),[fileError,setFileError]=useState(''),[reading,setReading]=useState(false),fileInput=useRef<HTMLInputElement>(null);
+ useEffect(()=>{if(session.imported){setPinned(session.imported.pinned);setComparing(!!session.imported.pinned);}},[session.imported]);
  const [view,setView]=useState<'history'|'knowledge'>('history'),[selection,setSelection]=useState<{run:number;at:number}|null>(null),[jump,setJump]=useState<Evidence|null>(null);
  useEffect(()=>{if(jump&&view==='history'){document.getElementById('evidence-'+jump.kind+jump.id)?.focus();setJump(null);}},[jump,view]);
  useEffect(()=>{const c=new RunSession(setSession);controller.current=c;return ()=>c.dispose();},[]);
- const running=session.status==='running',last=session.frames.at(-1),chosen=last?.decisions.at(-1);
+ const running=session.status==='running',busy=running||reading,current=completedRun(session),last=session.frames.at(-1),chosen=last?.decisions.at(-1);
  const selected=session.frames.find(f=>selection?.run===session.id&&f.at===selection.at)??last;
- const openEvidence=(e:Evidence)=>{setSelection({run:session.id,at:e.at});setView('history');setJump(e);};
+ const openEvidence=(e:Evidence)=>{setComparing(false);setSelection({run:session.id,at:e.at});setView('history');setJump(e);};
  const errors=validateSetup(draft),invalid=Object.keys(errors).length>0,pending=!!session.setup&&!sameSetup(draft,session.setup),prepared=session.frames.find(f=>f.at===3);
- const status=running?(last?'Settling the next instant…':'Preparing your character…'):session.status==='paused'?'Paused at instant 4':session.status==='cancelled'?'Run cancelled':session.status==='error'?'Run stopped':'Ready when you are';
+ const status=reading?'Reading experiment file…':running?(session.importing?'Verifying saved experiment…':last?'Settling the next instant…':'Preparing your character…'):session.status==='paused'?'Paused at instant 4':session.status==='cancelled'?'Run cancelled':session.status==='error'?'Run stopped':'Ready when you are';
+ useEffect(()=>{
+  if(!current){setDownloadUrl('');return;}
+  const contents=JSON.stringify(experiment(current,pinned));
+  if(contents.length>MAX_ARCHIVE_BYTES){setFileError('Experiment exceeds the 64 MiB file limit.');setDownloadUrl('');return;}
+  const url=URL.createObjectURL(new Blob([contents],{type:'application/json'}));setDownloadUrl(url);
+  return ()=>URL.revokeObjectURL(url);
+ },[session.save,session.status,pinned]);
+ const openExperiment=async(file?:File)=>{if(!file)return;setFileError('');setReading(true);try{if(file.size>MAX_ARCHIVE_BYTES)throw Error('Experiment exceeds the 64 MiB file limit.');const saved=parseExperiment(await file.text());controller.current?.importExperiment(saved);}catch(error){setFileError(error instanceof Error?error.message:String(error));}finally{setReading(false);if(fileInput.current)fileInput.current.value='';}};
  return <div className="app"><a className="skip-link" href="#history">Skip to history</a>
   <header className="masthead"><a className="brand" href="./" aria-label="CharacterLab home"><span className="brand-icon" aria-hidden="true">c<span>l</span></span>CharacterLab</a><span className="header-note"><span className="status-dot"/> One continuing character</span></header>
   <main><div className="page-heading"><div><p className="eyebrow">Character studio</p><h1>Experience becomes a choice.</h1><p className="intro">Run a short situation. Follow what your character learns and what it decides to do.</p></div><span className="edition">One shared simulation</span></div>
@@ -46,21 +59,26 @@ export function App(){
      <p className="quiet">The other person is supplied by the situation. A third declared task has no qualifying evidence in this scene.</p>
     </div>
    </aside>
-   <section className="results" aria-label="Simulation"><div className="run-panel"><div><p className="section-label">Short simulation</p><h2>From first impression to decision</h2><p>Run your draft, or repeat the recorded setup exactly.</p></div><div className="run-actions"><button className="primary" disabled={running||invalid} onClick={()=>controller.current?.start(draft)}><span aria-hidden="true">▶</span>Run draft</button>{session.setup&&!running&&<button className="secondary" onClick={()=>controller.current?.start(session.setup!)}>Repeat run</button>}{running&&<button className="secondary" onClick={()=>controller.current?.cancel()}>Cancel run</button>}</div></div>
+   <section className="results" aria-label="Simulation"><div className="run-panel"><div><p className="section-label">Short simulation</p><h2>From first impression to decision</h2><p>Run your draft, or repeat the recorded setup exactly.</p></div><div className="run-actions"><button className="primary" disabled={busy||invalid} onClick={()=>controller.current?.start(draft)}><span aria-hidden="true">▶</span>Run draft</button>{session.setup&&!busy&&<button className="secondary" onClick={()=>controller.current?.start(session.setup!)}>Repeat run</button>}{running&&<button className="secondary" onClick={()=>controller.current?.cancel()}>Cancel run</button>}</div></div>
+    <div className="experiment-bar" aria-label="Experiment controls"><button className="secondary" disabled={!current||busy} onClick={()=>{if(current){setPinned(pinRun(current));setComparing(true);}}}>{pinned?'Replace pinned A':'Pin as A'}</button><a className="secondary" href={current&&!busy?downloadUrl:undefined} download="characterlab-experiment.json" aria-disabled={!current||busy||!downloadUrl} onClick={e=>{if(!current||busy||!downloadUrl)e.preventDefault();}}>Save experiment</a><button className="secondary" disabled={busy} onClick={()=>fileInput.current?.click()}>Open experiment</button><input ref={fileInput} type="file" accept=".json,application/json" aria-label="Experiment file" hidden onChange={e=>void openExperiment(e.target.files?.[0])}/></div>
+    {pinned&&<div className="pinned-strip"><span><strong>A is pinned</strong> · {presetName(pinned.setup)}. Edit the draft and run B to compare.</span><button className="evidence-link" disabled={busy} onClick={()=>{setPinned(undefined);setComparing(false);}}>Clear A</button></div>}
+    {session.notice&&<p className="notice" role="status">{session.notice}</p>}
+    {fileError&&<p className="error" role="alert">{fileError} The recorded run and pin are unchanged.</p>}
     {invalid&&<p className="validation-note" role="status">Fix the highlighted fields to run this draft. Any recorded run is unchanged.</p>}
     {session.setup&&<div className="recorded-setup" aria-label="Recorded run setup"><div><span className="section-label">{running?'Running setup':'Recorded setup'}</span>{pending&&<span className="draft-badge pending">Draft differs</span>}</div><strong>{presetName(session.setup)}</strong><p>Reserve {session.setup.reserve} · Workspace {session.setup.workspace} · Goals {session.setup.importanceA} / {session.setup.importanceB} · Person evidence {session.setup.reportsVisible?'visible':'hidden'}</p></div>}
     <div className="run-status" role="status" aria-live="polite"><span className={running?'status-dot working':'status-dot'}/><span>{status}</span><span className="run-count">{session.frames.length} / {END_INSTANT}</span>{session.timing&&<span className="duration">{seconds(session.timing.total)}</span>}</div>
     <progress max={END_INSTANT} value={session.frames.length} aria-label="Committed instants"/>
-    {session.status==='error'&&<div className="error" role="alert"><strong>The simulation could not reach its pause.</strong><p>{session.error}</p><p>The committed history below is retained. You can retry the same setup.</p></div>}
+    {session.error&&<div className="error" role="alert"><strong>{session.status==='error'?'The simulation could not reach its pause.':'The import was not applied.'}</strong><p>{session.error}</p><p>The committed history below is retained. You can retry the same setup.</p></div>}
     {session.status==='cancelled'&&<p className="notice">Stopped before the planned pause. Only committed instants are shown; Repeat run starts the same setup from the beginning.</p>}
     {prepared&&<section className="preparation-result" aria-label="After preparation"><p className="section-label">After preparation · instant 3</p><div><p>Person estimate <strong>{prepared.estimate?.exact??'Unknown'}</strong></p><p>Own cooperative encounters <strong>{prepared.cooperations}</strong></p></div><p className="small">Built during this run from {prepared.reports} admitted person {prepared.reports===1?'observation':'observations'} and its own encounters. These are separate kinds of experience.</p></section>}
     <div className="history-heading" id="history" tabIndex={-1}><h2>Explore the character</h2><span>One run, seen from two angles</span></div>
     <div className="view-toolbar"><div className="view-switch" aria-label="Character views"><button aria-pressed={view==='history'} onClick={()=>setView('history')}>History</button><button aria-pressed={view==='knowledge'} onClick={()=>setView('knowledge')}>Knowledge</button></div>
+     {pinned&&<button className="compare-toggle" aria-pressed={comparing} disabled={!current||busy} onClick={()=>setComparing(!comparing)}>{comparing?'Show current run':'Compare A / B'}</button>}
      {selected&&<div className="instant-picker"><label htmlFor="view-instant">Through instant</label><select id="view-instant" value={selected.at} onChange={e=>setSelection({run:session.id,at:Number(e.target.value)})}>{session.frames.map(f=><option key={f.at} value={f.at}>{f.at}</option>)}</select><button onClick={()=>setSelection(null)} disabled={selected===last}>Latest</button></div>}</div>
     {selected&&<p className="inspection-note">Showing committed knowledge and history through instant {selected.at}.{selected!==last?' Later instants are available in this run.':''}</p>}
-    {session.frames.length===0?<div className="empty-state"><div className="empty-orbit" aria-hidden="true"><i/><i/><i/></div><h3>{running?'Your character is getting started.':'A character, before the first encounter.'}</h3><p>{running?'The page stays available while the simulation runs.':'Run the situation to explore observations, personal experience and a real decision.'}</p><div className="empty-steps"><span>Notice</span><b>→</b><span>Learn</span><b>→</b><span>Choose</span></div></div>:view==='knowledge'?<Knowledge frames={session.frames} frame={selected!} onEvidence={openEvidence}/>:<ol className="history-list">{session.frames.filter(f=>f.at<=selected!.at).map(frame=><HistoryStep key={frame.at} frame={frame}/>)}</ol>}
+    {session.frames.length===0?<div className="empty-state"><div className="empty-orbit" aria-hidden="true"><i/><i/><i/></div><h3>{running?'Your character is getting started.':'A character, before the first encounter.'}</h3><p>{running?'The page stays available while the simulation runs.':'Run the situation to explore observations, personal experience and a real decision.'}</p><div className="empty-steps"><span>Notice</span><b>→</b><span>Learn</span><b>→</b><span>Choose</span></div></div>:comparing&&pinned&&current?<Comparison a={pinned} b={current} at={selected!.at} view={view} onInstant={at=>setSelection({run:session.id,at})}/>:view==='knowledge'?<Knowledge frames={session.frames} frame={selected!} onEvidence={openEvidence}/>:<ol className="history-list">{session.frames.filter(f=>f.at<=selected!.at).map(frame=><HistoryStep key={frame.at} frame={frame}/>)}</ol>}
     {session.status==='paused'&&<div className="finish-note"><span aria-hidden="true">✓</span><div><strong>{chosen?'The character chose '+chosen.chosen+'.':'Four instants are recorded.'}</strong><p>Paused here for inspection. Later events remain in the scenario; this is not the end of its history.</p></div></div>}
-    {session.timing&&<details className="run-details"><summary>Run details</summary><dl className="technical"><div><dt>Worker startup</dt><dd>{seconds(session.timing.startup)}</dd></div><div><dt>Preparation</dt><dd>{seconds(session.timing.prepare)}</dd></div><div><dt>Simulation</dt><dd>{seconds(session.timing.settle)}</dd></div><div><dt>History projection</dt><dd>{seconds(session.timing.project)}</dd></div><div><dt>State fingerprint</dt><dd className="fingerprint">{session.fingerprint}</dd></div></dl><p>Accepted assembled engine · rules 0.186 · M488 source · seed 0. Fresh run with the recorded settings. All future events remain in the scenario.</p></details>}
+    {session.timing&&<details className="run-details"><summary>Run details</summary><dl className="technical"><div><dt>Worker startup</dt><dd>{seconds(session.timing.startup)}</dd></div><div><dt>Preparation</dt><dd>{seconds(session.timing.prepare)}</dd></div><div><dt>Simulation</dt><dd>{seconds(session.timing.settle)}</dd></div><div><dt>History projection</dt><dd>{seconds(session.timing.project)}</dd></div><div><dt>State fingerprint</dt><dd className="fingerprint">{session.fingerprint}</dd></div></dl><p>Accepted assembled engine · rules 0.186 · M488 source · seed 0. Run with the recorded settings. Imported files are verified before display. All future events remain in the scenario. {session.imported?'Import time includes validation and history replay; individual stage timings describe the current history rebuild.':''}</p></details>}
    </section></div>
   </main><footer><span>CharacterLab</span><span>One character. One history.</span></footer>
  </div>;

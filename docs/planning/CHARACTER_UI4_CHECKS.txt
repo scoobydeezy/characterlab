@@ -1,0 +1,152 @@
+UI4 carde99407510. Budget1800s including failures/browser;600s per command.
+
+COMMAND node node_modules/typescript/bin/tsc -b
+
+EXIT 0; 30.527s
+
+COMMAND node node_modules/vitest/vitest.mjs run src/test/characterUiArchive.test.ts src/test/characterUiComparison.test.ts --maxWorkers=1 --minWorkers=1
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/character-ui/characterlab
+
+stdout | src/test/characterUiArchive.test.ts > UI4 live A/B, complete import, rebuilt history, repeat and exact queued continuation
+UI4 native {"archiveBytes":3373150,"A":{"estimate":"2/3","owned":2},"B":{"estimate":"2/3","owned":0},"probabilities":[{"key":"probability/0b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e65","label":"Make 1 contact probability","a":"47/72","b":"25/72","delta":"-11/36"},{"key":"probability/0b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f","label":"Make 2 contacts probability","a":"25/72","b":"47/72","delta":"+11/36"}],"firstDifference":1,"restoredRecordsEqual":true,"continuationAt":"5"}
+
+stdout | src/test/characterUiArchive.test.ts > UI4 live A/B, complete import, rebuilt history, repeat and exact queued continuation
+UI4 rejects changed S0 commitments and tampered canonical save.
+
+ ✓ src/test/characterUiArchive.test.ts (2 tests) 96168ms
+   ✓ UI4 live A/B, complete import, rebuilt history, repeat and exact queued continuation 96166ms
+ ✓ src/test/characterUiComparison.test.ts (2 tests) 5ms
+
+ Test Files  2 passed (2)
+      Tests  4 passed (4)
+   Start at  11:41:50
+   Duration  100.91s (transform 2.75s, setup 0ms, collect 4.08s, tests 96.17s, environment 0ms, prepare 202ms)
+
+
+EXIT 0; 101.426s
+
+COMMAND node node_modules/vitest/vitest.mjs run src/test/characterUi.test.ts src/test/characterUiEditor.test.ts --maxWorkers=1 --minWorkers=1 -t cancellation and stale|submitted settings
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/character-ui/characterlab
+
+ ✓ src/test/characterUiEditor.test.ts (5 tests | 4 skipped) 4ms
+ ✓ src/test/characterUi.test.ts (3 tests | 2 skipped) 2ms
+
+ Test Files  2 passed (2)
+      Tests  2 passed | 6 skipped (8)
+   Start at  11:44:05
+   Duration  5.49s (transform 2.73s, setup 0ms, collect 4.94s, tests 6ms, environment 0ms, prepare 199ms)
+
+
+EXIT 0; 6.005s
+
+COMMAND node node_modules/vite/bin/vite.js build
+vite v5.4.21 building for production...
+transforming...
+✓ 263 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                     0.45 kB │ gzip:   0.29 kB
+dist/assets/worker-BdZPVHLN.js  2,127.24 kB
+dist/assets/index-DDQZVknD.css     21.05 kB │ gzip:   5.48 kB
+dist/assets/index-CUW8u0Qe.js     725.61 kB │ gzip: 135.52 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 6.11s
+
+EXIT 0; 6.522s
+
+COMMAND node scripts/check-reference-boundary.mjs
+Reference boundary check passed.
+
+EXIT 0; 4.198s
+
+Browser phase1: run/cancel/repeat, pin participation A, witness B, draft reserve22 independent of recorded10, knowledge difference2 vs0, live47/72 vs25/72, first history difference1 and shared-dice unavailable all confirmed. Native-AX+DOM source review. Save-event orchestration stalled419.955s and reset the CUA kernel before confirmed click; recovered existing tab, console errors0. No download in Downloads before direct button click. Failure retained in elapsed budget; direct click then inspected separately.
+EXIT 0; 560.021s
+
+Browser follow-up: replace synthetic download click with a persistent native download link; exact archive content/format unchanged, URL cleaned up when the record changes. Also avoid calling same-record pin equality an independent repeat, show readable percentages plus exact fractions, and explain import timing. No runtime/comparison arithmetic changes.
+
+COMMAND node node_modules/typescript/bin/tsc -b
+
+EXIT 0; 30.544s
+
+COMMAND node node_modules/vite/bin/vite.js build
+vite v5.4.21 building for production...
+transforming...
+✓ 263 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                     0.45 kB │ gzip:   0.29 kB
+dist/assets/worker-BdZPVHLN.js  2,127.24 kB
+dist/assets/index-CuRzGQWB.css     21.31 kB │ gzip:   5.53 kB
+dist/assets/index-DLS-mwtj.js     726.13 kB │ gzip: 135.71 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 6.14s
+
+EXIT 0; 6.553s
+
+Browser phase2: final native anchor exposes the complete experiment blob. Final A/B16s runs confirmed percentages65.3/34.7 and exact47/72,25/72, +/-11/36.375px viewport/content360, no page overflow; temporary viewport restored. Second documented transfer method, link.downloadMedia(timeout10000), stalled432.630s and reset the kernel with unknown/expired continuation. No path was returned; successful disk transfer cannot be claimed. Console warnings/errors0 after recovery. Two attempts hit the same tool-level transfer blocker: STOP automated file-transfer attempts. Browser reopen/import remains unverified; native complete restore/continuation and import rollback/cancellation controls passed. UI4 NOT fully accepted.
+EXIT BLOCKED; 547.846s
+
+Final review repair: removed an import-only256-character numeric limit which could reject an otherwise legal exact decimal exported by the editor. Keep the total64MiB archive limit and existing exact domain validation. Add a long exact-decimal parser control; this changes metadata admission only, not canonical saves/restore or simulation.
+
+COMMAND node node_modules/vitest/vitest.mjs run src/test/characterUiArchive.test.ts --maxWorkers=1 --minWorkers=1 -t rejects unsupported archives
+
+COMMAND node node_modules/typescript/bin/tsc -b
+
+COMMAND node node_modules/vite/bin/vite.js build
+
+RUNNER FAILURE: the three queued follow-up commands were not launched. Node spawnSync rejected the remaining-budget timeout496358.0000000002 as non-integer. Round timeout down to whole milliseconds; verification limits unchanged. Retain all three logged command attempts.
+EXIT RUNNER_FAILED; 0.303s
+
+COMMAND node node_modules/vitest/vitest.mjs run src/test/characterUiArchive.test.ts --maxWorkers=1 --minWorkers=1 -t rejects unsupported archives
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/character-ui/characterlab
+
+ ✓ src/test/characterUiArchive.test.ts (2 tests | 1 skipped) 4ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 1 skipped (2)
+   Start at  12:06:52
+   Duration  4.35s (transform 2.75s, setup 0ms, collect 4.05s, tests 4ms, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 4.865s
+
+COMMAND node node_modules/typescript/bin/tsc -b
+
+EXIT 0; 30.450s
+
+COMMAND node node_modules/vite/bin/vite.js build
+vite v5.4.21 building for production...
+transforming...
+✓ 263 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                     0.45 kB │ gzip:   0.29 kB
+dist/assets/worker-C1If6j8N.js  2,127.22 kB
+dist/assets/index-CuRzGQWB.css     21.31 kB │ gzip:   5.53 kB
+dist/assets/index-Bt2m-Oqz.js     726.11 kB │ gzip: 135.71 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 6.16s
+
+EXIT 0; 6.584s
+
+COMMAND node scripts/check-git-file-sizes.mjs
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+EXIT 0; 0.340s
+
+TOTAL 1336.184s /1800s; remaining463.816s. Native/source/build checks PASS; browser file workflow BLOCKED. No third unchanged transfer attempt.
