@@ -1,34 +1,27 @@
-# Current work — UI6 configurable character profile delivered
-The single simulation page now exposes85 profile settings in eight groups, with
-search, exact values/sliders, defaults/resets, validation and complete A/B inputs.
-Twenty-one previously fixed regulatory, memory and learning coefficients are real
-model parameters. The original accepted0.186 remains selectable; configurable
-profile contract v1 uses0.187-candidate with explicit model/run/archive identity.
+# Current work — UI7 presets equal editable configurations
+Owner asks that character presets correlate exactly with editable settings.
+One capability: each preset resolves a complete character configuration, reproducible
+manually in the profile editor; no preset-specific simulation branch.
 | Research obligations | **0 active / 18 conditional / 0 unowned** |
 
-## Completed
-- CHARACTER_UI6A_RESULT.md: biological response/satiation and memory coefficients.
-- CHARACTER_UI6C_RESULT.md: learning rates, interference and disuse.
-- CHARACTER_UI6B_RESULT.md: editor,85-value archive/continuation and browser checks;
-  also records the one-file UI6d historical source-test compatibility repair.
-- CHARACTER_UI_PLAN.md: architecture input audit, editable/scenario/learned-state
-  boundaries and remaining structured authoring opportunities.
-All bounded packages pass their affected checks. No active implementation card.
-No outstanding failure from this task; no more validation without a changed risk.
+## Before-code bounded card
+Scope: setup.ts, Editor.tsx, CharacterProfile.tsx, new StartingSettings.tsx,
+characterUiSelections.test.ts (at most5 production/test files).
+Presets include all85 profile values, four quick numeric fields, preparation history
+and observation access. Selection preserves implementation and situation; selecting
+a preset restores its declared access, removing the old implicit access override.
+Recognize equivalent exact numeric values (1,1.0, profile fractions); any real
+difference or invalid draft is Custom. Restoring values restores the matching label.
+Reuse one starting-settings component in main-page disclosure and profile view.
+No new laws, calibration, model inputs, scenario histories or archive format.
 
-## Evidence and scope
-Final UI tests6passed/2unrelated skipped; native reserve30 effect, original47/72
-probability, exact public restore and next-instant continuation. UI6d source tests
-2passed/5unrelated imported historical tests skipped (73.17s); original history and
-witness source/input bytes remain equal. Types/build/boundaries/git-size pass.
-Browser search/reset/invalid-draft/keyboard/narrow layout and actual A/B inputs pass.
-A/B depletion1vs0 changes a live reason11/45vs2/9; no probability-change claim.
-0.187 parameter exploration does not claim full new-version family qualification.
-Knowledge/biography remain acquired through normal evidence, not fabricated S0.
-No new standalone runtime, state authority or subsystem screen.
-
-## Next direction
-Owner's configurable-input request is complete. Further world/biography authoring
-must be a concrete bounded UI workflow, not an open-ended audit/catalog.
-Optimization is separately scoped after UI; no reduction started or authorized here.
-The original21/15/132 acceptance and18 conditional research debts remain preserved.
+Comparison/checks: all five presets manually reconstructed via their complete editable
+settings yield exactly the same scenario source and inputs as dropdown selection.
+Every meaningful editable-field perturbation breaks matching; equivalent numbers
+match; situation/implementation stay independent; presets/snapshots stay immutable.
+Focused existing selector/profile-domain tests, build/types/boundaries and one browser
+selection/edit/reset/numeric-equivalence check. Existing native physics/restore checks
+remain valid because source adapter and simulation owners are unchanged.
+600s/check,900s total;20 evidence files/5MiB; one validation job.
+Done when complete configurations round-trip and UI labels match actual values.
+One compact result; optimization and new preset psychology are outside this package.
