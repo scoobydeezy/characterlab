@@ -23,7 +23,11 @@ export function projectMetrics(state:AuthoritativeState,s:Scenario,at:bigint,out
  add('satiation','Reward satiation',String(reward.satiation??0),'Physical',Number(reward.at));
  for(const [id,label,value]of [['sleepDebt','Sleep debt',sleep.debt],['burden','Intoxicant burden',sleep.burden],['arousal','Arousal',sleep.arousal]]as const)add(id,label,String(value),'Physical',Number(sleep.at));
  const skills=state.entries().filter(e=>e.path.rootStateTypeId===785n&&e.path.fieldId===1n);
- for(const [i,e]of skills.entries()){const a=items(e.value,'list');add('skill/'+key(a[3]??s.bindings.holder),'Stored competence '+(i+1),q(a[1]),'Learned',a[4]?integer(a[4]):Number(at));}
+ for(const e of skills){const a=items(e.value,'list'),procedure=a[3],id=key(procedure);
+  const name=typeof procedure!=='boolean'&&procedure.kind==='typedIdentifier'&&typeof procedure.payload!=='boolean'&&procedure.payload.kind==='text'?procedure.payload.value:id;
+  const label=name==='definition/procedure/a'?'Make 1 contact':name==='definition/procedure/b'?'Make 2 contacts':name;
+  add('skill/'+id,label+' · stored competence',q(a[1]),'Learned',a[4]?integer(a[4]):Number(at));
+ }
  add('practices','Recorded practices',String(skills.reduce((n,e)=>n+integer(items(e.value,'list')[2]),0)),'Learned',Math.max(0,...skills.map(e=>{const a=items(e.value,'list');return a[4]?integer(a[4]):0;})));
  if(outputs)for(const v of items(decode(outputs),'list')){
   if(typeof v==='boolean')continue;

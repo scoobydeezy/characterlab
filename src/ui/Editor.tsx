@@ -1,5 +1,5 @@
 import {StartingSettings} from './StartingSettings';
-import {changedProfile} from './profile';
+import {changedProfile,needsSuccessor} from './profile';
 import {profiles,profileFor,selectProfile,situations,FULL_IMPLEMENTATION,PROFILE_IMPLEMENTATION,type Setup,validateSetup} from './setup';
 export function Editor({draft,onChange,pending,onOpenProfile}:{draft:Setup;onChange:(s:Setup)=>void;pending:boolean;onOpenProfile:()=>void}){
  const errors=validateSetup(draft);
@@ -10,8 +10,8 @@ export function Editor({draft,onChange,pending,onOpenProfile}:{draft:Setup;onCha
     <option value={PROFILE_IMPLEMENTATION}>Full character · configurable 0.187</option><option value={FULL_IMPLEMENTATION}>Full character · accepted 0.186</option><option value="optimized" disabled>Optimized character · not built yet</option>
    </select>
    <label htmlFor="character-preset">Character preset</label><select id="character-preset" value={profileFor(draft)?.id??'custom'} onChange={e=>onChange(selectProfile(draft,e.target.value))}>
-    <option value="custom" disabled>Custom character</option>{profiles.map(p=><option key={p.id} value={p.id}>{p.label}</option>)}
-   </select><p className="field-hint">Presets set the editable profile, starting conditions and preparation history. Situation and implementation stay selected.</p><p className="field-hint">{profileFor(draft)?.description??'Your edited characteristics and preparation history.'}</p>
+    <option value="custom" disabled>Custom character</option>{[false,true].map(legacy=><optgroup key={String(legacy)} label={legacy?'Earlier comparison starters':'Character profiles'}>{profiles.filter(p=>!!p.legacy===legacy).map(p=><option key={p.id} value={p.id} disabled={draft.implementation===FULL_IMPLEMENTATION&&needsSuccessor(p.settings.profile)}>{p.label}{draft.implementation===FULL_IMPLEMENTATION&&needsSuccessor(p.settings.profile)?' · requires configurable':''}</option>)}</optgroup>)}
+   </select><p className="field-hint">Presets set the editable profile, starting conditions and preparation history. Situation and implementation stay selected.</p><p className="field-hint">{profileFor(draft)?.description??'Your edited characteristics and preparation history.'}</p>{profileFor(draft)?.recommended&&<p className="field-hint">Try: {situations.find(s=>s.id===profileFor(draft)?.recommended)?.label}.</p>}
    <label htmlFor="situation">Situation</label><select id="situation" value={draft.situation} onChange={e=>onChange({...draft,situation:e.target.value as Setup['situation']})}>
     {situations.map(s=><option key={s.id} value={s.id}>{s.label}</option>)}
    </select><p className="field-hint">{situations.find(s=>s.id===draft.situation)?.description}</p>

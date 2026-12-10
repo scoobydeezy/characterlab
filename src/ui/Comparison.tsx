@@ -63,7 +63,7 @@ export function Comparison({a,b,at,view,onInstant}:{a:RunRecord;b:RunRecord;at:n
   {a.setup.situation!==b.setup.situation&&<p className="notice">Different situations: compare responses in context. The declared person, tasks and actions share identities; supplied evidence and pause points can differ. Missing checkpoints stay unavailable.</p>}
   <p className="coupling-note"><strong>Shared dice: unavailable.</strong> Both runs use seed 0, but their random draws have not been verified as paired. Read probability and reason differences directly; a different sampled choice alone does not isolate the effect of your edit.</p>
   {view==='history'&&<div className="comparison-histories">{[{label:'A · pinned',frame:fa},{label:'B · current',frame:fb}].map(({label,frame})=><section key={label}><h3>{label}</h3>{frame?<><p className="small">Observed at instant {frame.at}</p>{frame.events.length?<ul>{frame.events.map(e=><li key={e.kind+e.id}>{e.text}</li>)}</ul>:<p className="small">No new mapped person event.</p>}</>:<p>Checkpoint unavailable.</p>}</section>)}</div>}
-  <CompareTable title={'Body and learning at instant '+at} rows={[...new Map([...(fa?.metrics??[]),...(fb?.metrics??[])].map(m=>[m.id,m])).values()].map(m=>({key:m.id,label:m.kind+' · '+m.label,a:fa?.metrics?.find(x=>x.id===m.id)?.value??'Unavailable',b:fb?.metrics?.find(x=>x.id===m.id)?.value??'Unavailable'}))}/>
+  <CompareTable title={'Body and learning at instant '+at} rows={[...new Map([...(fa?.metrics??[]),...(fb?.metrics??[])].map(m=>[m.id,m])).values()].map(m=>({key:m.id,label:m.kind+' · '+m.label,a:metricDisplay(fa,m.id),b:metricDisplay(fb,m.id)}))}/>
   <CompareTable title={'Knowledge at instant '+at} rows={knowledge}/>
   {rows.length?<CompareTable title={'Decision and reason inputs at instant '+at} rows={rows}/>:<p className="small">No uniquely alignable decision is recorded at this checkpoint. Choose a checkpoint containing a decision (typically 4 or 7).</p>}
   <p className="small">Missing reasons stay “Not recorded”; unknown beliefs stay “Unknown.” Exact differences are B minus A, only where both quantities are available.</p>
@@ -81,3 +81,5 @@ function display(row:Row,value:string,difference=false){
 }
 
 const saveBytes=(s:string)=>s.length/4*3-(s.endsWith('==')?2:s.endsWith('=')?1:0);
+
+function metricDisplay(frame:Frame|undefined,id:string){const m=frame?.metrics?.find(x=>x.id===id);return m?m.value+(m.at!==frame!.at?' (stored at '+m.at+')':''):'Unavailable';}

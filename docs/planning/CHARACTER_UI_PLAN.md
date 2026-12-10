@@ -279,3 +279,18 @@ independent. Selecting a preset resets all character values to its declaration;
 manual restoration of the same values restores its name. Exact numeric equivalents
 do not count as edits. UI7 proves identical source/input bytes for manual versus
 dropdown selection across all five presets; no hidden preset-only pipeline exists.
+
+## Varied characters and situations — UI8
+Control plus ten experimental constitutions are complete editable configurations;
+four earlier comparison starters remain available. Profiles combine biology,
+attention/memory, learning rates, goal criteria/priorities and ordinary histories.
+The North Star section30 is the design source; names are behavioral analogues,
+not diagnostic validation or hidden personality primitives. Selecting a profile
+preserves situation and implementation; each suggests a relevant situation.
+Five new schedules add body uncertainty, repeated demanding work, exhaustion,
+rest and reward/exposure to the three retained social-evidence situations.
+They vary ordinary events over the same character and existing two-task vocabulary.
+They do not yet provide arbitrary world/content or rich biography authoring.
+Physical, sensed and learned readouts appear in the main view and A/B comparison.
+Different choices alone remain noncausal without verified paired random draws.
+UI8a/8b results record native evidence, admission and preserved failed controls.

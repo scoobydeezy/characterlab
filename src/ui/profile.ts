@@ -13,8 +13,8 @@ type Binding={learning:number;value:string}|{extended:'stress'|'reward'|'memory'
 type Field={id:string;label:string;group:string;hint:string;kind:'q'|'u'|'i'|'b';min:string;max?:string;positive?:boolean;binding:Binding;default:string};
 export const profileGroups=[
  {name:'Body & needs',hint:'Fuel reserve, depletion and interoception. These are abstract simulation units, not medical measurements.'},
- {name:'Stress & reward',hint:'Regulatory levels and response magnitudes. Reward sensing is not exercised by the current four-instant social situation.'},
- {name:'Sleep & physical readiness',hint:'Starting condition and physiological kinetics. The current situation has no sleep observations; some effects need a situation that supplies them.'},
+ {name:'Stress & reward',hint:'Regulatory levels and response magnitudes. Use the reward/exposure situation to inspect response, satiation and recovery.'},
+ {name:'Sleep & physical readiness',hint:'Starting condition and physiological kinetics. The exhaustion, rest, work and reward situations supply readiness observations.'},
  {name:'Attention & memory',hint:'Selection, retention and retrieval limits. Lower capacity can leave real evidence unavailable; it does not create replacement beliefs.'},
  {name:'Appraisal & reasons',hint:'Weights and pressure used by existing appraisal and evidence-based reason paths. A source must be observed before its weight can matter.'},
  {name:'Development & motivation',hint:'Development and practice settings apply to the situation’s practice events. Acquired skill and personality still come from actual experience.'},
@@ -146,7 +146,7 @@ for(const [index,id,label,value,hint]of [
 add('toleranceCeiling','Tolerance ceiling',reg,'Capacity of the existing exposure-specific tolerance state; not an initial tolerance value.',{definition:'leaf/tolerance',type:290,field:1,nested:{type:291,field:2}},'u','1','1000000');
 add('exposureCeiling','Accumulated exposure ceiling',reg,'Capacity of the existing accumulated-load state. Its update rules and history remain unchanged.',{definition:'load/fixture-load',type:287,field:2,nested:{type:288,field:2}},'u','1','1000000');
 add('threatSeverity','Threat severity',tasks,'Declared severity of the scenario’s threat; still requires observed likelihood and a live goal.',slot(28,5),'q','0','1');
-items(items(originalSlots[45],'list')[1],'list').forEach((_,i)=>add('evidenceWeight'+i,'Evidence reason '+(i+1)+' weight','Appraisal & reasons','Signed gain for this declared evidence source. The current social scene supplies no reason-reading events.',slot(45,1,i,3),'q','-1','1'));
+items(items(originalSlots[45],'list')[1],'list').forEach((_,i)=>add('evidenceWeight'+i,'Evidence reason '+(i+1)+' weight','Appraisal & reasons','Signed gain for this declared evidence source. A weight changes behavior only when its declared evidence source supplies a live reason.',slot(45,1,i,3),'q','-1','1'));
 export const profileFields:readonly Field[]=fields;
 export const successorFields=fields.filter(f=>'extended'in f.binding||'learning'in f.binding||['associationGain','associationDecay'].includes(f.id));
 export const needsSuccessor=(p:Profile)=>successorFields.some(f=>!parseProfileNumber(p[f.id]).equals(parseProfileNumber(f.default)));

@@ -1,0 +1,2251 @@
+[
+  {
+    "id": "health-worried",
+    "situation": "body-check",
+    "settings": {
+      "reserve": "70",
+      "workspace": "5",
+      "importanceA": "0.8",
+      "importanceB": "1",
+      "history": "witness",
+      "reportsVisible": true,
+      "profile": {
+        "capacity": "100",
+        "drain": "1",
+        "band": "10",
+        "needThreshold": "60",
+        "bias": "-300",
+        "bodyAttention": "1",
+        "stressBaseline": "200",
+        "stressDecay": "100",
+        "initialStress": "300",
+        "rewardBaseline": "300",
+        "rewardDecay": "500",
+        "rewardDose": "600",
+        "rewardResolution": "10",
+        "sleepAccumulation": "100",
+        "sleepRecovery": "1000",
+        "nightDrive": "0",
+        "readinessThreshold": "800",
+        "sleepResolution": "10",
+        "clearance": "100",
+        "motorCompetence": "500",
+        "initialSleepDebt": "100",
+        "circadianPhase": "8",
+        "initialArousal": "500",
+        "diagnosticMemory": "8",
+        "bodyMemory": "8",
+        "eventMemory": "8",
+        "recallDelay": "20",
+        "recallSlots": "1",
+        "encodingSlots": "1",
+        "associationNodes": "30",
+        "associationEdges": "870",
+        "developmentPhase": "0",
+        "impairment": "0",
+        "difficulty": "0",
+        "concernGain": "1",
+        "motivePressure": "0.8",
+        "firstGain": "0",
+        "firstDelay": "0",
+        "secondGain": "0",
+        "secondDelay": "0",
+        "waterGain": "0",
+        "waterDelay": "0",
+        "reserveGoalLow": "30",
+        "reserveGoalHigh": "31",
+        "taskAMinimum": "4",
+        "taskAMaximum": "6",
+        "taskAFrom": "2",
+        "taskADeadline": "30",
+        "taskBMinimum": "7",
+        "taskBMaximum": "9",
+        "taskBFrom": "2",
+        "taskBDeadline": "30",
+        "stressGain": "1000",
+        "stressThreshold": "0",
+        "stressSatiationGain": "0",
+        "stressSatiationRecovery": "100",
+        "rewardGain": "1000",
+        "rewardThreshold": "0",
+        "rewardSatiationGain": "0",
+        "rewardSatiationRecovery": "100",
+        "associationGain": "1",
+        "associationDecay": "1",
+        "retrievalSpread": "0.5",
+        "presentationDecay": "1",
+        "retrievalBase": "1",
+        "retrievalAffect": "1",
+        "retrievalExponent": "1",
+        "executionPermitted": "1",
+        "outcomesPermitted": "1",
+        "bodyPermitted": "1",
+        "bodyAvailable": "1",
+        "stressEnabled": "1",
+        "sleepGate": "1",
+        "standingEnabled": "1",
+        "practiceRate": "0.125",
+        "expectationRate": "0.125",
+        "formationRate": "0.25",
+        "interferenceLoss": "0.25",
+        "disuseInterval": "4",
+        "disuseRetention": "0.5",
+        "toleranceCeiling": "10",
+        "exposureCeiling": "10",
+        "threatSeverity": "0.5",
+        "evidenceWeight0": "0.75",
+        "evidenceWeight1": "2/3"
+      }
+    },
+    "metrics": [
+      {
+        "id": "reserve",
+        "label": "Physical reserve",
+        "value": "62/1",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "stress",
+        "label": "Stress level",
+        "value": "243",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "reward",
+        "label": "Reward level",
+        "value": "300",
+        "kind": "Physical",
+        "at": 0
+      },
+      {
+        "id": "satiation",
+        "label": "Reward satiation",
+        "value": "0",
+        "kind": "Physical",
+        "at": 0
+      },
+      {
+        "id": "sleepDebt",
+        "label": "Sleep debt",
+        "value": "100",
+        "kind": "Physical",
+        "at": 0
+      },
+      {
+        "id": "burden",
+        "label": "Intoxicant burden",
+        "value": "0",
+        "kind": "Physical",
+        "at": 0
+      },
+      {
+        "id": "arousal",
+        "label": "Arousal",
+        "value": "500",
+        "kind": "Physical",
+        "at": 0
+      },
+      {
+        "id": "skill/0b83080516646566696e6974696f6e2f70726f6365647572652f62",
+        "label": "Stored competence 1",
+        "value": "1/1",
+        "kind": "Learned",
+        "at": 7
+      },
+      {
+        "id": "practices",
+        "label": "Recorded practices",
+        "value": "2",
+        "kind": "Learned",
+        "at": 7
+      },
+      {
+        "id": "sensedReserve",
+        "label": "Sensed reserve interval",
+        "value": "30/1 – 40/1",
+        "kind": "Perceived",
+        "at": 8
+      }
+    ],
+    "choices": [
+      {
+        "at": 4,
+        "chosen": "Make 2 contacts",
+        "options": [
+          {
+            "action": "Make 1 contact",
+            "probability": "25/72"
+          },
+          {
+            "action": "Make 2 contacts",
+            "probability": "47/72"
+          }
+        ]
+      },
+      {
+        "at": 7,
+        "chosen": "Make 2 contacts",
+        "options": [
+          {
+            "action": "Make 1 contact",
+            "probability": "1/8"
+          },
+          {
+            "action": "Make 2 contacts",
+            "probability": "7/8"
+          }
+        ]
+      }
+    ],
+    "peaks": {
+      "stress": 300,
+      "reward": 300,
+      "satiation": 0,
+      "burden": 0
+    }
+  },
+  {
+    "id": "perfectionist",
+    "situation": "demanding-work",
+    "settings": {
+      "reserve": "60",
+      "workspace": "6",
+      "importanceA": "1",
+      "importanceB": "0.35",
+      "history": "history",
+      "reportsVisible": true,
+      "profile": {
+        "capacity": "100",
+        "drain": "1",
+        "band": "10",
+        "needThreshold": "60",
+        "bias": "0",
+        "bodyAttention": "1",
+        "stressBaseline": "150",
+        "stressDecay": "200",
+        "initialStress": "200",
+        "rewardBaseline": "300",
+        "rewardDecay": "500",
+        "rewardDose": "600",
+        "rewardResolution": "10",
+        "sleepAccumulation": "100",
+        "sleepRecovery": "1000",
+        "nightDrive": "0",
+        "readinessThreshold": "800",
+        "sleepResolution": "10",
+        "clearance": "100",
+        "motorCompetence": "500",
+        "initialSleepDebt": "0",
+        "circadianPhase": "8",
+        "initialArousal": "500",
+        "diagnosticMemory": "8",
+        "bodyMemory": "16",
+        "eventMemory": "8",
+        "recallDelay": "20",
+        "recallSlots": "1",
+        "encodingSlots": "1",
+        "associationNodes": "30",
+        "associationEdges": "870",
+        "developmentPhase": "0",
+        "impairment": "0",
+        "difficulty": "0",
+        "concernGain": "1",
+        "motivePressure": "0.5",
+        "firstGain": "0",
+        "firstDelay": "0",
+        "secondGain": "0",
+        "secondDelay": "0",
+        "waterGain": "0",
+        "waterDelay": "0",
+        "reserveGoalLow": "30",
+        "reserveGoalHigh": "31",
+        "taskAMinimum": "4.8",
+        "taskAMaximum": "5.2",
+        "taskAFrom": "2",
+        "taskADeadline": "30",
+        "taskBMinimum": "7",
+        "taskBMaximum": "9",
+        "taskBFrom": "2",
+        "taskBDeadline": "30",
+        "stressGain": "1000",
+        "stressThreshold": "0",
+        "stressSatiationGain": "0",
+        "stressSatiationRecovery": "100",
+        "rewardGain": "1000",
+        "rewardThreshold": "0",
+        "rewardSatiationGain": "0",
+        "rewardSatiationRecovery": "100",
+        "associationGain": "1",
+        "associationDecay": "1",
+        "retrievalSpread": "0.5",
+        "presentationDecay": "1",
+        "retrievalBase": "1",
+        "retrievalAffect": "1",
+        "retrievalExponent": "1",
+        "executionPermitted": "1",
+        "outcomesPermitted": "1",
+        "bodyPermitted": "1",
+        "bodyAvailable": "1",
+        "stressEnabled": "1",
+        "sleepGate": "1",
+        "standingEnabled": "1",
+        "practiceRate": "0.15",
+        "expectationRate": "0.05",
+        "formationRate": "0.4",
+        "interferenceLoss": "0.25",
+        "disuseInterval": "4",
+        "disuseRetention": "0.5",
+        "toleranceCeiling": "10",
+        "exposureCeiling": "10",
+        "threatSeverity": "0.5",
+        "evidenceWeight0": "0.75",
+        "evidenceWeight1": "2/3"
+      }
+    },
+    "metrics": [
+      {
+        "id": "reserve",
+        "label": "Physical reserve",
+        "value": "52/1",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "stress",
+        "label": "Stress level",
+        "value": "159",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "reward",
+        "label": "Reward level",
+        "value": "300",
+        "kind": "Physical",
+        "at": 4
+      },
+      {
+        "id": "satiation",
+        "label": "Reward satiation",
+        "value": "0",
+        "kind": "Physical",
+        "at": 4
+      },
+      {
+        "id": "sleepDebt",
+        "label": "Sleep debt",
+        "value": "800",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "burden",
+        "label": "Intoxicant burden",
+        "value": "0",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "arousal",
+        "label": "Arousal",
+        "value": "500",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "skill/0b83080516646566696e6974696f6e2f70726f6365647572652f61",
+        "label": "Stored competence 1",
+        "value": "3/5",
+        "kind": "Learned",
+        "at": 4
+      },
+      {
+        "id": "skill/0b83080516646566696e6974696f6e2f70726f6365647572652f62",
+        "label": "Stored competence 2",
+        "value": "3/5",
+        "kind": "Learned",
+        "at": 7
+      },
+      {
+        "id": "practices",
+        "label": "Recorded practices",
+        "value": "2",
+        "kind": "Learned",
+        "at": 7
+      },
+      {
+        "id": "sensedReserve",
+        "label": "Sensed reserve interval",
+        "value": "50/1 – 60/1",
+        "kind": "Perceived",
+        "at": 8
+      },
+      {
+        "id": "sensedSleep/0",
+        "label": "Sensed sleep debt",
+        "value": "800",
+        "kind": "Perceived",
+        "at": 8
+      },
+      {
+        "id": "sensedSleep/1",
+        "label": "Sensed stress",
+        "value": "150",
+        "kind": "Perceived",
+        "at": 8
+      },
+      {
+        "id": "sensedSleep/2",
+        "label": "Sensed intoxicant burden",
+        "value": "0",
+        "kind": "Perceived",
+        "at": 8
+      },
+      {
+        "id": "sensedSleep/3",
+        "label": "Sensed arousal",
+        "value": "500",
+        "kind": "Perceived",
+        "at": 8
+      }
+    ],
+    "choices": [
+      {
+        "at": 4,
+        "chosen": "Make 1 contact",
+        "options": [
+          {
+            "action": "Make 1 contact",
+            "probability": "13/16"
+          },
+          {
+            "action": "Make 2 contacts",
+            "probability": "3/16"
+          }
+        ]
+      },
+      {
+        "at": 7,
+        "chosen": "Make 2 contacts",
+        "options": [
+          {
+            "action": "Make 1 contact",
+            "probability": "3/16"
+          },
+          {
+            "action": "Make 2 contacts",
+            "probability": "13/16"
+          }
+        ]
+      }
+    ],
+    "peaks": {
+      "stress": 200,
+      "reward": 300,
+      "satiation": 0,
+      "burden": 0
+    }
+  },
+  {
+    "id": "calm",
+    "situation": "body-check",
+    "settings": {
+      "reserve": "80",
+      "workspace": "8",
+      "importanceA": "1",
+      "importanceB": "1",
+      "history": "history",
+      "reportsVisible": true,
+      "profile": {
+        "capacity": "100",
+        "drain": "1",
+        "band": "10",
+        "needThreshold": "60",
+        "bias": "0",
+        "bodyAttention": "1",
+        "stressBaseline": "0",
+        "stressDecay": "900",
+        "initialStress": "0",
+        "rewardBaseline": "300",
+        "rewardDecay": "500",
+        "rewardDose": "600",
+        "rewardResolution": "10",
+        "sleepAccumulation": "30",
+        "sleepRecovery": "900",
+        "nightDrive": "0",
+        "readinessThreshold": "800",
+        "sleepResolution": "10",
+        "clearance": "100",
+        "motorCompetence": "500",
+        "initialSleepDebt": "0",
+        "circadianPhase": "8",
+        "initialArousal": "500",
+        "diagnosticMemory": "8",
+        "bodyMemory": "8",
+        "eventMemory": "8",
+        "recallDelay": "20",
+        "recallSlots": "1",
+        "encodingSlots": "1",
+        "associationNodes": "30",
+        "associationEdges": "870",
+        "developmentPhase": "0",
+        "impairment": "0",
+        "difficulty": "0",
+        "concernGain": "1",
+        "motivePressure": "0.5",
+        "firstGain": "0",
+        "firstDelay": "0",
+        "secondGain": "0",
+        "secondDelay": "0",
+        "waterGain": "0",
+        "waterDelay": "0",
+        "reserveGoalLow": "30",
+        "reserveGoalHigh": "31",
+        "taskAMinimum": "4",
+        "taskAMaximum": "6",
+        "taskAFrom": "2",
+        "taskADeadline": "30",
+        "taskBMinimum": "7",
+        "taskBMaximum": "9",
+        "taskBFrom": "2",
+        "taskBDeadline": "30",
+        "stressGain": "250",
+        "stressThreshold": "0",
+        "stressSatiationGain": "0",
+        "stressSatiationRecovery": "100",
+        "rewardGain": "1000",
+        "rewardThreshold": "0",
+        "rewardSatiationGain": "0",
+        "rewardSatiationRecovery": "100",
+        "associationGain": "1",
+        "associationDecay": "1",
+        "retrievalSpread": "0.5",
+        "presentationDecay": "1",
+        "retrievalBase": "1",
+        "retrievalAffect": "1",
+        "retrievalExponent": "1",
+        "executionPermitted": "1",
+        "outcomesPermitted": "1",
+        "bodyPermitted": "1",
+        "bodyAvailable": "1",
+        "stressEnabled": "1",
+        "sleepGate": "1",
+        "standingEnabled": "1",
+        "practiceRate": "0.125",
+        "expectationRate": "0.125",
+        "formationRate": "0.25",
+        "interferenceLoss": "0.25",
+        "disuseInterval": "4",
+        "disuseRetention": "0.5",
+        "toleranceCeiling": "10",
+        "exposureCeiling": "10",
+        "threatSeverity": "0.5",
+        "evidenceWeight0": "0.75",
+        "evidenceWeight1": "2/3"
+      }
+    },
+    "metrics": [
+      {
+        "id": "reserve",
+        "label": "Physical reserve",
+        "value": "72/1",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "stress",
+        "label": "Stress level",
+        "value": "0",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "reward",
+        "label": "Reward level",
+        "value": "900",
+        "kind": "Physical",
+        "at": 4
+      },
+      {
+        "id": "satiation",
+        "label": "Reward satiation",
+        "value": "0",
+        "kind": "Physical",
+        "at": 4
+      },
+      {
+        "id": "sleepDebt",
+        "label": "Sleep debt",
+        "value": "0",
+        "kind": "Physical",
+        "at": 0
+      },
+      {
+        "id": "burden",
+        "label": "Intoxicant burden",
+        "value": "0",
+        "kind": "Physical",
+        "at": 0
+      },
+      {
+        "id": "arousal",
+        "label": "Arousal",
+        "value": "500",
+        "kind": "Physical",
+        "at": 0
+      },
+      {
+        "id": "skill/0b83080516646566696e6974696f6e2f70726f6365647572652f61",
+        "label": "Stored competence 1",
+        "value": "1/2",
+        "kind": "Learned",
+        "at": 4
+      },
+      {
+        "id": "skill/0b83080516646566696e6974696f6e2f70726f6365647572652f62",
+        "label": "Stored competence 2",
+        "value": "1/2",
+        "kind": "Learned",
+        "at": 7
+      },
+      {
+        "id": "practices",
+        "label": "Recorded practices",
+        "value": "2",
+        "kind": "Learned",
+        "at": 7
+      },
+      {
+        "id": "sensedReserve",
+        "label": "Sensed reserve interval",
+        "value": "70/1 – 80/1",
+        "kind": "Perceived",
+        "at": 8
+      }
+    ],
+    "choices": [
+      {
+        "at": 4,
+        "chosen": "Make 1 contact",
+        "options": [
+          {
+            "action": "Make 1 contact",
+            "probability": "47/72"
+          },
+          {
+            "action": "Make 2 contacts",
+            "probability": "25/72"
+          }
+        ]
+      },
+      {
+        "at": 7,
+        "chosen": "Make 2 contacts",
+        "options": [
+          {
+            "action": "Make 1 contact",
+            "probability": "1/8"
+          },
+          {
+            "action": "Make 2 contacts",
+            "probability": "7/8"
+          }
+        ]
+      }
+    ],
+    "peaks": {
+      "stress": 0,
+      "reward": 900,
+      "satiation": 0,
+      "burden": 0
+    }
+  },
+  {
+    "id": "overworker",
+    "situation": "late-shift",
+    "settings": {
+      "reserve": "35",
+      "workspace": "5",
+      "importanceA": "1",
+      "importanceB": "0.05",
+      "history": "history",
+      "reportsVisible": true,
+      "profile": {
+        "capacity": "100",
+        "drain": "1",
+        "band": "10",
+        "needThreshold": "60",
+        "bias": "0",
+        "bodyAttention": "1",
+        "stressBaseline": "0",
+        "stressDecay": "150",
+        "initialStress": "250",
+        "rewardBaseline": "300",
+        "rewardDecay": "500",
+        "rewardDose": "600",
+        "rewardResolution": "10",
+        "sleepAccumulation": "120",
+        "sleepRecovery": "300",
+        "nightDrive": "0",
+        "readinessThreshold": "250",
+        "sleepResolution": "10",
+        "clearance": "100",
+        "motorCompetence": "500",
+        "initialSleepDebt": "500",
+        "circadianPhase": "8",
+        "initialArousal": "500",
+        "diagnosticMemory": "8",
+        "bodyMemory": "8",
+        "eventMemory": "8",
+        "recallDelay": "20",
+        "recallSlots": "1",
+        "encodingSlots": "1",
+        "associationNodes": "30",
+        "associationEdges": "870",
+        "developmentPhase": "0",
+        "impairment": "0",
+        "difficulty": "0",
+        "concernGain": "1",
+        "motivePressure": "0.5",
+        "firstGain": "0",
+        "firstDelay": "0",
+        "secondGain": "0",
+        "secondDelay": "0",
+        "waterGain": "0",
+        "waterDelay": "0",
+        "reserveGoalLow": "30",
+        "reserveGoalHigh": "31",
+        "taskAMinimum": "4",
+        "taskAMaximum": "6",
+        "taskAFrom": "2",
+        "taskADeadline": "30",
+        "taskBMinimum": "7",
+        "taskBMaximum": "9",
+        "taskBFrom": "2",
+        "taskBDeadline": "30",
+        "stressGain": "1000",
+        "stressThreshold": "0",
+        "stressSatiationGain": "0",
+        "stressSatiationRecovery": "100",
+        "rewardGain": "1000",
+        "rewardThreshold": "0",
+        "rewardSatiationGain": "0",
+        "rewardSatiationRecovery": "100",
+        "associationGain": "1",
+        "associationDecay": "1",
+        "retrievalSpread": "0.5",
+        "presentationDecay": "1",
+        "retrievalBase": "1",
+        "retrievalAffect": "1",
+        "retrievalExponent": "1",
+        "executionPermitted": "1",
+        "outcomesPermitted": "1",
+        "bodyPermitted": "1",
+        "bodyAvailable": "1",
+        "stressEnabled": "1",
+        "sleepGate": "1",
+        "standingEnabled": "1",
+        "practiceRate": "0.2",
+        "expectationRate": "0.125",
+        "formationRate": "0.4",
+        "interferenceLoss": "0.25",
+        "disuseInterval": "4",
+        "disuseRetention": "0.5",
+        "toleranceCeiling": "10",
+        "exposureCeiling": "10",
+        "threatSeverity": "0.5",
+        "evidenceWeight0": "0.75",
+        "evidenceWeight1": "2/3"
+      }
+    },
+    "metrics": [
+      {
+        "id": "reserve",
+        "label": "Physical reserve",
+        "value": "27/1",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "stress",
+        "label": "Stress level",
+        "value": "68",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "reward",
+        "label": "Reward level",
+        "value": "900",
+        "kind": "Physical",
+        "at": 4
+      },
+      {
+        "id": "satiation",
+        "label": "Reward satiation",
+        "value": "0",
+        "kind": "Physical",
+        "at": 4
+      },
+      {
+        "id": "sleepDebt",
+        "label": "Sleep debt",
+        "value": "1000",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "burden",
+        "label": "Intoxicant burden",
+        "value": "0",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "arousal",
+        "label": "Arousal",
+        "value": "500",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "skill/0b83080516646566696e6974696f6e2f70726f6365647572652f61",
+        "label": "Stored competence 1",
+        "value": "4/5",
+        "kind": "Learned",
+        "at": 4
+      },
+      {
+        "id": "skill/0b83080516646566696e6974696f6e2f70726f6365647572652f62",
+        "label": "Stored competence 2",
+        "value": "4/5",
+        "kind": "Learned",
+        "at": 7
+      },
+      {
+        "id": "practices",
+        "label": "Recorded practices",
+        "value": "2",
+        "kind": "Learned",
+        "at": 7
+      },
+      {
+        "id": "sensedReserve",
+        "label": "Sensed reserve interval",
+        "value": "20/1 – 30/1",
+        "kind": "Perceived",
+        "at": 8
+      },
+      {
+        "id": "sensedSleep/0",
+        "label": "Sensed sleep debt",
+        "value": "1000",
+        "kind": "Perceived",
+        "at": 8
+      },
+      {
+        "id": "sensedSleep/1",
+        "label": "Sensed stress",
+        "value": "60",
+        "kind": "Perceived",
+        "at": 8
+      },
+      {
+        "id": "sensedSleep/2",
+        "label": "Sensed intoxicant burden",
+        "value": "0",
+        "kind": "Perceived",
+        "at": 8
+      },
+      {
+        "id": "sensedSleep/3",
+        "label": "Sensed arousal",
+        "value": "500",
+        "kind": "Perceived",
+        "at": 8
+      }
+    ],
+    "choices": [
+      {
+        "at": 4,
+        "chosen": "Make 1 contact",
+        "options": [
+          {
+            "action": "Make 1 contact",
+            "probability": "13/16"
+          },
+          {
+            "action": "Make 2 contacts",
+            "probability": "3/16"
+          }
+        ]
+      },
+      {
+        "at": 7,
+        "chosen": "Make 2 contacts",
+        "options": [
+          {
+            "action": "Make 1 contact",
+            "probability": "3/16"
+          },
+          {
+            "action": "Make 2 contacts",
+            "probability": "13/16"
+          }
+        ]
+      }
+    ],
+    "peaks": {
+      "stress": 250,
+      "reward": 900,
+      "satiation": 0,
+      "burden": 0
+    }
+  },
+  {
+    "id": "caregiver",
+    "situation": "rest-break",
+    "settings": {
+      "reserve": "25",
+      "workspace": "5",
+      "importanceA": "0.2",
+      "importanceB": "1",
+      "history": "history",
+      "reportsVisible": true,
+      "profile": {
+        "capacity": "100",
+        "drain": "2",
+        "band": "10",
+        "needThreshold": "60",
+        "bias": "0",
+        "bodyAttention": "1",
+        "stressBaseline": "200",
+        "stressDecay": "500",
+        "initialStress": "300",
+        "rewardBaseline": "300",
+        "rewardDecay": "500",
+        "rewardDose": "600",
+        "rewardResolution": "10",
+        "sleepAccumulation": "100",
+        "sleepRecovery": "300",
+        "nightDrive": "0",
+        "readinessThreshold": "400",
+        "sleepResolution": "10",
+        "clearance": "100",
+        "motorCompetence": "500",
+        "initialSleepDebt": "450",
+        "circadianPhase": "8",
+        "initialArousal": "500",
+        "diagnosticMemory": "8",
+        "bodyMemory": "8",
+        "eventMemory": "8",
+        "recallDelay": "20",
+        "recallSlots": "1",
+        "encodingSlots": "1",
+        "associationNodes": "30",
+        "associationEdges": "870",
+        "developmentPhase": "0",
+        "impairment": "0",
+        "difficulty": "0",
+        "concernGain": "1",
+        "motivePressure": "0.5",
+        "firstGain": "0",
+        "firstDelay": "0",
+        "secondGain": "0",
+        "secondDelay": "0",
+        "waterGain": "0",
+        "waterDelay": "0",
+        "reserveGoalLow": "30",
+        "reserveGoalHigh": "31",
+        "taskAMinimum": "4",
+        "taskAMaximum": "6",
+        "taskAFrom": "2",
+        "taskADeadline": "30",
+        "taskBMinimum": "7",
+        "taskBMaximum": "9",
+        "taskBFrom": "2",
+        "taskBDeadline": "30",
+        "stressGain": "1000",
+        "stressThreshold": "0",
+        "stressSatiationGain": "0",
+        "stressSatiationRecovery": "100",
+        "rewardGain": "1000",
+        "rewardThreshold": "0",
+        "rewardSatiationGain": "0",
+        "rewardSatiationRecovery": "100",
+        "associationGain": "1",
+        "associationDecay": "1",
+        "retrievalSpread": "0.5",
+        "presentationDecay": "1",
+        "retrievalBase": "1",
+        "retrievalAffect": "1",
+        "retrievalExponent": "1",
+        "executionPermitted": "1",
+        "outcomesPermitted": "1",
+        "bodyPermitted": "1",
+        "bodyAvailable": "1",
+        "stressEnabled": "1",
+        "sleepGate": "1",
+        "standingEnabled": "1",
+        "practiceRate": "0.125",
+        "expectationRate": "0.125",
+        "formationRate": "0.3",
+        "interferenceLoss": "0.25",
+        "disuseInterval": "4",
+        "disuseRetention": "0.5",
+        "toleranceCeiling": "10",
+        "exposureCeiling": "10",
+        "threatSeverity": "0.5",
+        "evidenceWeight0": "0.75",
+        "evidenceWeight1": "2/3"
+      }
+    },
+    "metrics": [
+      {
+        "id": "reserve",
+        "label": "Physical reserve",
+        "value": "9/1",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "stress",
+        "label": "Stress level",
+        "value": "201",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "reward",
+        "label": "Reward level",
+        "value": "300",
+        "kind": "Physical",
+        "at": 0
+      },
+      {
+        "id": "satiation",
+        "label": "Reward satiation",
+        "value": "0",
+        "kind": "Physical",
+        "at": 0
+      },
+      {
+        "id": "sleepDebt",
+        "label": "Sleep debt",
+        "value": "650",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "burden",
+        "label": "Intoxicant burden",
+        "value": "0",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "arousal",
+        "label": "Arousal",
+        "value": "500",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "skill/0b83080516646566696e6974696f6e2f70726f6365647572652f62",
+        "label": "Stored competence 1",
+        "value": "1/1",
+        "kind": "Learned",
+        "at": 7
+      },
+      {
+        "id": "practices",
+        "label": "Recorded practices",
+        "value": "2",
+        "kind": "Learned",
+        "at": 7
+      },
+      {
+        "id": "sensedReserve",
+        "label": "Sensed reserve interval",
+        "value": "0/1 – 10/1",
+        "kind": "Perceived",
+        "at": 8
+      },
+      {
+        "id": "sensedSleep/0",
+        "label": "Sensed sleep debt",
+        "value": "650",
+        "kind": "Perceived",
+        "at": 8
+      },
+      {
+        "id": "sensedSleep/1",
+        "label": "Sensed stress",
+        "value": "200",
+        "kind": "Perceived",
+        "at": 8
+      },
+      {
+        "id": "sensedSleep/2",
+        "label": "Sensed intoxicant burden",
+        "value": "0",
+        "kind": "Perceived",
+        "at": 8
+      },
+      {
+        "id": "sensedSleep/3",
+        "label": "Sensed arousal",
+        "value": "500",
+        "kind": "Perceived",
+        "at": 8
+      }
+    ],
+    "choices": [
+      {
+        "at": 4,
+        "chosen": "Make 2 contacts",
+        "options": [
+          {
+            "action": "Make 1 contact",
+            "probability": "1/2"
+          },
+          {
+            "action": "Make 2 contacts",
+            "probability": "1/2"
+          }
+        ]
+      },
+      {
+        "at": 7,
+        "chosen": "Make 2 contacts",
+        "options": [
+          {
+            "action": "Make 1 contact",
+            "probability": "0/1"
+          },
+          {
+            "action": "Make 2 contacts",
+            "probability": "1/1"
+          }
+        ]
+      }
+    ],
+    "peaks": {
+      "stress": 300,
+      "reward": 300,
+      "satiation": 0,
+      "burden": 0
+    }
+  },
+  {
+    "id": "reward-driven",
+    "situation": "reward-exposure",
+    "settings": {
+      "reserve": "55",
+      "workspace": "3",
+      "importanceA": "1",
+      "importanceB": "0.5",
+      "history": "history",
+      "reportsVisible": true,
+      "profile": {
+        "capacity": "100",
+        "drain": "1",
+        "band": "10",
+        "needThreshold": "60",
+        "bias": "0",
+        "bodyAttention": "1",
+        "stressBaseline": "0",
+        "stressDecay": "200",
+        "initialStress": "0",
+        "rewardBaseline": "300",
+        "rewardDecay": "500",
+        "rewardDose": "900",
+        "rewardResolution": "10",
+        "sleepAccumulation": "100",
+        "sleepRecovery": "1000",
+        "nightDrive": "0",
+        "readinessThreshold": "300",
+        "sleepResolution": "10",
+        "clearance": "20",
+        "motorCompetence": "200",
+        "initialSleepDebt": "100",
+        "circadianPhase": "8",
+        "initialArousal": "500",
+        "diagnosticMemory": "8",
+        "bodyMemory": "8",
+        "eventMemory": "8",
+        "recallDelay": "20",
+        "recallSlots": "1",
+        "encodingSlots": "1",
+        "associationNodes": "30",
+        "associationEdges": "870",
+        "developmentPhase": "0",
+        "impairment": "0",
+        "difficulty": "0",
+        "concernGain": "1",
+        "motivePressure": "0.5",
+        "firstGain": "0",
+        "firstDelay": "0",
+        "secondGain": "0",
+        "secondDelay": "0",
+        "waterGain": "0",
+        "waterDelay": "0",
+        "reserveGoalLow": "30",
+        "reserveGoalHigh": "31",
+        "taskAMinimum": "4",
+        "taskAMaximum": "6",
+        "taskAFrom": "2",
+        "taskADeadline": "30",
+        "taskBMinimum": "7",
+        "taskBMaximum": "9",
+        "taskBFrom": "2",
+        "taskBDeadline": "30",
+        "stressGain": "1000",
+        "stressThreshold": "0",
+        "stressSatiationGain": "0",
+        "stressSatiationRecovery": "100",
+        "rewardGain": "1000",
+        "rewardThreshold": "0",
+        "rewardSatiationGain": "100",
+        "rewardSatiationRecovery": "250",
+        "associationGain": "1",
+        "associationDecay": "1",
+        "retrievalSpread": "0.5",
+        "presentationDecay": "1",
+        "retrievalBase": "1",
+        "retrievalAffect": "1",
+        "retrievalExponent": "1",
+        "executionPermitted": "1",
+        "outcomesPermitted": "1",
+        "bodyPermitted": "1",
+        "bodyAvailable": "1",
+        "stressEnabled": "1",
+        "sleepGate": "1",
+        "standingEnabled": "1",
+        "practiceRate": "0.2",
+        "expectationRate": "0.2",
+        "formationRate": "0.25",
+        "interferenceLoss": "0.25",
+        "disuseInterval": "4",
+        "disuseRetention": "0.5",
+        "toleranceCeiling": "10",
+        "exposureCeiling": "10",
+        "threatSeverity": "0.5",
+        "evidenceWeight0": "0.75",
+        "evidenceWeight1": "2/3"
+      }
+    },
+    "metrics": [
+      {
+        "id": "reserve",
+        "label": "Physical reserve",
+        "value": "47/1",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "stress",
+        "label": "Stress level",
+        "value": "0",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "reward",
+        "label": "Reward level",
+        "value": "650",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "satiation",
+        "label": "Reward satiation",
+        "value": "0",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "sleepDebt",
+        "label": "Sleep debt",
+        "value": "900",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "burden",
+        "label": "Intoxicant burden",
+        "value": "180",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "arousal",
+        "label": "Arousal",
+        "value": "500",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "skill/0b83080516646566696e6974696f6e2f70726f6365647572652f61",
+        "label": "Stored competence 1",
+        "value": "1/1",
+        "kind": "Learned",
+        "at": 7
+      },
+      {
+        "id": "practices",
+        "label": "Recorded practices",
+        "value": "2",
+        "kind": "Learned",
+        "at": 7
+      },
+      {
+        "id": "sensedReserve",
+        "label": "Sensed reserve interval",
+        "value": "40/1 – 50/1",
+        "kind": "Perceived",
+        "at": 8
+      },
+      {
+        "id": "sensedSleep/0",
+        "label": "Sensed sleep debt",
+        "value": "900",
+        "kind": "Perceived",
+        "at": 8
+      },
+      {
+        "id": "sensedSleep/1",
+        "label": "Sensed stress",
+        "value": "0",
+        "kind": "Perceived",
+        "at": 8
+      },
+      {
+        "id": "sensedSleep/2",
+        "label": "Sensed intoxicant burden",
+        "value": "180",
+        "kind": "Perceived",
+        "at": 8
+      },
+      {
+        "id": "sensedSleep/3",
+        "label": "Sensed arousal",
+        "value": "500",
+        "kind": "Perceived",
+        "at": 8
+      }
+    ],
+    "choices": [
+      {
+        "at": 4,
+        "chosen": "Make 1 contact",
+        "options": [
+          {
+            "action": "Make 1 contact",
+            "probability": "1/1"
+          }
+        ]
+      },
+      {
+        "at": 7,
+        "chosen": "Make 1 contact",
+        "options": [
+          {
+            "action": "Make 1 contact",
+            "probability": "1/1"
+          }
+        ]
+      }
+    ],
+    "peaks": {
+      "stress": 0,
+      "reward": 1000,
+      "satiation": 90,
+      "burden": 300
+    }
+  },
+  {
+    "id": "abstainer",
+    "situation": "reward-exposure",
+    "settings": {
+      "reserve": "75",
+      "workspace": "7",
+      "importanceA": "0.6",
+      "importanceB": "1",
+      "history": "witness",
+      "reportsVisible": true,
+      "profile": {
+        "capacity": "100",
+        "drain": "1",
+        "band": "10",
+        "needThreshold": "60",
+        "bias": "-50",
+        "bodyAttention": "1",
+        "stressBaseline": "0",
+        "stressDecay": "600",
+        "initialStress": "0",
+        "rewardBaseline": "300",
+        "rewardDecay": "500",
+        "rewardDose": "600",
+        "rewardResolution": "10",
+        "sleepAccumulation": "100",
+        "sleepRecovery": "1000",
+        "nightDrive": "0",
+        "readinessThreshold": "800",
+        "sleepResolution": "10",
+        "clearance": "160",
+        "motorCompetence": "600",
+        "initialSleepDebt": "0",
+        "circadianPhase": "8",
+        "initialArousal": "500",
+        "diagnosticMemory": "8",
+        "bodyMemory": "8",
+        "eventMemory": "8",
+        "recallDelay": "20",
+        "recallSlots": "1",
+        "encodingSlots": "1",
+        "associationNodes": "30",
+        "associationEdges": "870",
+        "developmentPhase": "0",
+        "impairment": "0",
+        "difficulty": "0",
+        "concernGain": "1",
+        "motivePressure": "0.5",
+        "firstGain": "0",
+        "firstDelay": "0",
+        "secondGain": "0",
+        "secondDelay": "0",
+        "waterGain": "0",
+        "waterDelay": "0",
+        "reserveGoalLow": "30",
+        "reserveGoalHigh": "31",
+        "taskAMinimum": "4",
+        "taskAMaximum": "6",
+        "taskAFrom": "2",
+        "taskADeadline": "30",
+        "taskBMinimum": "7",
+        "taskBMaximum": "9",
+        "taskBFrom": "2",
+        "taskBDeadline": "30",
+        "stressGain": "700",
+        "stressThreshold": "0",
+        "stressSatiationGain": "0",
+        "stressSatiationRecovery": "100",
+        "rewardGain": "200",
+        "rewardThreshold": "0",
+        "rewardSatiationGain": "900",
+        "rewardSatiationRecovery": "20",
+        "associationGain": "1",
+        "associationDecay": "1",
+        "retrievalSpread": "0.5",
+        "presentationDecay": "1",
+        "retrievalBase": "1",
+        "retrievalAffect": "1",
+        "retrievalExponent": "1",
+        "executionPermitted": "1",
+        "outcomesPermitted": "1",
+        "bodyPermitted": "1",
+        "bodyAvailable": "1",
+        "stressEnabled": "1",
+        "sleepGate": "1",
+        "standingEnabled": "1",
+        "practiceRate": "0.1",
+        "expectationRate": "0.125",
+        "formationRate": "0.25",
+        "interferenceLoss": "0.25",
+        "disuseInterval": "4",
+        "disuseRetention": "0.5",
+        "toleranceCeiling": "10",
+        "exposureCeiling": "10",
+        "threatSeverity": "0.5",
+        "evidenceWeight0": "0.75",
+        "evidenceWeight1": "2/3"
+      }
+    },
+    "metrics": [
+      {
+        "id": "reserve",
+        "label": "Physical reserve",
+        "value": "67/1",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "stress",
+        "label": "Stress level",
+        "value": "0",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "reward",
+        "label": "Reward level",
+        "value": "365",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "satiation",
+        "label": "Reward satiation",
+        "value": "136",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "sleepDebt",
+        "label": "Sleep debt",
+        "value": "800",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "burden",
+        "label": "Intoxicant burden",
+        "value": "0",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "arousal",
+        "label": "Arousal",
+        "value": "500",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "skill/0b83080516646566696e6974696f6e2f70726f6365647572652f61",
+        "label": "Stored competence 1",
+        "value": "4/5",
+        "kind": "Learned",
+        "at": 7
+      },
+      {
+        "id": "practices",
+        "label": "Recorded practices",
+        "value": "2",
+        "kind": "Learned",
+        "at": 7
+      },
+      {
+        "id": "sensedReserve",
+        "label": "Sensed reserve interval",
+        "value": "60/1 – 70/1",
+        "kind": "Perceived",
+        "at": 8
+      },
+      {
+        "id": "sensedSleep/0",
+        "label": "Sensed sleep debt",
+        "value": "800",
+        "kind": "Perceived",
+        "at": 8
+      },
+      {
+        "id": "sensedSleep/1",
+        "label": "Sensed stress",
+        "value": "0",
+        "kind": "Perceived",
+        "at": 8
+      },
+      {
+        "id": "sensedSleep/2",
+        "label": "Sensed intoxicant burden",
+        "value": "0",
+        "kind": "Perceived",
+        "at": 8
+      },
+      {
+        "id": "sensedSleep/3",
+        "label": "Sensed arousal",
+        "value": "500",
+        "kind": "Perceived",
+        "at": 8
+      }
+    ],
+    "choices": [
+      {
+        "at": 4,
+        "chosen": "Make 1 contact",
+        "options": [
+          {
+            "action": "Make 1 contact",
+            "probability": "1/1"
+          }
+        ]
+      },
+      {
+        "at": 7,
+        "chosen": "Make 1 contact",
+        "options": [
+          {
+            "action": "Make 1 contact",
+            "probability": "1/1"
+          }
+        ]
+      }
+    ],
+    "peaks": {
+      "stress": 0,
+      "reward": 429,
+      "satiation": 156,
+      "burden": 300
+    }
+  },
+  {
+    "id": "fast-learner",
+    "situation": "demanding-work",
+    "settings": {
+      "reserve": "65",
+      "workspace": "8",
+      "importanceA": "1",
+      "importanceB": "1",
+      "history": "history",
+      "reportsVisible": true,
+      "profile": {
+        "capacity": "100",
+        "drain": "1",
+        "band": "10",
+        "needThreshold": "60",
+        "bias": "0",
+        "bodyAttention": "1",
+        "stressBaseline": "0",
+        "stressDecay": "500",
+        "initialStress": "0",
+        "rewardBaseline": "300",
+        "rewardDecay": "500",
+        "rewardDose": "600",
+        "rewardResolution": "10",
+        "sleepAccumulation": "60",
+        "sleepRecovery": "600",
+        "nightDrive": "0",
+        "readinessThreshold": "800",
+        "sleepResolution": "10",
+        "clearance": "100",
+        "motorCompetence": "500",
+        "initialSleepDebt": "0",
+        "circadianPhase": "8",
+        "initialArousal": "500",
+        "diagnosticMemory": "8",
+        "bodyMemory": "16",
+        "eventMemory": "8",
+        "recallDelay": "20",
+        "recallSlots": "1",
+        "encodingSlots": "1",
+        "associationNodes": "30",
+        "associationEdges": "870",
+        "developmentPhase": "4",
+        "impairment": "0",
+        "difficulty": "0",
+        "concernGain": "1",
+        "motivePressure": "0.5",
+        "firstGain": "0",
+        "firstDelay": "0",
+        "secondGain": "0",
+        "secondDelay": "0",
+        "waterGain": "0",
+        "waterDelay": "0",
+        "reserveGoalLow": "30",
+        "reserveGoalHigh": "31",
+        "taskAMinimum": "4",
+        "taskAMaximum": "6",
+        "taskAFrom": "2",
+        "taskADeadline": "30",
+        "taskBMinimum": "7",
+        "taskBMaximum": "9",
+        "taskBFrom": "2",
+        "taskBDeadline": "30",
+        "stressGain": "1000",
+        "stressThreshold": "0",
+        "stressSatiationGain": "0",
+        "stressSatiationRecovery": "100",
+        "rewardGain": "1000",
+        "rewardThreshold": "0",
+        "rewardSatiationGain": "0",
+        "rewardSatiationRecovery": "100",
+        "associationGain": "2",
+        "associationDecay": "0.25",
+        "retrievalSpread": "0.5",
+        "presentationDecay": "1",
+        "retrievalBase": "1",
+        "retrievalAffect": "1",
+        "retrievalExponent": "1",
+        "executionPermitted": "1",
+        "outcomesPermitted": "1",
+        "bodyPermitted": "1",
+        "bodyAvailable": "1",
+        "stressEnabled": "1",
+        "sleepGate": "1",
+        "standingEnabled": "1",
+        "practiceRate": "0.25",
+        "expectationRate": "0.25",
+        "formationRate": "0.3",
+        "interferenceLoss": "0.25",
+        "disuseInterval": "4",
+        "disuseRetention": "0.9",
+        "toleranceCeiling": "10",
+        "exposureCeiling": "10",
+        "threatSeverity": "0.5",
+        "evidenceWeight0": "0.75",
+        "evidenceWeight1": "2/3"
+      }
+    },
+    "metrics": [
+      {
+        "id": "reserve",
+        "label": "Physical reserve",
+        "value": "57/1",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "stress",
+        "label": "Stress level",
+        "value": "0",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "reward",
+        "label": "Reward level",
+        "value": "300",
+        "kind": "Physical",
+        "at": 0
+      },
+      {
+        "id": "satiation",
+        "label": "Reward satiation",
+        "value": "0",
+        "kind": "Physical",
+        "at": 0
+      },
+      {
+        "id": "sleepDebt",
+        "label": "Sleep debt",
+        "value": "480",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "burden",
+        "label": "Intoxicant burden",
+        "value": "0",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "arousal",
+        "label": "Arousal",
+        "value": "500",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "skill/0b83080516646566696e6974696f6e2f70726f6365647572652f62",
+        "label": "Stored competence 1",
+        "value": "1/2",
+        "kind": "Learned",
+        "at": 7
+      },
+      {
+        "id": "practices",
+        "label": "Recorded practices",
+        "value": "2",
+        "kind": "Learned",
+        "at": 7
+      },
+      {
+        "id": "sensedReserve",
+        "label": "Sensed reserve interval",
+        "value": "50/1 – 60/1",
+        "kind": "Perceived",
+        "at": 8
+      },
+      {
+        "id": "sensedSleep/0",
+        "label": "Sensed sleep debt",
+        "value": "480",
+        "kind": "Perceived",
+        "at": 8
+      },
+      {
+        "id": "sensedSleep/1",
+        "label": "Sensed stress",
+        "value": "0",
+        "kind": "Perceived",
+        "at": 8
+      },
+      {
+        "id": "sensedSleep/2",
+        "label": "Sensed intoxicant burden",
+        "value": "0",
+        "kind": "Perceived",
+        "at": 8
+      },
+      {
+        "id": "sensedSleep/3",
+        "label": "Sensed arousal",
+        "value": "500",
+        "kind": "Perceived",
+        "at": 8
+      }
+    ],
+    "choices": [
+      {
+        "at": 4,
+        "chosen": "Make 2 contacts",
+        "options": [
+          {
+            "action": "Make 1 contact",
+            "probability": "47/72"
+          },
+          {
+            "action": "Make 2 contacts",
+            "probability": "25/72"
+          }
+        ]
+      },
+      {
+        "at": 7,
+        "chosen": "Make 2 contacts",
+        "options": [
+          {
+            "action": "Make 1 contact",
+            "probability": "1/8"
+          },
+          {
+            "action": "Make 2 contacts",
+            "probability": "7/8"
+          }
+        ]
+      }
+    ],
+    "peaks": {
+      "stress": 0,
+      "reward": 300,
+      "satiation": 0,
+      "burden": 0
+    }
+  },
+  {
+    "id": "distracted-learner",
+    "situation": "demanding-work",
+    "settings": {
+      "reserve": "65",
+      "workspace": "2",
+      "importanceA": "1",
+      "importanceB": "1",
+      "history": "history",
+      "reportsVisible": true,
+      "profile": {
+        "capacity": "100",
+        "drain": "1",
+        "band": "10",
+        "needThreshold": "60",
+        "bias": "0",
+        "bodyAttention": "1",
+        "stressBaseline": "0",
+        "stressDecay": "500",
+        "initialStress": "100",
+        "rewardBaseline": "300",
+        "rewardDecay": "500",
+        "rewardDose": "600",
+        "rewardResolution": "10",
+        "sleepAccumulation": "120",
+        "sleepRecovery": "300",
+        "nightDrive": "0",
+        "readinessThreshold": "800",
+        "sleepResolution": "10",
+        "clearance": "100",
+        "motorCompetence": "500",
+        "initialSleepDebt": "0",
+        "circadianPhase": "8",
+        "initialArousal": "500",
+        "diagnosticMemory": "8",
+        "bodyMemory": "4",
+        "eventMemory": "8",
+        "recallDelay": "20",
+        "recallSlots": "1",
+        "encodingSlots": "1",
+        "associationNodes": "30",
+        "associationEdges": "870",
+        "developmentPhase": "4",
+        "impairment": "0",
+        "difficulty": "0",
+        "concernGain": "1",
+        "motivePressure": "0.5",
+        "firstGain": "0",
+        "firstDelay": "0",
+        "secondGain": "0",
+        "secondDelay": "0",
+        "waterGain": "0",
+        "waterDelay": "0",
+        "reserveGoalLow": "30",
+        "reserveGoalHigh": "31",
+        "taskAMinimum": "4",
+        "taskAMaximum": "6",
+        "taskAFrom": "2",
+        "taskADeadline": "30",
+        "taskBMinimum": "7",
+        "taskBMaximum": "9",
+        "taskBFrom": "2",
+        "taskBDeadline": "30",
+        "stressGain": "1000",
+        "stressThreshold": "0",
+        "stressSatiationGain": "0",
+        "stressSatiationRecovery": "100",
+        "rewardGain": "1000",
+        "rewardThreshold": "0",
+        "rewardSatiationGain": "0",
+        "rewardSatiationRecovery": "100",
+        "associationGain": "0.25",
+        "associationDecay": "2",
+        "retrievalSpread": "0.5",
+        "presentationDecay": "1",
+        "retrievalBase": "1",
+        "retrievalAffect": "1",
+        "retrievalExponent": "1",
+        "executionPermitted": "1",
+        "outcomesPermitted": "1",
+        "bodyPermitted": "1",
+        "bodyAvailable": "1",
+        "stressEnabled": "1",
+        "sleepGate": "1",
+        "standingEnabled": "1",
+        "practiceRate": "0.05",
+        "expectationRate": "0.025",
+        "formationRate": "0.1",
+        "interferenceLoss": "0.25",
+        "disuseInterval": "2",
+        "disuseRetention": "0.25",
+        "toleranceCeiling": "10",
+        "exposureCeiling": "10",
+        "threatSeverity": "0.5",
+        "evidenceWeight0": "0.75",
+        "evidenceWeight1": "2/3"
+      }
+    },
+    "metrics": [
+      {
+        "id": "reserve",
+        "label": "Physical reserve",
+        "value": "57/1",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "stress",
+        "label": "Stress level",
+        "value": "1",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "reward",
+        "label": "Reward level",
+        "value": "300",
+        "kind": "Physical",
+        "at": 7
+      },
+      {
+        "id": "satiation",
+        "label": "Reward satiation",
+        "value": "0",
+        "kind": "Physical",
+        "at": 7
+      },
+      {
+        "id": "sleepDebt",
+        "label": "Sleep debt",
+        "value": "960",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "burden",
+        "label": "Intoxicant burden",
+        "value": "0",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "arousal",
+        "label": "Arousal",
+        "value": "500",
+        "kind": "Physical",
+        "at": 8
+      },
+      {
+        "id": "skill/0b83080516646566696e6974696f6e2f70726f6365647572652f61",
+        "label": "Stored competence 1",
+        "value": "1/16",
+        "kind": "Learned",
+        "at": 7
+      },
+      {
+        "id": "practices",
+        "label": "Recorded practices",
+        "value": "2",
+        "kind": "Learned",
+        "at": 7
+      },
+      {
+        "id": "sensedReserve",
+        "label": "Sensed reserve interval",
+        "value": "50/1 – 60/1",
+        "kind": "Perceived",
+        "at": 8
+      },
+      {
+        "id": "sensedSleep/0",
+        "label": "Sensed sleep debt",
+        "value": "960",
+        "kind": "Perceived",
+        "at": 8
+      },
+      {
+        "id": "sensedSleep/1",
+        "label": "Sensed stress",
+        "value": "0",
+        "kind": "Perceived",
+        "at": 8
+      },
+      {
+        "id": "sensedSleep/2",
+        "label": "Sensed intoxicant burden",
+        "value": "0",
+        "kind": "Perceived",
+        "at": 8
+      },
+      {
+        "id": "sensedSleep/3",
+        "label": "Sensed arousal",
+        "value": "500",
+        "kind": "Perceived",
+        "at": 8
+      }
+    ],
+    "choices": [
+      {
+        "at": 4,
+        "chosen": "Make 1 contact",
+        "options": [
+          {
+            "action": "Make 1 contact",
+            "probability": "1/1"
+          }
+        ]
+      },
+      {
+        "at": 7,
+        "chosen": "Make 1 contact",
+        "options": [
+          {
+            "action": "Make 1 contact",
+            "probability": "1/1"
+          }
+        ]
+      }
+    ],
+    "peaks": {
+      "stress": 100,
+      "reward": 300,
+      "satiation": 0,
+      "burden": 0
+    }
+  },
+  {
+    "id": "skeptic",
+    "situation": "mixed",
+    "settings": {
+      "reserve": "60",
+      "workspace": "6",
+      "importanceA": "1",
+      "importanceB": "1",
+      "history": "breach",
+      "reportsVisible": true,
+      "profile": {
+        "capacity": "100",
+        "drain": "1",
+        "band": "10",
+        "needThreshold": "60",
+        "bias": "-50",
+        "bodyAttention": "1",
+        "stressBaseline": "100",
+        "stressDecay": "80",
+        "initialStress": "0",
+        "rewardBaseline": "300",
+        "rewardDecay": "500",
+        "rewardDose": "600",
+        "rewardResolution": "10",
+        "sleepAccumulation": "100",
+        "sleepRecovery": "1000",
+        "nightDrive": "0",
+        "readinessThreshold": "800",
+        "sleepResolution": "10",
+        "clearance": "100",
+        "motorCompetence": "500",
+        "initialSleepDebt": "200",
+        "circadianPhase": "8",
+        "initialArousal": "500",
+        "diagnosticMemory": "8",
+        "bodyMemory": "24",
+        "eventMemory": "24",
+        "recallDelay": "20",
+        "recallSlots": "1",
+        "encodingSlots": "1",
+        "associationNodes": "30",
+        "associationEdges": "870",
+        "developmentPhase": "0",
+        "impairment": "0",
+        "difficulty": "0",
+        "concernGain": "1",
+        "motivePressure": "0.7",
+        "firstGain": "0",
+        "firstDelay": "0",
+        "secondGain": "0",
+        "secondDelay": "0",
+        "waterGain": "0",
+        "waterDelay": "0",
+        "reserveGoalLow": "30",
+        "reserveGoalHigh": "31",
+        "taskAMinimum": "4",
+        "taskAMaximum": "6",
+        "taskAFrom": "2",
+        "taskADeadline": "30",
+        "taskBMinimum": "7",
+        "taskBMaximum": "9",
+        "taskBFrom": "2",
+        "taskBDeadline": "30",
+        "stressGain": "900",
+        "stressThreshold": "0",
+        "stressSatiationGain": "0",
+        "stressSatiationRecovery": "100",
+        "rewardGain": "1000",
+        "rewardThreshold": "0",
+        "rewardSatiationGain": "0",
+        "rewardSatiationRecovery": "100",
+        "associationGain": "1.5",
+        "associationDecay": "0.05",
+        "retrievalSpread": "0.5",
+        "presentationDecay": "0.1",
+        "retrievalBase": "1",
+        "retrievalAffect": "1",
+        "retrievalExponent": "1",
+        "executionPermitted": "1",
+        "outcomesPermitted": "1",
+        "bodyPermitted": "1",
+        "bodyAvailable": "1",
+        "stressEnabled": "1",
+        "sleepGate": "1",
+        "standingEnabled": "1",
+        "practiceRate": "0.125",
+        "expectationRate": "0.125",
+        "formationRate": "0.4",
+        "interferenceLoss": "0.25",
+        "disuseInterval": "4",
+        "disuseRetention": "0.9",
+        "toleranceCeiling": "10",
+        "exposureCeiling": "10",
+        "threatSeverity": "0.5",
+        "evidenceWeight0": "0.75",
+        "evidenceWeight1": "2/3"
+      }
+    },
+    "metrics": [
+      {
+        "id": "reserve",
+        "label": "Physical reserve",
+        "value": "56/1",
+        "kind": "Physical",
+        "at": 4
+      },
+      {
+        "id": "stress",
+        "label": "Stress level",
+        "value": "0",
+        "kind": "Physical",
+        "at": 0
+      },
+      {
+        "id": "reward",
+        "label": "Reward level",
+        "value": "300",
+        "kind": "Physical",
+        "at": 0
+      },
+      {
+        "id": "satiation",
+        "label": "Reward satiation",
+        "value": "0",
+        "kind": "Physical",
+        "at": 0
+      },
+      {
+        "id": "sleepDebt",
+        "label": "Sleep debt",
+        "value": "200",
+        "kind": "Physical",
+        "at": 0
+      },
+      {
+        "id": "burden",
+        "label": "Intoxicant burden",
+        "value": "0",
+        "kind": "Physical",
+        "at": 0
+      },
+      {
+        "id": "arousal",
+        "label": "Arousal",
+        "value": "500",
+        "kind": "Physical",
+        "at": 0
+      },
+      {
+        "id": "skill/0b83080516646566696e6974696f6e2f70726f6365647572652f62",
+        "label": "Stored competence 1",
+        "value": "1/2",
+        "kind": "Learned",
+        "at": 4
+      },
+      {
+        "id": "practices",
+        "label": "Recorded practices",
+        "value": "1",
+        "kind": "Learned",
+        "at": 4
+      },
+      {
+        "id": "sensedReserve",
+        "label": "Sensed reserve interval",
+        "value": "50/1 – 60/1",
+        "kind": "Perceived",
+        "at": 4
+      }
+    ],
+    "choices": [
+      {
+        "at": 4,
+        "chosen": "Make 2 contacts",
+        "options": [
+          {
+            "action": "Make 1 contact",
+            "probability": "1/8"
+          },
+          {
+            "action": "Make 2 contacts",
+            "probability": "7/8"
+          }
+        ]
+      }
+    ],
+    "peaks": {
+      "stress": 0,
+      "reward": 300,
+      "satiation": 0,
+      "burden": 0
+    }
+  }
+]

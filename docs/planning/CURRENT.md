@@ -1,36 +1,28 @@
-# Current work — UI8b varied editable character presets
-Owner2026-12-10 authorizes about ten varied psychological/biological profiles,
-broader situations and bounded simulation tuning. North Star section30 and the
-Base Character Traits chat supply the causal design direction.
+# Current work — UI8 complete
+Owner2026-12-10 authorized varied psychological/biological presets and situations.
 Research obligations:0 active /18 conditional /0 unowned.
-UI8a complete: see CHARACTER_UI8A_RESULT.md; eight situations, actual body/learning
-readouts, variable pause and exact new-scene continuation. No simulation-law change.
 
-## Bounded card — UI8b
-Deliver control plus ten varied configurations and preserve four old comparison
-starters. All are complete editable settings, not named behavior dispatch.
-Profiles: health-worried, perfectionist, calm, overworker, tired caregiver,
-reward-driven drinker, cautious abstainer, fast learner, distracted learner,
-and long-memory skeptic. Biological and psychological causes vary together.
-Use behavioral analogues, no diagnosis/clinical validity or fabricated learned S0.
-Recommend relevant situations without silently changing the selected situation.
-Execution is explicitly enabled in new presets; histories remain ordinary evidence.
-Legacy0.186 remains selectable; incompatible coefficient presets visibly disabled.
-Scope <=12 production/test files: setup/preset data, Editor, profile help,
-existing selection tests and one native/admission test, supporting UI if needed.
+## Delivered
+Control plus ten new complete editable character profiles; four earlier comparison
+starters retained. Each names the actual mechanisms and recommends a situation.
+Eight situations: three social evidence variants plus bodily uncertainty, demanding
+work, exhaustion, rest and reward/exposure. All configure one shared simulation.
+Physical/perceived/learned readouts support current-run inspection and A/B comparison.
+Accepted0.186 remains selectable; incompatible parameter presets visibly require0.187.
 
-## Predeclared checks and limits
-Every preset × eight situations must prepare/create through public admission;
-manual profile fields must reproduce selected bytes and archives exactly.
-Run each new profile in its recommended live situation, seed0 unchanged.
-Compare healthy calibration/health worry sensed versus physical reserve;
-fast/slow acquired competence in identical work; slow/fast clearance and satiation
-under identical reward/exposure. Assert live quantities before comparisons.
-Record choices/probabilities, not causation from unmatched sampled winners.
-No required winner search. Calibration errors may be corrected with evidence;
-record nulls and amendments before replacement. Existing source/selector/archive
-unit checks plus build, then one focused browser use of presets/scenarios/A-B.
-600s/check,1800s total,one simulation job;20 evidence files/5MiB.
-Done: editable varied profiles, eight admitted situations, real native outcomes,
-correct selection/reproducibility and usable browser controls. Stop at that gate.
-Optimization and richer biography/world authoring remain later.
+## Evidence and limits
+[UI8a result](CHARACTER_UI8A_RESULT.md): new ordinary event schedules, visible
+outcomes, original social bytes and exact new-scene save/repeat/restore/continuation.
+[UI8b result](CHARACTER_UI8B_RESULT.md):168 public admission combinations, ten
+native varied-character runs, exact manually reconstructed settings, browser A/B,
+build/type/boundary and archive/comparison checks. Failed reward source window and
+duplicate first body schedule preserved in UI8a; corrected before acceptance.
+One compact native evidence file; both packages stayed within their file/runtime limits.
+Profiles are experimental analogues, not clinical diagnoses. Exposure is supplied,
+not proof of voluntary drinking/dependence. Rich biography and arbitrary world-content
+authoring remain future work;0.187 parameter exploration is not full family qualification.
+No shared-dice claim from sampled choices. No model-law or ownership change in UI8.
+
+## Next direction
+Await owner review/use of the expanded studio. No active implementation package.
+Optimization remains a separate, explicitly bounded step after UI work.
