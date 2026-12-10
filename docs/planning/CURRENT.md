@@ -1,46 +1,52 @@
-# Current work — UI v1 accepted; optimization is a separate next step
+# Current work — UI5 character and situation selectors
+Owner2026-12-10 authorizes dropdowns and comparison preparation before optimization.
+Engine0.186 remains accepted; no simulation laws, runtime or research scope changes.
+UI1–4 acceptance/evidence remain in CHARACTER_UI4_RESULT.md.
 
-Owner2026-12-10: finish UI before optimization. The declared UI workflow is complete.
-[UI plan](CHARACTER_UI_PLAN.md); [UI4 result](CHARACTER_UI4_RESULT.md);
-[checks](CHARACTER_UI4_CHECKS.txt). Implementation799b3fa9e; before-code carde99407510.
-Engine0.186 accepted:21 members/15 families/132 clauses/nine conditions.
-Obligations0 active/18 conditional/0 unowned; RO009 remains conditional.
-This closure changes documentation/evidence only; no simulation or UI code changes.
+## Bounded card (before implementation)
+1. Independent character and situation dropdowns on the existing whole-character page.
+2. Versioned implementation/situation/settings in saved A/B experiments; read old v1 files.
+3. Inspect setup, probability/reason/knowledge differences with measured run stages.
 
-## Delivered and accepted
+Character presets: control, observer, first-goal focused, second-goal focused,
+and prior breach. Only admitted capacity/goal/body controls and perceived encounters;
+these are concrete starting profiles, not a claim of broad personality-vector coverage.
+Situations: mixed evidence, consistent favorable evidence, consistent unfavorable evidence.
+All use the same declared tasks/actions and one full assembled constructor.
+Experience is produced at1/2; evidence at1/2/3; decision checkpoint4.
+Scenarios are data transformations of the retained source, never alternate runtimes.
+Full implementation is pinned to accepted0.186/16044de73. Optimized remains unavailable.
+Existing five controls stay editable. Preset matching becomes Custom after edits.
+Changing situation preserves character controls; changing character preserves situation.
+No engine optimization or new item/skill catalog.
 
-One page: supported editor, two experience presets, worker run/cancel/repeat,
-frozen recorded settings, history, sourced knowledge and A/B inside both views.
-Pin A, edit draft, run B; select first displayed difference and inspect real reasons.
-Default A/B: belief2/3 in both; owned2 versus0; first difference1.
-Live Make1 probabilities47/72 versus25/72, exactdelta-11/36.
-Same seed never claims shared dice; coupling explicitly unavailable.
-Full canonical save includes original future queue; imports use public restore
-and rebuild historical displays through the same character constructor.
-Native exact save/history/repeat/continuation and negative controls already passed.
-Browser download/reopen now passes:3373150-byte experiment saved to Downloads,
-page reloaded, both currentB and pinnedA restored with correct history/knowledge.
-Malformed file rejected; app import cancellation preserves both recorded runs.
-Browser console errors/warnings0. All six declared v1 workflows are accepted.
+## Boundaries and files
+At most12 production/test files: setup, scenario, Editor, App, archive, execution,
+session, Comparison, styles; characterUiSelections test, archive/comparison tests if needed.
+Use accepted public prepare/create/restore; unchanged scenario.json and engine tree.
+Archive v2 records explicit setup versions; legacy v1 gets original fixed-scene defaults.
+Unknown implementation/version rejected, never silently routed to the full engine.
+Comparison aligns the existing common semantic bindings/checkpoints; mixed edits disclosed.
+Same seed never implies paired dice. Timing is descriptive, not a speedup benchmark.
+Keep actual full engine reference in Git, no source-tree duplication.
 
-## Permission correction and preserved evidence
+## Predeclared checks and risk
+Unit checks: independent selections, exact values, invalid IDs, legacy/new archives,
+pin immutability and mismatched version rejection.
+Native checks: control retains47/72; observer25/72; favorable/unfavorable situations
+yield1/1 and0/1 person estimates with live decisions; prior breach is actual evidence.
+Run each preset and situation at least once (not exhaustive cross-product);
+one nondefault public restore/repeat/save equality and continuation; hidden-evidence control.
+Existing source correspondence protects original fixture bytes.
+Types/build/boundaries and git-size; browser checks dropdowns, run/pin comparison and layout.
+No full corpus rerun: no engine, law, state-owner or accepted source bytes changed.
+Failures retained; targeted repairs only. No search for preferred sampled winners.
 
-Owner clarified that earlier download checks were waiting on permission and
-requested retry. The retry succeeded without further implementation changes.
-Earlier stalls, locator failures and other harness limitations remain in the log;
-do not characterize them as an established application or transfer-tool defect.
-OS picker dismissal could not be simulated by empty setFiles; actual app import
-cancellation and malformed-file handling were verified in the browser.
-Three compact evidence/result files; downloaded experiment remains in Downloads.
-No further UI4 verification is needed absent a concrete change or new failure.
+## Budget and done
+One validation job;600s/command;1800s cumulative checks including browser.
+At most20 evidence files/5MiB, one compact result/check log.
+Done when all declared profiles/situations run, selections survive archive/restore,
+A/B discloses settings and actual results, and UI passes a bounded browser check.
+Future genuinely different scenarios, rich personality/skill biographies and batch matrix
+remain next bounded packages in the authorized comparison work; no claim they exist yet.
 
-## Scope and next step
-
-This is one admitted situation, five supported controls and two experience presets,
-paused at4 with future events pending. Knowledge coverage is person evidence,
-owned encounters and explicit task-reason consumers; not a full personality cloud.
-Saved files use the current versioned scene adapter and accepted engine boundary.
-The next separately scoped step is the owner's requested optimization/simplification:
-cut, streamline and reduce toward the smallest useful implementation.
-No optimization, model reduction, extra scenario, catalog or publication started.
-Preserve accepted behavior/epistemic boundaries and material evidence during later cuts.
