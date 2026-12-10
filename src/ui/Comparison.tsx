@@ -8,7 +8,7 @@ export function setupRows(a:Setup,b:Setup){
  {label:'Observe familiar person',a:a.reportsVisible?'On':'Off',b:b.reportsVisible?'On':'Off'},...profileFields.map(f=>({label:f.group+' · '+f.label,a:a.profile[f.id],b:b.profile[f.id]}))];
 }
 function semanticFrame(f:Frame){
- return {estimate:f.estimate?.exact??null,reports:f.reports,cooperations:f.cooperations,
+ return {metrics:f.metrics,estimate:f.estimate?.exact??null,reports:f.reports,cooperations:f.cooperations,
  events:f.events.map(e=>e.kind+':'+e.text).sort(),
  decisions:f.decisions.map(d=>({chosen:d.chosenId,mode:d.mode,
  options:d.options.map(o=>[o.actionId,o.probability.exact]).sort(),
@@ -60,11 +60,12 @@ export function Comparison({a,b,at,view,onInstant}:{a:RunRecord;b:RunRecord;at:n
   <details className="compared-settings"><summary>Recorded settings for A and B</summary><div className="table-scroll"><table><caption>All recorded inputs</caption><thead><tr><th>Setting</th><th>A · pinned</th><th>B · current</th></tr></thead><tbody>{setup.map(r=><tr key={r.label} className={r.a!==r.b?'changed-row':''}><th>{r.label}</th><td>{r.a}</td><td>{r.b}</td></tr>)}</tbody></table></div></details>
   <div className="comparison-measures"><span>Recorded implementations shown above</span><span>Simulation A: {a.measurement?(a.measurement.settle/1000).toFixed(2)+' s':'Not measured'}</span><span>Simulation B: {b.measurement?(b.measurement.settle/1000).toFixed(2)+' s':'Not measured'}</span><span>Save bytes A / B: {saveBytes(a.save).toLocaleString()} / {saveBytes(b.save).toLocaleString()}</span></div>
   <p className="small">Single-run timings describe simulation settlement separately from preparation and display projection. Imported runs have no benchmark timing. This is not a speedup or memory-use qualification.</p>
-  {a.setup.situation!==b.setup.situation&&<p className="notice">Different situations: compare responses in context. Both use the same declared person, tasks, actions and checkpoints; their supplied evidence differs.</p>}
+  {a.setup.situation!==b.setup.situation&&<p className="notice">Different situations: compare responses in context. The declared person, tasks and actions share identities; supplied evidence and pause points can differ. Missing checkpoints stay unavailable.</p>}
   <p className="coupling-note"><strong>Shared dice: unavailable.</strong> Both runs use seed 0, but their random draws have not been verified as paired. Read probability and reason differences directly; a different sampled choice alone does not isolate the effect of your edit.</p>
   {view==='history'&&<div className="comparison-histories">{[{label:'A · pinned',frame:fa},{label:'B · current',frame:fb}].map(({label,frame})=><section key={label}><h3>{label}</h3>{frame?<><p className="small">Observed at instant {frame.at}</p>{frame.events.length?<ul>{frame.events.map(e=><li key={e.kind+e.id}>{e.text}</li>)}</ul>:<p className="small">No new mapped person event.</p>}</>:<p>Checkpoint unavailable.</p>}</section>)}</div>}
+  <CompareTable title={'Body and learning at instant '+at} rows={[...new Map([...(fa?.metrics??[]),...(fb?.metrics??[])].map(m=>[m.id,m])).values()].map(m=>({key:m.id,label:m.kind+' · '+m.label,a:fa?.metrics?.find(x=>x.id===m.id)?.value??'Unavailable',b:fb?.metrics?.find(x=>x.id===m.id)?.value??'Unavailable'}))}/>
   <CompareTable title={'Knowledge at instant '+at} rows={knowledge}/>
-  {rows.length?<CompareTable title={'Decision and reason inputs at instant '+at} rows={rows}/>:<p className="small">No uniquely alignable decision is recorded at this checkpoint. Select instant 4 to inspect this scene's choice.</p>}
+  {rows.length?<CompareTable title={'Decision and reason inputs at instant '+at} rows={rows}/>:<p className="small">No uniquely alignable decision is recorded at this checkpoint. Choose a checkpoint containing a decision (typically 4 or 7).</p>}
   <p className="small">Missing reasons stay “Not recorded”; unknown beliefs stay “Unknown.” Exact differences are B minus A, only where both quantities are available.</p>
   <p className="small comparison-integrity">{a.save===b.save?'Complete canonical saves match.':'Complete canonical saves differ.'} Display comparisons align the declared person, tasks and actions at common scenario instants. Dynamic events are shown separately, not paired by their IDs or order.</p>
  </section>;

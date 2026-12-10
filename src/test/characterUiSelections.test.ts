@@ -51,7 +51,7 @@ it('UI5 all starter profiles and evidence situations run with live decision proj
   results.push({profile:p.id,situation:setup.situation,estimate:last.estimate?.exact,owned:last.cooperations,options:last.decisions[0].options});
  }
  let favorable:Awaited<ReturnType<typeof recordRun>>|undefined;
- for(const situation of situations.filter(s=>s.id!=='mixed')){
+ for(const situation of situations.filter(s=>['favorable','unfavorable'].includes(s.id))){
   const setup={...defaultSetup,situation:situation.id},result=await recordRun(setup),last=result.record.frames.at(-1)!;
   expect(scenario(setup).source).toEqual(scenario().source);
   expect(last.decisions).toHaveLength(1);expect(last.estimate?.exact).toBe(situation.id==='favorable'?'1/1':'0/1');

@@ -1,3 +1,4 @@
+import {projectMetrics,type Metric} from './metrics';
 import {decodeCognitive as decode,receivingRecord as rec} from '../assembled/codecs';
 import {dataItems as items,dataField as f,dataKey as key,dataUnsigned as uint} from '../campaign2/canonicalData';
 import {readQ} from '../campaign2/cognitiveMath';
@@ -25,8 +26,8 @@ export function observationReferences(basis:CanonicalValue):string[]{
 }
 export type Reason={actionId:string;taskId:string;evidenceRefs:string[];action:string;task:string;role:string;strength:Ratio;evidence:number;sourceId:string};
 export type Decision={chosenId:string;at:number;id:string;chosen:string;mode:string;options:{actionId:string;action:string;probability:Ratio}[];reasons:Reason[];observedOutcomes:number};
-export type Frame={evidence:Evidence[];at:number;events:{id:string;text:string;kind:'observation'|'interaction'}[];estimate:Ratio|null;reports:number;cooperations:number;decisions:Decision[]};
-export function projectFrame(snapshot:{clock:bigint;state:Uint8Array},history:Uint8Array,s:Scenario):Frame{
+export type Frame={metrics?:Metric[];evidence:Evidence[];at:number;events:{id:string;text:string;kind:'observation'|'interaction'}[];estimate:Ratio|null;reports:number;cooperations:number;decisions:Decision[]};
+export function projectFrame(snapshot:{clock:bigint;state:Uint8Array;outputs?:Uint8Array},history:Uint8Array,s:Scenario):Frame{
  const at=Number(snapshot.clock),state=restoreAuthoritativeState(decode(snapshot.state)),{holder,person}=s.bindings,{label}=labelsFor(s);
  const belief=state.read(personPath(holder,person)).value,relationship=state.read(relationshipPath(holder,person)).value;
  const mean=personMean(belief),evidence:Evidence[]=[];
@@ -45,7 +46,7 @@ export function projectFrame(snapshot:{clock:bigint;state:Uint8Array},history:Ui
     return {actionId:key(f(rec(f(source,1n),395n),2n)),taskId:key(f(source,2n)),evidenceRefs:observationReferences(basis),action:action(f(source,1n)),task:label(f(source,2n)),role:({1:'Base',2:'Situation',3:'Standing',4:'Context'} as Record<number,string>)[Number(uint(f(source,3n)))]??'Other',strength:ratio(readQ(a[1])),evidence:typeof basis!=='boolean'&&basis.kind==='map'?basis.entries.length:0,sourceId:key(a[0])};
    }),observedOutcomes:items(row[4],'list').length};
  });
- return {at,evidence,events,estimate:mean?ratio(mean):null,reports:personHistory(belief).length,cooperations:Number(relationshipFold(relationship).count),decisions};
+ return {metrics:projectMetrics(state,s,snapshot.clock,snapshot.outputs),at,evidence,events,estimate:mean?ratio(mean):null,reports:personHistory(belief).length,cooperations:Number(relationshipFold(relationship).count),decisions};
 }
 /** Exact source equality, never labels, positions or evidence-count inference. */
 export function consumersOf(e:Evidence,decisions:Decision[]){

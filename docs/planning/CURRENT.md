@@ -1,36 +1,36 @@
-# Current work — UI8 varied characters and situations
+# Current work — UI8b varied editable character presets
 Owner2026-12-10 authorizes about ten varied psychological/biological profiles,
-broader situations and bounded simulation tuning. North Star section30 supplies
-the diverse-character list; Base Character Traits chat confirms its causal purpose.
-| Research obligations | **0 active / 18 conditional / 0 unowned** |
+broader situations and bounded simulation tuning. North Star section30 and the
+Base Character Traits chat supply the causal design direction.
+Research obligations:0 active /18 conditional /0 unowned.
+UI8a complete: see CHARACTER_UI8A_RESULT.md; eight situations, actual body/learning
+readouts, variable pause and exact new-scene continuation. No simulation-law change.
 
-## Active package UI8a — situation data and observable outcomes
-Create ordinary event/configuration variations of the same assembled character,
-preserving three existing social situations and all legacy archive semantics.
-Add bodily uncertainty, demanding work, tired work, rest/recovery and reward/exposure
-situations where existing body/sleep/reward/skill mechanisms receive live evidence.
-Expose physical/learned outcome projections so changed biology is visible.
-No fabricated learned S0, new model law, clinical-validity claim or profile dispatch.
-First inspect actual asset/event grammars in a diagnostic test; then use production
-event declarations and actual shared owners. No new fixture/runtime imports into UI.
-Scope <=12 files: setup,scenario,new situation data/adapter,execution,view,App,
-Comparison,archive if needed,one scenario/projection test and supporting UI styling.
-Endpoint may vary by situation; legacy social endpoint4 and inputs remain exact.
-Keep later queued events for continuation. Preserve source identity and epistemic data.
+## Bounded card — UI8b
+Deliver control plus ten varied configurations and preserve four old comparison
+starters. All are complete editable settings, not named behavior dispatch.
+Profiles: health-worried, perfectionist, calm, overworker, tired caregiver,
+reward-driven drinker, cautious abstainer, fast learner, distracted learner,
+and long-memory skeptic. Biological and psychological causes vary together.
+Use behavioral analogues, no diagnosis/clinical validity or fabricated learned S0.
+Recommend relevant situations without silently changing the selected situation.
+Execution is explicitly enabled in new presets; histories remain ordinary evidence.
+Legacy0.186 remains selectable; incompatible coefficient presets visibly disabled.
+Scope <=12 production/test files: setup/preset data, Editor, profile help,
+existing selection tests and one native/admission test, supporting UI if needed.
 
-Checks: prepare each situation; run default through its declared endpoint; live
-body/sleep/reward/skill receipts when claimed; deterministic repeat/restore on one
-new composed case; original source bytes remain. One bounded diagnostic pass,
-then repairs tied to observed errors, no unrecorded contrast hunting.
-600s/check,1800s package cumulative;20 evidence files/5MiB, serial jobs.
-If more files or tests needed, checkpoint and prospectively split.
-Done when new situations run and outcomes are visibly projected without regressions.
-
-## Following package UI8b (not parallel)
-About ten main character profiles using the same editable values; retain legacy
-comparison starters. Each combines multiple constitutional/learning/motivational
-differences, with honest mechanisms and recommended situations. Test the profile ×
-new-situation admission matrix and selected native contrasts, publish compact results.
-Owner allows tuning; record original failures and numeric changes. No diagnosis
-inferred from settings and no sampled-choice causation without coupled draws.
-Optimization remains later.
+## Predeclared checks and limits
+Every preset × eight situations must prepare/create through public admission;
+manual profile fields must reproduce selected bytes and archives exactly.
+Run each new profile in its recommended live situation, seed0 unchanged.
+Compare healthy calibration/health worry sensed versus physical reserve;
+fast/slow acquired competence in identical work; slow/fast clearance and satiation
+under identical reward/exposure. Assert live quantities before comparisons.
+Record choices/probabilities, not causation from unmatched sampled winners.
+No required winner search. Calibration errors may be corrected with evidence;
+record nulls and amendments before replacement. Existing source/selector/archive
+unit checks plus build, then one focused browser use of presets/scenarios/A-B.
+600s/check,1800s total,one simulation job;20 evidence files/5MiB.
+Done: editable varied profiles, eight admitted situations, real native outcomes,
+correct selection/reproducibility and usable browser controls. Stop at that gate.
+Optimization and richer biography/world authoring remain later.

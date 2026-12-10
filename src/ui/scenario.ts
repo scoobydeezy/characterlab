@@ -1,3 +1,4 @@
+import {extendedSituations,extendSituation} from './situations';
 import {applyProfile} from './profile';
 import image from './scenario.json';
 import type {CharacterModelSource} from '../assembled/character';
@@ -41,7 +42,7 @@ export function scenario(request:Setup=defaultSetup){
   }
   if(at.value>=1n&&at.value<=3n&&event.payload.value==='event/assembled-social-source'){
    const p=[...items(a[3],'list')],report=[...items(p[1],'list')];report[5]=setup.reportsVisible;
-   if(setup.situation!=='mixed')report[3]=unsigned(setup.situation==='favorable'?3:4);
+   if(['favorable','unfavorable'].includes(setup.situation))report[3]=unsigned(setup.situation==='favorable'?3:4);
    p[1]=list(report);
    if(at.value<=2n){const relationship=[...items(p[6],'list')];relationship[2]=setup.history!=='witness';
     if(setup.history==='breach'&&at.value===2n){relationship[1]=unsigned(2);relationship[4]=unsigned(2);}
@@ -51,6 +52,8 @@ export function scenario(request:Setup=defaultSetup){
   return list(a);
  })));
  applyProfile(source,input,setup.profile,setup.implementation===PROFILE_IMPLEMENTATION);
+ const extension=extendedSituations.find(s=>s.id===setup.situation);
+ if(extension)input.orderedInputs=enc(list(extendSituation(items(decode(input.orderedInputs),'list'),extension)));
  return {source,input,bindings};
 }
 export type Scenario=ReturnType<typeof scenario>;

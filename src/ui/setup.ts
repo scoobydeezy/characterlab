@@ -1,14 +1,18 @@
+import {extendedSituations} from './situations';
 import {defaultProfile,freezeProfile,profileErrors,sameProfile,needsSuccessor,parseProfileNumber,type Profile as CharacterProfile} from './profile';
 import {ExactRational as Q} from '../substrate/exactMath';
 
 export const PROFILE_IMPLEMENTATION='full-0.187-profile/1' as const;
 export const FULL_IMPLEMENTATION='full-0.186@16044de73' as const;
 export const situations=[
- {id:'mixed',label:'A mixed first impression',description:'An unfavorable first report is followed by two favorable reports. Choose between two competing social tasks.'},
- {id:'favorable',label:'Consistent favorable evidence',description:'Three favorable reports about the familiar person precede the same competing tasks.'},
- {id:'unfavorable',label:'Consistent unfavorable evidence',description:'Three unfavorable reports precede the same competing tasks, even if your own encounters were cooperative.'}
+ {id:'mixed',label:'A mixed first impression',description:'An unfavorable first report is followed by two favorable reports. Choose between two competing social tasks.',end:4},
+ {id:'favorable',label:'Consistent favorable evidence',description:'Three favorable reports about the familiar person precede the same competing tasks.',end:4},
+ {id:'unfavorable',label:'Consistent unfavorable evidence',description:'Three unfavorable reports precede the same competing tasks, even if your own encounters were cooperative.',end:4}
+ ,...extendedSituations
 ] as const;
 export type SituationId=typeof situations[number]['id'];
+export const situationFor=(s:Setup)=>situations.find(x=>x.id===s.situation)!;
+export const situationEnd=(s:Setup)=>situationFor(s).end;
 export const situationName=(s:Setup)=>situations.find(x=>x.id===s.situation)!.label;
 export type Setup=Readonly<{
  implementation:typeof FULL_IMPLEMENTATION|typeof PROFILE_IMPLEMENTATION;situation:SituationId;profile:CharacterProfile;

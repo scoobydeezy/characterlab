@@ -16,6 +16,7 @@ function saved(v:unknown,version=3):SavedRun{
  const r=object(v,['setup','save']),s=object(r.setup,['reserve','workspace','importanceA','importanceB','reportsVisible','history',...(version===1?[]:['implementation','situation']),...(version===3?['profile']:[])]);
  if(['reserve','workspace','importanceA','importanceB'].some(k=>typeof s[k]!=='string'))throw Error('Invalid saved numeric setting.');
  const setup=freezeSetup({...s,...(version<3?{profile:defaultProfile}:{}),...(version===1?{implementation:FULL_IMPLEMENTATION,situation:'mixed'}:{})} as unknown as Setup);
+ if(version<3&&!['mixed','favorable','unfavorable'].includes(setup.situation))throw Error('Unsupported legacy situation.');
  if(version<3&&setup.implementation!==FULL_IMPLEMENTATION)throw Error('Unsupported legacy implementation.');
  if(version===1&&setup.history==='breach')throw Error('Unsupported legacy experience.');
  if(typeof r.save!=='string'||r.save.length===0||r.save.length>MAX_ARCHIVE_BYTES||r.save.length%4!==0||!/^[A-Za-z0-9+/]*={0,2}$/.test(r.save))throw Error('Invalid canonical save encoding.');
