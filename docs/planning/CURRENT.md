@@ -40,28 +40,27 @@ Kept historical: all version-scoped receipts and original controls.
 Run Vitest from an upper-case C:/ cwd (see M455).
 Continue independently under self-approval; no UI/Campaign4/autonomous peers.
 
-## Bounded card (before code)
-Condition 5 on final0.186: every configuration that satisfies the declared domains and
-invariants is admissible, invalid ones get specific reasons, and at least one valid
-non-preset configuration is tested.
-
-First step (amend the card if the plan changes):
-- Read the model/configuration contracts and src/assembled/model.ts admission at 0.186:
-  the declared domains (tasks, actions, instructions, workspace, intervals) and every
-  invalidModel reason reachable at 0.186.
-- Pick the base: the accepted M488 final fixture (0.186, 65 slots).
-
-A new assembledAdmissionFinal.test.ts at rules0.186 checks three things:
-- **Admitted:** two valid non-preset variants inside the declared domains (for example a
-  third task/action/instruction, workspace capacity and interval changes). Each is
-  admitted with a distinct model identity and runs with exact repeat and restore.
-- **Rejected:** invalid variants (unknown schema, a bad window or reference, cardinality,
-  duplicate authority, version bundle) each reject with its specific reason before any
-  state.
-- **No preset list:** names are data; renaming stable names keeps admission.
-
-assembledAdmission and the configuration suites run unchanged on final production as
-historical. Failures retained; no criterion changes. RO010/015/020 as M466.
-Budget 1800s/600s per check; serial: types; historical suites; final admission;
-preservation; repo checks; staged.
-Done: condition 5 witnessed at final, or the missing domain is named.
+## Bounded card (M568 amended before code, 2026-12-10)
+Condition5 on final0.186: declared-domain admission, specific invalid reasons,
+non-preset runs and deterministic continuation. No production/formal changes.
+Base M488: one holder, three tasks (two social), controlled participant, body10,
+seed0, ordinary perception; no learned S0. Reference laws/calibration unchanged.
+Two variants: legal exact task intervals/workspace capacity; consistently renamed
+task/spec/instruction/action identities across source/S0/events. Validate distinct
+model identities; each runs to exhaustion with repeat and save2 restoration.
+Negative cases: bad interval/window/capacity/reference/cardinality, duplicate
+registry/authority, unknown schema/version, accessor; reject before model publication.
+Inspect model.ts, configurationTopology/taskDeclarations/cognitiveDeclarations,
+configuration/model contracts for domain and cross-reference admission (not recipes).
+One new test file assembledAdmissionFinal.test.ts; existing fixture imports only.
+Checks serial: types; two final run gates separately; final negative gate; unchanged
+configuration admission/consumer suites and M2a negative admission subset; boundaries,
+research, diff and git-size. Historical full C2/control/matrix runs retained: source,
+dependency closure and production unchanged; no new invalidation warrants rerun.
+Budget1800s cumulative/600s command, <=20 evidence files/5MiB. Each failed comparison
+is retained/diagnosed; no history trimming or change to final scope.
+Done: both final non-presets and negatives pass with exact repeat/restore; source
+review establishes structural admission, or name the unresolved domain.
+Following bounded closeout: inspect actual composition/ownership/phases; reconcile
+O6,R3,U1–U4 and stale scope notes; validate nonzero-biography correspondence classes
+from retained evidence before all-nine acceptance. No blanket replay or new framework.
