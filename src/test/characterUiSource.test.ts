@@ -28,3 +28,14 @@ it('UI1 exact accepted source and declared bindings',()=>{
  console.info('UI1 declarations '+JSON.stringify(summary));
  console.info('UI1 source bytes '+readFileSync(asset).length);
 });
+
+import {scenario} from '../ui/scenario';
+import {defaultSetup} from '../ui/setup';
+it('UI2 both preset adapters preserve every accepted source and input byte',()=>{
+ for(const mode of ['history','witness'] as const){
+  const original=fixture(mode),adapted=scenario({...defaultSetup,history:mode});
+  expect(adapted.source).toEqual(original.s);
+  for(const field of ['initialState','orderedInputs','runSeed'] as const)expect(adapted.input[field]).toEqual(original.d[field]);
+  console.info('UI2 source '+mode+' '+hash(adapted.input.orderedInputs));
+ }
+});

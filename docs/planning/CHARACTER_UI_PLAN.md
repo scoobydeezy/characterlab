@@ -4,8 +4,8 @@ Create one page for configuring a character, running a short situation, reading 
 history and inspecting what it knows. Compare two setups without changing the
 simulation's psychology or fragmenting the character into behavioral screens.
 
-Status: UI1 implemented2026-12-10; functional checks pass, warm latency target open.
-See [UI1 result](CHARACTER_UI1_RESULT.md). Owner2026-12-10 moves optimization after UI completion; continue UI2–4.
+Status: UI1–2 delivered2026-12-10; editor and live history checks pass.
+See [UI2 result](CHARACTER_UI2_RESULT.md). Owner2026-12-10 moves optimization after UI completion; continue UI3–4.
 Baseline: merged main16044de73, assembled rules/registry0.186; [acceptance](ASSEMBLED_CHARACTER_M570_RESULT.md)
 and [RO009 amendment](ASSEMBLED_CHARACTER_M571_RESULT.md). All21/15/132 and nine
 assembly conditions remain accepted;0 active/18 conditional obligations.
@@ -50,7 +50,10 @@ Use sliders with numeric entry for bounded quantities, switches for permissions 
 structured choices for evidence. Preserve exact internal quantities; rounded display
 values must not silently change the model. Show units and legal ranges at the field.
 The proposed first control set is starting bodily reserve, workspace capacity,
-importance of each of two competing goals, and visibility of a person report.
+importance of each of two competing goals, and person-observation access.
+UI2 source inspection: this access gate covers reports, recognition and encountered
+cooperation together; the control says “Observe the familiar person.” It does not
+claim a separate report-only gate.
 These are candidates to map against current admission in UI1, not claimed generic
 personality dimensions. Name bodily reserve accurately rather than promise all-purpose energy.
 Limit v1 to these five controls plus the starting-history preset; name/seed are metadata/run controls.
@@ -166,6 +169,7 @@ set and focused tests, with exact names/total pinned in its before-code card.
 
 Owner ruling2026-12-10: performance work belongs AFTER the UI is complete.
 UI1 measured roughly15.6s; retain the measurement, but it is not a UI gate.
+This supersedes UI1’s historical performance-first next-step proposal.
 Finish UI2–4 without profiling or optimization prerequisites. The subsequent
 optimization step is intended to simplify, cut out, streamline and substantially
 reduce the implementation toward the smallest useful version. Its scope and

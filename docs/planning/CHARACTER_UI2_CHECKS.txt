@@ -1,0 +1,152 @@
+UI2 before-code cardab54865e5; owner moves optimization after UI.
+Scenario: history/witness ordinary encounters1/2; two social tasks, unknown third; body10 unless non-preset37.5; seed0; full inputs retained; pause4.
+
+COMMAND node node_modules/vitest/vitest.mjs run src/test/characterUiSource.test.ts -t UI2 --maxWorkers=1 --minWorkers=1
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/character-ui/characterlab
+
+stdout | src/test/characterUiSource.test.ts > UI2 both preset adapters preserve every accepted source and input byte
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":52,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+UI2 source history eee3ef274d97ce26a575fdcb81f90f6cafc59afcf4c792425752282f1e00ea71
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":52,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+UI2 source witness 4666b4e5ab257f81b8b9d07d75b3bf320dfa28aa8b580abfed07f1acc6916f7c
+
+ ✓ src/test/characterUiSource.test.ts (7 tests | 6 skipped) 2335ms
+   ✓ UI2 both preset adapters preserve every accepted source and input byte 2334ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 6 skipped (7)
+   Start at  11:04:10
+   Duration  68.54s (transform 3.53s, setup 0ms, collect 65.89s, tests 2.33s, environment 0ms, prepare 105ms)
+
+
+EXIT 0; 69.065s
+
+COMMAND node node_modules/vitest/vitest.mjs run src/test/characterUiEditor.test.ts --maxWorkers=1 --minWorkers=1
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/character-ui/characterlab
+
+stdout | src/test/characterUiEditor.test.ts > UI2 witness uses the same model and reproduces the live M488 witness probabilities
+UI2 witness {"estimate":{"exact":"2/3","value":0.6666666666666666},"cooperations":0,"options":[{"action":"Make 1 contact","probability":{"exact":"25/72","value":0.3472222222222222}},{"action":"Make 2 contacts","probability":{"exact":"47/72","value":0.6527777777777778}}]}
+
+stdout | src/test/characterUiEditor.test.ts > UI2 legal non-preset values prepare and run through the public boundary
+UI2 non-preset {"setup":{"reserve":"37.5","workspace":"6","importanceA":"0.4","importanceB":"0.7","reportsVisible":true,"history":"history"},"estimate":{"exact":"2/3","value":0.6666666666666666},"cooperations":2,"decisions":[[{"action":"Make 1 contact","probability":{"exact":"1/2","value":0.5}},{"action":"Make 2 contacts","probability":{"exact":"1/2","value":0.5}}]]}
+
+ ❯ src/test/characterUiEditor.test.ts (5 tests | 1 failed) 35082ms
+   ✓ UI2 witness uses the same model and reproduces the live M488 witness probabilities 13234ms
+   ✓ UI2 legal non-preset values prepare and run through the public boundary 12904ms
+   × UI2 hidden person reports remain unknown while own experience stays separate 8938ms
+     → expected +0 to be 2 // Object.is equality
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/characterUiEditor.test.ts > UI2 hidden person reports remain unknown while own experience stays separate
+AssertionError: expected +0 to be 2 // Object.is equality
+
+- Expected
++ Received
+
+- 2
++ 0
+
+ ❯ src/test/characterUiEditor.test.ts:71:90
+     69| it('UI2 hidden person reports remain unknown while own experience stay…
+     70|  const {last,frames}=await runSetup({...defaultSetup,reportsVisible:fa…
+     71|  expect(last.estimate).toBeNull();expect(last.reports).toBe(0);expect(…
+       |                                                                                          ^
+     72|  expect(frames.flatMap(f=>f.events).filter(e=>e.kind==='observation'))…
+     73|  console.info('UI2 hidden '+JSON.stringify({estimate:last.estimate,rep…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 4 passed (5)
+   Start at  11:05:59
+   Duration  39.44s (transform 2.74s, setup 0ms, collect 4.03s, tests 35.08s, environment 0ms, prepare 104ms)
+
+
+EXIT 1; 39.969s
+
+CORRECTION: hidden-access expected cooperation2 was an adapter interpretation error. socialExecution.ts:57 gates recognition cues and encounter.relationship access/participant/kind with s.access before observation. Actual0 is correct; no authored history fallback. Control renamed Observe the familiar person; unchanged source access flag, law, seed and unknown-belief requirement. Original failed expectation retained above.
+
+COMMAND node node_modules/vitest/vitest.mjs run src/test/characterUiEditor.test.ts -t UI2 denied --maxWorkers=1 --minWorkers=1
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/character-ui/characterlab
+
+stdout | src/test/characterUiEditor.test.ts > UI2 denied person access leaves belief unknown and prevents unobserved encounter learning
+UI2 hidden {"estimate":null,"reports":0,"cooperations":0,"choices":1}
+
+ ✓ src/test/characterUiEditor.test.ts (5 tests | 4 skipped) 9034ms
+   ✓ UI2 denied person access leaves belief unknown and prevents unobserved encounter learning 9033ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 4 skipped (5)
+   Start at  11:07:44
+   Duration  13.36s (transform 2.72s, setup 0ms, collect 4.01s, tests 9.03s, environment 0ms, prepare 104ms)
+
+
+EXIT 0; 13.873s
+
+COMMAND node node_modules/typescript/bin/tsc --noEmit
+src/ui/scenario.ts(30,2): error TS2322: Type 'Uint8Array<ArrayBufferLike>' is not assignable to type 'Uint8Array<ArrayBuffer>'.
+  Type 'ArrayBufferLike' is not assignable to type 'ArrayBuffer'.
+    Type 'SharedArrayBuffer' is not assignable to type 'ArrayBuffer'.
+      Types of property '[Symbol.toStringTag]' are incompatible.
+        Type '"SharedArrayBuffer"' is not assignable to type '"ArrayBuffer"'.
+src/ui/scenario.ts(32,2): error TS2322: Type 'Uint8Array<ArrayBufferLike>' is not assignable to type 'Uint8Array<ArrayBuffer>'.
+  Type 'ArrayBufferLike' is not assignable to type 'ArrayBuffer'.
+    Type 'SharedArrayBuffer' is not assignable to type 'ArrayBuffer'.
+      Types of property '[Symbol.toStringTag]' are incompatible.
+        Type '"SharedArrayBuffer"' is not assignable to type '"ArrayBuffer"'.
+
+EXIT 2; 29.484s
+
+COMMAND node node_modules/typescript/bin/tsc --noEmit
+
+EXIT 0; 29.669s
+
+COMMAND node node_modules/vite/bin/vite.js build
+vite v5.4.21 building for production...
+transforming...
+✓ 117 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                     0.45 kB │ gzip:  0.29 kB
+dist/assets/worker-C8sc6st1.js  2,123.44 kB
+dist/assets/index-Dp8o80db.css     14.09 kB │ gzip:  3.96 kB
+dist/assets/index-DlHZIcQG.js     408.54 kB │ gzip: 87.08 kB
+✓ built in 5.36s
+
+EXIT 0; 5.750s
+
+BROWSER first pass: denied access run retains Unknown/0 encounters; during settling edit reserve37.5/workspace6 via keyboard slider/importance0.4+0.7/access true. Recorded setup remains10/5/1+1/hidden and result unaffected. Found slider step1 displayed38 beside exact37.5 numeric input (model remained37.5). Repaired decimal sliders to step=any and exact aria-valuetext; workspace remains integer. No simulation change.
+
+COMMAND node node_modules/vite/bin/vite.js build
+vite v5.4.21 building for production...
+transforming...
+✓ 117 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                     0.45 kB │ gzip:  0.29 kB
+dist/assets/worker-C8sc6st1.js  2,123.44 kB
+dist/assets/index-Dp8o80db.css     14.09 kB │ gzip:  3.96 kB
+dist/assets/index-BwMmZjp9.js     408.61 kB │ gzip: 87.11 kB
+✓ built in 5.34s
+
+EXIT 0; 5.739s
+
+BROWSER UI2 final: five controls exercised, numeric reserve37.5 preserved in slider value and aria-valuetext; workspace slider ArrowRight changes5->6. During hidden run edit all controls: recorded10/5/1+1/hidden stays frozen, actual Unknown/0. Custom37.5/6/0.4+0.7/visible runs with estimate2/3, own2, P1/2+1/2. Edit reserve28 while running; prior setup/history unchanged. Workspace33 shows range error; Run draft disabled, Repeat run enabled. Repeat keeps37.5/6/0.4+0.7, same visible history and state9573407313c1148d123a78fa1e83543d129a1996c71b44fe4a9a5a89b5c209fd. Witness preset at defaults:2/3,own0,P25/72+47/72. Enter activates run/repeat/explanation. Narrow375CSS viewport/content375, no horizontal overflow; form and focus screenshot inspected; viewport reset. Console warnings/errors0. Four product runs total, no latency benchmark sweep. Browser activity conservatively charged420s.
+EXIT BROWSER; 420.000s
+
+COMMAND node node_modules/typescript/bin/tsc --noEmit
+
+EXIT 0; 29.696s
+
+COMMAND node scripts/check-reference-boundary.mjs
+Reference boundary check passed.
+
+EXIT 0; 4.089s
+
+FINAL: npm run check:git-size PASS; staged git diff --check PASS. Browser production import scan: no test/Vitest/Node/reference/Campaign3 factory imports. AGENTS120/CURRENT45/work-order250 lines. Nine production/test files; one result/log, under evidence budget.
+EXIT FINAL-CHECKS; 2.000s
+CUMULATIVE 649.334s /1800s, including failures and420s conservative browser allowance.

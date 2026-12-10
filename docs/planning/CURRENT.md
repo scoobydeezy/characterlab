@@ -1,49 +1,45 @@
-# Current work — UI2 character editor
+# Current work — UI2 delivered; knowledge view next
 
 Owner2026-12-10: finish the UI before optimization. Performance is not a UI gate.
-The later optimization step may simplify, cut and streamline the implementation
-toward the smallest useful version. No such reduction starts in this UI package.
-[UI plan](CHARACTER_UI_PLAN.md); UI1 implementation73c0ab73e and its result retained.
-Engine0.186 remains the accepted baseline;21/15/132/nine conditions unchanged.
-No Campaign4, old Workbench, autonomous peers or publication work is active.
+The later optimization step is intended to simplify, cut and streamline the
+implementation toward the smallest useful version. No reduction is active now.
+[UI plan](CHARACTER_UI_PLAN.md); [UI2 result](CHARACTER_UI2_RESULT.md);
+[checks](CHARACTER_UI2_CHECKS.txt). Before-code cardab54865e5; UI1 base73c0ab73e.
+Engine0.186 remains accepted:21 members/15 families/132 clauses/nine conditions.
+Research obligations0 active/18 conditional/0 unowned; RO009 remains conditional.
+No simulation, formal contract, original fixture or UI1 source asset changed.
 
-## UI2 bounded card before code
+## Delivered
 
-Three capabilities: five validated controls; two ordinary-history presets;
-visible preparation provenance with immutable run settings while the draft changes.
-One existing page, one worker, same model composition. No new scenario or runtime.
-Source M488 history/witness, seed0; all ordered inputs retained, pause at instant4.
-Two social tasks, third unobserved task, recognized person and body channels.
-Default reserve10/workspace5/importance1+1/reports visible remains source-byte exact.
-Witness preset changes only participated=false at source encounters1/2.
-Five controls use UI1's pinned mappings: initial455/1 anchor454/1 in[0,100];
-definition378/2 integer[0,32]; taskA/B PRIORITY_DISPLAY adoption unit[0,1] at1;
-SOCIAL_SOURCE payload[1][5] admitted report access at1/2/3. Never author learned state.
-Exact decimal input; slider is a convenience, not a two-point configuration gate.
-Presets supply experiences inside the run, not preloaded belief/history.
+One page, one character runtime, one worker; run/cancel/repeat and committed history.
+Five controls: body reserve, workspace capacity, two goal importance values,
+person-observation access. Exact decimal entry plus sliders; clear field errors.
+Two experience presets use ordinary participated/observed encounters at1/2.
+Recorded setup is frozen. Draft edits never relabel history; Repeat uses recorded inputs.
+Preparation at3 shows actual person estimate and owned encounter count.
+All inputs remain; the page pauses at4 with future events pending.
+Both default presets match original M488 source/S0/input bytes exactly.
+Custom37.5/6/0.4+0.7 runs, with actual importance2/5+7/10 and estimate2/3.
+Native, source, form, repeat, keyboard and narrow-layout checks are in the result.
 
-Files <=12, planned9: src/ui/{setup.ts,Editor.tsx,scenario.ts,session.ts,worker.ts,
-App.tsx,styles.css}; src/test/{characterUiEditor.test.ts,characterUiSource.test.ts}.
-Existing engine, formal contracts, fixture bytes and UI1 asset stay unchanged.
-One compact UI2 result/log; no new generic UI framework or dependency.
+Mapping correction: SOCIAL source access gates recognition and encounter evidence
+as well as reports. Fifth control says “Observe the familiar person.”
+When off: unknown person estimate, no retained encounters; no authored fallback.
+The initial mistaken count2 assertion is retained with its correction in the log.
 
-Comparisons before execution:
-- Both preset builders equal original history/witness source/S0/full-input bytes.
-- Native witness at4: live estimate2/3, own cooperation0, probabilities25/72+47/72.
-  Native history gate remains UI1's retained control; no new sampled-choice claim.
-- Non-preset reserve37.5/workspace6/importance0.4+0.7, reports visible, history:
-  public prepare/run reaches4; actual adopted fields and report estimate checked.
-- Default source with first three reports hidden: reaches4, person estimate unknown;
-  cooperation stays separate. Do not require an unsupported choice in that arm.
-- Invalid domains/blank/non-finite/malformed values explain rejection before worker.
-- Frozen submitted settings remain unchanged after draft edits; repeat uses submitted
-  setup; stale/cancel checks retained. Edits never relabel an existing history.
+## Next bounded UI step
 
-Checks: focused source and native adapter tests, types/build/boundaries/Git-size;
-one browser pass for keyboard/numeric/slider/preset/toggle/draft isolation/repeat,
-invalid field errors and narrow layout. Native runs serially, no corpus/browser parity.
-Budget600s/check,1800s cumulative verification including failures;20 evidence/5MiB.
-No latency optimization, benchmark sweep or five-second gate; keep UI responsive.
-Done when five controls and both presets run, validation is clear, preparation is
-visible, completed/running results retain their setup, focused checks pass.
-Then UI3 knowledge view and UI4 comparison/reproduction; optimization follows UI completion.
+UI3 knowledge view under the existing plan: person/task evidence map plus list,
+shared run/time selection, inspect belief separately from owned experience.
+Write its bounded card before implementation. Then UI4 comparison/save-import.
+Do not insert performance, profiling or simplification work before UI completion.
+UI1's historical performance-first proposal is superseded by the owner ruling.
+
+## Guardrails
+
+One active card/validation job; at most3 capabilities/12 production-test files;
+20 evidence files/5MiB,600s per command/1800s cumulative checks including failures.
+Preserve failed/corrected evidence. No historical corpus/browser parity or catalog tracks.
+Unknown remains unknown. Projections read committed records, never world truth.
+Existing laws/calibration and single-model/state/scheduler remain for UI work.
+Old Workbench, Campaign4, autonomous peers and publication remain outside this task.

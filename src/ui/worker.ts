@@ -2,11 +2,12 @@ import {prepareCharacterModel,createCharacterRun} from '../assembled/character';
 import {scenario,END_INSTANT} from './scenario';
 import {projectFrame} from './view';
 import type {Reply,Timing} from './session';
+import type {Setup} from './setup';
 const send=(message:Reply)=>self.postMessage(message);
-self.onmessage=async(event:MessageEvent<{id:number}>)=>{
- const {id}=event.data,start=performance.now(),timing:Timing={startup:0,prepare:0,settle:0,project:0,total:0};
+self.onmessage=async(event:MessageEvent<{id:number;setup:Setup}>)=>{
+ const {id,setup}=event.data,start=performance.now(),timing:Timing={startup:0,prepare:0,settle:0,project:0,total:0};
  try{
-  const s=scenario(),model=await prepareCharacterModel(s.source),run=await createCharacterRun(model,s.input);
+  const s=scenario(setup),model=await prepareCharacterModel(s.source),run=await createCharacterRun(model,s.input);
   timing.prepare=performance.now()-start;
   let finalState=new Uint8Array();
   for(let at=1;at<=END_INSTANT;at++){

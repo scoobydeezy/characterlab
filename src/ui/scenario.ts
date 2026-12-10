@@ -2,15 +2,49 @@ import image from './scenario.json';
 import type {CharacterModelSource} from '../assembled/character';
 import {decodeCognitive as decode,receivingRecord as rec} from '../assembled/codecs';
 import {dataItems as items,dataField as f,dataKey as key,dataText as txt} from '../campaign2/canonicalData';
-import type {CanonicalValue} from '../substrate/canonicalEncoding';
+import {canonicalEncode as enc,list,set,record,rational,unsigned,type CanonicalValue} from '../substrate/canonicalEncoding';
+import {AuthoritativeState,restoreAuthoritativeState} from '../substrate/state';
+import {defaultSetup,freezeSetup,decimal,type Setup} from './setup';
 
 export const END_INSTANT=4;
 export const fromBase64=(value:string)=>Uint8Array.from(atob(value),c=>c.charCodeAt(0));
 /** Data-only copy of the accepted source, never a fixture/runtime dispatcher. */
-export function scenario(){
+export function scenario(request:Setup=defaultSetup){
+ const setup=freezeSetup(request);
  const source={...image.source,content:fromBase64(image.source.content),registry:fromBase64(image.source.registry),parameters:fromBase64(image.source.parameters)} as CharacterModelSource;
- const input={initialState:fromBase64(image.input.initialState),orderedInputs:fromBase64(image.input.orderedInputs),runSeed:fromBase64(image.input.runSeed)};
+ const input:{initialState:Uint8Array;orderedInputs:Uint8Array;runSeed:Uint8Array}={initialState:fromBase64(image.input.initialState),orderedInputs:fromBase64(image.input.orderedInputs),runSeed:fromBase64(image.input.runSeed)};
  const bindings=Object.fromEntries(Object.entries(image.bindings).map(([k,v])=>[k,decode(fromBase64(v))])) as Record<keyof typeof image.bindings,CanonicalValue>;
+ const q=(text:string)=>{const v=decimal(text);return rational(v.numerator,v.denominator);};
+ const replace=(value:CanonicalValue,type:bigint,field:bigint,next:CanonicalValue)=>{
+  const r=rec(value,type);return record(r.schema,new Map([...r.fields].map(([n,v])=>[n,n===field?next:v])));
+ };
+ const slots=[...items(decode(source.registry),'list')];
+ slots[0]=set(items(slots[0],'set').map(v=>{
+  if(typeof v==='boolean'||v.kind!=='record'||v.schema.typeId!==171n)return v;
+  const definition=f(v,4n);
+  return typeof definition!=='boolean'&&definition.kind==='record'&&definition.schema.typeId===378n
+   ?replace(v,171n,4n,replace(definition,378n,2n,unsigned(decimal(setup.workspace).numerator))):v;
+ }));
+ source.registry=enc(list(slots));
+ const initial=restoreAuthoritativeState(decode(input.initialState));
+ input.initialState=enc(new AuthoritativeState(initial.entries().map(e=>e.path.rootStateTypeId===455n&&e.path.fieldId===1n
+  ?{...e,value:replace(e.value,454n,1n,q(setup.reserve))}:e)).canonicalValue());
+ input.orderedInputs=enc(list(items(decode(input.orderedInputs),'list').map(v=>{
+  const a=[...items(v,'list')],at=a[0],event=a[2];
+  if(typeof at==='boolean'||at.kind!=='signed'||typeof event==='boolean'||event.kind!=='typedIdentifier'||typeof event.payload==='boolean'||event.payload.kind!=='text')return v;
+  if(at.value===1n&&event.payload.value==='event/assembled-priority-display'){
+   const p=[...items(a[3],'list')];p[1]=list(items(p[1],'list').map(v=>{
+    const row=[...items(v,'list')],value=key(row[0])===key(bindings.taskA)?setup.importanceA:key(row[0])===key(bindings.taskB)?setup.importanceB:undefined;
+    if(value!==undefined)row[1]=list([q(value)]);return list(row);
+   }));a[3]=list(p);
+  }
+  if(at.value>=1n&&at.value<=3n&&event.payload.value==='event/assembled-social-source'){
+   const p=[...items(a[3],'list')],report=[...items(p[1],'list')];report[5]=setup.reportsVisible;p[1]=list(report);
+   if(at.value<=2n){const relationship=[...items(p[6],'list')];relationship[2]=setup.history==='history';p[6]=list(relationship);}
+   a[3]=list(p);
+  }
+  return list(a);
+ })));
  return {source,input,bindings};
 }
 export type Scenario=ReturnType<typeof scenario>;
