@@ -270,3 +270,12 @@ Domains and cross-field constraints are checked before running; public model adm
 remains authoritative. Settings that the current social situation does not exercise are
 identified in help text. No autonomous-character architecture, subsystem screen set,
 performance reduction or expanded corpus requirement was introduced.
+
+## Preset/settings correspondence — UI7
+Each preset is a complete configuration of the same editable fields, including
+observation access and preparation history. The profile editor exposes starting
+conditions as well as its85 detailed settings. Situation and implementation remain
+independent. Selecting a preset resets all character values to its declaration;
+manual restoration of the same values restores its name. Exact numeric equivalents
+do not count as edits. UI7 proves identical source/input bytes for manual versus
+dropdown selection across all five presets; no hidden preset-only pipeline exists.

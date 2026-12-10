@@ -1,5 +1,5 @@
 import image from '../ui/scenario.json';
-import {defaultProfile,profileFields,profileErrors,parseProfileNumber} from '../ui/profile';
+import {changedProfile,defaultProfile,profileFields,profileErrors,parseProfileNumber} from '../ui/profile';
 import {setupRows} from '../ui/Comparison';
 import {fromBase64} from '../ui/scenario';
 import {ExactRational as Q} from '../substrate/exactMath';
@@ -17,7 +17,7 @@ import {firstDifference,decisionRows} from '../ui/Comparison';
 it('UI5 independent selectors, custom settings and explicit implementation admission',()=>{
  for(const p of profiles){
   const s=selectProfile({...defaultSetup,situation:'unfavorable',reportsVisible:false},p.id);
-  expect(s.situation).toBe('unfavorable');expect(s.reportsVisible).toBe(false);expect(profileFor(s)?.id).toBe(p.id);
+  expect(s.situation).toBe('unfavorable');expect(s.reportsVisible).toBe(true);expect(profileFor(s)?.id).toBe(p.id);
   expect(freezeSetup({...s,situation:'favorable'})).toMatchObject({...p.settings,situation:'favorable'});
  }
  expect(profileFor({...defaultSetup,reserve:'37.5'})).toBeUndefined();
@@ -113,3 +113,34 @@ it('UI6 configured profile runs, changes physical state and restores every profi
  expect(restored.run.save()).toEqual(configured.run.save());
  console.info('UI6 public profile: 85 values, reference47/72, actual reserve30 vs legacy, v3 restore/continuation exact.');
 },300000);
+
+it('UI7 every preset is exactly reproducible through editable settings',()=>{
+ for(const p of profiles){
+  const selected=selectProfile({...defaultSetup,implementation:FULL_IMPLEMENTATION,situation:'unfavorable',reportsVisible:false,profile:{...defaultProfile,stressGain:'500'}},p.id);
+  expect(selected.implementation).toBe(FULL_IMPLEMENTATION);expect(selected.situation).toBe('unfavorable');
+  expect(selected.reportsVisible).toBe(true);expect(profileFor(selected)?.id).toBe(p.id);
+  expect(Object.isFrozen(p.settings)).toBe(true);expect(Object.isFrozen(p.settings.profile)).toBe(true);
+  const manual={...defaultSetup,implementation:FULL_IMPLEMENTATION,situation:'unfavorable' as const,
+   reserve:p.settings.reserve,workspace:p.settings.workspace,importanceA:p.settings.importanceA,importanceB:p.settings.importanceB,
+   history:p.settings.history,reportsVisible:p.settings.reportsVisible,
+   profile:Object.fromEntries(profileFields.map(f=>[f.id,p.settings.profile[f.id]]))};
+  expect(freezeSetup(manual)).toEqual(selected);
+  expect(scenario(manual)).toEqual(scenario(selected));
+  const equivalent={...manual,reserve:manual.reserve+'.0',workspace:manual.workspace+'.0',importanceA:manual.importanceA+'0'.repeat(manual.importanceA.includes('.')?1:0)+(manual.importanceA.includes('.')?'':'.0'),
+   profile:Object.fromEntries(profileFields.map(f=>{const q=parseProfileNumber(manual.profile[f.id]);return [f.id,q.numerator+'/'+q.denominator];}))};
+  expect(profileFor(equivalent)?.id).toBe(p.id);expect(changedProfile(equivalent.profile)).toEqual([]);
+  expect(profileFor({...manual,reportsVisible:false})).toBeUndefined();
+  for(const f of profileFields){
+   const q=parseProfileNumber(manual.profile[f.id]).add(Q.of(1n));
+   expect(profileFor({...manual,profile:{...manual.profile,[f.id]:q.numerator+'/'+q.denominator}}),p.id+': '+f.id).toBeUndefined();
+  }
+  for(const k of ['reserve','workspace','importanceA','importanceB']as const){
+   expect(profileFor({...manual,[k]:'0.123456'}),p.id+': '+k).toBeUndefined();
+  }
+  expect(profileFor({...manual,reserve:''})).toBeUndefined();
+  expect(profileFor({...manual,profile:{...manual.profile,stressGain:'oops'}})).toBeUndefined();
+  expect(profileFor({...manual,profile:{...manual.profile}})?.id).toBe(p.id);
+ }
+ expect(profileFor({...defaultSetup,history:'witness'})?.id).toBe('observer');
+ expect(profileFor({...defaultSetup,history:'breach'})?.id).toBe('breach');
+});

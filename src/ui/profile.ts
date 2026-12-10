@@ -178,7 +178,7 @@ export function profileErrors(p:Profile,reserve?:string):Record<string,string>{
 }
 export function freezeProfile(p:Profile):Profile{const errors=profileErrors(p);if(Object.keys(errors).length)throw Error(Object.values(errors).join(' '));return Object.freeze({...p});}
 export const sameProfile=(a:Profile,b:Profile)=>fields.every(f=>a[f.id]===b[f.id]);
-export const changedProfile=(p:Profile)=>fields.filter(f=>p[f.id]!==f.default);
+export const changedProfile=(p:Profile)=>fields.filter(f=>{try{return !parseProfileNumber(p[f.id]).equals(parseProfileNumber(f.default));}catch{return true;}});
 const replace=(v:V,path:number[],next:V):V=>{
  if(!path.length)return next;
  const kind=typeof v!=='boolean'&&v.kind==='set'?'set':'list',a=[...items(v,kind)],i=path[0];

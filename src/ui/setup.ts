@@ -18,19 +18,26 @@ export type Setup=Readonly<{
 export type NumericField='reserve'|'workspace'|'importanceA'|'importanceB';
 export const defaultSetup:Setup=Object.freeze({profile:defaultProfile,implementation:PROFILE_IMPLEMENTATION,situation:'mixed',reserve:'10',workspace:'5',importanceA:'1',importanceB:'1',reportsVisible:true,history:'history'});
 export const experienceName=(s:Setup)=>s.history==='history'?'Participate in cooperation':s.history==='witness'?'Observe cooperation':'Cooperation followed by breach';
-type Profile={id:string;label:string;description:string;settings:Pick<Setup,'reserve'|'workspace'|'importanceA'|'importanceB'|'history'>};
-export const profiles:readonly Profile[]=[
- {id:'control',label:'Control',description:'Equal goal priorities, workspace 5, reserve 10. Personally takes part in two cooperative encounters.',settings:{reserve:'10',workspace:'5',importanceA:'1',importanceB:'1',history:'history'}},
- {id:'observer',label:'Observer',description:'Same starting characteristics as the control; witnesses the encounters without participating.',settings:{reserve:'10',workspace:'5',importanceA:'1',importanceB:'1',history:'witness'}},
- {id:'first',label:'First-goal focused',description:'First goal 1, second goal 0.1; workspace 2, reserve 80. Participates in cooperation.',settings:{reserve:'80',workspace:'2',importanceA:'1',importanceB:'0.1',history:'history'}},
- {id:'second',label:'Second-goal focused',description:'First goal 0.1, second goal 1; workspace 8, reserve 20. Witnesses cooperation.',settings:{reserve:'20',workspace:'8',importanceA:'0.1',importanceB:'1',history:'witness'}},
- {id:'breach',label:'Prior breach',description:'Control characteristics; personally experiences cooperation and then a breach before the choice.',settings:{reserve:'10',workspace:'5',importanceA:'1',importanceB:'1',history:'breach'}}
-];
-export function profileFor(s:Setup){return sameProfile(s.profile,defaultProfile)?profiles.find(p=>Object.entries(p.settings).every(([k,v])=>s[k as keyof Setup]===v)):undefined;}
+type CharacterSettings=Omit<Setup,'implementation'|'situation'>;
+type Profile={id:string;label:string;description:string;settings:CharacterSettings};
+const preset=(id:string,label:string,description:string,settings:Pick<Setup,'reserve'|'workspace'|'importanceA'|'importanceB'|'history'>):Profile=>Object.freeze({id,label,description,settings:Object.freeze({...settings,reportsVisible:true,profile:defaultProfile})});
+export const profiles:readonly Profile[]=Object.freeze([
+ preset("control","Control","Equal goal priorities, workspace 5, reserve 10. Personally takes part in two cooperative encounters.",{reserve:'10',workspace:'5',importanceA:'1',importanceB:'1',history:'history'}),
+ preset("observer","Observer","Same starting characteristics as the control; witnesses the encounters without participating.",{reserve:'10',workspace:'5',importanceA:'1',importanceB:'1',history:'witness'}),
+ preset("first","First-goal focused","First goal 1, second goal 0.1; workspace 2, reserve 80. Participates in cooperation.",{reserve:'80',workspace:'2',importanceA:'1',importanceB:'0.1',history:'history'}),
+ preset("second","Second-goal focused","First goal 0.1, second goal 1; workspace 8, reserve 20. Witnesses cooperation.",{reserve:'20',workspace:'8',importanceA:'0.1',importanceB:'1',history:'witness'}),
+ preset("breach","Prior breach","Control characteristics; personally experiences cooperation and then a breach before the choice.",{reserve:'10',workspace:'5',importanceA:'1',importanceB:'1',history:'breach'})
+]);
+export function profileFor(s:Setup){
+ if(Object.keys(validateSetup(s)).length)return undefined;
+ return profiles.find(p=>s.history===p.settings.history&&s.reportsVisible===p.settings.reportsVisible
+  &&(['reserve','workspace','importanceA','importanceB']as const).every(k=>decimal(s[k]).equals(decimal(p.settings[k])))
+  &&Object.keys(p.settings.profile).every(k=>parseProfileNumber(s.profile[k]).equals(parseProfileNumber(p.settings.profile[k]))));
+}
 export const presetName=(s:Setup)=>profileFor(s)?.label??'Custom character';
 export function selectProfile(s:Setup,id:string):Setup{
  const profile=profiles.find(p=>p.id===id);if(!profile)throw Error('Unknown character preset.');
- return freezeSetup({...s,...profile.settings,profile:defaultProfile});
+ return freezeSetup({...s,...profile.settings});
 }
 export const fields:readonly {key:NumericField;label:string;max:number;step:string;hint:string}[]=[
  {key:'reserve',label:'Starting body reserve',max:100,step:'1',hint:'Reserve units at the start; maximum comes from the profile’s reserve capacity.'},
