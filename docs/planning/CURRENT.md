@@ -5,7 +5,7 @@ Production063bdd726b79bf751d5606ef90334f5343e5854c is unchanged.
 [Final acceptance](ASSEMBLED_CHARACTER_M570_RESULT.md);
 [reconciliation](ASSEMBLED_CHARACTER_RECONCILIATION.md);
 [work order](ASSEMBLED_CHARACTER_WORK_ORDER.md).
-| Research obligations | **1 active / 17 conditional / 0 unowned** |
+| Research obligations | **0 active / 18 conditional / 0 unowned** |
 
 M568 closes structural admission with two non-presets,13 renamed identities,
 full22-instant repeat/restore and nine specific rejection reasons.
@@ -17,8 +17,9 @@ Original controls, failed comparisons, historical versions and debt triggers rem
 ## Limits and next work
 One holder, declared finite configuration domains and controlled perceived peers.
 No unlimited-domain or autonomous multi-character claim.
-Owner2026-12-09 permits condition9 with RO-C3-009 ACTIVE; whole-biography
-qualification and identity reduction remain blocked. No obligation is closed here.
+Owner2026-12-10 returns RO-C3-009 to CONDITIONAL: [M571 amendment](ASSEMBLED_CHARACTER_M571_RESULT.md).
+Current blockers resolved; broader whole-biography and identity-reduction limits
+remain. No obligation is closed; historical acceptance/rulings are preserved.
 UI, Campaign4, publishing and reductions require separate authorization.
 No active implementation milestone or validation job remains.
 Further work starts with a newly authorized bounded card; do not resume old TODOs.
