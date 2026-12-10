@@ -1,41 +1,55 @@
-# Current work — UI5 dropdowns and comparison preparation accepted
-Owner2026-12-10 authorizes independent character/situation dropdowns before optimization.
-[UI plan](CHARACTER_UI_PLAN.md); [UI5 result](CHARACTER_UI5_RESULT.md);
-[checks](CHARACTER_UI5_CHECKS.txt). Before-code card8b13e218d.
-Full engine0.186/16044de73 unchanged;21 members/15 families/132 clauses/nine conditions.
-Obligations0 active/18 conditional/0 unowned; RO009 remains conditional.
+# Current work — UI6 character profile editor
+Owner2026-12-10 requests broader editable behavioral inputs, including biological responses.
+Before-code bounded package: full architecture input map plus admitted profile controls.
+Full accepted engine0.186/16044de73 stays unchanged; UI5 at9b7fda412 retained.
 
-## What works
-One page: character and situation dropdowns, editable settings, History/Knowledge,
-pin A/run B, exact probability/reason/knowledge differences and versioned local saves.
-Five profiles: Control, Observer, First-goal focused, Second-goal focused, Prior breach.
-Three situations: mixed, favorable and unfavorable person evidence before the same tasks.
-Character changes preserve situation; situation changes preserve character settings.
-Custom edits are labelled; recorded runs/pins stay immutable.
-Full engine identity and scene adapter version are stored; legacy v1 files migrate.
-Optimized implementation is unavailable until a real successor is built.
-Comparison shows settlement time and save size, not a speedup qualification.
-Imported runs do not acquire misleading original timing. Shared dice remain unavailable.
+## Capabilities
+1. Searchable Character Profile dialog, grouped in human terms, with exact input,
+   validation, defaults and provenance; existing quick controls remain.
+2. Map available biological/response, sleep/regulation, memory/attention, development,
+   motivation and task/action settings into the same public model/run admission.
+3. Persist exact profile values in version3 experiments, migrate v1/v2 defaults,
+   freeze submitted profiles and disclose every profile difference in A/B.
 
-## Evidence and closure
-All profiles/situations reach live decisions; probabilities vary without seed search.
-Mixed Control47/72, Observer25/72, First-focused1, Second-focused3/16, Breach1/8.
-Favorable/unfavorable person estimates1/1 and0/1; denied evidence remains unknown.
-Nondefault public restore/repeat and exact continuation pass; old source bytes preserved.
-Seven intended tests pass; types/build/boundaries pass. Browser dropdowns, custom edits,
-keyboard, A/B and390px layout pass; console errors/warnings0.
-Historical fixture auto-tests caused one600s timeout; four intended tests had passed.
-A narrowed invocation skipped all tests due quoting (not a pass); direct argv then
-passed the three outstanding assertions. All attempts retained, no native rerun.
-11 production/test files; two small evidence/result files; verification below1800s.
-No further UI5 checks needed absent new failure/change.
+## Scope and boundaries
+Reference North Star7–18/27 and Architecture4–5; contracts govern exact domains.
+Add existing body capacity/drain/grid/deficit threshold/sensor bias and attention slots;
+stress baseline/decay/initial level; sleep accumulation/recovery/night drive/threshold/
+resolution/clearance/motor capacity/initial debt/phase/arousal; reward baseline/decay/
+dose/resolution (initial reward follows baseline); episodic budgets, recall delay/slots,
+encoding and association capacities; practice development phase/impairment/difficulty;
+concern gain/motive pressure; task criteria/windows and action reserve amounts/delays.
+Task/action quantities are explicitly scenario/physical settings, not personality.
+No authored learned beliefs, skill, values, identity or relationship records.
+Keep alternate laws, RNG, accepted calibration constants and engine owners unchanged.
+Record missing/fixed controls, including regulatory satiation gain/recovery, in the
+existing UI plan and visible editor coverage notes. No fake effect or silent substitution.
+Current short social scene does not exercise sleep/reward sensing; display this limitation.
+Default source/input bytes must stay identical; customized runs are experiments,
+not a new qualification of every legal configuration.
+Changing body capacity must validate reserve/grid/threshold/goal/action constraints.
+No catalog, new runtime factory, automatic source copying or optimization.
 
-## Remaining comparison direction
-These profiles expose capacities/priorities/body and perceived experience, not the
-complete personality cloud. Situations vary evidence, not the whole task world.
-Next bounded work can add admitted richer biographies and genuinely different situations,
-then a compact character-by-situation summary reusing these records.
-Full versus optimized execution awaits the real optimized implementation and its
-semantic comparison contract; internal byte changes alone need not mean behavior changes.
-UI agreement alone never replaces accepted corpus/invariant obligations.
-Optimization stays separately scoped after the comparison UI, per owner direction.
+## Files and limits
+At most12 production/test files: new profile.ts/Profile.tsx; setup/scenario/Editor/App/
+archive/Comparison/styles; new characterUiProfile test; archive/selections tests.
+At most3 capabilities;20 evidence files/5MiB; one compact result and check log.
+One validation job,600s/command,1800s cumulative including failure/browser time.
+Prospectively split if budget/file count requires; do not drop requested domains.
+
+## Predeclared checks and done
+Exact default source/input preservation (read product asset, no historical test imports).
+Every field domain/cross-field rejection; legacy migrations and unknown fields rejected.
+Public prepare/create with a combined nondefault profile; original vs modified body
+evidence and response comparisons use actual state/outputs, no guessed final-choice gate.
+Separate action reserve effect comparison; unchanged profile repeat/public restore and
+exact continuation; original knowledge privacy/learned-state admission untouched.
+Live operands asserted before behavioral comparisons; no seed/law/contrast search.
+Affected UI archive/session tests; types/build/boundaries; staged Git-size.
+One browser pass: open/search/edit/reset/close/keyboard, recorded-vs-draft and A/B,
+narrow layout. Avoid full corpus replay because engine/control/source assets unchanged.
+Done when mapped settings affect admitted inputs, useful real response differences are
+shown, defaults reproduce UI5, archives restore, and controls remain usable.
+Full architectural coverage map includes the unexposed boundaries; not all North Star
+candidates are declared implemented merely by appearing in the editor.
+
