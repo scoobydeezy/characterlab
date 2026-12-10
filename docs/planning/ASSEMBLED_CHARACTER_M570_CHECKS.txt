@@ -1,0 +1,89 @@
+M570 documentation-only final acceptance. Budget1800s/600s; no new simulation.
+Formatting guards rejected over-budget drafts before writes:68539,67141,66055 CRLF bytes. Shortened repeated routing/proof prose; original rows/evidence/limits retained.
+
+COMMAND node scripts/check-reference-boundary.mjs
+Reference boundary check passed.
+
+EXIT 0; 4.091s
+
+COMMAND node scripts/check-research-obligations.mjs
+PASS: research obligation references and dispositions {"active":1,"conditional":17,"closed":4,"unowned":0,"verdicts":103,"reports":4589}
+
+EXIT 0; 3.561s
+
+COMMAND node --input-type=module --eval import fs from 'node:fs';import assert from 'node:assert/strict';import {execFileSync} from 'node:child_process';
+const git=(...a)=>execFileSync('git',a,{encoding:'utf8'}).trim();
+const pin='063bdd726b79bf751d5606ef90334f5343e5854c', d='docs/planning/';
+assert.equal(git('diff','--name-only',pin,'--','src',':(exclude)src/test','docs/formal','package.json','package-lock.json'),'');
+assert.equal(git('diff','--name-only','ba01cdc53','--',d+'ASSEMBLED_CHARACTER_BASELINE.json',d+'RESEARCH_OBLIGATIONS.json',d+'ASSEMBLED_CHARACTER_WORK_ORDER.md','src','reference','evidence-archives'),'');
+const baseline=JSON.parse(fs.readFileSync(d+'ASSEMBLED_CHARACTER_BASELINE.json'));
+const reg=fs.readFileSync(d+'ASSEMBLED_CHARACTER_RECONCILIATION.md','utf8');
+const corpus=reg.split(/\r?\n/).filter(s=>/^\| (ACCEPTED|EQUIVALENT) \(final0\.186\) \| C-/.test(s));
+const families=reg.split(/\r?\n/).filter(s=>/^\| ACCEPTED \(final0\.186\) \| F-/.test(s));
+assert.equal(corpus.length,21);assert.equal(families.length,15);
+assert.equal(corpus.filter(s=>s.startsWith('| EQUIVALENT')).length,6);
+assert.equal(baseline.families.reduce((n,f)=>n+f.clauseIds.length,0),132);
+for(const f of baseline.families) assert.equal(families.filter(s=>s.includes('| F-'+f.id+' — ')).length,1);
+assert(!reg.includes('| UNRESOLVED'));
+for(const id of ['O6','R3','U1','U2','U3','U4']){const rows=reg.split('\n').filter(s=>s.includes('| '+id+' — '));assert.equal(rows.length,1);assert.match(rows[0],/resolved final0\.186|RESOLVED \(final0\.186\)/);}
+const evidence=n=>JSON.parse(fs.readFileSync(d+'ASSEMBLED_CHARACTER_M'+n+'_EVIDENCE.json'));
+const e568=evidence(568);assert(e568.interval.pass&&e568.renamed.pass);assert.equal(Object.keys(e568.negative.rejected).length,9);assert.equal(e568.negative.accessorCalls,0);
+const e569=evidence(569);assert.equal(e569.results.length,2);assert.deepEqual(e569.results.reduce((a,r)=>{for(const k of Object.keys(a))a[k]+=r.counts[k];return a;},{raw:0,considerations:0,compilation:0,joined:0}),{raw:364,considerations:256,compilation:8,joined:72});
+const e565=evidence(565);assert(e565.accepted);assert.deepEqual(e565.unresolved,[]);
+const limits=[['AGENTS.md',120], [d+'CURRENT.md',80], [d+'ASSEMBLED_CHARACTER_WORK_ORDER.md',250],[d+'ASSEMBLED_CHARACTER_RECONCILIATION.md',250]];
+const sizes=limits.map(([p,cap])=>{const t=fs.readFileSync(p,'utf8'),lines=t.trimEnd().split(/\r?\n/).length;assert(lines<=cap);const CRLFBytes=Buffer.byteLength(t.replace(/\r\n/g,'\n').replace(/\n/g,'\r\n'));if(p.includes('RECONCILIATION'))assert(CRLFBytes<=65536);return{path:p,lines,CRLFBytes};});
+const intended=['AGENTS.md',d+'CURRENT.md',d+'ASSEMBLED_CHARACTER_RECONCILIATION.md',d+'ASSEMBLED_CHARACTER_M570_RESULT.md',d+'ASSEMBLED_CHARACTER_M570_CHECKS.txt'].sort();
+const changed=[...git('diff','--name-only').split('\n').filter(Boolean),...git('ls-files','--others','--exclude-standard').split('\n').filter(Boolean)].sort();assert.deepEqual(changed,intended);
+const fresh=intended.filter(p=>p.includes('M570'));assert(fresh.length<=20);assert(fresh.reduce((n,p)=>n+fs.statSync(p).size,0)<5*1024*1024);
+assert.equal(git('diff','--check'),'');
+console.log(JSON.stringify({PASS:true,productionPreserved:pin,baselineAndObligationsPreserved:true,corpus:corpus.length,families:families.length,clauses:132,sixDispositions:'resolved',files:changed,sizes},null,2));
+warning: in the working copy of 'docs/planning/ASSEMBLED_CHARACTER_RECONCILIATION.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/planning/CURRENT.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/planning/ASSEMBLED_CHARACTER_RECONCILIATION.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/planning/CURRENT.md', LF will be replaced by CRLF the next time Git touches it
+{
+  "PASS": true,
+  "productionPreserved": "063bdd726b79bf751d5606ef90334f5343e5854c",
+  "baselineAndObligationsPreserved": true,
+  "corpus": 21,
+  "families": 15,
+  "clauses": 132,
+  "sixDispositions": "resolved",
+  "files": [
+    "AGENTS.md",
+    "docs/planning/ASSEMBLED_CHARACTER_M570_CHECKS.txt",
+    "docs/planning/ASSEMBLED_CHARACTER_M570_RESULT.md",
+    "docs/planning/ASSEMBLED_CHARACTER_RECONCILIATION.md",
+    "docs/planning/CURRENT.md"
+  ],
+  "sizes": [
+    {
+      "path": "AGENTS.md",
+      "lines": 120,
+      "CRLFBytes": 8473
+    },
+    {
+      "path": "docs/planning/CURRENT.md",
+      "lines": 24,
+      "CRLFBytes": 1507
+    },
+    {
+      "path": "docs/planning/ASSEMBLED_CHARACTER_WORK_ORDER.md",
+      "lines": 250,
+      "CRLFBytes": 26656
+    },
+    {
+      "path": "docs/planning/ASSEMBLED_CHARACTER_RECONCILIATION.md",
+      "lines": 247,
+      "CRLFBytes": 65480
+    }
+  ]
+}
+
+EXIT 0; 0.583s
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+Staged diff check PASS; npm run check:git-size PASS; 0.839s. Prior logged checks8.235s; package below1800s, all commands below600s.

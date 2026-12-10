@@ -4,9 +4,9 @@
 Read [CURRENT.md](docs/planning/CURRENT.md), then
 [ASSEMBLED_CHARACTER_WORK_ORDER.md](docs/planning/ASSEMBLED_CHARACTER_WORK_ORDER.md).
 The active direction is assembly of one continuing character.
-Workbench/UI development and Campaign 4 are stopped pending assembly acceptance.
+Workbench/UI development and Campaign 4 remain stopped; acceptance alone does not authorize them.
 This is the assembly checkout, based on
-`788e1a89ce44ffe9f8c2b56d9078ee1b6b44d535`. M149 maps the pinned SOCIAL integration gate on0.111;18 members mapped, full families/assembly open. Follow CURRENT.md; no unrelated breadth, UI or autonomous peer work.
+`788e1a89ce44ffe9f8c2b56d9078ee1b6b44d535`. M570 accepts the bounded assembled character on0.186:21 members/15 families/132 clauses/all nine conditions. Follow CURRENT.md for limits and any next authorized work.
 Do not execute historical TODOs, resume old audits, or retain/revisit browser tabs.
 Old instructions/evidence remain on tag `archive/workbench-stopped-2026-10-25`.
 ## Authority
