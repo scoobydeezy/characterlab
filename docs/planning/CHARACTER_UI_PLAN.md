@@ -4,7 +4,8 @@ Create one page for configuring a character, running a short situation, reading 
 history and inspecting what it knows. Compare two setups without changing the
 simulation's psychology or fragmenting the character into behavioral screens.
 
-Status: UI1–4 delivered2026-12-10; all six declared v1 workflows accepted.
+Status: UI1–6 delivered2026-12-10; all six declared v1 workflows accepted, with
+independent selectors and the whole-character profile extension. See UI6 results below.
 See [UI4 result](CHARACTER_UI4_RESULT.md). Download/reopen passed after the owner clarified the permission wait. Owner2026-12-10 adds independent character/situation dropdowns and comparison preparation before optimization.
 Baseline: merged main16044de73, assembled rules/registry0.186; [acceptance](ASSEMBLED_CHARACTER_M570_RESULT.md)
 and [RO009 amendment](ASSEMBLED_CHARACTER_M571_RESULT.md). All21/15/132 and nine

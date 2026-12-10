@@ -38,7 +38,8 @@ explicit opener focus and actual implementation labels now pass after rebuilding
 Search Escape first clears nonempty search, then closes the dialog, as native search does.
 Vite reports large chunks; optimization remains the separate owner-requested later step.
 
-A historical UI2 source-correspondence test still assumes defaultSetup means0.186.
-The product/reference bytes are correct; a one-file compatibility package will pin
-that historical test to FULL_IMPLEMENTATION before this task is handed back.
+A historical UI2 source-correspondence test assumed defaultSetup means0.186.
+UI6d pinned that historical test to FULL_IMPLEMENTATION. Both original tests pass
+(73.17s, including69.89s dependency collection); five unrelated imported historical
+tests were excluded. All original source/input byte assertions remain. Type check passes.
 No additional model breadth is required for this repair.
