@@ -1,3 +1,4 @@
+import {compileRegulatoryProfile,regulatoryAnchor,regulatoryValue,regulatoryImpulse,REGULATORY_PROFILE} from './regulatoryProfile';
 import {simInstant} from '../substrate/time';
 /** assembled-regulatory-stress/0.1: one BODY_OWNER leaf; no scheduler or cognition. */
 import {list,text,signed,unsigned as u,type CanonicalValue} from '../substrate/canonicalEncoding';
@@ -19,14 +20,14 @@ export const STRESS='assembled-regulatory-stress/0.1';
 export const STRESS_QUEUE=bodyId(1001,'event/assembled-stress-queue'),STRESS_APPLY=bodyId(1001,'event/assembled-stress-apply');
 const fail=(s:string):never=>{throw new SchedulerContractError('INPUT_NOT_ADMITTED','regulatory stress: '+s);};
 const time=(v:CanonicalValue)=>{if(typeof v==='boolean'||v.kind!=='signed'||v.value<0n||v.value>1000001n)fail('time');return (v as {value:bigint}).value;};
-export function compileStress(value:CanonicalValue){
- const a=items(value,'list');if(a.length!==4||txt(a[0])!==STRESS||typeof a[1]!=='boolean')fail('declaration');
+export function compileStress(value:CanonicalValue,allowProfile=false){
+ const regulation=compileRegulatoryProfile(value,allowProfile);const a=items(regulation.declaration,'list');if(a.length!==4||txt(a[0])!==STRESS||typeof a[1]!=='boolean')fail('declaration');
  const baseline=uint(a[2]),decay=uint(a[3]);if(baseline>1000n||decay>1000n)fail('parameter domain');
- return Object.freeze({enabled:a[1] as boolean,baseline:Number(baseline),decay:Number(decay)});
+ return Object.freeze({profile:regulation.profile,enabled:a[1] as boolean,baseline:Number(baseline),decay:Number(decay)});
 }
 export type StressDeclaration=ReturnType<typeof compileStress>;
 export const stressPath=(C:CanonicalValue):StatePath=>({rootStateTypeId:455n,fieldId:2n,selectors:[{kind:'mapKey',key:C}]});
-export function stressAnchor(value:CanonicalValue){const a=items(value,'list');if(a.length!==3||txt(a[0])!==STRESS)fail('anchor');const at=time(a[1]),level=uint(a[2]);if(level>1000n)fail('level');return {at,level:Number(level)};}
+export function stressAnchor(value:CanonicalValue){const r=regulatoryAnchor(value),a=items(r.original,'list');if(a.length!==3||txt(a[0])!==STRESS)fail('anchor');const at=time(a[1]),level=uint(a[2]);if(level>1000n)fail('level');return {at,level:Number(level),...(r.profiled?{satiation:r.satiation}:{})};}
 export const stressValue=(at:bigint,level:number)=>list([text(STRESS),signed(at),u(level)]);
 function step(level:number,d:StressDeclaration,dose:number,phase:'elapsed'|'consequence'){
  const c=defaultConstitution();c.channels.stress.baseline=d.baseline;c.channels.stress.decay=d.decay;
@@ -34,7 +35,18 @@ function step(level:number,d:StressDeclaration,dose:number,phase:'elapsed'|'cons
  if(dose)input.stimuli.push({channel:'stress',exposure:'appraised-threat',dose,direction:1});
  return advanceBiology(s,c,input,'Full',phase).state.channels.stress.level;
 }
-export function stressTransition(prior:CanonicalValue,at:bigint,uncontrolled:Q|undefined,d:StressDeclaration){
+export function stressTransition(prior:CanonicalValue,at:bigint,uncontrolled:Q|undefined,d:StressDeclaration):{value:CanonicalValue;threat:bigint|undefined;dose:bigint;quant:CanonicalValue[];terms:CanonicalValue[]}{
+ if(d.profile){
+  const a=regulatoryAnchor(prior);if(!a.profiled)fail('profile anchor');
+  if(uncontrolled&&(uncontrolled.compare(Q.of(0n))<0||uncontrolled.compare(Q.of(1n))>0))fail('threat domain');
+  const base=stressTransition(a.original,at,undefined,{...d,profile:undefined}),old=stressAnchor(a.original),quant=[...base.quant];
+  const quantize=(n:bigint,den:bigint)=>{const r=roundEven(n,den);quant.push(list([text('ties-even'),signed(n),u(den),signed(r)]));return r;};
+  const threat=uncontrolled?quantize(uncontrolled.numerator*1000n,uncontrolled.denominator):undefined;
+  const dose=threat!==undefined&&d.enabled?quantize(threat,2n):0n;
+  const result=regulatoryImpulse(a.satiation,at-old.at,stressAnchor(base.value).level,Number(dose),d.profile);
+  return {value:regulatoryValue(stressValue(at,result.level),result.satiation),threat,dose,quant:[...quant,...result.quant],terms:[...base.terms,...result.terms]};
+ }
+ if(regulatoryAnchor(prior).profiled)fail('legacy profile anchor');
  const anchor=stressAnchor(prior);if(at<anchor.at||at>1000001n)fail('nonmonotone application');
  if(uncontrolled&&(uncontrolled.compare(Q.of(0n))<0||uncontrolled.compare(Q.of(1n))>0))fail('threat domain');
  const quant:CanonicalValue[]=[],terms:CanonicalValue[]=[];let level=anchor.level;
@@ -95,7 +107,7 @@ export function createStressExecution(d:StressDeclaration,C:CanonicalValue,state
     outputs=[stressReport(e.payload,prior!,result,at)];
    }
    const bound=bind(e,emissions);
-   return {nextState,outputs,emittedEvents:emissions,traceContributions:[],traceFactory(children:readonly ScheduledEvent[]){bound(children);return [traceRecordValue({traceSchemaVersion:'trace/0.2-candidate',modelIdentity:model,runIdentity:run,event:e,seamId:bodyId(1036,'seam/assembled-regulatory-stress'),seamVersion:STRESS,recordKind:e.eventTypeId,subjectIds:[id(C)],sourceRecordIds:[],registeredReadDomain:queue?[]:[p],actualReadRecords:reads,inputProjection:e.payload,outputProjection:list(outputs),randomDrawRecords:[],quantizationOperations:quant,statePatch:patch,structuralMutationDiffs:diffs,emittedEvents:children,invariantResults:[]})];}};
+   return {nextState,outputs,emittedEvents:emissions,traceContributions:[],traceFactory(children:readonly ScheduledEvent[]){bound(children);return [traceRecordValue({traceSchemaVersion:'trace/0.2-candidate',modelIdentity:model,runIdentity:run,event:e,seamId:bodyId(1036,'seam/assembled-regulatory-stress'),seamVersion:d.profile?REGULATORY_PROFILE:STRESS,recordKind:e.eventTypeId,subjectIds:[id(C)],sourceRecordIds:[],registeredReadDomain:queue?[]:[p],actualReadRecords:reads,inputProjection:e.payload,outputProjection:list(outputs),randomDrawRecords:[],quantizationOperations:quant,statePatch:patch,structuralMutationDiffs:diffs,emittedEvents:children,invariantResults:[]})];}};
   },
   prepareCommit(){if(!active||unbound||[...pending.values()].some(e=>e.dueAt<=at))fail('unfinished instant');},
   commit(){if(!active)fail('commit outside instant');committed=new Map(pending);},

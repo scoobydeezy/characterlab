@@ -15,15 +15,15 @@ import {validateEncoding} from './encoding';
 import type {compileCampaign2StateModel} from '../campaign2/stateModel';
 export const ASSOCIATION='assembled-learned-association/0.1',LEARNED_MEMORY_VERSION='assembled-character-affect-memory/0.4-candidate';
 export const ASSOCIATION_OWNER=typedIdentifier(1025,text('authority/assembled-association'));
-export interface AssociationSettings {nodes:number;edges:number}
+export interface AssociationSettings {nodes:number;edges:number;eta?:Q;lambda?:Q}
 const fail=(s:string):never=>invalidModel('learned association: '+s);
 const require=(ok:unknown,s:string)=>{if(!ok)fail(s);};
 const eq=(a:CanonicalValue,b:CanonicalValue)=>key(a)===key(b);
 const pattern=(p:StatePath)=>({...p,selectors:p.selectors.map(selector=>({kind:'exact' as const,selector}))});
 export const associationPath=(C:CanonicalValue):StatePath=>({rootStateTypeId:631n,fieldId:1n,selectors:[{kind:'mapKey',key:C}]});
-export function compileAssociation(v:CanonicalValue):AssociationSettings{
- const a=items(v,'list');require(a.length===6&&txt(a[0])===ASSOCIATION&&uint(a[1])===1000n&&readQ(a[2]).equals(Q.of(1n))&&readQ(a[3]).equals(Q.of(1n)),'fixed calibration');
- const nodes=Number(uint(a[4])),edges=Number(uint(a[5]));require(nodes<=30&&edges<=nodes*(nodes-1),'capacity');return {nodes,edges};
+export function compileAssociation(v:CanonicalValue,configurable=false):AssociationSettings{
+ const a=items(v,'list');require(a.length===6&&txt(a[0])===ASSOCIATION&&uint(a[1])===1000n&&(configurable?readQ(a[2]).compare(Q.of(0n))>=0&&readQ(a[3]).compare(Q.of(0n))>=0:readQ(a[2]).equals(Q.of(1n))&&readQ(a[3]).equals(Q.of(1n))),'fixed calibration');
+ const nodes=Number(uint(a[4])),edges=Number(uint(a[5]));require(nodes<=30&&edges<=nodes*(nodes-1),'capacity');return {nodes,edges,...(configurable?{eta:readQ(a[2]),lambda:readQ(a[3])}:{})};
 }
 export function observedAssociationKey(v:CanonicalValue){const r=restorePerceptualReferentId(v);require(r.observerId===txt(BODY_OBSERVER.payload),'foreign observer');return v;}
 export function focalAssociationCue(full:CanonicalValue,wideRoles=false){
@@ -50,7 +50,7 @@ export function readAssociation(state:AuthoritativeState,model:ReturnType<typeof
 export function prepareAssociation(state:AuthoritativeState,model:ReturnType<typeof compileCampaign2StateModel>,C:CanonicalValue,settings:AssociationSettings,episode:CanonicalValue,now:bigint){
  const a=items(episode,'list');require(a.length===8&&txt(a[0])==='assembled-social-episode/0.1'&&eq(a[5],{kind:'signed',value:now}),'actual social formation');
  const units=associationUnits(a[6],a[3]),prior=readAssociation(state,model,C,settings),index=canonicalOperationKeyIndex([...prior.graph.keys,...units.map(x=>x.key)]);
- const next=settleEventAssociation({prior:{...prior.graph,keys:prior.graph.keys.map(index.label)},now,formation:units.map(x=>({key:index.label(x.key),strength:x.strength})),calibration:{scale:1000n,eta:Q.of(1n),lambda:Q.of(1n)},capacity:settings});
+ const next=settleEventAssociation({prior:{...prior.graph,keys:prior.graph.keys.map(index.label)},now,formation:units.map(x=>({key:index.label(x.key),strength:x.strength})),calibration:{scale:1000n,eta:settings.eta??Q.of(1n),lambda:settings.lambda??Q.of(1n)},capacity:settings});
  const value=list([text(ASSOCIATION),list(next.keys.map(index.original)),list(next.weights.map(row=>list(row.map(qValue)))),u(next.lastUpdatedAt)]);
  associationGraph(value,settings);
  const patch:StatePatch={operations:[{kind:'set',path:prior.path,expected:prior.prior.presence?{presence:true,value:prior.prior.value!}:{presence:false},newValue:value}]};
