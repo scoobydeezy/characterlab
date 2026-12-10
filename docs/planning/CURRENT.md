@@ -1,34 +1,18 @@
-# Current work — UI6b final profile wiring and review
-Owner2026-12-10 authorizes meaningful configurable inputs, including model extensions.
-UI6a and UI6c model packages pass; see their compact results and formal profile v1.
-UI6b candidate74-field native/archive checks passed; final fields/review remain.
+# Current work — UI6d historical source-test compatibility
+UI6b is complete:85 profile controls, public run/archive/continuation and browser
+checks pass. See CHARACTER_UI6B_RESULT.md; UI6a/UI6c hold model-extension evidence.
 | Research obligations | **0 active / 18 conditional / 0 unowned** |
 
-## Active bounded package (resuming original UI6b)
-Deliver searchable grouped profile, exact value/default controls, safe drafts,
-model/version-aware immutable archives and complete A/B input differences.
-Original twelve production/test files unchanged. Incorporate six new learning fields,
-two already-admitted ADAPT capacity bounds, threat severity and two evidence-reason
-weights found in the audit. Final85 fields; no new source factory or UI screen set.
-The two capacity fields bind existing nested registry domains; no new kinetics.
-Keep knowledge/biography as actual evidence, not editable fabricated learned state.
-
-## Final checks and limits
-Legacy0.186 default source/input bytes must match the product asset. Its47/72
-reference probability remains. Candidate profile uses0.187 with all coefficients
-in model identity, and validates every domain/cross-field constraint.
-Current source disables physical execution: the positive effect comparison enables
-ordinary execution and outcome observation in both the editor and native test.
-Actual reserve30, unchanged-profile archive restore/continuation required.
-Include configured learning, capacity and reason values in the final native archive.
-The existing regulatory positive and learning-owner checks remain their evidence;
-no repeat of those unchanged comparisons or full corpus/browser qualification.
-Run relevant UI tests/types/build; one final keyboard/search/reset/invalid-draft/
-recorded-vs-draft/A/B/narrow-layout browser pass. Git-size before commit.
-600s/check,1800s total UI6b verification including prior failed35s and passed72s;
-20 evidence files/5MiB. One validation job. One compact UI6b result.
-Finish the architecture input audit/dispositions in CHARACTER_UI_PLAN.md.
-Done when all85 settings are discoverable, valid changes reach the public character,
-archives continue exactly and comparison preserves old inputs.
-No claim that all North Star candidate mechanisms or all world content now exist.
-Optimization remains after completed UI. No more audit expansion in this package.
+## Active bounded package (before code)
+The historical UI2 source test equates defaultSetup with the accepted0.186 control.
+UI6 intentionally defaults the page to configurable0.187; pin that historical
+comparison explicitly to FULL_IMPLEMENTATION, retaining every original byte assertion.
+One file: src/test/characterUiSource.test.ts. No production or fixture changes.
+Run only the two source-correspondence tests from that file (its fixture import
+registers unrelated historical tests; exclude those by exact UI1/UI2 name filter).
+Run type check and git-size.600s/check,600s total; no new evidence blobs.
+Done when both accepted source adapters still match historical sources/inputs exactly.
+This prospective package keeps UI6b within its twelve-file limit. Record the compact
+compatibility outcome in the existing UI6b result; no new audit document.
+Full current-version parameter-family qualification is not claimed by these UI checks.
+Optimization remains after UI; no reductions authorized here.

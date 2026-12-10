@@ -15,7 +15,7 @@ export function Editor({draft,onChange,pending,onOpenProfile}:{draft:Setup;onCha
     {situations.map(s=><option key={s.id} value={s.id}>{s.label}</option>)}
    </select><p className="field-hint">{situations.find(s=>s.id===draft.situation)?.description}</p>
   </div>
-  <button className="secondary profile-open" onClick={onOpenProfile}>Open character profile <span>{changedProfile(draft.profile).length} edits</span></button>
+  <button id="open-character-profile" className="secondary profile-open" onClick={onOpenProfile}>Open character profile <span>{changedProfile(draft.profile).length} edits</span></button>
   {errors.profile&&<p className="field-error" role="alert">{errors.profile}</p>}
   <details className="profile-details"><summary>Edit character settings</summary>
   <label htmlFor="experience">Preparation history</label><select id="experience" value={draft.history} onChange={e=>onChange({...draft,history:e.target.value as Setup['history']})}>

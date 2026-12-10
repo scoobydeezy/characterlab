@@ -1,3 +1,4 @@
+import {LEARNING_PROFILE} from '../assembled/formation';
 import image from './scenario.json';
 import {REGULATORY_PROFILE,regulatoryValue} from '../assembled/regulatoryProfile';
 import {MEMORY_PROFILE} from '../assembled/affectMemory';
@@ -8,13 +9,14 @@ import {AuthoritativeState,restoreAuthoritativeState} from '../substrate/state';
 import {ExactRational as Q} from '../substrate/exactMath';
 
 export type Profile=Readonly<Record<string,string>>;
-type Binding={extended:'stress'|'reward'|'memory';index:number;value:string}|{slot:number;path:number[]}|{initial:number;index:number}|{practice:number}|{action:string;index:number}|{definition:string;type:number;field:number};
+type Binding={learning:number;value:string}|{extended:'stress'|'reward'|'memory';index:number;value:string}|{slot:number;path:number[]}|{initial:number;index:number}|{practice:number}|{action:string;index:number}|{definition:string;type:number;field:number;nested?:{type:number;field:number}};
 type Field={id:string;label:string;group:string;hint:string;kind:'q'|'u'|'i'|'b';min:string;max?:string;positive?:boolean;binding:Binding;default:string};
 export const profileGroups=[
  {name:'Body & needs',hint:'Fuel reserve, depletion and interoception. These are abstract simulation units, not medical measurements.'},
  {name:'Stress & reward',hint:'Regulatory levels and response magnitudes. Reward sensing is not exercised by the current four-instant social situation.'},
  {name:'Sleep & physical readiness',hint:'Starting condition and physiological kinetics. The current situation has no sleep observations; some effects need a situation that supplies them.'},
  {name:'Attention & memory',hint:'Selection, retention and retrieval limits. Lower capacity can leave real evidence unavailable; it does not create replacement beliefs.'},
+ {name:'Appraisal & reasons',hint:'Weights and pressure used by existing appraisal and evidence-based reason paths. A source must be observed before its weight can matter.'},
  {name:'Development & motivation',hint:'Development and practice settings apply to the situation’s practice events. Acquired skill and personality still come from actual experience.'},
  {name:'Action effects',hint:'Physical effects assigned to declared actions in this situation, not general personality traits. Reserve gained is not regulatory satiation gain.'},
  {name:'Task criteria',hint:'Scenario goals and their active windows. Editing these changes what counts as satisfying a task, not what the character already knows.'}
@@ -50,13 +52,14 @@ function format(q:Q){
 const identity=(v:V,name:string)=>typeof v!=='boolean'&&v.kind==='typedIdentifier'&&typeof v.payload!=='boolean'&&v.payload.kind==='text'&&v.payload.value===name;
 function at(v:V,path:number[]):V{for(const i of path)v=items(v,typeof v!=='boolean'&&v.kind==='set'?'set':'list')[i];return v;}
 function original(binding:Binding):V{
+ if('learning'in binding){const q=parseProfileNumber(binding.value);return binding.learning===4?unsigned(q.numerator):rational(q.numerator,q.denominator);}
  if('extended'in binding){const q=parseProfileNumber(binding.value);return binding.extended==='memory'&&binding.index!==4?rational(q.numerator,q.denominator):unsigned(q.numerator);}
  if('slot'in binding)return at(originalSlots[binding.slot],binding.path);
  if('initial'in binding)return items(originalState.entries().find(e=>e.path.rootStateTypeId===455n&&e.path.fieldId===BigInt(binding.initial))!.value,'list')[binding.index];
  if('practice'in binding){const row=originalInputs.map(v=>items(v,'list')).find(a=>identity(a[2],'event/assembled-practice-setting'))!;return items(row[3],'list')[binding.practice];}
  if('action'in binding)return items(items(items(originalSlots[10],'list')[2],'set').find(v=>identity(items(v,'list')[0],binding.action))!,'list')[binding.index];
  const row=items(originalSlots[0],'set').find(v=>typeof v!=='boolean'&&v.kind==='record'&&v.schema.typeId===171n&&identity(f(v,1n),binding.definition))!;
- return f(rec(f(rec(row,171n),4n),BigInt(binding.type)),BigInt(binding.field));
+ const value=f(rec(f(rec(row,171n),4n),BigInt(binding.type)),BigInt(binding.field));return binding.nested?f(rec(value,BigInt(binding.nested.type)),BigInt(binding.nested.field)):value;
 }
 const fields:Field[]=[];
 function add(id:string,label:string,group:string,hint:string,binding:Binding,kind:Field['kind']='u',min='0',max?:string,positive=false){fields.push({id,label,group,hint,binding,kind,min,max,positive,default:scalar(original(binding))});}
@@ -132,8 +135,20 @@ add('bodyAvailable','Body channel available',bio,'Whether the physical body obse
 add('stressEnabled','Appraisal-driven stress',reg,'Allow actual appraised threat to produce a delayed physiological stress impulse.',slot(54,1),'b','0','1');
 add('sleepGate','Sleep control gate',sleep,'Allow sensed readiness to participate in control. A live sleep observation is required.',slot(55,7),'b','0','1');
 add('standingEnabled','Use learned standing in reasons',development,'Permit formed standing to contribute through its existing reason path.',{definition:'definition/task-reason-source',type:436,field:1},'b','0','1');
+for(const [index,id,label,value,hint]of [
+ [0,'practiceRate','Practice learning rate','1/8','Base gain from an eligible practice, multiplied by the developmental curve (4 at stage 0, 1 at stage 4).'],
+ [1,'expectationRate','Expectation learning rate','1/8','Weight of later permitted performance reports, multiplied by development. Maximum 1/4 keeps every stage’s update in range.'],
+ [2,'formationRate','Disposition formation rate','1/4','Rate at which eligible owned choices form standing, multiplied by development. This does not assign a personality directly.'],
+ [3,'interferenceLoss','Skill interference loss','1/4','Competence lost on an admitted interference event before any new practice.'],
+ [4,'disuseInterval','Skill decay interval','4','Instants between periodic losses from disuse.'],
+ [5,'disuseRetention','Skill retained per interval','1/2','Fraction retained at each decay interval: 1 preserves skill, 0 loses it at the first interval.']
+]as const)add(id,label,development,hint,{learning:index,value},index===4?'u':'q',index===4?'1':'0',index===4?'1000000':index===1?'0.25':'1');
+add('toleranceCeiling','Tolerance ceiling',reg,'Capacity of the existing exposure-specific tolerance state; not an initial tolerance value.',{definition:'leaf/tolerance',type:290,field:1,nested:{type:291,field:2}},'u','1','1000000');
+add('exposureCeiling','Accumulated exposure ceiling',reg,'Capacity of the existing accumulated-load state. Its update rules and history remain unchanged.',{definition:'load/fixture-load',type:287,field:2,nested:{type:288,field:2}},'u','1','1000000');
+add('threatSeverity','Threat severity',tasks,'Declared severity of the scenario’s threat; still requires observed likelihood and a live goal.',slot(28,5),'q','0','1');
+items(items(originalSlots[45],'list')[1],'list').forEach((_,i)=>add('evidenceWeight'+i,'Evidence reason '+(i+1)+' weight','Appraisal & reasons','Signed gain for this declared evidence source. The current social scene supplies no reason-reading events.',slot(45,1,i,3),'q','-1','1'));
 export const profileFields:readonly Field[]=fields;
-export const successorFields=fields.filter(f=>'extended'in f.binding||['associationGain','associationDecay'].includes(f.id));
+export const successorFields=fields.filter(f=>'extended'in f.binding||'learning'in f.binding||['associationGain','associationDecay'].includes(f.id));
 export const needsSuccessor=(p:Profile)=>successorFields.some(f=>!parseProfileNumber(p[f.id]).equals(parseProfileNumber(f.default)));
 export const defaultProfile:Profile=Object.freeze(Object.fromEntries(fields.map(f=>[f.id,f.default])));
 export function profileErrors(p:Profile,reserve?:string):Record<string,string>{
@@ -173,14 +188,14 @@ function fieldReplace(v:V,type:number,field:number,next:V):V{const r=rec(v,BigIn
 export function applyProfile(source:{registry:Uint8Array;rulesVersion:string;registrySchemaVersion:string},input:{initialState:Uint8Array;orderedInputs:Uint8Array},p:Profile,configurable=false){
  const slots=[...items(decode(source.registry),'list')],entries=restoreAuthoritativeState(decode(input.initialState)).entries().map(e=>({...e})),inputs=[...items(decode(input.orderedInputs),'list')];
  for(const field of fields){
-  if('extended'in field.binding)continue;
+  if('extended'in field.binding||'learning'in field.binding)continue;
   const q=parseProfileNumber(p[field.id]);if(q.equals(parseProfileNumber(field.default)))continue;
   const value=field.kind==='b'?q.numerator!==0n:field.kind==='q'?rational(q.numerator,q.denominator):field.kind==='i'?signed(q.numerator):unsigned(q.numerator),b=field.binding;
   if('slot'in b)slots[b.slot]=replace(slots[b.slot],b.path,value);
   else if('initial'in b){const e=entries.find(e=>e.path.rootStateTypeId===455n&&e.path.fieldId===BigInt(b.initial))!;e.value=replace(e.value,[b.index],value);}
   else if('practice'in b){for(let i=0;i<inputs.length;i++){const a=[...items(inputs[i],'list')];if(identity(a[2],'event/assembled-practice-setting')){a[3]=replace(a[3],[b.practice],value);inputs[i]=list(a);}}}
   else if('action'in b){const a=[...items(slots[10],'list')];a[2]=set(items(a[2],'set').map(row=>identity(items(row,'list')[0],b.action)?replace(row,[b.index],value):row));slots[10]=list(a);}
-  else if('definition'in b)slots[0]=set(items(slots[0],'set').map(row=>typeof row!=='boolean'&&row.kind==='record'&&row.schema.typeId===171n&&identity(f(row,1n),b.definition)?fieldReplace(row,171,4,fieldReplace(f(row,4n),b.type,b.field,value)):row));
+  else if('definition'in b)slots[0]=set(items(slots[0],'set').map(row=>typeof row!=='boolean'&&row.kind==='record'&&row.schema.typeId===171n&&identity(f(row,1n),b.definition)?fieldReplace(row,171,4,fieldReplace(f(row,4n),b.type,b.field,b.nested?fieldReplace(f(rec(f(row,4n),BigInt(b.type)),BigInt(b.field)),b.nested.type,b.nested.field,value):value)):row));
  }
  // Public S0 requires reward to start at its declared baseline.
  const reward=entries.find(e=>e.path.rootStateTypeId===455n&&e.path.fieldId===4n)!;
@@ -191,6 +206,7 @@ export function applyProfile(source:{registry:Uint8Array;rulesVersion:string;reg
    slots[index]=list([text(REGULATORY_PROFILE),slots[index],list(['Gain','Threshold','SatiationGain','SatiationRecovery'].map(suffix=>unsigned(parseProfileNumber(p[channel+suffix]).numerator)))]);
    const e=entries.find(e=>e.path.rootStateTypeId===455n&&e.path.fieldId===BigInt(field))!;e.value=regulatoryValue(e.value,0);
   }
+  slots[24]=list([text(LEARNING_PROFILE),slots[24],list(['practiceRate','expectationRate','formationRate','interferenceLoss','disuseInterval','disuseRetention'].map((id,i)=>{const q=parseProfileNumber(p[id]);return i===4?unsigned(q.numerator):rational(q.numerator,q.denominator);}))]);
   slots[29]=list([text(MEMORY_PROFILE),slots[29],list(['retrievalSpread','presentationDecay','retrievalBase','retrievalAffect','retrievalExponent'].map((id,i)=>{const q=parseProfileNumber(p[id]);return i===4?unsigned(q.numerator):rational(q.numerator,q.denominator);}))]);
  }
  source.registry=enc(list(slots));input.initialState=enc(new AuthoritativeState(entries).canonicalValue());input.orderedInputs=enc(list(inputs));

@@ -231,3 +231,41 @@ routes the delivered result and next bounded UI step. Keep one plan
 and one compact result per delivered step, with Git carrying revisions.
 UI v1 is accepted; the owner extension above authorizes the next bounded comparison package.
 Do not create continuing audits, catalog versions or unrelated feature prerequisites.
+
+## Configurable-input audit — UI6 (2026-12-10)
+
+Owner authorizes meaningful parameter extensions as part of this UI, before optimization.
+Reviewed North Star sections 7–18/27, Architecture sections 4–5, the mechanism ledger,
+and the actual assembled registry, initial-state admission and consuming owners.
+The delivered profile contains 85 settings in eight human-oriented groups, plus the
+main-page reserve, priorities, workspace, observation access and history (seed remains 0).
+This is a concrete input audit, not a claim that every North Star proposal is implemented.
+
+| Area | Exposed or converted | Deliberate boundary |
+| --- | --- | --- |
+| Body and needs | Reserve capacity/drain, interoceptive bands/bias/permissions, need threshold, action reserve gains/delays, physical execution and outcome observation | Abstract fuel units; no fabricated strength, pain, healing or separate hydration field where that mechanism does not exist |
+| Regulation and sleep | Stress/reward baselines, recovery, response magnitude, sensing, starting stress; sleep debt, recovery, circadian phase, arousal, readiness, clearance and motor competence | Reward starts at its admitted baseline; sleep/reward controls need scenarios supplying their normal evidence |
+| Newly configurable regulation | Stress and reward response gain, response threshold, satiation acquisition and recovery: eight coefficients | Same BODY owner and event ordering; initial satiation zero. Tolerance/sensitization retain their existing ADAPT authority |
+| Adaptation | Existing exposure and tolerance capacity bounds | Not initial acquired tolerance; no duplicate adaptation state or replacement of reference kinetics |
+| Attention and memory | Selection, storage and retrieval capacities; recall delay; association graph capacity | Learned episodes and edges still arise through perception/encoding |
+| Newly configurable memory | Association acquisition/decay; retrieval spread, presentation decay/weight, affect-cue weight, recency exponent: seven coefficients | Preserve existing kernels, reference retention law and exact arithmetic; do not author affect or memories |
+| Development and learning | Development phase, impairment, difficulty; practice, expectation and disposition learning rates; interference loss, disuse interval/retention: six newly configurable coefficients | Preserve adopted development curve. Expectation rate is at most 1/4 because early developmental gain is four; learned skill/standing remain evidence-derived |
+| Appraisal, motivation and decisions | Task concern, motive pressure, threat severity, evidence-source weights, standing permission, task bounds/windows and main-page priorities | Weights do not make unknown factors known. Reference arbitration, dice granularity and alternative-law dispositions remain fixed |
+| Knowledge, identity and relationships | Existing starter histories and evidence situations configure ordinary acquisition; run Knowledge view inspects the result | Rich biography/semantic-content editing needs structured histories, not direct writes to learned state |
+| World/content definitions | Present action effects, task criteria and observation permissions | Materials, items, skill definitions, affordances and reports are structured scenario content. A general content authoring tool is not manufactured as numeric sliders |
+| Personality proposals | Actual developmental, physiological and learning causes are editable | Historical seven-axis personality cloud is not accepted as seven independent causal inputs |
+
+Twenty-one meaningful coefficients previously fixed by the composition are now
+parameters of profile contract v1 and rules/registry 0.187-candidate. Existing numeric
+values remain defaults. UI6a/6c results record real regulatory/learning effects and
+memory kernel comparisons; UI6b verifies the complete editor-to-run/archive path.
+The accepted 0.186 implementation remains selectable and retains original source bytes.
+Parameter exploration is not blanket qualification of every new configuration or a
+replacement for the accepted family receipts.
+
+Every submitted profile is immutable, included in model/run identity and versioned
+archives, and shown in A/B input differences. Draft edits cannot alter a recorded run.
+Domains and cross-field constraints are checked before running; public model admission
+remains authoritative. Settings that the current social situation does not exercise are
+identified in help text. No autonomous-character architecture, subsystem screen set,
+performance reduction or expanded corpus requirement was introduced.

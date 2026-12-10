@@ -75,7 +75,7 @@ it('UI5 all starter profiles and evidence situations run with live decision proj
 },600000);
 
 it('UI6 profile domains, exact binding, migration and detached drafts',()=>{
- expect(profileFields.length).toBe(74);expect(profileErrors(defaultProfile)).toEqual({});
+ expect(profileFields.length).toBe(85);expect(profileErrors(defaultProfile)).toEqual({});
  for(const f of profileFields){
   const below=parseProfileNumber(f.min).subtract(Q.of(1n));
   expect(Object.keys(profileErrors({...defaultProfile,[f.id]:below.numerator+'/'+below.denominator})).length,f.id).toBeGreaterThan(0);
@@ -99,7 +99,7 @@ it('UI6 profile domains, exact binding, migration and detached drafts',()=>{
 it('UI6 configured profile runs, changes physical state and restores every profile value',async()=>{
  const legacy=await recordRun({...defaultSetup,implementation:FULL_IMPLEMENTATION});
  expect(legacy.record.frames.at(-1)!.decisions[0].options.find(o=>o.action==='Make 1 contact')!.probability.exact).toBe('47/72');
- const profile={...defaultProfile,executionPermitted:'1',outcomesPermitted:'1',drain:'0',firstGain:'20',secondGain:'20',waterGain:'20',stressGain:'500',stressSatiationGain:'500',stressSatiationRecovery:'20',rewardSatiationGain:'500',associationGain:'0.5',associationDecay:'0.25',retrievalSpread:'0.25',presentationDecay:'0.5',retrievalBase:'0.8',retrievalAffect:'1.5',retrievalExponent:'2',encodingSlots:'2',concernGain:'0.5',motivePressure:'0.75'};
+ const profile={...defaultProfile,practiceRate:'0.25',expectationRate:'0.25',formationRate:'0.5',interferenceLoss:'0.1',disuseInterval:'2',disuseRetention:'0.75',toleranceCeiling:'20',exposureCeiling:'20',threatSeverity:'0.75',evidenceWeight0:'0.5',evidenceWeight1:'0.25',executionPermitted:'1',outcomesPermitted:'1',drain:'0',firstGain:'20',secondGain:'20',waterGain:'20',stressGain:'500',stressSatiationGain:'500',stressSatiationRecovery:'20',rewardSatiationGain:'500',associationGain:'0.5',associationDecay:'0.25',retrievalSpread:'0.25',presentationDecay:'0.5',retrievalBase:'0.8',retrievalAffect:'1.5',retrievalExponent:'2',encodingSlots:'2',concernGain:'0.5',motivePressure:'0.75'};
  const configured=await recordRun({...defaultSetup,profile});
  expect(configured.record.frames.at(-1)!.decisions).toHaveLength(1);
  const physical=(r:typeof configured)=>{const e=restoreAuthoritativeState(decode(r.run.snapshot().state)).entries().find(e=>e.path.rootStateTypeId===455n&&e.path.fieldId===1n)!;return readQ(field(record(e.value,454n),1n));};
@@ -111,5 +111,5 @@ it('UI6 configured profile runs, changes physical state and restores every profi
  expect(restored.record.save).toBe(configured.record.save);expect(restored.record.frames).toEqual(configured.record.frames);
  expect(await restored.run.settleNextInstant()).toBe(await configured.run.settleNextInstant());
  expect(restored.run.save()).toEqual(configured.run.save());
- console.info('UI6 public profile: 74 values, reference47/72, actual reserve30 vs legacy, v3 restore/continuation exact.');
+ console.info('UI6 public profile: 85 values, reference47/72, actual reserve30 vs legacy, v3 restore/continuation exact.');
 },300000);
