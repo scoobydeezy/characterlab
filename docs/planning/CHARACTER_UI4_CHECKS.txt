@@ -150,3 +150,13 @@ PASS: Git index contains no files at or above50,000,000 bytes.
 EXIT 0; 0.340s
 
 TOTAL 1336.184s /1800s; remaining463.816s. Native/source/build checks PASS; browser file workflow BLOCKED. No third unchanged transfer attempt.
+
+OWNER RETRY2026-12-10: owner identified prior transfer stalls as waiting on permission and explicitly requested retry. Changed external condition supersedes the prior retry stop; no implementation or budget amendment.
+BROWSER FILE WORKFLOW PASS: downloadMedia completed in2.992s, path C:/Users/scoob/Downloads/characterlab-experiment.json. File3373150 bytes, SHA256 bb793e25ccc8e6decad7764eb321f58e83a6baef8e33b6c2e7e5cca301160527. Format characterlab-experiment/1; scene familiar-person-ui/1; current witness, pinned history, both10/5/1+1/visible. Reload cleared prior page state. File chooser reopened downloaded file; public restore finished65.27s and reinstated currentB, pinnedA, history and Knowledge. At4 both beliefs2/3; owned2/0; live probabilities47/72 vs25/72 and exactdelta-11/36. At1 history retained participated-versus-observed difference, both0/1 beliefs; current Knowledge showed only earlier sources. Malformed JSON envelope from CHARACTER_UI4_INVALID_FILE.json rejected with 'Unrecognized or missing experiment fields', preserving run/pin. A second valid-file import was cancelled using Cancel run; prior currentB/pinnedA and comparison unchanged. Console errors/warnings0. No production edits or native/corpus reruns.
+Harness details retained: first completion wait hit the browser's effective15s locator deadline while restore continued normally. A temporary sandbox file was unreadable to browser and was safely rejected; use the preserved workspace invalid envelope instead. Filechooser.setFiles([]) is unsupported, so OS-picker dismissal was not simulated; the app's actual import Cancel control was tested. A final Latest click found the control correctly disabled because cancellation restored latest4; fresh AX confirmed the expected comparison. All included in elapsed budget.
+EXIT 0; 232.412s
+
+Closure Git-size/index-whitespace checks PASS.
+EXIT 0; 1.094s
+
+FINAL UI4 PASS. Cumulative1569.690s /1800s, including prior permission stalls and retry. No further verification.

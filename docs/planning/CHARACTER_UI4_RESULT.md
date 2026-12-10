@@ -1,4 +1,4 @@
-# UI4 — comparison built; browser file acceptance still open
+# UI4 — comparison and local reproduction accepted
 
 The page can pin A, run a changed B, and compare recorded settings, history, person
 knowledge, reason strengths and choice probabilities inside History or Knowledge.
@@ -6,8 +6,8 @@ The first displayed difference is selectable. Editing the draft does not alter A
 
 Complete experiment save/import is implemented, including optional pinned A.
 Native restore, rebuilt history, rejection controls and continuation pass.
-UI4 is NOT fully accepted: browser download/reopen verification is blocked by
-two failed file-transfer tool calls. Do not call the six-workflow UI release done.
+Owner-authorized retry completed the browser file workflow on2026-12-10.
+All six declared UI workflows are accepted. Earlier blocked attempts remain below.
 
 ## Implementation
 
@@ -56,7 +56,7 @@ both comparison views and draft independence. Final readable65.3% versus34.7%
 keeps exact47/72 versus25/72.375px viewport/content360: no page overflow.
 Temporary viewport restored; application console warnings/errors0.
 
-## Retained failures and open gate
+## Retained initial blockers — resolved by owner-authorized retry
 
 The documented download-event orchestration stalled419.955s and reset the tool.
 No saved path was confirmed. A direct button click produced no file in the normal
@@ -64,17 +64,25 @@ Downloads folder. Replaced the synthetic click with a persistent native file lin
 The documented link.downloadMedia call then stalled432.630s and reset the tool;
 again no path was returned. Both requested short timeouts, but the tool exceeded
 them. Both elapsed times are included in the unchanged verification budget.
-Stop transfer retries under the two-attempt rule. These are tool failures, not
-evidence that the application download works or fails in a normal browser.
+Initial disposition: stop transfer retries under the two-attempt rule. The owner
+later explained that these calls were waiting on permission; they did not establish
+an application or transfer-tool defect.
 A short verification-runner rounding error prevented three queued commands from
 launching; flooring its millisecond timeout fixed it. Attempts remain in the log.
 
-Remaining: demonstrate an actual downloaded file, reopen it after clearing/reloading
-the page, and observe restored current B/pinned A/history/knowledge. Also exercise
-file-picker rejection/cancellation in the browser. Native equivalents pass but do
-not replace this gate. Requires working browser file-transfer support or an owner
-manual check; no further unchanged automated retries are authorized by this result.
+The formerly open file gate is now closed. Download succeeded to Downloads,
+then a clean page reload and file reopen restored current witnessB and pinned
+participationA through public verification (65.27s). Earlier history and person
+knowledge remained correct, including instant1 and the instant4 probabilities.
+Malformed input was rejected; cancelling a new import retained both saved runs.
+The picker API rejects empty setFiles, so OS-dialog dismissal was not simulated;
+this acceptance covers the actual app import Cancel control and invalid-file handling.
 No optimization, corpus replay or extra scenario was started.
 
-Verification used1336.184s /1800s, including both transfer stalls; remaining463.816s.
-Git-size passes. Two compact result/log evidence files; no archive blobs committed.
+Initial package used1336.184s /1800s, including both permission stalls;463.816s remained.
+Git-size passes. Three compact result/log/invalid-envelope evidence files; no archive blobs committed.
+
+Downloaded file3373150 bytes; SHA256
+bb793e25ccc8e6decad7764eb321f58e83a6baef8e33b6c2e7e5cca301160527.
+Console errors/warnings0. No implementation changes or native-suite reruns were needed.
+Final cumulative verification1569.690s /1800s, including the retained stalls and retry.
