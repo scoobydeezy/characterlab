@@ -1,37 +1,34 @@
-# Current work — M569 final standing comparison closeout
+# Current work — M570 final assembled-character acceptance
 Full acceptance delegated; production063bdd726b79bf751d5606ef90334f5343e5854c,
 rules/registry0.186 unchanged. Corpus21/21; families15/15; clauses132/132.
 | Research obligations | **1 active / 17 conditional / 0 unowned** |
 
-[M568](ASSEMBLED_CHARACTER_M568_RESULT.md): condition5 on final; two non-presets,
-13 renamed identities, full22-instant repeats/restores; nine specific negatives.
+[M569](ASSEMBLED_CHARACTER_M569_RESULT.md): both nonzero-P LONG saves now have exact
+content/kernel proofs for all364 raw/256 considerations/8 compilation/72 joined
+differences; no unclassified content, production change or native rerun.
+[M568](ASSEMBLED_CHARACTER_M568_RESULT.md): C5 final; two non-preset configurations,
+13 renamed identities, full22-instant repeat/restore; nine specific negatives.
 M567: C7 via M488; C6 via M463/M464. M562/M565 accept C8/C9.
 Owner2026-12-09 accepts C9 with RO009 ACTIVE; whole-biography qualification and
 identity reduction remain blocked. No obligation discharge/reclassification.
-M566's C2/C3 foundation and C4 static survey require final source/evidence synthesis.
-O6,R3,U1–U4 and stale LIMIT/reference/domain rows need final reconciliation.
-Keep passing final replays; no automatic restart. No UI/Campaign4/autonomous peers.
-Run Vitest from upper-case C:/ cwd; one validation at a time.
+All original evidence and controls retained. No UI/Campaign4/publishing authorization.
 
-## Bounded card — M569, before code
-Concern: M452's nonzero-P correspondence counts four changed content classes but
-does not prove all their inner content. Only /long/prefix9 and /long/terminal used
-that allowance across final records M452–M567 (read-only census).
-Scope: those two retained M354→M452 saves, actual formulation0.180 ordering and
-0.185 distinct-standing split; no new simulation, law or comparison fixture.
-One new test file, assembledStandingCorrespondenceFinal.test.ts; no shared verifier.
-First inspect a finite sample of differences from the saved bytes; retain diagnostic
-log. Then verify every differing raw's unrelated fields and non-formation support,
-using actual recorded qualification/formation signals; check compiled nuclei and
-coverage against unchanged production kernels on their actual recorded raw.
-Validate relationship joins by exact operands/formula and retained supports. No
-blanket raw/consideration placeholder can establish this supplemental gate.
-All state/queue/allocator/input, choice distributions/draws and other fields retain
-M452's existing exact comparison. Preserve original bytes/hash and accepted failures.
-If another semantic difference appears, name it and resolve it before acceptance.
-Budgets1800s cumulative/600s command,1 production/test file,20 evidence/5MiB.
-Checks: types; saved-byte diagnostic/complete content check; boundaries/research,
-source preservation, diff/git-size. No native replay unless a specific defect needs it.
-Done: both excluded-content sets explained and checked, or exact remaining blocker.
-Then one final compact nine-condition acceptance, reconcile six unresolved rows and
-stale limits using existing evidence; do not create another survey/checker chain.
+## Bounded card — M570 before documentation
+One final acceptance record for all nine work-order conditions. No runtime changes,
+new simulation, new test/checker or baseline/obligation amendment.
+Read actual character/model/state/runtime/semantic-lane/codec composition:
+one prepared model and runtime; one scheduler/common transaction; state wrappers
+route disjoint leaves through their mutation authorities; the same two perception
+lanes and phase150 exclusion. Pair that source proof with M422 foundations and
+assembled final ownership/rollback/epistemic witnesses, rather than word searches.
+Use M423/M568 identity/admission, M463/M464 learning, M488 interaction and M569
+content proof; M562 families and M565 baseline remain accepted.
+Reconcile O6,R3,U1–U4 in the existing register, preserving genuine law alternatives
+and narrower claim limits. Update old R2/domain/LIMIT/final-replay status prose.
+Update CURRENT and stale AGENTS routing, one compact M570_RESULT; no new ledger.
+Budgets: <=4 documentation files, zero production/test edits, <=20 evidence/5MiB,
+1800s cumulative/600s command. Check source preservation, every21/15/132 mapping,
+all six row dispositions, document limits, boundary/research/diff/git-size.
+Done: all nine conditions explicitly supported and accepted at0.186; no unresolved
+integration gate remains in the pinned baseline. Retain broader obligations,
+controlled-peer scope and separate authorization for UI/Campaign4/publishing.
