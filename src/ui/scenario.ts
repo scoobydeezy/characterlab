@@ -39,8 +39,12 @@ export function scenario(request:Setup=defaultSetup){
    }));a[3]=list(p);
   }
   if(at.value>=1n&&at.value<=3n&&event.payload.value==='event/assembled-social-source'){
-   const p=[...items(a[3],'list')],report=[...items(p[1],'list')];report[5]=setup.reportsVisible;p[1]=list(report);
-   if(at.value<=2n){const relationship=[...items(p[6],'list')];relationship[2]=setup.history==='history';p[6]=list(relationship);}
+   const p=[...items(a[3],'list')],report=[...items(p[1],'list')];report[5]=setup.reportsVisible;
+   if(setup.situation!=='mixed')report[3]=unsigned(setup.situation==='favorable'?3:4);
+   p[1]=list(report);
+   if(at.value<=2n){const relationship=[...items(p[6],'list')];relationship[2]=setup.history!=='witness';
+    if(setup.history==='breach'&&at.value===2n){relationship[1]=unsigned(2);relationship[4]=unsigned(2);}
+    p[6]=list(relationship);}
    a[3]=list(p);
   }
   return list(a);

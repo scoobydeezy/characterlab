@@ -1,0 +1,146 @@
+
+CHECK npx tsc -b
+
+ELAPSED 32.276s EXIT 0
+
+CHECK npx vitest run src/test/characterUiSelections.test.ts src/test/characterUiComparison.test.ts src/test/characterUiSource.test.ts --maxWorkers=1 --minWorkers=1 --no-file-parallelism
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/character-ui/characterlab
+
+stdout | src/test/characterUiSelections.test.ts > UI5 all starter profiles and evidence situations run with live decision projections
+UI5 native selections [{"profile":"control","situation":"mixed","estimate":"2/3","owned":2,"options":[{"actionId":"0b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e65","action":"Make 1 contact","probability":{"exact":"47/72","value":0.6527777777777778}},{"actionId":"0b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f","action":"Make 2 contacts","probability":{"exact":"25/72","value":0.3472222222222222}}]},{"profile":"observer","situation":"mixed","estimate":"2/3","owned":0,"options":[{"actionId":"0b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e65","action":"Make 1 contact","probability":{"exact":"25/72","value":0.3472222222222222}},{"actionId":"0b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f","action":"Make 2 contacts","probability":{"exact":"47/72","value":0.6527777777777778}}]},{"profile":"first","situation":"mixed","estimate":"2/3","owned":2,"options":[{"actionId":"0b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e65","action":"Make 1 contact","probability":{"exact":"1/1","value":1}}]},{"profile":"second","situation":"mixed","estimate":"2/3","owned":0,"options":[{"actionId":"0b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e65","action":"Make 1 contact","probability":{"exact":"3/16","value":0.1875}},{"actionId":"0b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f","action":"Make 2 contacts","probability":{"exact":"13/16","value":0.8125}}]},{"profile":"breach","situation":"mixed","estimate":"2/3","owned":1,"options":[{"actionId":"0b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e65","action":"Make 1 contact","probability":{"exact":"1/8","value":0.125}},{"actionId":"0b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f","action":"Make 2 contacts","probability":{"exact":"7/8","value":0.875}}]},{"profile":"control","situation":"favorable","estimate":"1/1","owned":2,"options":[{"actionId":"0b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e65","action":"Make 1 contact","probability":{"exact":"1/2","value":0.5}},{"actionId":"0b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f","action":"Make 2 contacts","probability":{"exact":"1/2","value":0.5}}]},{"profile":"control","situation":"unfavorable","estimate":"0/1","owned":2,"options":[{"actionId":"0b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e65","action":"Make 1 contact","probability":{"exact":"7/9","value":0.7777777777777778}},{"actionId":"0b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f","action":"Make 2 contacts","probability":{"exact":"2/9","value":0.2222222222222222}}]}]
+
+stdout | src/test/characterUiSelections.test.ts > UI5 all starter profiles and evidence situations run with live decision projections
+UI5 nondefault archive/repeat/continuation and hidden-evidence boundary passed.
+
+ ✓ src/test/characterUiSelections.test.ts (2 tests) 130964ms
+   ✓ UI5 all starter profiles and evidence situations run with live decision projections 130957ms
+ ✓ src/test/characterUiComparison.test.ts (2 tests) 5ms
+stdout | src/test/characterUiSource.test.ts > witness: significant action episode reaches exact competing choice
+M61_TARGET17 true 9 [ 'MovingCloser' ] 3
+
+stdout | src/test/characterUiSource.test.ts > witness: significant action episode reaches exact competing choice
+M61_FORECAST [
+  {
+    action: 'definition/protocol-contact-one',
+    status: 'Known',
+    mean: '060202',
+    progress: '060214',
+    ages: [ 29, 15 ]
+  },
+  {
+    action: 'definition/protocol-contact-two',
+    status: 'Known',
+    mean: '060201',
+    progress: '06020a',
+    ages: [ 31 ]
+  }
+]
+M61_TARGET17 false 9 [] 3
+
+stdout | src/test/characterUiSource.test.ts > witness: significant action episode reaches exact competing choice
+M61_FORECAST [
+  {
+    action: 'definition/protocol-contact-one',
+    status: 'Known',
+    mean: '060001',
+    progress: '060001',
+    ages: [ 29 ]
+  },
+  {
+    action: 'definition/protocol-contact-two',
+    status: 'Known',
+    mean: '060201',
+    progress: '06020a',
+    ages: [ 31 ]
+  }
+]
+M61_EXACT {"cases":"72","changed":0,"winnersA":["36","36"],"scope":"actual captured contexts, paired uniform faces and tie choices; no reconstructed reasons"}
+
+
+ELAPSED 600.012s EXIT null ERROR spawnSync cmd.exe ETIMEDOUT
+Source-correspondence invocation pulled historical tests through fixture imports and timed out at600s after UI5 selections(2) and comparison(2) passed. Terminated only the identified validation process tree. Retain their PASS; next invocation filters the two named UI source tests plus archive-format negatives. No simulation or comparison changes. Cumulative charged time632.288s before this focused repair.
+
+CHECK npx vitest run src/test/characterUiSource.test.ts src/test/characterUiArchive.test.ts --testNamePattern "UI1 exact|UI2 both|UI4 rejects" --maxWorkers=1 --minWorkers=1 --no-file-parallelism
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/character-ui/characterlab
+
+ ↓ src/test/characterUiArchive.test.ts (2 tests | 2 skipped)
+ ↓ src/test/characterUiSource.test.ts (7 tests | 7 skipped)
+
+ Test Files  2 skipped (2)
+      Tests  9 skipped (9)
+   Start at  12:47:20
+   Duration  67.99s (transform 3.58s, setup 0ms, collect 67.41s, tests 0ms, environment 0ms, prepare 199ms)
+
+
+ELAPSED 69.622s EXIT 0
+Focused rerun selected zero tests because the cmd wrapper preserved quotes in the test-name argument. This is NOT a passing check. Repair the tool invocation by passing Vitest arguments directly to Node; test assertions and source remain unchanged. Prior elapsed69.622s charged.
+
+CHECK npx vitest run src/test/characterUiSource.test.ts src/test/characterUiArchive.test.ts --testNamePattern UI1 exact|UI2 both|UI4 rejects --maxWorkers=1 --minWorkers=1 --no-file-parallelism
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/character-ui/characterlab
+
+ ✓ src/test/characterUiArchive.test.ts (2 tests | 1 skipped) 4ms
+stdout | src/test/characterUiSource.test.ts > UI1 exact accepted source and declared bindings
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":52,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+UI1 source hashes {"content":"519e82021f41bc3cce56e7b50f2016d36e411c6fb3186d701b92d960f139136b","registry":"f8b072e5d941b317a87773574a0a085b2b7053e6d8d287294be5071b4a2e27d0","parameters":"b0955535cb7e5deedfeb142c17466a5ac83943392f845395636b822320a5a168","initialState":"4abf47c52e2ab6608bd93ea5d9a4818ef308416c97b61b30974e2976c3a51358","orderedInputs":"eee3ef274d97ce26a575fdcb81f90f6cafc59afcf4c792425752282f1e00ea71","runSeed":"66687aadf862bd776c8fc18b8e9f8e20089714856ee233b3902a591d0d5f2925"}
+UI1 declarations [{"name":"definition/task-a","type":"370","fields":[["1","0b8e0805186368617261637465722f6272696467652d7375626a656374"],["2","0b83080521646566696e6974696f6e2f6d6561737572656d656e742d70726564696374696f6e"],["3","060801"],["4","060c01"],["5","0304"],["6","033c"]]},{"name":"definition/task-b","type":"370","fields":[["1","0b8e0805186368617261637465722f6272696467652d7375626a656374"],["2","0b83080521646566696e6974696f6e2f6d6561737572656d656e742d70726564696374696f6e"],["3","060e01"],["4","061201"],["5","0304"],["6","033c"]]},{"name":"definition/task-workspace","type":"378","fields":[["1","0b83080521646566696e6974696f6e2f6d6561737572656d656e742d70726564696374696f6e"],["2","0205"],["3","01"],["4","01"]]},{"name":"definition/configurable-water","type":"391","fields":[["1","0201"]]},{"name":"definition/configurable-garden","type":"370","fields":[["1","0b8e0805186368617261637465722f6272696467652d7375626a656374"],["2","0b83080521646566696e6974696f6e2f6d6561737572656d656e742d70726564696374696f6e"],["3","060001"],["4","060001"],["5","0304"],["6","033c"]]},{"name":"definition/protocol-contact-one","type":"391","fields":[["1","0201"]]},{"name":"definition/protocol-contact-two","type":"391","fields":[["1","0202"]]},{"name":"definition/task-instruction-one","type":"389","fields":[["1","0b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e65"]]},{"name":"definition/task-instruction-two","type":"389","fields":[["1","0b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f"]]},{"name":"definition/configurable-watering","type":"389","fields":[["1","0b8308051d646566696e6974696f6e2f636f6e666967757261626c652d7761746572"]]},{"name":"definition/m256-unused-withholding","type":"391","fields":[["1","0200"]]}]
+UI1 source bytes 149388
+
+stdout | src/test/characterUiSource.test.ts > UI2 both preset adapters preserve every accepted source and input byte
+UI2 source history eee3ef274d97ce26a575fdcb81f90f6cafc59afcf4c792425752282f1e00ea71
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":52,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+UI2 source witness 4666b4e5ab257f81b8b9d07d75b3bf320dfa28aa8b580abfed07f1acc6916f7c
+
+ ✓ src/test/characterUiSource.test.ts (7 tests | 5 skipped) 2466ms
+   ✓ UI1 exact accepted source and declared bindings 1020ms
+   ✓ UI2 both preset adapters preserve every accepted source and input byte 1445ms
+
+ Test Files  2 passed (2)
+      Tests  3 passed | 6 skipped (9)
+   Start at  12:48:58
+   Duration  70.16s (transform 3.55s, setup 0ms, collect 67.12s, tests 2.47s, environment 0ms, prepare 198ms)
+
+
+ELAPSED 70.689s EXIT 0
+
+CHECK npm run build
+
+> characterlab@0.1.0 build
+> npm run check:boundaries && tsc -b && vite build
+
+
+> characterlab@0.1.0 check:boundaries
+> node scripts/check-reference-boundary.mjs
+
+Reference boundary check passed.
+vite v5.4.21 building for production...
+transforming...
+✓ 263 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                     0.45 kB │ gzip:   0.29 kB
+dist/assets/worker-yMjXH01e.js  2,128.72 kB
+dist/assets/index-CwRr98Fd.css     22.14 kB │ gzip:   5.70 kB
+dist/assets/index-DzVeSM-7.js     731.24 kB │ gzip: 137.11 kB
+✓ built in 6.17s
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+
+ELAPSED 42.032s EXIT 0
+
+BROWSER PASS 74.481s: independent dropdowns, A=breach/favorable B=observer/favorable, unchanged settings/pin through draft edits, custom37.5 and keyboard situation change, History/Knowledge, 390px layout, console0. Locator wait expired near15s; B finished15.67s and was verified without rerun. Setup/cleanup conservative budget charge90s.
+SOURCE SCOPE: git diff16044de73 src/{assembled,substrate,observation,semanticBinding,campaign2,campaign3} empty. git diff --check passed.
+
+CHECK npm run check:git-size
+
+> characterlab@0.1.0 check:git-size
+> node scripts/check-git-file-sizes.mjs
+
+PASS: Git index contains no files at or above50,000,000 bytes.
+
+ELAPSED 0.799s EXIT 0

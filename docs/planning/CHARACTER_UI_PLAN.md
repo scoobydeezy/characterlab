@@ -5,7 +5,7 @@ history and inspecting what it knows. Compare two setups without changing the
 simulation's psychology or fragmenting the character into behavioral screens.
 
 Status: UI1–4 delivered2026-12-10; all six declared v1 workflows accepted.
-See [UI4 result](CHARACTER_UI4_RESULT.md). Download/reopen passed after the owner clarified the permission wait. Optimization is the separately scoped next step.
+See [UI4 result](CHARACTER_UI4_RESULT.md). Download/reopen passed after the owner clarified the permission wait. Owner2026-12-10 adds independent character/situation dropdowns and comparison preparation before optimization.
 Baseline: merged main16044de73, assembled rules/registry0.186; [acceptance](ASSEMBLED_CHARACTER_M570_RESULT.md)
 and [RO009 amendment](ASSEMBLED_CHARACTER_M571_RESULT.md). All21/15/132 and nine
 assembly conditions remain accepted;0 active/18 conditional obligations.
@@ -188,6 +188,31 @@ Per package:600s per command,1800s cumulative verification including failures,
 rerun only for an identified changed path or failure. Check Git-size before commits.
 Do not reopen the full21/15/132 replay unless a changed simulation dependency warrants it.
 
+## Owner extension — comparison preparation (2026-12-10)
+Keep implementation, character and situation independently selectable on the same page.
+Use simple dropdowns; retain History/Knowledge and pinned A/B. Character selection
+preserves the situation; situation selection preserves the character configuration.
+Saved experiments identify the implementation, scene adapter version and exact inputs.
+Full accepted0.186 at16044de73 is the reference; an unavailable optimized engine cannot
+be selected or silently aliased to it. Optimization remains a later scoped activity.
+
+UI5 first package: control, observer, first-goal focused, second-goal focused and
+prior-breach starting profiles; mixed, favorable and unfavorable evidence situations.
+These are admitted capacity/priority/body configurations plus normal perceived
+experience, not a completed personality-vector editor or a learned-state injection.
+All situations share declared entities, actions and checkpoints for direct inspection.
+Actual run settlement time and save size are descriptive; imported/rebuilt histories
+cannot claim original execution timings. Same seed is still not verified shared dice.
+Legacy v1 archives retain their original fixed-scene meaning through explicit migration.
+
+Remaining authorized comparison direction: genuinely different world situations and
+richer character biographies where admitted; implementation comparison once a real
+successor exists. A compact character-by-situation summary can reuse the same run
+records; do not introduce a new scenario factory or subsystem-specific viewer.
+Before reductions, define observable behavior/provenance comparisons across versions:
+internal storage-byte differences alone are not behavioral failures; displayed agreement
+alone is not full acceptance. Existing corpus obligations and epistemic boundaries remain.
+
 ## Deferred after v1
 
 Actual-versus-believed skill, observer/self comparisons, richer relationship lenses,
@@ -204,5 +229,5 @@ No promise that a knowledge visualization is already a general semantic world mo
 The planning-only receipt is75d2ee636; UI1 began under card085fb5308. CURRENT now
 routes the delivered result and next bounded UI step. Keep one plan
 and one compact result per delivered step, with Git carrying revisions.
-Stop at the v1 workflow acceptance;
-do not create continuing audits, catalog versions or more feature prerequisites.
+UI v1 is accepted; the owner extension above authorizes the next bounded comparison package.
+Do not create continuing audits, catalog versions or unrelated feature prerequisites.

@@ -18,7 +18,7 @@ it('UI4 live A/B, complete import, rebuilt history, repeat and exact queued cont
  const text=JSON.stringify(experiment(b.record,a.record)),parsed=parseExperiment(text);
  expect(parsed.current.setup.history).toBe('witness');expect(parsed.pinned!.setup.history).toBe('history');
  const restoredA=await restoreRecordedRun(parsed.pinned!),restoredB=await restoreRecordedRun(parsed.current);
- expect(restoredA.record).toEqual(a.record);expect(restoredB.record).toEqual(b.record);
+ expect(restoredA.record).toEqual({...a.record,measurement:undefined});expect(restoredB.record).toEqual({...b.record,measurement:undefined});
  expect(firstDifference(a.record,restoredA.record)).toBeUndefined();
  expect(restoredA.run.save()).toEqual(a.run.save());expect(restoredB.run.save()).toEqual(b.run.save());
  expect(await a.run.settleNextInstant()).toBe(true);expect(await restoredA.run.settleNextInstant()).toBe(true);
@@ -33,7 +33,7 @@ it('UI4 live A/B, complete import, rebuilt history, repeat and exact queued cont
 it('UI4 rejects unsupported archives and never accepts supplied display history',()=>{
  expect(()=>parseExperiment('not json')).toThrow(/JSON/);
  const current={setup:defaultSetup,save:'AAAA'};
- const good={format:'characterlab-experiment/1',scene:'familiar-person-ui/1',current};
+ const good={format:'characterlab-experiment/2',scene:'character-studio/1',current};
  expect(validateExperiment(good).current.setup).toEqual(defaultSetup);
  const precise={...defaultSetup,importanceA:'0.4'+'0'.repeat(300)};
  expect(validateExperiment({...good,current:{...current,setup:precise}}).current.setup).toEqual(precise);

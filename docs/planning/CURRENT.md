@@ -1,52 +1,41 @@
-# Current work — UI5 character and situation selectors
-Owner2026-12-10 authorizes dropdowns and comparison preparation before optimization.
-Engine0.186 remains accepted; no simulation laws, runtime or research scope changes.
-UI1–4 acceptance/evidence remain in CHARACTER_UI4_RESULT.md.
+# Current work — UI5 dropdowns and comparison preparation accepted
+Owner2026-12-10 authorizes independent character/situation dropdowns before optimization.
+[UI plan](CHARACTER_UI_PLAN.md); [UI5 result](CHARACTER_UI5_RESULT.md);
+[checks](CHARACTER_UI5_CHECKS.txt). Before-code card8b13e218d.
+Full engine0.186/16044de73 unchanged;21 members/15 families/132 clauses/nine conditions.
+Obligations0 active/18 conditional/0 unowned; RO009 remains conditional.
 
-## Bounded card (before implementation)
-1. Independent character and situation dropdowns on the existing whole-character page.
-2. Versioned implementation/situation/settings in saved A/B experiments; read old v1 files.
-3. Inspect setup, probability/reason/knowledge differences with measured run stages.
+## What works
+One page: character and situation dropdowns, editable settings, History/Knowledge,
+pin A/run B, exact probability/reason/knowledge differences and versioned local saves.
+Five profiles: Control, Observer, First-goal focused, Second-goal focused, Prior breach.
+Three situations: mixed, favorable and unfavorable person evidence before the same tasks.
+Character changes preserve situation; situation changes preserve character settings.
+Custom edits are labelled; recorded runs/pins stay immutable.
+Full engine identity and scene adapter version are stored; legacy v1 files migrate.
+Optimized implementation is unavailable until a real successor is built.
+Comparison shows settlement time and save size, not a speedup qualification.
+Imported runs do not acquire misleading original timing. Shared dice remain unavailable.
 
-Character presets: control, observer, first-goal focused, second-goal focused,
-and prior breach. Only admitted capacity/goal/body controls and perceived encounters;
-these are concrete starting profiles, not a claim of broad personality-vector coverage.
-Situations: mixed evidence, consistent favorable evidence, consistent unfavorable evidence.
-All use the same declared tasks/actions and one full assembled constructor.
-Experience is produced at1/2; evidence at1/2/3; decision checkpoint4.
-Scenarios are data transformations of the retained source, never alternate runtimes.
-Full implementation is pinned to accepted0.186/16044de73. Optimized remains unavailable.
-Existing five controls stay editable. Preset matching becomes Custom after edits.
-Changing situation preserves character controls; changing character preserves situation.
-No engine optimization or new item/skill catalog.
+## Evidence and closure
+All profiles/situations reach live decisions; probabilities vary without seed search.
+Mixed Control47/72, Observer25/72, First-focused1, Second-focused3/16, Breach1/8.
+Favorable/unfavorable person estimates1/1 and0/1; denied evidence remains unknown.
+Nondefault public restore/repeat and exact continuation pass; old source bytes preserved.
+Seven intended tests pass; types/build/boundaries pass. Browser dropdowns, custom edits,
+keyboard, A/B and390px layout pass; console errors/warnings0.
+Historical fixture auto-tests caused one600s timeout; four intended tests had passed.
+A narrowed invocation skipped all tests due quoting (not a pass); direct argv then
+passed the three outstanding assertions. All attempts retained, no native rerun.
+11 production/test files; two small evidence/result files; verification below1800s.
+No further UI5 checks needed absent new failure/change.
 
-## Boundaries and files
-At most12 production/test files: setup, scenario, Editor, App, archive, execution,
-session, Comparison, styles; characterUiSelections test, archive/comparison tests if needed.
-Use accepted public prepare/create/restore; unchanged scenario.json and engine tree.
-Archive v2 records explicit setup versions; legacy v1 gets original fixed-scene defaults.
-Unknown implementation/version rejected, never silently routed to the full engine.
-Comparison aligns the existing common semantic bindings/checkpoints; mixed edits disclosed.
-Same seed never implies paired dice. Timing is descriptive, not a speedup benchmark.
-Keep actual full engine reference in Git, no source-tree duplication.
-
-## Predeclared checks and risk
-Unit checks: independent selections, exact values, invalid IDs, legacy/new archives,
-pin immutability and mismatched version rejection.
-Native checks: control retains47/72; observer25/72; favorable/unfavorable situations
-yield1/1 and0/1 person estimates with live decisions; prior breach is actual evidence.
-Run each preset and situation at least once (not exhaustive cross-product);
-one nondefault public restore/repeat/save equality and continuation; hidden-evidence control.
-Existing source correspondence protects original fixture bytes.
-Types/build/boundaries and git-size; browser checks dropdowns, run/pin comparison and layout.
-No full corpus rerun: no engine, law, state-owner or accepted source bytes changed.
-Failures retained; targeted repairs only. No search for preferred sampled winners.
-
-## Budget and done
-One validation job;600s/command;1800s cumulative checks including browser.
-At most20 evidence files/5MiB, one compact result/check log.
-Done when all declared profiles/situations run, selections survive archive/restore,
-A/B discloses settings and actual results, and UI passes a bounded browser check.
-Future genuinely different scenarios, rich personality/skill biographies and batch matrix
-remain next bounded packages in the authorized comparison work; no claim they exist yet.
-
+## Remaining comparison direction
+These profiles expose capacities/priorities/body and perceived experience, not the
+complete personality cloud. Situations vary evidence, not the whole task world.
+Next bounded work can add admitted richer biographies and genuinely different situations,
+then a compact character-by-situation summary reusing these records.
+Full versus optimized execution awaits the real optimized implementation and its
+semantic comparison contract; internal byte changes alone need not mean behavior changes.
+UI agreement alone never replaces accepted corpus/invariant obligations.
+Optimization stays separately scoped after the comparison UI, per owner direction.

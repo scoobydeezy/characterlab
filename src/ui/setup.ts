@@ -1,12 +1,35 @@
 import {ExactRational as Q} from '../substrate/exactMath';
 
+export const FULL_IMPLEMENTATION='full-0.186@16044de73' as const;
+export const situations=[
+ {id:'mixed',label:'A mixed first impression',description:'An unfavorable first report is followed by two favorable reports. Choose between two competing social tasks.'},
+ {id:'favorable',label:'Consistent favorable evidence',description:'Three favorable reports about the familiar person precede the same competing tasks.'},
+ {id:'unfavorable',label:'Consistent unfavorable evidence',description:'Three unfavorable reports precede the same competing tasks, even if your own encounters were cooperative.'}
+] as const;
+export type SituationId=typeof situations[number]['id'];
+export const situationName=(s:Setup)=>situations.find(x=>x.id===s.situation)!.label;
 export type Setup=Readonly<{
+ implementation:typeof FULL_IMPLEMENTATION;situation:SituationId;
  reserve:string;workspace:string;importanceA:string;importanceB:string;
- reportsVisible:boolean;history:'history'|'witness';
+ reportsVisible:boolean;history:'history'|'witness'|'breach';
 }>;
 export type NumericField='reserve'|'workspace'|'importanceA'|'importanceB';
-export const defaultSetup:Setup=Object.freeze({reserve:'10',workspace:'5',importanceA:'1',importanceB:'1',reportsVisible:true,history:'history'});
-export const presetName=(s:Setup)=>s.history==='history'?'Participate in cooperation':'Observe cooperation';
+export const defaultSetup:Setup=Object.freeze({implementation:FULL_IMPLEMENTATION,situation:'mixed',reserve:'10',workspace:'5',importanceA:'1',importanceB:'1',reportsVisible:true,history:'history'});
+export const experienceName=(s:Setup)=>s.history==='history'?'Participate in cooperation':s.history==='witness'?'Observe cooperation':'Cooperation followed by breach';
+type Profile={id:string;label:string;description:string;settings:Pick<Setup,'reserve'|'workspace'|'importanceA'|'importanceB'|'history'>};
+export const profiles:readonly Profile[]=[
+ {id:'control',label:'Control',description:'Equal goal priorities, workspace 5, reserve 10. Personally takes part in two cooperative encounters.',settings:{reserve:'10',workspace:'5',importanceA:'1',importanceB:'1',history:'history'}},
+ {id:'observer',label:'Observer',description:'Same starting characteristics as the control; witnesses the encounters without participating.',settings:{reserve:'10',workspace:'5',importanceA:'1',importanceB:'1',history:'witness'}},
+ {id:'first',label:'First-goal focused',description:'First goal 1, second goal 0.1; workspace 2, reserve 80. Participates in cooperation.',settings:{reserve:'80',workspace:'2',importanceA:'1',importanceB:'0.1',history:'history'}},
+ {id:'second',label:'Second-goal focused',description:'First goal 0.1, second goal 1; workspace 8, reserve 20. Witnesses cooperation.',settings:{reserve:'20',workspace:'8',importanceA:'0.1',importanceB:'1',history:'witness'}},
+ {id:'breach',label:'Prior breach',description:'Control characteristics; personally experiences cooperation and then a breach before the choice.',settings:{reserve:'10',workspace:'5',importanceA:'1',importanceB:'1',history:'breach'}}
+];
+export function profileFor(s:Setup){return profiles.find(p=>Object.entries(p.settings).every(([k,v])=>s[k as keyof Setup]===v));}
+export const presetName=(s:Setup)=>profileFor(s)?.label??'Custom character';
+export function selectProfile(s:Setup,id:string):Setup{
+ const profile=profiles.find(p=>p.id===id);if(!profile)throw Error('Unknown character preset.');
+ return freezeSetup({...s,...profile.settings});
+}
 export const fields:readonly {key:NumericField;label:string;max:number;step:string;hint:string}[]=[
  {key:'reserve',label:'Starting body reserve',max:100,step:'1',hint:'0–100 reserve units. Set before the first encounter.'},
  {key:'workspace',label:'Workspace capacity',max:32,step:'1',hint:'0–32 whole items held at once.'},
@@ -26,12 +49,14 @@ export function validateSetup(s:Setup):Partial<Record<keyof Setup,string>>{
   if(q.compare(Q.of(0n))<0||q.compare(Q.of(BigInt(field.max)))>0)errors[field.key]='Enter a value from 0 to '+field.max+'.';
   else if(field.key==='workspace'&&q.denominator!==1n)errors[field.key]='Enter a whole number from 0 to 32.';
  }catch{errors[field.key]=typeof s[field.key]==='string'&&s[field.key].trim()===''?'Enter a value.':'Enter a decimal from 0 to '+field.max+'; no exponents or fractions.';}
- if(!['history','witness'].includes(s.history))errors.history='Choose an experience preset.';
+ if(s.implementation!==FULL_IMPLEMENTATION)errors.implementation='This implementation is unavailable.';
+ if(!situations.some(x=>x.id===s.situation))errors.situation='Choose a supported situation.';
+ if(!['history','witness','breach'].includes(s.history))errors.history='Choose an experience preset.';
  if(typeof s.reportsVisible!=='boolean')errors.reportsVisible='Choose whether reports are visible.';
  return errors;
 }
 export function freezeSetup(s:Setup):Setup{
  const errors=validateSetup(s);if(Object.keys(errors).length)throw Error(Object.values(errors).join(' '));
- return Object.freeze({reserve:s.reserve,workspace:s.workspace,importanceA:s.importanceA,importanceB:s.importanceB,reportsVisible:s.reportsVisible,history:s.history});
+ return Object.freeze({implementation:s.implementation,situation:s.situation,reserve:s.reserve,workspace:s.workspace,importanceA:s.importanceA,importanceB:s.importanceB,reportsVisible:s.reportsVisible,history:s.history});
 }
 export const sameSetup=(a:Setup,b:Setup)=>Object.keys(defaultSetup).every(k=>a[k as keyof Setup]===b[k as keyof Setup]);

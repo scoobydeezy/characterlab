@@ -997,3 +997,15 @@ button:disabled{cursor:default;opacity:.5}
 @media(max-width:680px){.comparison{padding:13px}.comparison-histories{grid-template-columns:1fr}.experiment-bar .secondary{flex:1}.comparison td{min-width:60px}.comparison tbody th{min-width:108px}.view-toolbar .instant-picker{flex-wrap:wrap}}
 
 .experiment-bar a.secondary{display:inline-flex;align-items:center;justify-content:center;text-decoration:none}.experiment-bar a[aria-disabled=true]{opacity:.5;cursor:default}.exact-comparison{display:block;margin-top:4px;font-size:.68rem;color:#77836c}
+
+/* Independent selectors share the existing character panel. */
+.selection-fields{display:grid;gap:8px;margin:18px 0}
+.selection-fields label,.profile-details>label{font-size:.76rem;font-weight:600;color:#45623c}
+.selection-fields select,.profile-details>select{width:100%;min-width:0;padding:11px 10px;border:1px solid #bdcdb1;border-radius:7px;background:#fff;color:#304d31;font:inherit;font-size:.8rem}
+.selection-fields .field-hint{margin:0 0 10px}
+.profile-details{border-top:1px solid #dce5d4;padding-top:16px;margin-top:16px}
+.profile-details summary{cursor:pointer;color:#405f36;font-size:.8rem;margin-bottom:16px}
+.profile-details>select{margin:8px 0}
+.comparison-measures{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;font-size:.72rem;color:#526b47}
+.comparison-measures span{background:#f2f5ed;border-radius:5px;padding:8px}
+select:focus-visible{outline:2px solid #527e61;outline-offset:3px}

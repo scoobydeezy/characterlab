@@ -3,10 +3,10 @@ import {defaultSetup,freezeSetup,type Setup} from './setup';
 import {validateExperiment,type Experiment,type RunRecord} from './archive';
 export type Timing={startup:number;prepare:number;settle:number;project:number;total:number};
 export type Reply={id:number;kind:'frame';frame:Frame}|{id:number;kind:'done';timing:Timing;fingerprint:string;record?:RunRecord;imported?:{pinned?:RunRecord}}|{id:number;kind:'error';message:string};
-export type Session={id:number;status:'ready'|'running'|'paused'|'cancelled'|'error';frames:Frame[];setup?:Setup;timing?:Timing;fingerprint?:string;save?:string;error?:string;notice?:string;importing?:boolean;imported?:{pinned?:RunRecord}};
+export type Session={id:number;status:'ready'|'running'|'paused'|'cancelled'|'error';frames:Frame[];setup?:Setup;timing?:Timing;fingerprint?:string;save?:string;measurement?:RunRecord['measurement'];error?:string;notice?:string;importing?:boolean;imported?:{pinned?:RunRecord}};
 export const initialSession:Session={id:0,status:'ready',frames:[]};
 export function completedRun(s:Session):RunRecord|undefined{
- return s.status==='paused'&&s.setup&&s.fingerprint&&s.save?{setup:s.setup,frames:s.frames,fingerprint:s.fingerprint,save:s.save}:undefined;
+ return s.status==='paused'&&s.setup&&s.fingerprint&&s.save?{setup:s.setup,frames:s.frames,fingerprint:s.fingerprint,save:s.save,...(s.measurement?{measurement:s.measurement}:{})}:undefined;
 }
 export function receive(current:Session,message:Reply):Session{
  if(message.id!==current.id||current.status!=='running')return current;
