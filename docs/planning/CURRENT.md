@@ -1,45 +1,47 @@
-# Current work — UI2 delivered; knowledge view next
+# Current work — UI3 knowledge view (before-code card)
 
-Owner2026-12-10: finish the UI before optimization. Performance is not a UI gate.
-The later optimization step is intended to simplify, cut and streamline the
-implementation toward the smallest useful version. No reduction is active now.
-[UI plan](CHARACTER_UI_PLAN.md); [UI2 result](CHARACTER_UI2_RESULT.md);
-[checks](CHARACTER_UI2_CHECKS.txt). Before-code cardab54865e5; UI1 base73c0ab73e.
-Engine0.186 remains accepted:21 members/15 families/132 clauses/nine conditions.
-Research obligations0 active/18 conditional/0 unowned; RO009 remains conditional.
-No simulation, formal contract, original fixture or UI1 source asset changed.
+Owner2026-12-10: finish UI before optimization. No profiling/reduction gate.
+[UI plan](CHARACTER_UI_PLAN.md); UI2 delivered at99e9be92e.
+Engine0.186 accepted:21 members/15 families/132 clauses/nine conditions.
+Obligations0 active/18 conditional/0 unowned. RO009 remains conditional.
 
-## Delivered
+## UI3 bounded card
 
-One page, one character runtime, one worker; run/cancel/repeat and committed history.
-Five controls: body reserve, workspace capacity, two goal importance values,
-person-observation access. Exact decimal entry plus sliders; clear field errors.
-Two experience presets use ordinary participated/observed encounters at1/2.
-Recorded setup is frozen. Draft edits never relabel history; Repeat uses recorded inputs.
-Preparation at3 shows actual person estimate and owned encounter count.
-All inputs remain; the page pauses at4 with future events pending.
-Both default presets match original M488 source/S0/input bytes exactly.
-Custom37.5/6/0.4+0.7 runs, with actual importance2/5+7/10 and estimate2/3.
-Native, source, form, repeat, keyboard and narrow-layout checks are in the result.
+Capability1: one person/task evidence map with an equivalent keyboard-readable list.
+Capability2: shared committed-instant selection for History and Knowledge;
+evidence opens its actual history entry, with earlier values preserved.
+Capability3: inspect person belief separately from owned encounter experience,
+including actual reason consumers only where an explicit evidence ID matches.
 
-Mapping correction: SOCIAL source access gates recognition and encounter evidence
-as well as reports. Fifth control says “Observe the familiar person.”
-When off: unknown person estimate, no retained encounters; no authored fallback.
-The initial mistaken count2 assertion is retained with its correction in the log.
+Scope: existing M488-derived scene, instants1–4, seed0, same complete ordered inputs.
+Defaults: reserve10/workspace5/goals1+1, person observations visible, participation.
+Compare unchanged participation versus witnessing and hidden person observations.
+Visible reports build the person mean; only participation builds owned encounters.
+Hidden evidence stays unknown. No authored belief, guessed graph edge or world truth.
+Basis399/v1 kind1 -> provenance237/v1 kind1 identifies an observation source.
+Unsupported basis kinds remain disclosed without a claimed knowledge edge.
+A matching source proves a recorded reason input, not sole cause of a sampled choice.
 
-## Next bounded UI step
+Read-only projections: existing person/relationship histories and decisionHistory.
+No model/state/schema/law/calibration/fixture/public runtime boundary changes.
+Expected files: src/ui/view.ts, Knowledge.tsx, App.tsx, styles.css;
+src/test/characterUiKnowledge.test.ts (five production/test files; maximum12).
+Existing worker transports the expanded committed projection without a new store.
+No dependency, family screen, personality projection or catalog expansion.
 
-UI3 knowledge view under the existing plan: person/task evidence map plus list,
-shared run/time selection, inspect belief separately from owned experience.
-Write its bounded card before implementation. Then UI4 comparison/save-import.
-Do not insert performance, profiling or simplification work before UI completion.
-UI1's historical performance-first proposal is superseded by the owner ruling.
+Predeclared checks: three native runs (participated/witnessed/hidden) through4;
+assert live belief evolution, exact evidence provenance and real reason consumers;
+earlier projection remains unchanged after later commits; no hidden/future edges.
+Focused unsupported-basis/false-match check; TypeScript, build, boundary and Git size.
+One browser pass: time/map/list/history links, keyboard, draft independence,
+narrow layout and console errors. Existing UI1/2 behavior checked where affected.
+Failures retained; rerun only changed/failing checks. No research/corpus replay.
 
-## Guardrails
-
-One active card/validation job; at most3 capabilities/12 production-test files;
-20 evidence files/5MiB,600s per command/1800s cumulative checks including failures.
-Preserve failed/corrected evidence. No historical corpus/browser parity or catalog tracks.
-Unknown remains unknown. Projections read committed records, never world truth.
-Existing laws/calibration and single-model/state/scheduler remain for UI work.
-Old Workbench, Campaign4, autonomous peers and publication remain outside this task.
+Budget: one validation at a time;600s/command;1800s cumulative including failures
+and browser checks;20 evidence files/5MiB; one compact result and one text check log.
+Risks: confusing association with consumption, exposing future state, duplicate IDs
+across record types, losing navigation on a new run, inaccessible graph-only detail.
+Done: reports visibly change sourced belief, unknown stays unknown, owned experience
+is separate, history selection is faithful, every displayed consumer has an explicit
+recorded source link; relevant checks pass. Then stop UI3 and report UI4 next.
+UI4: compare/reproduce/save-import. Optimization remains AFTER completed UI.
