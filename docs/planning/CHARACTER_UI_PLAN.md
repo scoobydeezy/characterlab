@@ -4,7 +4,8 @@ Create one page for configuring a character, running a short situation, reading 
 history and inspecting what it knows. Compare two setups without changing the
 simulation's psychology or fragmenting the character into behavioral screens.
 
-Status: planning authorized2026-12-10; implementation has not started.
+Status: UI1 implemented2026-12-10; functional checks pass, warm latency target open.
+See [UI1 result](CHARACTER_UI1_RESULT.md). Profile the measured simulation cost before UI2.
 Baseline: merged main16044de73, assembled rules/registry0.186; [acceptance](ASSEMBLED_CHARACTER_M570_RESULT.md)
 and [RO009 amendment](ASSEMBLED_CHARACTER_M571_RESULT.md). All21/15/132 and nine
 assembly conditions remain accepted;0 active/18 conditional obligations.
@@ -197,8 +198,8 @@ No promise that a knowledge visualization is already a general semantic world mo
 
 ## Planning handoff
 
-This task creates this plan and updates CURRENT/AGENTS routing only. No runtime,
-UI, test, law, acceptance result or obligation is changed. The first implementation
-task is UI1; write its bounded card before code. Keep one plan and one compact result
-per delivered step, with Git carrying revisions. Stop at the v1 workflow acceptance;
+The planning-only receipt is75d2ee636; UI1 began under card085fb5308. CURRENT now
+routes the delivered result and next bounded performance package. Keep one plan
+and one compact result per delivered step, with Git carrying revisions.
+Stop at the v1 workflow acceptance;
 do not create continuing audits, catalog versions or more feature prerequisites.

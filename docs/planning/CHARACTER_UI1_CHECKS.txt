@@ -1,0 +1,170 @@
+UI1 plan085fb5308; bounded source1..4 with future inputs retained.
+Dependency setup: npm ci --offline --ignore-scripts;98 packages,5.9s, no manifest changes.
+
+COMMAND node node_modules/vitest/vitest.mjs run src/test/characterUiSource.test.ts -t ^UI1 --maxWorkers=1 --minWorkers=1
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/character-ui/characterlab
+
+stdout | src/test/characterUiSource.test.ts > UI1 exact accepted source and declared bindings
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":52,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+
+ ❯ src/test/characterUiSource.test.ts (6 tests | 1 failed | 5 skipped) 945ms
+   × UI1 exact accepted source and declared bindings 944ms
+     → Cannot read properties of undefined (reading 'kind')
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/test/characterUiSource.test.ts > UI1 exact accepted source and declared bindings
+TypeError: Cannot read properties of undefined (reading 'kind')
+ ❯ encodeValue src/substrate/canonicalEncoding.ts:136:17
+    134|   if (value === true) return output.push(Tag.True), undefined;
+    135|
+    136|   switch (value.kind) {
+       |                 ^
+    137|     case 'unsigned':
+    138|       output.push(Tag.Unsigned, ...encodeUnsigned(value.value));
+ ❯ Module.canonicalEncode src/substrate/canonicalEncoding.ts:101:3
+ ❯ src/test/characterUiSource.test.ts:17:138
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 5 skipped (6)
+   Start at  10:34:51
+   Duration  66.21s (transform 3.59s, setup 0ms, collect 64.89s, tests 945ms, environment 0ms, prepare 120ms)
+
+
+EXIT 1; 67.424s
+
+COMMAND node node_modules/vitest/vitest.mjs run src/test/characterUiSource.test.ts -t ^UI1 --maxWorkers=1 --minWorkers=1
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/character-ui/characterlab
+
+stdout | src/test/characterUiSource.test.ts > UI1 exact accepted source and declared bindings
+M423 RECEIVING {"rules":"rules/assembled-character/0.186-candidate","registry":"assembled-character-registry/0.186-candidate","sourceEdits":[],"oldSlots":52,"currentSlots":63,"addedInitial":[["1600","1"],["455","2"],["455","3"],["455","4"]],"removedTemplateNames":0,"removedTemplateAdaptation":[]}
+UI1 source hashes {"content":"519e82021f41bc3cce56e7b50f2016d36e411c6fb3186d701b92d960f139136b","registry":"f8b072e5d941b317a87773574a0a085b2b7053e6d8d287294be5071b4a2e27d0","parameters":"b0955535cb7e5deedfeb142c17466a5ac83943392f845395636b822320a5a168","initialState":"4abf47c52e2ab6608bd93ea5d9a4818ef308416c97b61b30974e2976c3a51358","orderedInputs":"eee3ef274d97ce26a575fdcb81f90f6cafc59afcf4c792425752282f1e00ea71","runSeed":"66687aadf862bd776c8fc18b8e9f8e20089714856ee233b3902a591d0d5f2925"}
+UI1 declarations [{"name":"definition/task-a","type":"370","fields":[["1","0b8e0805186368617261637465722f6272696467652d7375626a656374"],["2","0b83080521646566696e6974696f6e2f6d6561737572656d656e742d70726564696374696f6e"],["3","060801"],["4","060c01"],["5","0304"],["6","033c"]]},{"name":"definition/task-b","type":"370","fields":[["1","0b8e0805186368617261637465722f6272696467652d7375626a656374"],["2","0b83080521646566696e6974696f6e2f6d6561737572656d656e742d70726564696374696f6e"],["3","060e01"],["4","061201"],["5","0304"],["6","033c"]]},{"name":"definition/task-workspace","type":"378","fields":[["1","0b83080521646566696e6974696f6e2f6d6561737572656d656e742d70726564696374696f6e"],["2","0205"],["3","01"],["4","01"]]},{"name":"definition/configurable-water","type":"391","fields":[["1","0201"]]},{"name":"definition/configurable-garden","type":"370","fields":[["1","0b8e0805186368617261637465722f6272696467652d7375626a656374"],["2","0b83080521646566696e6974696f6e2f6d6561737572656d656e742d70726564696374696f6e"],["3","060001"],["4","060001"],["5","0304"],["6","033c"]]},{"name":"definition/protocol-contact-one","type":"391","fields":[["1","0201"]]},{"name":"definition/protocol-contact-two","type":"391","fields":[["1","0202"]]},{"name":"definition/task-instruction-one","type":"389","fields":[["1","0b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e65"]]},{"name":"definition/task-instruction-two","type":"389","fields":[["1","0b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f"]]},{"name":"definition/configurable-watering","type":"389","fields":[["1","0b8308051d646566696e6974696f6e2f636f6e666967757261626c652d7761746572"]]},{"name":"definition/m256-unused-withholding","type":"391","fields":[["1","0200"]]}]
+UI1 source bytes 149388
+
+ ✓ src/test/characterUiSource.test.ts (6 tests | 5 skipped) 994ms
+   ✓ UI1 exact accepted source and declared bindings 993ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 5 skipped (6)
+   Start at  10:39:26
+   Duration  67.75s (transform 3.52s, setup 0ms, collect 66.43s, tests 994ms, environment 0ms, prepare 105ms)
+
+
+EXIT 0; 68.277s
+
+COMMAND node node_modules/vitest/vitest.mjs run src/test/characterUi.test.ts --maxWorkers=1 --minWorkers=1
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/character-ui/characterlab
+
+stdout | src/test/characterUi.test.ts > UI1 real source produces the accepted live choice at instant four
+UI1 native {"milliseconds":12787.3353,"frames":[{"at":1,"events":[{"id":"0bdb08020f","kind":"observation","text":"Received unfavorable evidence about the familiar person."},{"id":"0bdb08020f","kind":"interaction","text":"Personally experienced cooperation with the familiar person."}],"estimate":{"exact":"0/1","value":0},"reports":1,"cooperations":1,"decisions":[]},{"at":2,"events":[{"id":"0bdb08023c","kind":"observation","text":"Received favorable evidence about the familiar person."},{"id":"0bdb08023c","kind":"interaction","text":"Personally experienced cooperation with the familiar person."}],"estimate":{"exact":"1/2","value":0.5},"reports":2,"cooperations":2,"decisions":[]},{"at":3,"events":[{"id":"0bdb08028301","kind":"observation","text":"Received favorable evidence about the familiar person."}],"estimate":{"exact":"2/3","value":0.6666666666666666},"reports":3,"cooperations":2,"decisions":[]},{"at":4,"events":[],"estimate":{"exact":"2/3","value":0.6666666666666666},"reports":3,"cooperations":2,"decisions":[{"id":"0bef0802b301","chosen":"Action 1","mode":"Visible roll","options":[{"action":"Action 1","probability":{"exact":"47/72","value":0.6527777777777778}},{"action":"Action 2","probability":{"exact":"25/72","value":0.3472222222222222}}],"reasons":[{"action":"Action 1","task":"First task","role":"Base","strength":{"exact":"1/1","value":1},"evidence":2,"sourceId":"0a9103010301010a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e6502010af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d6103010201"},{"action":"Action 1","task":"First task","role":"Standing","strength":{"exact":"1/1","value":1},"evidence":2,"sourceId":"0a9103010301010a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d6f6e6502010af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d6103010203"},{"action":"Action 2","task":"Second task","role":"Base","strength":{"exact":"1/1","value":1},"evidence":2,"sourceId":"0a9103010301010a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f02010af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d6203010201"},{"action":"Action 2","task":"Second task","role":"Situation","strength":{"exact":"11/45","value":0.24444444444444444},"evidence":5,"sourceId":"0a9103010301010a8b03010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010b8308051f646566696e6974696f6e2f70726f746f636f6c2d636f6e746163742d74776f02010af302010201010bea070b8d080b8e0805186368617261637465722f6272696467652d7375626a65637402010bea070b8d080b8e08050e636f6e74656e742f7461736b2d6203010202"}],"observedOutcomes":1}]}]}
+
+ ✓ src/test/characterUi.test.ts (2 tests) 12799ms
+   ✓ UI1 real source produces the accepted live choice at instant four 12798ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed (2)
+   Start at  10:43:52
+   Duration  17.10s (transform 2.69s, setup 0ms, collect 3.97s, tests 12.80s, environment 0ms, prepare 103ms)
+
+
+EXIT 0; 17.606s
+
+COMMAND node node_modules/typescript/bin/tsc --noEmit
+src/ui/worker.ts(16,63): error TS2322: Type 'Uint8Array<ArrayBufferLike>' is not assignable to type 'Uint8Array<ArrayBuffer>'.
+  Type 'ArrayBufferLike' is not assignable to type 'ArrayBuffer'.
+    Type 'SharedArrayBuffer' is not assignable to type 'ArrayBuffer'.
+      Types of property '[Symbol.toStringTag]' are incompatible.
+        Type '"SharedArrayBuffer"' is not assignable to type '"ArrayBuffer"'.
+
+EXIT 2; 29.894s
+
+COMMAND node node_modules/typescript/bin/tsc --noEmit
+
+EXIT 0; 29.536s
+
+COMMAND node node_modules/vite/bin/vite.js build
+vite v5.4.21 building for production...
+transforming...
+✓ 115 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                     0.45 kB │ gzip:  0.29 kB
+dist/assets/worker-BjMLVJiz.js  2,120.09 kB
+dist/assets/index-tXlES2x7.css     11.26 kB │ gzip:  3.36 kB
+dist/assets/index-CdOFotwh.js     403.22 kB │ gzip: 85.26 kB
+✓ built in 5.36s
+
+EXIT 0; 5.810s
+
+BROWSER original build: cold15.63s (startup0.26/prepare2.92/sim11.54/projection0.90); warm15.57s (0.22/2.94/11.53/0.88),15.70s (0.21/2.97/11.60/0.92). Five-second target FAIL. Same expanded history and state fingerprint006fc79812ded00152bc3c6270bc9cdda52055e997fec0a6b9f86b4710b5e044 across all3. Enter activates repeat and disclosure. Cancel after instant1 preserves1/4, terminates worker. Console error/warn0. Narrow375CSS viewport/content375; stacked layout and disclosure fit. Viewport reset. Browser verification conservatively charged240s (all interaction/reading).
+EXIT BROWSER; 240.000s
+
+COMMAND node node_modules/vitest/vitest.mjs run src/test/characterUi.test.ts -t UI1 (control|cancellation) --maxWorkers=1 --minWorkers=1
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/character-ui/characterlab
+
+stdout | src/test/characterUi.test.ts > UI1 control mappings address admitted declarations and never learned starting state
+UI1 mappings {"initialReserve":"10","capacity":"100/1","workspace":5,"importance":["1/1","1/1"],"reportAccess":"orderedInputs[matching SOCIAL_SOURCE].payload[1][5]","reports":3}
+
+ ✓ src/test/characterUi.test.ts (3 tests | 1 skipped) 113ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed | 1 skipped (3)
+   Start at  10:49:52
+   Duration  4.41s (transform 2.72s, setup 0ms, collect 4.00s, tests 113ms, environment 0ms, prepare 102ms)
+
+
+EXIT 0; 4.931s
+
+COMMAND node node_modules/typescript/bin/tsc --noEmit
+
+EXIT 0; 29.541s
+
+COMMAND node node_modules/vitest/vitest.mjs run src/test/characterUi.test.ts -t UI1 control --maxWorkers=1 --minWorkers=1
+
+ RUN  v2.1.9 C:/Users/scoob/.codex/worktrees/character-ui/characterlab
+
+stdout | src/test/characterUi.test.ts > UI1 control mappings address admitted declarations and never learned starting state
+UI1 mappings {"initialReserve":"10","capacity":"100/1","workspace":5,"importance":["1/1","1/1"],"reportAccess":"orderedInputs[matching SOCIAL_SOURCE].payload[1][5]","reports":3}
+
+ ✓ src/test/characterUi.test.ts (3 tests | 2 skipped) 193ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 2 skipped (3)
+   Start at  10:52:45
+   Duration  4.51s (transform 2.72s, setup 0ms, collect 4.01s, tests 193ms, environment 0ms, prepare 105ms)
+
+
+EXIT 0; 5.034s
+
+COMMAND node node_modules/vite/bin/vite.js build
+vite v5.4.21 building for production...
+transforming...
+✓ 115 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                     0.45 kB │ gzip:  0.29 kB
+dist/assets/worker-Disfcqi9.js  2,120.27 kB
+dist/assets/index-Bfp-KINc.css     11.26 kB │ gzip:  3.34 kB
+dist/assets/index-Cm2BFda3.js     403.22 kB │ gzip: 85.26 kB
+✓ built in 5.34s
+
+EXIT 0; 5.728s
+
+COMMAND node scripts/check-reference-boundary.mjs
+Reference boundary check passed.
+
+EXIT 0; 4.076s
+
+FINAL BROWSER after label/contrast changes: reloaded production build; full four-instant run15.54s; labels Make 1 contact / Make 2 contacts; exact47/72 and25/72; keyboard explanation expanded; readable final screenshot inspected. No change to scenario/engine. Final browser interaction conservatively charged90s.
+EXIT BROWSER; 90.000s
+
+FINAL repository checks: npm run check:git-size PASS; initial staged diff-check caught only copied console trailing space and source-test EOF blank line; whitespace corrected without removing evidence. Production imports scan excludes test/Vitest/Node/reference/C3 factories. AGENTS120/CURRENT44/work-order250 nonempty-ending line counts.
+EXIT FINAL-CHECKS; 3.000s
+CUMULATIVE 600.857s /1800s; includes failed checks and330s conservative browser allowance.
