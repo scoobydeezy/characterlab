@@ -15,7 +15,7 @@ Formal amendment: docs/formal/ASSEMBLED_PROFILE_PARAMETERS_V1.md before code.
 Consulted NorthStar7–18/27, Architecture4–5, reference mechanism ledger BIO/ADAPT
 and RO-C3-009/conditional research limits. This adds configurability, not a new verdict.
 Files <=8: new regulatoryProfile.ts; rewardExperience/regulatoryStress/model/body/state;
-new assembledProfileParameters.test.ts; optional test fixture helper.
+new assembledProfileParameters.test.ts and traceBinding version admission.
 Declaration wraps the original versioned declaration; old grammar remains strict.
 Default gain=1000, threshold=0, satiationGain=0, recovery=100 (0..1000 lattice).
 Zero satiation gain preserves the assembled reference rather than silently adopting
@@ -48,3 +48,24 @@ coefficients with declared domains; preserve identity/units/order and alternate 
 Do not relabel absent mechanisms as merely hidden controls or conflate reserve gain
 with satiation. Remaining structured biography/world editors stay explicitly tracked.
 Optimization remains AFTER UI; no framework, new factory or performance project.
+
+UI6a diagnosed null: UI5 social scene has no positive observed threat. Preserve it
+as a zero-response control. Native witness supplies condition1/physical true and
+known-empty mitigation through its existing reappraisal observation at1; same
+tasks, goals, seed and laws. Assert Known appraisal before comparing stress.
+
+Two UI-scene liveness attempts failed (zero, then Unavailable). Stop that contrast.
+Use the existing accepted M179/M445 risk fixture and full original perception
+path at10->11; no further UI-scene tuning. Filter UI6a names to exclude imported
+historical tests. This is the native positive control, not a new product scenario.
+
+## UI6a audit extension — same owner-authorized package
+Before memory edits, add learnedAssociation.ts and affectMemory.ts to UI6a
+(10 production/test files total; no extra test file).
+Expose association acquisition eta and elapsed decay lambda (nonnegative rationals),
+retrieval spread beta [0,1), presentation decay lambda>=0, recency exponent1..16,
+base accessibility weight>=0 and affect/cue weight>=0. Existing equations unchanged.
+Default values1/1/0.5/1/1/1/1 preserve existing behavior; scale1000 stays a unit.
+Versioned memory wrapper, admitted only by0.187; original declarations stay valid.
+Test default equivalence, nondefault acquisition/decay/recall effects and native
+admission/restore with configured memory. No new psychological law or corpus claim.

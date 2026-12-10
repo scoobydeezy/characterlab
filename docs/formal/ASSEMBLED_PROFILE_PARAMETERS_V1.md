@@ -41,3 +41,16 @@ Default new numeric outcomes equal old outcomes, while identity/state/trace sche
 differences are explicit. Nonzero gain and recovery require repeated-response and
 elapsed-time witnesses, plus native owner/trace and exact continuation checks.
 No new Campaign3 verdict. RO-C3-009 and all broader conditional research limits stand.
+
+## Memory coefficients — audit addition, before implementation
+0.187 also admits slot29 ["assembled-memory-profile/0.1", originalDeclaration,
+ [beta, presentationLambda, baseWeight, affectWeight, exponent]].
+The first four entries are exact rationals: beta in[0,1), others>=0.
+Exponent is unsigned1..16. Defaults:1/2,1,1,1,1.
+Inside the original learned-association declaration, eta and lambda become
+nonnegative exact rationals in0.187 (still fixed1 in older versions).
+Association scale1000 remains fixed representation. Acquisition uses admitted eta;
+elapsed association retention uses admitted lambda. Retrieval uses these admitted
+spread/accessibility coefficients; affectWeight multiplies the existing derived
+affect retrieval gain, not an authored emotion. Default algebra is unchanged.
+No new state owner or state schema; parameters are committed in model identity.
