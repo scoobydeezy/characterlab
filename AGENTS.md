@@ -3,7 +3,7 @@
 
 Read [CURRENT.md](docs/planning/CURRENT.md), then
 [ASSEMBLED_CHARACTER_WORK_ORDER.md](docs/planning/ASSEMBLED_CHARACTER_WORK_ORDER.md).
-Current direction: UI1 delivered; resolve measured latency before UI2 under docs/planning/CHARACTER_UI_PLAN.md and CURRENT.md.
+Current direction: UI2–4 under docs/planning/CHARACTER_UI_PLAN.md and CURRENT.md; owner2026-12-10 places optimization AFTER UI completion.
 Owner2026-12-10 authorizes the planned UI work. The old Workbench remains stopped; Campaign4/publishing are separate.
 This UI checkout starts from merged main16044de73; assembly originally began at
 `788e1a89ce44ffe9f8c2b56d9078ee1b6b44d535`. M570 accepts0.186:21 members/15 families/132 clauses/all nine conditions. CURRENT governs the next bounded UI step; do not repeat assembly.

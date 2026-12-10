@@ -1,44 +1,49 @@
-# Current work — UI1 delivered, latency target open
+# Current work — UI2 character editor
 
-Owner2026-12-10 authorized the [character UI plan](CHARACTER_UI_PLAN.md).
-The first live page is implemented on codex/character-ui-plan.
-[UI1 result](CHARACTER_UI1_RESULT.md); [checks](CHARACTER_UI1_CHECKS.txt).
-Before-code card085fb5308; source baseline16044de73; accepted simulation0.186.
-M570:21 members/15 families/132 clauses/nine conditions accepted.
-Research obligations:0 active /18 conditional /0 unowned; RO009 remains conditional.
-The old Workbench and Campaign4 remain stopped. No simulation files changed.
+Owner2026-12-10: finish the UI before optimization. Performance is not a UI gate.
+The later optimization step may simplify, cut and streamline the implementation
+toward the smallest useful version. No such reduction starts in this UI package.
+[UI plan](CHARACTER_UI_PLAN.md); UI1 implementation73c0ab73e and its result retained.
+Engine0.186 remains the accepted baseline;21/15/132/nine conditions unchanged.
+No Campaign4, old Workbench, autonomous peers or publication work is active.
 
-## Delivered UI1 scope
+## UI2 bounded card before code
 
-One page, one assembled engine, one worker; run/cancel/repeat.
-Actual committed history, retained person estimate versus own relationship history,
-and expandable recorded reasons/probabilities. No separate subsystem screens.
-M488 history source, seed0, source/S0/entire ordered inputs byte-exact.
-Run settles instants1..4, then pauses with future inputs retained.
-Native gate: estimate2/3, own cooperation count2, probabilities47/72 and25/72.
-Five UI2 control mappings and knowledge IDs are pinned in the result.
-Editor, second preset, knowledge graph, A/B and export are not implemented yet.
+Three capabilities: five validated controls; two ordinary-history presets;
+visible preparation provenance with immutable run settings while the draft changes.
+One existing page, one worker, same model composition. No new scenario or runtime.
+Source M488 history/witness, seed0; all ordered inputs retained, pause at instant4.
+Two social tasks, third unobserved task, recognized person and body channels.
+Default reserve10/workspace5/importance1+1/reports visible remains source-byte exact.
+Witness preset changes only participated=false at source encounters1/2.
+Five controls use UI1's pinned mappings: initial455/1 anchor454/1 in[0,100];
+definition378/2 integer[0,32]; taskA/B PRIORITY_DISPLAY adoption unit[0,1] at1;
+SOCIAL_SOURCE payload[1][5] admitted report access at1/2/3. Never author learned state.
+Exact decimal input; slider is a convenience, not a two-point configuration gate.
+Presets supply experiences inside the run, not preloaded belief/history.
 
-## Performance disposition and next bounded step
+Files <=12, planned9: src/ui/{setup.ts,Editor.tsx,scenario.ts,session.ts,worker.ts,
+App.tsx,styles.css}; src/test/{characterUiEditor.test.ts,characterUiSource.test.ts}.
+Existing engine, formal contracts, fixture bytes and UI1 asset stay unchanged.
+One compact UI2 result/log; no new generic UI framework or dependency.
 
-Functional UI1 checks pass. The proposed <=5s warm target is **unmet**:
-cold15.63s; warm15.57/15.70s; identical history and state fingerprint.
-Mean warm startup0.22s, prepare2.96s, settle11.57s, projection0.90s.
-Do not claim the quick-run requirement passed or broaden the UI to hide this.
-Phase measurement is complete; no unbounded profiling/optimization work is active.
-Next: a bounded performance package on the exact same source before UI2.
-Write its card before code; profile hot spots, identify one concrete optimization,
-then require identical state/outputs/trace/random addresses at each settled instant.
-No laws, events, endpoint, admission or reference calibration may be weakened.
-No “cached answer” substitution for a real run. Stop on pass; no benchmark sweep.
+Comparisons before execution:
+- Both preset builders equal original history/witness source/S0/full-input bytes.
+- Native witness at4: live estimate2/3, own cooperation0, probabilities25/72+47/72.
+  Native history gate remains UI1's retained control; no new sampled-choice claim.
+- Non-preset reserve37.5/workspace6/importance0.4+0.7, reports visible, history:
+  public prepare/run reaches4; actual adopted fields and report estimate checked.
+- Default source with first three reports hidden: reaches4, person estimate unknown;
+  cooperation stays separate. Do not require an unsupported choice in that arm.
+- Invalid domains/blank/non-finite/malformed values explain rejection before worker.
+- Frozen submitted settings remain unchanged after draft edits; repeat uses submitted
+  setup; stale/cancel checks retained. Edits never relabel an existing history.
 
-## Continuing guardrails
-
-One active card and one validation job. At most3 capabilities/12 production-test files,
-20 evidence files/5MiB,600s per command/1800s cumulative checks including failures.
-Preserve meaningful failed/corrected evidence. No historical corpus/browser parity.
-UI1 used10 production/test files and one result/log; the engine remained unchanged.
-The source equality test alone imports research fixtures; browser code never does.
-No direct authored learned-state injection. Unknowns remain unknown; UI names are metadata.
-Subsequent UI2–4 stay in dependency order under the existing plan.
-Do not resume historical TODOs or create more scenario/catalog/screen tracks.
+Checks: focused source and native adapter tests, types/build/boundaries/Git-size;
+one browser pass for keyboard/numeric/slider/preset/toggle/draft isolation/repeat,
+invalid field errors and narrow layout. Native runs serially, no corpus/browser parity.
+Budget600s/check,1800s cumulative verification including failures;20 evidence/5MiB.
+No latency optimization, benchmark sweep or five-second gate; keep UI responsive.
+Done when five controls and both presets run, validation is clear, preparation is
+visible, completed/running results retain their setup, focused checks pass.
+Then UI3 knowledge view and UI4 comparison/reproduction; optimization follows UI completion.

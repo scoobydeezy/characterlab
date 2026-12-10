@@ -5,7 +5,7 @@ history and inspecting what it knows. Compare two setups without changing the
 simulation's psychology or fragmenting the character into behavioral screens.
 
 Status: UI1 implemented2026-12-10; functional checks pass, warm latency target open.
-See [UI1 result](CHARACTER_UI1_RESULT.md). Profile the measured simulation cost before UI2.
+See [UI1 result](CHARACTER_UI1_RESULT.md). Owner2026-12-10 moves optimization after UI completion; continue UI2–4.
 Baseline: merged main16044de73, assembled rules/registry0.186; [acceptance](ASSEMBLED_CHARACTER_M570_RESULT.md)
 and [RO009 amendment](ASSEMBLED_CHARACTER_M571_RESULT.md). All21/15/132 and nine
 assembly conditions remain accepted;0 active/18 conditional obligations.
@@ -164,13 +164,12 @@ set and focused tests, with exact names/total pinned in its before-code card.
 
 ## Performance and verification
 
-Proposed v1 target on the user's machine: the selected short run including preparation
-and projections completes within5s warm; compare is two such serial runs. Report cold
-startup separately. Measure two identical runs after a cold run; no benchmark sweep.
-This target is not yet demonstrated. If it fails, profile the actual path within UI1
-before broadening. Do not trim predeclared events, omit causal stages, swap in a lighter
-psychology or claim a partial run is complete. Diagnose; a simulation-law change or
-larger performance project requires a separate explicit plan.
+Owner ruling2026-12-10: performance work belongs AFTER the UI is complete.
+UI1 measured roughly15.6s; retain the measurement, but it is not a UI gate.
+Finish UI2–4 without profiling or optimization prerequisites. The subsequent
+optimization step is intended to simplify, cut out, streamline and substantially
+reduce the implementation toward the smallest useful version. Its scope and
+validation belong to that step; this UI package does not start those reductions.
 Draft edits remain responsive and cancellation stays usable during expensive work.
 
 Checks follow the changed risk: adapter/source correspondence, invalid admission,
@@ -199,7 +198,7 @@ No promise that a knowledge visualization is already a general semantic world mo
 ## Planning handoff
 
 The planning-only receipt is75d2ee636; UI1 began under card085fb5308. CURRENT now
-routes the delivered result and next bounded performance package. Keep one plan
+routes the delivered result and next bounded UI step. Keep one plan
 and one compact result per delivered step, with Git carrying revisions.
 Stop at the v1 workflow acceptance;
 do not create continuing audits, catalog versions or more feature prerequisites.
