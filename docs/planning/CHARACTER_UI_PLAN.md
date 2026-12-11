@@ -294,3 +294,11 @@ They do not yet provide arbitrary world/content or rich biography authoring.
 Physical, sensed and learned readouts appear in the main view and A/B comparison.
 Different choices alone remain noncausal without verified paired random draws.
 UI8a/8b results record native evidence, admission and preserved failed controls.
+
+## Owner extension2026-12-11 — explain, continue, compare
+UI9 adds one response inspector on the existing page. UI10 resumes the original
+committed event schedule and saves later checkpoints; it cannot mutate future inputs
+or substitute learned S0 under the existing public contract. UI11 runs a small fixed
+profile/situation/seed selection serially and opens actual records for inspection/A-B.
+Keep unknown/unmapped causes explicit; explanations derive from frozen receipts.
+Each package retains12-file/3-capability,600s/check,1800s cumulative limits.
