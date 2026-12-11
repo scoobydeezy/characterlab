@@ -1,28 +1,23 @@
-# Current work — UI12 breadth suite, native baselines and Studio panel
-Owner2026-12-11 approves updated Control and15 fixed comparisons. UI12a/b pass;
-see CHARACTER_UI12_RESULT.md. Data2.3MB; all30 arms admit; first pair recorded.
-No simulation mechanisms, laws, preset-dispatch psychology or learned S0 changes.
+# Current work — UI12 final Studio validation
+Owner2026-12-11 approved updating Control and a fixed breadth suite.
+Control now executes. All15 comparisons /30 arms are recorded on the same public
+character engine; sources and seeds are fixed. See CHARACTER_UI12_RESULT.md.
+UI12c native checks1598.74/1800s; longest445.87s. Fourteen refreshed arms match
+all original checkpoints/saves; repeat and exact restore/continuation pass.
+The safe-self atom399/3 view omission is repaired without authoritative changes.
 
-## Active bounded card — UI12c baseline measurements and one-page controls
-Record the remaining fixed native arms through the shared public engine. Preserve
-all input bytes, original seeds and declared endpoints in breadth.json. Do not tune
-contrasts to create a choice difference; retain nulls/unknowns. Expected channels
-must exist before a reference is recorded. Full state/output/trace/decision hashes
-at every checkpoint plus model/run/save hashes; readable body, skill, choice,
-self/person belief, attachment and diagnostic readouts supplement the fingerprints.
-Same-model regressions report first changed checkpoint; changed model identities
-require a declared semantic comparison and cannot receive an equivalence badge.
-
-Serial commands (each600s maximum): sleep/sensing/memory; reappraisal/intention/skill;
-relapse/person/relationship; identity/expression/opportunity; longitudinal/attachment.
-Cumulative native budget1800s; if projected over, split before the next group.
-After baselines: one collapsed panel in existing Studio, comparison dropdown,
-paired readouts, run one/all serially, cancel, bounded queue and compact export.
-Original editor/preset experiment remains separate; no new subsystem screens.
-<=12 production/test files,20 evidence files/5MiB; no standalone engine or factory.
-UI/check budget1800s separate bounded package if native reaches the limit.
-Checks: exact repeat and save/restore continuation, corruption/mismatch handling,
-source-admission preservation; types/build/boundaries; one UI run/cancel and narrow
-layout check. No full-family requalification: production psychology is untouched.
-Done:30 recorded native arms, usable panel, correct cancellation/status/export,
-passing checks, compact result and committed intended changes. Stop at15 pairs.
+## Active bounded card — UI12d final validation, then stop
+No new comparisons, psychology, content expansion or optimization. Finish the
+single-page suite panel already implemented: select comparison, paired readouts,
+history differences, reference check, serial one/all, cancellation and export.
+At most12 production/test files for diagnosed UI repairs;20 evidence files/5MiB.
+600s/check and600s cumulative validation. One long-running check at a time.
+Checks: UI queue cancellation/stale/malformed/incomplete/timeout controls;
+all30 reference entries and readout sanity; safe-self exact grammar/private/future
+rejections; existing fixture extraction with all source bytes equal (admission
+already passed); types/build/boundaries; one browser run/cancel/export, narrow
+layout. Static type refinement of shared metrics has no runtime effect.
+Native full trajectories remain preserved; rerun only if a repair invalidates one.
+No research verdict, obligation or psychological contract changes are being made.
+Done: checks pass, compact UI12 result records failures/limits, intended files
+committed, updated Studio available. No automatic expansion after these15 pairs.
