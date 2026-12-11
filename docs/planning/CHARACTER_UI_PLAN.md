@@ -346,3 +346,19 @@ UI equivalence is scoped to supported semantic fields; full acceptance remains
 a separate requirement. Engine storage may change without recreating old records.
 Live continuation caching and stage profiling belong to later optimization, with
 replay/import timings excluded from benchmark claims.
+
+## Shared inspection and optimization preparation — UI13–15
+Ordinary, batch and replayed breadth runs share History, Knowledge, response
+inspection and A/B navigation. Each engine supplies typed inspection/1 projections;
+raw current-engine decoding stays in its adapter. The semantic comparator reports
+all mapped checkpoint/field differences and missing/unsupported coverage, with
+export. Same-layout state differences are diagnostics, not preservation requirements.
+History includes A/B quantity charts with exact-value tables, actual supplied-event
+schedules, checkpoint timing/size, and expandable stage/state/random-draw details.
+Draw pairing checks algorithm, seed, effective key, purpose, domain and result.
+Explanations show recorded reason score distributions and source record types.
+Batch opening uses existing records. Continue caching and stage/owner profiling
+remain optimization work; per-setting consumption is not instrumented or inferred
+from an unchanged outcome. Existing editable presets and the fixed native suite
+remain distinct configurations of the same character. No new scenarios or laws.
+See CHARACTER_UI13_RESULT.md through CHARACTER_UI15_RESULT.md for validation.

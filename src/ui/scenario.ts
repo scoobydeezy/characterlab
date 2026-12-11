@@ -100,6 +100,7 @@ export function labelsFor(s: ProjectionContext) {
     return { label: (v: CanonicalValue) => labels.get(key(v)) ?? identityText(v), labels };
 }
 function identityText(v: CanonicalValue): string {
+    if(typeof v !== 'boolean' && v.kind === 'record' && v.schema.typeId === 371n) return identityText(f(v,2n));
     if (typeof v !== 'boolean' && v.kind === 'typedIdentifier' && typeof v.payload !== 'boolean' && v.payload.kind === 'text')
         return txt(v.payload);
     return 'Unlabelled declared item';

@@ -25,6 +25,7 @@ export type StateLeaf = {
     bytes: number;
 };
 export type Draw = {
+    algorithm?:string;
     key: string;
     address: string;
     purpose: string;
@@ -112,6 +113,7 @@ export function compareInspection(a: InspectionRun, b: InspectionRun) {
             rows.push({ at, key: 'keys', group: 'Coverage', label: 'Ambiguous semantic keys', a: 'Unalignable', b: 'Unalignable', status: 'unsupported' });
             continue;
         }
+        if(!x.fields.length&&!y.fields.length){rows.push({at,key:'fields',group:'Coverage',label:'Semantic fields',a:'None mapped',b:'None mapped',status:'unsupported'});continue;}
         for (const key of new Set([...x.fields, ...y.fields].map(f => f.key))) {
             const l = x.fields.find(f => f.key === key), r = y.fields.find(f => f.key === key), f = l ?? r!;
             const status = !l || !r ? 'missing' : l.status === 'unsupported' || r.status === 'unsupported' ? 'unsupported' : l.value !== r.value || l.status !== r.status ? 'different' : undefined;
@@ -127,6 +129,23 @@ export function pairedDraws(a: InspectionRun, b: InspectionRun, at: number) {
     const x = a.frames.find(f => f.at === at)?.inspection?.draws ?? [], y = b.frames.find(f => f.at === at)?.inspection?.draws ?? [];
     if (!a.seed || a.seed !== b.seed)
         return { matched: 0, totalA: x.length, totalB: y.length, status: 'Seed identity differs or is unavailable' };
-    const matches = x.filter(d => y.some(e => d.key === e.key && d.span === e.span && d.result === e.result));
+    if(new Set(x.map(d=>d.key)).size!==x.length||new Set(y.map(d=>d.key)).size!==y.length)return {matched:0,totalA:x.length,totalB:y.length,status:'Duplicate draw keys cannot be aligned'};
+    if([...x,...y].some(d=>!d.algorithm))return {matched:0,totalA:x.length,totalB:y.length,status:'Random algorithm identity unavailable'};
+    const matches = x.filter(d => y.some(e => d.algorithm===e.algorithm && d.key === e.key && d.purpose===e.purpose && d.span === e.span && d.result === e.result));
     return { matched: matches.length, totalA: x.length, totalB: y.length, status: !x.length && !y.length ? 'No draws at this instant' : matches.length === x.length && matches.length === y.length ? 'All recorded draws paired' : matches.length ? 'Partial pairing' : 'No verified shared draws' };
 }
+
+/** Chart conversion only; exact values remain in tables. Unknown is never zero. */
+export function numericValue(value:string):number|undefined{
+ if(!/^[+-]?\d+(?:\.\d+)?(?:\/[+-]?\d+)?$/.test(value))return undefined;
+ const [n,d=1]=value.split('/').map(Number),x=n/d;return Number.isFinite(x)?x:undefined;
+}
+export function chartPoints(run:InspectionRun,key:string,times?:number[]){return (times??run.frames.map(f=>f.at)).map(at=>{
+ const i=run.frames.find(f=>f.at===at)?.inspection;let exact:string|undefined;
+ if(key==='cost/settle')exact=i?.cost?String(i.cost.settleMs):undefined;
+ else if(key==='cost/project')exact=i?.cost?String(i.cost.projectMs):undefined;
+ else if(key==='size/state')exact=i?String(i.stateBytes):undefined;
+ else if(key==='size/records')exact=i?String(i.state.length):undefined;
+ else {const v=i?.fields.find(v=>v.key===key);if(v?.status==='known')exact=v.value;}
+ return {at,exact,value:exact===undefined?undefined:numericValue(exact)};
+});}

@@ -1,3 +1,4 @@
+import {RANDOM_ALGORITHM_VERSION} from '../substrate/random';
 /** Decoder for full assembled0.186/0.187 only. Raw data is simulator inspection. */
 import { canonicalEncode as encode, type CanonicalValue as V } from '../substrate/canonicalEncoding';
 import { decodeCognitive as decode } from '../assembled/codecs';
@@ -58,7 +59,7 @@ export async function projectFull(snapshot: Snapshot, history: Uint8Array, sourc
         add('response/verdict', 'Appraisal', 'Response', r.verdict);
         add('response/forecast', 'Appraisal', 'Forecast', r.forecast ?? 'Unknown');
         for (const a of r.appraisals)
-            add('appraisal/' + a.task, 'Appraisal', a.task, a.status + (a.distance ? ' ' + a.distance : ''));
+            add('appraisal/' + a.taskId, 'Appraisal', a.task, a.status + (a.distance ? ' ' + a.distance : ''));
         add('execution', 'Execution', 'Requested / completed', JSON.stringify(r.execution));
     }
     const entries = restoreAuthoritativeState(decode(snapshot.state)).entries();
@@ -74,7 +75,7 @@ export async function projectFull(snapshot: Snapshot, history: Uint8Array, sourc
             if (typeof d === 'boolean' || d.kind !== 'record' || d.schema.typeId !== 411n)
                 continue;
             const address = f(d, 1n);
-            draws.push({ key: await hash(encode(f(d, 2n))), address: await hash(encode(address)), purpose: preview(f(address, 2n)), result: preview(f(d, 3n)), span: preview(f(d, 4n)) });
+            draws.push({ algorithm:RANDOM_ALGORITHM_VERSION,key: await hash(encode(f(d, 2n))), address: await hash(encode(address)), purpose: preview(f(address, 2n)), result: preview(f(d, 3n)), span: preview(f(d, 4n)) });
         }
     }
     frame.inspection = { version: 'inspection/1', fields, stateLayout: source.rulesVersion, state, draws, trace: [...groups.values()], stateBytes: snapshot.state.length, outputBytes: snapshot.outputs.length, traceBytes: snapshot.trace.length };
