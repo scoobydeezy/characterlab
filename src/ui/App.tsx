@@ -1,3 +1,4 @@
+import {BatchPanel} from './BatchPanel';
 import {RunControls} from './RunControls';
 import {runOptions,MAX_CHECKPOINTS,type RunOptions} from './runOptions';
 import {ResponseInspector} from './ResponseInspector';
@@ -37,7 +38,7 @@ function HistoryStep({frame,onExplain}:{frame:Frame;onExplain:(r:Response)=>void
 }
 export function App(){
  const [session,setSession]=useState<Session>(initialSession),[draft,setDraft]=useState<Setup>(defaultSetup),controller=useRef<RunSession>();
- const [seed,setSeed]=useState('0'),[steps,setSteps]=useState('');
+ const [seed,setSeed]=useState('0'),[steps,setSteps]=useState(''),[batchBusy,setBatchBusy]=useState(false);
  const [explanation,setExplanation]=useState<{frame:Frame;response:Response}>();
  const [downloadUrl,setDownloadUrl]=useState(''),[profileOpen,setProfileOpen]=useState(false);
  const [pinned,setPinned]=useState<RunRecord>(),[comparing,setComparing]=useState(false),[fileError,setFileError]=useState(''),[reading,setReading]=useState(false),fileInput=useRef<HTMLInputElement>(null);
@@ -45,7 +46,7 @@ export function App(){
  const [view,setView]=useState<'history'|'knowledge'>('history'),[selection,setSelection]=useState<{run:number;at:number}|null>(null),[jump,setJump]=useState<Evidence|null>(null);
  useEffect(()=>{if(jump&&view==='history'){document.getElementById('evidence-'+jump.kind+jump.id)?.focus();setJump(null);}},[jump,view]);
  useEffect(()=>{const c=new RunSession(setSession);controller.current=c;return ()=>c.dispose();},[]);
- const running=session.status==='running',busy=running||reading,current=completedRun(session),last=session.frames.at(-1),chosen=session.frames.flatMap(f=>f.decisions).at(-1);
+ const running=session.status==='running',busy=running||reading||batchBusy,current=completedRun(session),last=session.frames.at(-1),chosen=session.frames.flatMap(f=>f.decisions).at(-1);
  const selected=session.frames.find(f=>selection?.run===session.id&&f.at===selection.at)??last;
  const openEvidence=(e:Evidence)=>{setComparing(false);setSelection({run:session.id,at:e.at});setView('history');setJump(e);};
  let options:RunOptions|undefined,optionError='';try{options=runOptions(draft,{seed,steps:steps.trim()===''?situationEnd(draft):/^\d+$/.test(steps)?Number(steps):NaN});}catch(e){optionError=String(e);}
@@ -72,6 +73,7 @@ export function App(){
    </aside>
    <section className="results" aria-label="Simulation"><div className="run-panel"><div><p className="section-label">Short simulation</p><h2>From evidence to response</h2><p>Run your draft, or repeat the recorded setup exactly.</p></div><div className="run-actions"><button className="primary" disabled={busy||invalid} onClick={()=>controller.current?.start(draft,options)}><span aria-hidden="true">▶</span>Run draft</button>{session.setup&&!busy&&<button className="secondary" onClick={()=>controller.current?.start(session.setup!,session.options)}>Repeat run</button>}{current&&!busy&&!current.exhausted&&current.frames.length<MAX_CHECKPOINTS&&<button className="secondary" onClick={()=>controller.current?.continue()}>Continue {Math.min(4,MAX_CHECKPOINTS-current.frames.length)} checkpoints</button>}{running&&<button className="secondary" onClick={()=>controller.current?.cancel()}>Cancel run</button>}</div></div>
     <div className="experiment-bar" aria-label="Experiment controls"><button className="secondary" disabled={!current||busy} onClick={()=>{if(current){setPinned(pinRun(current));setComparing(true);}}}>{pinned?'Replace pinned A':'Pin as A'}</button><a className="secondary" href={current&&!busy?downloadUrl:undefined} download="characterlab-experiment.json" aria-disabled={!current||busy||!downloadUrl} onClick={e=>{if(!current||busy||!downloadUrl)e.preventDefault();}}>Save experiment</a><button className="secondary" disabled={busy} onClick={()=>fileInput.current?.click()}>Open experiment</button><input ref={fileInput} type="file" accept=".json,application/json" aria-label="Experiment file" hidden onChange={e=>void openExperiment(e.target.files?.[0])}/></div>
+    <BatchPanel draft={draft} options={options} disabled={running||reading} onBusy={setBatchBusy} onOpen={r=>controller.current?.importExperiment(experiment(r,pinned))} onPin={r=>{setPinned(pinRun(r));setComparing(true);}}/>
     {pinned&&<div className="pinned-strip"><span><strong>A is pinned</strong> · {presetName(pinned.setup)} · {situationName(pinned.setup)}. Edit the draft and run B to compare.</span><button className="evidence-link" disabled={busy} onClick={()=>{setPinned(undefined);setComparing(false);}}>Clear A</button></div>}
     {session.notice&&<p className="notice" role="status">{session.notice}</p>}
     {fileError&&<p className="error" role="alert">{fileError} The recorded run and pin are unchanged.</p>}

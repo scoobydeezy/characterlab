@@ -21,4 +21,4 @@ That unsupported fixture assumption was removed, and actual increasing clock val
 and final snapshot agreement checked instead. This did not alter source inputs or
 continuation semantics. Failed command459.49s; final corrected check passes.
 Ten production/test files. Cumulative verification stays below1800s; no extensions.
-Build/type/reference-boundary verification passes (existing large-bundle warning). Combined browser check followsUI11.
+Build/type/reference-boundary verification passes (existing large-bundle warning). Combined browser check passes; see CHARACTER_UI11_RESULT.md.

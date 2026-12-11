@@ -1,13 +1,17 @@
+import {runBatch} from './batchRunner';
+import type {BatchCase,BatchReply} from './batch';
 import type {RunOptions} from './runOptions';
 import {recordRun,restoreRecordedRun,continueRecordedRun} from './execution';
 import {validateExperiment,type Experiment,type SavedRun} from './archive';
 import type {Reply} from './session';
 import type {Setup} from './setup';
-const send=(message:Reply)=>self.postMessage(message);
-self.onmessage=async(event:MessageEvent<{id:number;setup?:Setup;options?:RunOptions;continuation?:SavedRun;experiment?:Experiment}>)=>{
- const {id,setup,options,continuation,experiment}=event.data,start=performance.now();
+const send=(message:Reply|BatchReply)=>self.postMessage(message);
+self.onmessage=async(event:MessageEvent<{id:number;batch?:BatchCase[];setup?:Setup;options?:RunOptions;continuation?:SavedRun;experiment?:Experiment}>)=>{
+ const {id,batch,setup,options,continuation,experiment}=event.data,start=performance.now();
  try{
-  if(experiment){
+  if(batch){
+   await runBatch(batch,row=>send({id,kind:'batch-row',row}));send({id,kind:'batch-done'});
+  }else if(experiment){
    const archive=validateExperiment(experiment);
    const pinned=archive.pinned?(await restoreRecordedRun(archive.pinned)).record:undefined;
    const result=await restoreRecordedRun(archive.current);

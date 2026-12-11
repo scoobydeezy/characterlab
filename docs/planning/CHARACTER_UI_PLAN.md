@@ -302,3 +302,16 @@ or substitute learned S0 under the existing public contract. UI11 runs a small f
 profile/situation/seed selection serially and opens actual records for inspection/A-B.
 Keep unknown/unmapped causes explicit; explanations derive from frozen receipts.
 Each package retains12-file/3-capability,600s/check,1800s cumulative limits.
+
+## Explain, continue and compare — UI9–11 delivered2026-12-11
+One response inspector shows frozen operands, mapped evidence, reasons, probabilities
+and joined execution; unknown/unmapped paths are explicit. Native no-choice and
+execution controls pass. Run controls record seed and1–24 checkpoints. Continue
+retains the same character and original event schedule, adding up to four checkpoints;
+version4 experiments reproduce later checkpoints exactly (versions1–3 still load).
+The collapsed comparison panel freezes up to six profile/situation/seed cases, at
+most48 checkpoints, and runs serially with cancellation and a ten-minute queue cap.
+Open verified results, pin A and navigate the first mapped difference on this page.
+Native, build and combined desktop/narrow browser checks pass; see UI9–11 results.
+No arbitrary future-input editing, complete causal graph, general world editor or
+performance reduction was added. Optimization remains separately scoped.

@@ -1,28 +1,31 @@
-# Current work — UI11 bounded comparisons
-Owner2026-12-11 approves explain/continue/bounded comparisons. UI9 andUI10 native,
-type/build/reference-boundary checks pass; compact results preserve corrections.
-Combined browser workflow follows this package. No optimization or new psychology.
+# Current work — Character Studio workflows delivered
+Owner2026-12-11 approved explain/continue/bounded comparisons on the existing page.
+UI9–11 are complete. No active implementation or validation milestone.
 
-## Active bounded card (written before code)
-Capabilities: select a bounded profile x situation x seed set; execute serially with
-cancel/timeout preservation; open actual records and pin A with displayed divergence.
-Limit6 cases and48 total checkpoints; each1–24 checkpoints. Maximum600s queue.
-Selections freeze complete editable setups/options before starting. No preset-specific
-runtime; all calls use the same public recordRun boundary. One active worker total.
-Cancelling/failed queue retains completed rows; late messages cannot publish results.
-Existing main recorded run/pin remain unchanged until explicitly opened/pinned.
-Open goes through the archive restore boundary. No aggregate winner or causal claim
-from different random choices; seed equality is not verified paired randomness.
-Comparison labels the first mapped differing area at a common checkpoint; omitted
-owners and unmatched checkpoints remain outside that display claim.
-Files<=12: batch, batchRunner, batchSession, BatchPanel, worker, App, Comparison,
-styles, focused test. No model/schema/contract changes or new situation inputs.
-Predeclared checks: invalid/oversize plans rejected; immutable setup snapshots;
-serial executor; cancel/stale/partial failure preservation; two actual seed0/1
-control cases through4 yield real records/identities/options (no chosen-action gate).
-Compare known same-history/probability/execution changes without dynamic-ID pairing.
-Checks serial: focused native/unit tests, build/boundary, one combined browser pass
-(explanation, explicit options, continuation, two-case batch, inspect/pin; narrow view).
-600s/command,1800s cumulative,20 evidence files/5MiB. Stop on pass. No extension.
-Done: three integrated workflows usable on one page with honest limitations.
-After completion: review; optimization remains a separately authorized next step.
+## Delivered
+Response inspector: frozen workspace/appraisal/candidates, actual reasons and
+probabilities, exact mapped evidence, requested versus completed execution.
+Unknown names and unmapped causal paths are explicit; no invented inner narrative.
+Run controls: seed0..4294967295,1–24 committed checkpoints; Continue adds up to4
+using the original saved character and event schedule. Draft edits cannot affect it.
+Seed0 preserves original bytes; other numbers encode into the final four bytes of
+32-byte seeds. Archive version4 records options; versions1–3 preserve defaults.
+Bounded comparisons: up to6 immutable configurations/48 total checkpoints, serial
+worker,10-minute queue cap; completed results survive cancel/error/timeout.
+Open a verified result, pin A and select the first displayed differing area.
+
+## Acceptance and retained boundaries
+UI9–11 compact results record native checks, corrections and combined browser pass.
+UI10 continuation matches uninterrupted frames/full save/identity; later restore and
+metadata rejection pass. UI11 native two-case queue and boundary tests pass.
+Build/TypeScript/reference boundary pass. Narrow browser layout and full workflow
+pass. No simulation laws, contracts or source inputs changed in these packages.
+Each package stayed within12 production/test files and1800s verification, no extensions.
+The accepted0.186 character and configurable0.187 candidate remain distinct.
+Equal seeds are not verified paired draws; mapped differences are not full causal proof.
+Continue cannot append or rewrite future inputs or change to a new situation.
+The original Workbench remains stopped; Campaign4 and optimization are separate.
+
+## Next direction
+Review the delivered one-page UI. Do not start optimization or expand scope from
+these passes alone. CHARACTER_UI_PLAN.md and UI9–11 results are the current record.

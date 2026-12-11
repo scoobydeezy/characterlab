@@ -10,5 +10,5 @@ show zero/positive completion; empty workspace explains no candidates with unkno
 forecast; settling later does not mutate recorded frames. Three actual runs, seed0.
 Initial build found missing TypeScript record narrowing; explicit type guard repaired
 it without changing parsed values. Six production/test files; no simulation changes.
-Browser inspection will be checked with the combined UI9–11 workflow, once built.
+Combined browser inspection passes; see CHARACTER_UI11_RESULT.md.
 Final TypeScript/build/reference-boundary checks pass; existing large bundle warning retained.
