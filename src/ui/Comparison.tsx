@@ -1,3 +1,4 @@
+import {runOptions} from './runOptions';
 import {profileFields} from './profile';
 import type {RunRecord} from './archive';
 import {fields,experienceName,situationName,type Setup} from './setup';
@@ -47,7 +48,7 @@ export function decisionRows(a?:Frame,b?:Frame):Row[]{
 }
 export function Comparison({a,b,at,view,onInstant}:{a:RunRecord;b:RunRecord;at:number;view:'history'|'knowledge';onInstant:(at:number)=>void}){
  const fa=a.frames.find(f=>f.at===at),fb=b.frames.find(f=>f.at===at),first=firstDifference(a,b),rows=decisionRows(fa,fb);
- const setup=setupRows(a.setup,b.setup),changes=setup.filter(r=>r.a!==r.b);
+ const setup=[...setupRows(a.setup,b.setup),{label:'Seed',a:runOptions(a.setup,a.options).seed,b:runOptions(b.setup,b.options).seed},{label:'Checkpoint limit',a:String(runOptions(a.setup,a.options).steps),b:String(runOptions(b.setup,b.options).steps)}],changes=setup.filter(r=>r.a!==r.b);
  const knowledge:Row[]=[
  {key:'belief',label:'Familiar person estimate',a:fa?(fa.estimate?.exact??'Unknown'):'Unavailable',b:fb?(fb.estimate?.exact??'Unknown'):'Unavailable',delta:delta(fa?.estimate??undefined,fb?.estimate??undefined)},
  {key:'reports',label:'Admitted person observations',a:fa?String(fa.reports):'Unavailable',b:fb?String(fb.reports):'Unavailable'},
@@ -61,7 +62,7 @@ export function Comparison({a,b,at,view,onInstant}:{a:RunRecord;b:RunRecord;at:n
   <div className="comparison-measures"><span>Recorded implementations shown above</span><span>Simulation A: {a.measurement?(a.measurement.settle/1000).toFixed(2)+' s':'Not measured'}</span><span>Simulation B: {b.measurement?(b.measurement.settle/1000).toFixed(2)+' s':'Not measured'}</span><span>Save bytes A / B: {saveBytes(a.save).toLocaleString()} / {saveBytes(b.save).toLocaleString()}</span></div>
   <p className="small">Single-run timings describe simulation settlement separately from preparation and display projection. Imported runs have no benchmark timing. This is not a speedup or memory-use qualification.</p>
   {a.setup.situation!==b.setup.situation&&<p className="notice">Different situations: compare responses in context. The declared person, tasks and actions share identities; supplied evidence and pause points can differ. Missing checkpoints stay unavailable.</p>}
-  <p className="coupling-note"><strong>Shared dice: unavailable.</strong> Both runs use seed 0, but their random draws have not been verified as paired. Read probability and reason differences directly; a different sampled choice alone does not isolate the effect of your edit.</p>
+  <p className="coupling-note"><strong>Shared dice: unavailable.</strong> The seeds are recorded above; their random draws have not been verified as paired. Read probability and reason differences directly; a different sampled choice alone does not isolate the effect of your edit.</p>
   {view==='history'&&<div className="comparison-histories">{[{label:'A · pinned',frame:fa},{label:'B · current',frame:fb}].map(({label,frame})=><section key={label}><h3>{label}</h3>{frame?<><p className="small">Observed at instant {frame.at}</p>{frame.events.length?<ul>{frame.events.map(e=><li key={e.kind+e.id}>{e.text}</li>)}</ul>:<p className="small">No new mapped person event.</p>}</>:<p>Checkpoint unavailable.</p>}</section>)}</div>}
   <CompareTable title={'Body and learning at instant '+at} rows={[...new Map([...(fa?.metrics??[]),...(fb?.metrics??[])].map(m=>[m.id,m])).values()].map(m=>({key:m.id,label:m.kind+' · '+m.label,a:metricDisplay(fa,m.id),b:metricDisplay(fb,m.id)}))}/>
   <CompareTable title={'Knowledge at instant '+at} rows={knowledge}/>

@@ -1,10 +1,11 @@
-import {recordRun,restoreRecordedRun} from './execution';
-import {validateExperiment,type Experiment} from './archive';
+import type {RunOptions} from './runOptions';
+import {recordRun,restoreRecordedRun,continueRecordedRun} from './execution';
+import {validateExperiment,type Experiment,type SavedRun} from './archive';
 import type {Reply} from './session';
 import type {Setup} from './setup';
 const send=(message:Reply)=>self.postMessage(message);
-self.onmessage=async(event:MessageEvent<{id:number;setup?:Setup;experiment?:Experiment}>)=>{
- const {id,setup,experiment}=event.data,start=performance.now();
+self.onmessage=async(event:MessageEvent<{id:number;setup?:Setup;options?:RunOptions;continuation?:SavedRun;experiment?:Experiment}>)=>{
+ const {id,setup,options,continuation,experiment}=event.data,start=performance.now();
  try{
   if(experiment){
    const archive=validateExperiment(experiment);
@@ -12,8 +13,11 @@ self.onmessage=async(event:MessageEvent<{id:number;setup?:Setup;experiment?:Expe
    const result=await restoreRecordedRun(archive.current);
    result.timing.total=performance.now()-start;
    send({id,kind:'done',timing:result.timing,fingerprint:result.record.fingerprint,record:result.record,imported:{pinned}});
+  }else if(continuation){
+   const result=await continueRecordedRun(continuation,4,frame=>send({id,kind:'frame',frame}));
+   send({id,kind:'done',timing:result.timing,fingerprint:result.record.fingerprint,record:result.record});
   }else{
-   const result=await recordRun(setup!,frame=>send({id,kind:'frame',frame}));
+   const result=await recordRun(setup!,frame=>send({id,kind:'frame',frame}),options);
    send({id,kind:'done',timing:result.timing,fingerprint:result.record.fingerprint,record:result.record});
   }
  }catch(error){send({id,kind:'error',message:error instanceof Error?error.message:String(error)});}
