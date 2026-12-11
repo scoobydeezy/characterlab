@@ -1,3 +1,4 @@
+import { inspectRecord } from '../ui/archive';
 import { it, expect } from 'vitest';
 import { compareInspection, pairedDraws, type InspectionRun } from '../ui/inspection';
 import { runBreadthArm, readBreadthManifest, compareBreadth } from '../ui/breadthRunner';
@@ -45,4 +46,12 @@ for (const id of (process.env.UI13_CASES ?? 'need,identity,attachment').split(',
             console.info('UI13 preserved ' + id + '/' + arm);
         }
     }, 590000);
-it('UI13 ordinary Control uses the same inspection contract', async () => { const r = await recordRun(defaultSetup, undefined, { seed: '0', steps: 1 }); expect(r.record.frames[0].inspection?.version).toBe('inspection/1'); expect(r.record.frames[0].inspection?.trace.length).toBeGreaterThan(0); }, 120000);
+it('UI13 ordinary Control uses the same inspection contract', async () => {
+    const r = await recordRun(defaultSetup, undefined, { seed: '0', steps: 1 });
+    expect(r.record.frames[0].inspection?.version).toBe('inspection/1');
+    expect(r.record.frames[0].inspection?.trace.length).toBeGreaterThan(0);
+    expect(r.record.schedule!.length).toBeGreaterThan(0);
+    expect(r.record.seedIdentity).toMatch(/^[a-f0-9]{64}$/);
+    expect(inspectRecord(r.record).frames[0].inspection?.cost?.settleMs).toBeGreaterThan(0);
+    expect(inspectRecord({ ...r.record, measurement: undefined }).frames[0].inspection?.cost).toBeUndefined();
+}, 120000);

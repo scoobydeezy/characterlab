@@ -8,17 +8,25 @@ export { implementation } from './adapters';
 import { implementation } from './adapters';
 import type { RunPort, EngineAdapter } from './inspection';
 type CharacterRun = RunPort;
+const checkpointCosts = new WeakMap<Frame, {
+    at: number;
+    settleMs: number;
+    projectMs: number;
+}>();
 async function finish(run: CharacterRun, setup: Setup, options: RunOptions, frames: Frame[], timing: Timing, start: number, exhausted = false) {
     const digest = await crypto.subtle.digest('SHA-256', Uint8Array.from(run.snapshot().state));
     const fingerprint = Array.from(new Uint8Array(digest), v => v.toString(16).padStart(2, '0')).join('');
+    const source = scenario(setup), engine = implementation(setup.implementation), seedBytes = seededInput(source.input, options.seed).runSeed;
+    const seedIdentity = Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256', Uint8Array.from(seedBytes))), v => v.toString(16).padStart(2, '0')).join('');
     timing.total = performance.now() - start;
-    const record: RunRecord = { setup, options, exhausted, frames, fingerprint, save: toBase64(run.save()), measurement: { prepare: timing.prepare, settle: timing.settle, project: timing.project, total: timing.total } };
+    const record: RunRecord = { schedule: engine.schedule(source.input.orderedInputs), seedIdentity, checkpointCosts: frames.flatMap(f => { const c = checkpointCosts.get(f); return c ? [c] : []; }), setup, options, exhausted, frames, fingerprint, save: toBase64(run.save()), measurement: { prepare: timing.prepare, settle: timing.settle, project: timing.project, total: timing.total } };
     return { record, run, timing };
 }
 async function advance(run: CharacterRun, s: ReturnType<typeof scenario>, engine: EngineAdapter, frames: Frame[], steps: number, timing: Timing, onFrame?: (frame: Frame) => void) {
     while (frames.length < steps) {
         const begin = performance.now(), settled = await run.settleNextInstant();
-        timing.settle += performance.now() - begin;
+        const settleMs = performance.now() - begin;
+        timing.settle += settleMs;
         if (!settled)
             return true;
         const projection = performance.now(), snapshot = run.snapshot();
@@ -26,7 +34,9 @@ async function advance(run: CharacterRun, s: ReturnType<typeof scenario>, engine
             throw Error('Committed instants must increase.');
         const frame = await engine.project(snapshot, run.decisionHistory(), s.source, s);
         frames.push(frame);
-        timing.project += performance.now() - projection;
+        const projectMs = performance.now() - projection;
+        timing.project += projectMs;
+        checkpointCosts.set(frame, { at: frame.at, settleMs, projectMs });
         onFrame?.(frame);
     }
     return false;

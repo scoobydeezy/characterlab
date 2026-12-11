@@ -1,22 +1,23 @@
-# Current work — UI14 unified inspection and comparisons
-UI13 passes: six fixed need/identity/attachment arms preserve every checkpoint/save;
-ordinary Control shares the typed adapter projection. See CHARACTER_UI13_RESULT.md.
+# Current work — UI15 history, diagnostics and final delivery
+UI13–14 delivered the adapter boundary and common inspection/A-B workflow.
+See CHARACTER_UI13_RESULT.md and CHARACTER_UI14_RESULT.md. Fixed UI12 baselines
+remain unchanged; six representative native arms preserve all checkpoints/saves.
 
-## Active bounded card — UI14
-Owner review authorization continues; baseline is UI13 plus frozen UI12 references.
-Capabilities: (1) open/pin any completed breadth or ordinary run in the same views,
-(2) semantic A/B differences across all checkpoints, (3) attached cost/schedule
-metadata and broader evidence-source labels. No new runtime or psychological law.
-Files: App.tsx, BreadthPanel.tsx, BatchPanel.tsx, Knowledge.tsx,
-ResponseInspector.tsx, InspectionPanels.tsx, archive.ts, session.ts, execution.ts,
-inspection.ts, styles.css, characterInspection.test.ts (at most12).
-Comparison: identical projected records match despite differing storage/timings;
-changed field, absent checkpoint, duplicate key and unsupported mapping cannot pass.
-In-session batch open is a detached display, not an import/replay; external files
-still verify through restore. Breadth references without frames require replay.
-Checks: affected UI/session tests; types/build; ordinary one-instant metadata;
-final browser open/pin/history/knowledge/explanation after UI15. At most600s/check,
-1800s cumulative;20 evidence files/5MiB; no replay of unaffected30-arm baseline.
-Done: one inspection workflow, explicit semantic comparison limits and no missing
-run treated as equal; then commit and advance to UI15 history/cost displays.
-Incremental Continue and stage profiling remain the later optimization work.
+## Active bounded card — UI15
+Capabilities: (1) selected A/B time series and supplied-event schedule, (2) per-
+checkpoint cost/size and expandable trace/state/dice inspection, (3) concise help
+and richer recorded arbitration explanation. One page, no subsystem screens.
+Files: RunInsights.tsx, App.tsx, styles.css, CharacterProfile.tsx,
+ResponseInspector.tsx, explanation.ts, inspection.ts, fullInspection.ts,
+InspectionPanels.tsx and focused inspection test; at most12 production/test files.
+No authoritative engine changes or new profile/situation variants. Raw input schedule
+is simulator information, never a claim that the character noticed those inputs.
+Charts preserve missing values as gaps and offer exact table values. Stage cost and
+per-setting usage are not invented from trace activity; unsupported instrumentation
+is clearly labelled. Native continuation caching remains optimization-phase work.
+Checks: chart-gap/semantic/cost units; one fixed ordinary four-instant run for
+arbitration/draw projection; types/build/boundaries; one browser breadth replay,
+open/pin/knowledge/explain/compare/chart/schedule/diagnostic/export/narrow-layout
+check.600s/check,1800s total;20 evidence files/5MiB. No full30-arm parity rerun.
+Done: those controls pass, compact result documents remaining optimization-only
+items, intended changes committed and Studio available; stop UI expansion.
