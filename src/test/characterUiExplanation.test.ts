@@ -3,7 +3,8 @@ import {recordRun} from '../ui/execution';
 import {defaultSetup} from '../ui/setup';
 // Social evidence1–3, reserve10, seed0; compare execution permission alone.
 it('UI9 frozen response operands and linked execution preserve their distinction',async()=>{
- const off=await recordRun(defaultSetup),on=await recordRun({...defaultSetup,profile:{...defaultSetup.profile,executionPermitted:'1'}});
+ expect(defaultSetup.profile.executionPermitted).toBe('1');
+ const off=await recordRun({...defaultSetup,profile:{...defaultSetup.profile,executionPermitted:'0'}}),on=await recordRun(defaultSetup);
  for(const r of [off,on]){const frame=r.record.frames.at(-1)!,response=frame.responses![0];expect(response.id).toBe(frame.decisions[0].id);expect(response.forecast).not.toBeNull();expect(response.appraisals.length).toBeGreaterThan(0);expect(response.candidates.length).toBeGreaterThan(0);expect(response.execution).toHaveLength(1);expect(Number(response.execution[0].requested)).toBeGreaterThan(0);}
  expect(off.record.frames.at(-1)!.responses![0].execution[0].completed).toBe('0');
  expect(Number(on.record.frames.at(-1)!.responses![0].execution[0].completed)).toBeGreaterThan(0);

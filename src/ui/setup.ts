@@ -21,13 +21,14 @@ export type Setup=Readonly<{
  reportsVisible:boolean;history:'history'|'witness'|'breach';
 }>;
 export type NumericField='reserve'|'workspace'|'importanceA'|'importanceB';
-export const defaultSetup:Setup=Object.freeze({profile:defaultProfile,implementation:PROFILE_IMPLEMENTATION,situation:'mixed',reserve:'10',workspace:'5',importanceA:'1',importanceB:'1',reportsVisible:true,history:'history'});
+export const controlProfile=freezeProfile({...defaultProfile,executionPermitted:'1'});
+export const defaultSetup:Setup=Object.freeze({profile:controlProfile,implementation:PROFILE_IMPLEMENTATION,situation:'mixed',reserve:'10',workspace:'5',importanceA:'1',importanceB:'1',reportsVisible:true,history:'history'});
 export const experienceName=(s:Setup)=>s.history==='history'?'Participate in cooperation':s.history==='witness'?'Observe cooperation':'Cooperation followed by breach';
 type CharacterSettings=Omit<Setup,'implementation'|'situation'>;
 type Profile={id:string;label:string;description:string;settings:CharacterSettings;recommended?:SituationId;legacy?:boolean};
-const preset=(id:string,label:string,description:string,settings:Pick<Setup,'reserve'|'workspace'|'importanceA'|'importanceB'|'history'>):Profile=>Object.freeze({id,label,description,legacy:id!=='control',settings:Object.freeze({...settings,reportsVisible:true,profile:defaultProfile})});
+const preset=(id:string,label:string,description:string,settings:Pick<Setup,'reserve'|'workspace'|'importanceA'|'importanceB'|'history'>):Profile=>Object.freeze({id,label,description,legacy:id!=='control',settings:Object.freeze({...settings,reportsVisible:true,profile:controlProfile})});
 export const profiles:readonly Profile[]=Object.freeze([
- preset("control","Control","Equal goal priorities, workspace 5, reserve 10. Personally takes part in two cooperative encounters.",{reserve:'10',workspace:'5',importanceA:'1',importanceB:'1',history:'history'}),
+ preset("control","Control","Execution enabled, equal goal priorities, workspace 5, reserve 10. Personally takes part in two cooperative encounters.",{reserve:'10',workspace:'5',importanceA:'1',importanceB:'1',history:'history'}),
  ...characterPresets.map(p=>Object.freeze({...p,settings:Object.freeze({...p.settings,reportsVisible:true,profile:freezeProfile({...defaultProfile,executionPermitted:'1',...p.profile} as CharacterProfile)})})),
  preset("observer","Observer","Same starting characteristics as the control; witnesses the encounters without participating.",{reserve:'10',workspace:'5',importanceA:'1',importanceB:'1',history:'witness'}),
  preset("first","First-goal focused","First goal 1, second goal 0.1; workspace 2, reserve 80. Participates in cooperation.",{reserve:'80',workspace:'2',importanceA:'1',importanceB:'0.1',history:'history'}),

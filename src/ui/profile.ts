@@ -128,7 +128,7 @@ for(const [index,id,label,value,hint]of [
  [3,'retrievalAffect','Affect / cue retrieval weight','1','Multiplier of the existing derived affect/cue contribution; not an authored emotion.'],
  [4,'retrievalExponent','Recency exponent','1','Power of the existing recency curve, from 1 to 16.']
 ]as const)add(id,label,memory,hint,{extended:'memory',index,value},index===4?'u':'q',index===4?'1':'0',index===4?'16':undefined);
-add('executionPermitted','Allow physical execution',effects,'The reference social scene disables execution. Turn on to exercise chosen actions and their physical consequences.',{definition:'definition/protocol-execution',type:434,field:1},'b','0','1');
+add('executionPermitted','Allow physical execution',effects,'Allow chosen actions to produce physical consequences. Control enables this; disabling it provides an explicit execution control.',{definition:'definition/protocol-execution',type:434,field:1},'b','0','1');
 add('outcomesPermitted','Observe action outcomes',effects,'Permit the ordinary outcome observation channel. This grants evidence, not authored belief.',{definition:'definition/protocol-observation',type:451,field:4},'b','0','1');
 add('bodyPermitted','Allow body observations',bio,'Permission to admit evidence from bodily samples.',slot(6,5),'b','0','1');
 add('bodyAvailable','Body channel available',bio,'Whether the physical body observation channel supplies a sample.',slot(6,6),'b','0','1');

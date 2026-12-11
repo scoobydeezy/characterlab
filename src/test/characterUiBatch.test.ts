@@ -8,7 +8,7 @@ import {firstDivergence} from '../ui/Comparison';
 const record=():RunRecord=>({setup:defaultSetup,save:'AAAA',fingerprint:'x',frames:[{at:1,evidence:[],events:[],estimate:null,reports:0,cooperations:0,decisions:[]}]});
 it('UI11 bounds and freezes the complete run matrix',()=>{
  const draft={...defaultSetup,profile:{...defaultSetup.profile}},plan=planBatch(draft,['current','observer'],['current'],'0,1',4);
- draft.profile.executionPermitted='1';expect(plan).toHaveLength(4);expect(plan[0].setup.profile.executionPermitted).toBe('0');
+ draft.profile.executionPermitted='0';expect(plan).toHaveLength(4);expect(plan[0].setup.profile.executionPermitted).toBe('1');
  expect(()=>planBatch(draft,['current','observer'],['mixed','rest-break'],'0,1',4)).toThrow(/six/);
  expect(()=>planBatch(draft,['current'],['mixed'],'0,00',4)).toThrow(/distinct/);
  expect(()=>planBatch(draft,['current'],['mixed'],'1,2,3',24)).toThrow(/48/);

@@ -27,7 +27,7 @@ it('UI5 independent selectors, custom settings and explicit implementation admis
  expect(()=>freezeSetup({...defaultSetup,implementation:'optimized' as any})).toThrow(/unavailable/);
  const {implementation:_,situation:__,profile:___,...legacy}=defaultSetup;
  const v1={format:'characterlab-experiment/1',scene:'familiar-person-ui/1',current:{setup:legacy,save:'AAAA'}};
- expect(validateExperiment(v1).current.setup).toEqual({...defaultSetup,implementation:FULL_IMPLEMENTATION});
+ expect(validateExperiment(v1).current.setup).toEqual({...defaultSetup,implementation:FULL_IMPLEMENTATION,profile:defaultProfile});
  const v2={format:'characterlab-experiment/2',scene:'character-studio/1',current:{setup:{...legacy,implementation:FULL_IMPLEMENTATION,situation:'favorable'},save:'AAAA'}};
  expect(validateExperiment(v2).current.setup.situation).toBe('favorable');
  for(const patch of [{implementation:'optimized'},{situation:'unknown'}])expect(()=>validateExperiment({...v2,current:{...v2.current,setup:{...v2.current.setup,...patch}}})).toThrow();
@@ -83,9 +83,9 @@ it('UI6 profile domains, exact binding, migration and detached drafts',()=>{
  }
  for(const patch of [{capacity:'20'},{band:'3'},{rewardResolution:'3'},{associationNodes:'2'},{retrievalSpread:'1'},{taskAFrom:'60'},{stressGain:'1/2'},{unknown:'1'}] as Record<string,string>[])expect(Object.keys(profileErrors({...defaultProfile,...patch})).length).toBeGreaterThan(0);
  expect(profileErrors({...defaultProfile,concernGain:'1/3',associationGain:'3/2'})).toEqual({});
- const mutable={...defaultSetup,profile:{...defaultProfile,stressGain:'500'}},frozen=freezeSetup(mutable);mutable.profile.stressGain='900';expect(frozen.profile.stressGain).toBe('500');expect(Object.isFrozen(frozen.profile)).toBe(true);
- expect(profileFor(frozen)).toBeUndefined();expect(selectProfile(frozen,'control').profile).toEqual(defaultProfile);
- const original=scenario({...defaultSetup,implementation:FULL_IMPLEMENTATION});
+ const mutable={...defaultSetup,profile:{...defaultSetup.profile,stressGain:'500'}},frozen=freezeSetup(mutable);mutable.profile.stressGain='900';expect(frozen.profile.stressGain).toBe('500');expect(Object.isFrozen(frozen.profile)).toBe(true);
+ expect(profileFor(frozen)).toBeUndefined();expect(selectProfile(frozen,'control').profile).toEqual(defaultSetup.profile);
+ const original=scenario({...defaultSetup,implementation:FULL_IMPLEMENTATION,profile:defaultProfile});
  for(const k of ['content','registry','parameters']as const)expect(original.source[k]).toEqual(fromBase64(image.source[k]));
  for(const k of ['initialState','orderedInputs','runSeed']as const)expect(original.input[k]).toEqual(fromBase64(image.input[k]));
  const v3={format:'characterlab-experiment/3',scene:'character-studio/2',current:{setup:frozen,save:'AAAA'}};
