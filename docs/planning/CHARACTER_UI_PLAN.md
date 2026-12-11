@@ -315,3 +315,14 @@ Open verified results, pin A and navigate the first mapped difference on this pa
 Native, build and combined desktop/narrow browser checks pass; see UI9–11 results.
 No arbitrary future-input editing, complete causal graph, general world editor or
 performance reduction was added. Optimization remains separately scoped.
+
+## Owner extension2026-12-11 — fixed breadth suite
+Update Control itself to execute normally. Build15 curated whole-character
+comparisons spanning biology/need, memory/recognition, belief/attribution, affect,
+control/goals, competence, habit/recovery, social models, attachment, identity,
+communication, execution and longitudinal change. Reuse accepted input histories
+through one public engine; acquired state is earned, never authored by persona name.
+Freeze exact source/input/seed/endpoint and explicit readouts before optimization.
+This accessible breadth suite supplements the existing15-family acceptance tests;
+it does not replace them or qualify every proposed reduction. Current ordinary
+profile editing and the fixed benchmark preparations remain clearly distinguished.
