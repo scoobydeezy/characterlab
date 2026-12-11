@@ -19,7 +19,7 @@ for(const id of selected)it('UI12 native '+id,async()=>{
 it.skipIf(process.env.UI12_PRESERVATION!=='1')('UI12 repeat and exact continuation',async()=>{
  const m:BreadthManifest=JSON.parse(readFileSync('src/ui/breadth.json','utf8')),c=m.cases.find(c=>c.id==='need')!,a=await runBreadthArm(m,c,0),b=await runBreadthArm(m,c,0);
  expect(a.result.checkpoints).toEqual(b.result.checkpoints);expect(a.result.save).toBe(b.result.save);
- const restored=await restorePreparedCharacterRun(a.model,{initialState:a.input.initialState,orderedInputs:a.input.orderedInputs,save:a.run.save()});
+ const restored=await restorePreparedCharacterRun(a.model as Parameters<typeof restorePreparedCharacterRun>[0],{initialState:a.input.initialState,orderedInputs:a.input.orderedInputs,save:a.run.save()});
  expect(await digest(restored.save())).toBe(a.result.save);
  const moreA=await a.run.settleNextInstant(),moreB=await restored.settleNextInstant();expect(moreA).toBe(moreB);expect(await digest(restored.save())).toBe(await digest(a.run.save()));
  const bad=structuredClone(m);bad.blobs[c.arms[0].input.initialState]='AAAA';await expect(loadBreadthArm(bad,bad.cases.find(x=>x.id===c.id)!,0)).rejects.toThrow('integrity');
