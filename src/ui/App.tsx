@@ -1,3 +1,5 @@
+import {ResponseInspector} from './ResponseInspector';
+import type {Response} from './explanation';
 import {Profile} from './CharacterProfile';
 import {changedProfile} from './profile';
 import {useEffect,useRef,useState} from 'react';
@@ -22,16 +24,18 @@ function DecisionCard({decision:d}:{decision:Decision}){
   </details>
  </div>;
 }
-function HistoryStep({frame}:{frame:Frame}){
+function HistoryStep({frame,onExplain}:{frame:Frame;onExplain:(r:Response)=>void}){
  return <li className="history-step"><div className="time-marker" aria-label={'Instant '+frame.at}>{String(frame.at).padStart(2,'0')}</div><article className="history-card" id={'instant-'+frame.at} tabIndex={-1}><div className="step-heading"><h3>Instant {frame.at}</h3><span>Committed</span></div>
   {frame.events.map(e=><p className="event" id={'evidence-'+e.kind+e.id} tabIndex={-1} key={e.kind+e.id}><span className={'event-dot '+e.kind}/>{e.text}</p>)}
   {!frame.events.length&&!frame.decisions.length&&<p className="small">No new person evidence or choice in this view.</p>}
   <div className="knowledge-line"><span>Retained person estimate <strong>{frame.estimate?.exact??'Unknown'}</strong></span><span>Own cooperative encounters <strong>{frame.cooperations}</strong></span></div>
+  {frame.responses?.map(r=><button className="secondary" key={r.id} onClick={()=>onExplain(r)}>Explain response · {r.verdict}</button>)}
   {frame.decisions.map(d=><DecisionCard key={d.id} decision={d}/>)}
  </article></li>;
 }
 export function App(){
  const [session,setSession]=useState<Session>(initialSession),[draft,setDraft]=useState<Setup>(defaultSetup),controller=useRef<RunSession>();
+ const [explanation,setExplanation]=useState<{frame:Frame;response:Response}>();
  const [downloadUrl,setDownloadUrl]=useState(''),[profileOpen,setProfileOpen]=useState(false);
  const [pinned,setPinned]=useState<RunRecord>(),[comparing,setComparing]=useState(false),[fileError,setFileError]=useState(''),[reading,setReading]=useState(false),fileInput=useRef<HTMLInputElement>(null);
  useEffect(()=>{if(session.imported){setPinned(session.imported.pinned);setComparing(!!session.imported.pinned);}},[session.imported]);
@@ -51,7 +55,7 @@ export function App(){
   return ()=>URL.revokeObjectURL(url);
  },[session.save,session.status,pinned]);
  const openExperiment=async(file?:File)=>{if(!file)return;setFileError('');setReading(true);try{if(file.size>MAX_ARCHIVE_BYTES)throw Error('Experiment exceeds the 64 MiB file limit.');const saved=parseExperiment(await file.text());controller.current?.importExperiment(saved);}catch(error){setFileError(error instanceof Error?error.message:String(error));}finally{setReading(false);if(fileInput.current)fileInput.current.value='';}};
- return <div className="app">{profileOpen&&<Profile draft={draft} onChange={setDraft} onClose={()=>setProfileOpen(false)}/>}<a className="skip-link" href="#history">Skip to history</a>
+ return <div className="app">{explanation&&<ResponseInspector {...explanation} onClose={()=>setExplanation(undefined)}/>}{profileOpen&&<Profile draft={draft} onChange={setDraft} onClose={()=>setProfileOpen(false)}/>}<a className="skip-link" href="#history">Skip to history</a>
   <header className="masthead"><a className="brand" href="./" aria-label="CharacterLab home"><span className="brand-icon" aria-hidden="true">c<span>l</span></span>CharacterLab</a><span className="header-note"><span className="status-dot"/> One continuing character</span></header>
   <main><div className="page-heading"><div><p className="eyebrow">Character studio</p><h1>Experience becomes a choice.</h1><p className="intro">Run a short situation. Follow what your character learns and what it decides to do.</p></div><span className="edition">One shared simulation</span></div>
    <div className="workspace"><aside className="character-panel" aria-label="Starting character"><div className="character-banner"><div className="avatar" aria-hidden="true"><span/></div><span className="pill">Character draft</span><h2>Your character</h2><p>Set the starting point. Experience follows.</p></div>
@@ -79,7 +83,7 @@ export function App(){
      {selected&&<div className="instant-picker"><label htmlFor="view-instant">Through instant</label><select id="view-instant" value={selected.at} onChange={e=>setSelection({run:session.id,at:Number(e.target.value)})}>{session.frames.map(f=><option key={f.at} value={f.at}>{f.at}</option>)}</select><button onClick={()=>setSelection(null)} disabled={selected===last}>Latest</button></div>}</div>
     {selected&&<p className="inspection-note">Showing committed knowledge and history through instant {selected.at}.{selected!==last?' Later instants are available in this run.':''}</p>}
     {selected?.metrics&&<section className="preparation-result" aria-label="Body and learning"><p className="section-label">Body &amp; learning · instant {selected.at}</p><p className="small">Physical state is simulator information, not automatic character knowledge. Perceived values come from actual observations, before this instant’s consequences. The timestamp identifies the last stored update.</p><div className="table-scroll"><table><thead><tr><th>Quantity</th><th>Value</th><th>Source</th><th>Updated at</th></tr></thead><tbody>{selected.metrics.map(m=><tr key={m.id}><th>{m.label}</th><td>{m.value}</td><td>{m.kind}</td><td>{m.at}</td></tr>)}</tbody></table></div></section>}
-    {session.frames.length===0?<div className="empty-state"><div className="empty-orbit" aria-hidden="true"><i/><i/><i/></div><h3>{running?'Your character is getting started.':'A character, before the first encounter.'}</h3><p>{running?'The page stays available while the simulation runs.':'Run the situation to explore observations, personal experience and a real decision.'}</p><div className="empty-steps"><span>Notice</span><b>→</b><span>Learn</span><b>→</b><span>Choose</span></div></div>:comparing&&pinned&&current?<Comparison a={pinned} b={current} at={selected!.at} view={view} onInstant={at=>setSelection({run:session.id,at})}/>:view==='knowledge'?<Knowledge frames={session.frames} frame={selected!} onEvidence={openEvidence}/>:<ol className="history-list">{session.frames.filter(f=>f.at<=selected!.at).map(frame=><HistoryStep key={frame.at} frame={frame}/>)}</ol>}
+    {session.frames.length===0?<div className="empty-state"><div className="empty-orbit" aria-hidden="true"><i/><i/><i/></div><h3>{running?'Your character is getting started.':'A character, before the first encounter.'}</h3><p>{running?'The page stays available while the simulation runs.':'Run the situation to explore observations, personal experience and a real decision.'}</p><div className="empty-steps"><span>Notice</span><b>→</b><span>Learn</span><b>→</b><span>Choose</span></div></div>:comparing&&pinned&&current?<Comparison a={pinned} b={current} at={selected!.at} view={view} onInstant={at=>setSelection({run:session.id,at})}/>:view==='knowledge'?<Knowledge frames={session.frames} frame={selected!} onEvidence={openEvidence}/>:<ol className="history-list">{session.frames.filter(f=>f.at<=selected!.at).map(frame=><HistoryStep key={frame.at} frame={frame} onExplain={response=>setExplanation({frame,response})}/>)}</ol>}
     {session.status==='paused'&&<div className="finish-note"><span aria-hidden="true">✓</span><div><strong>{chosen?'The character chose '+chosen.chosen+'.':session.frames.length+' instants are recorded.'}</strong><p>Paused here for inspection. Later events remain in the scenario; this is not the end of its history.</p></div></div>}
     {session.timing&&<details className="run-details"><summary>Run details</summary><dl className="technical"><div><dt>Worker startup</dt><dd>{seconds(session.timing.startup)}</dd></div><div><dt>Preparation</dt><dd>{seconds(session.timing.prepare)}</dd></div><div><dt>Simulation</dt><dd>{seconds(session.timing.settle)}</dd></div><div><dt>History projection</dt><dd>{seconds(session.timing.project)}</dd></div><div><dt>State fingerprint</dt><dd className="fingerprint">{session.fingerprint}</dd></div></dl><p>{session.setup?.implementation===PROFILE_IMPLEMENTATION?'Configurable assembled engine · rules 0.187':'Accepted assembled engine · rules 0.186'} · M488 source · seed 0. Run with the recorded settings. Imported files are verified before display. All future events remain in the scenario. {session.imported?'Import time includes validation and history replay; individual stage timings describe the current history rebuild.':''}</p></details>}
    </section></div>
