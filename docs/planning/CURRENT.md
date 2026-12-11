@@ -1,23 +1,20 @@
-# Current work — UI12 final Studio validation
-Owner2026-12-11 approved updating Control and a fixed breadth suite.
-Control now executes. All15 comparisons /30 arms are recorded on the same public
-character engine; sources and seeds are fixed. See CHARACTER_UI12_RESULT.md.
-UI12c native checks1598.74/1800s; longest445.87s. Fourteen refreshed arms match
-all original checkpoints/saves; repeat and exact restore/continuation pass.
-The safe-self atom399/3 view omission is repaired without authoritative changes.
+# Current work — UI12 breadth suite delivered
+Owner2026-12-11 approved updating Control itself and the fixed breadth suite.
+Control now permits execution; no separate old Control preset was added.
+All15 comparisons /30 arms reach fixed endpoints on one public character engine.
+The Studio panel offers paired readouts/history, differences-only, reference
+replay, serial one/all, cancellation and export. See CHARACTER_UI12_RESULT.md.
 
-## Active bounded card — UI12d final validation, then stop
-No new comparisons, psychology, content expansion or optimization. Finish the
-single-page suite panel already implemented: select comparison, paired readouts,
-history differences, reference check, serial one/all, cancellation and export.
-At most12 production/test files for diagnosed UI repairs;20 evidence files/5MiB.
-600s/check and600s cumulative validation. One long-running check at a time.
-Checks: UI queue cancellation/stale/malformed/incomplete/timeout controls;
-all30 reference entries and readout sanity; safe-self exact grammar/private/future
-rejections; existing fixture extraction with all source bytes equal (admission
-already passed); types/build/boundaries; one browser run/cancel/export, narrow
-layout. Static type refinement of shared metrics has no runtime effect.
-Native full trajectories remain preserved; rerun only if a repair invalidates one.
-No research verdict, obligation or psychological contract changes are being made.
-Done: checks pass, compact UI12 result records failures/limits, intended files
-committed, updated Studio available. No automatic expansion after these15 pairs.
+Native checks:1598.74/1800s; longest445.87s. Repeat and exact restore/continuation
+pass. Fourteen reprojected arms preserve every original checkpoint and save.
+A safe-self atom399/3 omission in the derived decision view is repaired, with
+malformed/private/future-version controls; authoritative semantics are unchanged.
+UI queue/control tests, types, import boundaries and production build pass.
+Final source correspondence passes: all30 arms exactly match fixture constructors.
+Browser cancellation, mutual exclusion, exact paired replay, downloaded receipt
+and narrow layout pass. The updated Studio is available at127.0.0.1:4173.
+
+The fixed0.186 suite supplements the editable0.187 profile/situation controls.
+It samples all15 families; it does not replace full acceptance or qualify a
+future optimized implementation. Null effects and unknowns remain explicit.
+No optimization or further content expansion is active. Await the next owner task.

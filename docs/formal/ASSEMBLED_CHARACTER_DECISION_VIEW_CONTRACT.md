@@ -64,3 +64,12 @@ Absent outcome cannot trigger it. No predicate on physical permission or actual4
 Prove failure of this collapse without replacing the reference character's history.
 Privacy claims are scoped to this decision view; independent permitted body/learning
 channels may disclose later physical consequences and are not suppressed by this API.
+
+## Compatibility erratum — UI12,2026-12-11
+The accepted SafeSelfEvidenceAtom399/3 from ASSEMBLED_SELF_MOTIVATION_CONTRACT
+is a permitted399 version in this derived view. Validate its exact accepted codec
+grammar (tag4, six-field self observation, same holder/subject, bounded ticket and
+polarity), then recursively apply this view's closure, including identifier payloads.
+Unknown versions and private nested records remain rejected. This repairs an omitted
+accepted-version case; existing successful view bytes, model/state/trace/save,
+psychology and view labels are unchanged. No new evidence producer is introduced.

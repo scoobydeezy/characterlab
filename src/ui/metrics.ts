@@ -12,7 +12,8 @@ import type {CanonicalValue as V} from '../substrate/canonicalEncoding';
 export type Metric={id:string;label:string;value:string;kind:'Physical'|'Perceived'|'Learned';at:number};
 const q=(v:V)=>{const x=readQ(v);return x.numerator+'/'+x.denominator;};
 const integer=(v:V)=>{if(typeof v==='boolean'||!('value'in v))throw Error('Expected integer');return Number(v.value);};
-export function projectMetrics(state:AuthoritativeState,s:Scenario,at:bigint,outputs?:Uint8Array):Metric[]{
+type MetricSource={source:Scenario['source'];bindings:Pick<Scenario['bindings'],'holder'>};
+export function projectMetrics(state:AuthoritativeState,s:MetricSource,at:bigint,outputs?:Uint8Array):Metric[]{
  const C=s.bindings.holder,result:Metric[]=[],slots=items(decode(s.source.registry),'list'),body=items(slots[6],'list');
  const add=(id:string,label:string,value:string,kind:Metric['kind'],when=Number(at))=>result.push({id,label,value,kind,at:when});
  const reserve=rec(state.read(bodyPath(C)).value!,454n),level=materializeReserve(readQ(f(reserve,1n)),BigInt(integer(f(reserve,2n))),readQ(body[1]),readQ(body[2]),at);

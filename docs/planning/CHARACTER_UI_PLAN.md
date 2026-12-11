@@ -326,3 +326,14 @@ Freeze exact source/input/seed/endpoint and explicit readouts before optimizatio
 This accessible breadth suite supplements the existing15-family acceptance tests;
 it does not replace them or qualify every proposed reduction. Current ordinary
 profile editing and the fixed benchmark preparations remain clearly distinguished.
+
+## Breadth suite — UI12 delivered2026-12-11
+Control now executes. Fifteen fixed comparisons provide30 recorded trajectories
+through one assembled engine, covering all15 research families at sample depth.
+The collapsed Studio panel selects a pair, compares actual measurements/history,
+filters differences, replays one/all serially against checkpoint/save fingerprints,
+cancels safely and exports source bytes plus results. Existing editable presets
+remain separate. Native reference, repeat/restore, UI controls/build and browser
+replay/download/narrow-layout checks pass. See CHARACTER_UI12_RESULT.md for limits
+and the accepted safe-self decision-view compatibility repair. Optimization awaits
+its own task; no broader acceptance claim follows from this suite.

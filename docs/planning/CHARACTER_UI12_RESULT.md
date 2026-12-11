@@ -1,4 +1,4 @@
-# UI12 — breadth suite (in progress)
+# UI12 — breadth suite delivered
 Owner2026-12-11 authorizes updating Control, without an extra preserved Control preset,
 and a fixed broad suite before optimization. Runtime psychology is unchanged.
 
@@ -14,9 +14,6 @@ the newly changed default. It was corrected to explicitly request its original
 profile, and that unit check passes. Native checks41.62s; first command70.04s and
 focused correction4.64s. Six production/test files; build deferred to integratedUI12.
 
-## Remaining delivery
-Fixed data-only inputs, baseline measurements, and the one-page suite runner.
-
 ## Package b — data boundary
 Initial extraction admitted twelve pairs, then rejected the obsolete opportunity
 input grammar (three actions versus the current four). Replaced that receiver with
@@ -25,7 +22,7 @@ its original opportunities and dormant-action coverage. No simulation change.
 Initial command152.97s. Types found Node-only import declarations and a WebCrypto
 ArrayBuffer type mismatch; corrected using existing repo conventions.
 
-Before native baselines, replace the redundant person-evidence-access row with
+Before native baselines, replaced the redundant person-evidence-access row with
 M491 threat/calm attachment. This directly exercises the promised attachment area;
 privacy remains represented by the longitudinal hidden-world control. Still15 pairs.
 
@@ -73,3 +70,36 @@ Null final choices remain null. Presence in this suite is not family requalifica
 Native references are complete. Split final UI validation into package d before
 its checks:600s cumulative, no new comparisons or features. This keeps the native
 package under its original limit; no verification extension is being taken.
+
+Package d: three UI/control/privacy checks pass (4.28s). First build caught a
+JSON-array/tuple typing mismatch and an inferred result-array type; corrected by
+validating imported two-arm pairs and explicitly typing collected results.
+
+UI/control checks pass after the typing repair (4.24s); production build, types
+and import boundaries pass. No bundle optimization was attempted.
+Browser verification: reference restraint history shows the actual instant12
+probability and control-capacity difference. Starting a suite disables the main
+run; cancellation reports completed arms retained. Both need arms then complete
+with Exact reference match at every checkpoint and terminal save. The result
+export downloads and parses as a complete two-arm receipt with all15 fixed inputs.
+At390x844 the controls fit; the paired table scrolls inside its301px container
+without widening the page. Temporary viewport override restored.
+
+## Delivered scope and limits
+One collapsed panel on the existing Studio page: comparison dropdown, paired
+readouts and history, differences-only filter, recorded references, serial one/all
+replay, cancellation and export. The suite's fixed0.186 preparations are separate
+from the editable0.187 draft. All15 families are sampled, not all132 clauses;
+existing full acceptance evidence remains necessary for future reductions.
+Unchanged final choices and absent evidence remain explicit. No seed search,
+calibration adjustment, substitute psychological pipeline or learned S0 was added.
+The sole simulation-tree repair admits an already-accepted safe-self atom in a
+read-only view; no authoritative state, outputs, trace, save or law changed.
+No research verdict or obligation is altered. Native verification ends on pass.
+
+Final source-correspondence check passes (116.46s): all30 previously admitted
+arms exactly equal their fixture constructors; the full manifest matches the
+shipped bytes. Normal invocation runs1 extraction test and skips71 imported
+historical tests, so those tests cannot rewrite historical evidence. The prior
+check session was unavailable after interruption; this is the collected result.
+The delivered source+baseline assets total3,236,434 bytes, below5MiB.

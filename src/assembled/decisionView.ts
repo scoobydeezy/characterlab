@@ -1,8 +1,8 @@
 /** assembled-decision-view/0.1-candidate. Closed projections, never a state owner.
  * Only character.ts exposes this over its own committed runtime records. */
-import {list,text,typedIdentifier,type CanonicalValue} from '../substrate/canonicalEncoding';
+import {canonicalEncode,list,text,typedIdentifier,type CanonicalValue} from '../substrate/canonicalEncoding';
 import {dataField as f,dataItems as items,dataKey as key,dataUnsigned as uint,dataText as txt,invalidModel} from '../campaign2/canonicalData';
-import {receivingRecord as rec,randomDrawRecord} from './codecs';
+import {receivingRecord as rec,randomDrawRecord,decodeCognitive} from './codecs';
 import {PROTOCOL_OBSERVATION_VERSION,validatePermittedEvidenceRecordClosure} from '../observation/observation';
 export const NEED_DECISION_VIEW_VERSION='assembled-decision-view/0.5-candidate';
 export const RECEIPT_DECISION_VIEW_VERSION='assembled-decision-view/0.4-candidate';
@@ -17,7 +17,9 @@ export function validateDecisionView(value:CanonicalValue):void {
  if(typeof value==='boolean')return;
  if(value.kind==='record'){
   const receipt=value.schema.typeId===399n&&value.schema.schemaVersion===2n;if(receipt){const atom=value,source=f(atom,2n);if(atom.fields.size!==2||uint(f(atom,1n))!==3n||typeof source==='boolean'||source.kind!=='typedIdentifier'||source.namespaceId!==1164n||typeof source.payload==='boolean'||source.payload.kind!=='unsigned'||source.payload.value===0n)fail('receipt atom domain');}
-  if(!allowed.has(value.schema.typeId)||!(receipt||value.schema.schemaVersion===1n||[401n,404n].includes(value.schema.typeId)&&[2n,3n].includes(value.schema.schemaVersion)))fail('unsupported nested record');
+  const self=value.schema.typeId===399n&&value.schema.schemaVersion===3n;
+  if(self)decodeCognitive(canonicalEncode(value)); // Accepted safe-self atom grammar, never a blanket schema exception.
+  if(!allowed.has(value.schema.typeId)||!(receipt||self||value.schema.schemaVersion===1n||[401n,404n].includes(value.schema.typeId)&&[2n,3n].includes(value.schema.schemaVersion)))fail('unsupported nested record');
   for(const v of value.fields.values())validateDecisionView(v);
  }else if(value.kind==='typedIdentifier')validateDecisionView(value.payload);
  else if(value.kind==='list'||value.kind==='set')value.items.forEach(validateDecisionView);

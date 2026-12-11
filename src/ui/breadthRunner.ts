@@ -4,9 +4,14 @@ import {dataItems as items,dataField as rawField,dataKey as key} from '../campai
 import {readQ} from '../campaign2/cognitiveMath';
 import {restoreAuthoritativeState} from '../substrate/state';
 import {projectMetrics} from './metrics';
-import type {Scenario} from './scenario';
 import type {CanonicalValue as V} from '../substrate/canonicalEncoding';
-import type {BreadthManifest,BreadthCase,BreadthResult,BreadthBaseline,Sample} from './breadthTypes';
+import type {BreadthManifest,BreadthCase,BreadthResult,BreadthBaseline,Sample,Arm} from './breadthTypes';
+/** Validate the installed pair shape while narrowing JSON arrays to two-arm tuples. */
+export function readBreadthManifest(value:{format:string;sourceRevision:string;cases:(Omit<BreadthCase,'arms'>&{arms:Arm[]})[];blobs:Record<string,string>}):BreadthManifest{
+ if(value.format!=='characterlab-breadth/1'||value.cases.length!==15||new Set(value.cases.map(c=>c.id)).size!==15)throw Error('Unsupported breadth manifest.');
+ const cases:BreadthCase[]=value.cases.map(c=>{if(c.arms.length!==2||!Number.isInteger(c.endpoint)||c.endpoint<1||c.endpoint>100)throw Error('Invalid comparison pair.');return {...c,arms:[c.arms[0],c.arms[1]]};});
+ return {...value,format:'characterlab-breadth/1',cases};
+}
 export const digest=async(b:Uint8Array)=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new Uint8Array(b).buffer)),v=>v.toString(16).padStart(2,'0')).join('');
 export const manifestHash=(m:BreadthManifest)=>digest(new TextEncoder().encode(JSON.stringify(m)));
 export async function loadBreadthArm(m:BreadthManifest,c:BreadthCase,arm:number){
@@ -25,12 +30,13 @@ function preview(v:V,depth=0):string{if(typeof v==='boolean')return String(v);if
 export function breadthReadouts(snapshot:{state:Uint8Array;outputs:Uint8Array;clock:bigint},history:Uint8Array,source:CharacterModelSource){
  const state=restoreAuthoritativeState(decode(snapshot.state)),entries=state.entries(),body=entries.find(e=>e.path.rootStateTypeId===455n&&e.path.fieldId===1n),selector=body?.path.selectors[0];
  const readings:{label:string;value:string}[]=[];
- if(selector?.kind==='mapKey')readings.push(...projectMetrics(state,{source,bindings:{holder:selector.key}} as Scenario,snapshot.clock,snapshot.outputs).map(x=>({label:x.label,value:x.value})));
+ if(selector?.kind==='mapKey')readings.push(...projectMetrics(state,{source,bindings:{holder:selector.key}},snapshot.clock,snapshot.outputs).map(x=>({label:x.label,value:x.value})));
  readings.push({label:'Retained episodic records',value:String(entries.filter(e=>e.path.rootStateTypeId===346n&&e.path.fieldId===1n).length)});
  const out=items(decode(snapshot.outputs),'list'),decisions=items(items(decode(history),'list')[1],'list'),last=decisions.at(-1);
  readings.push({label:'Recorded choices',value:String(decisions.length)});
  if(last){const row=items(last,'list'),expression=items(row[3],'list');readings.push({label:'Latest choice',value:name(field(expression[1],2n))+' @ '+number(row[1])});for(const p of items(expression[4],'list')){const a=items(p,'list');readings.push({label:'Latest probability · '+name(field(a[0],2n)),value:fraction(a[1])});}readings.push({label:'Reasons for latest choice',value:String(items(expression[2],'list').length)});}
  else readings.push({label:'Latest choice',value:'Unavailable — no recorded choice'});
+ for(const v of decisions){const row=items(v,'list'),e=items(row[3],'list');readings.push({label:'Choice history @ '+number(row[1]),value:name(field(e[1],2n))+'; '+items(e[4],'list').map(p=>{const a=items(p,'list');return name(field(a[0],2n))+' '+fraction(a[1]);}).join(', ')});}
  let requested=0,completed=0,receipts=0;const signals=new Map<string,{name:string;count:number;last:string}>();
  for(const v of out){if(typeof v==='boolean')continue;let tag='';if(v.kind==='list'&&typeof v.items[0]!=='boolean'&&v.items[0]?.kind==='text')tag=v.items[0].value;
  if(v.kind==='record'&&v.schema.typeId===433n){tag='physical-execution';receipts++;completed+=number(field(v,3n));const attempt=field(v,2n),plan=field(attempt,2n);requested+=number(field(plan,3n));}
@@ -41,6 +47,10 @@ export function breadthReadouts(snapshot:{state:Uint8Array;outputs:Uint8Array;cl
  const optional=(v:V):string=>typeof v!=='boolean'&&v.kind==='rational'?fraction(v):typeof v!=='boolean'&&v.kind==='list'?v.items.length?optional(v.items[0]):'Unknown':preview(v);
  const semantic=new Map<string,string>();
  const inspect=(v:V,depth=0)=>{if(typeof v==='boolean'||v.kind!=='list'||depth>5)return;const a=v.items,tag=typeof a[0]!=='boolean'&&a[0]?.kind==='text'?a[0].value:'';
+ if(tag==='assembled-affect-memory/0.1/recall'){semantic.set('Recall gain @ '+number(a[1]),optional(a[3]));semantic.set('Recollections presented @ '+number(a[1]),String(items(a[5],'list').length));}
+ if(tag==='assembled-reappraisal/0.2/appraisal'){semantic.set('Threat appraisal status @ '+number(a[1]),preview(a[5]));semantic.set('Threat appraisal coordinates @ '+number(a[1]),items(a[6],'list').map(optional).join(', ')||'Unavailable');semantic.set('Learned condition estimates @ '+number(a[1]),items(a[2],'list').map(optional).join(', '));}
+ if(tag==='assembled-control-view/0.1'){semantic.set('Habit restraint @ '+number(a[1]),a[9]===true?'Held':'Not held');semantic.set('Spare control capacity @ '+number(a[1]),String(number(a[8])));}
+ if(tag==='assembled-work-maintenance/0.1'&&a.length===10){semantic.set('Work cards selected @ '+number(a[1]),items(a[4],'list').map(number).join(', ')||'None');}
  if(tag==='assembled-self-belief/0.1/appraisal'){semantic.set('Self-belief estimate',optional(a[4]));semantic.set('Self-belief evidence records',String(number(a[5])));semantic.set('Self-appraisal adversity',optional(a[6]));}
  if(/^assembled-person-inference\/[^/]+\/appraisal$/.test(tag)){semantic.set('Inferred disposition',optional(a[4]));semantic.set('Inferred current intention',optional(a[5]));}
  if(tag==='assembled-attachment/0.1/appraisal'){semantic.set('Qualifying attachment episodes',String(number(a[1])));semantic.set('Attachment bond',optional(a[2]));semantic.set('Appraised missing support',optional(a[3]));}
