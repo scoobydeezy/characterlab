@@ -337,3 +337,12 @@ remain separate. Native reference, repeat/restore, UI controls/build and browser
 replay/download/narrow-layout checks pass. See CHARACTER_UI12_RESULT.md for limits
 and the accepted safe-self decision-view compatibility repair. Optimization awaits
 its own task; no broader acceptance claim follows from this suite.
+
+## Review response — owner authorized
+UI13–15 finish the shared adapter/inspection boundary, semantic comparisons and
+whole-character input/history/cost views. Breadth and ordinary runs share inspection;
+raw traces stay advanced details. No new presets or psychological mechanisms.
+UI equivalence is scoped to supported semantic fields; full acceptance remains
+a separate requirement. Engine storage may change without recreating old records.
+Live continuation caching and stage profiling belong to later optimization, with
+replay/import timings excluded from benchmark claims.
