@@ -1,10 +1,11 @@
+import {assignmentFor,effectiveProfile,type Assignment} from './tasks';
 import { extendedSituations, extendSituation } from './situations';
 import { applyProfile } from './profile';
 import image from './scenario.json';
 import type { CharacterModelSource } from '../assembled/character';
 import { decodeCognitive as decode, receivingRecord as rec } from '../assembled/codecs';
 import { dataItems as items, dataField as f, dataKey as key, dataText as txt } from '../campaign2/canonicalData';
-import { canonicalEncode as enc, list, set, record, rational, unsigned, type CanonicalValue } from '../substrate/canonicalEncoding';
+import { canonicalEncode as enc, list, set, record, rational, unsigned, text, typedIdentifier, map, type CanonicalValue } from '../substrate/canonicalEncoding';
 import { AuthoritativeState, restoreAuthoritativeState } from '../substrate/state';
 import { defaultSetup, freezeSetup, decimal, PROFILE_IMPLEMENTATION, type Setup } from './setup';
 export const END_INSTANT = 4;
@@ -69,22 +70,69 @@ export function scenario(request: Setup = defaultSetup) {
         }
         return list(a);
     })));
-    applyProfile(source, input, setup.profile, setup.implementation === PROFILE_IMPLEMENTATION);
+    applyProfile(source, input, effectiveProfile(setup), setup.implementation === PROFILE_IMPLEMENTATION);
     const extension = extendedSituations.find(s => s.id === setup.situation);
     if (extension)
         input.orderedInputs = enc(list(extendSituation(items(decode(input.orderedInputs), 'list'), extension)));
-    return { source, input, bindings };
+    const assignment=assignmentFor(setup);
+    assignTasks(source,input,bindings,assignment);
+    return { source, input, bindings, assignment };
 }
+
+// Retarget declared identifiers and every reference together, including the
+// initial commitment keys and scheduled inputs. Never rewrite free text.
+function assignTasks(source: CharacterModelSource, input: ScenarioInput, bindings: Record<keyof typeof image.bindings,CanonicalValue>, assignment: Assignment) {
+    if(assignment.id==='social') return;
+    const ids = new Map<string,string>();
+    for(const suffix of ['a','b']){
+        ids.set('content/task-'+suffix,'content/'+assignment.id+'-'+suffix);
+        ids.set('definition/procedure/'+suffix,'definition/procedure/'+assignment.id+'-'+suffix);
+        ids.set('definition/protocol-contact-'+(suffix==='a'?'one':'two'),'definition/action/'+assignment.id+'-'+suffix);
+    }
+    function bind(v: CanonicalValue): CanonicalValue {
+        if(typeof v==='boolean') return v;
+        switch(v.kind){
+            case 'typedIdentifier': {
+                const p = v.payload;
+                const replacement = typeof p!=='boolean' && p.kind==='text' ? ids.get(p.value) : undefined;
+                return typedIdentifier(v.namespaceId, replacement ? text(replacement) : bind(p));
+            }
+            case 'record': return record(v.schema,new Map([...v.fields].map(([k,x])=>[k,bind(x)])));
+            case 'map': return map(v.entries.map(([k,x])=>[bind(k),bind(x)]));
+            case 'set': return set(v.items.map(bind));
+            case 'list': return list(v.items.map(bind));
+            default: return v;
+        }
+    }
+    // Keep social history as preparation. Neither practical objective requires
+    // evidence about the partner. Preserve any unrelated task mappings.
+    const registry = [...items(decode(source.registry),'list')];
+    const [tag, people] = items(registry[19],'list');
+    const independent = new Set([key(bindings.taskA),key(bindings.taskB)]);
+    registry[19] = list([tag,list(items(people,'list').map(person=>{
+        const [who,goals]=items(person,'list');
+        return list([who,list(items(goals,'list').filter(g=>!independent.has(key(items(g,'list')[0]))))]);
+    }))]);
+    source.content=enc(bind(decode(source.content)));
+    source.registry=enc(bind(list(registry)));
+    input.initialState=enc(bind(decode(input.initialState)));
+    input.orderedInputs=enc(bind(decode(input.orderedInputs)));
+    bindings.taskA=bind(bindings.taskA);
+    bindings.taskB=bind(bindings.taskB);
+}
+type ScenarioInput = {initialState: Uint8Array; orderedInputs: Uint8Array};
+
 export type Scenario = ReturnType<typeof scenario>;
 /** Presentation aliases only; actions still retain their declared identity. */
 export type ProjectionContext = {
     source: CharacterModelSource;
+    assignment?: Assignment;
     bindings: Partial<Scenario['bindings']>;
 };
 export function labelsFor(s: ProjectionContext) {
     const definitions = items(items(decode(s.source.registry), 'list')[0], 'set').filter(v => typeof v !== 'boolean' && v.kind === 'record' && v.schema.typeId === 171n).map(v => rec(v, 171n));
     const labels = new Map<string, string>();
-    for (const [id, label] of [['holder', 'Your character'], ['person', 'Familiar person'], ['taskA', 'First task'], ['taskB', 'Second task']] as const) {
+    for (const [id, label] of [['holder', 'Your character'], ['person', 'Familiar person'], ['taskA', s.assignment?.goals[0].name ?? 'First task'], ['taskB', s.assignment?.goals[1].name ?? 'Second task']] as const) {
         const v = s.bindings[id];
         if (v !== undefined)
             labels.set(key(v), label);
@@ -94,6 +142,10 @@ export function labelsFor(s: ProjectionContext) {
         const declaration = definitions.find(d => key(f(d, 1n)) === key(a));
         const count = declaration ? f(rec(f(declaration, 4n), 391n), 1n) : undefined;
         const n = typeof count !== 'boolean' && count?.kind === 'unsigned' ? count.value : undefined;
+        if (s.assignment && typeof a!=='boolean' && a.kind==='typedIdentifier' && typeof a.payload!=='boolean' && a.payload.kind==='text'){
+            const index=['a','b'].findIndex(suffix=>'definition/action/'+s.assignment!.id+'-'+suffix===txt(a.payload));
+            if(index>=0) labels.set(key(a),s.assignment.goals[index].action);
+        }
         if (!labels.has(key(a)))
             labels.set(key(a), n === undefined ? 'Declared action' : n === 0n ? 'Make no contact' : 'Make ' + n + ' contact' + (n === 1n ? '' : 's'));
     }
@@ -103,6 +155,7 @@ function identityText(v: CanonicalValue): string {
     if(typeof v !== 'boolean' && v.kind === 'record' && v.schema.typeId === 371n) return identityText(f(v,2n));
     if (typeof v !== 'boolean' && v.kind === 'typedIdentifier' && typeof v.payload !== 'boolean' && v.payload.kind === 'text')
         return txt(v.payload);
+    if (typeof v !== 'boolean' && v.kind==='typedIdentifier') return identityText(v.payload);
     return 'Unlabelled declared item';
 }
 export const provenance = image.provenance;

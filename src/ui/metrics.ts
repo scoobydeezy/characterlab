@@ -1,3 +1,4 @@
+import {procedureName} from './tasks';
 import {decodeCognitive as decode,receivingRecord as rec} from '../assembled/codecs';
 import {dataItems as items,dataField as f,dataKey as key,dataText as txt} from '../campaign2/canonicalData';
 import {readQ} from '../campaign2/cognitiveMath';
@@ -26,7 +27,7 @@ export function projectMetrics(state:AuthoritativeState,s:MetricSource,at:bigint
  const skills=state.entries().filter(e=>e.path.rootStateTypeId===785n&&e.path.fieldId===1n);
  for(const e of skills){const a=items(e.value,'list'),procedure=a[3],id=key(procedure);
   const name=typeof procedure!=='boolean'&&procedure.kind==='typedIdentifier'&&typeof procedure.payload!=='boolean'&&procedure.payload.kind==='text'?procedure.payload.value:id;
-  const label=name==='definition/procedure/a'?'Make 1 contact':name==='definition/procedure/b'?'Make 2 contacts':name;
+  const label=name==='definition/procedure/a'?'Make 1 contact':name==='definition/procedure/b'?'Make 2 contacts':procedureName(name);
   add('skill/'+id,label+' · stored competence',q(a[1]),'Learned',a[4]?integer(a[4]):Number(at));
  }
  add('practices','Recorded practices',String(skills.reduce((n,e)=>n+integer(items(e.value,'list')[2]),0)),'Learned',Math.max(0,...skills.map(e=>{const a=items(e.value,'list');return a[4]?integer(a[4]):0;})));

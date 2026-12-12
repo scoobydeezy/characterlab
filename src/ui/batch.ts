@@ -1,3 +1,4 @@
+import {changeSituation} from './tasks';
 import {freezeSetup,selectProfile,situations,presetName,situationName,type Setup} from './setup';
 import {runOptions,type RunOptions} from './runOptions';
 import type {RunRecord} from './archive';
@@ -20,7 +21,7 @@ export function planBatch(draft:Setup,characters:string[],scenes:string[],seedTe
  return validateBatch(characters.flatMap(id=>scenes.flatMap(scene=>{
   const base=id==='current'?freezeSetup(draft):selectProfile(draft,id),situation=scene==='current'?draft.situation:scene;
   if(!situations.some(s=>s.id===situation))throw Error('Unknown situation.');
-  const setup=freezeSetup({...base,situation} as Setup);return seeds.map(seed=>({setup,options:{seed,steps}}));
+  const setup=freezeSetup(scene==='current'?base:changeSituation(base,situation as Setup['situation']));return seeds.map(seed=>({setup,options:{seed,steps}}));
  })));
 }
 export const caseName=(c:BatchCase)=>presetName(c.setup)+' · '+situationName(c.setup)+' · seed '+c.options.seed;

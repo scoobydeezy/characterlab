@@ -362,3 +362,14 @@ remain optimization work; per-setting consumption is not instrumented or inferre
 from an unchanged outcome. Existing editable presets and the fixed native suite
 remain distinct configurations of the same character. No new scenarios or laws.
 See CHARACTER_UI13_RESULT.md through CHARACTER_UI15_RESULT.md for validation.
+
+## UI16 — situation tasks
+The editable situations have five pairs of objectives. The three social histories
+keep the original tasks for comparing evidence. Working through exhaustion and
+Rest before the next attempt share a shift so rest is the controlled difference.
+Demanding repeated work, An uncertain bodily signal and Repeated reward and
+exposure each have distinct tasks and action effects or practice conditions.
+Task criteria follow the selected situation and any personal standard, with
+explicit overrides in the profile. Changing situation or preset clears the overrides.
+The shared 0–10 forecast and one/two-unit execution still bound these examples.
+See CHARACTER_UI16_RESULT.md for observed outcomes and archive compatibility.

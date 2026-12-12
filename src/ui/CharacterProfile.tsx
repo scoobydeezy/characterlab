@@ -1,3 +1,4 @@
+import { effectiveProfile,fieldName,isTaskField,taskDefaults,assignmentFor } from './tasks';
 import { StartingSettings } from './StartingSettings';
 import { useEffect,useRef,useState } from 'react';
 import { profileFields,profileGroups,profileCoverage,profileErrors,defaultProfile,changedProfile,parseProfileNumber } from './profile';
@@ -6,17 +7,29 @@ export function Profile({ draft,onChange,onClose }: { draft: Setup; onChange: (s
   const dialog=useRef<HTMLDialogElement>(null),[search,setSearch]=useState(''),[changedOnly,setChangedOnly]=useState(false);
   useEffect(() => { const d=dialog.current!; d.showModal(); return () => d.close(); },[]);
   const close=() => { dialog.current?.close(); onClose(); document.getElementById("open-character-profile")?.focus(); };
-  const errors=profileErrors(draft.profile,draft.reserve),changed=changedProfile(draft.profile),query=search.trim().toLowerCase();
-  const visible=profileFields.filter(f => (!changedOnly||changed.some(c => c.id===f.id))&&(!query||(f.label+' '+f.group+' '+f.hint).toLowerCase().includes(query)));
+  const profile=effectiveProfile(draft), defaults=taskDefaults(draft);
+  const errors=profileErrors(profile,draft.reserve);
+  if(!errors.firstDelay && parseProfileNumber(profile.firstDelay).numerator!==0n)errors.firstDelay='The first action requires immediate delivery.';
+  const originalChanges=changedProfile(draft.profile);
+  const changed=profileFields.filter(f=>isTaskField(f.id)?Object.hasOwn(draft.taskEdits??{},f.id):originalChanges.includes(f));
+  const query=search.trim().toLowerCase();
+  const visible=profileFields.map(f=>({...f,label:fieldName(draft,f.label),default:isTaskField(f.id)?defaults[f.id]:f.default,...(f.id==='firstDelay'?{max:'0',hint:'This action requires immediate delivery. The second action can be delayed.'}:{})})).filter(f => (!changedOnly||changed.some(c => c.id===f.id))&&(!query||(f.label+' '+f.group+' '+f.hint).toLowerCase().includes(query)));
   const showStarting=(!query||'starting point experience history preparation reserve workspace goals importance observations'.includes(query))&&(!changedOnly||(['reserve','workspace','importanceA','importanceB','history','reportsVisible'] as const).some(k => draft[k]!==defaultSetup[k]));
-  const set=(id: string,value: string) => onChange({ ...draft,implementation: PROFILE_IMPLEMENTATION,profile: { ...draft.profile,[id]: value } });
+  const set=(id: string,value: string) => {
+    if(isTaskField(id)){
+      const taskEdits={...draft.taskEdits};
+      if(value===defaults[id])delete taskEdits[id];
+      else taskEdits[id]=value;
+      onChange({...draft, taskEdits:Object.keys(taskEdits).length?taskEdits:undefined});
+    }else onChange({ ...draft,implementation: PROFILE_IMPLEMENTATION,profile: { ...draft.profile,[id]: value } });
+  };
   return <dialog ref={dialog} className="profile-dialog" aria-labelledby="profile-title" onCancel={e => { e.preventDefault(); close(); }}>
     <header className="profile-header">
       <div>
         <p className="eyebrow">Character draft</p>
         <h2 id="profile-title">Character profile</h2>
         <p>
-          {presetName(draft)} · {profileFields.length} profile settings · {changed.length} changed from reference values</p>
+          {presetName(draft)} · {profileFields.length} profile settings · {changed.length} edits · {assignmentFor(draft).goals.map(g=>g.name).join(' / ')}</p>
       </div>
       <button className="secondary" onClick={close}>Done</button>
     </header>
@@ -25,7 +38,7 @@ export function Profile({ draft,onChange,onClose }: { draft: Setup; onChange: (s
       </label>
       <label className="profile-changed">
         <input type="checkbox" checked={changedOnly} onChange={e => setChangedOnly(e.target.checked)} />Only changed</label>
-      <button className="secondary" disabled={!changed.length} onClick={() => onChange({ ...draft,profile: defaultProfile })}>Reset profile values</button>
+      <button className="secondary" disabled={!changed.length} onClick={() => onChange({ ...draft,profile: defaultProfile,taskEdits:undefined })}>Reset profile values</button>
     </div>
     <div className="profile-scroll">
       <details className="profile-coverage">
@@ -51,12 +64,12 @@ const fields=visible.filter(f => f.group===g.name); return fields.length? <secti
               {g.name}
             </h3>
             <p>
-              {g.hint}
+              {g.hint} {g.name==='Task criteria'&&'These targets follow the situation and any personal standard. Your task edits are reset when switching situations or presets.'}
             </p>
           </div>
           <div className="profile-grid">
             {fields.map(f => {
-              const id='profile-'+f.id,error=errors[f.id],value=draft.profile[f.id],different=changed.some(c => c.id===f.id);
+              const id='profile-'+f.id,error=errors[f.id],value=profile[f.id],different=changed.some(c => c.id===f.id);
               let slider=0; try { const q=parseProfileNumber(value); slider=Number(q.numerator)/Number(q.denominator); } catch {/* Keep invalid exact text visible. */ }
               return <div className={'profile-field'+(different? ' is-changed':'')} key={f.id}>
                 <div className="profile-field-title">
@@ -72,11 +85,11 @@ const fields=visible.filter(f => f.group===g.name); return fields.length? <secti
                   </select>:<input id={id} type="text" inputMode={f.kind==='q'? 'decimal':'numeric'} value={value} autoComplete="off" aria-invalid={!!error} aria-describedby={id+'-help'+(error? ' '+id+'-error':'')} onChange={e => set(f.id,e.target.value)} />}
                   <button className="text-button" disabled={!different} aria-label={'Reset '+f.label} onClick={() => set(f.id,f.default)}>Reset</button>
                 </div>
-                {f.max&&f.kind!=='b'&&<input className="profile-range" type="range" min={f.min} max={f.max} step={f.kind==='q'? 'any':'1'} value={Number.isFinite(slider)? slider:0} disabled={!!error} aria-label={f.label+' slider'} onChange={e => set(f.id,e.target.value)} />}
+                {f.max&&f.max!==f.min&&f.kind!=='b'&&<input className="profile-range" type="range" min={f.min} max={f.max} step={f.kind==='q'? 'any':'1'} value={Number.isFinite(slider)? slider:0} disabled={!!error} aria-label={f.label+' slider'} onChange={e => set(f.id,e.target.value)} />}
                 <p id={id+'-help'} className="field-hint">
                   {f.hint}
                 </p>
-                <small className="profile-default">Reference: {f.kind==='b'? (f.default==='1'? 'On':'Off'):f.default}{f.kind==='q'? ' · decimals or exact fractions':''}
+                <small className="profile-default">{isTaskField(f.id)?'Starting value':'Reference'} · {f.kind==='b'? (f.default==='1'? 'On':'Off'):f.default}{f.kind==='q'? ' · decimals or exact fractions':''}
                 </small>
                 {error&&<p id={id+'-error'} className="field-error" role="alert">
                   {error}

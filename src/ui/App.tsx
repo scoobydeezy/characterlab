@@ -1,3 +1,4 @@
+import {assignmentFor} from './tasks';
 import { RunInsights,InspectionHelp } from './RunInsights';
 import type { InspectionRun } from './inspection';
 import { SemanticComparison } from './InspectionPanels';
@@ -16,7 +17,7 @@ import { Editor } from './Editor';
 import { Knowledge } from './Knowledge';
 import { Comparison } from './Comparison';
 import { experiment,parseExperiment,pinRun,inspectRecord,MAX_ARCHIVE_BYTES,type RunRecord } from './archive';
-import { PROFILE_IMPLEMENTATION,defaultSetup,sameSetup,validateSetup,presetName,situationName,situationFor,situationEnd,type Setup } from './setup';
+import { PROFILE_IMPLEMENTATION,defaultSetup,sameSetup,validateSetup,presetName,situationName,situationEnd,type Setup } from './setup';
 const percent=(v: number) => (100*v).toFixed(1)+'%';
 const seconds=(ms: number) => (ms/1000).toFixed(2)+' s';
 function DecisionCard({ decision: d }: {
@@ -239,12 +240,12 @@ export function App() {
               {optionError}
             </p>}
             <div className="separator" />
-            <p className="section-label">The situation</p>
+            <p className="section-label">Run schedule</p>
             <h3>
               {situationName(draft)}
             </h3>
             <p>
-              {situationFor(draft).description}
+              {assignmentFor(draft).id==='social'?'Reports arrive at instants 1–3. The first choice opportunity is at 4.':'Preparation at instants 1–3. Task opportunities at 4 and 7. Person reports are optional for these tasks.'}
             </p>
             <div className="scene-facts">
               <span>1 simulated character</span>
@@ -253,7 +254,7 @@ export function App() {
               <span>Seed · {seed}
               </span>
             </div>
-            <p className="quiet">One character and a supplied social partner. All situations use the same model. Biological samples and work opportunities vary by situation.</p>
+
           </div>
         </aside>
         <section className="results" aria-label="Simulation">
@@ -315,8 +316,9 @@ export function App() {
                 {pending&&<span className="draft-badge pending">Draft differs</span>}
               </div>
               <strong>
-                {presetName(session.setup)} · {changedProfile(session.setup.profile).length} profile edits · {situationName(session.setup)}
+                {presetName(session.setup)} · {changedProfile(session.setup.profile).length+Object.keys(session.setup.taskEdits??{}).length} edits · {situationName(session.setup)}
               </strong>
+              <p>{session.setup.legacyTasks?'Original task set · ':''}{assignmentFor(session.setup).goals.map(g=>g.name).join(' · ')}</p>
               <p>Seed {session.options?.seed??'0'} · Checkpoint limit {session.options?.steps??situationEnd(session.setup)} · Full character {session.setup.implementation===PROFILE_IMPLEMENTATION? '0.187 configurable':'0.186 accepted'} · Reserve {session.setup.reserve} · Workspace {session.setup.workspace} · Goals {session.setup.importanceA} / {session.setup.importanceB} · Person evidence {session.setup.reportsVisible? 'visible':'hidden'}
               </p>
             </div>}

@@ -1,23 +1,22 @@
-# Current work — Studio review fixes complete
-UI13–15 are complete on codex/character-ui-plan. One page now serves ordinary,
-batch and replayed breadth records through shared History, Knowledge, response
-inspection and semantic A/B comparison. No active implementation package remains.
+# UI16 — situation-specific tasks delivered
+The eight editable situations now use five task pairs. See CHARACTER_UI16_RESULT.md.
+All nine focused cases passed across the selected runs. The production build and
+browser task editing check passed. No active package remains. Optimization,
+including Continue caching and finer instrumentation, remains separately scoped.
 
-Delivered: engine-supplied typed projection; first/all checkpoint differences and
-coverage gaps; same-layout state diagnostics; A/B charts and exact tables; actual
-event schedule; checkpoint cost/size; stage/state/draw inspection; paired-dice
-verification; recorded arbitration operands; richer batch histories and export.
-See CHARACTER_UI13_RESULT.md, CHARACTER_UI14_RESULT.md and CHARACTER_UI15_RESULT.md.
-
-Validation: final7 inspection tests pass in231.86s, including six native arms with
-all checkpoint/save fingerprints unchanged. Types, boundaries and build pass.
-Browser breadth open/pin/Knowledge/explain/compare/download, schedule, diagnostics,
-charts and narrow layout pass. Final ordinary self-comparison matches92 fields.
-Browser-found appraisal-label collisions were repaired using task identities;
-unsupported coverage is visible and cannot report a match. UI12 baselines unchanged.
-
-Stop UI expansion here. Optimization is the next separately scoped phase. Live
-Continue caching, stage/owner timing and per-setting consumption instrumentation
-remain explicit work; unchanged behavior is never labelled an unused setting.
-No optimized engine exists yet. UI semantic equality does not replace accepted
-whole-character evidence. No new psychology, presets, situations or research claims.
+## Completed card
+Owner asks for tasks that represent each situation. One shared assembled character
+on 0.186 and 0.187. UI15 result and fixed reference suite stay intact.
+1. Declare distinct goals, person requirements, actions and effects for work, body,
+   shift and reward situations. Keep matched evidence and sleep contrasts controlled.
+2. Show the actual objectives and editable criteria across draft and recorded views.
+3. Preserve legacy experiments and use the same declarations for batch and replay.
+Scope within 12 production/test files in src/ui and the situation tests, including
+setup, situations, scenario, task declarations, archive, editor, profile, batch,
+metrics and App. No new psychology, authored choice, law, or change to frozen data.
+Compare seed 0 Control social vs work, live goals, appraisals, actions, practice,
+body response, shift debt and reward. Check task identity and missing person inputs,
+editable presets, legacy archive decoding, exact restore, types/build and size.
+Keep original social bytes and old schedule reproduction. 600s per command, 1800s
+total validation, 20 files / 5 MiB new evidence. Stop on passing checks and record
+limits, including the shared prediction scale and bounded execution units.

@@ -8,11 +8,11 @@ import {REWARD_SOURCE,REWARD} from '../assembled/rewardExperience';
 import {BODY_SAMPLE} from '../assembled/bodyIdentifiers';
 import {PRACTICE_SETTING} from '../assembled/skill';
 export const extendedSituations=[
- {id:'body-check',label:'An uncertain bodily signal',description:'Repeated body observations without a sleep-monitoring channel, alongside a social task. Compare physical reserve with the character’s sensed interval, attention and reasons.',end:8,challenge:'0',sleepAt:[] as number[],exposure:0,reward:false},
- {id:'demanding-work',label:'Demanding repeated work',description:'Two work opportunities with practice and an additional quarter-unit of difficulty. Track competence, execution and reasons alongside fatigue.',end:8,challenge:'1/4',sleepAt:[] as number[],exposure:0,reward:false},
+ {id:'body-check',label:'An uncertain bodily signal',description:'Repeated body observations give an interval estimate of reserve. Compare the estimate with the actual reserve after refueling.',end:8,challenge:'0',sleepAt:[] as number[],exposure:0,reward:false},
+ {id:'demanding-work',label:'Demanding repeated work',description:'Two practice opportunities on a demanding production job. Compare the first attempt with the next as skill and fatigue change.',end:8,challenge:'1/4',sleepAt:[] as number[],exposure:0,reward:false},
  {id:'late-shift',label:'Working through exhaustion',description:'Repeated readiness observations during eight waking instants. Sleep debt can compete with the planned task; no rest is supplied.',end:8,challenge:'0',sleepAt:[] as number[],exposure:0,reward:false},
  {id:'rest-break',label:'Rest before the next attempt',description:'The same eight-instant schedule, with sleep at instants 2 and 3. Compare recovery and the later attempt against working through exhaustion.',end:8,challenge:'0',sleepAt:[2,3],exposure:0,reward:false},
- {id:'reward-exposure',label:'Repeated reward and exposure',description:'Reward feedback is available throughout, attached to the first action; a physical intoxicant exposure of 300 occurs at 2. Track learned reward, satiation, clearance and later execution. Exposure is supplied by the situation, not a choice to drink.',end:8,challenge:'0',sleepAt:[] as number[],exposure:300,reward:true}
+ {id:'reward-exposure',label:'Repeated reward and exposure',description:'Track reward, satiation and later performance after a supplied exposure of 300. The character does not choose the exposure.',end:8,challenge:'0',sleepAt:[] as number[],exposure:300,reward:true}
 ] as const;
 export type ExtendedSituation=typeof extendedSituations[number];
 const fraction=(s:string)=>{const [a,b='1']=s.split('/');return Q.of(BigInt(a),BigInt(b));};
