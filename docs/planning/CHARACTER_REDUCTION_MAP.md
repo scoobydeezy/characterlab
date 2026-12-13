@@ -1,15 +1,526 @@
 # Character reduction map
 
+## What the game can use
+
+**Calculate once where the evidence is identical. Keep the history that
+changes what happens next.** The best places to start are the history
+passes in E2, E6 and E8. They save work as the character accumulates
+experience. The smaller arithmetic shortcuts depend on the cost of checking
+that reuse is safe.
+
+| Finding | Full → alternative on its own primary cases | What the game must keep |
+| --- | --- | --- |
+| E1 · Bodily pressure | 21 → 7 calculations | Current sample and threshold, independent motives |
+| E2 · Person estimate and confidence | 96 → 16 visits to effective observations | Prior, recollection, ordered evidence and confidence |
+| E3 · Skill decay | 42 → 14 evaluations | Practice after failure, anchor, procedure and child verification |
+| E4 · Reward estimates | 248 → 124 sample validations at two sites | Owner validation, source identities, information versus experience |
+| E5 · Affect | 48 → 32 rational operations, plus 16 integer tests | Both coordinates, control and unknown versus zero |
+| E6 · Habit | 156 → 52 history visits | Outcome order and the cue each outcome belongs to |
+| E7 · Route switching | 96 → 42 comparisons inside the monitor | Perceived failures, visit boundary and planned route |
+| E8 · Relationship judgments | 64 → 32 calculations, 108 → 36 input rows examined | Target, threat cue, trust, comfort and source records |
+
+**Scope.** Each row is an independent test alternative. Counts exclude
+repeat and restore. Different units and overlapping scenarios prevent
+adding them together. Nothing here establishes a population rate, removes
+stored history or changes the 0.186 reference. The individual findings
+below include guards, fallback, trade-offs and conditions for reopening.
+
+E3–E8 used four executions each. Each original pair matched the pinned
+checkpoints and saves, plus a repeat and restored continuation of arm 1.
+That gives 116 primary checkpoint comparisons over four distinct pairs.
+The [runner](../../src/test/fixtures/exactTrial.ts) checks A0 and the
+original [baseline](../../src/ui/breadthBaseline.json). E8 preserves a
+corrected test assertion and the original failed receipt.
+
+**Where this stops.** This pass covers the [N1](#intact-operation-census)
+leads for repeated work within one instant. Empty histories did not
+justify disabling whole systems. Equal values across different instants
+still need invalidation rules. Sleep, intoxication and arousal as simpler
+behavioral models remain open. Their discriminating cases and any new
+observation tolerances need separate work.
+
+## E8 · Share incident and valence calculations within one target · 2026-12-12
+
+**MERGED repeated evaluations per person and report.** In the attachment
+pair, threat changed comfort from 1 to 0. Trust followed the same sequence
+in both arms, unknown → 1 → 1/2 → 1/2. All eight checkpoints, saves, repeat
+and continuation from 2 matched. Four executions. MEC-001/012–019/022,
+RO-C3-001/014/016. No person-model or relationship state was merged.
+
+| Operation | Finding and limit |
+| --- | --- |
+| E8.1 · [incident appraisal](../../src/assembled/relationship.ts) /0.1 | **MERGED** only for the same target's own immutable observations, person evidence and cue. These determine the linked episode, ordered sources and current judgments. |
+| E8.2 · valence /0.1 | **MERGED** over identical own observations in that same group. The outcome pairs and their order determine the exact result and source list. |
+| E8.3 · [receiving](../../src/assembled/relationshipExecution.ts) | **RETAINED** trust and comfort against a single interchangeable score. Keep each lens, action, modifier, ordered support and report. The accumulated reason output changes between lenses but neither shared calculation reads it. |
+
+Within the report, a new target starts a new group even if both histories
+are empty. Reference identity or two empty lists establish equal immutable
+inputs. A different nonempty history, person evidence or cue refuses reuse.
+Direct guard checks cover these cases. No handoff crosses a report or save.
+
+**Per four-instant arm.** Four groups used two lenses and four had none.
+For L lenses the full path computes each judgment L+1 times. E8 computes
+it once. Across targets, 32 evaluations became 16 (−4 per instant).
+Counting only initial input traversals, 54 rows became 18 (−9 per instant).
+Charge eight group setups, 32 lens-presence checks, 24 input checks and
+eight temporary publications for 16 reuses. The eight calls on groups
+without lenses stayed full. No changed inputs or persisted cache. At most
+one group with three input references and two results. Use where avoided
+evaluations exceed these costs. Reopen for changed visibility, mutable
+histories, target order or feedback from one judgment to another.
+
+**Preserved correction.** The [first receipt](CHARACTER_REDUCTION_E8_INITIAL.json.gz)
+passed the original arm 0 hashes, save and A0 comparison before an auxiliary
+assertion failed. It expected the three trust observations sampled from 2
+in [M491](../../src/test/assembledRelationshipValenceFinal.test.ts).
+At 1 the history is empty, so the defined mean is unknown. Require that
+fourth observation explicitly. The runner pins the original receipt and
+both runner revisions, rechecks arm 0 unchanged and collects only the three
+remaining executions. No candidate change, tolerance change or extra run.
+
+[Trial](../../src/test/characterRelationshipRead.test.ts) · [Alternative and decoder](../../src/test/fixtures/relationshipRead.ts) · [Receipt](CHARACTER_REDUCTION_E8.json.gz)
+
+## E7 · Check observed failures before evaluating a switch · 2026-12-12
+
+**DERIVED for a failure count below two.** Keep the planner's selection
+and report no switch. The pinned skill pair preserved both blocked actions
+at 7 and 8 and the split at 10. Neither arm had a qualifying perceived
+failure in the current visit. Physical failure is insufficient to infer
+what the character observed. The 20 checkpoints, saves, repeat and restore
+from 6 matched. Four executions. MEC-011/019/022, RO-C3-012/013.
+
+| Operation | Finding and limit |
+| --- | --- |
+| E7.1 · [monitor](../../src/assembled/performance.ts) switch | A switch requires at least two consecutive qualifying failures. Below two, no other switch condition can change the result. At two or more still require a supported prior route, matching planned selection and usable alternative. |
+| E7.2 · [perceived suffix](../../src/assembled/performanceExecution.ts) | **RETAINED** the full reported count. Stop at a success, different route or earlier visit. Keep visit validation, observation journal, availability and planner selection. A switch cannot be ruled out by a single ordinary success in an older visit. |
+
+Each ten-instant arm had 21 monitor calls. Fifteen saw no outcomes and
+six saw one. Both paths examined six rows. Decision comparisons fell
+from 48 to 21 (−2.7 per instant), including the test for which route is
+the alternative. Monitor availability lookups fell from two to zero
+(−0.2 per instant). No new fields, no avoided planner work or wakes.
+Count the early test even if later conditions would have failed first.
+On long failure streaks it can add a comparison. Use where saved checks
+on short streaks exceed that cost.
+
+The direct comparison covered 1,296 combinations including 20 switches,
+ineligible routes, changed selection, missing alternatives, interrupted
+streaks and visit boundaries. Reconstructing the two contrasts from
+[M447](ASSEMBLED_CHARACTER_M447_RESULT.md) gave counts 0/1/2 and actions
+A/A/B after failures versus 0/0/0 and A/A/A after successes. Positive
+switch evidence here is at the function boundary only. Reopen on new
+visit rules, a change of threshold or different availability semantics.
+
+[Trial](../../src/test/characterRouteSwitch.test.ts) · [Alternative and decoder](../../src/test/fixtures/routeSwitch.ts) · [Receipt](CHARACTER_REDUCTION_E7.json.gz)
+
+## E6 · Read only the requested habit cue · 2026-12-12
+
+**DERIVED for the requested cue, Residual law 1.** In both restraint
+arms the habit strength stayed at 1/2 from 9 through 13. Each character
+still withheld the action five times. The information received at 8
+changed the reward estimate without adding a fifth experience to the
+habit. All 26 checkpoints, saves, repeat and continuation from 8 matched.
+Four executions. MEC-011–019/022, RO-C3-001/009/015.
+
+| Operation | Finding and limit |
+| --- | --- |
+| E6.1 · [cue strength](../../src/assembled/habit.ts) | **DERIVED** in one pass through the ordered, admitted 821/1 journal for this action. With k matches and binary outcomes bᵢ oldest first, strength is (Σ bᵢ 2ⁱ)/2ᵏ, starting at i = 0. Other cues leave k unchanged. |
+| E6.2 · order of matching outcomes | **RETAINED** against a count of successes. Success then failure gives 1/4. Failure then success gives 1/2. Both have one success and two observations. Empty history and repeated failure can also give the same score with different evidence. |
+
+**Proof.** Start at zero over one. Appending a match adds its bit times
+the old denominator to the numerator and doubles the denominator. This is
+exactly [the reference recurrence](../../src/campaign3/habitMath.ts)
+(new outcome + old strength)/2. Only the requested cue enters the
+[offer](../../src/assembled/actionReward.ts). Preserve habit validation,
+availability, inhibition, other cues for later reads and independent motives.
+
+**Per 13-instant arm.** Nine reads, one empty. Building a second journal
+and scanning it for both cues costs 78 row visits. The alternative visits
+26 rows including validation (−4 per instant). All 26 matched, five were
+positive. Replace 26 rational adds and 26 divisions by 26 integer doublings,
+five integer additions and nine final rational constructions. Charge the
+law and size guards, row checks for single cue and experienced outcome,
+and two local integers up to 16 bits of outcomes and denominator 65,536.
+No persistent index, no additional history reads and no fallback on the pair.
+No visit saving on empty inputs. Use when avoided passes and arithmetic
+outweigh the guards and reconstruction.
+
+Direct comparisons exercised both cues, mixed and reversed order, empty,
+failure streaks and 16 entries. Malformed rows still reject and other laws
+fall back. Reopen on a change of update law, journal bound, admissible
+evidence, or a reader requiring both cues simultaneously.
+
+[Trial](../../src/test/characterCueStrength.test.ts) · [Alternative and decoder](../../src/test/fixtures/cueStrength.ts) · [Receipt](CHARACTER_REDUCTION_E6.json.gz)
+
+## E5 · Keep both affect coordinates when control is zero · 2026-12-12
+
+**DERIVED for zero control with all four factors known.** The sleep pair
+kept both exposed and uncontrolled affect, even when they were equal.
+Both arms retained applied actions at 4 and 7. The 16 checkpoints, saves,
+repeat and continuation after 4 matched. Four executions. The earlier A5
+intervention changed both arms by replacing known affect with zero.
+
+| Operation | Finding and limit |
+| --- | --- |
+| E5.1 · [SplitExposure](../../src/campaign3/affectFactorComparison.ts) | For probability p, severity s, vulnerability v and control c, E = ps(1+v)/2 and U = E(1−c). With c = 0, U is exactly E. With v = 1, E is ps. Preserve the two positions, even if their values coincide. |
+| E5.2 · validity and partial control | **RETAINED** control and availability against always returning E twice. At p = s = v = 1 and c = 1/3 the result is (1, 2/3). A missing factor gives no coordinates even with a known zero. Invalid present inputs still reject. |
+
+Each eight-instant arm had ten calls. Four had c = 0 and v = 5/6. Six
+remained unavailable. Formula arithmetic fell from 24 to 16 rational
+operations per arm (−1 per instant, four subtractions and four products
+avoided). Two integer tests per known call add eight tests (+1 per instant).
+No persisted values, history, extra reads, writes or cache. The unit-v branch
+had direct coverage only and earned no saving on the pair. Adopt only if
+avoided arithmetic outweighs the tests. Inputs and results are in the receipt.
+
+The four-factor grid over missing, 0, 1/3 and 1 matched in all 81 known
+and 175 missing cases. Three malformed cases rejected. Two other laws
+fell back unchanged. MEC-001/012–019/022 and RO-C3-001/011 remain in force.
+This algebra changes no psychological representation, source or receiver.
+Any scalar proposal, quantization, new evidence domain or change to
+mitigation or feedback reopens the affected comparison.
+
+[Trial](../../src/test/characterExposure.test.ts) · [Alternative and decoder](../../src/test/fixtures/exposure.ts) · [Receipt](CHARACTER_REDUCTION_E5.json.gz)
+
+## E4 · Use checked reward estimates at the point of reading · 2026-12-12
+
+**DERIVED for an informed reward just validated by its owner.** In both
+restraint arms, the estimate was absent at 4, known zero with one to three
+supports at 5–7, then 200/1000 from five samples at 9–13. Both arms withheld
+five times. Distraction still produced three addressed draws at 12 versus
+none without load. All 26 checkpoints, saves, repeat and continuation from
+8 matched. Four executions. MEC-001/011–019/022, RO-C3-001/009/015.
+
+| Operation | Finding and limit |
+| --- | --- |
+| E4.1 · expectation 823/1, informed reward /0.3 | [Owner](../../src/assembled/habit.ts) verifies the ordered samples, unique sources and equality to the entire projection. For n samples its mean is the sum of their values divided by n, rounded to even. The support list is their ordered IDs. Latest polarity, ID and time come from the last sample. |
+| E4.2 · [offers and reasons](../../src/assembled/actionReward.ts) | **DERIVED** directly from those checked fields during one authorized read. The identical value, limit and informed mode are required. Consume the permission immediately and clear it on another read or exit. No result crosses actions, phases or saves. |
+| E4.3 · evidence | **RETAINED** support against a mean-only substitution. [Action reasons](../../src/assembled/actionReward.ts) use individual sources. One and two samples of 200 have the same mean but distinct supports. Preserve information separately from experienced habit 821/1. |
+
+**Cost per 13-instant arm.** Across 18 reads at 70 and 80, 16 were
+populated and two absent. The [state owner](../../src/assembled/state.ts)
+checks each populated record before returning it. Previously the consumer
+immediately reconstructed and checked it again. Counting these two sites
+only, sample validations fall from 124 to 62 (−62/13 per instant) and
+mean reconstructions from 32 to 16 (−16/13). Owner checks are counted
+from the source and measured sample lengths. The decoder still reads
+the same fields. No change to the five expectation writes, learner or
+other state validations. See the primary arm table for unchanged costs.
+
+E4 adds 16 temporary bindings and 18 consumption checks per arm, peak one
+value reference plus its limit. Absent reads fall back. This pays only if
+the avoided reconstructions exceed binding and checking costs. A changed
+value, limit, mode or expired permission cannot authorize projection.
+The direct controls retained known zero and tie rounding and rejected
+duplicate samples and a forged mean. Reopen if the owner stops checking
+the whole projection, the record can change during a read, sources change
+or a new reader needs more evidence. No history deletion was tested.
+
+[Trial](../../src/test/characterRewardRead.test.ts) · [Alternative and decoder](../../src/test/fixtures/rewardRead.ts) · [Receipt](CHARACTER_REDUCTION_E4.json.gz)
+
+## Primary arm costs · E4 onward
+
+Each row applies equally to the full and alternative path. All changes here
+are zero. Divide by settled instants for rates. Entries are logical state
+paths summed over checkpoints, with the peak and final counts separate.
+History columns count episode additions and removals. Outputs are appended
+records. The per-point receipts give root counts, event kinds, mutations and
+addressed draws. No scheduler change. Separate process wakes are unmeasured.
+Repeat and resume are excluded. No composition or population inference.
+
+| Trial / arm | Instants | Entries | Peak | End | Events | Draws | Diffs | Added | Removed | Outputs |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| E4 / 0 | 13 | 732 | 65 | 65 | 707 | 3 | 185 | 12 | 1 | 878 |
+| E4 / 1 | 13 | 732 | 65 | 65 | 707 | 0 | 185 | 12 | 1 | 878 |
+| E5 / 0 | 8 | 435 | 65 | 65 | 310 | 2 | 104 | 11 | 0 | 328 |
+| E5 / 1 | 8 | 435 | 65 | 65 | 310 | 2 | 104 | 11 | 0 | 328 |
+| E6 / 0 | 13 | 732 | 65 | 65 | 707 | 3 | 185 | 12 | 1 | 878 |
+| E6 / 1 | 13 | 732 | 65 | 65 | 707 | 0 | 185 | 12 | 1 | 878 |
+| E7 / 0 | 10 | 446 | 50 | 49 | 276 | 0 | 137 | 3 | 2 | 497 |
+| E7 / 1 | 10 | 446 | 50 | 49 | 276 | 0 | 136 | 3 | 2 | 496 |
+| E8 / 0 | 4 | 223 | 62 | 62 | 331 | 2 | 100 | 7 | 0 | 448 |
+| E8 / 1 | 4 | 220 | 61 | 61 | 331 | 2 | 96 | 7 | 0 | 448 |
+
+## E3 · Calculate skill decay once per attempt · 2026-12-12
+
+**DERIVED within one authenticated attempt, PeriodicDisuse/0.1.** Both
+characters failed at 7 and 8 and still learned. Interference at 7 left
+competence at 1/8 instead of 3/8. Further practice brought it to 1/4 versus
+1/2. Only the latter succeeded at 10. Procedure B stayed at 1/2 at 9.
+All 20 checkpoints, final saves, the interference repeat and continuation
+from 6 match. Four executions, original seed 0. MEC-019/022, RO-C3-013/015.
+
+[Trial](../../src/test/characterSkillAge.test.ts) ·
+[alternative](../../src/test/fixtures/skillAge.ts) ·
+[receipt](CHARACTER_REDUCTION_E3.json.gz) · [M449](ASSEMBLED_CHARACTER_M449_RESULT.md)
+· [N1](CHARACTER_REDUCTION_N1.json.gz) · [A0](CHARACTER_REDUCTION_CONTROLS.json.gz)
+
+| Operation | Finding and limit |
+| --- | --- |
+| E3.1 · age the stored skill 785/1 | **DERIVED** once. For a present skill, n = floor((now − anchor)/4), K = stored K / 2ⁿ. Absence gives zero count and no intervals. The same prior, procedure, clock, limit and law determine K, count, anchor, intervals and presence uniquely. |
+| E3.2 · update after execution | **RETAINED** independent practice eligibility against a success gate. Both blocked attempts changed skill. Keep loss before gain, count and the residual interval. Equal K with different anchors can decay at different times. |
+
+[Execution](../../src/assembled/skillExecution.ts) authenticates the child,
+rereads skill and phase at 140 and checks the original assessment and annex.
+Reuse requires the same owner, parent and complete inputs. Keep the result
+only until consumption or exit. A mismatch falls back to full computation.
+[Practice](../../src/assembled/skill.ts) takes the checked K and count,
+sets the anchor to now if eligible or advances it by 4n otherwise, and
+leaves patch authority unchanged. Missing versus stored zero, count, clock,
+anchor, procedure, limit, profile, stale parent and an empty handoff all
+refused reuse in guard checks. Invalid procedure and future anchor rejected.
+
+### Cost for the pinned skill pair
+
+Each arm had seven attempts in ten settled instants, two absent priors,
+four with zero elapsed intervals and one with a full interval. N1 measured
+two calls per attempt. The third follows from the unconditional internal
+call in disusedPractice. Across all N1 arms that is 182 measured plus 91
+inferred, including 65 attempts without a prior. Only the skill pair ran E3.
+
+| Work per arm | Full | E3 | Change per instant |
+| --- | ---: | ---: | ---: |
+| Decay evaluations | 21 | 7 | −1.4 |
+| Elapsed interval divisions | 15 | 5 | −1 |
+| Powers and corresponding rational divisions, each | 15 | 5 | −1 |
+| Positive exponents among those powers | 3 | 1 | −0.2 |
+| Publications / input checks / local argument checks, each | 0 | 7 | +0.7 |
+| Assessment and practice reads of skill and phase, combined / skill writes | 28 / 4 | 28 / 4 | 0 |
+
+One temporary entry per owner holds the parent and references to the inputs
+and result. No saved fields. All 14 handoffs live, no fallback. Benefit
+requires the two avoided evaluations to outweigh publication, holding the
+entry, checking the binding and inputs and consuming it. Absent priors
+avoid no decay arithmetic. Do not extrapolate to an absence-heavy workload.
+Reopen on new writers, overlapping children, calibration or order changes.
+
+Across each ten-instant arm, 446 stored entries summed over checkpoints,
+peak 50, ending 49. Each had 276 events, zero addressed draws and three
+episode additions against two removals. Ordinary / interference had 137 / 136
+diffs and 497 / 496 appended outputs. All equal to A0 within arm. No change
+to scheduling. Separate sleeping-process wake transitions are unmeasured.
+
+## E2 · One pass for a person estimate and its confidence · 2026-12-12
+
+**MERGED for the two calculations on the same observations.** The character
+can count positive reports and retain the evidence behind them in one pass.
+The four arms used **16 row visits in place of 96** for this part of appraisal.
+All 44 settled checkpoints and four final saves matched. The ordinary belief
+stayed at 1/2 even when the recalled report changed the current prediction
+from certainty to zero. Belief, confidence and recall remain distinct.
+
+[Trial](../../src/test/characterPersonEstimate.test.ts) ·
+[alternative and decoder](../../src/test/fixtures/personEstimate.ts) ·
+[receipt](CHARACTER_REDUCTION_E2.json.gz) · [control](CHARACTER_REDUCTION_CONTROLS.json.gz) ·
+[checkpoints](../../src/ui/breadthBaseline.json) · F-12.3/4/10
+
+### Where the shortcut holds
+
+| Fact or operation | Finding | Evidence and limit |
+| --- | --- | --- |
+| E2.1 · effective observations for one holder, target and phase-50 report | **RETAINED** distinction between the stored prior and the observations currently used. [Social appraisal](../../src/assembled/socialExecution.ts) still chooses and deduplicates episodes. | At 26 both priors are 1/2. Substituting either prior for recall would erase the 1 versus 0 prediction. Task polarity, inference overrides and access stay with the original owners. |
+| E2.2 · effective mean and confidence | **MERGED** traversal, two distinct quantities. [Reference functions](../../src/assembled/social.ts) accept the same singleton outcomes in the same order. | For n eligible outcomes, k positive, the mean is k/n and confidence n/(n+1). Both are unknown when n is zero. Emit the original ordered IDs. Duplicate support still rejects. |
+| E2.3 · observation history and future uses | **RETAINED** count and source identities against a mean-only substitute. Other history compression remains UNRESOLVED. | One positive report and eight positive reports both give mean 1, with confidence 1/2 and 8/9. Adding one negative would yield means 1/2 and 8/9 respectively. No journal, episode or support was removed. |
+
+**Why it works.** After any prefix of the selected list, the accumulated
+IDs are exactly those passing the reference eligibility filter, in order.
+The positive count advances only for a true outcome among those same rows.
+Appending an ineligible observation changes neither value. The length of the
+IDs therefore supplies the reference denominator, including observed false
+outcomes. Both formulas use the same exact rational representation. Reject
+repeated IDs before publishing the result. Hand it to the confidence reader
+only for the identical list in the current target's report. Intervening reads
+of the ordinary prior still use the original function. Clear the handoff on
+consumption or appraisal exit. A mismatched handoff stops the trial.
+
+### Discriminating observations
+
+- **Sleep, both arms.** Reserve 10, work versus rest at 2–3. With no recall
+  delivery the active target's estimate and confidence were 2/3 and 3/4 at
+  4, then 3/4 and 4/5 at 7. First-contact odds stayed 47/72 and 1/18.
+  The character chose contact two and the world applied all four attempts.
+- **Memory, both arms.** Reserve 30. No usable history or act at 10.
+  At 26 the threat arm recalled the positive report from 10 and the safe
+  arm the negative from 11. Each used one support with confidence 1/2.
+  The prior retained both reports. Each character attempted contact one and
+  was blocked. The distinct appraisal reached the joint consumer even though
+  the public act matched. This reproduces the [M496 distinction](ASSEMBLED_CHARACTER_M496_RESULT.md)
+  through the pinned endpoint only.
+- **Captured controls.** On [M439](ASSEMBLED_CHARACTER_M439_RESULT.md)'s
+  [archived evidence](../../evidence-archives/assembled-character-m439-confidence-evidence.json.gz),
+  all 17 prefixes matched the original mean and full confidence record,
+  including support order. The first contradiction lowered the mean from
+  1 to 8/9 as confidence rose from 8/9 to 9/10. At 17 they were 8/17 and
+  17/18. Learned zero retained confidence 1/2. Unknown had neither number.
+  Denied correction and no opportunity retained 1 and 8/9. A nonbinary row
+  contributed nothing. Duplicate support rejected on both paths. These
+  function checks cost no additional character trajectories.
+
+### Portable work across four arms
+
+Six of 16 target reports had observations. The ten empty histories saved
+zero visits. Exclude repeat, restore and captured controls from these totals.
+Reference visits are calculated from the unchanged source and the history
+lengths in the hash-matched reports. Candidate visits were counted in the loop.
+
+| Quantity | Full | E2 | Difference |
+| --- | ---: | ---: | ---: |
+| Eligibility tests on effective rows | 48 | 16 | −32 |
+| Visits to effective rows, including separate positive and ID passes | 96 | 16 | −80 |
+| Effective visits per settled instant | 2.182 | 0.364 | −1.818 |
+| Known effective mean calculations | 12 | 6 | −6 |
+| Ordered IDs passed to duplicate validation | 16 | 16 | 0 |
+| Ordinary prior mean calls / input rows across those calls | 22 / 36 | 22 / 36 | 0 / 0 |
+| Report-local publications / guarded consumptions | 0 / 0 | 16 / 16 | +16 / +16 |
+| Persistent entries summed over checkpoints / peak | 1,940 / 65 | 1,940 / 65 | 0 / 0 |
+| Traced events / addressed draws / mutation diffs | 1,058 / 4 / 372 | 1,058 / 4 / 372 | 0 / 0 / 0 |
+| Episodes added / removed / output records appended | 34 / 0 / 1,208 | 34 / 0 / 1,208 | 0 / 0 / 0 |
+
+**Accounting and break-even.** For H observations and n eligible, the reference
+traverses H three times for eligibility, n twice for positive counts and n
+once to gather IDs. E2 visits H once, doing the count and ID append inline.
+The first table row is included in the second. Both still build the confidence
+report and validate n support IDs. The separate prior calls still scan the
+journal. No added persistent state, scheduled events or process wake. Absolute
+wake counts remain unmeasured.
+
+One positive counter and the required support list replace filtered observation
+arrays. Across readers keep at most one pending pair of references to the
+effective input and prepared result. The test also records diagnostics.
+Charge one publication and consumption per target, including the presence
+and input identity checks. Use this form when the avoided 2H + 3n row visits
+and redundant mean calculation outweigh passing and guarding the result.
+An empty or very short history can favor separate computation. No whole-engine
+speed estimate follows. Reopen for new eligibility, ordering, source weights,
+trust, correlation, cross-target sharing or changed access and recall rules.
+
+### Comparison and scope
+
+Owner approved the exact contract. Used characterlab/personEstimate/1 with
+personEstimateDecoder/1 alone on 0.186, seed 0, original inputs and permissions.
+Every state, output, trace, decision and final save hash matched 205bd30db.
+A0 matched on attempts, delivery, speech, effects, draws, events and history
+by instant. Sleep contributed 16 checkpoints and memory 28. The threat-arm
+repeat matched all 14 candidate checkpoints including saves. Its save at 25
+restored exactly before recall and the suffix matched at 26. Restore uses
+the normal prefix replay with the alternative installed. Six executions total,
+no new intact runs, no fallback, no E1 combination. No displayed-affect or
+unseen audience claim. Preserve MEC-001/002/006/019 and RO-C3-010/014/020.
+No new social law, obligation closure, production change or combined adoption.
+
+Receipt SHA-256 `2622a1b6341ba09ae777a76fa4f65cb7a92d465b58f46d8bcd03158c76b7471b`.
+
+## E1 · One pressure result for three readers · 2026-12-12
+
+**DERIVED within one current selection.** With the same evidence and threshold,
+one bodily pressure value can serve appraisal, option generation and reason
+formation. Three pairs of comparison arms required **7 evaluations instead of 21**.
+All 14 aligned instants matched byte for byte. The character kept independent
+motives, their sources and the consequences of acting. No change to 0.186.
+This finding applies to the calculation only. The extra checks and temporary
+values below determine whether sharing it pays off in another engine.
+
+[Trial](../../src/test/characterPressure.test.ts) · [alternative and decoder](../../src/test/fixtures/pressureAlternative.ts) ·
+[receipt](CHARACTER_REDUCTION_E1.json.gz) · [status](CURRENT.md) · design at 0114715e4 ·
+[M517 controls](ASSEMBLED_CHARACTER_M517_RESULT.md) · F-12.1/12.2, B01/B02, M01
+
+### What the character did
+
+| M517 contrast | Exact full and candidate behavior | Limit established |
+| --- | --- | --- |
+| Joint and commitment alone at 3 | Pressure 49/60 in both. Joint had two bodily reasons, with Need and a goal supporting the same action independently. The action odds were 377/432 and 55/432 versus certainty. Both executed. At 2 only joint had an applied act. | A pressure value cannot stand in for response availability or goal support. |
+| Reserve 100 and denied sensing at 2 | KnownZero versus Unavailable. Neither produced a bodily reason or action. The zero arm calculated once and shared zero. The denied arm never evaluated the formula. | **RETAINED** distinction in the required evidence and Need report. Silence cannot distinguish these private states. |
+| Reserve 11 and 19 at 2 with grid 10 | The same sensed upper bound gave 2/3 pressure, two reasons, odds 1/2 each and applied attempts. Report, compiled nuclei and probabilities were identical across the two bodies. | Derive only from admitted evidence. Substituting physical reserve would separate indistinguishable observations. |
+
+**Scope and proof.** In [body selection](../../src/assembled/body.ts) one
+settled phase-20 event binds an authorized current sample to an experience.
+[Appraisal](../../src/assembled/appraisal.ts) and the two [Need](../../src/assembled/need.ts)
+readers admit the sample separately. All three extract the same upper bound U
+and use the model's positive threshold T. The pure [pressure function](../../src/campaign3/embodiedMath.ts)
+returns zero when U ≥ T and (T − U) / T otherwise. It has no other operand,
+draw, write or rounding step. Equality of U and T therefore suffices for the
+number. The identity of the authorized selection and each reader's own checks
+remain necessary for use. No independently updated pressure meter is needed.
+
+Only after current evidence admission does the alternative keep the selection
+event ID, upper bound, threshold reference and result. The two later calls
+check the current event, identical model threshold and equal exact upper bound.
+The first call never consumes a previous result. The temporary ends at the
+reason reader or earlier invalidation and is cleared on every settlement exit,
+including failure. A fresh run or restore starts empty. Missing evidence did
+not enter the arithmetic. Fallback for a recalled sample or changed operands
+is outside the measured domain. Reopen on changes to sample provenance,
+threshold, reader order, overlapping selections, rollback semantics or any
+new consumer. No interrupted-run or recalled-context trial was added.
+
+### Work across the six arms
+
+Each path covered 14 settled instants, eight deliberations, seven selected
+samples and one missing sample. Repeat and restore are checks, excluded from
+these totals. The smaller comparison does not establish an actual saving on N1.
+
+| Model quantity | Full | E1 | Change |
+| --- | ---: | ---: | ---: |
+| Reader entries, including missing | 24 | 24 | 0 |
+| Pressure evaluations and subtractions, each | 21 | 7 | −14 |
+| Evaluations per settled instant | 1.5 | 0.5 | −1 |
+| Exact divisions | 18 | 6 | −12 |
+| Added eligibility checks | 0 | 21 | +21 |
+| Temporary publications / successful reuse reads | 0 / 0 | 7 / 14 | +7 / +14 |
+| Peak temporary logical values across readers | 0 | 4 | +4 |
+| Persistent entries summed over checkpoints / peak | 329 / 36 | 329 / 36 | 0 / 0 |
+| Traced events / draws / mutation diffs | 467 / 7 / 111 | 467 / 7 / 111 | 0 / 0 / 0 |
+| Episode additions / removals / output additions | 15 / 0 / 580 | 15 / 0 / 580 | 0 / 0 / 0 |
+
+No new scheduled work or independent pressure wake. Absolute process wakes
+remain unmeasured. Neither path changed the journal, output or save format.
+Eligibility checks cover the current sample, selection, experience, phase and
+time. Each hit also checks slot presence, event ID, threshold identity and
+upper-bound equality. Zero fallbacks. No cross-instant index. Diagnostic hashes
+and receipts are external to both models.
+
+**Break-even rule.** Apply the shared calculation where two avoided evaluations
+per triple cost more than three eligibility checks, one temporary publication,
+two guarded reads and disposal, and the four temporary values fit. For a
+known zero the avoided work has no divisions. In an engine with cheap arithmetic
+or expensive sharing, keep the separate calls. The measured improvement is
+14 fewer evaluations. Net cost across unlike units remains engine-dependent.
+
+### Evidence and limits
+
+Use characterlab/pressure/1 and pressureDecoder/1, selected once per candidate
+run. Full control revision 205bd30db, normalized source hashes, registry,
+initial state, inputs, seed, model/run identities, actual reader paths, operands
+and trace costs are in the receipt. Six full and six candidate executions plus
+one joint repeat and the joint suffix from save 1. The reference matched M517
+endpoint fingerprints. Every paired settled state, output, trace, decision
+history and save matched exactly, including all addressed draws. The repeat
+and restored continuation also matched. No public speech or intensity evidence
+is claimed. RO-C3-008 retains the stored-meter, ownership and efficacy controls.
+RO-C3-012/020 retain their access and recall questions. No broader law,
+Campaign 3 verdict, obligation closure or production adoption.
+
+The first command unintentionally included historical tests via an M517
+fixture import. It started the two M61 memory arms and logged the first
+target at 17. Stopped before E1 began. No E1 result was discarded. The
+corrected runner loads those imports only for explicit collection. Both
+groups used the E1 name filter and one worker, skipping all 11 unrelated
+tests. Ordinary receipt readback registered only E1. The initial research
+check found the obligation summary missing from CURRENT. Restored the row
+from the unchanged registry.
+
+Receipt SHA-256 `c9f2af0810704995487e052d14342332ee9ff92b6d5d0f20d34488b71252e1bc`.
+
 ## Intact operation census
 
-**First trial for review — calculate bodily pressure once for three readers.**
+**N1 hypothesis tested above on the separate M517 controls.**
 On 98 occasions in 28 arms the character performed 294 evaluations of one
 formula. In every group the current selected sample, upper bound and threshold
 matched at appraisal, option generation and reason formation. All 93 positive
 and five known-zero groups agreed. The 14 other deliberations had no current
 sample and no pressure evaluation. A shared result could avoid at most **196
 evaluations** in this workload (0.705 per settled instant) before paying for
-validation, transfer and temporary storage. No net saving has been measured.
+validation, transfer and temporary storage. No net saving was measured in N1.
 All direct response lists here were empty. [M517](ASSEMBLED_CHARACTER_M517_RESULT.md)
 provides the live-action challenge missing from this sample.
 
@@ -26,9 +537,8 @@ meaningful status with zero prior comparisons.
 
 **Other leads.** Of 185 repeated reward reads within an instant, 63 had
 a present estimate. All 145 repeated relationship calls and 76 repeated route
-checks had absent history or empty rows respectively. Count the work inside
-each before ranking them. Confidence and mean may share one history pass
-without combining beliefs and feelings. See [trial priorities](#what-deserves-a-trial).
+checks had absent history or empty rows respectively. The trials above count work inside these readers. E2 shares the effective
+history pass for mean and confidence. See [trial priorities](#what-deserves-a-trial).
 
 ### Intact measurements
 
@@ -139,8 +649,8 @@ altered paths remain recorded separately.
    can coexist with attachment or another modifier. No empty-input count
    establishes that the whole reader can sleep.
 
-These are UNRESOLVED alternatives. The first trial is proposed in
-[CURRENT](CURRENT.md). The [control inventory and workload designs](CHARACTER_OPTIMIZATION_PLAN.md#which-lives-to-compare)
+The scoped E1–E8 results above address these leads. Whole-reader suppression
+and reuse across time remain UNRESOLVED. The [control inventory and workload designs](CHARACTER_OPTIMIZATION_PLAN.md#which-lives-to-compare)
 cover the cases missing from the family survey.
 
 ## Family survey complete · 2026-12-12
