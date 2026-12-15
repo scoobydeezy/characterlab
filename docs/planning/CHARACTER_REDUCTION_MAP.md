@@ -2,6 +2,124 @@
 
 ## What the game can use
 
+**[Integrated character · what can run together](#integrated-character--2026-12-15)**
+
+All 30 primary trajectories retained exact behavior. In the focused
+wake comparison, both characters refilled, but their chances were
+1/3 and 1/2. Keep those odds. The [selection table](#which-rules-compose)
+shows where to combine work, where to keep a full reader and what
+the game must preserve when a scene is forgotten.
+
+**[Memory and forgetting · engineering decisions](#memory-and-forgetting--engineering-decisions)**
+
+A character can lose the scene while keeping a skill, a habit, an
+expectation or a grievance. Preserve the support that determines
+what the next experience will change. Keep original reports available
+only to authorized readers. The table below also identifies histories
+that remain unsafe to discard.
+
+**[Future action · remember instructions and failed attempts](#h12--remembering-what-to-do-next).**
+Keep the cue, canonical fallback and current visit distinct. Repeated
+failures within one visit can prompt a switch. Multiple reports about
+one failure still describe one episode.
+
+**[Personal history · equal attitudes can hide different pasts](#h11--durable-identity-values-and-explanations).**
+Keep support and opposition separately, including when they cancel.
+Remember which diagnostic receipts have already been credited.
+A missing observation and a neutral experience need different treatment.
+
+**[Associations · let the cue determine the work](#h10--when-an-association-actually-disappears).**
+A cue can leave entire groups of associations inactive. Keep their
+links for other cues. Forget old weights at learning time only when
+rounding and the new evidence make their contribution exactly zero.
+
+**[Social memory · preserve the source of a change of mind](#h9--remembering-people-incidents-and-messages).**
+Remember which stories have already been heard. Bind promises to
+the first outcome of the right incident. Keep separate estimates for
+each listener. A repaired bond can coexist with a remembered betrayal.
+
+**[Recall · some memories keep their order across time](#h8--when-an-episode-can-sleep-between-recalls).**
+Compare rehearsal dates once. Where the dates establish a permanent
+ordering, the first k memories remain the answer even as their scores
+fade. All 68 archived cases matched. Keep fallback for competing
+histories and keep survival separate from selection.
+
+**[Habit · one bit per cue controls habitual access](#h7--which-rewards-can-a-habit-forget).**
+For the current half-strength threshold, remember whether the last
+practice under that cue earned anything. A report or an unseen cue
+cannot overwrite it. Keep the two exact strengths for reports, the
+total and ordered support for expectation and reasons, and the original
+observations for historical questions.
+
+**[Skill · keep what was learned after the scene is gone](#result--h6-kept-the-skill-after-scene-loss).**
+Keep strength, practice count and a time anchor per learned procedure.
+A character can lose the scenes, get rusty, learn from failed attempts
+and still show the consequences of interference. No practice diary or
+periodic wake is needed for execution. For the tested law through
+instant 100, all three numbers fit in 45 bits plus key and presence.
+Longer gaps can require more precision.
+
+**[Forgetting · keep recognition and the effects of lost detail](#result--h5-preserved-the-wrong-guess-and-its-repair).**
+Age only the recent end of an appearance history, after the current
+report and only when a new appearance is admitted. At most three
+episodes can still change in this profile. Keep a signed balance per
+category and ordered source IDs. The character remembered a feature,
+lost it, guessed wrong, withheld a guess on a tie and later guessed
+right. The original detail stayed gone. A category summary alone
+could not bring back an evicted episode.
+
+**[Selective reconstruction · read the records behind one answer](#result--h4-recovered-the-requested-answers).**
+On six histories, a chosen decision took six outputs and two trace
+records, the player view for one instant took three outputs, and an
+individual listener needed at most one receipt. A denied listener
+learned nothing about a delivered message. The index cost 27–39 fields
+over four instants plus one classification pass. Use it for repeated
+inspection. For a rare question about a known instant, starting with
+just that block can cost less. No new reason to discard the archive.
+
+**[Historical outputs milestone · what a character needs to carry](#result--h3-separated-active-simulation-from-historical-reports)**
+
+The next decision could run with zero prior output or trace rows in
+the active scheduler on the speech and identity pairs. Keep the actual
+learning, private state, pending work and random addresses. Keep an
+archive for authorized reports, snapshots and exact restoration.
+Refer to the original decision when recording its intent, expression,
+plan and consequences. That cut 74–77% of the measured decision-stage
+fields in these outputs. No trace rows or entire episodes were deleted.
+
+**Memory milestone · what can be shared**
+
+Store observations and exact dates once where the same evidence recurs.
+Keep each episode's identity, meaning, use and subsequent history separate.
+[H2](#result--h2-preserved-selective-recall) reduced eight positional
+histories from 104 to 21 fields, or 128 to 24 after more rehearsal.
+One memory needed no grouping. Two memories can tie on age, frequency,
+last use and exact score today and reverse rank tomorrow. Keep the dates.
+[H1](#result--h1-kept-both-meanings) and H2 are independent experiments.
+Neither licenses deleting past speech, decisions or defining events.
+
+**[H1 · remember a reward once](#result--h1-kept-both-meanings).**
+Four practiced actions and one report needed 28 stored fields per
+action instead of 63. Keep each observation, its source and whether
+the character acted. The report can change expectations without
+reinforcing the habit. A rounded average loses future behavior. Exact
+reports still require the history to be reconstructed.
+
+**[D2 · wake into a contested choice](#result--d2-preserved-a-contested-return).**
+Bind the two fixed goal deadlines when the run starts. Checking current
+goals and the pending queue then replaced 46 historical record visits
+per character on this pair. Store two event numbers and charge the
+initial binding. A one-unit difference in reserve still changed both
+refill odds and whether the roll was visible to the player.
+
+**[D1 · return from dormancy before a real choice](#result--d1-returned-to-live-decisions).**
+Keep the next interaction scheduled. If only isolated, immutable goal
+deadlines come first, a character can wait and settle both on return.
+One return replaced two wakes. Both updates were still required.
+The reference accepted the reconstructed saves and reproduced both
+later decisions and their learning. [Tier rules and costs](#the-tier-follows-the-work-due)
+include when the checks outweigh the saved activation.
+
 **Time-skipping milestone · when to wake a character**
 
 The [reference scheduler](../../src/assembled/runtime.ts) already advances
@@ -1061,6 +1179,1557 @@ writer, multiple sources, changed order, altered rollback or partial saves.
 No transfer to reward, person, position, reserve or social perception
 has been tested. Preserve B05/B06/B08, MEC-001/003–005/011–019/022
 and RO-C3-008/012/020/022.
+
+## Integrated character · 2026-12-15
+
+### I1 · One character, 15 pairs
+
+[Selection](../../src/test/fixtures/integrated.ts) ·
+[Memory readers](../../src/test/fixtures/integratedMemory.ts) ·
+[Comparison](../../src/test/characterIntegration.test.ts) ·
+[Receipt](CHARACTER_REDUCTION_I1.json.gz)
+
+**All 278 primary checkpoints matched on all 30 arms.** Each used
+the original prepared 0.186 model, ordered inputs, initial state and
+seed with one explicit `characterlab/integrated/1` selection and
+`integratedDecoder/1`. State, outputs, trace and decision history
+matched O1 at every settled instant. All endpoint saves matched.
+Every A0 trace event and addressed draw comparison passed. The
+repeat of identity B matched all four checkpoints. The independent
+restore at 2 from the compact archive matched its original save,
+then both remaining checkpoints and the same work counts. The
+reference still replays the prefix. Replay is charged separately.
+
+Both full decision history and player presentation reconstructed
+from indexed blocks matched at every endpoint. The original save
+and trace remain available. The receipt records per-instant work
+and identities, including full paths. A missing counter means no
+reported work for that metric. An installed reader alone proves
+nothing. S4 calls are meter drains. Count actual deliveries.
+
+| Work in the 30 primary runs | Full reference or input | Combined observation |
+| --- | --- | --- |
+| Settlement and publication | 278 instants, 8,974 events, 50 draws | Identical, including addresses and results. 11,889 outputs and 13,003 trace contributions. |
+| Parent slots in historical decision chains | 12,572 slots | 2,842 slots including 679 links. 791 temporary entries and 679 parent probes across the blocks. Other history remains. |
+| Selective queries | Same endpoint answers | Index adds 1,030 fields over 278 blocks, plus at most 3 latest fields per run. Reads and expansion still cost work. |
+| Exposure and body | 1,188 arithmetic operations across 198 present inputs | 780 plus 396 predicates. 300 missing inputs. 91 zero-burden motor reads. 28 sensor reads, 28 deliveries and 168 child consumptions. |
+| Route switching | 716 branch checks, 132 availability lookups | 270 checks, zero lookups, 12 history visits. Never truncate the failure count. |
+| Social evidence | 112 estimate groups, 268 visits. 56 incident and 56 valence requests. | Reused 24 of each relationship calculation. Six rich estimates refolded 12 rows, two used full estimates. |
+| Learning | 182 packet reads, 91 practice attempts | 41 skill writes. 36 habit reads with 10 open and 8 closed cue gates, 10 learning entries. Separate reward reuse on 72 of 128 requests. |
+| Action and arbitration | 112 opportunities, 126 audit reasons | 112 shared searches. 91 compact decisions and 21 full. 220 terms and 70 branches in the compact analysis. Full distributions contain 759 entries and imply 1,472 joint score combinations. Full audit compilation still runs. |
+| Formation and expression | 235 bounds and 144 products | 129 bounds and 52 products. 53 paired expressions, 38 full, 21 absent. |
+| Association | 62 full settlements, 34 full solves and 2 eligible solves | Both eligible queries reached all six keys in total. No smaller system in those runs. |
+
+Count slots only along the named parent edges, including repeated
+ancestors. The 9,730-slot difference excludes the new index, other
+record contents, and every trace. Never extrapolate to all character
+memory. These counts have different units and cannot be added into
+a single saving. The comparisons retain canonical state alongside
+experimental readers. No authoritative field was deleted.
+
+### Which rules compose
+
+The unit of selection is a reader, in one character run. No choice depends on an arm name, seed, expected winner or the next observation. This is a research adapter for admitted inputs. An invalid binding, broken archive or violated bound stops the trial. Keep full validation on intake. Commit state and publish history only after successful settlement. A restore starts a fresh set of private readers.
+
+| Earlier work | Integrated choice | Boundary for the game |
+| --- | --- | --- |
+| A0–A15 | Use intact controls. No family is disabled. | A quiet arm does not establish that an owner can disappear. |
+| S0–S4, C1 | Keep sleep phase, debt, the side of neutral arousal, intoxication and competence distinct. Use S2 at action and S4 for the pending observation. S3 reads unprofiled stress. | S1's fixed five-slot layout has no earned saving. No deferred external effect or profiled stress. Keep the original stress consequence. |
+| E1, S5–S6, S13–S15 | With learned relief choose S14 and a separate Value reader if present. Otherwise share the action search with S15 when both readers are present. Else use E1 and independent S13 where applicable. | Preserve exact pressure, knowledge, eligibility, support, correction and delivery. A small pressure difference changes competing odds. No four-strength bands. |
+| E5, S7–S12, S17–S18 | Keep both affect coordinates. Use S17 once for unit evidence, up to two actions and three active reasons. S18 can then express the bound contrast. | S7–S12 are narrower rules for the same calculation. Keep full compilation for audit, separate motives, standing, actual dice, ties and fractional rounding. Outside the guards use the full path. |
+| E2, E8, H9 | Combine estimate and confidence, share incident reads per target and project rich estimates per observer and speaker. | Preserve actual versus believed, ticket identity, sides of a bond, source signs and recipient permissions. No global relationship or message summary. |
+| E3, H6 | Empty bounded skill starts can use counts, units and an anchor through 100. Otherwise leave practice intact or use E3 where applicable. | No extending fixed precision through later phases or treating missing practice scenes as lost skill. |
+| E4, E6, H1, H7 | H7 takes both reward and cue reads on the empty single-action informed history. E4 and E6 remain for other eligible readers. | One observation can inform the forecast without reinforcing the cue. Keep ordered supports, the journal capacity and phase of learning. H1 is an earlier representation. |
+| E7, H11–H12 | Check failures in the current visit before switching. Project joint diagnostic tickets and cue-specific instruction selection at their reader boundaries. | Preserve exposure, prior knowledge, aliases, explanation, identity support and opposition. Keep original personal, forecast and attribution histories for other readers. |
+| H2, H5, H8, H10 | Share identical rehearsal dates only when cheaper. Restrict association solving to predecessors of a unit cue on the exact lattice. | Full score reports still require scores. Distinguish survival, access, presentation and category belief. Unreached links stay available to other cues. |
+| H3–H4, S16 | Publish immutable output blocks. Link exact earlier parents and index authorized answers. | Keep the exact trace, calibration and model binding. Historical recompilation must never feed a pending live decision. Do not add two alternative archive reductions together. |
+| C2, D1–D2 | Keep full detail unless an admitted deadline interval can sleep. D2 specializes the earlier expiry and tier mechanisms. | Wake for interfering work or observation. Restore exact event order, identities and queue before the next contest. No skipped opportunity or delayed effect. |
+
+### I2 · Waking, learning and forgetting
+
+[Extension](../../src/test/fixtures/integratedDomains.ts) ·
+[Inputs](../../src/test/fixtures/integratedInputs.ts) ·
+[Comparison](../../src/test/characterIntegrationDomains.test.ts) ·
+[Direct probes](../../src/test/fixtures/integratedProbes.ts) ·
+[Receipt](CHARACTER_REDUCTION_I2.json.gz)
+
+`characterlab/integratedDomains/1` and `integratedDomainsDecoder/1`
+extend the same selection at the gap, memory and offline archive
+boundaries. Seven starts matched all 66 control points, including
+four initial snapshots and two promoted entries. These are 60
+forward settlements. The receipt binds I1, D2, C1, H5, S14 and S13.
+Each point matched the original save, state, outputs, trace and
+history. Player presentation matched where pinned. Indexed history
+and presentation matched the run at all seven endpoints.
+
+| Interaction | What survived | Work and limit |
+| --- | --- | --- |
+| Two D2 returns from saved world time 5 | Promote both through 6. At 7 the same refill wins at 1/3 versus 1/2, QuietRoll versus PlayerFacingRoll. At 8 the different reserves and observations persist. | Two expiries per promotion. Four subsequent decisions used both S15 and S17. The promotion input is the authenticated D2 packet. D2 measures entry and the restore still replays the prefix. |
+| Stress 118 versus 119 through 11 | The inhibition boundary survives alongside sleep delivery, motor assessment and arbitration. | Four two- or four-tick gaps across the pair used four rounds plus four span calculations. All 12 audit rows remain. Ten sleep deliveries. Keep short gaps on S3. |
+| Appearance capacity two | At 5 the lost scene cannot be consulted. Three sources support a false recollection anchored at 4. At 7 the character remembers true. | Eight live reads, six evictions. H5 consumes only the permitted percept and committed formation. Full owner writes, trace and sensory validation remain. This reader starts empty. |
+| Correction through 101 | Missing samples at 1 and 2 use full receiving. At 3 and 4 the projected Need and learned relief reach compact arbitration. | Four S13 reads, two S14 handoffs with four response visits instead of six. Two S17 decisions, two full. |
+| Linked Value through 101 | Both decisions use the common action search and compact arbitration. | S15 takes precedence over standalone S13. Both long trajectories take E3 instead of extending H6. Four E3 hits across the pair. |
+| Reconstruct past reasons | Both terminal saves returned exactly after the live compiler closed. | S16 rebuilt four contexts and four reasons for 144 copies on correction, two contexts and five reasons for 134 copies on linked Value. This is an alternative cold representation of the canonical export. |
+
+**Reader evidence only.** After a live run, direct probes through
+the installed readers preserved three instruction cases (absent,
+matching and unfamiliar cue), an idempotent joint diagnosis and the
+full motion-only law. Two shared-date rankings matched full scores
+before and after selective rehearsal. H8 retained canonical order
+and three distinct survival policies. Two disconnected association
+queries solved three of six possible rows in total. These probes
+are separate from observed behavior. The breadth runs did not exercise
+those reductions in live decisions. E1 remains a fallback with its
+own earlier evidence. No new claim for unexposed laws, including
+sparse settlement, permanent deletion or reconstructing a different
+holder's private knowledge.
+
+### How to carry this into the game
+
+1. Admit the model, initial state and inputs once. Bind private readers
+   to the character, applicable law, precision horizon and run. Use
+   the full reader when a compact representation cannot be established.
+2. Choose a wake from actual pending work. Catch up in causal order
+   before any intervention. Discard invalidated forecasts. Share an
+   observation within its phase and keep physical consequences separate.
+3. Read prior committed memories. Form independent offers from permitted
+   evidence. Resolve with the same original identifiers and random
+   addresses. Preserve the distinction between an offer, a choice,
+   successful execution and what the character learns.
+4. Publish learning and history only on commit. Keep durable support
+   for future changes even after scene eviction. Decode past reports
+   from frozen inputs under the original permissions. A query cannot
+   train a memory or revise the past.
+
+Use the focused test files with collection variables unset to check
+the stored receipts without launching trajectories. I1 collects only
+with `CHARACTER_INTEGRATION=collect`. I2 uses `CHARACTER_DOMAINS=collect`
+and the exact test filter `I2 integrated domains` because the historical
+fixture graph registers other tests. Both reuse completed receipts.
+The adapters are test-only, run serially, and release their bindings
+after each run. The unchanged reference remains available by default.
+
+**Disposition.** Integration complete for this research profile.
+Keep the mechanism-specific counterexamples and reopen conditions
+below. The combined evidence does not confer production acceptance,
+change 0.186, retire obligations or certify population capacity.
+Whole-character adoption still requires the pinned 21 members, 15
+families, 132 clauses and nine M570 conditions, including net benefit
+after replacement work. No reference, UI or formal changes.
+
+## Memory and forgetting · engineering decisions
+
+Use one history per authorized observation and let each reader keep
+only the part it can use. Four questions govern dropping a fact.
+
+1. **Can it change the next action?** Keep its current effect and
+   the evidence needed for the next update. H6–H7 and H9–H12 show
+   why one present score is often insufficient.
+2. **Can it become accessible later?** A missing cue, a lost contest,
+   low activation or a full workspace does not imply deletion. Keep
+   the evidence until an actual loss rule runs. H2, H5, H8 and H10
+   give separate boundaries for detail, survival, selection and links.
+3. **Can a later observation refer back to it?** Keep ordered source
+   identities, subject, ticket or incident bindings and any open
+   time window. Losing an episode does not refund its learning credit.
+4. **Who can ask what happened?** H3–H4 separate simulation from
+   historical retrieval. A historical archive can establish a past
+   statement. It must never supply forgotten information to the
+   character or expose another observer's private knowledge.
+
+### Remaining memory readers and limits
+
+These are conservative retention decisions against deleting history.
+Where only source analysis or earlier evidence is cited there is no
+new measured saving. Retain the existing A0 costs, events, draws,
+wakes and growth for those rows. Reopen when the listed dependency
+is removed or a cheaper reader has independent continuation evidence.
+
+| Owner or distinction | What still needs the fact |
+| --- | --- |
+| 241–244, 268 · tracking, recognition and observer binding | **RETAINED**. [Perceptual continuity](../../src/semanticBinding/perceptualContinuantFiles.ts) and candidate resolution need the observer's actual tracks and window. A familiar similarity score does not authorize an identity. H5 forgets peripheral appearance detail only. Keep recognition, current perception, lost detail and tagged reconstruction separate. |
+| 346/1–2 · episodic memory and summary | **RETAINED** until authorized pressure or fragmentation. Body recall includes the complete matching order, even for zero selected slots. [Contextual attribution](../../src/assembled/retainedAttribution.ts) can join body and position evidence. Preserve acquisition, perceived context, use and significance. Keep social, diagnostic, effect, appearance and instruction kinds distinct. No global expiry time. |
+| Effect evidence, 362/1 predictions and relief | **RETAINED**. [Effect evidence](../../src/assembled/effectEvidence.ts) reads both a prior belief with precision and a retained encoding. Censored evidence can be uninformative. Preserve the actual measurement boundary, prediction sources and learned relief separately from current bodily need. See S8 and A4. |
+| 373, 996/1, 1000/1, 1014, work knowledge and control | **RETAINED**. [Strategy](../../src/assembled/strategy.ts) distinguishes absent, expired and unavailable routes. Do not resurrect an old plan when the latest report expires. [Maintenance](../../src/assembled/workMaintenance.ts) reads prior protection and current cue. [Workspace](../../src/assembled/workspace.ts) has shared limits and reserves. Forgetting an instruction cannot silently retire a commitment. See A6, C2 and H12. |
+| 1000/3–8, 1000/10, witnesses and self-belief | **RETAINED** outside tested projections. Keep reported success separate from competence, self-image and public judgments. [Self evidence](../../src/assembled/selfBelief.ts) is holder-specific. [Mitigation](../../src/assembled/mitigation.ts) groups perceived trials by context. Overfull groups are ambiguous. Removing a row could manufacture evidence. Preserve catalogue, context, uncertainty and disclosure permissions. |
+| 302, 455, 785, 1500, 1503, 1516 and identity | **RETAINED** across forgetting. Physiological adaptation, skill, developmental gain, earned standing and preference have distinct writers. Evicting a scene cannot undo tissue response, practice, authored choices or reinforcement. Keep source chronology and addressed dice. See S10, S16–18, H6 and H11. |
+| Historical traces, private speech and outputs | **SURFACE-ONLY** for the specific H3–H4 queries with archive and permissions intact. Current pending effects, protected evidence and live inputs stay resident. Full snapshots and reference restoration still require the original history. |
+
+### Scope of the findings
+
+H7 is the new whole-character comparison on the relapse pair. H8
+uses committed 0.186 evidence for the 68 defining cases. H9–H12
+use direct component comparisons and counterexamples. Component results
+apply only to the tested consumers. The first
+[H10 receipt](CHARACTER_REDUCTION_H10_untyped.json) predates an
+explicit test array type. Its result matches the final receipt
+exactly. All changes are research-only. The original 0.186 engine,
+formal contracts, O1, M570, A0 and conditional obligations stand.
+
+For implementation, charge the chosen representation once. H1 and
+H7 overlap. H2 and H8 share presentation dates. H9 and H11 may keep
+indexes into the same authorized evidence. Add archive access,
+duplicate checks, temporary matrices, update cost and restoration
+before comparing designs. A small reader beside an unchanged archive
+can increase total storage. No combined savings, population capacity,
+new forgetting law, lifetime bound or general deletion of evidence
+has been established.
+
+## H12 · Remembering what to do next
+
+[Trial](../../src/test/characterProspectiveRecall.test.ts) ·
+[Alternative](../../src/test/fixtures/prospectiveRecall.ts) ·
+[Receipt](CHARACTER_REDUCTION_H12.json)
+
+**H12.1 · instruction recall DERIVED from cue and canonical order.**
+The [instruction reader](../../src/assembled/intentionMemory.ts)
+has one slot, no association graph, no presentation weight and one
+key per candidate. For authenticated inputs pick the smallest canonical
+acquisition ID among exact matches, otherwise the smallest overall.
+A missing cue returns nothing. A present but unmatched cue can fill
+the slot with a neutral episode. Preserve that competition. Strategy
+still filters by task and tests the actual remembered route after
+workspace admission. Eviction can expose another instruction. No
+extra stored index or growth. One pass, one best row and at most n
+matches instead of preparing fragment views, computing n scores and
+ranking them. Exact selected row and audit matched on seven cohorts,
+four cues and two times, including detached restoration and ties.
+Reopen on extra slots, multiple keys, unequal weights or new routes.
+
+**H12.2 · forecast 1000/4 COMPRESSED, visit 996/2 RETAINED.**
+For a fixed route and default phase law use the first engaged report
+directly. For each later report move (16 − 3 × phase)/32 of the way
+toward 0 or 1. At most seven such updates fit the eight-observation
+limit. A 36-bit unsigned integer in units of 2⁻³⁵ therefore suffices.
+Add count and last phase for guards. Preserve occurrence and time
+checks at the owner. One integer update replaces a replay of the
+support sequence for the forecast. The [reference](../../src/assembled/performanceExpectation.ts)
+already caches mean. There is no extra field saving against that cache.
+All 240 updates matched over five phases and six outcome sequences.
+Equal success counts with opposite order disagreed. A ninth observation
+was refused. Reopen for any calibration, cap or engagement change.
+
+For a known visit start and prior route, [switching](../../src/assembled/performance.ts)
+needs a consecutive failure count. Reset on success, different route
+or new visit. Two failures permit switching only while still choosing
+the prior route with an available alternative. Keep the exact count
+for reporting. 84 comparisons matched. One extra counter with one
+update per observed outcome replaces scanning up to the journal limit
+on each query. Use only for repeated queries, and rebuild at a new
+visit if the start is retroactive. Keep the original outcomes for
+explanations, later questions and speech.
+
+**H12.3 · interference 1000/7 COMPRESSED for context queries.**
+The [reader](../../src/assembled/interferenceExpectation.ts) gives
+each episode equal weight. Per task and stable context keep one exact
+sum of episode means, keyed episodes with positive counts and distinct
+source sets. The number of nonempty episodes is the denominator.
+A new unique report subtracts the old share and adds the new share.
+A repeat changes nothing. Two positives for one episode, one negative
+for another give 1/2. Pooling would give 2/3. A delayed negative about the
+first changes the answer to 1/3. Missing context gives no estimate.
+All 48 queries matched including both goal-dependent affect results.
+Charge one source membership check, up to two share divisions and
+one sum adjustment per new source. Add one ID per credited report
+and one key and count per episode. Queries take one division plus
+appraisal. The exact sum can require growing precision. Preserve
+acquisition links, pending or unsupported episodes, time order and
+witness access upstream. Reopen for rebinding, retraction or recency
+weighting. No added events, draws, wakes or scheduled aging in H12.
+
+These tests select characterlab/prospectiveRecall/1 and
+prospectiveRecallDecoder/1 at the component boundary on 0.186.
+They do not replace state admission, workspace, strategy, guards
+or reporting. No whole-character starts or Campaign 3 verdict change.
+
+## H11 · Durable identity, Values and explanations
+
+[Trial](../../src/test/characterPersonalRecall.test.ts) ·
+[Readers](../../src/test/fixtures/personalRecall.ts) ·
+[Receipt](CHARACTER_REDUCTION_H11.json)
+
+**H11.1 · earned identity 415/1, COMPRESSED for current strength.**
+Keep support and opposition as separate millionths per channel.
+The [reference fold](../../src/campaign2/cognitiveMath.ts) rounds
+both totals to nearest even at every step. Only the changed side
+needs rounding because the other is already on the grid. Round the
+sum with the prior included. Adding half a millionth to one millionth
+gives two. Strength is (support − opposition)/(K + support + opposition).
+An empty history and a balanced pair of ±1/2 both give zero. After
++1/2 they give 5/6 and 5/16 respectively with K = 1/10. Keep both
+ID sets, time and the 64 limit. Active guard and estimate cost 2n + 3
+slots instead of 4n contribution fields, two membership checks, one
+new rounding and one strength evaluation versus 2n roundings at fold.
+Keep immutable contributions for reports and both quantization records.
+No new identity evidence or valuation of a choice is authorized.
+
+**1503/1 formation RETAINED separately.** One exact disposition,
+last phase, last time and n qualification IDs suffice for incremental
+[formation](../../src/assembled/formation.ts) on validated input.
+At phase zero, +1 then −1 ends at −1/2. Reversing them ends at +1/2.
+A sum loses the clamp order. Charge one development update and one
+new ID per entry against replay of n entries of six fields plus a
+cached disposition. Keep 415/2 eligibility, event-time permission,
+frozen expression, pressure, authorship, alignment and formation
+history for reasons and validation. No inference about self-belief
+from disposition. Both 16-step sequences and the 64-entry identity
+boundary matched, including duplicate and order failures.
+
+**H11.2 · 1516/1 Values, COMPRESSED for appraisal.** Count n known
+outcomes and signed sum s. Mean is s/n when known, weight n/(n+1)
+and preference s/(n+1). Missing and neutral evidence leave different
+support. A positive observation after each yields 1/2 versus 1/3.
+One signed addition and one count update per known outcome replace
+a fold. Two scalar fields, zero reader growth. All 1,364 nonempty
+prefixes through five observations over missing, negative, neutral
+and positive matched [projection and appraisal](../../src/assembled/values.ts).
+Keep receipt eligibility, observation IDs, time, eight-entry cap,
+linked forecast and historical reports with their current owners.
+
+**H11.3 · 1000/6 joint diagnostics, COMPRESSED for explanation.**
+Key by task and outcome ticket. Keep a 16-bit receipt mask and last
+nonmissing motion and drag. Each new receipt contributes at most two
+updates. A repeat cannot reverse later evidence. For a known failure
+sum the two signs, with missing worth zero. The five blockage
+probabilities from −2 to +2 are 1/10, 1/4, 1/2, 3/4 and 9/10.
+Unknown outcome and success bypass the table. 384 two-event queries
+and both goal-dependent [affect readings](../../src/assembled/causalAttribution.ts)
+matched. Three fields per ticket plus key and outcome lookup, one
+mask check per receipt, no new fields per repeat. Keep original
+receipts for the selected diagnostics report and disclosure.
+
+All are exact component tests, characterlab/personalRecall/1 and
+personalRecallDecoder/1. No character starts, new events, wakes or
+draws. New active storage is additional if full histories are kept
+resident. No proof of whole-history deletion or net cost reduction
+for infrequent readers. Reopen on revisions of past evidence, support
+or cap changes, rate or quantization changes, new eligibility rules
+or consumers of individual experiences. RO-C3-009–012/017 unchanged.
+
+## H10 · When an association actually disappears
+
+[Trial](../../src/test/characterAssociationRecall.test.ts) ·
+[Alternative](../../src/test/fixtures/associationRecall.ts) ·
+[Receipt](CHARACTER_REDUCTION_H10.json) ·
+[Owner](../../src/assembled/learnedAssociation.ts)
+
+**H10.1 · 631/1 COMPRESSED for sparse graphs.** Keep ordered keys,
+last update and one source index, target index and integer weight per
+positive directed edge. Restore the 1000 grid and all omitted zeros.
+Storage is n + 1 + 3e fields against n + 1 + n². Use below 3e < n².
+Eight keys with seven links take 30 instead of 73 fields. Four keys
+with six links take 23 instead of 21, so keep dense storage there.
+A new link costs three fields, disappearing links free three each.
+Keep original key identity, row mass, zero-node normalization, capacity,
+calibration and tie ordering. Dense conversion still costs n² cell
+initializations and e fills on the learning path, and packing scans
+the matrix. A dense consumer can make conversion a poor trade.
+
+**H10.2 · decay EVENT-ONLY, old graph conditionally RETRACTED on
+formation.** At unit decay, elapsed gap g turns weight w in grid
+units into w/(1+g). If every old edge satisfies 2w ≤ 1+g and none
+is coactivated at both ends, every old contribution rounds to zero
+before row normalization. Keep timestamp and capacity validation.
+Run the new formation on empty links. Charge up to e edge checks,
+key union and the new settlement. Reuse the full update on a miss.
+A 250 link survives gap 498 and rounds to even zero at 499. Adding
+one grid unit of coactivation at 499 gives 1.5, which rounds to two.
+Premature deletion would give one. No formation across 999999
+instants leaves the link readable. Capacity pressure can still
+prune, with the original time anchor. No background decay wake.
+
+**H10.3 · activation DERIVED on a subset.** For the single cue solve
+x = b + βWx only on nodes that can follow directed links to that cue.
+Every other row depends only on other excluded rows and has zero
+seed. With β below one and row mass at most one the only solution
+there is zero. Reinsert zeros in original order before quantization
+and combining with direct matches. Preserve cycles, graph-only nodes
+and episodic direct matches even when their keys left the graph.
+Building incoming lists and the reduced matrix scans the links twice,
+visits reached predecessors, costs n temporary lists plus e indices,
+and requires r² cells for r reached nodes. Across 18 queries at β = 1/2,
+the systems used 117 matrix entries versus 668 before reduction.
+For the connected four-node example each known cue still needs the
+whole graph. Prefer the full solve if traversal would outweigh the cut.
+
+**H10.4 · affect and prior publication RETAINED.** At time 5 the
+older memory has base 1/5 and learned pull 1/8. The newer has base
+1/3 and no pull. With feedback off the newer wins. Prior uncontrolled
+affect doubles the pull and reverses recall. Current affect is too
+late. Missing cue gives no result. Keep scores and acquired dates
+for reports and for the next publication. H8's fixed order cannot
+be applied here.
+
+**Evidence.** characterlab/associationRecall/1 and
+associationRecallDecoder/1. 60 original component settlements and
+repeat comparisons across gaps, new pairs, shared endpoints and
+three budgets. 54 exact and quantized activation comparisons at three
+β values. Six original canonical recall comparisons after detached
+graph decode including missing and direct cues. No new random draws,
+events, wakes, acquisition credit or per-query history. No new
+whole-character runs or changes to MEC-008–010, RO-C3-003–007/011/020.
+Reopen for different precision, decay, normalization, additional cues,
+new graph admission limits, affect feedback or graph-only recall.
+
+## H9 · Remembering people, incidents and messages
+
+[Trial](../../src/test/characterSocialRecall.test.ts) ·
+[Readers](../../src/test/fixtures/socialRecall.ts) ·
+[Receipt](CHARACTER_REDUCTION_H9.json)
+
+Exact reader projections on 0.186 under characterlab/socialRecall/1
+and socialRecallDecoder/1. Ten person queries, 63 relationship queries
+and eight listener prefixes matched the original component functions
+with detached reader state between updates. Focused controls use the
+fields consumed by these readers. They assume upstream authenticated,
+ordered, deduplicated observations. They do not establish admission of
+a new history, a changed winner or full-character equivalence.
+
+| Reader | Active facts and counterexample |
+| --- | --- |
+| H9.1 · [person inference](../../src/assembled/personInference.ts) 810/2 | **COMPRESSED** for estimates. Per holder, target and fixed speaker, keep two disposition counts, six latest nonempty factors, two eight-bit ticket masks, latest new hearsay sign and latest attributed status (12 slots). Current intention is a transient cue. One confirmation versus two gives the same present disposition and different responses to a contradiction. A duplicate of the first story cannot reverse a later independent one. Direct evidence overrides hearsay, including a direct negative. Keep the original source identities and observations for the factor reports, attribution and ticket checks. |
+| H9.2 · [relationship](../../src/assembled/relationship.ts) 848/1 and [attachment](../../src/assembled/attachment.ts) | **COMPRESSED** for the tested queries. Per directional pair keep cooperation count and rupture flag, qualifying support IDs, latest known return and willingness with sources. Up to two incident keys each have six optional sign/source pairs. A promise must predate the first reported outcome. Freeze it there, even when absent. Later evidence about intent or control can still revise betrayal. A different incident cannot supply that evidence. Cooperation after rupture restored comfort while betrayal remained. Unqualified help did not strengthen attachment. Missing someone, expected return, loss and reunion are **DERIVED** from distinct inputs. An unknown return leaves both forecasts unknown. |
+| H9.3 · [listener](../../src/assembled/communicationChannels.ts) 1072/1 | **COMPRESSED** for channel estimates. Bind holder and topic. Keep claim count, yes count and latest interpreted claim plus separate cue sum and count. Never pool listeners. Identical glyphs in opposite contexts gave opposite answers. Cue-only receipt changed the affect estimate without changing the last claim. Final means matched while latest claims still differed. A missing interpretation supplies no vote. Preserve private speaker knowledge and individual receipts. |
+
+Cost boundary per admitted event and requested projection, excluding
+keys already held by the owner. Replaying n person observations becomes
+one update of at most six channels, two masks and counters, followed
+by fixed odds arithmetic. At the fifth prefix the trial reads no prior
+observations for ten outputs including both odds. Bond and incident
+queries replace repeated scans of n own and m other observations with
+one update per admitted row and one incident lookup per query. Six
+fixed slots plus up to 24 incident slots, presence and keys, plus one
+ID per qualifying support. Returning those IDs still costs their length.
+Preserve strict per-side time order. For the four receipts per listener,
+three estimation scans over prefixes 1..4 (30 visits) become four
+updates and four sets of projections, up to three divisions per query.
+Exact rational sums can grow in precision. None adds events, wakes or
+draws. Active support lists grow. The separate audit cost remains.
+Use only for repeated projections where the saved scans justify storage.
+
+**Other readers RETAINED.** Person confidence 810/1 needs effective
+support IDs and the sample count, with independent opportunity keys
+to suppress duplicate trials. Standing reasons cite sources. Relationship
+dimensions separately read cumulative gifts capped at four, demonstrated
+performance, fulfilled promises and current safety. Valence reads net
+outcome units over twice the number of observed pairs. Keep source
+lists, ordering and original rows for reports. H9 does not replace those
+readers. Reopen for edits, new ticket scopes, simultaneous commitment
+observations, different incident links, new valuation or disclosure
+rules or a request to reproduce the history. RO-C3-009/010/014/016/017
+remain conditional.
+
+## H8 · When an episode can sleep between recalls
+
+[Trial](../../src/test/characterEpisodeSelection.test.ts) ·
+[Alternative](../../src/test/fixtures/episodeSelection.ts) ·
+[Receipt](CHARACTER_REDUCTION_H8.json) · [M506](ASSEMBLED_CHARACTER_M506_RESULT.md)
+
+**H8.1 · 346/1 survival, EVENT-ONLY.** On a formation or pressure
+change use the authenticated prior credit, never the credit being earned.
+For an event budget of zero keep none. If everything fits keep all.
+For one slot, scan once for the best protection tier, newest acquisition
+and then smallest canonical episode address. Preserve canonical survivor
+order for audit. Use the original selector for partial multi-slot pressure
+or mixed kinds. Across 68 archived event cohorts of eight this gave
+8 empty, 52 single and 8 full results, with 364 pairwise retention
+contests and no extra persistent fields. This avoids ranking losers,
+although an already sorted input can cost as few comparisons. Keep
+validation, marking use and significance, prior reads, formation cost,
+removal ordering, historical evidence and the pressure wake. Another
+1,024 comparisons covered all four laws, ties, capacities and all
+protection combinations of three rows.
+
+**H8.2 · position access, DERIVED order, exact score SURFACE-ONLY
+for selection.** For PresentationFrequency and common unit pull, sort
+each episode's dates newest first including repeats. A precedes B
+permanently if A has at least as many dates and every corresponding
+date is at least as recent. Each term 1/(1 + now − date) is positive
+and monotone in date at any later query. Exact duplicates keep canonical
+ID order. Sort once, then check adjacent pairs for this stronger
+condition. If any fail use the full ranker. A common new presentation
+of the selected prefix preserves the proof, as does deleting survivors
+from the ordered list. Recertify on insertion, arbitrary publication,
+changed eligibility or restore from untrusted data. Never transfer this
+order to a changing pull, an affect cue or a different observer.
+
+**H8.3 · dates and multiplicity, RETAINED.** At 10 a single date
+9 beats dates [1,2]. At 30 the pair wins without intervention. A new
+rival, rehearsal of a loser or loss of a protected winner can also
+change recall. Keep H2's exact dates for fallback, publication, reports
+and changes of membership. An inaccessible episode can return. A
+missing cue gives no selection and no credit.
+
+**Measured scope.** characterlab/episodeSelection/1 and
+episodeSelectionDecoder/1 at the component boundary. M497–505 final
+0.186, all 68 pinned cases. Recomputed survival on the recorded
+pre-pressure acquisitions and credit, compared to original retention
+and archived survivors. All cohorts passed the order check. Matched
+eligible order to the original reader, selected dates and decoded
+scores to archive, with zero slots for four absent cues. Tested
+detached copy, repeat, prefix reinforcement, later access at 5000,
+removal and a separate varying-slot sequence through 1000000.
+These are component continuations. The archive does not independently
+record a second eligible order. No whole-character starts.
+
+**Cost.** Singleton selection needs no index or score. For the eight
+eight-member cohorts, the measured sort and certificate took 1,624
+date comparisons in total. Charge one ordered ID per survivor and
+one time guard per cohort, unless stored in order. Validation still
+visits the dates. At each subsequent stable query, read the first k IDs
+or enumerate all for an eligible list. Zero reciprocals for selection.
+A complete score report still costs all 928 terms across those eight
+cohorts and 700 across singletons at first access, or use H2 for shared
+dates. Only keep a separate index for repeated selection without score
+requests where those avoided evaluations justify the comparison and
+storage cost. No new draws, events, autonomous wakes or history growth.
+One presentation per selected episode still appends. No change to
+MEC-004–011/017–022 or RO-C3-003–007/011/017/020.
+
+## H7 · Which rewards can a habit forget?
+
+[Trial](../../src/test/characterHabitRecall.test.ts) ·
+[Active reader](../../src/test/fixtures/habitRecall.ts) ·
+[Receipt](CHARACTER_REDUCTION_H7.json.gz) ·
+[Owner](../../src/assembled/habitExecution.ts) ·
+[Use in decisions](../../src/assembled/actionReward.ts)
+
+**H7.1 · 821/1 access predicate, COMPRESSED.** Start at zero. For
+matching, performed practice, strength becomes (old + success)/2,
+with success one for any positive amount, zero otherwise. Finite
+strength stays in [0,1), so the new value reaches 1/2 exactly when
+this practice was positive. Two bits per action suffice for this
+gate, one per cue. Hidden cue suppresses use. Reports, an absent
+cue and practice under a different cue cannot reverse the bit.
+Access alone supplies no motive. Availability, positive demand,
+visible evidence, instructed practice and other reasons still matter.
+
+**H7.2 · exact strength, RETAINED for reports.** Derive the bits
+from the high bits of two 16-bit words. Shift the affected word
+right and set the high bit from success. This is exact through the
+16-observation bound. One success then 15 failures still reports
+1/65536. Two bits alone would lose that distinction. Numeric strength
+was supplied to the original threshold comparison. The smaller
+gate was checked separately over all 131,072 word/sign combinations.
+
+**H7.3 · 823/1, COMPRESSED for decisions and future updates.**
+Keep exact total, last instant, last sign, and ordered occurrence IDs.
+Count and latest support follow from the IDs. One final nearest-even
+division gives the expectation. Preserve order, capacity and duplicate
+checks. A reward of 1 followed by a report of 0 or practice of 0 gives
+the same rounded mean of zero. Only the report leaves the cue open.
+Practice amounts [200,400] and [300,300] with identical provenance
+converge here even through a later zero. They still differ in the
+archive. Original samples remain RETAINED for owner validation,
+historical reason and candidate reports and saved traces.
+
+**Comparison.** characterlab/habitRecall/1 and habitRecallDecoder/1,
+one empty informed reward action, Residual on 0.186. Both relapse arms
+through 13, repeat and restore of B after 8 matched all 44 forward
+checkpoints, final saves and A0 observations. On replay the eight
+earlier instants regenerate the summary. Detached checks restore each
+prefix from the reader state across 29 updates. The report at 8
+leaves high-cue strength at 1/2 and mean at 200. The final five
+offers still read that strength. A used three draws and B none.
+
+**Cost.** Per occupied action, n + 5 active fields versus H1's
+5n + 3 or the original 7n + 6h + 4. At n = 5 and h = 4, that gives
+10, 28 and 63. Growth after first admission is one ID per observation.
+If the archive already holds the ordered IDs in a reusable view,
+avoid duplicate storage. Otherwise charge all ten fields **in addition**
+to any archive. Five admissions add five amounts, ten prior ID checks
+and four shifts. Nine cue lookups replace folds over 26 practices.
+18 decision reads require 16 nonempty mean divisions, plus basis
+enumeration when the reason fires. The original owner and reports
+still process the history. Full audit work is unchanged. No new
+events, wakes or draws. Each arm still has 13 settled instants,
+707 events and 878 output additions.
+
+Reopen for a different threshold, decay, feedback law, hidden or
+unperformed practice credit, longer horizon, altered support rules
+or any decision reader of the individual amounts. H1 guards and
+RO-C3-015 still apply. No archive or production change.
+
+## H6 · Skill after forgetting the practice scene · 2026-12-15
+
+### Result · H6 kept the skill after scene loss
+
+The two position episodes formed at 3 and 4 were gone at 5. Neither
+returned. Procedure A still held 1/2 from practice at 3. At 7 both
+characters were rusty at 1/4 and failed. Both learned at 7 and 8
+despite failure. Interference removed the entire 1/4 before the gain
+at 7. Procedure B succeeded at 9 with 1/2 in both histories. At 10
+the same A attempt succeeded at 1/2 and failed at 1/4. A practice
+count of three alone would predict no difference.
+
+[Trial](../../src/test/characterSkillMemory.test.ts) ·
+[alternative](../../src/test/fixtures/skillMemory.ts) ·
+[receipt](CHARACTER_REDUCTION_H6.json.gz) ·
+[original observer failure](CHARACTER_REDUCTION_H6_body.json.gz) ·
+[M453](ASSEMBLED_CHARACTER_M453_RESULT.md) · [E3](#e3--calculate-skill-decay-once-per-attempt--2026-12-12)
+
+| Fact or process | Disposition and limit |
+| --- | --- |
+| H6.1 · 785/1 payload | **COMPRESSED** to three integers per occupied holder/procedure key. **DERIVED** version from fixed schema and procedure from key. Keep presence. A depleted skill with one practice has different support on relearning from a never exercised one. |
+| H6.2 · skill reads | **EVENT-ONLY**, **CLOSED-FORM** at assessment and learning. Shift strength right once by the number of whole four-instant periods. Preserve the original strength and date on a read. No skill wake at a decay boundary. |
+| H6.3 · strength, count and time | **RETAINED**. Equal strength at 4 from dates 1 and 2 separates at 5. Saturation can hide more practices. The 100th is allowed, the 101st is rejected. Loss without practice advances the anchor only by whole periods if strength actually changes. Losing the residual changes the next decay date. |
+| H6.4 · 346/1 position scenes | **RETAINED** under the episodic law for other readers. Existing eviction is sufficient. No direct scene dependency in skill execution or learning. Preserve perceived performance, confidence, identity, intent, impairment, formation, outputs and trace separately. Skill cannot answer where or how it was learned. |
+
+**Why three numbers suffice.** For a fixed holder and procedure, the
+[execution owner](../../src/assembled/skillExecution.ts) receives the
+authenticated setting, actual action and eligibility. It needs only
+the occupied row to compute the prior. The [update](../../src/assembled/skill.ts)
+needs that prior, phase, eligibility and loss. The same row and
+future inputs yield identical performance, report and next row by
+induction. Two histories trained at 1 and 4 versus 3 and 4 converged
+and continued identically through loss, disuse and practice from
+three restored numbers. This applies to procedural results conditional
+on those inputs. A different memory can still change which action
+the character attempts.
+
+**Precision bound.** Empty start, 0.186 PeriodicDisuse/0.1, uncalibrated
+Ramp, 0..100. A practice adds (16 − 3 × phase)/32 after any loss of
+1/4, with the lower clamp before gain and upper clamp after. Each
+halving uses four non-overlapping instants since the previous anchor.
+Idle reads leave the stored value unchanged. At most 25 halvings can
+affect any contribution. Units of 2⁻³⁰ are exact throughout. Strength
+0..2³⁰ needs 31 unsigned bits, count and anchor seven each. Check
+domain, range and divisibility by 2^(25 − floor(anchor/4)) on import.
+Use only trusted reachable snapshots. These checks alone do not prove
+reachability. Phase 1 at 0 gives 13/32. At 100 it is 13 units. At
+104 it would be 6½ units. Rounding down fails at a difficulty equal
+to the exact value. Preserve exact precision beyond this scope.
+Reopen for longer clocks, seeded rows, different rates or curves,
+calibration, cross-skill transfer or a new reader of individual practice.
+
+**Cost per arm over ten instants.** The reference already accumulates
+zero sessions in 785/1. The portable change is five payload fields to
+three per skill, including removal of the repeated procedure and tag.
+The independent information stays at three facts. A keyed implementation
+already omitting both copies gains only the precision bound. Two occupied
+rows at the end give ten payload fields versus six, with the same keys
+and occupancy. No claim about serialized bytes or a fixed lifetime size.
+
+Seven attempts, fourteen owner reads, seven updates evaluated and four
+writes in each arm. The reference evaluates age three times per attempt.
+H6 makes two guarded reads per attempt, one each at 110 and 140, and
+uses the latter for learning. Charge fourteen presence checks, ten populated
+row validations, fourteen shifts including zero, and seven integer updates.
+Trace compatibility also converts current and stored strength at each
+read, reconstructs each present row and produces exact loss, gain and
+result fractions per update. The test keeps full rows for comparison
+and checks all occupied rows again at settlement. No additive saving
+with E3. Keep seven settings, seven practice events, no extra wakes or
+draws and zero new history per instant. The full character still settles
+276 events and appends 497 versus 496 outputs across the two arms.
+
+**Evidence.** Five starts including one replacement. The first ordinary
+run matched all ten pinned checkpoints before the observer looked for
+body episodes instead of the position scenes. Preserved that failure
+and changed only the observed kind and assertion. Both corrected arms,
+the interference repeat and restore after 5 matched 35 checkpoints
+with five additional replayed skill observations. State, output, trace, decisions, endpoint
+saves and A0 observations match. Restore uses the reference save and
+replay. Detached restoration covers the procedure only. 2,142 direct
+comparisons include all gaps 0..100 crossed with five phases and both
+eligibility and loss flags. Receipt SHA-256
+`b3dbee2ed24f014d11195992c2ff48e99360e4ba528bc00d780f3e414cae8fb9`.
+C-SKILL, F-12.3/8/15 and RO-C3-013/017 unchanged. No new forgetting law.
+
+## H5 · Forget detail and preserve the consequences · 2026-12-15
+
+[Alternative](../../src/test/fixtures/forgetting.ts) ·
+[Trial](../../src/test/characterForgetting.test.ts) ·
+[Receipt](CHARACTER_REDUCTION_H5.json.gz) · [M495](ASSEMBLED_CHARACTER_M495_RESULT.md)
+
+For one holder use the 0.186 appearance owner 346/1 and category
+summary 346/2, empty to start. At most one admitted appearance per
+integer instant, separate fixed event capacity of at least one, only
+appearance rows competing for that capacity, no use or significance
+protection on these rows. Source allocation, permission checks and
+authentication remain upstream. This trial stops at the memory
+component. No change to the character's forgetting law.
+
+### Which information can disappear
+
+| Fact or operation | Finding and counterexample |
+| --- | --- |
+| H5.1 · original peripheral value and second and third clarity slots | **RETRACTED** from the mature episode under the original [fragment rule](../../src/assembled/familiarity.ts). Keep identity, source, experience, category, acquisition time, first two recognition features and first clarity if present. Reinsert empty optionals for the three lost slots in the sensory version. A known false value is distinct from an absent one. The original observation stays in the immutable history. |
+| H5.2 · fading a mature episode again | **EVENT-ONLY** for mutable episodes, **RETRACTED** for mature ones. A new appearance formation at 140 triggers age checks after the report at 130. Passage of time or a read alone does nothing. A gap can age several at once. A second application of fragmentation cannot change the core. |
+| H5.3 · individual source votes after detail loss | **COMPRESSED** into one signed balance B per category plus its ordered source list. A known true adds one, a known false subtracts one. A missing observation or a guess contributes nothing. The original summary also discards individual vote assignments. For N sources, true count is (N+B)/2 and false count is (N−B)/2. The sign is sufficient for the direction of a guess today. The magnitude is needed for later contradictions. |
+| H5.4 · ordered IDs and existence of a matching episode | **RETAINED**. [ModalFill](../../src/assembled/recollection.ts) names the credited sources on a reconstruction. A summary never generates a memory on its own. An intact detail wins over the category. A missing detail with equal vote totals stays unknown. Never move a guessed feature into a sensory slot. |
+| H5.5 · whole episode after capacity loss | **RETRACTED** from the active queue, including the recognition features. No reversal of earned category credit. With distinct times and equal protection the [retention ordering](../../src/assembled/retention.ts) removes the oldest first. A mixed event budget, tie or protected item needs the original ordering. |
+
+The two queues are chronological. At a formation at time t, retire
+from the front of the recent queue while age is at least three.
+Stop at the first younger episode. After inserting today's episode,
+recent acquisition times are drawn from t−2, t−1 and t. Hence at
+most three entries can need future age checks, even after a long gap.
+The mature queue remains eligible for recognition and eviction.
+[Formation](../../src/assembled/memory.ts) credits a fresh known feature
+exactly once even if the episode is subsequently evicted. The source
+sequence is strictly increasing within a category, so checking the last
+source also rejects repeats of any earlier ID. This relies on trusted
+initialization and ordered appends. Keep the full validation for imports.
+
+### Result · H5 preserved the wrong guess and its repair
+
+`characterlab/forgetting/1` consumed only the current permitted percept
+from the familiarity input projection and the new authenticated
+phase-140 appearance event. `forgettingDecoder/1` reconstructed the
+owner values from the reduced state alone. Two original M495/M155 arms
+supplied the events, through 8, seed zero. All 16 comparisons matched
+every selected owner path and value, familiarity report, sensory output,
+recollection, status, source and support. Independent repeats and
+detached memory continuations from 4 agreed. The original runs supplied
+the full checkpoint fingerprints. No second whole-character run or
+character-level equivalence claim.
+
+| Instant | Capacity 32 | Capacity 2 | Balance after settlement |
+| --- | --- | --- | ---: |
+| 1 | No prior match | No prior match | +1 |
+| 2 | No matching cue | No matching cue | 0 |
+| 3 | Remembered false | Remembered false | −1 |
+| 4 | Remembered true from 1, then lost that detail | The episode from 1 was already gone. No match | −1 |
+| 5 | Reconstructed false from three sources, anchored at 1 | Same guess, anchored at 4 | −1 |
+| 6 | Reconstructed false, then learned true | No match, then learned true | 0 |
+| 7 | Detail unknown on a tie | Remembered true | +1 |
+| 8 | Reconstructed true from five sources, anchored at 1 | No matching episode despite the same five credits | +1 |
+
+**Permanent loss within the component.** In a separate direct pair
+swap true and false on the first two sources. At 10, before a new
+formation, each history still gives a different vivid answer. After a
+new unknown imprint both reduce to exactly the same packet, including
+IDs, clarity, category and counts. Both now give a fragment with no
+guess. A credit in another category changes neither. The same new
+positive source produces the same explicitly reconstructed answer
+in both. No decoder can recover the original assignment from that
+packet. One versus two positive sources followed by a negative split
+into unknown versus positive. The negative controls also reject
+earlier and repeated source IDs, wrong time, malformed rows and
+same-instant insertion without changing the packet.
+
+### Portable cost and limits
+
+| Eight settlements | Capacity 32 | Capacity 2 |
+| --- | ---: | ---: |
+| Original prior age checks in fragmentPatch | 28 | 13 |
+| Recent queue age checks | 12 | 7 |
+| Additional time-order guards after first insert | 7 | 7 |
+| Entries retired from aging / evicted | 5 / 0 | 0 / 6 |
+| Final recent / mature | 3 / 5 | 2 / 0 |
+| Fresh credits / prior source-tail checks | 5 / 4 | 5 / 4 |
+| Control events / addressed draws | 209 / 2 | 209 / 2 |
+
+Charge one recent append per formation and one transfer per retirement.
+An implementation with array shifts can move references. The portable
+operation is a queue removal. Even charging the seven order guards as
+time comparisons, the larger case falls from 28 to 19. In the two-slot
+case 14 exceeds 13. The smaller case does not earn the queue on those
+comparisons alone. No extra event, wake or draw. The original separate
+retention audit and other memory kinds are outside this count.
+
+With explicit optional slots the sensory record has eleven slots
+excluding the common tag. The core needs eight. The large arm's eight
+episodes use 73 instead of 88 slots after 8. The small arm stays at
+22. Charge an extra queue boundary. Sparse storage already omitting
+empty fields saves less or nothing. The category stores one balance
+instead of two counts, with the same five source IDs. That list still
+grows by one per credited source. The prior duplicate check examines
+ten prior IDs across five appends, versus four tail checks. Exact
+summary export still emits every ID and computes both counts. Each
+familiarity query still visits retained appearances and expands every
+mature core for the original readers. No net speed or total archive
+reduction inferred.
+
+Reopen for different aging triggers, more than one admission per
+instant, source reset, out-of-order imports, a new clarity reader,
+mixed retention priorities, retroactive corrections or a reader that
+can query individual source votes. Keep MEC-001/005/007/009/010/011/
+017–022, F-12.3/15, LIMIT-MEM, M506, P3-011 and RO-C3-003–007/009/010/
+017/019/020/021/022 unchanged.
+
+Receipt SHA-256 `3f012d919db850ea3cf4210d0191f00293be5bcc328c963f4383f4dd3d600109`
+(8,636 bytes).
+
+## H4 · Selective reconstruction of historical answers · 2026-12-15
+
+[Reader and decoder](../../src/test/fixtures/selectiveHistory.ts) ·
+[Trial](../../src/test/characterSelectiveHistory.test.ts) ·
+[Expression](CHARACTER_REDUCTION_H4_expression.json.gz) ·
+[Identity](CHARACTER_REDUCTION_H4_identity.json.gz) ·
+[Attachment](CHARACTER_REDUCTION_H4_attachment.json.gz)
+
+**Scope.** One continuing character, original settlement and save
+contract. Compare the original authorized readers with
+`characterlab/selectiveHistory/1` on the admitted [H3 block
+format](../../src/test/fixtures/outputHistory.ts). H3 scheduler
+replacement is off. `selectiveHistoryDecoder/1` follows typed,
+strictly earlier links within one committed instant. It never uses a
+full answer, a later decision, or the current world to fill a gap.
+The directory and all costs are internal. No new permission to inspect
+another character or see a denied signal.
+
+### What to keep for each answer
+
+| Fact or operation | Disposition and limiting case |
+| --- | --- |
+| H4.1 · complete archive expansion on every view | **RETRACTED** for the requests below when the directory is maintained. A full snapshot, exact save or new unrestricted reader still needs the complete archive. |
+| H4.2 · private directory | **DERIVED** at publication or rebuilt in order on restore. Map time to block, ordered offsets for decisions, expressions, permitted observation outputs and relevant protocol traces, plus visible receipts by recipient. Point each permitted holder to its last committed appraisal. Rebind after any revision or change of holder. |
+| H4.3 · why a choice was made and what the actor observed | **DERIVED** from the frozen expression, its ancestry and the original evidence join. [Decision history](../../src/assembled/decisionView.ts) uses 426 → 425 → 409 → 408 → 403 and the matching protocol 203. Preserve every protocol observation trace and every protocol execution trace with 433 in field 13. Original checks of phase, parent, intent, instant, evidence membership and permission still run. A selected action alone cannot establish observed consequences. |
+| H4.4 · roll shown to a player | **DERIVED** from 409 → 408 → 403 using the original player projection. Keep decisions even with no visible roll. Their schema or context can affect the complete view version. No execution or private holder history is returned. A one-instant query returns data rows only. Whole views retain the original version header. |
+| H4.5 · latest self-appraisal | **RETAINED** per authorized holder, separately from the live [belief](../../src/assembled/selfBelief.ts). The latter supplies the evidence and current mean. The frozen appraisal supplies historical goal, estimate and reaction. Different adversity despite the same current estimate rules out answering from the mean alone. An unknown holder fails before lookup. |
+| H4.6 · signal and its meaning to one listener | **DERIVED** on request from that listener's [received observation](../../src/assembled/communicationExecution.ts). For a glyph use the original [interpreter](../../src/assembled/communicationChannels.ts) and the context frozen in the receipt. A direct claim already has its meaning. Return a topic only with a heard signal. Preserve any permitted cue separately. The receipt can contain a topic that must never reach a denied listener. |
+| H4.7 · empty response | **RETAINED** distinction between a valid empty answer and an invalid request. An allowed listener without a signal or cue sees the same four empty channels as silence. A foreign holder or unpublished instant is rejected. Raw records, presence flags, access settings and the directory are never part of the answer. |
+
+**Why selection suffices.** The history reader first filters to
+expressions and evidence records. An observation match requires the
+protocol version and identical evidence, so a different version cannot
+supply the match. Its only trace inputs are the two classes above.
+Within each admitted block, execution and observation share the original
+decision instant. The reader still checks the join. Whole views process
+all relevant rows in publication order and run the original validation.
+The player projection reads decisions only. The latest holder pointer
+is exactly the last matching appraisal by induction over commits.
+A receipt is already the result of delivery and access filtering.
+Neither a speaker's private assertion nor a different listener's
+interpretation is an operand. These are statements about admitted
+0.186 records, not a validator for arbitrary imported data.
+
+### Result · H4 recovered the requested answers
+
+Six original starts supplied the missing records. All 24 checkpoints
+matched the pinned O1 state, outputs, trace and decisions, A0 actions,
+signals, recipient channels, draws, mutations and event counts. All
+terminal saves matched. Expression and identity also matched H3
+intermediate saves, player views and holder answers. The selective
+reader repeated each answer, rebuilt independently on a second set of
+blocks, and restored at 3 in each arm before accepting 4. Restores used
+a trusted digest over version, decoder, run, current state and ordered
+blocks. Wrong run, truncation and duplicate publication failed. Earlier
+answers stayed identical after learning. No character restore was
+needed for this read-only comparison.
+
+* **Expression.** Two recipients heard the same glyph and assigned
+  opposite meanings. Both meanings reversed on the contrary route.
+  At 4 that route had no chosen action or speech. The decision data
+  row list was empty. Earlier answers remained available.
+* **Identity.** The two final appraisals differed with equal belief
+  means and two experiences. The full player answer, including the
+  original visibility rules, matched on both the six- and eleven-draw
+  runs. The holder view still reads and returns current belief history.
+* **Attachment.** With threat present, the first recipient recovered
+  a true claim and topic. The second received exactly the silence
+  answer, with zero receipt reads. Without threat, neither received
+  a claim. No display-only or positive affect cue was exercised.
+
+### What an indexed answer costs
+
+Counts are top-level historical records fetched. They exclude directory
+probes, fields inside the fetched records and the original projection
+math. The counts below describe these cases, not universal limits.
+
+| Request | Outputs | Trace | Other work |
+| --- | ---: | ---: | --- |
+| One chosen decision | 6 | 2 | One block lookup, four parent resolutions, original reason and evidence checks |
+| One instant without a chosen decision | 0 | 0 | One block lookup for history data rows |
+| Player data for one instant | 3 | 0 | One lookup, two parent resolutions and original visibility rules |
+| Current holder view | 1 | 0 | Permission check, last-appraisal lookup, one current state path and its evidence history |
+| Heard claim or glyph | 1 | 0 | Permission, block and recipient lookups, one interpretation for a glyph |
+| Silence or denied receipt | 0 | 0 | Same permission and two lookups. No topic or interpretation |
+
+| Arm through 4 | Outputs + traces classified once | Extra fields | Whole history reads | Whole player reads | Events / draws |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Honest | 402 + 445 | 39 | 24 | 12 | 298 / 0 |
+| Contrary | 371 + 414 | 31 | 16 | 12 | 276 / 0 |
+| Positive consequence | 431 + 448 | 27 | 24 | 12 | 299 / 6 |
+| Negative consequence | 431 + 448 | 27 | 24 | 12 | 299 / 11 |
+| Threat | 448 + 482 | 33 | 24 | 12 | 331 / 2 |
+| Calm | 448 + 479 | 27 | 24 | 12 | 331 / 2 |
+
+For each instant store a time and block reference, one offset per
+indexed decision, expression, evidence or protocol trace, and two
+fields per visible receipt (recipient and offset). This is three
+fields at a no-choice instant and seven at a chosen instant before
+receipts. Add three fields per current appraisal pointer (holder,
+block and offset), replaced on later appraisal. Counts exclude list
+containers, existing policy, the common state and block contents.
+One pass classifies each fresh output and trace. It checks holder
+membership and receipt time, writes those offsets and updates the
+latest pointer. Rebuilding after restore repeats this pass over the
+prefix and verifies the trusted checkpoint. No index is saved. No
+extra simulation events, wakes, random draws or historical deletions.
+
+**Break-even in record visits.** For build cost B records and query
+costs F full and S selective, repeated identical requests save record
+visits once q(F−S) > B. With mixed requests, sum the differences.
+Include a fresh B for a rebuild. For the honest endpoint, a full H3
+expansion touches 847 records. Two whole-history inspections cost
+1,694 visits versus 847 + 2 × 24 = 895, before lookup and projection
+work. An engine already able to locate instant 2 can instead inspect
+its 216 records. Against that smaller comparison, five eight-record
+queries repay the 847-record build. One isolated request does not.
+Do not translate the difference into time or capacity. Avoid an eager
+directory for characters that are rarely inspected unless another
+required pass already supplies the indexing work.
+
+Reopen for changing permissions, multi-message instants, cross-instant
+observations, new headers, evidence versions, reporter changes, partial
+publication, archive eviction or a demand for past belief state at
+arbitrary dates. This reader supports only the current holder view.
+No new public UI, policy, law or combined adoption. Preserve MEC-005/
+007/009–020/022, P3-011, C-REASON, F-12.3/5/10/12–15 and RO-C3-001/
+005/009/011/012/014/017/020/022.
+
+Receipt SHA-256
+
+* Expression `b657e0d938e185805afc46e86fdbc22e047e314b87baff7e045aa4dc843452ab` (7,793 bytes)
+* Identity `ff464e89bd085df257e545b3485f35a36bcdf400865c9009a21850b910978491` (9,394 bytes)
+* Attachment `7159297edbde75f7f383dc7766de4301661cc2373c21fa191cca67d871194e8e` (8,448 bytes)
+
+## H3 · Historical outputs and the continuing character · 2026-12-15
+
+[Trial](../../src/test/characterOutputHistory.test.ts) ·
+[Alternative and decoder](../../src/test/fixtures/outputHistory.ts) ·
+[Speech](CHARACTER_REDUCTION_H3_expression.json.gz) ·
+[Identity](CHARACTER_REDUCTION_H3_identity.json.gz)
+
+**Question.** Once a character has learned from an encounter, does it
+need the transcript of that encounter to act again? At 0.186 the
+answer depends on who will read it. Separate what must accompany
+settlement, what must remain recoverable for observers, and what is
+already recorded by an earlier decision stage.
+
+### Readers and their limits
+
+| Mechanism or stored fact | Disposition, counterexample and obligation |
+| --- | --- |
+| H3.1 · current outputs during settlement | **RETAINED.** [Runtime](../../src/assembled/runtime.ts) sends fresh observations and effects into memory, performance, communication, learning and other handlers. Hiding the signal before delivery would change both recipients' evidence. Preserve working transaction, ordering, authentication and rollback. |
+| H3.2 · previous completed output and trace arrays as inputs to the next settlement | **RETRACTED from active continuation only** for these paths. [Scheduler](../../src/substrate/scheduler.ts) starts with fresh working output and trace buffers. Its handlers receive the event, state, instant and allocation access. The prior arrays are appended to after validation. Neither array is an argument to the next decision. Keep all state, private associations, pending payloads, clock, allocators, model, original inputs and addressed randomness. A later handler reading the archive, including a scheduling check, reopens this immediately. |
+| H3.3 · copies of a decision's ancestry in historical outputs | **COMPRESSED.** Store each observed stage as emitted, referring back to an equal parent in the same commit. Resolve locally in emission order. Never infer a past intent from the final outcome. Without a match, keep the embedded record. Reopen on schema, publication, migration or owner changes. |
+| H3.4 · decision history | **RETAINED.** [History](../../src/assembled/decisionView.ts) takes expression 426, joined execution and observation traces and matching permitted output evidence 203. It checks parent, intent, decision time and evidence identity. A roll alone cannot establish what the actor observed. Preserve no-choice, no observation, denied evidence and execution distinctions. |
+| H3.5 · decision presentation | **DERIVED on request** from decisions 409, including version selection, visibility, eligible faces and tie facts. A private history is never a substitute for this projection. Keep even the version inputs from decisions with no visible roll. The active engine already derives the view. No additional saving credited. |
+| H3.6 · identity view | **RETAINED** latest frozen appraisal per permitted holder plus current holder-owned belief and evidence. [Public reader](../../src/assembled/character.ts) checks the holder first. Appraisal precedes later learning. A recomputation from the current mean can also miss the goal that applied then. No earlier appraisal discarded from the archive. |
+| H3.7 · transmitted signal, receipt and interpretation | **RETAINED** as distinct facts. Authentic receipt of the same glyph yielded opposite meanings. No inference from private belief, present knowledge or the mere occurrence of an action. The [channel](../../src/assembled/communicationChannels.ts) and [communication owner](../../src/assembled/communication.ts) remain unchanged. |
+| H3.8 · snapshot, save and restoration | **RETAINED** complete historical content. [Save132](../../src/substrate/persistence.ts) fields 11 and 12 require every trace and output in order, including diagnostics. Full snapshots and the original restore equality check still consume them. Other outputs and trace rows stay literal. A missing archive cannot be replaced by the current mind. |
+
+### One private archive, no historical arrays in settlement
+
+The test selects `characterlab/outputHistory/1` at run construction.
+After each successful instant it archives the ordered rows. The next
+instant starts with neither previous array. The adapter rebinds the
+original scheduling algorithm to the just-committed continuation,
+keeping the same handlers, owners, adaptation hooks and private RNG
+session. Each settled result is checked against its quiescent snapshot.
+The replacement is test machinery. There is only one active scheduler.
+No replay of a past action is used to answer a historical query.
+
+For [these decision outputs](../../src/assembled/execution.ts) match
+the entire original parent including its source ID and schema. Within
+one block the link is a backward ordinal in the original parent slot.
+A link cannot refer to a future record or a different parent type.
+Both plan and expression can refer to the same intent. Raw signals,
+outcomes, status and all non-parent fields stay exact.
+
+| Child | Historical parent | Field |
+| --- | --- | ---: |
+| 408 context | 403 raw signals | 2 |
+| 409 decision | 408 context | 3 |
+| 425 intent | 409 decision | 2 |
+| 426 expression and 431 plan | 425 intent | 2 |
+| 432 attempt | 431 plan | 2 |
+| 433 execution | 432 attempt | 2 |
+
+`outputHistoryDecoder/1` expands in order. Literal rows are unchanged.
+For a link, the referenced row is already exact by induction. Replacing
+the ordinal gives the original child. Each block can therefore be
+decoded without later blocks, current beliefs, traces or another
+character. The archive is internal. Original authority checks and
+projections still apply before anything reaches a viewer.
+
+### Result · H3 separated active simulation from historical reports
+
+Both O1 pairs at the original seeds, each second arm repeated and
+restored at 3, matched through 4. Eight starts, 26 forward checkpoints
+and six replayed instants. No historical rows accompanied a live step.
+At every forward checkpoint the state, outputs, trace and decision
+history hashes matched the pinned baseline. The A0 actions, signals,
+recipient interpretations, addressed draws, mutations and event counts
+matched. Terminal saves matched O1. Intermediate save checks use the
+alternative's own decode, repeat and restore. Independent O1
+save hashes cover the endpoints.
+
+* **Expression.** At 2 and 3 the honest route sent glyph 1, understood
+  as true by A and false by B. The contrary route sent glyph 2 and
+  reversed both readings. At 4 only the honest route acted and sent a
+  message. The other arm recorded deliberation without a chosen action.
+  Both listeners had access. Actual recipient denial remains untested
+  here. An unregistered identity holder was denied at every checkpoint.
+* **Identity.** At 4 both had two supporting observations and the same
+  self-belief estimate of one. In the pinned readouts adversity was
+  zero versus one. Both chose contact two. The positive arm assigned
+  it certainty, the negative arm gave it about 50.6% and used five
+  addressed draws at 4. The current estimate cannot by itself answer
+  the historical appraisal question.
+* **Readers.** Immediate and repeated history, presentation and permitted
+  holder views agreed. The archived prefix through 3 reconstructed
+  exactly after the decision at 4. The compact checkpoint supplied the
+  save for original whole-prefix restore under the alternative. Replayed
+  blocks, archive digest and subsequent views matched. Wrong run and
+  truncated archive failed binding. A failed instant after one staged
+  output left just the prior committed block. Mid-transition snapshot
+  and save attempts failed. The adapter assumes valid committed inputs
+  and reliable storage. Recovery from an archive I/O failure was not tested.
+
+### What H3 costs
+
+These are **decision-stage fields in historical outputs**, counted
+recursively through only the parent slots above. Other field contents
+are opaque. A parent link uses one slot in place of the original parent
+field. The count removes its repeated nested slots. It does not count
+bytes, unrelated records, the trace or the whole character.
+
+| Primary arm | Stage fields full → linked | Indexed / links | Outputs / trace rows | Events / draws |
+| --- | ---: | ---: | ---: | ---: |
+| Honest | 424 → 98 | 27 / 23 | 402 / 445 | 298 / 0 |
+| Contrary | 324 → 84 | 22 / 18 | 371 / 414 | 276 / 0 |
+| Positive consequence | 424 → 98 | 27 / 23 | 431 / 448 | 299 / 6 |
+| Negative consequence | 424 → 98 | 27 / 23 | 431 / 448 | 299 / 11 |
+
+A settled choice grew these fields by 131 → 28, with eight temporary
+index entries and seven exact parent probes. Deliberation without a
+choice grew them by 31 → 14, with three entries and two probes. All
+probes hit on these arms. An isolated context without its earlier
+raw record stayed literal. The output order itself supplies ordinals.
+Charge two list boundaries per committed block, two format identifiers
+and a trusted digest for compact checkpoint validation. Other output
+rows and every trace row still grow at their original rates. Four
+settlements per arm. No added events, wakes or draws.
+
+The writer examines each fresh output once for eligibility. Full-key
+matching visits the nested content of each indexed record and probe.
+It discards the temporary index at commit. Each complete read traverses
+the entire requested prefix and resolves one reference per link, with
+all original observer projections still required. The harness made 38
+snapshot exports per initial or repeated arm under deliberately repeated
+inspection. This is a storage result. No reduction in evaluation work
+or production memory use inferred. The adapter additionally snapshots
+state and queue, instantiates and validates a continuation each instant,
+and runs exact comparison instrumentation. Restore still replays three
+instants per restored arm. Rebinding is unnecessary in an engine with
+a separate committed journal.
+
+Reopen on any historical input to future handlers, migration across
+runs, out-of-order or partial publication, changed permissions, new
+history readers or a different restore contract. If the engine already
+shares each occurrence, there is no additional field saving from H3.
+The next open cost is recovering a small authorized answer without
+expanding the entire archive. No change to F-12.3/10/12–15, C-REASON,
+MEC-005/007/009–020/022, P3-011 or RO-C3-001/005/009/012/014/017/020/022.
+
+Receipt SHA-256
+
+* Expression `b5748fd7c7a56f89e29270515c5951c82153c14aa47c6362ebd9f1aec770aa37` (7,134 bytes)
+* Identity `7658c334ee8d47315c8f62120ae05ce63ff1f36d1c491f6393455b515b15e12e` (8,078 bytes)
+
+## H2 · Share rehearsal times without sharing later credit · 2026-12-15
+
+[Reader trial](../../src/test/characterPresentationMemory.test.ts) ·
+[Implementation](../../src/test/fixtures/presentationMemory.ts) ·
+[Receipt](CHARACTER_REDUCTION_H2.json) · [Memory acceptance](ASSEMBLED_CHARACTER_M506_RESULT.md)
+
+Take one authorized set of retained position memories for the same
+holder. [Recall](../../src/assembled/memory.ts) checks the actual cue
+and builds that set. An absent final cue skips the ranker. Rehearsal
+can rank position and body memories separately. A selected episode,
+its accessibility report and its later publication receipt can each
+expose its past. Keep all of those outputs and the original access
+rules. No reconstruction from the current world or another observer.
+
+| Fact or operation | Disposition and limit |
+| --- | --- |
+| H2.1 · history[0] | **DERIVED** from acquiredAt under the [position history invariant](../../src/assembled/positionPresentation.ts). Retain acquisition identity separately. Equal times do not identify equal sources. |
+| H2.2 · equal ordered dates following acquisition | **COMPRESSED** into the longest common prefix after the first date. Require exact equality including multiplicities. Decode acquisition time, shared dates, then the private tail in order. Stop sharing at the first difference. Use original lists when the field saving is nonpositive. |
+| H2.3 · accessibility of shared dates | **MERGED** within one PresentationFrequency query. At t, each date d contributes exactly 1/(1+t−d). Sum the shared terms once, add acquisition and private terms per episode, then add the original pull of one. Exact rational addition makes grouping immaterial. Keep canonical ID ties, order, scores and slot cut. Recompute at each query. |
+| H2.4 · individual credit, significance, identity, dates and count | **RETAINED** against a summary of age, count, latest and current score. Authentic publication appends only to the selected tail. Retention and use remain independent. No significance transfer or invented rehearsal. |
+
+**Why a current score fails.** Two admissible histories begin [1,2,3]
+and end at 9. ID 1 has 5 and 8 between them. ID 2 has two publications
+at 7. At 10 those pairs contribute 1/3 + 1/6 and 1/4 + 1/4. Both
+scores are 841/360 and ID 1 wins the tie. Without publication, at 11
+the contributions are 11/28 and 2/5. ID 2 wins. With two publications
+of ID 1 at 10, ID 1 wins again. This is a direct ranker counterexample.
+Also checked zero slots, duplicate ID, backward dates, future use,
+unknown recipient, repeated settlement, capacity 1024 and overflow.
+
+### Result · H2 preserved selective recall
+
+The alternative `characterlab/presentationMemory/1` and independent
+`presentationMemoryDecoder/1` matched all prior dates, exact base,
+pull, score, eligible order and selections at 50 against the original
+reader. The [final replay](../../src/test/assembledDefiningFinalReplay.test.ts)
+archives independently match dates, scores, read count and selected
+acquisition time. They do not supply a second eligible ordering.
+All three have a significant MovingCloser episode acquired at 3.
+It is the sole surviving position episode with capacity one. With
+capacity eight it survives but loses the single recall slot to 15.
+
+| 0.186 defining case | Presentation dates shared | Equality checks at packing | Stored history fields | Reciprocal evaluations at 50 | Selected acquisition time |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| [00 · one survivor](ASSEMBLED_CHARACTER_M497_CASES.json) | 0 | 0 | 13 → 13 | 13 → 13 | 3 |
+| [08 · eight survivors](ASSEMBLED_CHARACTER_M498_CASES.json) | 12 | 84 | 104 → 21 | 104 → 20 | 15 |
+| [16 · three additional rehearsals](ASSEMBLED_CHARACTER_M499_CASES.json) | 15 | 105 | 128 → 24 | 128 → 23 | 15 |
+
+Each case was repacked, read repeatedly and continued from a detached
+copy of the compact state. Publishing at 50 added one date only to
+the selected history. At 5000 the independent full and compact readers
+still agreed, with 14, 21 and 24 reciprocal evaluations respectively
+for the alternative. These continuations use the original publication
+helper on the history fields and the original ranker as controls.
+They extend the reader comparison beyond the archived query. Zero
+new character starts. No claim about complete wrapper replay or
+the reaction to a different cue.
+
+**Costs and limits.** For N members, L shared dates and T total private
+dates, the original histories hold N + NL + T dates. Charge one link
+per member and one group descriptor in addition to L + T dates.
+Share only when (N−1)L > 1. The fallback retains the original lists.
+Common episode IDs and acquisition times remain. The switch scans
+each original date at admission, checks N identities for uniqueness,
+then compares the prefix, copying L + T dates into the shared form.
+At each query use N + L + T exact terms, retaining N scores, pulls,
+the same ranking and one shared subtotal. This saves (N−1)L reciprocal
+evaluations per query. The first read also pays the comparisons in
+the table. No equivalence between a comparison and a reciprocal is
+assumed. No savings on output copies. Decoding all histories still emits
+N + NL + T dates. The tested update checks membership and visits N
+members to replace one tail, copying its old private dates. Each new
+publication adds one private date, even when other episodes also
+receive credit. No automatic regrouping. No extra events, wakes,
+random draws or changes to retention. No whole-game cost claim.
+
+Reopen if membership changes, grouping must be rebuilt frequently,
+history is truncated, decay or pull varies by episode, or a different
+clock, observer, credit rule or required output enters. Never apply a
+prior group to a new eligible set without rebinding. Preserve F-12.3,
+M506, MEC-005/007/009/010/011/017/018/022, P3-011 and RO-C3-003/004/
+005/006/009/012/017/020/022. Remaining history work includes which
+past outputs must stay available to future readers and which may be
+regenerated under the exact observation contract.
+
+Receipt SHA-256 `0ad350356ec9f86b70536da87f328ac3dd93159ac5bb85c31d7e725c214c06fd`
+(7,522 bytes with LF).
+
+## H1 · One observation, two different kinds of learning · 2026-12-15
+
+[Trial](../../src/test/characterRewardMemory.test.ts) ·
+[Alternative and decoder](../../src/test/fixtures/rewardMemory.ts) ·
+[Receipt](CHARACTER_REDUCTION_H1.json.gz) · [Plan](CHARACTER_OPTIMIZATION_PLAN.md)
+
+For an initially empty character/action history, [learning at phase
+140](../../src/assembled/habitExecution.ts) appends every admitted numeric
+observation to expectation 823/1. It appends the very same observation
+to habit 821/1 only when the action flag is true and a cue is present.
+Inductively, filtering the first list by that predicate recovers the
+second in order. Preserve the two owners, permissions and writes. An
+authorized read of habit alone never licenses a read of the reports
+behind the expectation.
+
+| Fact or operation | Disposition and limit |
+| --- | --- |
+| H1.1 · separate stored copies of an experience | **COMPRESSED** into one ordered row per admitted observation within the owner implementation. Store occurrence, instant, three-way cue (absent, false, true), action flag and numeric amount. Positive means amount above zero. Rebuild both tagged lists and their presence separately. Independent imports or a different admission policy break the subset proof. |
+| H1.2 · expectation projection | **DERIVED** from latest row, ordered identities, count and exact total. Round the total divided by count to even once per projection. Missing has no samples. Known zero still has support. [Reasons](../../src/assembled/actionReward.ts) can read every supporting ID, and the next write rejects repeated IDs. A new report with a fresh occurrence is distinct. |
+| H1.3 · cue strength | **COMPRESSED** for the [Residual reader](../../src/campaign3/habitMath.ts) into two integers scaled by 65536. Start at zero. For the practiced cue only, add 65536 for a positive outcome or zero otherwise, then halve. At step k the value is divisible by 2^(16−k), so no precision is lost through the 16-sample limit. One positive followed by 15 zeros still leaves 1/65536. Keep actual episodes for other readers. |
+| H1.4 · dates, cue, order, performed flag, source, amount | **RETAINED** against a mean-only replacement. [Owner validation](../../src/assembled/habit.ts), ordered evidence, candidate and reason reports, future updates and frozen traces read them. No deletion of output history earned. |
+
+**Discriminating continuations.** One 200 and two 200s both predict 200.
+A contradictory zero at 100 gives 100 versus 133. Even with equal count,
+[0,0] and [1,0] both round to zero and end negative. Adding 1 gives
+zero versus one, crossing the positive-mean eligibility test. Practice
+with [200,0] gives 1/4 and [0,200] gives 1/2, exactly the threshold
+for habitual access. Reports alone give zero. These are owner and
+reader controls. They do not establish a changed winner. Also checked
+absent and false cues, time order, duplicate identity, range, overflow
+and continuation after rebuilding every prefix from compact rows.
+
+### Result · H1 kept both meanings
+
+The 0.186 relapse pair, repeat B and B restored at 8 matched O1/A0
+through 13. All 44 forward checkpoints matched state, outputs, trace,
+decision history and the pinned final saves. The restored prefix uses
+normal replay with the alternative active. The reference save format
+remains unchanged. The switch `characterlab/rewardMemory/1` supplied
+`rewardMemoryDecoder/1` to offers, reasons and learning. Full owner
+validation, audit construction and save publication remained in place.
+One action per run. Per arm the fourth practice brings high-cue strength
+to 1/2. At 8 a report changes the expectation from 250 to 200 and leaves
+the habit at 1/2. From 9 through 13 both readers see five supports.
+At 12 A assigned 259/384 and 125/384 to the two contacts and selected
+the second after three draws. B assigned the second certainty with no draw.
+
+**Portable cost per character/action.** Count logical slots including
+an optional cue and an ID as one each, excluding fixed tags, containers
+and the common subject key. For n>0 observations and h practices the
+original stores 6n sample fields, n support IDs, four projections and
+6h practice fields. The alternative stores 5n + 3 including the total
+and both cue accumulators. Both start empty.
+
+| Settled at | Observations / practice | Full → compact fields | Growth full → compact |
+| --- | --- | --- | --- |
+| 1–3 | 0 / 0 | 0 → 0 | 0 → 0 |
+| 4 | 1 / 1 | 17 → 8 | 17 → 8 |
+| 5 | 2 / 2 | 30 → 13 | 13 → 5 |
+| 6 | 3 / 3 | 43 → 18 | 13 → 5 |
+| 7 | 4 / 4 | 56 → 23 | 13 → 5 |
+| 8 | 5 / 4 | 63 → 28 | 7 → 5 |
+| 9–13 | 5 / 4 | 63 → 28 | 0 → 0 |
+
+Per arm the five appends add five amounts, update four cue values
+and check 10 prior identities for duplicates. Nine visible cue reads
+replace folds over 26 practice rows with nine lookups. Reconstructing
+all owner views is expensive. The trial decoded 9 offer, 9 reason,
+10 learning and 5 new views, rebuilding 112 sample rows, 112 support
+entries and 96 practice references, including unused projections.
+The alternative also copies ten existing row references across writes.
+Full validation still runs alongside it. No net evaluation saving claimed.
+Both paths keep 13 instants, 707 events and 878 output additions per arm,
+with no added draws or wakes. The field reduction applies to logical
+owner storage only. The side-by-side harness retains the original state.
+
+Reopen for nonempty unmatched origins, other formats, asymmetric edits,
+deletions, capacity beyond 16, a different habit law, cross-action or
+cross-holder pooling, or any new observer. Abort on owner drift. Other
+modes use the original path. MEC-001/003/005/007/009–020/022, P3-011,
+M11, C-REASON, F-12.1–4/9/15 and RO-C3-001/005/008/009/010/012/015/
+017/020/022 retain their limits. No reference or obligation changed.
+
+Receipt SHA-256 `8ec58de363165a63f4ecb00781abfb29d2839b1a6160c0bec2f49e8654265459` (18,764 bytes).
+
+## D2 · Bind deadlines once and wake into competition · 2026-12-15
+
+[Alternative and decoder](../../src/test/fixtures/boundTier.ts) ·
+[Trial](../../src/test/characterTierContest.test.ts) ·
+[Receipt](CHARACTER_REDUCTION_D2.json.gz)
+
+### Observation contract · D2 only
+
+Under the owner's delegation, select characterlab/boundTier/1 and
+boundTierDecoder/1 from the same settled entry in each arm. Use the
+unchanged 0.186 path at 205bd30db as control and [D1](#result--d1-returned-to-live-decisions)
+as an independent transition cost comparator. No combined switches.
+Preserve [goal and spatial meaning/0.1-candidate](../../src/assembled/goalMeaning.ts),
+time-domain/0.1-candidate, [Need/0.1-candidate](../../src/assembled/need.ts),
+[reason sources/0.5-candidate](../../src/assembled/reasons.ts),
+[original arbitration](../../src/assembled/arbitration.ts), addressed
+draws, execution, learning, trace/0.2 and Save132. Preserve MEC-005/007/
+009–020/022, P3-011, RO-C3-001/008/009/012/017/019/020/022 and
+[C-REASON and F-12.1/12.2](ASSEMBLED_CHARACTER_RECONCILIATION.md).
+
+Reconstruct [M517 joint](ASSEMBLED_CHARACTER_M517_NEED_EVIDENCE.json)
+and both [S6](CHARACTER_REDUCTION_S6.json.gz) inputs, checking pins
+before retiming. Keep seed 7. Start at 23/100 with width 1, threshold
+60, zero bias, no sample at 2, contact one for the task and contact
+two as the sole Need response with 30 units on successful refill.
+Move the ordinary groups from 3 and 4 to 7 and 8. Drain 3/7 versus
+4/7 per tick. Thus the competition retains the original one-unit
+reserve contrast. Expire reserve and spatial goals at 4 and 6.
+Require fresh continuous controls, the earlier work at 3, isolated
+expiries, real competing motives, distinct odds, two faces, applied
+execution, episode growth and another sample and decision at 8.
+No seed search.
+
+Demote at 3. Compare D1 and D2 on those same saves. Challenge two
+same-clock presentation readers, repeated demotion, an interruption
+after one staged effect, collisions, stale bindings and damaged bytes.
+Return at 6 before the next mandatory wake at 7. Require exact decoded
+saves at each deadline and actual restored continuations through 8.
+Match model, run, clocks, queue, state, draws including addresses,
+outcomes, trace, outputs, decision history and presentation exactly.
+Repeat B and resume B from its own dormant save at 5. Six starts,
+ten minutes per trajectory, 30 minutes total verification, one receipt
+plus two failures under 5 MiB. Stop at invalid control, missing exposure,
+mismatch, cap or completion.
+
+### Result · D2 preserved a contested return
+
+**TIERABLE for these two isolated, immutable deadlines. DERIVED
+expiry identities from the original bootstrap.** Both controls
+qualified. Both returns, repeat and mid-gap restore matched the
+original saves byte for byte at 7 and 8, eight live continuation
+comparisons. Both expired goals reached appraisal. The tier stayed
+out of the choice itself.
+
+| At the first decision after return | A | B |
+| --- | --- | --- |
+| Actual reserve / sensed upper bound | 20 / 21 | 19 / 20 |
+| Commitment die / hunger die | d6 / d4 | d6 / d6 |
+| Refill probability | 1/3 | 1/2 |
+| Mode | QuietRoll | PlayerFacingRoll |
+| Actual faces, task / refill | 2 / 3 | 2 / 5 |
+| Authorship potential | 10/21 | 7/9 |
+| Result | Refilled 30 | Refilled 30 |
+| Next actual reserve / sensed upper bound at 8 | 347/7 / 50 | 339/7 / 49 |
+
+Checking the chosen action alone misses the difference in odds and
+presentation. The two reason draws used their original addresses.
+Neither arm needed a tie draw. Both added two episodes at 7, with
+CommitmentFidelity classified Insignificant. No identity gain is
+claimed. The next choice had only the refill option and added one
+episode. This tests episode growth and the physical consequence at
+the next read. It does not isolate an effect of acquired learning
+on a later contest.
+
+### How to avoid the history search
+
+The [bootstrap](../../src/assembled/inputs.ts) allocates adoption and
+expiry consecutively for each goal, reserve first. From the trusted
+initial schedule, bind the first adoption's event ID and sequence to
+the model and run. Check the spatial adoption is two positions later
+in both sequences. The expiry offsets are +1 and +3 respectively.
+Keep the two counters distinct even though both started at 31 here.
+
+On demotion or restore, walk only the isolated queue prefix. Require
+the original tag, phase, due time, ID, sequence, empty parents and
+dependencies, unique goal, original holder and exact open goal from
+the immutable declaration. Keep references to those validated inputs.
+The eligibility function takes only current state, pending events,
+clock and binding. Its authority comes from the admitted checkpoint
+and immutable model. It cannot authenticate arbitrary foreign saves.
+The digest must be independently trusted.
+
+As in D1, a presentation read uses only committed output. Catch up in
+original queue order before full observation or other work. Stage each
+goal change and trace row, then publish one batch with the remaining
+queue and updated clock. The decoder still carries the complete prefix.
+Restore the original schedule for any input before its own instant.
+At 4 a collision blocked both deferrals. Work at 5 or a collision at 6
+allowed only the first. The changed ID, sequence, deadline, run and
+damaged packet were rejected. Interruption between effects left the
+packet unchanged. Retry committed two effects and another promotion
+committed zero. The 3, 4, 5, 6 inspection cycle matched every full
+checkpoint and both same-clock readers in both arms.
+
+### Transition cost · D2
+
+| Per character, one uninterrupted gap | D1 on D2 inputs | D2 | Change |
+| --- | --- | --- | --- |
+| Initial queue entries inspected for binding | 0 | 3 | +3 |
+| Additional stored event numbers | 0 | 2 | +2 |
+| Historical rows inspected for eligibility on entry | 23 | 0 | −23 |
+| Historical rows rechecked on promotion | 23 | 0 | −23 |
+| Current goal validation reads on entry / on promotion | 2 / 2 | 2 / 0 | 0 / −2 |
+| Deadline updates / reconstructed trace rows | 2 / 2 | 2 / 2 | 0 / 0 |
+
+D1's earlier 202 visits were measured on a different life. The direct
+comparison here is **46 → 0**. Both gates inspect the two deadlines
+and first other event of a 27-entry queue, including collision checks.
+D2 adds model/run checks, two expected open-value constructions and
+up to two transient pending records, each holding event, prior value,
+path, holder and version. It retains the original definitions, complete
+prefix, wake bound and world time. Restore validates the packet and
+repeats admission. A full audit save still traverses the archive.
+Zero eligibility searches does not mean zero history access throughout
+the engine. The original character also replays the 70-row prefix to
+authenticate each supplied return save. That is separate validation
+work. No serialization saving is claimed.
+
+| Per arm after 3 through 8 | Continuous | D2 including catch-up | Change |
+| --- | --- | --- | --- |
+| Scheduled activations plus explicit returns | 4 + 0 | 2 + 1 | −1 |
+| Scheduled events plus deferred effects | 120 + 0 | 118 + 2 | 0 |
+| Stored state entries at entry / peak / end | 24 / 33 / 33 | 24 / 33 / 33 | 0 |
+| Mutations / reason draws | 29 / 2 | 29 / 2 | 0 / 0 |
+| Trace rows / outputs added | 187 / 153 | 187 / 153 | 0 / 0 |
+| Episode additions / removals | 3 / 0 | 3 / 0 | 0 / 0 |
+
+Over four aligned points, activations per point fall from 1 to 3/4.
+At 4 and 6 the reference adds one mutation and one trace row each.
+D2 does none at 4 and both at 6. At 7 both paths have 64 events, 15
+mutations, two reason draws, 98 trace rows and 79 outputs. At 8 both
+have 54 events, 12 mutations, no draws, 87 trace rows and 74 outputs.
+The 68 trace rows and 54 outputs at entry are retained. There is no
+independent goal history growth beyond the two trace records.
+
+Use this route where avoided history lookups and one fewer activation
+justify the binding, admission, temporary records and batch publication.
+Do not add the saved activation to D1's saving. On repeated transitions
+the initial binding is paid once per run. For B simultaneous returns,
+budget up to 2B staged expiries plus the real next interactions. No
+capacity or overall speed claim. Reopen on mutable goals, withdrawal,
+changed allocation order, mixed deadlines, loss of original authority,
+independent event effects or private observer differences.
+
+Six starts. One 34,052-byte receipt. SHA-256
+`7d688f993def4774490e3f8e9b53af5abc90404bcac14ae356e10fb65b06e225`.
+
+## D1 · Sleep between decisions, then resume · 2026-12-15
+
+[Alternative and decoder](../../src/test/fixtures/detailTier.ts) ·
+[Trial](../../src/test/characterDetailTier.test.ts) ·
+[Receipt](CHARACTER_REDUCTION_D1.json.gz)
+
+### Observation contract · D1 only
+
+Use characterlab/detailTier/1 and detailTierDecoder/1 under the owner's
+delegation. Compare with continuous 0.186 at 205bd30db. No previous
+switches. Preserve [goal and spatial meaning/0.1-candidate](../../src/assembled/goalMeaning.ts),
+[time-domain/0.1-candidate](../../src/assembled/timeDomain.ts), maintenance goal
+and deadline/0.1-candidate, trace/0.2, Save132, MEC-005/007/009–020/022,
+P3-011 and RO-C3-008/009/012/017/019/020/022. No change to [F-12.1,
+F-12.2 or REASON](ASSEMBLED_CHARACTER_RECONCILIATION.md).
+
+Take [M507](ASSEMBLED_CHARACTER_M507_RESULT.md) fast and no-delivery
+initial conditions, ordered inputs and seed zero. Check their original
+registry and input pins first. Use **new continuous controls** with only
+the reserve and spatial goal expiries set to 35 and 38. Capacity 100,
+initial reserve 80, drain 1, width 10 and threshold 60. At 31 deliver
+30 or zero after sampling. Require a real choice and episode additions,
+two Open goals in appraisal before the gap and two Expired afterward.
+Require reserve 69 versus 39 at 41 and 49 versus 19 at 61.
+
+Branch at the same settled Save132 at 32, after stress application and
+recall. In the absence of observers, promote at world time 40 before
+the next work at 41. Check exact decoded bytes at both deadlines.
+Restore the promoted save through the [original character](../../src/assembled/character.ts).
+Compare every continuation save, state, queue, trace, outputs, decision
+history, presentation, draws, choice and learning through 101. Repeat
+and resume the no-delivery arm. Challenge collisions, interrupted catch-up,
+corruption and repeated reads by two presentation clients on one clock.
+Stop on missing exposure, invalid controls, divergence, cap or completion.
+Six starts, ten minutes per trajectory, 30 minutes total verification.
+One receipt plus up to two failures within 5 MiB.
+
+### The tier follows the work due
+
+| Mode | What the character retains | What wakes it and what runs |
+| --- | --- | --- |
+| Full | Normal state, work queue, inputs, clocks, allocators, learned history and decision evidence | Original scheduler and all applicable owners. Enter before any interaction, learning, nondeferrable deadline or full-state reader. |
+| Dormant | Same immutable settled prefix and pending events. Track the next required wake, number of deferred deadlines and world-time lower bound. | No work as time passes over admitted isolated expiries. A request for detail, new input or the next nondeferrable event ends the gap. |
+| Presentation read | No separate copy of the character. Read the last committed output log for this request only. | Project only the existing decision presentation. Return separate result bytes to each reader. Do not stage a new observation or supply the private history. |
+
+Demote only from a trusted settled save with a continuing schedule.
+Walk the queue in order. Accept only isolated phase-140 expiries for
+distinct immutable goals. Check original adoption, authority, version,
+holder, value, due time, order, event ID, sequence and absence of parents
+and dependencies. Stop at the **first** other event or collision. Keep
+the whole queue, including the original identities. A private threshold
+crossing, camera distance or lack of attention grants no new knowledge.
+
+Promote strictly before the first required wake. Apply the due prefix
+in order to a private candidate. Retain outputs, draws and allocators.
+Publish state, remaining queue, settled clock and trace together only
+after all due effects succeed. A competing input must first return to
+the full schedule, before its own instant if it collides. World time
+can exceed the last settled event. Persist it in the dormant save and
+check its digest on restore. A request at the wake itself belongs to the
+normal scheduler. The adapter rejects attempts to cross that boundary.
+
+### Result · D1 returned to live decisions
+
+Both continuous controls qualified. Both promoted characters matched
+all five later saves byte for byte at 41, 42, 61, 62 and 101. The
+no-delivery repeat and dormant-save restore also matched, giving 20
+continuation comparisons. Both goal owners supplied Expired records to
+the actual phase-50 appraisal at 41 and 61. Each of those decisions
+still added one episode. No draws occurred in these windows. This does
+not test first use of randomness after promotion.
+
+| Case | At 31 before delivery | At 41 | At 61 |
+| --- | --- | --- | --- |
+| Refill | 49 | 69 | 49 |
+| No refill | 49 | 39 | 19 |
+
+The difference survived the gap and drove distinct decision records.
+Each control had a single action at these probes. This pair cannot
+establish that a competitive choice, speech or social response would
+survive promotion. The gap shortcut does not sample the body.
+
+**Return and interruption.** Repeatedly promote and demote at 34–40.
+All 14 decoded checkpoints matched the last settled full save. Only
+35 and 38 applied an effect. Two same-clock presentation reads matched
+at each point, including after one client overwrote its own bytes.
+These were sequential calls on one logical instant with the same
+permissions. Neither reads private state. There was no concurrent
+thread race or recipient-specific disclosure test.
+
+At 37 the packet still contains the unadvanced 32 prefix. An interruption
+after staging the first expiry left the packet identical. Retrying at
+40 committed two changes, then a second promotion committed zero.
+Restoring the dormant packet and handing the resulting 38 save to
+the live character preserved the original continuation. A changed
+packet and backward read failed. In detached queue tests, extra work
+at 34 or 35 prevented either deferral. At 36 or 38 only the first
+deadline could wait. A request to cross the mandatory wake was refused.
+Actual mid-gap interaction delivery remains on the full path.
+
+### Portable costs · D1
+
+**TIERABLE for the isolated expiry prefix under exact promotion.
+Net work benefit unresolved.** One scheduled activation disappears
+per arm after charging the return at 40. Both changes still have to
+happen. The test does not reduce the character's persistent state.
+
+| Per arm after 32 | Continuous | Deferred | Difference |
+| --- | --- | --- | --- |
+| Scheduled instants | 7 | 5 | −2 |
+| Explicit return at 40 | 0 | 1 | +1 |
+| Total character activations | 7 | 6 | −1 |
+| Ordinary scheduler events in this interval, excluding authentication replay | 126 | 124 | −2 |
+| Logical goal updates including catch-up | 2 | 2 | 0 |
+| Total logical events including reconstructed expiries | 126 | 126 | 0 |
+| State entries at entry / peak / end | 46 / 48 / 48 | 46 / 48 / 48 | 0 |
+| Mutations / random draws | 26 / 0 | 26 / 0 | 0 |
+| Trace additions / output additions | 196 / 160 | 196 / 160 | 0 |
+| Episodes added / removed | 2 / 0 | 2 / 0 | 0 |
+
+The aligned timeline includes world time 40. Activations per point
+are 7/8 versus 6/8. At 35 and 38 full does one event, mutation and
+trace addition each. Dormant does zero at each and two of each at
+40. At 41 and 61 both execute 58 events, 10 mutations, 93 trace
+contributions, 77 outputs and one episode addition each. At 42 and
+62 both execute three events, one mutation and three records in
+each log. At 101 both execute two task deadline events, two mutations,
+two trace additions and no output. The queue has 26 entries at 32.
+The original 1,222 trace rows and 1,046 outputs are retained. There
+are no synthetic observations or duplicate rewards.
+
+**Charge the return.** Demotion inspects the first three queue entries
+and checks the two adoptions against state. The prototype visits 50
+and 51 historical records for the respective checks. It repeats those
+101 visits at catch-up. It keeps the world-time bound, next wake and
+deferred count, plus a diagnostic visit counter. Save adds a version,
+world time and external digest to the unchanged checkpoint. Restore
+repeats admission. The two effects need temporary state and ordered
+trace construction before publication. Each presentation request still
+projects the existing output history. Repeated inspection can lose
+the entire wake advantage. The live reference also authenticates
+each supplied 38 save by replaying a prefix with 1,224 trace rows.
+That work was performed for all four continuations and is separate
+from the model comparison. No reference-engine saving is claimed.
+
+For this prototype the value of removing one activation must exceed
+admission, rechecking, staging and any extra observer and restore
+work. A final engine could bind the immutable event to its adoption
+when scheduled. Charge any such index to the tier before claiming
+a net reduction. Reopen if deadlines acquire effects, an observer
+needs current private facts, an interaction arrives, or there is
+any change to scheduling, attribution, phase order or permissions.
+
+### Population accounting for the game
+
+For each operation type, sum character count × wakes per character
+per unit time × operations per wake across tiers. Add entries,
+promotions and presentation requests at their own rates and costs.
+Count a promotion once. Separate ordinary return work from the
+deferred effects it flushes. In a burst of B promotions with this
+two-deadline prefix, budget up to 2B status changes and trace rows
+together before the next interactions. B requests for presentation
+alone flush no expiry effects. The test supplies no population mix,
+wake frequency or sustainable character count.
+
+Six starts, including two continuous controls. One 551,174-byte
+receipt. SHA-256
+`8f1298e532a3b67bb6752148d8716e4159ad3a1b8996056c250d1c5c56247789`.
 
 ## C2 · Defer an isolated goal expiry · 2026-12-15
 
