@@ -2,6 +2,170 @@
 
 ## What the game can use
 
+**Time-skipping milestone · when to wake a character**
+
+The [reference scheduler](../../src/assembled/runtime.ts) already advances
+to the next event. Empty instants cost no character updates there. The
+game can use two narrower results. [C1](#result--c1-kept-the-inhibition-boundary)
+skips repeated arithmetic inside a wake. [C2](#result--c2-rebuilt-both-expiries)
+removes a wake entirely in a tested quiet interval.
+
+| Process | Work over a quiet gap | End the gap or reconsider when |
+| --- | --- | --- |
+| [Reserve](../../src/campaign3/embodiedMath.ts) | Subtract elapsed drain once, floor at zero. Keep the anchor and rate. | A sample, delivery or body effect arrives. S5–7 require the correct sensed bin where actions compete. |
+| [Sleep and arousal](../../src/assembled/sleepControl.ts) | Cap accrued debt, advance phase modulo 24, carry arousal. Use night drive below phase 6 at observation. | Sample before phase-120 recovery or exposure. Keep missing, biased and accurate readings distinct. |
+| [Intoxication](../../src/assembled/sleepControl.ts) | Subtract elapsed clearance once, floor at zero. | Motor uses actual burden even with no sensor. Keep strict motor and inclusive readiness tests separate. |
+| [Stress and reward](#result--c1-kept-the-inhibition-boundary) | Jump across equal rounded changes. Keep separate anchors. | A sensor, delayed stress packet or reward consequence intervenes. Recompute after the input. |
+| [Procedure](../../src/assembled/skill.ts) | Raise retention to the count of complete disuse intervals. Preserve any partial interval. | A skill read, interference or practice occurs. Exact rational size can still grow. |
+| [Two fixed goal deadlines](#result--c2-rebuilt-both-expiries) | In a terminal quiet interval derive status from the deadline. | Another event, goal change or same-time reader breaks the assumption. Restore the ordered queue. |
+
+The table joins existing elapsed rules with the two new comparisons.
+It is a guide to these owners. It does not authorize skipping an
+opportunity, a real delivery or a world change. Neither an empty queue
+nor a private threshold crossing creates permission to act.
+
+**[C1 · jump through repeated recovery steps](#result--c1-kept-the-inhibition-boundary).**
+When stress or reward changes by the same rounded amount for several
+ticks, calculate the length of that stretch directly. Stop at any
+intervening input. Rounding can leave a permanent residual, so a long
+rest does not imply full recovery.
+
+**[S18 · one calculation for both sides of a commitment](#result--s18-preserved-choice-and-learning).**
+For two actions, the same signed difference can supply both standing
+adjustments and the winner's expression. Carry one extra bit to tell
+equal commitments apart from no commitment. Pressure still determines
+whether an expression can teach the character.
+
+**Decision milestone · which details matter when?**
+
+| When | Working information | What can be left out |
+| --- | --- | --- |
+| Assemble the contest | One ordered action list with separate motives, original evidence and task origins | Repeated searches for the same action under [S15](#result--s15-preserved-independent-reasons) |
+| Apply standing | One contrast, its orientation and channel presence for a valid pair | Repeated alignment arithmetic under S18 |
+| Choose | One key, die size, total shift and signed threshold per reason | Per-score distributions in the tested S17 scorer |
+| Learn and explain | Actual roll, choice, authorship, pressure, source evidence and original rules | A second stored copy of compiled reasons only where [S16](#result--s16-recovered-the-original-reasons) can reconstruct it |
+
+These results are independent. The scorer's four fields cannot answer
+why a motive existed or whether the decision should reinforce it.
+No combined run or additive saving is claimed.
+
+**[S17 · four fields per live reason](#result--s17-preserved-live-decisions-and-fractional-standing).**
+The key, die size, total shift and signed fractional threshold suffice
+to calculate and roll the tested decisions. This includes weak motives
+and earned standing that nudges each alternative in a different direction.
+Keep separate evidence and modifier detail for explanation and learning.
+
+**[S16 · reconstruct past reasons](#result--s16-recovered-the-original-reasons).**
+If history already preserves the original signals, evidence and rules,
+it can omit the compiled reasons after a decision. Four histories
+needed no separate copies of their 15 compiled reasons. Rebuilding
+a decision costs another application of the original reason rules.
+Keep the compiled result during use and preserve the actual roll.
+
+**[S15 · search once for an action](#result--s15-preserved-independent-reasons).**
+While visiting the final actions and their task origins, mark the
+destinations for direct hunger and learned Value. Keep both reasons
+when either joins a Commitment. This reduced option visits from 31
+to 13 across four runs. Keeping just one six-sided die on a shared
+action would have changed its chance from 377/432 to 1/2.
+
+**[Motivation milestone](#motivation-milestone--what-the-final-engine-needs) · use the current appraisal.**
+An action can draw on a learned preference or bodily pressure without
+recalculating the evidence at every stage. Keep the source, the access
+rules and the later learning. S13 and S14 tested those routes separately.
+
+**S14 · derive two hunger responses together.** When there are no
+incoming offers, one positive reading can supply direct hunger and
+learned relief. [S14](#result--s14-preserved-restraint-and-correction)
+kept the urge under restraint and the effect of a negative report
+even when the choice probabilities stayed the same.
+
+**S13 · read a learned preference once.** The current link gates a
+signed preference that appraisal has already checked. Pass that value
+and its evidence directly to the action. Skip searching for the action
+when the motive is zero. [S13](#result--s13-preserved-learned-value)
+kept the change in odds and every receipt behind it.
+
+**Decision milestone · two tested ways to skip option scoring.**
+First check whether the character has any eligible action and any
+active reason. Preserve those absence cases. With one active reason,
+[S12](#result--s12-preserved-withholding-and-learning) can identify
+certainty. For a contest between two supported actions, [S11](#result--s11-preserved-decision-probabilities)
+can count wins directly within its die limits. Keep the original
+calculation elsewhere. These alternatives ran separately.
+
+**S11 · count wins directly.** For two actions with two or three
+unrounded positive-direction dice, [S11](#result--s11-preserved-decision-probabilities)
+replaced 240 joint scores with 36 counting terms in four test runs.
+The player still sees the correct rolls. Keep each reason's mean
+separately when calculating the significance of the choice.
+
+**S10 · count which evidence is new.** Within one reason, role and
+sign, a temporary set of complete evidence keys suffices when every
+weight is one. In [S10](#result--s10-preserved-shared-evidence) the
+same raw strengths gave different odds, 55/64 and 13/16, when two
+sources cited the same reading. The shortcut preserved that difference.
+Keep weighted aggregation when weights vary.
+
+**S9 · count sources separately for each role.** A reason can carry
+both a base and modifiers and still skip overlap arithmetic. Group by
+candidate, motive and referent. If any role repeats, keep the whole
+group on the general path. With the tested calibration, six sides start
+at raw strength 2/3 for Commitment and 1/4 for Value. [S9](#result--s9-preserved-standing-and-value)
+preserved negative standing and the change in odds from learned Value.
+Eleven of 15 active groups took the shortcut in the three test runs.
+
+**S8 · use one rule for direct hunger and learned relief.** First
+determine the strength of each reason, including any learned expectation.
+With one positive base per action and the tested calibration, a strength
+of at least 2/3 earns six sides. A smaller positive strength earns four.
+[S8](#result--s8-preserved-learning-and-choice) matched all 46 checkpoints,
+including a correction that changed the next reason without changing the odds.
+
+**S7 · derive the hunger die from the admitted reading.** With one
+independent positive response and the tested calibration, use six sides
+when three times the sensed upper bound is at most the threshold and
+four otherwise. [S7](#result--s7-preserved-the-change-in-refill-odds)
+kept the 1/3 → 1/2 change in refill odds. Exact pressure still serves
+appraisal and reports.
+
+**S6 · preserve the threshold where hunger competes with a task.**
+One extra unit of depletion raised the chance of refilling from 1/3
+to 1/2. The S5 shortcut lost that change. All four runs chose the same
+action. [S6](#result--s6-rejected-the-four-strength-shortcut-in-competition)
+gives the counterexample and the exact die boundary.
+
+**S5 · keep the rate and clock.** Four strengths preserved when hunger
+appeared, subsided and returned at the observed decisions. With a missed
+refill they changed the pace of increasing hunger. All affected choices
+had only one option. [S5](#result--2026-12-14--local-comparison-passed)
+leaves competitive behavior and net savings unresolved.
+
+**S4 · preserve order when sharing an observation.** The sleep owner
+can hold one immutable sample until freeze. All 22 checkpoints matched,
+but exchanging payloads for markers kept every event and added trace
+work. [S4](#s4--one-pending-sleep-observation--2026-12-14) leaves the
+cost benefit unresolved.
+
+**S3 · read current stress without simulating a stimulus.** Six permitted
+readings avoided six empty consequence evaluations. All twelve actual
+stress applications remained. [S3](#s3--stress-sensing-without-a-consequence--2026-12-14)
+shows how one unit of sensor bias changed the decision.
+
+**S2 · calculate intoxication on demand at execution.** Keep the
+character's sensed readiness independent. Across 14 motor checks the
+alternative needed two clearance calculations and no sleep debt or
+phase calculations. It added 18 checks. [S2](#s2--physical-burden-at-the-instant-of-action--2026-12-13)
+gives the exact rule and break-even condition.
+
+**S1 · first stored-state result.** Keep the initial arousal level and
+derive phase from the clock. Two equally strong deviations from neutral
+led to opposite actions after identical sensor bias. The compact sleep
+record saved one logical value only until the first sleep source. See
+[S1](#s1--a-smaller-initial-sleep-record--2026-12-13) for costs and limits.
+
+### E1–E8 · repeated calculations
+
 **Calculate once where the evidence is identical. Keep the history that
 changes what happens next.** The best places to start are the history
 passes in E2, E6 and E8. They save work as the character accumulates
@@ -32,12 +196,3752 @@ The [runner](../../src/test/fixtures/exactTrial.ts) checks A0 and the
 original [baseline](../../src/ui/breadthBaseline.json). E8 preserves a
 corrected test assertion and the original failed receipt.
 
-**Where this stops.** This pass covers the [N1](#intact-operation-census)
+**Where E1–E8 stop.** This pass covers the [N1](#intact-operation-census)
 leads for repeated work within one instant. Empty histories did not
 justify disabling whole systems. Equal values across different instants
 still need invalidation rules. Sleep, intoxication and arousal as simpler
 behavioral models remain open. Their discriminating cases and any new
-observation tolerances need separate work.
+observation tolerances need separate work. S0 below begins the stored-state analysis.
+
+## S0 · Which bodily facts can change independently?
+
+**Keep sleep debt and intoxicant burden separate.** The character can
+feel equally capable now and recover differently by the next decision.
+S1 below tests the clock, arousal and initial burden. S0 itself used
+only existing evidence.
+
+### What the existing character already demonstrates
+
+| Question | Separating observation on 0.186 | Consequence for the game |
+| --- | --- | --- |
+| Can the current reading replace physical debt? | In [M508](ASSEMBLED_CHARACTER_M508_EVIDENCE.json), Full/Deprived/0 and Full/Recovered/0 both sense 600 at logical 8, have capacity 700 and choose the same action. After the consequence their debts are 600 and 0. At 9 capacity is 650 versus 950 and only the second inhibits. | **RETAINED** post-sample debt against substituting the current reading. Keep the consequence on the correct side of the decision. |
+| Does missing evidence imply physical ability? | [M514](ASSEMBLED_CHARACTER_M514_EVIDENCE.json), Full/BlindSober/0 and Full/BlindSlow/0 at 8. Both have unknown capacity and the same chosen action. The first executes and the second is blocked. Full/FalseSober/0 reports capacity 1000 while physical burden is 700. | **RETAINED** actual burden against either sensed burden or capacity alone. Blindness never supplies a physical zero. |
+| Can one permission bit serve choice and execution? | In [M511](ASSEMBLED_CHARACTER_M511_EVIDENCE.json), Full/Slow/0 at 9 the motor challenge ties competence at 300 and fails. At 10 motor passes but inhibition is still off. At 11 capacity 800 suffices for inhibition. [M510](ASSEMBLED_CHARACTER_M510_EVIDENCE.json) also shows capacity 950 without inhibition in Full/Unmaintained/0 at 9. | **RETAINED** independent physical and control decisions. Strict motor comparison, inclusive capacity comparison, separate goal, spare workspace and fatigue gates. |
+
+These are limits on specific substitutions from accepted comparisons.
+They do not establish that any particular storage layout is necessary.
+Logical probe numbers in these studies are local to their respective fixtures.
+
+### B04 · split the composite sleep anchor 455/3
+
+One [body owner](../../src/assembled/body.ts), one holder. In
+[assembled-sleep-control/0.4](../../src/assembled/sleepControl.ts) the
+[initial state](../../src/assembled/state.ts) requires time and burden
+zero. [Source times](../../src/assembled/inputs.ts) are positive and
+unique. A source at phase 10 advances the anchor, then samples it. Motor
+at 110 can read it even without a source. Recovery and exposure apply at
+120. The [metrics reader](../../src/ui/metrics.ts) reports anchored
+physical values and their timestamp, even when the current clock is later.
+
+| Fact | Writer and lifetime | Minimum distinction, reader and reopen condition |
+| --- | --- | --- |
+| B04.t · anchor time | BODY_OWNER advances once per source. Initially 0. | Keep for elapsed debt, clearance, timestamps and ordering. A later motor attempt alone must not advance the stored anchor. Revisit if an independent source cursor supplies it. |
+| B04.d · debt | Initial 0–1000, capped accrual then floored recovery | **RETAINED** against the sensed value as above. Read before recovery, preserve the new amount after recovery. Reopen for different accrual, clamp or rest laws. |
+| B04.p · phase | Initial 0–23, advances modulo 24, unchanged by consequences | **DERIVED** in S1 from starting phase and anchor time. Night drive applies below 6. A phase reset, drifting rate or shifted origin invalidates the formula. |
+| B04.b · burden | Initially 0, floored clearance then capped exposure | **RETAINED** against the perceived value. S1 derives zero only before the first source. Reopen for initial exposure, another writer or a changed motor law. |
+| B04.a · arousal | Initial 0–1000, copied unchanged by both transitions | **DERIVED** in S1 from the initial level. Preserve the signed side of 500 before sensor bias and flooring. Reopen on an arousal-changing intervention or new dynamics. |
+
+[Control](../../src/assembled/controlExecution.ts) uses current authorized
+evidence only. Clamp physical debt plus night drive before bias, then
+clamp and floor permitted channels to sensor resolution. Keep each absent
+channel absent. Known capacity subtracts half the sum of sensed drive,
+stress, burden and distance from midpoint, rounded ties to even, then
+load. Stress stays with 455/2. The motor check uses rounded half of
+actual elapsed burden. Neither reader supplies a motive.
+
+### Reference cost and coverage
+
+I decoded all 30 initial states, registry slot 55 and ordered sleep sources
+from the [pinned manifest](../../src/ui/breadth.json). Join the [A0 event
+and mutation counts](CHARACTER_REDUCTION_CONTROLS.json.gz) and [N1 calls](CHARACTER_REDUCTION_N1.json.gz)
+by case, arm and clock through each [endpoint](../../src/ui/breadthBaseline.json).
+The manifest and blob hashes, source revision, model/run and final save
+identities and checkpoint times agree. Two later sleep inputs lie outside
+the endpoints. No new character runs.
+
+| Settled instants by source and readers | Count | 455/3 diffs | Readiness | Motor |
+| --- | ---: | ---: | --- | --- |
+| No source, neither reader | 152 | 0 | — | — |
+| No source, control only | 21 | 0 | unknown | — |
+| No source, both readers | 77 | 0 | unknown | zero burden |
+| Source, neither reader | 14 | 28 | — | — |
+| Source, incomplete control inputs | 4 | 8 | unknown | zero burden |
+| Source, complete control inputs | 10 | 20 | known | zero burden |
+
+- Five logical values per anchor at all 278 checkpoints, 1,390 value
+  occurrences. This is a sum over time, not simultaneous storage. All
+  starts were (0, 0, 8, 0, 500) in table order. Only sleep/0–1 at 1–8
+  and relapse/0–1 at 8–13 had sources. The other 26 arms had none.
+  In these inputs the 250 no-source checkpoints all precede any first
+  source or have none in range. This is not a general rule for gaps.
+- 28 sources, 168 child events, 56 reported patches (0.201 per instant),
+  112 readiness calls (0.403) and 91 motor calls (0.327). A reported
+  patch can write equal values. Of the 28 consequences, 22 had neither
+  rest nor exposure. No direct draws or local journal append in the
+  sleep functions. Observation IDs, receipts, experience, outputs and
+  trace still exist. Process wakes were not measured.
+- Every source permitted all four axes with zero bias, resolution 10 and
+  zero exposure. Night drive was zero in every declaration. These arms
+  cannot demonstrate a live phase effect, off-midpoint bias or impairment.
+  [M472](ASSEMBLED_CHARACTER_M472_EVIDENCE.json) noLoad-0 matches relapse/1
+  by initial, input and registry hashes. Its five decoded control records
+  at 9–13 show zero load, stress and burden, capacities 950/900/850/950/900
+  and an inhibited action throughout. That gives S1 a maintained goal and
+  an actual choice where a changed reading could matter.
+
+MEC-001/003/011–019/022, RO-C3-008/012 and the original M570 scope remain.
+S0 is a reference inventory. No new law, ownership, approximate tolerance,
+population estimate or whole-character adoption follows.
+
+## S1 · A smaller initial sleep record · 2026-12-13
+
+**The character needs the side of neutral arousal, but no independent
+arousal update.** Initial phase and arousal can stay fixed. The changing
+record holds time and debt before the first sleep source, then also burden.
+Including the two fixed values, that is **four values initially and five
+afterward**. A permanently occupied five-slot layout saves nothing. Keep
+the derivations. Leave adoption of this particular layout **UNRESOLVED**.
+
+[Exact comparison](../../src/test/characterSleepState.test.ts) ·
+[inputs](../../src/test/fixtures/sleepPair.ts) ·
+[compact owner and decoder](../../src/test/fixtures/sleepState.ts) ·
+[full receipt](CHARACTER_REDUCTION_S1_FULL.json.gz) ·
+[candidate receipt](CHARACTER_REDUCTION_S1.json.gz)
+
+### What changed the character's behavior
+
+Start from relapse/1, seed 0. Both arms set initial phase 15, night drive
+100 and motor competence 300. Only starting arousal differs. At 9 both
+sensors add 100 to arousal, followed by exposure 700 at phase 120. At 10
+only the burden reading is denied. Source, input and dependency hashes
+are in the receipts. All comparisons end at 11.
+
+| Instant | Arousal 300 | Arousal 700 | Separating observation |
+| --- | --- | --- | --- |
+| 8 | Senses 300 | Senses 700 | Both 200 from neutral. Phase 23, drive 800 before recovery, stored debt 0 afterward. |
+| 9 | Senses 400, capacity 850, withholds | Senses 800, capacity 750, acts successfully | Phase wraps to 0. Drive 200 includes night drive. Only the first arm inhibits. Neither motor check sees the later dose. |
+| 10 | Unknown capacity, blocked | Unknown capacity, blocked | Actual burden 600. Half-burden ties competence at 300. The strict physical check fails despite the missing reading. |
+| 11 | Capacity 450, acts successfully | Capacity 450, acts successfully | Actual burden 500, challenge 250. Clearance restores execution. |
+
+### Facts and limits · 455/3, assembled-sleep-control/0.4
+
+| Fact | Finding | Reason to reopen |
+| --- | --- | --- |
+| B04.p · anchor phase | **DERIVED** as (initial phase + anchor time) modulo 24. Initial time is zero. Each elapsed update adds exactly the clock difference, so the increments telescope. Recovery never changes phase. Use the stored time for the anchor, even when a probe occurs later. | Independent reset, new origin, clock drift or phase-changing inputs. |
+| B04.a · current arousal | **DERIVED** from the initial level. Neither transition edits it. **RETAINED** the side of 500 against an unsigned penalty. Equal penalties at 8 produced different decisions under the same bias at 9. | Dynamic arousal, another writer or a different sensor law. |
+| B04.b · initial burden | **DERIVED** as zero only when the stored time is zero. Initial validation forces zero. All sources have positive time. Store burden from the first positive anchor onward, including a real zero. | Initial exposure, another writer or zero-time sources. A later quiet interval does not establish sobriety. |
+| B04.t/d, B06 and B08 | Keep time, debt, sensed readiness and physical challenge separate. No elimination proposed. The phase-10 and phase-120 writes, updated exposure, observer access and motor check remain live. | Different recovery, execution ordering, intervention or permission rules. |
+
+### Comparison and decoder
+
+The test adapter selects `characterlab/sleepState/1` at run creation.
+The real scheduler holds a compact 455/3 leaf, with a single immutable
+profile per run. Existing handlers and authority checks receive temporary
+logical projections. Writes are checked against the profile on return to
+compact storage. No fallback to a second live anchor. The native save
+uses a version tag in place of the reference sleep tag and carries both
+constants. `sleepStateDecoder/1` reconstructs only field 5's sleep leaf
+from the compact save itself. The trace retains its historical observations.
+
+All **22 primary checkpoints** matched the full controls by SHA-256 of
+canonical state, outputs, trace, decision history, presentation and decoded
+saves. Model and run identities, addressed draws, events and actions matched
+within each arm. Both versions repeated arm 1 and resumed from 8 through
+9–11 exactly. Eight executions total. The original prefix authentication
+still runs. The compact path independently decodes the incoming record,
+checks it against the validated prefix and installs it at the prefix commit.
+Repeat, restore and diagnostic controls are excluded from primary costs.
+Direct controls covered phases 5 and 6, wrap, nonzero starting debt, clamps,
+backward time, invalid width, initial exposure and a changed phase.
+
+**Preserved accounting failure.** The last assertion also compared
+diagnostic counters. At 9 the original candidate recorded 153 scheduler
+clones on the continuous path and 151 after restore. This was the only
+difference. The collector drained before decision history and presentation
+each requested one [snapshot](../../src/substrate/scheduler.ts). Subsequent
+points included the previous two calls, but the first point of each
+segment did not. The reader pins both unmodified receipts and the original
+collector hash. It adds two clones at the start of each segment only,
+then checks all fields including the counters and native save hashes.
+This readback passed without a ninth execution. The collector now drains
+after those observations. The original failure remains in the candidate
+receipt. No simulation value or tolerance changed.
+
+### Portable cost and break-even
+
+Totals per arm over 11 instants. Paired numbers are in starting arousal
+order 300 / 700. Divide totals by 11 for rates. The only reduced quantity
+measured here is the logical value count before the first source.
+
+| Quantity | Full | Compact | Difference |
+| --- | ---: | ---: | ---: |
+| Sleep values at each of 1–7, including constants | 5 | 4 | −1 |
+| Sleep values at each of 8–11, peak and ending | 5 | 5 | 0 |
+| Sleep values summed over checkpoints | 55 | 48 | −7, or −0.636 per instant |
+| State entries summed over checkpoints, peak and end | 602, 64, 64 | 602, 64, 64 | 0 |
+| Sources / child events / sleep writes | 4 / 24 / 8 | 4 / 24 / 8 | 0 |
+| Readiness / motor evaluations | 7 / 7 | 7 / 7 | 0 |
+| Events | 569 / 570 | 569 / 570 | 0 |
+| Addressed draws | 6 / 9 | 6 / 9 | 0 |
+| Mutation diffs | 169 / 175 | 169 / 175 | 0 |
+| Episodes added, removed and ending | 10, 0, 10 | 10, 0, 10 | 0 |
+| Output records appended | 709 / 711 | 709 / 711 | 0 |
+
+**Replacement costs.** A direct read now expands one temporary five-value
+anchor, branches on time, checks shape and bounds and reconstructs phase.
+There were 15 direct reads per arm (eight at sleep events and seven at
+motor checks). The profile has two charged values and the adapter adds a
+profile reference. No separate presence flag. In this harness each arm
+also made 2,437 / 2,438 whole-state projections including validation and
+observation, 72 / 74 conversions back to compact state and 1,259 / 1,261
+scheduler clones including those conversions. Setup separately used one
+projection, one conversion and two clones per arm. Each primary arm wrote
+11 native saves with 11 independent decoder comparisons. The final trace-cost snapshot adds one observer-only clone and projection
+outside the measured points. Restore setup for arm 1 includes replay,
+one checked import, six direct reads, 1,546 projections, 774 clones,
+47 conversions and two saves. The receipt records adapter counters
+separately from the character's work. No separate
+sleeping-process wake count was measured. Scheduling was unchanged.
+
+For N checkpoints with I before activation the gross difference is I
+burden slots. If a profile link or tag costs one equally sized slot at every
+checkpoint, that alone consumes N slots and defeats the saving. An inline
+profile or an already required binding can avoid that overhead. Any benefit
+still has to pay for the extra reads, guards and conversions. Keep the
+reference exact. This trial supports neither a net implementation saving
+nor a population claim. Reopen layout choice when the target engine's
+storage, access patterns and fraction of characters before activation are
+known. Preserve MEC-001/003/011–019/022 and RO-C3-008/012.
+
+## Sleep and intoxication between events · 2026-12-13
+
+**No recovery timer is needed by the current character.** In
+[assembled-sleep-control/0.4](../../src/assembled/sleepControl.ts), time
+alone triggers no sleep event. Sleep recovery needs an explicit rest
+input. Clearance can change the outcome of a later attempt without a
+sample, a new belief or any earlier notification. A new timer would add
+work. The remaining opportunity is to narrow the calculation at each
+attempt. The S2 result below tests this specific calculation.
+
+### When does the character actually need an answer?
+
+| Boundary | Work and ordering to preserve |
+| --- | --- |
+| Quiet gap after anchor time t | No periodic update or draw. No new sample when debt saturates, night starts or ends, burden reaches zero or the motor gate opens. [Metrics](../../src/ui/metrics.ts) show stored values at t. A save preserves that timestamp. |
+| Authenticated [source](../../src/assembled/inputs.ts) at phase 10 | Advance 455/3 and sample before consequences. Apply night drive at phase below 6, authorized stress, permissions, bias, clamps and sensor flooring. Keep IDs, semantic stages 11–14 and receipt at 20 even for an unchanged reading. |
+| [Control](../../src/assembled/controlExecution.ts) | Use only this instant's receipt and applicable load. A missing reading stays unavailable. Inclusive capacity, goal maintenance, spare space and fatigue have independent inputs. A physical deadline cannot authorize inhibition. |
+| [Action effect](../../src/assembled/body.ts) at 110 | Assess even a withheld action. Exclude delayed receipts. Use physical burden at the attempt, before any same-instant dose. Keep exact challenge, competence, permission, read provenance and rounding record. No anchor write. Skill and obstruction remain separate. |
+| Consequence at 120 | Apply discrete rest and exposure to the advanced anchor, flooring debt at zero and capping burden at 1000. A new dose invalidates a prior recovery prediction. Keep the write and trace even on the 22 inactive consequences in S0. |
+
+For an uninterrupted integer gap g from (t, D, P, B, A), the reference
+projects debt as `min(1000, D + g × accumulation)`, phase as
+`(P + g) mod 24`, burden as `max(0, B − g × clearance)` and arousal as
+A. Rates are fixed nonnegative integers. Splitting g adds increments of
+the same sign, so a saturated value stays saturated and modular addition
+composes. No rounding occurs inside the gap. A save or motor read does
+not consume any elapsed time. A source ends the gap even if every axis
+is denied. Never move a consequence across a sample or attempt.
+
+### What a deadline could tell us
+
+For integer competence C above zero, the last passing burden L is
+`2C − 1` for odd C and `2C − 2` for even C. At burden `2C − 1`, half
+lies exactly between C−1 and C. Ties go to the even neighbor and the
+comparison is strict. C = 0 never passes. C > 500 always passes.
+With C positive, B ≤ L passes immediately. Otherwise zero clearance
+never opens the gate, and positive clearance c first permits it at
+`t + ceil((B − L) / c)` if within the admitted horizon and undisturbed.
+This is the earliest eligible time for that test alone. There is no
+scheduled attempt at the crossing. Recompute after exposure.
+
+For example, with competence 300 and clearance 100, a dose of 699 on
+zero burden leaves 599 one instant later. Half rounds to 300 and blocks.
+A dose of 698 leaves 598, which passes at 299. A deadline bit loses the
+exact burden and challenge required on both sides of that boundary.
+
+### Which existing observations could catch a mistake?
+
+| Reference evidence | Motor checks | At a source | Without a source, zero initial burden and no prior source | Without a source after exposure |
+| --- | ---: | ---: | ---: | ---: |
+| S0, 30 pinned arms | 91 | 14 | 77 | 0 |
+| [S1 full](CHARACTER_REDUCTION_S1_FULL.json.gz), two primary arms | 14 | 6 | 8 | 0 |
+| Full rows of [M511](ASSEMBLED_CHARACTER_M511_EVIDENCE.json), [M512](ASSEMBLED_CHARACTER_M512_EVIDENCE.json) and [M514](ASSEMBLED_CHARACTER_M514_EVIDENCE.json) | 204 | 204 | 0 | 0 |
+
+Count S1 motor records by same-instant sample presence. At 9 both motor
+reads see zero, then both saved anchors hold 700. The [intoxication
+study](../../src/test/assembledIntoxicationFinal.test.ts) captures a
+current receipt and motor record at each of 12 logical probes per Full
+run. Across the 17 runs, compare adjacent probes within run only. In
+187 transitions the challenge changed 43 times. In 31 of those the
+pass/fail result stayed the same. At 11 probes the stored post-dose
+burden was positive while the preceding motor challenge was zero.
+These are separate workloads, with no population weighting.
+
+### B08 · predeclared S2 calculation
+
+The current motor reader evaluates elapsed debt, phase and burden on
+every call, then rounds half the burden. For N calls this means N of
+each projection and N roundings. In the proposed alternative validate
+the same anchor, law and time first. If stored burden is zero, challenge
+is zero. Otherwise reuse burden at the same timestamp or calculate only
+its elapsed value across a gap. Preserve the strict comparison even at
+zero. Emit the same quantitative record on every branch.
+
+With Z zero anchors and G positive anchors read later, the prediction
+is zero debt and phase calculations, G clearance calculations and N−Z
+roundings. Charge N zero tests and N−Z time equality tests. Keep all
+N comparisons and full reads. Any benefit depends on these tests
+costing less than the omitted calculations. No extra field, index,
+deadline, draw, event, wake or history change proposed. No measured
+saving assumed. Reopen if motor starts reading fatigue or phase directly,
+rates or rounding change, a new writer intervenes, or a threshold
+crossing itself must trigger behavior. Keep B04, B06, RO-C3-008/012 and
+MEC-001/003/011–019/022 intact.
+
+## S2 · Physical burden at the instant of action · 2026-12-13
+
+**B08 · CLOSED-FORM for the motor read only.** The game can check physical
+execution using the last actual burden, its time, clearance and competence.
+Read the clock. Skip elapsed sleep debt and circadian phase here. Keep
+both for sleep observations. No motor timer, copied state or extra wake.
+
+[Trial](../../src/test/characterMotorGap.test.ts) ·
+[alternative and decoder](../../src/test/fixtures/motorGap.ts) ·
+[full receipt](CHARACTER_REDUCTION_S2_FULL.json.gz) ·
+[alternative receipt](CHARACTER_REDUCTION_S2.json.gz)
+
+### Where one unit changes the outcome
+
+Both arms use [S1 arm 1](../../src/test/fixtures/sleepPair.ts) on
+relapse/1, seed 0, arousal 700, clearance 100 and competence 300. Omit
+the sleep source at 10 in both inputs. Only the exposure at 9 differs.
+The full controls were collected and checked before the alternative.
+
+| Time | Exposure 698 | Exposure 699 | Protected distinction |
+| --- | --- | --- | --- |
+| 9 | Motor sees 0, saved burden 698 | Motor sees 0, saved burden 699 | The dose follows execution. Sensed burden is zero and capacity 750 in both arms. |
+| 10 | Actual 598, challenge 299, Applied | Actual 599, challenge 300, Blocked | No sample or receipt. Both capacities unavailable. Same decisions, presentation and addressed draws, same requested action and available opportunity. The stored anchors still refer to 9. |
+| 11 | Actual 498, challenge 249, Applied | Actual 499, challenge 250, Applied | The source advances through the whole gap. Both sense 490 and have capacity 455. Neither the intervening attempt nor a save consumes clearance. |
+
+At 10 the protocol records one completed attempt in each arm. Its
+physical effect differs. Keep the separate execution status. In particular,
+a missing sample cannot imply zero burden, and the last stored amount
+cannot stand in for the current amount. At 11 a common sensed value
+still conceals distinct physical values.
+
+### Why the calculation holds
+
+Under assembled-sleep-control/0.4, first validate version, every field
+of 455/3 and the clock. For stored burden B at time t, query time q and
+fixed clearance c, the physical amount is `max(0, B − (q − t)c)`.
+The upper clamp is redundant because B ≤ 1000 and both elapsed time
+and clearance are nonnegative. Even at the horizon the product is at
+most 1,000,000,000 and exact in integer arithmetic. Each split subtracts
+another nonnegative amount, so applying the floor twice gives the same
+result. No intermediate rounding. A new dose changes the starting point.
+
+With zero stored burden, return zero challenge. Otherwise reuse B at
+q = t, or evaluate the formula. Round half the resulting burden to even.
+Always compare strictly with competence, including at zero. Keep the
+quantization record even when the zero branch skips the arithmetic.
+The [body owner](../../src/assembled/body.ts) still reads the original
+leaf at 110 and emits the numeric result. No writes from this read.
+The phase-10 observation and phase-120 consequences remain unchanged.
+
+### Exact comparison and limits
+
+The owner approved zero tolerance on 2026-12-13. Only the test adapter
+selects `characterlab/motorGap/1`. Its `motorGapDecoder/1` uses the
+unchanged schema and checks actual call results against motor outputs.
+Both receipts pin the inputs, seed, source and dependency hashes, model,
+run and implementation. All three branches ran in each primary arm.
+No fallback or other shortcut. The alternative receipt pins the full
+receipt. Reference 0.186 at 205bd30db, O1 and M570 remain unchanged.
+
+All **22 primary checkpoints** matched by SHA-256 of canonical state,
+outputs, ordered trace, decisions, presentation and native saves.
+Actions and addressed draws matched within arm. Each path repeated
+arm 1 exactly and restored its own save at 10 through 11. Restore
+authenticated the prefix with six motor calls, then continued with
+one at 11. The reduced prefix used five zero cases and one elapsed
+projection, followed by the same-time read. Fresh setup had no motor
+calls. Repeat and restore costs are excluded below. Eight executions.
+
+The direct comparison also matched 18 valid probes, including odd
+and even ties, competence 0 and 500/501, zero clearance, clamp,
+horizon, split gap, exposure just before crossing and pre-dose order.
+Both functions rejected six invalid inputs identically with unchanged
+input bytes, including bad debt, phase and arousal with burden zero.
+These rejection checks cover the pure read. Scheduler transaction
+semantics and source authentication are unchanged.
+
+### Portable cost per primary arm
+
+Both paths have seven B08 reads per 11 settled instants. At 4–7 and 9
+the stored burden was zero. At 10 clearance had to be calculated. At 11
+the source had already advanced the anchor. No B08 call at 1–3 or 8.
+Each cost below is a total per arm over the same 11 instants. Parentheses
+show change per instant. Paired counts are in dose order 698 / 699.
+
+| Operation | Full | S2 | Change (per instant) |
+| --- | ---: | ---: | ---: |
+| Elapsed debt calculations at motor | 7 | 0 | −7 (−0.636) |
+| Circadian calculations at motor | 7 | 0 | −7 (−0.636) |
+| Burden clearance calculations at motor | 7 | 1 | −6 (−0.545) |
+| Half-burden roundings at motor | 7 | 2 | −5 (−0.455) |
+| Stored zero tests | 0 | 7 | +7 (+0.636) |
+| Same-time tests | 0 | 2 | +2 (+0.182) |
+| Motor reads / strict comparisons / numeric records | 7 / 7 / 7 | 7 / 7 / 7 | 0 |
+| Sleep sources / child events / patches to 455/3 | 3 / 18 / 6 | 3 / 18 / 6 | 0 |
+| Readiness evaluations | 7 | 7 | 0 |
+| Logical sleep fields, peak and ending | 5 | 5 | 0 |
+| All state entries summed over checkpoints, peak and ending | 602, 64, 64 | 602, 64, 64 | 0 |
+| Events / addressed draws | 563 / 9 | 563 / 9 | 0 |
+| Mutation diffs | 174 / 173 | 174 / 173 | 0 |
+| Episodes added, removed and ending | 10, 0, 10 | 10, 0, 10 | 0 |
+| Output additions | 709 / 708 | 709 / 708 | 0 |
+| Trace contributions | 824 / 823 | 824 / 823 | 0 |
+
+Counts use the executed branch at each motor call and its fixed
+operations. Source projection still happens three times. Across both
+sites together, debt and phase therefore each go from 10 to 3 per arm,
+and burden projection from 10 to 4. Input validation, ownership and
+clock bounds remain. No extra stored field or reconstruction. B08 has
+no independent sleeping process, draws, writes or local history.
+It runs inside existing action events. Whole-character process wakes
+are unmeasured. No scheduling change or wake saving claimed.
+
+**Break-even.** On this pair the seven zero checks and two clock
+comparisons per arm must cost less than seven debt calculations, seven
+phase calculations, six clearance calculations and five roundings.
+These are separate units. If all attempts follow a gap with a positive
+anchor, only debt and phase drop, against both guards on every call.
+The dependency cut still holds. Use the guarded version where that
+trade pays. No wall-time or population claim.
+
+Keep B04 and B06, MEC-001/003/011–019/022 and RO-C3-008/012. Reopen
+for any new motor input, clearance law, threshold wake, change to
+rounding, intervention ordering or change in what a reader may see.
+No conclusion about eliminating sleep sources, calibration, S1 storage
+or combinations with other shortcuts.
+
+## Sleep and intoxication observations · 2026-12-14
+
+**Keep what the character sensed separate from its capacity to act.**
+The four sensed channels can feed one penalty at control time. The same
+penalty cannot tell a later reader which channel was unavailable or
+what was reported. S3 proposes a smaller calculation inside the stress
+sensor. This section uses existing 0.186 evidence and source analysis.
+No alternative was executed.
+
+### B04–B06 · what each reader needs
+
+| Stage | Minimum distinction and evidence | Scope and reopening condition |
+| --- | --- | --- |
+| Sample at 10 | **RETAINED** channel identity, absence and permitted value against capacity alone. [M510](ASSEMBLED_CHARACTER_M510_EVIDENCE.json) Full/BlindRested/0 at logical 8 shows (unknown, 0, 0, 500). [M514](ASSEMBLED_CHARACTER_M514_EVIDENCE.json) Full/BlindSober/0 shows (0, 0, unknown, 500). Both have unavailable capacity, no inhibition and the same chosen action. [Metrics](../../src/ui/metrics.ts) distinguishes the readings. | These are two existing report examples across fixtures, not a matched causal intervention. A new reporting contract or lossless alternative encoding could change the representation. |
+| Observation identity through 20 | **RETAINED** source, holder, clock, reservation and delivery provenance. A denied axis is still part of a sample. At 10 [S1](CHARACTER_REDUCTION_S1_FULL.json.gz) has a receipt with burden absent. [S2](CHARACTER_REDUCTION_S2_FULL.json.gz) has no sleep receipt. Both have unavailable capacity. | [Sleep](../../src/assembled/sleepControl.ts) authenticates each child. [Semantic phases](../../src/semanticBinding/phaseOrdering.ts) require one frozen experience per reservation. Reopen transport only with an exact correspondence for parents, allocation order, work limits, failure and replay. |
+| Workspace at 40, alternatives at 70 | The [control reader](../../src/assembled/controlExecution.ts) needs current evidence and load for readiness. It combines the result with maintenance, spare space and fatigue. At 70 it uses the frozen inhibition decision and carries the view forward. No second sensor evaluation there. | Reopen if a new reader can act on a single channel or later evidence can revise a choice. Reporting a capacity still requires the numeric result when inhibition is impossible. |
+| Motor at 110 | **RETAINED** physical burden independent of the report. [M511](ASSEMBLED_CHARACTER_M511_EVIDENCE.json) Full/Sober/0 and M514 Full/FalseSober/0 at 8 both show (0, 0, 0, 500) and capacity 1000. Physical burden is 0 versus 700. | Keep S2's independent check. Different permissions or bias can change the report without changing the body. |
+
+### How much observation work is present?
+
+Join [A0](CHARACTER_REDUCTION_CONTROLS.json.gz) events and 455/2
+mutations by arm and instant with the S0 source inventory. Across 278
+settled instants, 28 sources all permitted four channels. That implies
+112 sensor floor operations (0.403 per instant). Fourteen samples had no
+workspace readiness call, four had one with missing load and ten reached
+a known capacity. Another 98 calls had no sample. **Only ten penalty
+calculations** can be attributed to known readiness, despite 112 calls.
+No claim that the other samples or reports can disappear.
+
+Each source has six children. Phases 11, 12 and 13 forward the carrier
+without changing the readings, accounting for **84 of 168 child events**.
+They still bind ordered identities. The [scheduler](../../src/substrate/scheduler.ts)
+allocates children when their parent runs. Skipping three events or
+reserving their IDs early can change other parents' allocations and the
+cascade limit. Phase 14 freezes the experience, 20 delivers it and 120
+writes physical consequences. **UNRESOLVED** whether transport can be
+merged economically while preserving the [observation contract](../formal/ASSEMBLED_SLEEP_CONTROL_CONTRACT.md).
+No event or wake saving credited.
+
+### B05 · stress at a permitted sleep observation
+
+Only the phase-10 sensor needs the current stress level here. It reads
+455/2 and calls the [full transition](../../src/assembled/regulatoryStress.ts)
+with no incoming threat. It consumes the level and elapsed rounding
+records. The temporary consequence terms and hypothetical new anchor
+never enter state. Denial already skips the read. The **actual** phase-52
+application takes the prior instant's authenticated appraisal packet,
+recalculates elapsed stress from the committed anchor and writes its
+consequence. A missing packet, a packet with unknown threat and a known
+zero threat have different provenance. Never use the projected sensor
+value as the committed anchor or let the later impulse influence sensing.
+
+| Existing primary workload | Permitted stress reads at 10 | Same-instant applications at 52 | Elapsed tick evaluations (bounds) | Empty consequence evaluations at 10 |
+| --- | ---: | ---: | ---: | ---: |
+| A0 · 30 arms, 278 instants | 28 | 14 | 28–56 | 28 |
+| S1 full · two arms, 22 instants | 8 | 6 | 8–10 | 8 |
+| S2 full · two arms, 22 instants | 6 | 4 | 6 | 6 |
+
+The columns count operations at the sensor except for the separate
+application count. Use the latest **strictly earlier** 455/2 write,
+or initial time zero. Per A0 sleep arm the gaps are 1, 2, 3, 4, 5, 1,
+2, 3 and per relapse arm 1, 1, 2, 1, 1, 1. S1 has 1, 1, 2, 1 and S2
+has 1, 1, 1 per arm. Each positive gap takes at least one tick and at
+most its length. The receipts do not measure the exact stopping tick.
+All 30 pinned arms start at stress zero with baseline 0 and
+decay 500. These counts do not establish a workload frequency in a game.
+
+### S3 proposal · project stress without applying a stimulus
+
+For [assembled-regulatory-stress/0.1](../formal/ASSEMBLED_REGULATORY_STRESS_CONTRACT.md)
+on 0.186, take the authorized anchor and compute only elapsed level L.
+For each tick add `roundEven((baseline − L) × decay / 1000)`, clamp to
+0–1000 and stop after recording the first unchanged tick. A fixed point
+stays fixed until the next intervention. The [full consequence](../../src/campaign3/biologicalDynamics.ts)
+has no elapsed term or network contribution and the sensor supplies no
+stimulus, so its stress level is unchanged. Keep the original quantization
+records in order. At baseline 0 and decay 500, level 3 goes to 1 and
+then stays at 1. Rounding once after three halvings gives 0 and loses
+the distinction. The [0.187 profile](../formal/ASSEMBLED_PROFILE_PARAMETERS_V1.md)
+has extra satiation and quantization obligations and is outside S3.
+
+**Predeclared expectation.** Predict one fewer empty consequence
+evaluation per permitted stress read (28/278 at A0's mix). Charge the
+projection, guards and trace operands. Count every elapsed tick once
+per reader, including any repetition at 52. No cache or sharing across
+phases proposed. No change to stored facts, writes, draws, events,
+wakes, history or reported channels expected. Reopen on a new observer,
+an added consequence effect at zero input, a changed decay law, a new
+writer or different timing. Preserve B04–B06, B08, MEC-001/003–005/011–019/022
+and RO-C3-008/011/012.
+
+## S3 · Stress sensing without a consequence · 2026-12-14
+
+**B05 · DERIVED current stress for the permitted sleep sensor.
+RETRACTED the empty consequence from that read only.** At phase 10
+the game needs elapsed stress and its rounding record. At phase 52
+the body still processes the authenticated packet and writes the stress
+anchor, even when the dose is zero. The distinction is who is reading
+or updating the body. A zero dose alone never licenses skipping a write.
+
+[Trial](../../src/test/characterStressSense.test.ts) ·
+[Inputs, projection and decoder](../../src/test/fixtures/stressSense.ts) ·
+[Full receipt](CHARACTER_REDUCTION_S3_FULL.json.gz) ·
+[Alternative receipt](CHARACTER_REDUCTION_S3.json.gz)
+
+### One unit of bias changed the decision
+
+Both arms use S1 arm 0 from relapse/1 through 11, seed 0. Set the
+diagnostic baseline to 109 and decay to 1000, with stress application
+enabled. Leave arousal at 300. Deny only stress at 11. The sole
+between-arm difference is the stress sensor bias at 9.
+
+| Instant | Bias 0 at 9 | Bias +1 at 9 | What had to survive |
+| --- | --- | --- | --- |
+| 8 | Senses 100 | Senses 100 | Read the anchor from 7 before the application at 8. No control call. |
+| 9 | Senses 100, capacity 800, Withheld, no draws | Senses 110, capacity 795, Applied, three draws | Physical stress 109. Sensed drive 200, burden 0, arousal 400, load 0. The inclusive threshold matters. Execution precedes exposure 700. |
+| 10 | Blocked | Blocked | The sensor uses the stress anchor at 8 across a two-unit gap before the next write. Denied sensed burden leaves capacity unavailable. Actual burden 600 ties competence at 300 after rounding. |
+| 11 | Applied | Applied | No stress read at phase 10. The current receipt carries absent stress, capacity stays unavailable and phase 52 still writes 455/2. Actual burden 500 passes. |
+
+The difference at 9 is an intervention between arms. Within each arm
+the shortcut must preserve the full sequence, including the three extra
+draws in the second arm. The main pair exercises a nonzero fixed point.
+All twelve ordinary stress applications have zero dose. Changing levels
+and a recent positive impulse are covered at the function boundary only.
+
+### Comparison and domain
+
+The approved 2026-12-14 contract holds the 0.186 reference at 205bd30db.
+Only the test adapter selects `characterlab/stressSense/1`. The
+`stressSenseDecoder/1` reader checks the actual source reads, sensor
+floors, elapsed rounding operations and phase-52 reports in the trace.
+It matches these with the observed branch, prior and returned level.
+The sensor path rejects a supplied threat, including known zero, and
+profiled inputs. No fallback, other shortcuts or shared mutable result.
+Both receipts pin dependencies, inputs and seed. The alternative
+receipt pins the full receipt.
+
+All 22 primary checkpoints matched by SHA-256 of state, outputs, trace,
+decisions, presentation and native saves. Model and run identities,
+actions, observations and addressed draws matched within each arm.
+Both paths repeated arm 1 and resumed from their own save at 9 through
+10–11 exactly. Eight executions. Fresh setup took no sensor reads.
+Prefix authentication at restore repeated the reads at 8 and 9.
+Continuation used the read at 10 only. Exclude repeat and restore from
+primary costs.
+
+The [elapsed rule](#s3-proposal--project-stress-without-applying-a-stimulus)
+applies to unprofiled assembled-regulatory-stress/0.1 with
+assembled-sleep-control/0.4. Induction from the same authorized anchor
+gives the same rounded change, clamped level and stopping tick. A
+zero-input consequence adds no change in this domain. Only elapsed
+rounding records reach the sensor trace. Preserve each one, including
+the first unchanged tick. The ten direct comparisons covered same time,
+both signs of a half tie, plateau, no and full decay, a 19-unit gap
+(941 → 171, also 941 → 448 → 171 when split at 7), a positive impulse
+followed by decay (501 → 251) and known zero. Five bad anchors or times
+failed identically with unchanged input bytes. The ordinary application
+still distinguishes absent threat from a known zero.
+
+### Portable cost
+
+Totals per primary arm over 11 settled instants. Paired values are
+in bias order 0 / +1. Divide by 11 for rates. Costs are attributed to
+the side that evaluated the operation. No shared cache or deferred work.
+
+| Quantity | Full | S3 | Change per arm |
+| --- | ---: | ---: | ---: |
+| Sensor reads of 455/2 | 3 | 3 | 0 |
+| Sensor elapsed ticks / ties-to-even records | 3 / 3 | 3 / 3 | 0 |
+| Sensor fixed-point tests | 3 | 3 | 0 |
+| Empty consequence evaluations during sensing | 3 | 0 | −3 (−0.273 per instant) |
+| Actual stress applications / writes | 6 / 6 | 6 / 6 | 0 |
+| Application elapsed ticks / rounding records | 7 / 7 | 7 / 7 | 0 |
+| Sleep samples / sensor floors / readiness calls | 4 / 14 / 7 | 4 / 14 / 7 | 0 |
+| Sleep writes / motor checks | 8 / 7 | 8 / 7 | 0 |
+| Stress anchor fields (time, level), peak and ending | 2 | 2 | 0 |
+| All state entries summed over instants, peak and ending | 602, 64, 64 | 602, 64, 64 | 0 |
+| Events | 569 / 570 | 569 / 570 | 0 |
+| Addressed draws | 6 / 9 | 6 / 9 | 0 |
+| Mutation diffs | 169 / 175 | 169 / 175 | 0 |
+| Episodes added, removed and ending | 10, 0, 10 | 10, 0, 10 | 0 |
+| Output additions | 709 / 711 | 709 / 711 | 0 |
+| Trace contributions | 828 / 830 | 828 / 830 | 0 |
+
+The shortcut still checks the version, anchor, time and absence of an
+incoming impulse at each permitted read. Full already distinguishes
+profiles and checks for a supplied threat. Both pay the elapsed formula,
+clamp, plateau check and quantization. Count once per tick, without
+credit for removing internal conformance checks or other channels of
+the reference kernel. The output remains one temporary level with its
+timestamp and rounding evidence. No extra persistent fact or lookup.
+B05 sensing executes inside the existing source and adds no wake, draw,
+write or history record of its own. Whole-character process wakes were
+unmeasured. No scheduling or population claim.
+
+The portable saving is one empty consequence per permitted read where
+a model would otherwise process it. An engine already using a read-only
+projection has no further saving here. The phase-52 recalculation still
+occurs when the two readers coincide. Reopen on a new profile, network,
+nonempty observation effect, changed quantization, reordered writes or a
+consumer of the omitted terms. Keep B04/B06/B08, SEM-001H,
+MEC-001/003–005/011–019/022 and RO-C3-008/011/012.
+
+## Observation delivery across phases · 2026-12-14
+
+**An unchanged reading can still have an observable place in the queue.**
+The sleep owner forwards the same observation three times. All 28 pinned
+sleep sources share their instant with another current observation. In 26
+of those instants the reserve observation freezes first. Scheduling the
+sleep freeze directly at the source would reverse that order in all 26.
+This is a deduction from reference ordering and existing evidence.
+S4 below tests empty markers with every ordering slot preserved.
+
+### Where the same pattern occurs
+
+Count event types in the [A0 intact receipt](CHARACTER_REDUCTION_CONTROLS.json.gz)
+by case, arm and instant. Use multiplicities, including several reports
+from one source. Match the three stage counts to the freeze count at
+each instant. Inspect the handler before treating a stage as forwarding.
+The counts establish frequency. Individual event ancestry requires
+the actual trace.
+
+| Observation | Instants | Carriers | Forwarding events | What the handler does |
+| --- | ---: | ---: | ---: | --- |
+| [Sleep](../../src/assembled/sleepControl.ts), current | 28 | 28 | 84 | Phases 11–13 authenticate the child, check the sample and pass it unchanged. Freeze at 14. |
+| [Reward](../../src/assembled/rewardExperience.ts), current | 34 | 48 | 144 | Same three phases. Up to three carriers in one instant here. Distinct observer, report and experience identities matter. |
+| Reward, consequence | 34 | 34 | 102 | Same forwarding at 121–123 after execution. Freeze at 124. This lane cannot supply earlier evidence. |
+| [Person](../../src/assembled/personInferenceExecution.ts), current | 16 | 16 | 48 | Tracking, binding and classification forward the admitted payload. Freeze, access and later inference remain separate. |
+| [Relief](../../src/assembled/relief.ts), current | 0 | 0 | 0 | Same source pattern, no live witness in A0. |
+
+That is **378 forwarding events out of 8,974 logical events** across 278
+instants, or 1.36 per instant. No saving credited. The current reward
+counts include carriers for information, not just the 34 source readings.
+The S4 proposal below covers only the 84 sleep events in this inventory.
+
+**Keep the exceptions.** [Reserve](../../src/assembled/body.ts) can join
+context at classification and add a tracking parent. [Position](../../src/assembled/positionExecution.ts)
+can read and update tracking state. [Social recognition](../../src/assembled/socialExecution.ts)
+can perform work while forwarding identical payload bytes. Equal payloads
+do not establish that the handler has no effect. Exclude these paths from
+the count and from the proposed substitution.
+
+### B04 · why a direct jump fails
+
+The [scheduler](../../src/substrate/scheduler.ts) orders by time, phase
+and sequence. It assigns IDs and sequence numbers as each parent emits
+children. In a shared phase, the earlier of two single-child relays
+therefore allocates its next child first. [A0 counting](../../src/test/fixtures/reductionObservation.ts)
+keeps the first trace occurrence of each event type. The orders below
+are relative to the named types only. For reward multiplicity two the
+receipt gives the first occurrence and count, not two identified links.
+
+| Pinned pair and time | Instants across arms | Relative current freeze order | Risk |
+| --- | ---: | --- | --- |
+| sleep, 1–8 | 16 | Reserve, sleep | A direct child from phase 10 precedes the reserve freeze allocated at 13. |
+| relapse, 8 | 2 | Sleep, reward (two reward carriers) | Even with sleep first, deleting its three allocations changes later IDs, parentage and settlement work. |
+| relapse, 9–13 | 10 | Reserve, sleep, reward | Early allocation moves sleep ahead of reserve. The same three streams overlap in S3 at 9–11. |
+
+A minimal example is reserve and sleep at phase 13. Reserve emits its
+freeze first. Sleep emits its freeze second. Moving just that sleep
+emission to phase 10 gives it the lower sequence. Reserving a consecutive
+block of IDs also fails when another chain allocates between sleep steps.
+**RETAINED** relative order and parentage against this direct jump.
+This does not require the final engine to implement three separate
+perception algorithms. An ordered handoff still needs a way to reproduce
+the original causal history, work ceiling and failure location.
+
+### S4 proposal · one pending sleep observation
+
+**Predeclared design.** Keep one immutable sample and experience reservation
+at the sleep owner from source to freeze. Only one sleep source per
+holder and instant is admitted. No later input can alter the sealed
+sample. Keep the [SEM-001H](../../src/semanticBinding/phaseOrdering.ts)
+phase boundaries and one [authenticated delivery](../formal/ASSEMBLED_SLEEP_CONTROL_CONTRACT.md).
+Let the scheduler carry only an empty marker at 11, 12, 13 and 14.
+Each marker has its own allocated identity, phase and parent. It must
+match the exact pending child once. Use the sealed observation at 14
+and emit the ordinary experience and delivery. Keep the phase-120
+consequence separate. Clear pending state on commit and rollback.
+
+A decoder must expand both the emitted child and its later input from
+the same sealed sample, reservation and actual scheduler metadata before
+publishing the trace. No synthesis from later physical truth. No early
+read by control. There is no save inside an instant. A malformed marker,
+replayed child or abandoned reservation must fail before publication.
+
+| Per sleep source | Full | S4 prediction |
+| --- | ---: | ---: |
+| Payload-bearing handoffs to phases 11, 12, 13, 14 | 4 | 0 |
+| Empty ordering markers at those phases | 0 | 4 |
+| Carrier checks at those phases | 4 | 1 at freeze, plus seal and marker checks |
+| Logical events including source, delivery and consequence | 7 | 7 |
+| Source observations / experience freezes / receipts | 1 / 1 / 1 | 1 / 1 / 1 |
+
+Charge retained sample lifetime, pending metadata, binding, lookup,
+authentication, reconstruction and all output and trace work. A reference
+to an immutable value need not copy the reading. Count distinct facts,
+without assuming four physical copies. No event, wake, draw, write or
+history reduction predicted. If the new checks and decoding consume
+the benefit, report that limit. Reopen on multiple sources, an intermediate
+consumer or writer, mutable readings, partial saves, new failure semantics
+or a different ordering contract.
+
+Use the [S3 full receipt](CHARACTER_REDUCTION_S3_FULL.json.gz) only.
+Its SHA-256 is `e5ae7b8e65796692a01fd62fd367f31610f92d1d2bfc664de5a8bd0941cd0d32`.
+All 20 listed source hashes match, with the A0 manifest and 205bd30db
+revision. Its four full executions already include the two contrasts,
+repeat and restore. Each primary arm has four sleep sources alongside
+reward and three alongside reserve. This covers simultaneous activity,
+a bias-sensitive choice, denial and a restored continuation. Keep S1–S3
+shortcuts off. Preserve MEC-001/003–005/011–019/022 and the dispositions
+of RO-C3-008/012/020/022.
+
+## S4 · One pending sleep observation · 2026-12-14
+
+**The reading can stay with its owner. Net benefit is UNRESOLVED.**
+Intermediate sleep stages needed an authenticated place in the order
+but no new interpretation of the sample. Moving the reading out of
+the queue passed the exact comparison. It did not remove a single
+event. Keep the ordering rule and avoid assuming a cheaper delivery
+path until the cost of reconstruction is known.
+
+[Comparison](../../src/test/characterSleepDelivery.test.ts) ·
+[Marker implementation and decoder](../../src/test/fixtures/sleepDelivery.ts) ·
+[Full controls](CHARACTER_REDUCTION_S3_FULL.json.gz) ·
+[Alternative receipt](CHARACTER_REDUCTION_S4.json.gz) ·
+[Isolated failure summary](CHARACTER_REDUCTION_S4_FAILURE.json.gz)
+
+### What can be reconstructed
+
+Under assembled-sleep-control/0.4, B04 has at most one authenticated
+source at an instant. Keep its immutable sample and reservation through
+freeze. The phase-11 carrier would be that sample and reservation ID.
+Each of 11–13 forwards it unchanged, so the same pair uniquely determines
+the payload at 12, 13 and 14. **DERIVED** those audit payloads from the
+sealed observation and reservation within this scope. A denied channel
+stays absent. A later anchor cannot reconstruct what was sensed.
+
+The test selected `characterlab/sleepDelivery/1` at run creation. Only
+four uncommitted queue payloads per source became empty. Bind every
+child to its actual allocation, check membership and consume it once.
+At 14 verify the sample, holder, time, observation and reservation and
+freeze under SEM-001H. Publish the receipt at 20 and apply the independent
+consequence at 120. The `sleepDeliveryDecoder/1` decoder expands each
+child and input at trace/0.2 publication from candidate data. No replay
+of a full handler, fallback, early ID assignment or saved pending sample.
+
+### What the collisions showed
+
+At 8 in both primary arms, source 105 emitted 403 for tracking and 404
+for the consequence. The subsequent marker IDs were 408, 411 and 414.
+Delivery was 417. Sleep froze before both reward carriers. At 9–11
+reserve froze first, then sleep, then reward. At 9 bias 0 produced
+sensed stress 100, capacity 800 and withholding. Bias +1 gave 110, 795
+and an applied action. At 10 the first sleep marker was 493 versus
+494 across the two arms. A fixed ID offset would already be wrong.
+Both actions at 10 were blocked despite unknown sensed burden. At 11
+both received an observation with stress absent and acted successfully.
+
+**RETAINED** identity, position, parentage and single consumption against
+a direct jump. The same observation content can belong to distinct
+occurrences. Never merge by equal values or assume consecutive IDs.
+
+### Comparison and failure controls
+
+The approved 2026-12-14 test used four new character executions. All 20
+source pins and the digest of the frozen S3 full receipt matched. Both
+S3 inputs used seed 0 through 11 with S1–S3 alternatives off. All 22
+primary checkpoints matched by SHA-256 of canonical state, outputs,
+ordered trace, decision history, presentation and native saves. Model
+and run identities, actions, privacy, stress reads and addressed draws
+matched within arm. The candidate repeated arm 1 and restored its own
+save at 9 through 10–11 exactly. Fresh setup used no markers. Restore
+authenticated the prefix with two seals and eight markers. Continuation
+used two more seals and eight markers. Exclude these runs from costs below.
+
+**Corrected before character execution.** The isolated interleaving
+control initially failed exact equality. The adapter appended the first
+sensor floor before stress decay rounding. Full records decay before
+all floors. Buffering the floor records until after stress quantization
+restored exact order. The console diff was truncated. The failure summary
+retains the assertion, initial source hashes and affected fragment.
+No character run was consumed or repeated for this correction.
+
+The corrected owner and full owner matched in isolated transactions
+with an interleaving peer, identical readings under distinct IDs and
+a no-source control. Nine faults matched rejection code, failing event
+and causal chain. Foreign ID, substituted payload, wrong parent, changed
+sequence, early delivery and duplicate consumption failed at event 110.
+Omitted freeze and late abort failed at the commit boundary after 108.
+The work ceiling failed at 114. In each case state, clock, queue,
+allocators, trace and outputs stayed unpublished and the owner closed.
+
+### Cost per primary arm
+
+Totals over 11 settled instants. Each of 8–11 has one source and the
+same marker work. At 1–7 there is none. Divide by 11 for per-instant
+rates. Paired numbers are in bias order 0 / +1. Full carrier checks
+follow the four authenticated handlers per source. Candidate counts
+come from the live switch and decoded trace.
+
+| Quantity | Full | S4 | Change |
+| --- | ---: | ---: | ---: |
+| Payload-bearing events at 11–14 | 16 | 0 | −16 |
+| Empty markers at 11–14 | 0 | 16 | +16 |
+| Sample and carrier checks at 11–14 | 16 | 4 | −12 |
+| Owner seals / sealed carrier retrievals at freeze | 0 / 0 | 4 / 4 | +4 / +4 |
+| Trace expansions for emitted children / later inputs | 0 / 0 | 16 / 16 | +16 / +16 |
+| Child bindings / consumptions across the sleep chain | 24 / 24 | 24 / 24 | 0 |
+| Sleep events / freezes / receipts / writes | 28 / 4 / 4 / 8 | 28 / 4 / 4 / 8 | 0 |
+| Sleep fields, peak and ending | 5 | 5 | 0 |
+| All state entries summed, peak and ending | 602, 64, 64 | 602, 64, 64 | 0 |
+| Events | 569 / 570 | 569 / 570 | 0 |
+| Addressed draws | 6 / 9 | 6 / 9 | 0 |
+| Mutation diffs | 169 / 175 | 169 / 175 | 0 |
+| Episodes added, removed and ending | 10, 0, 10 | 10, 0, 10 | 0 |
+| Output additions | 709 / 711 | 709 / 711 | 0 |
+| Trace contributions | 828 / 830 | 828 / 830 | 0 |
+
+**Break-even per source.** Three avoided carrier checks and any reduction
+in payload authentication must outweigh one seal, four accesses to the
+pending record, the freeze validation differences and eight expansions
+with their marker checks. The freeze retrieval is one of the four
+accesses. Keep one carrier live at a time on either path. S4 holds
+one extra temporary owner record with carrier, reservation and observation
+references until freeze. Never count each handoff as a distinct sensed
+fact. No extra persistent state. No independent process wake added or
+removed. Whole-character wakes unmeasured. No credit for shorter encoding,
+copies or wall time. A game that already passes immutable references
+may have little to gain from these markers.
+
+Reopen for a different trace requirement, new intermediate reader or
+writer, multiple sources, changed order, altered rollback or partial saves.
+No transfer to reward, person, position, reserve or social perception
+has been tested. Preserve B05/B06/B08, MEC-001/003–005/011–019/022
+and RO-C3-008/012/020/022.
+
+## C2 · Defer an isolated goal expiry · 2026-12-15
+
+[Alternative](../../src/test/fixtures/quietExpiry.ts) ·
+[Trial](../../src/test/characterQuietExpiry.test.ts) ·
+[Receipt](CHARACTER_REDUCTION_C2.json.gz)
+
+### Observation contract · C2 only
+
+Under the owner's delegation, use the two completed [S17 full controls](CHARACTER_REDUCTION_S17_FAILURE.json.gz)
+for M433 standing and pressure, seed zero. They precede S17's invalid
+detached probe. No new runs or C1 combination. Compare only the
+continuation from 40 through the simultaneous phase-140 expiry at 101.
+Keep [goal and spatial meaning/0.1-candidate](../../src/assembled/goalMeaning.ts),
+time-domain/0.1-candidate, [maintenance goal and deadline/0.1-candidate](../../src/campaign3/bodilyMaintenanceGoal.ts),
+trace/0.2 and Save132 on 0.186 at 205bd30db. Preserve MEC-005/007/009–020/022,
+P3-011, RO-C3-008/012/017/019/020/022.
+
+The archived full runs have checkpoint hashes and terminal bytes. The
+fixture builder removes the last two trace rows, puts their events back
+in the queue, reinstates the original adoptions and the prior clock.
+Require the independently recorded save, state, trace, outputs, history,
+model and run hashes and unchanged presentation **before** offering
+the recovered checkpoint. Only those authenticated earlier bytes enter
+characterlab/quietExpiry/1. No terminal data enters its decoder.
+
+Compare full Save132 bytes and hashes before and after expiry, including
+state, both views, trace order, addresses, allocators and outputs. Direct,
+repeat and restore from the reduced save during the gap. Check both goals
+at 100, twice at 101 after settlement and at 102. Reject foreign work,
+a collision, wrong order, altered identity or owner and withdrawal. No
+other scheduler changes. Ten minutes per check, 30 minutes verification,
+one receipt plus up to two failures within 5 MiB. Stop on invalid control,
+missing exposure, mismatch, cap or completion.
+
+### Result · C2 rebuilt both expiries
+
+**DERIVED status and change time. EVENT-ONLY for this isolated tail.**
+Once adopted, both immutable goals remain Open with their adoption
+time until deadline settlement. Thereafter both are Expired with the
+deadline as change time, even if first read later. The tested interval
+had no intervening work. The two original events emitted no children,
+produced no external outputs and consumed no random draws. Each wrote
+one goal and appended one trace record. Inspect the queue before
+deferral. The alternative retains the open records, removes the two
+queue entries and has no timer. The current world time is provided
+by the reader. The last settled reference clock remains 40 before
+the deadline and 101 afterward, including on a read at 102.
+
+Both histories matched the two original saves byte for byte on direct,
+repeat and restored paths. The earlier decisions and earned differences
+remained intact. The detached [outcome assessor](../../src/campaign3/goalOutcomeQualification.ts)
+saw progress toward each desired range at 100, then unavailability due
+to expiry at 101 and 102. Reading twice had no additional effect.
+The reduced packet stayed identical. All seven rejection probes per
+arm and altered-packet checks passed. A preflight type error was
+corrected by validating record types before collection.
+
+| Per arm from 40 through 101 | Full | Dormant, before observation | Full history requested |
+| --- | --- | --- | --- |
+| Scheduled character instants | 1 | 0 | 0, decode at reader |
+| Queue entries at entry | 2 | 0 | Recreate 2 for a pre-expiry save |
+| Deadline events / patches | 2 / 2 | 0 / 0 | Reconstruct two logical changes and their evidence |
+| Interval trace additions | 2 | 0 | Recreate 2 at and after expiry |
+| Additional outputs / draws / episodes | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Authoritative entries, standing / pressure | 58 / 55 | 58 / 55 | 58 / 55 |
+
+**Cost and limit.** Admission checks both queue entries and both goal
+values. The adapter inspects 15 of 368 prior trace rows per arm to find
+the original adoptions. It retains the prefix and version, uses a digest
+for restore integrity and keeps references to the two values and their
+clocks while active. Status costs one deadline comparison per goal read.
+Restore needs the prefix inspection again. Full expansion repeats that
+inspection, reconstructs both original event identities from bootstrap
+order and, after expiry, projects the two state changes and ordered trace
+rows. The digest and retained history are real dependencies. Use only
+where the avoided wake and event work outweigh these checks, reads
+and any reconstruction. Frequent full observers can lose the benefit.
+
+**RETAINED outside the guard.** Any earlier, simultaneous or later
+queue work, new input, rescheduling, replacement, withdrawal, different
+authority, missing history or new expiry consequence requires the full
+schedule under this contract. Restore it before admitting an interrupt.
+A phase-50 appraisal on the deadline cannot use a post-140 answer.
+The original owner rejects an unsettled expired concern. Preserve
+historical appraisals as recorded. Do not generalize to task deadlines,
+messages or wakes that change the world. This is an independent
+continuation experiment, with no live scheduler substitution.
+
+Zero new character starts. One 2,068-byte receipt. SHA-256
+`1e6451fada0196586c669d06fb07a483b17a36b357c2c80728431c885f6ea01c`.
+
+## C1 · Rounded recovery over a gap · 2026-12-15
+
+[Jump and decoder](../../src/test/fixtures/decayGap.ts) ·
+[Trial](../../src/test/characterDecayGap.test.ts) ·
+[Evidence](CHARACTER_REDUCTION_C1.json.gz)
+
+### Observation contract · C1 only
+
+Under delegated approval, compare characterlab/decayGap/1 and
+decayGapDecoder/1 with 0.186 at 205bd30db. Select before creation and
+restore. No earlier switches. Keep [stress/0.1](../../src/assembled/regulatoryStress.ts),
+[reward/0.1 elapsed under /0.7](../../src/assembled/rewardExperience.ts),
+[sleep/control/0.4](../../src/assembled/sleepControl.ts), delayed
+consequences and original ties-even. No profile or coupled channel.
+Preserve MEC-001/003/011–020/022, P3-011 and RO-C3-008/009/012/020/022.
+
+Use S3 relapse with seed zero, initial arousal 300, clearance 100, motor
+competence 300, zero stress bias, a neutral sleep sample at 4 and
+initial stress 118 versus 119. Baseline zero, decay 10 per thousand.
+Require a live split at 9, strict motor failure at 10 and denied stress
+at 11 before comparing the candidates. Only phase-10 stress reads use
+the alternative. Compare every save, state, trace, outputs and both
+decision views by hash through 11, including draws and learning.
+Repeat 118 and resume its own save at 2 before the first reading.
+Six starts maximum. Ten minutes per check or trajectory, 30 minutes
+verification. One receipt plus up to two failures within 5 MiB.
+Stop on invalid controls, missing exposure, mismatch, cap or completion.
+
+### Why the jump works
+
+Let x be absolute distance from baseline, r the decay in thousandths
+and k = roundEven(xr / 1000). There is no overshoot because 0 ≤ k ≤ x.
+The signed update always points toward baseline. A zero step stays
+fixed until a new input. For a positive step, the smallest integer
+distance still producing at least k is
+
+    L = ceil((1000k − 500 + (k mod 2)) / r)
+
+At the lower half tie an even k wins. An odd k needs the numerator to
+be one unit larger. Monotonicity means the next
+1 + floor((x − L) / k) updates share the same k. Cap the count by
+the remaining gap, jump by count × k and repeat only if needed.
+Each subsequent nonzero step is smaller. For a target in the swept
+interval, first contact or passage takes ceil(distance to target / k)
+ticks into this segment. Include time zero for initial equality.
+To test a strict fall below 110 use inclusive 109. Preserve side and
+test the initial predicate before asking for a crossing.
+
+**CLOSED-FORM per constant step.** The complete gap may take multiple
+segments. No lookup table, per-character index, random draw, event or
+persistent field is added. Retain clock and level on each independent
+anchor and the declared baseline and rate. A read leaves that anchor
+untouched. Never feed hidden truth through a denied or biased channel.
+
+### Result · C1 kept the inhibition boundary
+
+The 1,002,001 distance/rate pairs each passed signed symmetry and
+no-overshoot checks. For a positive decrement the last start in the
+segment retained that decrement and the next one had a smaller one.
+5,191 pairs were fixed, 37,368 had multiple moving ticks in the first
+segment and the longest moving segment was 500. These are domain
+counts, not a prediction of frequencies in play.
+
+Thirteen detached cases compared both original owners' resulting levels
+and elapsed quantization, the first crossing against reward's original
+elapsed terms, repeat and canonical stress anchor split. Two additional
+segments tested the disruption. From 118 at rate 10 a drop below 110
+was due at 9. A dose of two at 8 after elapsed recovery moved the level
+from 110 to 112 and pushed the crossing to 11. Discard the old forecast.
+On a million-tick gap from 1000 toward 0 at rate 1, the level reaches
+500 and stops. The remaining half rounds to even zero. The reference
+already stops at the fixed point, so 501 original rounds became two,
+plus one span calculation. From 967 toward 109 at rate 13, 230 rounds
+became 12 plus 11 spans. From 0 toward 7 at rate 500, three rounds
+stayed three with two extra spans. Avoid the shortcut on such gaps.
+
+In the live pair, stress at 9 was 109 versus 110. The permitted sensor
+floored this to 100 versus 110. With the maintained goal and no load,
+capacity was 800 versus 795 and the character withheld versus acted.
+At 10 the physical motor tie failed. At 11 the denied stress channel
+had no read. Both original controls qualified before the two jump runs.
+All 45 candidate checkpoints matched including repeat and a restore
+inside the gap before the first sample. The original delayed phase-52
+applications remained live. No reward writer was switched in a run.
+
+| Primary arm | Sensor ticks per read → rounds | Span calculations | Stored entries | Events / draws / mutations | Episode / output additions |
+| --- | --- | --- | --- | --- | --- |
+| 118 | 4,1,1,2 → 1,1,1,1 | 2 | 20 → 64 | 576 / 6 / 171 | 10 / 712 |
+| 119 | 4,1,1,2 → 1,1,1,1 | 2 | 20 → 64 | 577 / 9 / 177 | 10 / 714 |
+
+Per 11 settled instants plus initial save in each arm. The four reads
+are at 4, 8, 9 and 10. No history, draw, event or wake savings. The
+original applies an empty consequence at the sensor. Like S3, this
+projection omits it. Do not add S3's benefit again. The decoder still
+expands all eight audit rows per arm with their original numerators.
+Charge domain checks, one zero and remaining-gap test per moving
+segment, two integer divisions per span, the segment product and the
+optional crossing test and division. Use when omitted roundings and
+updates outweigh that work plus any demanded audit expansion.
+
+**Wake rules.** Clock passage alone creates no sample. Stop at a
+permitted sleep sensor (phase 10), a queued appraisal consequence
+(source + 1, phase 52), a reward source or action consequence, or a
+request for the relevant physical value. Same-time readers keep their
+original order. Keep denied and biased lanes, actual body effects,
+pending deliveries, deadlines and independent learning. A private
+crossing gives no permission to deliberate. Reopen for profiles,
+network inputs, changing rates, new observers or endogenous alarms.
+
+Six starts, one 35,677-byte receipt. SHA-256
+`b54d9275cf208863bf46803066c16e69383ace1754fae642aa403942200fbed1`.
+
+## S18 · One contrast from standing to expression · 2026-12-15
+
+[Switch and decoder](../../src/test/fixtures/commitmentAlignment.ts) ·
+[Comparison](../../src/test/characterAlignment.test.ts) ·
+[Receipt](CHARACTER_REDUCTION_S18.json.gz)
+
+### Observation contract · S18 only
+
+Under the 2026-12-15 delegation, select characterlab/pairAlignment/1 and
+pairAlignmentDecoder/1 before creation or restore. Run independently of
+S17 and every earlier shortcut against 0.186 at 205bd30db. Retain
+[formation/0.2](../../src/assembled/formation.ts), [task decision expression
+and identity evidence/0.1](../../src/assembled/choice.ts) and
+[identity eligibility/0.1](../../src/assembled/identityEligibility.ts)
+candidate semantics. Keep protection, pressure, attribution, learning,
+reason sources and dice. MEC-011–020/022 and RO-C3-001/009/010/015/017/020/022
+retain their dispositions.
+
+Use the same pairs, settings and endpoints as the
+[S17 contract](#observation-contract--s17-only). Reuse [E1](CHARACTER_REDUCTION_E1.json.gz)
+and [M517](ASSEMBLED_CHARACTER_M517_NEED_EVIDENCE.json) for joint and
+commitment only, and both complete full [M433 controls](CHARACTER_REDUCTION_S17_FAILURE.json.gz)
+captured before S17's detached probe failed. Authenticate the controls
+and require the original exposures before starting. Compare every settled
+save, state, trace, output and decision history hash, both decision views,
+ordered prefixes, qualification, draws, timing and consequences exactly.
+Require absence, singleton, untouched pair, learned standing and pressure.
+Repeat joint and standing and restore their own saves after 2 and 11.
+Four detached comparisons test channel presence, order, sign and stale
+bindings. Stop on invalid controls, missing exposure, mismatch, cap or
+completion. Eight starts, one serial job, ten minutes per check or
+trajectory, 30 minutes verification, one receipt and up to two failures
+within 5 MiB.
+
+### Result · S18 preserved choice and learning
+
+All 70 checkpoints matched, including both repeats and restores.
+Six two-action decisions used the shortcut. The empty opportunity at 2
+and lone action at 3 in commitment only used the full path. Replaying
+each prefix on restore reproduced its original paths before continuation.
+
+At 10, the contrast was 2195/15947 in both training conditions. At 12
+both had the same new contrast of 295/11007. The unpressured character
+brought prior standing of 98775/3572128 into that decision, producing
+opposed strengths of ±3237625/4368712544 and two addressed rounding
+draws. Pressure left the prior zero, so both adjustments disappeared.
+This preserves the small difference in choice probabilities measured
+in [S17](#result--s17-preserved-live-decisions-and-fractional-standing).
+
+Detached comparisons held the actual chosen key and authorship fixed
+and used significant, unpressured qualification. All-zero meanings
+yielded NoEligibleChannel. Equal thirds yielded an explicit zero and
+ZeroContribution. A weaker chosen action yielded −1/2. Putting the
+stronger chosen action second in the list yielded +1/2. Both nonzero
+expressions were accepted. All four rejected the previous binding.
+These are local comparisons. Every live winner occupied the first slot.
+
+### Portable work · S18 primary runs
+
+**DERIVED** for two options with complete, unique meaning keys in
+403/4. Read unadapted meanings a and b in option order. Write
+c = (a − b) / (1 + |a − b|). Swapping a and b preserves the denominator
+and negates the numerator. Use c and −c for the reports, Pc and −Pc for
+standing. Skip the product when disabled or either factor is zero.
+Only nonzero products produce standing signals. Keep the actual task
+origins, independent source labels and supporting qualifications.
+
+**RETAINED** for expression. Until the winner is known, carry c and
+one bit indicating whether either meaning was nonzero. The bit can be
+derived again if both originals are accessible. For a touched pair,
+emit the selected sign even at zero. Otherwise emit no commitment
+channel. Never infer channel presence from P, the product or the
+winning action alone. A zero prior can coexist with a choice that
+starts learning. Apply authorship, protection and eligibility afterward.
+
+| Arm | Pair uses / opportunities | Bounded alignments | Standing products |
+| --- | --- | --- | --- |
+| Joint | 2 / 2 | 5 → 2 | 4 → 0 |
+| Commitment only | 0 / 2 | 2 → 2 | 1 → 1 |
+| Standing | 2 / 2 | 6 → 2 | 4 → 1 |
+| Pressure | 2 / 2 | 6 → 2 | 4 → 0 |
+| Total | 6 / 8 | 19 → 8 | 13 → 2 |
+
+Counts include original fallback. The control count follows the original
+loops over enabled options plus one alignment per touched expression.
+Charge the pair gate and lookup of the two meanings, nonzero tests,
+six opposite alignment signs, six opposite strength signs including
+zeros, and a selection by winner key per pair. Each successful handoff
+also checks the occurrence, option set in order and meaning map in the
+copied decision. The comparison adapter retains references to the
+original inputs and decoded report for evidence. Preserve the formation
+fold, full direction reports and all expression and identity outputs.
+No persistent fields removed. No changes to wakes, random draws, events
+or history growth. Across 42 checkpoints including initial saves, the
+four primary arms retained 835 events, nine draws, 22 episode additions
+and 977 outputs. The [S17 arm table](#portable-work--s17-primary-runs)
+also applies here. No net implementation saving inferred.
+
+**Reopen** on a different meaning owner between standing and expression,
+a non-odd bound, asymmetric rounding, option replacement, or a different
+eligibility rule. Invalidate at consumption, replacement or the end of
+the instant. For three actions with meanings (1, 0, 1), the first
+alignment is zero and the second is −2/3. One sign flip fails. Keep the
+general path outside a verified pair. A different derivation could use
+the total of all meanings, with a separate comparison for each action.
+
+Eight starts, one receipt of 126,723 bytes. SHA-256
+`fdc87e5cf47416bde3012b791da20915a21fbf6eb0c579da84dd9eabf690e7a6`.
+No new reference runs. No change to accepted laws or production paths.
+
+## S17 · Four fields for a live reason · 2026-12-15
+
+[Pure calculation](../../src/test/fixtures/liveReasons.ts) ·
+[Reference adapter](../../src/test/fixtures/liveReasonBridge.ts) ·
+[Trial](../../src/test/characterLiveReasons.test.ts) ·
+[Receipt](CHARACTER_REDUCTION_S17.json.gz)
+
+### Observation contract · S17 only
+
+Under the owner's 2026-12-15 delegation, test characterlab/liveReasons/1
+and liveReasonsDecoder/1 alone against 0.186 at 205bd30db. Switch before
+creation and restore. Keep the raw 403/4 evidence, SourceCoverage,
+assembled-character-reason-sources/0.5-candidate, context, calibration,
+assembled-character-standing-rounding/0.1-candidate, arbitration rules
+and original addressed draw owner.
+
+* [M517](ASSEMBLED_CHARACTER_M517_RESULT.md) joint and commitment only,
+  seed 7. Nonsocial contacts, capacity 100, rate zero, threshold 60.
+  Through 3, compare [E1 full hashes](CHARACTER_REDUCTION_E1.json.gz)
+  and [original bytes](ASSEMBLED_CHARACTER_M517_NEED_EVIDENCE.json).
+  Require no offer versus two rolled reasons at 2, then a single
+  certain action versus a three-die contest at 377/432.
+* [M433 standing](ASSEMBLED_CHARACTER_M433_RESULT.md) and the same
+  training under pressure. Three physical tasks, seed zero, reserve
+  30/100, rate 10 and delivery 90 at 9. Capture the two missing
+  full trajectories through 101 and require the [published odds](ASSEMBLED_CHARACTER_M433_ARTIFACTS.json).
+  At 12 require opposing fractional adjustments, a positive base
+  of 1/3, two rounding draws and no such adjustment after constrained
+  training. No direct insertion of standing or identity evidence.
+
+Prequalify both pairs. Compare every settled save, state, trace, output
+and decision history hash. Match original output and trace prefixes,
+both views, all addresses, timings, outcomes, qualifications and learning
+exactly. Repeat joint and standing. Resume their own saves after 2 and
+11 respectively. Seven detached probes exercise boundary words, ties,
+sign, absent base and both mode equalities. Stop on missing exposure,
+invalid comparison, mismatch, cap or completion. Ten starts maximum
+including controls, ten minutes per trajectory and check, 30 minutes
+verification total. One result plus up to two failures under 5 MiB.
+
+### The live calculation
+
+Work from authenticated raw descriptions. Group by action, motive and
+referent. Within each role keep the signs separate. For unit evidence
+the independent portion is the fraction of a source's atoms still new
+in strongest-first order, with empty support fully independent. Bound
+the total once per role. Exclude zero bases before using modifiers.
+Apply the original activation, calibration, caps and separate truncation
+of situation and context. Keep the original order of reason identities.
+
+| One logical field | Why the calculation needs it |
+| --- | --- |
+| Key | Original 404 identity with action, motive, referent and direction. Distinct keys can support the same action. |
+| Die size d | Width of the uniform face range and the required draw span |
+| Integer shift b | Standing base plus the two separately quantized modifiers |
+| Signed residual r | Standing threshold times the difference between the upper and base adjustments. Its sign determines the direction of the extra step. |
+
+Let Q be 2³². With an addressed face F from 1 to d and word W from
+0 through Q − 1, a rolled contribution is the reason direction times
+
+**F + b + sign(r) × [W < |r|]**.
+
+A zero residual requires no word. The absolute mean needed for conflict
+is **|(d + 1)/2 + b + r/Q|**. Sum these magnitudes by action before
+taking the smaller sum. Opposition within one action cannot erase
+the importance of its separate reasons.
+
+For two actions subtract the second score from the first. Reflect each
+uniform die as necessary so the difference equals its maximum before
+rounding minus the sum of independent integers in 0…d−1, plus the net
+rounding step. The latter has at most one more possible value than the
+number of fractional reasons. Start with mass one at zero. Each fractional
+reason splits every mass between staying in place and moving by one
+in the direction of its signed effect on the difference. Use the exact
+integer weights Q − |r| and |r|. This combines the steps for probability
+only. Sample each real word independently at its original address.
+
+For a fixed step, let t be that adjusted maximum. Count twice the wins
+plus ties by adding the counts of sums ≤ t and ≤ t−1. For one, two or
+three dice without upper bounds these give 2t+1, (t+1)² and
+(t+1)(t+2)(2t+3)/6 respectively, with zero for t < 0. Enforce the
+upper bounds by inclusion and exclusion over die widths. Weight by
+step mass and normalize by twice the number of face tuples and the
+rounding denominator. Apply the original contest and authorship
+thresholds, including equality. An unopposed eligible action with a
+reason has probability one. Absence uses the original path.
+
+### How to read the comparison
+
+The pure calculation finishes the odds and five metrics from the
+raw descriptions before the adapter requests the original 407/3
+records. The latter still have to exist here for [authentication](../../src/assembled/random.ts),
+reports and [explanation](../../src/assembled/decisionView.ts). The
+adapter binds each compact field to its expanded counterpart in order.
+It passes only numeric draw outcomes to the sampler, then reconstructs
+the original transcript with the separate modifiers. The compact
+calculation never reads the reference probabilities or winner.
+All events, original draw addresses and observations remain intact.
+The reference compiler still runs once per opportunity for the
+mandatory audit output. Charge the additional compact projection on
+top of it in this test environment.
+
+### Result · S17 preserved live decisions and fractional standing
+
+**DERIVED for live scoring and sampling in this domain. RETAINED for
+the individual identity, original evidence, separate modifier channels
+and actual rolls.** All 70 checkpoints matched, including both repeats
+and both restores. Seven of eight primary decision opportunities used
+the compact path. The absence of an offer at 2 used full receiving.
+
+In joint at 2 the shared odds 1/2 led to two faces and a tie draw.
+At 3 the hunger and commitment contest gave 377/432 versus 55/432.
+Without a response, Commitment alone was certain at 3. In M433 both
+training choices had odds 55/64 at 10. The unpressured experience
+qualified. At 12 both standing thresholds were 12,722,462 in 2³²,
+with opposite signs. The first action's odds changed from 23/32
+under pressure to 53102651944423378975/73786976294838206464 with
+earned standing. The same choice won. A winner-only check would have
+missed the change. Both rounding draws and their addresses survived.
+
+The local probes kept the two different tie outcomes, equality at both
+mode thresholds, a negative Commitment, zero-base exclusion and each
+side of the strict rounding test. The initial [control and failure
+receipt](CHARACTER_REDUCTION_S17_FAILURE.json.gz) retains both fresh
+full controls and the tie checks. A detached probe had assigned negative
+direction to a Need, which its grammar forbids. Two boundary probes
+had also selected automatic resolution without rolling. Before any
+candidate starts, use a signed task base instead and require actual
+draws at threshold minus one and threshold. Only those corrected
+results count for sign and rounding. The controls and two passed ties
+were reused unchanged. An initial callback type error is recorded too.
+
+### Portable work · S17 primary runs
+
+| Arm | Reason fields offered to scoring | Distribution entries excluded from scoring | Convolution products | Joint score visits | Counting terms added |
+| --- | --- | --- | --- | --- | --- |
+| Joint | 50 → 20 | 30 | 60 → 0 | 102 → 0 | 12 |
+| Commitment | 10 → 4 | 6 | 6 → 0 | 6 → 0 | 0 |
+| Standing | 40 → 16 | 22 | 22 → 0 | 57 → 0 | 16 |
+| Pressure | 40 → 16 | 20 | 20 → 0 | 48 → 0 | 8 |
+| Total | 140 → 56 | 78 | 108 → 0 | 213 → 0 | 36 |
+
+Count one structured key as one field on both sides. Per opportunity,
+peak scoring input went from 30 to 12 fields. These are temporary inputs
+and **no change to persistent storage**. The original audit output still
+contains all 140 reason fields and 78 entries. The comparison adapter
+adds the compact records, which it binds to the audit records. It runs
+one additional projection per eligible decision, plus the domain gate,
+identity, shift and residual comparisons and an input association check.
+The additional projection repeats source grouping, ordering, support
+checks, calibration and standing calculations for those decisions.
+After validation the single-action case has no counting terms.
+The six contests require 13 per-reason means and six small counters.
+Only the learned probe at 12 needs more than one rounding weight. Two
+steps give three weights, with six weight products and accumulations.
+Exact integer widths must accommodate products of face counts and
+powers of 2³². No word-to-float conversion is permitted.
+
+| Unchanged per primary arm | Stored entries first → last | Events / trace contributions / mutations | Draws | Episodes / outputs added |
+| --- | --- | --- | --- | --- |
+| Joint, 3 instants | 18 → 36 | 137 / 208 / 36 | 3 | 4 / 167 |
+| Commitment only, 3 instants | 18 → 36 | 118 / 184 / 30 | 0 | 4 / 142 |
+| Standing, 18 checkpoints | 17 → 58 | 290 / 370 / 107 | 4 | 7 / 334 |
+| Pressure, 18 checkpoints | 17 → 55 | 290 / 370 / 104 | 2 | 7 / 334 |
+
+The receipt records per-instant paths, counts and thresholds. No extra
+scheduled wake, history or draws. Absolute process wakes unmeasured.
+Compare the avoided score work with the guards, counting terms, exact
+integer cost and projection or audit cost in the target engine. S11,
+S12 and S17 overlap. Never add their totals. The trial establishes
+sufficiency at the scoring boundary. Deferring a mandatory live report
+remains unproved. Keep full handling for nonunit weights, larger contests,
+untrusted descriptions, unsupported policies and absent reasons.
+Reopen for new vote rules, other access requirements, more simultaneous
+fractional adjustments or altered draw coupling. Preserve MEC-011–020/022
+and RO-C3-001/008/009/010/015/017/020/022.
+
+Receipt SHA-256 `b26f2b22c084efec05aae17b173fbd8814bb6da230ed59f002e467d91cf84a48`.
+
+## S16 · Remembering why a character acted · 2026-12-14
+
+[Trial](../../src/test/characterReasonHistory.test.ts) ·
+[Archive and decoder](../../src/test/fixtures/reasonHistory.ts) ·
+[Receipt](CHARACTER_REDUCTION_S16.json.gz)
+
+### Observation contract · S16 only
+
+Under the owner's delegation, compare characterlab/reasonHistory/1
+and reasonHistoryDecoder/1 separately with 0.186 at 205bd30db. This
+is a change to historical representation. No live reason, decision,
+event, trace contribution, random address or consequence may disappear.
+The archive may omit compiled 407/3 lists inside 408 contexts in the
+output and trace history. Decode before any original reader uses them.
+
+* [M517](ASSEMBLED_CHARACTER_M517_RESULT.md), joint and commitment only,
+  seed 7, nonsocial contacts, capacity 100, rate zero, threshold 60.
+  Through 3 compare [original bytes](ASSEMBLED_CHARACTER_M517_NEED_EVIDENCE.json)
+  and [E1 full checkpoints](CHARACTER_REDUCTION_E1.json.gz). Exercise
+  no offer, live dice and a shared action. Require distinct observations
+  with identical compiled Need reasons at 2 and 3.
+* [M433](ASSEMBLED_CHARACTER_M433_RESULT.md), linked and unlinked,
+  seed zero, three physical tasks, reserve 30/100, rate 10, delivery
+  90 at 9. Through 101 compare [S9 full checkpoints](CHARACTER_REDUCTION_S9.json.gz).
+  Exercise overlapping task sources and the addition of a learned
+  Value reason at 12 from a success observed at 10.
+
+Compare every reconstructed save byte for byte with its live counterpart.
+Match original settled state, output, trace, history and save hashes,
+ordered output and trace prefixes, available original terminal bytes,
+both decision views and the later reading of earlier decisions.
+Repeat joint and linked and restore from their own compact archives
+at 2 and 11. Require exact repeated archives and continuations.
+Reject changed calibration, foreign model, truncation and wrong digest.
+Stop on bad control, missing exposure, mismatch, budget or completion.
+Eight starts maximum, ten minutes per trajectory and check, 30 minutes
+total verification. One compressed result and up to two failures
+under 5 MiB.
+
+### Why the old reasons are recoverable
+
+For each settled deliberation the [producer](../../src/assembled/execution.ts)
+already records the occurrence and the complete raw input 403/4 in
+context 408. Its remaining field is the ordered list returned by
+[the pure compiler](../../src/assembled/reasons.ts). The input
+contains the original action, motive, referent, source roles, signs,
+strengths and evidence weights. These are historical observations.
+Their values do not depend on what the character now knows.
+
+The decoder receives the compact archive and the bound model's
+original dice definition. It uses the fixed 0.186 profile with
+assembled-character-reason-sources/0.5-candidate, task limit 5,
+SourceCoverage, context roles and
+assembled-character-standing-rounding/0.1-candidate. The compiler
+reconstructs grouping, overlaps, activation, exact role totals,
+relevance, die, modifiers, rounding plan, distribution and ordering.
+No state reader, clock advance, evidence acquisition, roll or winner
+enters that function. One application per distinct context suffices
+for all its historical appearances. The original calibration and
+versioned function must remain available for the lifetime of the record.
+
+Keep the compiled result for the live decision. [Arbitration](../../src/assembled/arbitration.ts)
+uses the score distribution. [The draw session](../../src/assembled/random.ts)
+authenticates the actual reason. [Decision history](../../src/assembled/decisionView.ts)
+exposes the distribution and individual roles. Store what happened,
+including original outcomes and rolls, separately from how the odds
+were calculated. Preserve the access checks in the original views.
+An internal archive is never a public explanation.
+
+### Result · S16 recovered the original reasons
+
+**DERIVED for historical 407/3 lists in the tested profile. RETAINED
+for the original evidence, calibration, separate live reasons and
+actual outcomes.** All 70 checkpoints matched, including both repeats
+and both restores from compact bytes. All four rejection checks
+passed. The original engine and accepted saves are unchanged.
+
+| What could have been lost | What survived |
+| --- | --- |
+| Different evidence yielding identical reasons | In joint at 2 and 3 the two compiled hunger records match byte for byte across time. Their supporting observation IDs differ. Reconstructing a past observation from the compiled die or today's body would lose that distinction. |
+| A newly shared action | Joint restored after 2. Both hunger reasons remained. A separate Commitment at 3 raised action one's odds from 1/2 to 377/432. With only Commitment there was no offer at 2 and certainty at 3. |
+| Same initial odds, different response to learning | Both M433 arms began at 55/64. After restoring linked at 11, Value joined the same action and task at 12, giving 379/384. Unlinked stayed at 55/64. The earlier explanation remained exact through 101. |
+| Overlapping support | At 10 each M433 arm had five source descriptions for two reasons. The decoder reproduced the full overlap calculation and exact distribution for each reason. |
+
+The switch used compact history at 19 of the 42 primary checkpoints.
+At the other 23 there were no active historical reasons to remove.
+The commitment-only archive at 3 reconstructed both the empty list
+at 2 and the single reason at 3. A different calibration, a foreign
+model, a truncated archive and a wrong integrity digest all failed
+before any continuation. The digests are consistency checks. Only
+archives from the trusted writer are in scope.
+
+### Storage and read cost
+
+Count one logical 407/3 per active reason at its original occurrence,
+even when another trace, an execution or an intent embeds the same
+context. Ten top-level fields per reason include references to nested
+records. The distribution entries and role contributions below describe
+the nested content. Do not add them to the field counts.
+
+| Primary arm | Historical reason records full → compact | Top-level fields omitted | Nested contributions / score entries | Extra compiler calls / reasons rebuilt across all checkpoint reads |
+| --- | --- | --- | --- | --- |
+| Joint | 5 → 0 | 50 | 6 / 30 | 3 / 7 |
+| Commitment only | 1 → 0 | 10 | 2 / 6 | 2 / 1 |
+| Linked | 5 → 0 | 50 | 11 / 30 | 14 / 34 |
+| Unlinked | 4 → 0 | 40 | 10 / 24 | 14 / 28 |
+| Total | 15 → 0 | 150 | 29 / 90 | 33 / 70 |
+
+One read of each final archive alone costs eight compiler calls for
+15 reasons. Repeated inspection is more expensive. The recorded 33
+calls and 70 reconstructed reasons exclude repeats and restores.
+The full representation requires zero recompilations at read time.
+
+The raw input, evidence, reports, resolution, drawn faces and decision
+occurrence remain. No persistent per-reason index. The test archive
+keeps the list slot, uses a version tag, a calibration digest and a
+full-save digest, and contains the original model identity. Charge
+those three metadata values once per archive, including full fallback.
+No claim of fewer live fields or fewer bytes in the original save.
+
+The test adapter walks both journals at write and read, checks
+eligibility, binds occurrences, checks integrity and reconstructs
+each historical appearance for the original readers. Its temporary
+table holds one entry per context for that read, including empty
+results. It expands the entire history. No random draws or events
+are required to rebuild a reason. The normal restore check still
+runs the original prefix. Its work is separate from the decoder.
+
+Prefer omission for long-lived records with infrequent reads when
+the retained inputs and original compiler are already required and
+the extra reconstruction fits the read budget. For frequently read
+decisions keep the compiled result while it is in use. No timing,
+capacity or automatic eviction rule follows from this comparison.
+Do not count a second saving if another reduction drops the same
+records. Dropping the underlying source descriptions would remove
+this decoder's inputs.
+
+| Unchanged per primary arm | Stored state entries first → last | Events / trace contributions / mutations | Draws | Episodes added / output additions |
+| --- | --- | --- | --- | --- |
+| Joint, 3 instants | 18 → 36 | 137 / 208 / 36 | 3 | 4 / 167 |
+| Commitment only, 3 instants | 18 → 36 | 118 / 184 / 30 | 0 | 4 / 142 |
+| Linked, 18 checkpoints | 17 → 59 | 292 / 373 / 108 | 0 | 7 / 336 |
+| Unlinked, 18 checkpoints | 17 → 59 | 292 / 373 / 108 | 0 | 7 / 336 |
+
+No extra scheduled wakes. Process wakes remain unmeasured. The
+receipt records per-instant counts and the compact split archives.
+Use the full form for unsupported versions. Reopen when raw history
+is shortened, a reason reader changes, the calibration or original
+compiler is unavailable, or the compiler gains a state or random
+dependency. Live fractional standing and other source families were
+outside these pairs. Keep MEC-011–020/022 and RO-C3-001/008/009/010/017/020/022.
+
+Receipt SHA-256 `dcfb4c477700666d457d3c3b4a3189ef8088e6a19016b9d490e43fc94292b5cc`.
+
+## S15 · One search for shared actions · 2026-12-14
+
+[Trial](../../src/test/characterSharedAction.test.ts) ·
+[Alternative and decoder](../../src/test/fixtures/sharedAction.ts) ·
+[Receipt](CHARACTER_REDUCTION_S15.json.gz) ·
+[M517](ASSEMBLED_CHARACTER_M517_RESULT.md) · [M433](ASSEMBLED_CHARACTER_M433_RESULT.md)
+
+### Observation contract · S15 only
+
+Under the owner's delegation, test characterlab/sharedAction/1 and
+sharedActionDecoder/1 alone on 0.186 at 205bd30db. Preserve the original
+task-cognitive-path/0.1-candidate, assembled-character-value-receiving/0.2-candidate
+and assembled-need-receiving/0.1-candidate semantics. Use the
+[E1 full runs](CHARACTER_REDUCTION_E1.json.gz) with the
+[M517 original bytes](ASSEMBLED_CHARACTER_M517_NEED_EVIDENCE.json)
+and [S9 full runs](CHARACTER_REDUCTION_S9.json.gz) as controls.
+
+* M517 joint and commitment only, seed 7. Nonsocial contacts, capacity
+  100, rate zero, threshold 60. Through 3. With no goal at 2 require
+  two hunger reasons versus no offer. At 3 require 49/60 in both,
+  the same Commitment and odds 377/432 versus certainty.
+* M433 linked and unlinked, seed zero. Three physical tasks, reserve
+  30/100, rate 10, delivery 90 at 9. Through 101. Require observed
+  success at 10 with odds 55/64, then 379/384 versus 55/64 at 12.
+  The learned reason must join the correct task and action.
+
+Match every settled save, state, output, trace and decision history
+hash. Compare ordered output and trace prefixes, both decision views
+and available terminal bytes. Require exact reason identities, dice,
+draw addresses, evidence, reports, outcomes and subsequent learning.
+Compare all Commitment nuclei across each intervention. Repeat joint
+and linked. Restore their own saves after 2 and 11 respectively.
+Stop on missing exposure, invalid control, mismatch, cap or completion.
+Eight starts maximum. Ten minutes per trajectory and check, 30 minutes
+total verification, one result plus at most two failures under 5 MiB.
+
+### Which part can be shared?
+
+[Task signals](../../src/campaign2/cognitiveTransforms.ts) already
+visit every final option and every task origin at phase 80. During
+that pass, identify the other two destinations with different rules.
+
+| Source | Matching rule | What must survive |
+| --- | --- | --- |
+| Commitment | Process each task origin of the action | Task pressure and situational response, their roles and evidence, bounded task meaning |
+| [Learned Value](../../src/assembled/valueReceiving.ts) | The action matches **and** one origin matches the configured task | One signed signal for nonzero generated strength, original linked receipt IDs |
+| [Direct Need](../../src/assembled/need.ts) | The action matches a configured response even without a task | Original option order, current selected observation and exact pressure, only if positive |
+
+The three selections are independent. A match for one never consumes
+the option. Preserve source order. Carry the Value match and up to
+two direct matches forward as temporary references. Decode at each
+original source boundary, using the then-current raw record so unrelated
+changes survive. The Need reader still checks the current selection
+when it runs. No new access to reserve, predictions or history.
+
+This works because all three readers use the **same final options**
+in [execution](../../src/assembled/execution.ts). The source chain can
+add or revise signals without replacing the options. The authenticated
+Value motive already checked the linked receipts. Require that exact
+motive, response configuration and current time, the same generated
+raw and offer occurrence IDs and matching option count. Bind once
+per deliberation and discard after use. This relies on immutable
+occurrences. IDs and length alone cannot detect an in-place replacement
+with the same count. Use full receiving for mutable inputs, untrusted
+records, legacy standing or different versions. Final formation,
+standing, overlap calculations, arbitration and identity updates run
+unchanged. No S13 or S14 adapter is installed.
+
+### Result · S15 preserved independent reasons
+
+**MERGED for routing. RETAINED for independent contributions.**
+All 70 checkpoints matched exactly. The four primary runs contributed
+42 checkpoints. Joint contributed three more on repeat and one after
+restore. Linked contributed 18 on repeat and six after restore.
+
+| Case | First decision | Next decision |
+| --- | --- | --- |
+| M517 joint | At 2 each action has one hunger die and odds 1/2. Two addressed faces. | At 3 Commitment adds another six-sided die to action one. Odds 377/432 and 55/432. |
+| M517 commitment only | Same positive pressure, no configured response, no action at 2. | The identical Commitment is the only reason at 3. Action one is certain. |
+| M433 linked | At 10 two Commitments compete. Action one has odds 55/64. Success is learned later in the instant. | At 12 the same task and action also have a Value die. Odds 379/384 and 5/384. |
+| M433 unlinked | Same success and odds at 10. | At 12 both Commitments still match the linked case exactly. Without Value the odds stay 55/64 and 9/64. |
+
+**Why keeping the strongest motive fails.** In joint at 3, the two
+independent six-sided dice on action one compete against a single
+six-sided die. With fair splitting of ties, the 216 triples have
+181 outright wins and 15 ties for action one, giving 377/432.
+Retaining one of its two identical dice would reduce the contest
+to one die each and give 1/2. That is the earlier decision's probability.
+The intervention changes the distribution even if the same action
+wins. For linked at 12, dropping the added six-sided Value die would
+leave the original eight-sided die plus one against four sides,
+giving 55/64. These are consequences of the observed dice under
+the reference rules, without an additional simulation.
+
+Detached from the live linked decision, removing task origins kept
+the action and removed its Value signal exactly as in full receiving.
+An empty option set rejected the old binding. The legacy standing
+guard rejected the shortcut. Missing and known-zero readings gave
+the same absent Need signal while retaining different assessment
+statuses. These are local boundary checks only.
+
+### Portable work · S15 primary runs
+
+| Per arm | Option visits full → shared | Task-origin visits full → shared | Direct response tests, both | Matched direct / learned references |
+| --- | --- | --- | --- | --- |
+| Joint | 12 → 4 | 2 → 1 | 6 | 4 / 0 |
+| Commitment | 3 → 1 | 2 → 1 | 0 | 0 / 0 |
+| Linked | 8 → 4 | 6 → 4 | 0 | 0 / 1 |
+| Unlinked | 8 → 4 | 6 → 4 | 0 | 0 / 0 |
+| Total | 31 → 13 | 16 → 10 | 6 | 4 / 1 |
+
+Each arm had two decision opportunities. Per opportunity with N options
+the original task and Value readers visit N each. Direct Need visits
+another N for positive pressure, even with zero configured responses.
+The alternative visits N once. Full origin visits are the task pass
+plus the Value search up to the first matching task on the target
+action. The receipt records both counts per instant. Six origin
+comparisons still happen inside the task pass. The alternative still
+compares every option with the Value target and checks its nonzero
+gate. Direct matches are collected before the current pressure gate.
+With nonempty responses and absent or zero pressure this can add
+response tests. No such combination occurred in the primary arms.
+
+Charge one version, standing and instant gate per task pass, bindings
+for the motive and response list, and two occurrence and one count
+check per subsequent reader. Keep a temporary plan with the current
+motive, responses and time, two occurrence keys, option count and at
+most three matched candidate references. Reconstruct all three raw
+outputs, including each original evidence map. The original motive
+producer still validates the support. The bound Value decoder avoids
+one more support fold and one joint magnitude check per opportunity.
+This overlaps S13. Do not sum these results across shortcuts.
+Use where avoided visits and repeated validation justify these guards,
+extra comparisons and temporary references. No absolute speed claim.
+
+| Unchanged in each arm | Stored entries first → last | Traced events / contributions / mutations | Draws | Episode / output additions |
+| --- | --- | --- | --- | --- |
+| Joint, 3 instants | 18 → 36 | 137 / 208 / 36 | 3 | 4 / 167 |
+| Commitment, 3 instants | 18 → 36 | 118 / 184 / 30 | 0 | 4 / 142 |
+| Linked, 18 checkpoints | 17 → 59 | 292 / 373 / 108 | 0 | 7 / 336 |
+| Unlinked, 18 checkpoints | 17 → 59 | 292 / 373 / 108 | 0 | 7 / 336 |
+
+No episode removals, persistent index, extra history or scheduled
+wake. Absolute process wakes unmeasured. Repeat and restore excluded
+from costs. Reopen for mutable or reordered options, changes to the
+origin rule, direct response limits, a different pressure workload,
+or multiple simultaneous secondary sources. Neither pair exercises
+all three motives on one action or a learned relief route sharing
+a task. S14's empty-input offer shortcut stays separately scoped.
+M01 and REASON retain MEC-011–020/022 and RO-C3-001/008/009/010/017/020/022.
+
+Receipt SHA-256 `cd2be955ea24f791323e4509e9e7b0e2f71dbea6cb26a5f0cbbbffac20e0e21c`.
+
+## S14 · One appraisal for two bodily responses · 2026-12-14
+
+[Trial](../../src/test/characterNeedProjection.test.ts) ·
+[Alternative and decoder](../../src/test/fixtures/needProjection.ts) ·
+[Receipt](CHARACTER_REDUCTION_S14.json.gz) ·
+[M470](ASSEMBLED_CHARACTER_M470_RESULT.md) · [M471](ASSEMBLED_CHARACTER_M471_RESULT.md)
+
+### Observation contract · S14 only
+
+Under the 2026-12-14 delegation, compare characterlab/needProjection/1
+and needProjectionDecoder/1 alone against 0.186 at 205bd30db. Original
+seed zero and nonsocial governed contacts. Reserve 10/100, rate zero,
+grid 10, threshold 60. Visible reports at 1 and 2 precede sampling at
+3 and 4. A delivery after sensing at 3 can affect the next sample.
+No direct delivery from either contact. Keep all learned history.
+
+Use M470 mixed as the common control for M471 restraint and correction.
+Require original save hashes at every instant, exact bytes at 2 and
+termination, ordered output and trace prefixes, both decision views,
+support identities, reason strengths, dice, odds, draws, consequences,
+repeat and own restore after 3. Require no sample at 1 and 2, then
+pressure 2/3 and 1/3. Restraint must leave urge 1/3 at 3 with no
+learned action. A negative report at 3 must first reduce the next
+urge from 1/6 to 1/9. Verify the guard on an existing option and on
+a different selection event. Stop on missing exposure, bad control,
+mismatch, cap or completion. Five starts maximum, 10 minutes each,
+30 minutes total verification. One compressed result plus up to two
+failures under 5 MiB.
+
+### How the two offers and their evidence follow from one reading
+
+[Relief](../../src/assembled/relief.ts) at 50 already requests
+[Need](../../src/assembled/need.ts)'s assessment of the current sample.
+The relief appraisal retains this assessment through 80. Require the
+same character, threshold, instant and immutable selection event at
+phase 20. Check sample, experience and selection are present. Never
+substitute a recalled reading or physical reserve. With one direct
+response, a distinct relief route and no incoming options, the whole
+offer set follows from two facts.
+
+| Fact at 50 | Offer at 70 | Reason at 80 if still present |
+| --- | --- | --- |
+| Positive pressure p | Direct response | p with the body observation alone |
+| Learned route eligible | Also offer that action | p times the prior mean, supported by the body observation and every prior relief report |
+
+Eligibility still requires access, positive urge, availability and
+absence of restraint. Preserve the direct-only intermediate output.
+When both are offered, compare their canonical keys to order them.
+Recheck the actual options after intervening filters in one pass.
+Emit the direct reason first and the learned reason second, even
+when candidate order is reversed. Reconstruct both intermediate and
+final records, reports and traces at the original events. No new
+learning rule or change to appraisal, compilation or arbitration.
+
+### Result · S14 preserved restraint and correction
+
+**MERGED for the two response calculations within this domain.
+RETAINED for eligibility, support and the timing of new evidence.**
+All 46 checkpoints matched (10 + 10 + 10 + 10 + 6). Mixed, restrained
+and correction all used full receiving without a sample at 1 and 2.
+All six primary sampled instants used the alternative at both events.
+
+| Arm | At 3, pressure 2/3 | At 4, pressure 1/3 |
+| --- | --- | --- |
+| Mixed | Mean 1/2, urge 1/3, learned action odds 1/3 | Urge 1/6, odds 1/2 |
+| Restrained | Same urge 1/3, only the direct action, learned odds zero | Urge 1/6, learned odds still zero |
+| Correction | Same as mixed. A negative report enters learning later this instant. | Mean 1/3, urge 1/9, odds 1/2. Four supports including the sample versus three in mixed. |
+
+The two corrections to a naive shortcut matter independently.
+A blocked action can still be wanted. Identical choice odds can also
+hide different expectations. At 4 the two routes still have four-sided
+dice in both unrestrained runs. Even a perfect match on the winner
+and its probability would miss the new evidence. Restore after 3
+preserved that evidence and its first effect at 4.
+
+### Portable work · S14 primary runs
+
+| Per arm, ten checkpoints | Mixed | Restrained | Correction |
+| --- | --- | --- | --- |
+| Pressure evaluations at relief, direct offer and direct reason | 6 → 2 | 6 → 2 | 6 → 2 |
+| Option visits to supply these reasons | 6 → 4 | 4 → 2 | 6 → 4 |
+| Active two-stage handoffs, each with two trace projections | 0 → 2 | 0 → 2 | 0 → 2 |
+| Direct and learned signals respectively, unchanged | 2 and 2 | 2 and 0 | 2 and 2 |
+| Traced events / contributions / mutation diffs, unchanged | 206 / 343 / 38 | 206 / 342 / 37 | 206 / 343 / 39 |
+| Draws / final relief receipts, unchanged | 4 / 2 | 0 / 2 | 4 / 3 |
+
+The full call counts follow from the three unconditional assessments
+with a sample. Full visits count the direct traversal plus the learned
+search through its first match or exhaustion. The receipt reconstructs
+that count from the actual final options. The alternative still checks
+candidate identities within its one traversal. Joint task appraisal,
+other readers, repeat and replay are excluded from the savings.
+
+Charge one admission check per offer. On hits this includes positive
+pressure, owner, response count, empty incoming list, distinct actions
+and a selection check. At 80 check the response binding and selection
+again. Both handoffs verify phase, instant and intermediate identity.
+Retain one temporary frame referencing the existing appraisal, selection
+event ID and configuration, one pair of action keys and responses,
+and at most one pending intermediate, final output and report.
+The adapter still constructs the reference reports and traces. No
+persistent index or separately scheduled wake. Absolute process wakes
+unmeasured. Both paths in each arm kept 13 → 24 stored entries, two
+episode additions, no removals and 287 output additions. The receipt
+records their timing. Diagnostic probes and hashes are outside the model.
+
+Use where avoiding two pressure evaluations and a second traversal
+per active instant justifies the checks and short-lived references.
+Do not add E1's saving to this one. Both avoid work at the direct
+readers. A changed selection event or nonempty incoming options
+failed admission in each isolated guard check. No live preexisting
+task origin was tested here. Use full receiving in that case, for
+absent or zero pressure, or outside the declared domain. Reopen on
+mutable evidence, a new pressure law, additional responses, different
+clock or ordering, history access or changed candidate semantics.
+Keep MEC-011–020/022 and RO-C3-001/008/009/010/015/020/022.
+
+Receipt SHA-256 `90b91392b0d7783e1c9dc0993fd85d0a898afb6135a00964994d7f5dd12dd6a3`.
+
+### Motivation milestone · what the final engine needs
+
+| Keep through the current choice | Derive on demand | Keep beyond the choice |
+| --- | --- | --- |
+| Value appraisal, current link, task and action route | Signed motive or zero. Match the task origin only for a nonzero motive. | Learned outcomes and which ones were linked, plus frozen choice evidence |
+| Current selected body sample and prior relief assessment | Direct pressure and a separately gated learned offer. Match surviving actions before emitting reasons. | Learned relief observations, their identities, and any new evidence for the next appraisal |
+
+Each tested route can use one checked appraisal through the current
+decision. No independent motivation meter is needed here. A motive
+can be transient even when its causes and its consequences persist.
+These trials ran separately. Shared actions already supported by a
+task remain the main boundary for generalizing the bodily shortcut.
+
+## S13 · Learned Value from the appraisal · 2026-12-14
+
+[Trial](../../src/test/characterValueProjection.test.ts) ·
+[Alternative and decoder](../../src/test/fixtures/valueProjection.ts) ·
+[Receipt](CHARACTER_REDUCTION_S13.json.gz) ·
+[M433](ASSEMBLED_CHARACTER_M433_RESULT.md)
+
+### Observation contract · S13 only
+
+Under the 2026-12-14 delegation, compare characterlab/valueProjection/1
+and valueProjectionDecoder/1 alone against the [S9 full runs](CHARACTER_REDUCTION_S9.json.gz)
+on 0.186 at 205bd30db. Seed zero. M433 has three nonsocial physical
+tasks, reserve 30/100, rate 10 and delivery 90 at 9. Require the same
+success report at 10 and vary its link to Value. No initial learned
+state. Require two live actions and distinct Commitment and Value on
+the same action and referent only at the linked probe at 12.
+
+Match every settled save, state, output, trace and decision history hash.
+Compare terminal bytes, ordered trace and output prefixes, both decision
+views, repeat and own restore after 11 exactly. No tolerance for timing,
+support, reports, explanation, privacy, execution or later learning.
+Require odds 55/64 initially and 55/64 versus 379/384 at 12. Stop at
+first invalid control, missing exposure, mismatch, budget or completion.
+Four starts maximum, 10 minutes each, 30 minutes total verification.
+One compressed result plus at most two failures under 5 MiB.
+
+### Why one calculation suffices
+
+[Values](../../src/assembled/values.ts) at phase 50 checks the history
+and cached preference, including observer-accessible receipt identity,
+route, task, order and strictly earlier time. The owner supplies the
+linked subset. With n linked receipts of sign +1 or −1, preference is
+their signed sum divided by n + 1. Unlinked receipts still count toward
+the eight-entry history limit. The new outcome at 140 cannot enter
+this calculation during its own instant.
+
+[Receiving](../../src/assembled/valueReceiving.ts) currently combines
+that preference, gated by the **current** link, with a second operand
+fixed at zero. The larger absolute magnitude is the gated preference,
+including for negative values. Pass that signed number and the original
+support through to the configured action. Keep the option's matching
+task origin test. With strength zero the result has no Value signals
+for any admitted set of options. Reconstruct the full nine-part motive
+at the original event for reporting and trace. The shared compiler
+still sees each original occurrence and a separate Commitment.
+
+The test adapter binds one owner result to one motive, consumed once
+at the raw signal event. Check that the report, configuration and
+support are the same objects, the appraisal is within the receiving
+clock (≤100) and the motive matches. Clear at begin, use and close.
+This requires a trusted, unchanged handoff. Use ordinary receiving
+for foreign inputs, another clock or a missing association. Retain
+all independent checks on load, owner reads and learning.
+
+### Result · S13 preserved learned Value
+
+**DERIVED for the checked 0.2 motive and signal. RETAINED for support.**
+All 60 aligned checkpoints matched (18 + 18 + 18 + 6). At 10 both
+arms had zero preference, two reasons and odds 55/64. Both observed
+the same success. At 12 the current link was on for both. Only the
+previously linked arm added a third reason with strength 1/2, raising
+the odds to 379/384. Repeat and restore kept that distinction.
+
+Five isolated comparisons used the live receiving input. One positive
+receipt and four positive plus one negative both give 1/2. Their
+reason evidence differed, exactly as in full receiving. A negative
+receipt produced −1/2. Turning off the current link suppressed a positive
+prior. A copied support list took full receiving. These are local
+boundary checks, with no claim about subsequent choices in those cases.
+
+| Work per primary arm, 18 checkpoints each | Linked full → alternative | Unlinked full → alternative |
+| --- | --- | --- |
+| Owner appraisals and learned receipts | 2 and 1 unchanged | 2 and 1 unchanged |
+| Receiving preference folds including empty support | 5 → 0 | 4 → 0 |
+| Linked receipt contributions to those folds | 3 → 0 | 0 → 0 |
+| Joint magnitude selections | 4 → 0 | 4 → 0 |
+| Options visited to produce Value | 4 → 2 | 4 → 0 |
+| Bound handoffs and decoded motive reports | 0 → 2 each | 0 → 2 each |
+| Emitted Value signals | 1 → 1 | 0 → 0 |
+
+The original checks support at motive and raw, plus one valuesState
+fold for nonempty support. Per use charge a current-owner check, three
+identity checks, one time bound, one motive match, a link gate and a
+nonzero gate. One temporary owner token then one live projection with
+configuration, task, action, strength, report and support references
+plus its decoded motive. No persistent index. Prefer this where saved
+folds, magnitude selections and option visits justify the guards and
+temporary handoff. The report still costs one construction per use.
+
+Both implementations in each primary arm retained 17 → 59 stored
+entries, 292 traced events, 373 trace contributions, 108 mutation
+diffs, zero draws, seven episode additions and 336 output additions.
+No new scheduled wake. Absolute process wakes unmeasured. Per-instant
+counts in the receipt. Reopen for another prior or blend, mutable
+handoffs, different timing, support semantics, route or access changes.
+Preserve MEC-011–020/022 and RO-C3-001/008/009/010/017/020/022.
+
+Receipt SHA-256 `76a52e74c114c8ab2f891b864adc93c06f812b7adb11c5253eee409d84ec84c5`.
+
+## S12 · Certain choices · 2026-12-14
+
+**DERIVED within the [tested domain](#result--s12-preserved-withholding-and-learning).**
+If a single action is eligible and has a reason,
+it wins regardless of its score. If two actions are eligible but
+only one has a reason, its rival scores zero. The supported action
+wins with certainty only when every possible score is positive.
+A tie at zero matters. Neither case is the same as having no motive.
+
+### Observation contract · S12 only
+
+Under the owner's 2026-12-14 delegation, test an independent switch
+before convolution. Require current 403/4, one authenticated 407/3,
+one or two distinct eligible candidates, one matching owner,
+ordinary valid thresholds and the original validated distribution.
+Restrict to fixed modifiers. For two options require strictly positive
+support. Otherwise call the original arbitration. No S11 stacking.
+On the admitted path the winning probability and margin are one,
+contest zero, and conflict mass, stake and authorship zero. With no
+runner-up the reference defines conflict as zero. With an unsupported
+rival its reason mass is zero. A positive roll threshold forces Auto.
+Emit the exact ordered decision and retain all reasons and effects.
+
+Use the [M479 full pair](ASSEMBLED_CHARACTER_M479_EVIDENCE.json),
+[original setup](../../src/test/assembledCostlyRewardFinal.test.ts)
+and 0.186 receiver, main-0-final versus noLoad-0. Body 10, rate 0,
+workspace 6, rest at 10 and 14, passive person evidence at 1–3,
+social A and nonsocial withholding B. Seed 0, original permissions,
+timed coupling, inputs, whole calendar through 101 and exhaustion.
+Require both controls before starts. At 4–7 two candidates must have
+one positive supported action. At 9–16 noLoad must withhold throughout.
+In main require withholding at 9–10 and 15–16 around four full-path
+choices of A at 11–14, keeping probability 377/432 then 73/96 and
+the harm estimate moving from 1/4 through 2/5, 1/2, 4/7 to 5/8.
+NoLoad stays at 1/4. Require the exact choice, action and learned
+consequences including later protection. No live draws expected.
+
+First compare two detached controls on the original two-option
+six-sided case at 4. With the sole die shifted by −1 it can tie
+zero. With −3 it can also lose. Require full fallback, probabilities
+11/12 and 7/12, identical 409 records and draw requests. No synthetic
+operand enters a run. Preserve original eligibility, threshold, tie,
+privacy, learning and actual/perceived distinctions with zero tolerance.
+
+Align all settlement clocks and exhaustion flags with the archive.
+Require every whole-save SHA-256, direct main saves at 8, 11, 16,
+terminal bytes in both arms, original probe decisions, outputs,
+trace, history and player views at terminal. Verify repeat and restore
+against uninterrupted main, including prefix work on restore from
+its own save at 8. Pin fixtures, production, execution paths, version,
+decoder, model, run, seed and inputs. Record work per instant including
+dispatch and support validation, fields, events, wakes, draws and
+history. Four starts maximum under [the card](CURRENT.md). Stop at
+mismatch, missing exposure, invalid control, cap or completion.
+Reopen on changed support, eligibility, scoring, agency, reader or cost.
+
+### Result · S12 preserved withholding and learning
+
+**DERIVED for the tested certain choices.** The [guard and decoder](../../src/test/fixtures/certainChoice.ts)
+return a full decision with original candidate order, zero conflict
+and no draws. The [comparison](../../src/test/characterCertainChoice.test.ts)
+uses [one receipt](CHARACTER_REDUCTION_S12.json.gz). S11 was off.
+
+| Instant | Main | No load | What would break |
+| --- | --- | --- | --- |
+| 4–7 | A wins outright | A wins outright | The second option is still eligible and must retain a probability of zero. |
+| 9–10 | Withhold | Withhold | B is a deliberate choice with its own execution record. |
+| 11–14 | Repeat A four times | Withhold four times | An automatic winner can still have nonzero conflict and authorship. Keep the competing reasons. |
+| 15–16 | Withhold with harm 5/8 | Withhold with harm 1/4 | Identical later actions can hide different histories. |
+
+At 11–12 the full calculation assigned A probability 377/432.
+At 13–14 this fell to 73/96. Although A won all four times, each
+harm sample changed the estimate, from 1/4 to 2/5, 1/2, 4/7 and 5/8.
+The later protective response retained that evidence. The two shifted
+controls at 4 both took the full path. With scores 0…5 against zero,
+a shared tie gives 11/12. With −2…3 the chance falls to 7/12.
+Removing the unsupported option would give one in both cases.
+
+Both primary arms and the repeat matched all 33 settlements each.
+Restore from main's own save at 8 matched the remaining 25, giving
+**124 settled checkpoints plus four exhaustion checks** in four starts.
+All original save fingerprints matched. Main at 8, 11 and 16, probe
+decisions, terminal saves, final trace, outputs, decision history and
+player presentation matched directly. The comparison also matched
+control, protection and harm sample fingerprints at every probe.
+The two detached cases matched the original records and draw requests.
+Neither primary exposed a live score tie, stochastic resolution,
+private evidence intervention or fractional standing.
+
+**Work across 66 primary settlements.** Each arm made twelve
+arbitration calls, at 4–7 and 9–16. Other instants added no score
+work. Counts follow the recorded paths and contiguous supports.
+The four main conflicts used the full path.
+
+| Operation | Main | No load | Total | Change per settlement |
+| --- | ---: | ---: | ---: | ---: |
+| Convolution products | 248 → 196 | 72 → 0 | 320 → 196 | −124/66 |
+| Joint scores visited | 360 → 308 | 72 → 0 | 432 → 308 | −124/66 |
+| Terms for reason means | 128 → 76 | 72 → 0 | 200 → 76 | −124/66 |
+| Dispatches | 0 → 12 | 0 → 12 | 0 → 24 | +24/66 |
+| Strict positivity checks | 0 → 24 | 0 → 24 | 0 → 48 | +48/66 |
+
+On the shortcut both methods still validate 124 score entries across
+the two arms. Keep one distribution reader, up to two candidate keys,
+owner and threshold checks, ordering and the exact output. The new
+path needs no temporary option score maps. The four fallback calls
+still pay the guard. The trade depends on eligible calls saving more
+than dispatch and the positivity scan. No net or population estimate.
+
+| Both paths | Stored entries, initial → peak and end | Events | Trace contributions | Mutation diffs | Draws | Episodes added / removed | Outputs added |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Main | 20 → 66 | 952 | 1,402 | 275 | 0 | 15 / 4 | 1,180 |
+| No load | 20 → 66 | 948 | 1,394 | 239 | 0 | 15 / 4 | 1,168 |
+
+No new fields, events, wakes or history. Absolute process wakes remain
+unmeasured. Repeat incurred the main work again. Restore replayed
+four certain choices before continuing. That prefix contained 352
+events, 510 contributions, 122 mutation diffs, seven added episodes
+and 450 outputs. It did not duplicate history. Reopen under the
+contract triggers above. No changes to the reference or obligations.
+
+### Decision milestone · where the full calculation is still needed
+
+For a port, preserve the distinction between **no choice**, **explicit
+withholding** and **an action that wins automatically despite real
+opposition**. The third can have nonzero conflict and implications
+for identity. The decision mode alone cannot justify a shortcut.
+
+| Situation in the 12-save inspection | Decisions | Evidence for a port |
+| --- | ---: | --- |
+| No eligible candidate | 9 | Preserve the existing absence result. Keep no active reason separate. |
+| A single action with one active reason | 12 | S12 exercised all 12 in M479. |
+| Two actions, one strictly positive reason versus zero | 8 | S12 exercised all eight in M479. |
+| Two supported actions with one die each | 16 | S11 exercised seven in M470 and M433. |
+| Two supported actions with two dice versus one | 5 | S11 exercised one in M433. |
+
+This accounts for the four shapes among 41 actual choices. **28 choices
+used a shortcut in live comparisons** across the two independent
+tests. The remaining 13 resemble the tested shapes. They have no
+individual pass from this work. Nine earlier absence results were
+outside the 41. No combined candidate, population estimate or general
+acceptance follows.
+
+Keep full arbitration for fractional standing, unsupported score
+distributions, extra candidates, larger dice pools and any case
+outside the selected guard. Keep the addressed draw mechanism, the
+player visibility rule, per-reason explanations, identity credit,
+interventions and learning. The next integration decision is whether
+to test the independent calculations together under the plan's
+combined comparison rule. No combined run has started.
+
+## S11 · Decision probabilities · 2026-12-14
+
+**DERIVED for the [tested choices](#result--s11-preserved-decision-probabilities).**
+This calculation concerns M05. The investigation below used only
+original records. The result separates measured work from projections.
+
+### Which distributions does the character need?
+
+The [compiler](../../src/assembled/reasons.ts) stores the distribution
+of each reason in field 7 of record 407. The [history view](../../src/assembled/decisionView.ts)
+copies it into the explanation of a decision. Keep it and its underlying
+cause, evidence, direction, calibration and modifiers. The current
+save, trace and random session also bind the actual reason context.
+
+[Arbitration](../../src/assembled/arbitration.ts) separately builds a
+score distribution for each option by adding its reasons. Even one
+reason gets convolved with a certain zero. [Analysis](../../src/assembled/configurationMath.ts)
+then visits every combination of option scores, splitting probability
+evenly among the highest scorers. These **option distributions and
+joint scores** are temporary. Only their consequences enter decision
+409. The proposed shortcut starts before the first convolution.
+
+The character needs more than odds. For each option keep the sum of
+the absolute expected contributions of its individual reasons.
+Opposing reasons can cancel in the score and still matter to conflict.
+Rank by exact probability with the original key ordering for ties.
+The gap between the two leaders is margin. Contest is one minus margin.
+Conflict mass is the lesser of their two reason masses. Stake is
+conflict mass divided by one plus conflict mass. Authorship potential
+is contest times stake. [Identity qualification](../../src/assembled/identityEligibility.ts)
+uses this weight when crediting experience.
+
+Below the roll threshold, Auto takes the analytical leader. Otherwise
+authorship at or above the player threshold gives PlayerFacingRoll.
+The remaining cases use QuietRoll. Preserve both equality boundaries.
+The [random session](../../src/assembled/random.ts) still supplies
+each actual face and any necessary tie draw. The player sees only
+PlayerFacingRoll details. Drawing a winner from the marginal odds
+would lose the evidence of how that choice happened.
+
+### What the original runs expose
+
+Verified 12 full terminal saves against their recorded SHA-256 values.
+Read each decision's candidates, nuclei, support, results and draw
+records. Source cases are [S6 A/B](CHARACTER_REDUCTION_S6.json.gz),
+[M470 mixed and reliable](ASSEMBLED_CHARACTER_M470_EVIDENCE.json),
+[M471 correction](ASSEMBLED_CHARACTER_M471_EVIDENCE.json),
+[M479 main and noLoad, seed 0](ASSEMBLED_CHARACTER_M479_EVIDENCE.json),
+[the three S9 controls](CHARACTER_REDUCTION_S9.json.gz) and
+[both S10 controls](CHARACTER_REDUCTION_S10.json.gz).
+
+| Actual reasons per action | Decisions | Reason score entries | Convolution products | Joint scores enumerated |
+| --- | ---: | ---: | ---: | ---: |
+| No candidate | 9 | 0 | 0 | 0 |
+| One action, one reason | 12 | 76 | 76 | 76 |
+| Two actions, one reason versus none | 8 | 48 | 48 | 48 |
+| Two actions, one reason each | 16 | 168 | 168 | 428 |
+| Two actions, two reasons versus one | 5 | 94 | 256 | 360 |
+| Total | 50 | 386 | 548 | 912 |
+
+Each observed die had consecutive integer scores of equal probability.
+For each convolution count the product of the two support lengths,
+starting with one score at zero. The resulting length is their sum
+minus one. The final joint count is the product across options. These
+are counts of reference operations from the saved operands. No
+population rate follows. The 41 choices include 30 Auto, five Quiet
+and six PlayerFacing, with 22 face draws, no actual tie draws and no
+standing rounding draws. Equal odds alone do not exercise a tied roll.
+
+**Equal odds can hide different decisions.** M470 mixed and S9 giftGone
+both give the first action 1/3 at 3. In mixed the score ranges are
+1…4 and 1…6. In giftGone they are −1…2 and −1…4. Shifting both
+ranges preserves the odds but changes conflict mass from 5/2 to 1/2
+and authorship from 10/21 to 2/9. [M437](ASSEMBLED_CHARACTER_M437_RESULT.md)
+goes further. At exactly 1/2 odds, authorship of 1/3 versus 5/7
+separates Quiet from PlayerFacing with the same faces and winner.
+
+### Count wins without listing scores
+
+For an unrounded die of size d with fixed modifier m and direction s,
+take the ordered endpoints of s(1 + m) and s(d + m). Here m includes
+standing, situation and context. The mean is the midpoint. Add the
+absolute midpoint to the option's reason mass **before** combining
+reasons. Keep each die's width. A sum of dice is generally nonuniform.
+
+For actions A and B let M be the maximum possible score of A minus
+the minimum possible score of B. With k independent dice across the
+two options, the actual difference has the form M − Σxᵢ. Each xᵢ is
+uniform on 0 through dᵢ − 1. For A count down from each maximum.
+For B count up from each minimum. This also handles negative directions.
+
+Let F(t) count assignments with Σxᵢ ≤ t. Strict wins number F(M − 1)
+and ties number F(M) − F(M − 1). Thus
+
+**P(A) = [F(M) + F(M − 1)] / [2 × ∏dᵢ]**, with P(B) = 1 − P(A).
+
+For example, an unmodified four-sided die beats a six-sided die in
+six of the 24 face pairs and ties in four. Its probability is
+(6 + 4/2)/24 = 1/3. The actual tie still takes a separate draw.
+
+A nonnegative sum at most t has C(t + k, k) assignments before the
+upper bounds. Exclude assignments exceeding each die's limit by
+shifting that variable down by its width. Add back intersections
+of even order and subtract those of odd order. For each subset J of
+dice use t = M − Σ(dᵢ for i in J). Count equal-sized dice separately.
+The contribution to the numerator is zero for t < 0. Otherwise use
+the following sum of adjacent binomial counts, with the subset sign.
+
+| Total dice | Contribution before sign | Maximum terms per decision |
+| --- | --- | ---: |
+| 1 | 2t + 1 | 2 |
+| 2 | (t + 1)² | 4 |
+| 3 | (t + 1)(t + 2)(2t + 3)/6 | 8 |
+
+Use exact integers throughout. An eligible action without a reason
+scores a fixed zero. A lone eligible action with an active reason
+wins with certainty and has zero conflict. Preserve the separate
+no-candidate and no-active-reason results, and explicit withholding.
+These simpler shapes stay on the reference path in the proposed pilot.
+
+A fractional standing plan mixes adjacent shifts. A single uniform
+interval cannot stand in for that mixture. Keep [standing rounding](../../src/assembled/standingRounding.ts),
+its addressed draw and all unsupported shapes on the full path.
+Keep the original validation of keys, probabilities and thresholds.
+A range guard must authenticate uniform mass, consecutive scores,
+direction and modifiers, including for a shifted die that crosses zero.
+
+### Approved observation contract · S11 only
+
+**Two pairs, six new starts maximum, no fresh controls.** Target
+exactly two distinct actions, each with a reason, and two or three
+active dice in total. Require current authenticated 403/4 and 407/3
+records, fixed modifiers, zero standing thresholds and independent
+fair dice. Limit the pilot to the observed positive directions.
+Dispatch before convolution at [arbitrationOutput](../../src/assembled/arbitration.ts).
+Other inputs use the original function, including unopposed cases.
+No stacking with S6–10. Keep the full reason distributions. Log which
+calculation and decoder ran, every fallback, work counters and traces.
+A shortcut that first calculates the full answer fails the cost gate.
+
+Use the original 0.186 models, body, actors, permissions, ordered
+inputs, timed coupling where present, all-zero seeds and calendars
+through 101. Pin reference 205bd30db, code, receipts, calibration, RNG,
+models and run identities before execution. Require these live contrasts
+in the archived controls before any alternative and in each candidate.
+
+| Pair and risk | Required decisions |
+| --- | --- |
+| [M470 mixed / reliable](ASSEMBLED_CHARACTER_M470_RESULT.md) via [S8's controls](../../src/test/characterNeedPair.test.ts). Learned versus direct relief tests an odds change and which rolls the player sees. | At 3 the first action has probability 1/3 versus 1/2, authorship 10/21 versus 7/9, Quiet versus PlayerFacing. At 4 both give 1/2, authorship 5/7 and PlayerFacing. Two actual reason faces per decision. Keep no-candidate results at 1 and 2. |
+| [M433 unlinked / linked](ASSEMBLED_CHARACTER_M433_RESULT.md) via the two [S9 full controls](CHARACTER_REDUCTION_S9.json.gz). A learned Value joins Commitment on one action. | At 10 both give 55/64. At 12 require 55/64 versus 379/384 and authorship 45/224 versus 25/1344. Two dice versus three across the arms at 12. All Auto, no draws. Preserve the receipt and distinct reasons. |
+
+**Projected work for the four primaries.** Eight qualifying decisions
+across 52 settlements. The reference reads 92 reason score entries,
+makes 134 convolution products, evaluates 92 score terms for means
+and visits 240 joint scores. The proposed calculation visits zero
+joint scores and makes zero convolution products on that route.
+Charge up to 36 subset terms, 17 midpoints, exact arithmetic, decoding,
+all 92 support entries for validation, dispatch on all 12 resolutions
+and the unchanged cost of the eight face draws. Keep the full path's
+eligibility, ranking, mode, face and tie semantics. Report both paths
+by arm and instant, including scratch storage, stored fields, events,
+wakes, draws and history growth. Separate setup, replay and fallbacks.
+The proposal affects temporary work only. A net benefit depends on
+avoided work exceeding the guards, arithmetic and reconstruction.
+
+**Exact comparison.** Align initial and settled checkpoints by clock
+and events by actor, stage, occurrence and order. Compare complete
+saves by original SHA-256 at every checkpoint and directly wherever
+archived bytes exist, including all terminals and M470 at 2. Require
+exact output and trace prefixes, history and player presentation from
+the original terminal records. Match M433 state hashes too. M470
+intermediate state is covered by its whole-save pin. Require exact
+resolution 409 including candidates, ordering, probabilities, margin,
+contest, conflict, stake, authorship, mode, reason contributions, tie,
+RNG addresses and winner, and the ensuing intent and execution.
+Zero tolerance for time, eligibility, expression, affect, reports,
+speech or silence, disclosure, private evidence, actual/perceived
+state, identity, intervention effects or learning. No dropped events.
+Record channels absent from these runs.
+
+Before starts use at most eight detached checks against the original
+arbitration on captured operands. Cover a tied score with both tie
+outcomes, each mode threshold at equality, a common negative shift
+crossing zero, fractional standing fallback, a third option and an
+unopposed action. Check exact records and requested draws, including
+player visibility on ties. Keep detached operands out of character
+runs. No reference answer, seed search or calibration tuning.
+
+Four primary alternatives, one mixed repeat and one mixed restore
+from its own save after 3. Check replay separately, then compare all
+later saves and channels directly to uninterrupted mixed. Keep the
+original reference continuation evidence. Stop on first mismatch,
+missing exposure, invalid control, cap or completion. Reopen for new
+score laws, dependence, calibration, support grammar, RNG, consumers
+or a change in the cost trade. Owner approved 2026-12-14.
+
+### Result · S11 preserved decision probabilities
+
+**DERIVED within the approved domain.** The [counter and decoder](../../src/test/fixtures/decisionCounts.ts)
+used the score ranges directly before convolution. [The test](../../src/test/characterDecisionCounts.test.ts)
+and [receipt](CHARACTER_REDUCTION_S11.json.gz) bind the calculation
+to the actual 409 resolution. Original per-reason distributions and
+their explanations remain. No other reduction ran.
+
+All four archived controls met the declared contrasts. Every active
+decision used the counter. All four no-candidate results went to the
+original arbitration. At 3 mixed relief still gave 1/3 and a private
+roll while reliable gave 1/2 and a player-facing roll. At 4 both
+gave 1/2 with authorship 5/7. Linking the successful performance
+raised the first action's probability at 12 from 55/64 to 379/384.
+Its two supporting reasons remained distinct. All Auto decisions
+consumed zero draws.
+
+All **72 checkpoints** matched as specified above. Four primaries
+gave 56 points including initial saves. Mixed repeat added ten,
+then restore from the alternative's save at 3 matched the six later
+settlements. Six starts. Whole-save fingerprints matched at every
+point. Available save bytes, outputs, trace, history and player views
+matched directly. The eight detached comparisons passed. Both tied
+outcomes reached the player with distinct winners. Roll equality was
+Quiet and player equality was PlayerFacing. The negative shift passed.
+Fractional standing, three options and unopposed action used the full
+path. Live trajectories exposed neither actual ties nor standing draws.
+This did not test denial, speech or an affect intervention.
+
+**Work per primary arm.** Each arrow shows full → alternative. The
+two columns at right charge the replacement. The receipt gives work
+by instant. Only 3 and 4 in M470 and 10 and 12 in M433 contributed
+score work. The alternative checked every original reason score entry.
+
+| Arm | Settlements | Convolution products | Joint scores | Mean terms → midpoints | Subset terms (nonzero) | Support checks |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Mixed | 9 | 18 → 0 | 40 → 0 | 18 → 4 | 8 (2) | 18 |
+| Reliable | 9 | 20 → 0 | 52 → 0 | 20 → 4 | 8 (2) | 20 |
+| Unlinked | 17 | 24 → 0 | 64 → 0 | 24 → 4 | 8 (6) | 24 |
+| Linked | 17 | 72 → 0 | 84 → 0 | 30 → 5 | 12 (10) | 30 |
+| Total | 52 | 134 → 0 | 240 → 0 | 92 → 17 | 36 (20) | 92 |
+
+Per settlement this removes 134/52 convolution products and 240/52
+joint visits. Charge 12 dispatches, 36/52 subset terms per settlement,
+17/52 midpoints, exact rational construction, support and key checks,
+score reconstruction and draws. At linked 12 the largest option
+contained 13 score entries. The counter instead holds up to three
+die descriptions, two masses, two actual scores and a temporary
+support mask. Use where the removed operations outweigh validation,
+counting and fallback. No net cost across unlike units is inferred.
+
+| Both paths, per run | Stored entries, initial → peak and end | Events | Trace contributions | Mutation diffs | Face draws | Episodes added | Outputs added |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Either M470 arm | 13 → 24 | 206 | 343 | 38 | 4 | 2 | 287 |
+| Either M433 arm | 17 → 59 | 292 | 373 | 108 | 0 | 7 | 336 |
+
+No other draws or episodes removed. No new persistent fields, events,
+wakes or history. Absolute process wakes remain unmeasured. Mixed
+repeat incurred the same work. Restore replayed two empty resolutions
+and one count before continuation. The prefix through 3 contained
+134 events, 234 trace contributions, 24 mutation diffs, two
+faces, one episode and 197 outputs. No duplicated history. Reopen
+under the contract triggers above. Reference and obligations unchanged.
+
+## S10 · Repeated sources · 2026-12-14
+
+**DERIVED in the [tested domain](#result--s10-preserved-shared-evidence).**
+The calculation below is limited to unit weights. The S9 experiment
+keeps its original fallback. S10 addresses M04 separately.
+
+### What a repeated reason needs
+
+A character may hear two reports and then receive a summary citing
+both. Counting the summary as a third independent cause double counts
+the evidence. Comparing it only to the most similar earlier report
+still misses the other half. In [M432](ASSEMBLED_CHARACTER_M432_RESULT.md)
+the combined source contributed zero. PairwiseOnly gave it 1/8,
+moving the bounded base from 121/181 to 257/377 with identical odds.
+Even comparing the entire probability distribution misses that error.
+
+The [0.3 SourceCoverage law](../formal/ASSEMBLED_CHARACTER_REASON_SOURCES_CONTRACT.md)
+uses the maximum prior weight of each **complete evidence key**.
+In [the reference compiler](../../src/assembled/reasons.ts), contributions
+are partitioned by candidate including actor, motive, referent, role
+and sign. Within each partition, take descending absolute strength,
+breaking ties by canonical description identity. For the next basis B,
+only keys in B contribute to either sum. Earlier keys absent from B
+have zero intersection and do not enter the denominator.
+
+If all weights in this partition are one, each prior maximum is zero
+or one. A set S of previously seen keys therefore suffices. For each
+nonempty basis of size n, count h keys already in S. Coverage is h/n.
+The signed contribution is raw strength times (n − h)/n. With no hits
+use the raw strength. With all keys covered use zero. Empty support
+has coverage zero and preserves strength. Emit the exact fractions
+and original support, including fully covered rows. Mark all keys seen
+before the next row. The first row needs no membership query and the
+last needs no writes. Discard S between partitions.
+
+Keep signed summation and bound once per role. Zero base, direction,
+thresholds, dice, rounding, order, provenance and distribution still
+use the general rules. A repeat can produce eight sides. S9's cutoff
+shortcut does not apply. Retain the weighted rule if a weight differs
+from one. In [M86's weighted case](../../src/test/assembledReasonEvidence.test.ts)
+the last basis has weights 1, 1, 2. The first two keys are covered.
+The third carries half the mass, so the contribution from strength
+1/4 is 1/8. Counting keys would yield 1/12. Opposite signs start
+separate sets, even for the same key. Preserve M432's cancellation,
+permission and hidden-truth controls. Historical Jaccard uses another
+denominator and stays on its own path.
+
+### What the original decisions show
+
+Checked all four terminal saves against their SHA-256 values. Joined
+409 decisions to compilation reports in output order, linked coverage
+rows to raw descriptions and bases, and matched active 404 keys to the
+consumed 407 nuclei. Counts below cover only repeated role/sign
+partitions. Every one was an active positive Commitment base with
+unit weights and zero overlap. The two M433 arms are the full controls
+from [S9](CHARACTER_REDUCTION_S9.json.gz). The other two are the
+[seed 0 M479 saves](ASSEMBLED_CHARACTER_M479_EVIDENCE.json).
+
+| Full arm | Decisions | Repeated partitions | Rows | Current keys visited across rows | Full union visits | Set queries proposed | Set insertions proposed |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| M433 unlinked | 2 | 2 | 6 | 8 | 14 | 6 | 4 |
+| M433 linked | 2 | 2 | 6 | 8 | 14 | 6 | 4 |
+| M479 main-0-final | 12 | 8 | 16 | 62 | 78 | 46 | 16 |
+| M479 noLoad-0 | 12 | 8 | 16 | 48 | 64 | 32 | 16 |
+| Total | 28 | 20 | 44 | 126 | 170 | 90 | 40 |
+
+M433 at 10 and 12 orders the readings 3/4 and 2/3 before the
+primary 3/5. Their bases contain 1, 1 and 2 entries. In M479 at 9–16
+the primary has two entries and protection has four to eight. At 12
+and 13 in main, protection rises from 2/5 to 1/2. Keep the six to
+eight side transition. All other instants contribute zero to this
+table. These selected decisions cannot establish a frequency in play.
+
+**Projected work only.** The reference visits 170 union keys for
+intersection and union, sums 126 current weights for denominators,
+updates 126 prior maxima and divides 44 times for overlap. The set
+would test 126 unit weights during existing validation, query 90 keys,
+insert 40 before later rows and need zero partial fractions here.
+Peak per repeated partition would fall from ten key/weight pairs to
+two keys in M479, and from four pairs to two keys in M433. Original
+bases remain available for reports. Charge dispatch, key equality,
+hit counts, reconstruction and any validation repeated on fallback.
+Use only where avoided weighted work exceeds those costs. No change
+proposed to stored character fields, draws, events, wakes or history.
+No net cost or capacity claim.
+
+### Approved observation contract · S10 only
+
+**One pair, six starts maximum.** Use the [M432 receiver](../../src/test/assembledReasonFinalReplay.test.ts)
+on 0.186 with the original [three physical sources](../../src/test/fixtures/assembledReasonEvidence.ts).
+Three nonsocial tasks, body 30/100, rate 10, delivery 90 at 9, seed 0,
+both readings permitted and equal to one at 10, entire calendar to
+101. The new arm changes only the second descriptor's required channel
+from {2} to {1} in the model declaration. Keep its label and gain.
+The combined source still reads both. The [ordinary producer](../../src/assembled/reasonEvidence.ts)
+must create the evidence, including both frozen samples. Model and
+run identity may differ between arms. Match each to its own control.
+
+| First action at 10, predictions | A · original channels | B · shared channel |
+| --- | ---: | ---: |
+| Effective reading1, reading2, primary, combined in order | 3/4, 2/3, 3/5, 0 | 3/4, 0, 3/5, 1/8 |
+| Combined coverage | 1 | 1/2 |
+| Raw total | 121/60 | 59/40 |
+| Bounded base | 121/181 | 59/99 |
+| Sides | 8 | 6 |
+
+Run both arms through the reference compiler first. Stop unless the declared sources,
+support change, unchanged strengths, both bounded bases and dice reach
+actual decisions, with 55/64 for A's first action and different odds
+in B. Require actual use of the set on both repeated bases in the
+alternatives. Compare the reports even if winners agree. No tuning.
+
+Use two fresh full starts because M432 has no per-instant archive
+for A and B is new. Two alternatives, repeat B and restore B from
+its own alternative save at 9. Reuse [M432's full repeat and restore](ASSEMBLED_CHARACTER_M432_RESULT.md)
+for the original reference path. Check replay work separately. Match
+every initial and settled point by clock, actor, event, stage and
+occurrence. Require exact bytes for state, trace, outputs, decision
+history and save, including continuation against uninterrupted B.
+Zero tolerance for sources, order, coverage, eligibility, odds,
+addressed draws, action and timing, expression, affect, speech or
+silence, execution, learning, identity, privacy and actual versus
+perceived state. Record unexposed channels. No internal event may
+disappear. Keep the full path blind to the candidate and vice versa.
+
+Before candidate starts compare detached full and alternative compiler
+outputs for permutation, equal-strength ties, empty support, opposite
+signs on one key, a split referent and the M86 weighted fallback.
+Only detached checks may alter captured operands. Record actual routes,
+decoder, source hashes, calibration, seed, model and input identities.
+Use a test-only switch at creation and restore. Restrict the new kernel
+to repeated unit-weight role/sign partitions on validated 403/4
+SourceCoverage with the current context and rounding semantics. Keep
+the general calculation elsewhere. No stacking or production edits.
+
+Record full and alternative work by arm and instant including guards,
+validation, scratch space, replay, fields, draws, events, wakes and
+history. Stop on first mismatch, missing exposure, cap or completion.
+Reopen on a changed producer, key, weight, order, grouping, law,
+consumer or cost trade. Owner approved the [card](CURRENT.md) on 2026-12-14.
+
+### Result · S10 preserved shared evidence
+
+**DERIVED for repeated unit-weight Commitment evidence in the tested
+domain.** Use a temporary set of complete keys within one ordered
+role and sign. Keep each source and its own support in the explanation.
+Reset the set with the partition. The general rule remains necessary
+for unequal weights. The S10 test has its own switch. S9 was off.
+
+[Comparison](../../src/test/characterReasonCoverage.test.ts) ·
+[set calculation and decoder](../../src/test/fixtures/reasonCoverage.ts) ·
+[receipt and split save](CHARACTER_REDUCTION_S10.json.gz)
+
+Both full arms met the predictions above. At 10 both admitted the
+same two samples. No raw strength changed. In A the first two
+readings were independent and the combined description had nothing
+left to contribute. In B the second repeated the first, losing 2/3.
+The combined description then supplied the missing second reading
+and gained 1/8. The net loss of 13/24 in raw strength put B just
+below the eight-sided die boundary of 3/5 after bounding.
+
+| Actual first action at 10 | A · independent | B · shared |
+| --- | ---: | ---: |
+| Bounded base | 121/181 | 59/99 |
+| Die sides | 8 | 6 |
+| Choice probability | 55/64 | 13/16 |
+
+The difference is **3/64**. Summing every source would miss it.
+Discarding the combined description whenever it repeats any key
+would also be wrong. In B that would lose the remaining 1/8 even
+though the die would still have six sides.
+
+The set ran on all four positive base descriptions for the first
+action in both arms. The test joined the produced descriptions to
+frozen samples, evidence atoms, the raw decision input, the ordered
+nuclei and the emitted coverage report. It checked the execution
+record for that decision. All six detached compiler comparisons passed.
+Reversal, a magnitude tie, empty support, opposing signs and a split
+referent used the set where eligible. M86's unequal weights sent the
+entire call to the original compiler and preserved 3/4, 1/3 and 1/8.
+The isolated cases supplied no character inputs.
+
+**All 62 alternative checkpoints matched byte for byte.** Each
+primary arm and the shared repeat covered an initial point plus 17
+settlements. Restore from B's own alternative save at 9 reproduced
+the save and prefix work, then matched eight settlements from 10
+through 101. State, outputs, trace, decision history and whole save
+matched the respective full run. Repeat and continuation also matched
+uninterrupted B. Both arms chose the first action automatically. Each
+exposed one decision, execution and protection expression. No speech,
+public affect intervention, denied access, live non-unit weights or
+stochastic choice was exercised. No general claim for these channels.
+
+### S10 work at the decision
+
+All coverage work occurred at 10. Each cell gives full → alternative
+for the repeated base partition only. Counts follow source order,
+recorded routes and the two algorithms. The last column divides the
+combined change by 34 primary settled instants. Exclude repeat,
+restore, setup, diagnostic bookkeeping and detached probes.
+
+| Operation | A | B | Total | Change per instant |
+| --- | ---: | ---: | ---: | ---: |
+| Union key visits for intersection and union | 11 → 0 | 9 → 0 | 20 → 0 | −20/34 |
+| Denominator weight additions | 6 → 0 | 6 → 0 | 12 → 0 | −12/34 |
+| Weighted maximum updates | 6 → 0 | 6 → 0 | 12 → 0 | −12/34 |
+| Unit-weight checks | 0 → 6 | 0 → 6 | 0 → 12 | +12/34 |
+| Set membership queries | 0 → 5 | 0 → 5 | 0 → 10 | +10/34 |
+| Set insertion attempts | 0 → 4 | 0 → 4 | 0 → 8 | +8/34 |
+| Partial or general overlap ratios | 4 → 0 | 4 → 1 | 8 → 1 | −7/34 |
+
+Each arm had two hits across the queries. Only B needed the partial
+fraction 1/2. Peak temporary coverage entries for the repeated base
+went from four weighted entries to four keys in A and three in B.
+The nineteen-key situation and two-key competing base still used
+general arithmetic. Including them, overlap ratios fell from 12 to
+five across both arms. Peak partition size overall stayed at 19.
+
+Both paths grouped six descriptions, validated 27 support entries,
+sorted the repeated sources and produced six traces, six coverage
+rows and two nuclei per arm. Each alternative start pinned its
+calibration. Charge one dispatch and calibration check per call,
+temporary partition lists, hit counts and exact decoding. A fallback
+after grouping pays preparation again. This adapter sends unsupported
+calls, calls without repeats and a non-unit repeated partition to the
+original compiler in full. Use the set where avoided weighted scans,
+updates and ratios outweigh dispatch, preparation, set operations and
+fallback work. The test establishes a reduction in specific work units.
+It gives no net cost or population claim.
+
+Each full or alternative primary arm went from 17 stored entries
+to a peak and end of 54. Both had 240 events, 284 trace contributions,
+87 mutation diffs, zero recorded draws, 258 outputs and six new
+episodes with no removals over 17 settlements. No new fields, wakes
+or history. Absolute process wakes remain unmeasured. Repeat incurred
+B's work again. Its prefix through 9 covered 151 events, 159 trace
+contributions, 58 mutation diffs, 142 outputs and four new episodes.
+Restore replayed no compiler calls before 10 and duplicated no history.
+
+**Closed at six starts.** Keep the general rule outside this domain.
+Reopen on a changed key, grouping, weight, producer, ordering, law,
+consumer or cost trade. No reference, contract or obligation changes.
+
+## S9 · Commitments and Values · 2026-12-14
+
+**DERIVED for the [tested groups](#result--s9-preserved-standing-and-value).** Keep the boundaries of each reason. Share the
+calculation when there is at most one source **per role** within that
+reason. The die alone cannot express all the effects of a reason.
+
+### What can share a calculation?
+
+The [grammar](../../src/assembled/codecs.ts) admits Commitment and Value
+in raw 403/4 field 6 and EmbodiedFuelDeficit in field 7. Instruction,
+[learned reward](../../src/assembled/actionReward.ts), [protective goals](../../src/assembled/protectiveIdentity.ts)
+and [earned standing](../../src/assembled/formation.ts) can contribute
+to Commitment. These contributions retain their source labels.
+Group by the complete candidate (including actor), motive and referent
+before resolving direction. A single action can have several groups.
+
+The [compiler](../../src/assembled/reasons.ts) processes evidence
+separately for each role and sign. With one nonzero source in a role,
+the previous support is empty. Intersection and overlap are zero, even
+for a permitted empty basis, where the reference explicitly returns zero
+overlap. Independence is one. The signed total is the supplied strength
+x. The [bounded result](../../src/campaign2/cognitiveMath.ts) is
+x/(1 + |x|). An absent role contributes zero. This also works for
+negative standing. Keep the original evidence and sign in the trace.
+
+For a single positive base of at most one, the score cannot exceed 1/2.
+Only the second cutoff changes the die in the two calibrations below.
+Test the bounded base before adding modifier magnitudes to relevance.
+
+| Motive and calibration | Six sides from bounded base | Equivalent raw cutoff | Boundary |
+| --- | --- | --- | --- |
+| Commitment with fifths, as in S7/S8 | ≥ 2/5 | ≥ 2/3 | Verify the actual task declaration first. |
+| [Value](../../src/assembled/valueReceiving.ts), fixed 1/10, 1/5, 3/5, 4/5, 9/10 | ≥ 1/5 | ≥ 1/4 | Retain receipt support, route, motive and direction. |
+
+For either row a smaller positive base gets four sides at zero
+activation threshold. A zero base cannot activate a reason. Keep the
+original signed logic outside the proposed positive-base domain. Multiple
+base inputs can pass 1/2 after summation. No universal two-die rule follows.
+
+### What the saved decisions contain
+
+Inspected ten existing saves on 0.186. Checked each decompressed save
+against its stored SHA-256. Matched raw 403 descriptions, compilation
+report rows and active 407 nuclei in the 409 decisions by candidate,
+motive and referent. The following counts cover **Commitment only**.
+The two S6 arms also contributed one Need reason apiece. No Value source
+was exposed in these ten saves. The separate M433 evidence below is
+outside these counts. No new simulation or alternative execution.
+
+| Original arms | Decisions | Groups | Active | Alone, base only | Active with ≤1 source per role | No base | Repeated base |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| [M461](ASSEMBLED_CHARACTER_M461_EVIDENCE.json) m290 recent / remote | 14 | 31 | 17 | 8 | 17 | 14 | 0 |
+| [M462](ASSEMBLED_CHARACTER_M462_EVIDENCE.json) m367 recent / remote | 14 | 43 | 29 | 20 | 29 | 14 | 0 |
+| [M479](ASSEMBLED_CHARACTER_M479_EVIDENCE.json) main-0-final / noLoad-0 | 24 | 56 | 32 | 12 | 16 | 24 | 16 |
+| [M489](ASSEMBLED_CHARACTER_M489_EVIDENCE.json) main / giftGone | 8 | 12 | 12 | 1 | 12 | 0 | 0 |
+| [S6](CHARACTER_REDUCTION_S6.json.gz) full A / B | 4 | 2 | 2 | 0 | 2 | 0 | 0 |
+| Total | 64 | 144 | 92 | 41 | 76 | 52 | 16 |
+
+Of 217 descriptions, 108 were base, 98 situational, 11 standing and
+none context. Of the 41 isolated bases, 24 were instructed practice
+with an empty basis and 17 learned reward. S8's nonempty-basis check
+would miss those 24. The wider structural condition also covers all
+52 situation-only groups. They still have reports and no die. Of 76
+active groups meeting the condition, 33 had a nonzero modifier or
+standing plan. These deliberately selected cases give no population rate.
+
+### Counterexamples that set the limits
+
+- **Motive and calibration.** In [M433](ASSEMBLED_CHARACTER_M433_RESULT.md)
+  a permitted success at 10 supplies one [linked receipt](../../src/test/assembledReasonReplay.test.ts)
+  at 12. Value and Commitment share an action and referent. Value
+  strength 1/2 gives bounded base 1/3 and six sides under its own
+  calibration. S8's cutoff would assign four. Linking the receipt
+  changes A's probability from 55/64 to 379/384 with non-Value signals
+  fixed. That measures the effect of adding the motive. The cutoff change
+  alone has yet to be tested.
+- **Standing.** In [M489](ASSEMBLED_CHARACTER_M489_RESULT.md) at 2,
+  main and giftGone both give contact one learned reward 1/5, base
+  1/6 and four sides. Removing the gift adds negative standing with
+  bounded value −1/2 and modifier −2. Contact one's probability falls
+  from 2/3 to 1/3. Both choose contact two. Keep [standing rounding](../../src/assembled/standingRounding.ts)
+  and its addressed draws when fractional. M433 separately exposes
+  the earned standing loop.
+- **More than one base.** In [M479](ASSEMBLED_CHARACTER_M479_RESULT.md)
+  main at 12 and 13, protection adds 2/5 then 1/2 to contact two's
+  base input of 1. The bounded base moves from 7/12 to exactly 3/5.
+  The die changes from six to eight, and contact two's probability
+  changes from 55/432 to 23/96. A rule capped at six loses this step.
+  Keep full aggregation whenever a role repeats, even if all observed
+  overlaps happen to be zero.
+- **Overlapping evidence and cancellation.** All 217 observed
+  Commitment coverage entries above had zero overlap. [M432](ASSEMBLED_CHARACTER_M432_RESULT.md)
+  supplies the missing challenge. An extra description already covered
+  by two others contributes zero. Opposing sources can cancel completely,
+  and splitting a referent changes the number of dice. Do not discard
+  provenance, assume all support independent or give every source a die.
+
+### Approved S9 test · one source per role
+
+**Original proposal.** In the normal grouping pass, keep at most one reference
+for each of base, situation, standing and context. Route repeated roles
+to the original calculation for the **entire affected group**. Require
+validated 403/4, SourceCoverage, context, standing rounding, zero
+activation and the stated calibration. Limit the first trial to
+Commitment and Value, a single positive base ≤1 or absent base and
+nonzero signed modifiers within the original domains. Preserve permitted
+empty support. Use the full route for unsupported inputs, including
+zero-valued descriptions, negative bases, Need or a different calibration.
+Keep validation of combined action, task and group limits before splitting.
+
+For eligible groups, calculate each present role once, preserve its
+literal source and coverage, and set absent roles to zero. Reconstruct
+relevance, direction, zero-base reports, modifier scales, rounding,
+distribution, ordering and every diagnostic exactly. Keep source order
+by role as in the original compiler. Never evaluate a full eligible group
+first. No changes to motive generation, choice, identity or history.
+
+**Potential work avoided.** On the 128 structurally simple
+groups above the reference makes 1,024 role/sign filter passes over
+169 descriptions (1,352 visits), 512 bounded role evaluations and 143
+overlap divisions. Twenty-six other denominators are zero. The proposed
+branch would visit the descriptions while grouping, bound the 169
+present roles and need no overlap division. The 76 active groups would
+need 76 die cutoff comparisons, down from 380, if the calibration and
+all guards pass. Still charge support validation over 311 entries,
+dispatch, temporary role slots, any fallback work and merge, modifiers,
+ordering and reconstruction. No change proposed to persistent fields,
+draws, events, wakes or history. Net benefit depends on these costs.
+
+### Approved observation contract · S9 only
+
+Use the [M433 Value pair](../../src/test/fixtures/assembledValueProvenance.ts)
+through the [current receiver](../../src/test/assembledReasonFinalReplay.test.ts)
+on 0.186, seed 0, original three tasks, body, permissions, actors,
+calendar and endpoint 101. Change only whether the performance receipt
+at 10 is linked. Require no Value at 10, the distinct Value at 12 only
+in linked, identical non-Value signals across arms at 12 and the original
+55/64 versus 379/384. Require live shortcut use on the Value and at least
+one active Commitment with a non-base role. Require full fallback for
+a repeated role. Check that each produced reason reaches its decision.
+Before alternatives, stop if the full pair lacks those exposures.
+
+Probe the exact 1/4 and 2/3 raw cutoffs on either side and at equality,
+modifier-only exclusion, negative standing, empty support, duplicate
+roles and unsupported calibration in detached compiler checks. No
+synthetic signal enters a character. Keep the original general compiler
+for controls and fallbacks. Record actual implementation and decoder,
+source, input, model, run, seed and calibration identities.
+
+Use two fresh reference starts because the M433 result records the
+comparison without the complete per-instant saves needed here. Two
+candidate starts, repeat linked and restore linked from its own save
+after 10. **Six starts maximum.** Verify the replay prefix separately.
+At every settled instant compare state, trace, outputs, decision history
+and whole save byte for byte. Align events, actors, options, witnesses,
+recipients and occurrences. Zero tolerance for odds, direction, reports,
+speech or silence, expression, eligibility, attempts, consequences,
+private evidence, learning, identity and all addressed draws. Record
+unexposed channels. No reference outcome may enter the candidate.
+
+Record per-arm and per-instant work, including setup and replay. Preserve
+the first failure. Stop at a mismatch, missing exposure, completion or
+cap. Reopen for a new calibration, writer, key, support law, signed
+domain or changed downstream reader. Approved 2026-12-14.
+
+### Result · S9 stopped before the alternative
+
+**UNRESOLVED · the control pair failed the exposure requirement.**
+Both original M433 runs reproduced the required Value effect. The
+fixture did not expose a Commitment eligible for the shortcut with
+a modifier role present. The original rule required all three cases
+before any candidate execution.
+
+[Comparison harness](../../src/test/characterReasonRoles.test.ts) ·
+[unexercised alternative and decoder](../../src/test/fixtures/reasonRoles.ts) ·
+[preserved controls and failure](CHARACTER_REDUCTION_S9_FAILURE.json.gz)
+
+| Both arms at 10 and 12 unless indicated | Source strengths | Support counts | Full die | Scope |
+| --- | --- | --- | ---: | --- |
+| First action, Commitment | Bases 3/5, 3/4, 2/3 and situation 119/800 at 10 or 139/800 at 12 | 2, 1, 1 and 19 | 8 | Repeated base requires full aggregation |
+| Second action, Commitment | Base 3/5 only | 2 | 4 | No modifier role |
+| First action, Value, linked at 12 only | Base 1/2 | 1 | 6 | Eligible Value |
+
+At 10 both arms had no Value reason. At 12 non-Value signals and
+descriptions matched. Linking the success changed the first action's
+probability from 55/64 to 379/384. Both chose it. Each run reached
+101 with two compiler calls and 18 checkpoints including the initial
+save. The full path produced four active groups in unlinked and five
+in linked. Both had two groups with repeated base sources. There were
+zero active Commitment groups combining a modifier with a single base.
+
+Both controls covered 17 settled instants. Each started with 17 stored
+entries, ended and peaked at 59, processed 292 events, contributed 373
+trace records, committed 108 mutation diffs and added 336 outputs and
+seven episodes with no removals. The trace census found zero recorded
+draws. Absolute process wakes are unmeasured. The receipt contains
+per-instant counts, channel fingerprints and both terminal saves.
+
+Two of six starts used. No alternative, detached compiler probes, repeat
+or restore ran. The comparison stopped at the predeclared gate. The
+subsequent receipt check verifies the stop only. No saving or equivalence
+claim. No change to 0.186 or existing obligations.
+
+### Approved amendment · supply the missing Commitment
+
+Retain both M433 arms and every exposure gate. Add one original
+[M489 giftGone](ASSEMBLED_CHARACTER_M489_RESULT.md) arm through its
+[0.186 receiver](../../src/test/assembledRelationshipDimensionsFinal.test.ts).
+Keep its own inputs, permissions, witnesses, seed and entire calendar.
+Require a fresh full control matching the archived terminal bytes before
+running any alternative. At 2 require contact one's learned reward 1/5
+and standing −1, bounded base 1/6, standing −1/2, modifier −2, four
+sides and probability 1/3. Require live alternative use on that group,
+on linked Value at 12, and full fallback on the repeated Commitment.
+Keep the original detached checks, linked repeat and restore after 10.
+
+Use the saved M433 fingerprints at every checkpoint for state, outputs,
+trace, history and whole save, with direct terminal byte comparisons.
+Only hashes survive for earlier M433 checkpoints. This changes the
+comparison method there from direct bytes to exact SHA-256, as in S8.
+Compare giftGone, repeat and restored continuation directly byte for
+byte. No change in tolerances. Six further starts maximum, eight total
+including the two preserved controls. One new full, three alternatives,
+one repeat and one restore. Keep the existing receipt and other caps.
+Owner approved this amendment on 2026-12-14.
+
+### Result · S9 preserved standing and Value
+
+**DERIVED within the tested domain.** With at most one source per
+role, its effective magnitude and signed total follow directly from
+that source. Keep each motive's cutoff and each modifier's effect.
+The original data, eligibility rules, distribution and decision remain
+authoritative. This result concerns reason compilation only.
+
+[Comparison and receipt check](../../src/test/characterReasonRoles.test.ts) ·
+[alternative and decoder](../../src/test/fixtures/reasonRoles.ts) ·
+[amended receipt](CHARACTER_REDUCTION_S9.json.gz)
+
+| Case | Direct groups / active | What the alternative preserved |
+| --- | ---: | --- |
+| M489 giftGone | 6 / 6 | At 2 the first contact's learned base 1/5 became 1/6. Standing −1 became −1/2 and contributed −2. Four sides, odds 1/3. |
+| M433 unlinked | 2 / 4 | First action 55/64 at 10 and 12. The other action retained four sides. |
+| M433 linked | 3 / 5 | First action 55/64 at 10. At 12 learned Value 1/2 became 1/3 and earned six sides. Odds reached 379/384 with unchanged non-Value evidence. |
+
+The first action won in both M433 arms. Comparing the winner alone
+would have missed the effect of learning. The four groups with three
+base sources used full aggregation and retained eight sides. No
+candidate read the reference result. The test recreates M489's local
+giftGone input edits on its M391 parent with the same 0.186 version
+lift. The fresh control matched the archived model, run identity and
+terminal bytes before any shortcut ran.
+
+**All 73 alternative checkpoints matched.** The three primary runs
+covered 48 points including three initial saves. The linked repeat
+added 18 points. Restore from the linked alternative's save at 10
+reproduced that save and its compiler work, then matched the seven
+remaining points through 101. State, outputs, committed trace, decision
+history and whole save matched the original M433 SHA-256 values at
+every point, including direct comparisons of terminal save bytes.
+All five channels were compared directly in giftGone and against the
+uninterrupted alternative for repeat and continuation. The consuming
+decision and the emitted report matched the compiler's actual output.
+
+All ten detached comparisons passed. Each motive crossed its own
+boundary at equality. A modifier alone stayed inactive. Empty support
+and negative standing retained their report. A duplicate base needed
+eight sides. The duplicate and a changed calibration took the general
+path. No live group exercised context, fractional standing draws,
+opposing sources within a role or the absence of a base. No new speech,
+private-information or affect intervention was tested.
+
+### S9 work across the three primary runs
+
+Counts use the recorded routes and the operations in each calculation.
+Each cell shows full → alternative. Totals cover 45 settled instants
+and exclude setup, repeats, replay and detached probes.
+
+| Operation | M489 giftGone (11) | M433 unlinked (17) | M433 linked (17) | Total | Change per instant |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Role/sign filter passes | 48 → 0 | 32 → 16 | 40 → 16 | 120 → 32 | −88/45 |
+| Descriptions visited by those filters | 120 → 0 | 80 → 64 | 88 → 64 | 288 → 128 | −160/45 |
+| Support overlap divisions | 14 → 0 | 10 → 8 | 11 → 8 | 35 → 16 | −19/45 |
+| Bounded role calculations | 24 → 15 | 16 → 10 | 20 → 11 | 60 → 36 | −24/45 |
+| Die cutoff comparisons | 30 → 6 | 20 → 12 | 25 → 13 | 75 → 31 | −44/45 |
+| Separate modifier scales | 18 → 3 | 12 → 6 | 15 → 6 | 45 → 15 | −30/45 |
+| Standing plans and distributions, each | 6 → 6 | 4 → 4 | 5 → 5 | 15 → 15 | 0 |
+
+Each start validates the task calibration once and keeps its key.
+Eight compiler calls checked dispatch. At 1 giftGone had no descriptions
+and used the full compiler. At 2, 3 and 4 it had five descriptions each.
+Both M433 arms had five at 10 and five at 12 except linked had six at 12.
+No other instant incurred group work. The alternative used up to four
+temporary slots per group, reused the standing plan's base and scaled
+only nonzero situation or context separately on the direct path.
+
+Both paths validated all 36 descriptions and 128 support entries.
+The four mixed calls also projected and revalidated 16 descriptions
+with 92 entries for the full compiler. Each projection left one group.
+The final ordering of nuclei and reports took 16 comparisons across
+the alternatives. All 36 traces and coverage rows remained. Net cost
+depends on the frequency of mixed calls, validation and reconstruction.
+The three cases give no population rate or capacity estimate.
+
+| Both paths | Settlements | Stored entries, initial → peak and end | Events | Trace contributions | Mutation diffs | Face draws | Episodes added | Outputs added |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| giftGone | 11 | 20 → 61 | 351 | 499 | 104 | 6 | 7 | 439 |
+| Each M433 arm | 17 | 17 → 59 | 292 | 373 | 108 | 0 | 7 | 336 |
+
+No episode removals or other recorded draws. The six addressed face
+draws occurred in pairs at 2, 3 and 4. No new stored fields, wakes or
+history. Absolute process wakes remain unmeasured. The receipt gives
+counts by instant and route. Repeat incurred the linked work again.
+Restore replayed one mixed call at 10 before its continuation. The
+original prefix covers 220 events, 267 contributions, 84 mutation
+diffs, six episodes and 241 outputs. Replay adds no new history.
+
+**Closed at eight starts** including the two preserved controls.
+No reference or obligation change. Retain the general compiler for
+repeated roles or unsupported inputs. Reopen for a changed grouping
+key, calibration, signed domain, support law, writer or reader, or
+evidence that routing and reconstruction outweigh the avoided work.
+
+## S8 · Direct Need and learned relief · 2026-12-14
+
+**RETAINED · learned strength against substituting hunger alone.**
+**DERIVED · a shared calculation for the tested pair of Need reasons.**
+The useful boundary is one reason for one action. That reason can have
+several pieces of evidence, and another action can use the same sample.
+
+### Which bodily inputs reach a die?
+
+In 0.186 the [receiving grammar](../../src/assembled/codecs.ts) names
+one bodily motive, EmbodiedFuelDeficit. Two writers supply its positive
+base descriptions in 403/4 field 7. They can operate side by side.
+There is no separate thirst, sleep or arousal die in this path.
+
+| Map entry | Fact and lifetime | What must survive |
+| --- | --- | --- |
+| B01–02, M01 · [direct Need](../../src/assembled/need.ts) | A current selected sample and the threshold produce pressure p. A configured response can become an option at 70 and a reason at 80. | Keep the sample identity, authorization, action and exact strength p. Unknown, known zero and a missing response differ. |
+| M02 · [learned relief](../../src/assembled/relief.ts) | The belief owner keeps up to 16 prior report and experience pairs at 362/3 per character, action and proposition. At 50 the MeanProduct appraisal uses current pressure times prior mean E, with cue or recall. | Keep all support. Positive urge pE still requires availability and absence of restraint. Learning at 140 can first affect a later appraisal. The model rejects a direct response on that same relief action. |
+| M04–05 · [compilation](../../src/assembled/reasons.ts) and [choice](../../src/assembled/arbitration.ts) | Group by candidate, motive and referent. A positive base with no other description in its group has no earlier support to overlap. | Keep separate dice, report rows, addressed draws and subsequent learning. Evidence shared across actions does not discount either group. |
+
+**Where to stop.** Sleep drive, stress, intoxicant burden and arousal
+distance jointly affect [readiness](../../src/assembled/sleepControl.ts)
+and [control](../../src/assembled/controlExecution.ts). Physical motor
+challenge uses a separate strict comparison. The S0 blind-motor and
+S1 biased-arousal cases separate these paths. [Reward](../../src/assembled/actionReward.ts)
+can feed a Commitment base with other task grounds. A bodily
+[maintenance goal](../../src/assembled/goalMeaning.ts) has desired bounds
+and a deadline. None qualifies by virtue of a bodily origin. No new
+motive, physiological law or merged owner follows from this inventory.
+
+### A separating pair already exists
+
+In [M470](ASSEMBLED_CHARACTER_M470_EVIDENCE.json), both arms start with
+reserve 10, sensed upper 20, threshold 60 and pressure 2/3 at 3.
+Contact one offers **learned relief** and contact two is **direct Need**.
+The only intervention between mixed and reliable is the first report.
+Both choose contact one at 3. The actions themselves deliver zero.
+An external delivery of 20 after sensing changes the next pressure.
+
+| History and instant | Prior reports | Pressure | Learned strength | Learned / direct dice | Learned choice probability |
+| --- | --- | --- | --- | --- | --- |
+| Mixed, 3 | 0, 1 | 2/3 | 1/3 | 4 / 6 | 1/3 |
+| Reliable, 3 | 1, 1 | 2/3 | 2/3 | 6 / 6 | 1/2 |
+| Mixed, 4 | 0, 1 | 1/3 | 1/6 | 4 / 4 | 1/2 |
+| Reliable, 4 | 1, 1 | 1/3 | 1/3 | 4 / 4 | 1/2 |
+| Correction, 4 | 0, 1, 0 | 1/3 | 1/9 | 4 / 4 | 1/2 |
+
+Using S7's sensor test on **both** actions would assign six to both at
+3 in mixed. That would erase the 1/6 history effect. At 4 even the odds
+hide the different strengths and evidence. In [M471](ASSEMBLED_CHARACTER_M471_EVIDENCE.json)
+the correction at 3 still uses just the first two reports then. At 4
+its basis grows from three to four observations. No cue loses the urge,
+deliberate recall restores it, and restraint or unavailability preserves
+the urge while excluding the learned reason. Ineffective reports produce
+known zero. Withholding reports or denying the sample leaves it unknown.
+Hidden reserves 6 and 9 have equal perceived results. False private truth
+cannot replace the visible reports.
+
+**Reference census.** Read the fifteen named [cases](../../src/test/cravingFixtures.ts)
+in M470/M471 with probes. Verified each decompressed terminal save against
+its SHA-256 and last prefix. Read 409 decisions from save field 12,
+matching the 403 descriptions to the 407 nuclei by action and motive in
+408. No candidate, new character or simulation replay. Across 60 decisions,
+34 had no Need reason, 12 had only direct Need and 14 had both options.
+All 40 descriptions had a corresponding nucleus. None of the 60 had a
+task description. There were 26 single-observation direct bases, 13
+three-observation learned bases and one four-observation learned base.
+This is 69 support entries across 40 groups. Each of the 14 two-option
+decisions used two draws. These counts belong to the craving fixtures,
+not the family survey or a population workload.
+
+### Tested calculation · S8 only
+
+Use the **authenticated strength x already present in the reason**.
+For direct Need x = p. For learned relief x = pE under MeanProduct.
+For a single positive base with 0 < x ≤ 1 the bounded score is
+x/(1+x) ≤ 1/2. With S7's zero activation and fifths calibration,
+x/(1+x) ≥ 2/5 exactly when **x ≥ 2/3**. Equality selects six sides,
+and strengths below the cutoff select four. Since the decoder requires the
+bounded score anyway, compute it once and compare it directly to 2/5.
+This also gives S7's 3U ≤ T when x = (T − U)/T. No upstream sample
+handoff or second belief read is necessary.
+
+Test two distinct action groups with only authenticated Need
+descriptions, exactly one positive base per group and no task descriptions.
+Require the declared versions, valid nonempty evidence, action limits,
+SourceCoverage, context, rounding and exact calibration. Keep all
+normal validation. Fall back for other inputs. Preserve every support
+atom and reconstruct the source identity, zero overlap, unit independence,
+bounded score, zero modifiers, distribution, original ordering and report.
+Avoid computing the generic group first. S7's task conflict falls outside
+this branch. No stacking with S7 or E1.
+
+For each eligible group the full compiler performs eight role/sign passes,
+one overlap calculation, four bounded evaluations, three relevance additions,
+five die comparisons, three modifier scales and one standing plan. The
+alternative keeps one bounded evaluation, one cutoff comparison and the same
+distribution and records. Charge validation, dispatch, support traversal,
+uniqueness checks, sorting and decoding. No change to stored facts,
+belief updates, draws, events, wakes or history. A mean alone cannot reproduce
+the support in the exact reports. See the [measured result](#result--s8-preserved-learning-and-choice).
+
+### Approved observation contract · S8 only
+
+Use the original [final craving fixture](../../src/test/assembledCravingFinal.test.ts)
+on 0.186, seed bytes zero, timed coupling, all participants, permissions,
+inputs and endpoints through 101. Use mixed versus reliable for the switch
+at 3 and mixed versus correction for the delayed update. Require live
+selection for both actions at 3 and 4 in all three arms. Require the full
+path for the empty opportunities at 1 and 2. Probe guard rejection for
+other roles, repeated group keys and changed calibration without starts.
+
+Pin the original sources, fixture inputs, implementation, decoder, model
+and run identities. Use the archived terminal save and save at 2 for
+direct byte checks, and each original full-save SHA-256 for intermediate
+checkpoints where only hashes survive. Compare the committed trace and
+outputs to the corresponding archived prefix, including the decisions
+and history derived from them. Align by instant, event, actor, action,
+occurrence, witness and recipient. Zero tolerance on choices, timing,
+eligibility, odds, expression, speech or silence, appraisal, support,
+hidden information boundaries, effects, learning, identity, every draw
+and pending work. Record unexposed channels. No full outcome in the
+candidate. Preserve failure evidence and stop on first mismatch, missing
+exposure, completion or cap.
+
+Five candidate starts maximum. Mixed, reliable, correction, repeat
+correction and restore correction from its own save at 3. Check the
+replayed prefix separately and match the continuation byte for byte.
+No fresh full controls. Report full and candidate work per arm and
+settled instant, including setup and replay. Reopen for different laws,
+calibration, wider domains, overlapping descriptions within a group,
+new readers or changed support or learning timing. Owner approval on 2026-12-14.
+
+### Result · S8 preserved learning and choice
+
+**DERIVED · the bounded score, die and reason records for two distinct
+Need actions in the stated domain.** The direct and learned routes can
+share the same calculation after access, learning and eligibility have
+determined the two strengths. Neither route needs to know which formula
+produced the other's strength. Keep both causes and their support.
+
+[Comparison](../../src/test/characterNeedPair.test.ts) ·
+[alternative and decoder](../../src/test/fixtures/needPair.ts) ·
+[receipt including the candidate split save](CHARACTER_REDUCTION_S8.json.gz)
+
+| Arm | Learned / direct dice at 3 | Learned odds at 3 | Learned strength at 4 | Support at 4, learned / direct | Dice at 4 | Learned odds at 4 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Mixed | 4 / 6 | 1/3 | 1/6 | 3 / 1 | 4 / 4 | 1/2 |
+| Reliable | 6 / 6 | 1/2 | 1/3 | 3 / 1 | 4 / 4 | 1/2 |
+| Correction | 4 / 6 | 1/3 | 1/9 | 4 / 1 | 4 / 4 | 1/2 |
+
+All three chose contact one at 3 and contact two at 4. Mixed and
+reliable preserved a **1/6 change in probability** at 3 despite the
+same winner. In correction, the new negative report was absent from
+the reason at 3 and present in the belief saved after 3. At 4 the
+learned strength fell from the mixed arm's 1/6 to 1/9. Its bounded
+score was 1/10 instead of 1/7. The identical dice and odds at 4 would
+have concealed an error in learning. This is why the reason records
+and evidence matter even when the player sees the same action.
+
+The shortcut ran on both groups at 3 and 4 in every primary arm.
+The test matched each reconstructed nucleus to the decision that used
+it and the full compilation report to the emitted output. Both bases
+retained the same current sample. The learned basis also retained two
+or three earlier reports. At 1 and 2 the full compiler ran with no
+descriptions. Detached checks rejected duplicate actions, non-base roles,
+different actors and an altered cutoff. Eligibility and the authorized
+inputs stayed upstream. The primary cases exposed two expressions per
+arm. They did not exercise speech, public affect intensity, hidden-state
+interventions, task conflicts or a second reason in the same group.
+
+**Five starts, no new full runs.** Each primary and repeat matched the
+original initial save and nine settled checkpoints. Restore replayed
+correction from its own save at 3, verified the prefix work, then matched
+the six later checkpoints through 101. All **46** save fingerprints
+matched. Where archived saves exist, the test compared their bytes
+directly at 2 and 101. At every checkpoint outputs, committed trace and
+decision history matched the corresponding archive prefix byte for byte.
+Repeat and continuation also matched the uninterrupted candidate saves
+byte for byte. Four initial checkpoints and 42 settlements are included.
+No run exceeded the card or needed a replacement.
+
+### S8 work per primary arm
+
+Counts below combine the observed branch and group counts with the
+operations in each compiler. Two groups ran at each of 3 and 4, four
+in total. Other instants contributed zero to these group counts.
+The last column divides the change by nine settled instants.
+
+| Operation | Full | S8 | Change | Change per instant |
+| --- | ---: | ---: | ---: | ---: |
+| General group insertions | 4 | 0 | −4 | −4/9 |
+| Role/sign filter passes | 32 | 0 | −32 | −32/9 |
+| Support overlap divisions | 4 | 0 | −4 | −4/9 |
+| Bounded role calculations | 16 | 4 | −12 | −12/9 |
+| Relevance additions | 12 | 0 | −12 | −12/9 |
+| Die cutoff comparisons | 20 | 4 | −16 | −16/9 |
+| Modifier scales | 12 | 0 | −12 | −12/9 |
+| Standing plans | 4 | 0 | −4 | −4/9 |
+| Distribution constructions | 4 | 4 | 0 | 0 |
+| Ordering comparisons for nuclei and reports | 4 | 2 | −2 | −2/9 |
+
+S8 shares one ordering comparison per pair between the two output lists.
+It adds four dispatches per arm, two ending in full fallback. Each active
+pair checks the calibration identity once, verifies two routes, roles,
+motives, referents, strengths and bases, then checks actor equality and
+action distinction. The schema validation remains. Both paths traverse
+eight support entries per mixed or reliable arm and nine for correction.
+S8 requires unit weights. It omits per-group overlap accumulation but
+still reconstructs four traces, four coverage rows, four nuclei and two
+reports on the active path. Each start validates one calibration
+(threshold, five bands, two modifier definitions) and retains one key
+for the run. Two transient decoded groups share a sort order. No extra
+character field, sample binding across phases or second belief read.
+No claim of a net saving across unlike operations. The trade depends on
+how often a pair qualifies relative to validation and fallback work.
+
+| Both paths in each arm | 1 | 2 | 3 | 4 | 5 | 23 | 24 | 30 | 101 | Total |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Stored entries after settlement | 18 | 18 | 23 | 24 | 24 | 24 | 24 | 24 | 24 | 24 peak and end |
+| Logical events | 36 | 35 | 63 | 62 | 1 | 2 | 2 | 3 | 2 | 206 |
+| Trace contributions | 67 | 66 | 101 | 99 | 1 | 2 | 2 | 3 | 2 | 343 |
+| Mutation diffs, mixed and reliable | 6 | 5 | 13 | 11 | 1 | 0 | 0 | 0 | 2 | 38 |
+| Mutation diffs, correction | 6 | 5 | 14 | 11 | 1 | 0 | 0 | 0 | 2 | 39 |
+| Reason face draws | 0 | 0 | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 4 |
+| Episodes added | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 2 |
+| Outputs added | 55 | 56 | 86 | 85 | 1 | 2 | 2 | 0 | 0 | 287 |
+
+All paired deltas here are zero. Counts use the archived trace after
+exact prefix comparison. Initial state has 13 entries. No episodes were
+removed. The extra correction write at 3 extends the existing 362/3
+belief from two rows to three. No pressure or learning evaluation was
+removed. No new wake is scheduled. Absolute process wakes are unmeasured.
+The repeat has correction's counts. Restore replays the first three
+instants (134 events, two full fallbacks, one pair, two draws), then
+continues for six instants (72 events, one pair, two draws). Replay
+reconstructs prior history without advancing simulated time twice.
+
+The calibration, unit supports, two distinct action keys, sole positive
+bases and exact record consumers bound the finding. Keep the general
+compiler outside those conditions. Preserve B01–09, M01–05, F-12.1,
+12.2 and 12.9-9, MEC-001/003–005/011–020/022 and RO-C3-001/008–012/015/020/022.
+No change to any research obligation, law or production path.
+
+## S7 · Direct die selection for hunger · 2026-12-14
+
+**Completed · exact comparison passed.** S6 failed at the boundary
+where a single bodily reason changes its die. Can the game select that
+die directly while retaining the exact experience and every other reader?
+
+### Domain and equivalence
+
+For a single current [Need](../../src/assembled/need.ts) response with
+one independently supported positive base, let U be the authorized
+sensor upper bound and T the positive need threshold. Only consider
+0 ≤ U < T. No evidence, a known zero and a positive need with no response
+remain distinct. A hidden physical level is never an operand.
+
+The exact pressure is p = (T − U)/T. The [compiler](../../src/assembled/reasons.ts)
+groups by candidate, motive and referent. A sole cause starts with
+empty prior support. Overlap is zero, independence one and its bounded
+base is p/(1+p) = (T − U)/(2T − U). Zero other roles leave this value
+as the relevance. Only the calibrated activation threshold zero and
+cutoffs 1/5, 2/5, 3/5, 4/5, 1 qualify. The first cutoff leaves the
+default four sides unchanged. The base is at most 1/2. Consequently
+the only possible step is at 2/5. Multiplying by the positive denominator
+gives 5(T − U) ≥ 2(2T − U), equivalently **3U ≤ T**. Equality takes six.
+
+Use that comparison for the die, keep the original exact pressure for
+appraisal, support and reports, and decode the original bounded base,
+coverage, source trace, modifiers and distribution. Keep the task and
+every other group on the full path. Never compute the full Need group
+and then overwrite its die. Bind the current sample to the same
+description within one settlement. Discard temporary data on failure,
+completion or restore. Missing evidence, stale or changed descriptions,
+multiple responses, altered calibration or unsupported roles use the
+original compiler. Do not round the cutoff.
+
+### Approved observation contract · S7 only
+
+Reuse the two full [S6 saves and observations](CHARACTER_REDUCTION_S6.json.gz)
+at 0.186, seed bytes 7, identical models, inputs, permissions, clocks,
+task and response routes. Match A with A and B with B through instant
+3 including the pending sample at 4. Align by original event, actor,
+opportunity, option, witness, recipient, channel and occurrence. Require
+byte equality at every checkpoint for the state, outputs, trace, decision
+history and entire save. No internal event may vanish. Check exact
+world actions, outcomes, timing, eligibility, odds, expression, intensity,
+speech, silence, access, private evidence, learning and identity feedback.
+Require every random algorithm, address, purpose, span and result exact.
+
+Require a live direct compilation at 3 in both arms. A has U=21, a
+four-sided Need and refill probability 1/3. B has U=20, a six-sided
+Need and a tie at 1/2. Keep the 1/6 increase and both refills. Check
+the decision that actually consumed the result. Probe both sides and
+equality, missing and zero input, calibration and scope guards without
+extra character starts. Pin actual implementation, decoder and sources.
+No full result may enter the candidate or its decoder.
+
+Originally four starts maximum, A and B plus repeat B and restore B from its own
+save at 2. No new full starts. Count the work that actually disappeared
+including cutoff comparisons, exact reconstruction, binding, dispatch,
+merge and fallback. Separate setup, ongoing work, replay, persistent
+and temporary fields, updates, draws, logical events, wakes and growth
+per settled instant. No assumed removal of pressure arithmetic or
+duplication of E1 savings. Reopen on new calibration, additional
+evidence, mixed motives in one group, modifier changes, altered reports
+or a different sampling boundary. Stop at a mismatch, missing exposure,
+cap or completed comparison.
+
+### Result · S7 preserved the change in refill odds
+
+**DERIVED · die and single-source role totals in the stated domain.**
+The direct branch selected the actual Need die in the decision at 3.
+The full task compiler received both commitment descriptions and no
+Need description. Both arms preserved the one-unit intervention's
+**1/6 increase** in refill probability, including the tie in B.
+
+| Arm | Sensed upper U | Pressure | Bounded base | Die | Refill odds, full and S7 | Final reserve |
+| --- | ---: | --- | --- | ---: | --- | ---: |
+| A | 21 | 13/20 | 13/33 | 4 | 1/3 | 50 |
+| B | 20 | 2/3 | 2/5 | 6 | 1/2 | 49 |
+
+Both completed the refill and received 30 units. The shortcut preserved
+the task's separate appraisal, the change in roll mode, both addressed
+draws, the exact report and the entire pending queue including sample 4.
+No speech, public affect change or nonzero identity contribution was
+elicited here. This is one competitive choice and says nothing about
+later meal frequency or a second source of hunger evidence.
+
+[Trial](../../src/test/characterNeedDie.test.ts) ·
+[direct branch and decoder](../../src/test/fixtures/needDie.ts) ·
+[primary receipt](CHARACTER_REDUCTION_S7.json.gz)
+
+All nine checkpoints in A, B and repeat B matched the S6 full saves,
+state, outputs, trace and decision history byte for byte. The detached
+checks covered both sides of the boundary, rational equality, zero
+upper bound, known zero pressure, missing input, expired selection,
+response count, changed or removed descriptions, calibration, domain,
+coverage and rounding.
+
+**Collector history.** The [first setup](CHARACTER_REDUCTION_S7_FAILURE.json.gz)
+assumed every registry identifier contained text. It stopped before
+a start. Matching the typed identifier fixed it. The
+[second attempt](CHARACTER_REDUCTION_S7_FAILURE2.json.gz) completed A
+before a detached probe supplied an illegal description label. Reused A
+unchanged and pinned the running code separately from the probes.
+Changed the detached strength within the schema and checked removal
+of the description separately. All twelve scope checks passed on B.
+
+The fourth start reached the exact restored save at 2. The harness then
+expected no setup activity, overlooking the [prefix replay](../../src/assembled/character.ts)
+performed by restore. It stopped before advancing to 3. The owner
+authorized one replacement restore and one small separate receipt.
+The [continuation](CHARACTER_REDUCTION_S7_RESTORE.json.gz) checked the
+replayed fallback against B's original work at 2 and continued from B's
+own candidate save. Instant 3 again took the direct path and matched
+both uninterrupted B and full B, giving **10 exact checkpoints** in
+total. Five starts including the interrupted restore, zero fresh full
+runs. No further testing authorized by this result.
+
+### S7 work per arm
+
+At 1 no compiler ran. At 2 one admission attempt found no current sample,
+so one dispatch used the full compiler. At 3 one admission produced one
+binding, one dispatch took the direct path and the full compiler still
+handled the two task descriptions. Both arms have the same counts.
+
+| Work on the single Need group at 3 | Full | S7 |
+| --- | ---: | ---: |
+| General group insertions | 1 | 0 |
+| Role/sign filter passes | 8 | 0 |
+| Support overlap divisions | 1 | 0 |
+| Bounded role calculations | 4 | 1 |
+| Relevance additions | 3 | 0 |
+| Die cutoff comparisons | 5 | 0 |
+| Direct die multiplies / comparisons | 0 / 0 | 1 / 1 |
+| Modifier scales / standing plans | 3 / 1 | 0 / 0 |
+| Distribution constructions | 1 | 1 |
+| Pressure evaluations across all three readers | 3 | 3 |
+
+Divide the at-3 deltas by three for a per-settled-instant average in
+either primary arm. Four fewer die comparisons at this one opportunity
+means 4/3 fewer per instant **on die selection alone**. The alternative
+also checks the binding, including a full description match, checks one
+calibration identity, validates route, role, motive, support, pressure
+and bounds, scans two other descriptions for conflicts and domain limits,
+and rebuilds the task-only input. It inserts one nucleus and one report
+row with two ordering comparisons. The temporary binding holds U, T and
+the encoded description. No binding survives a settlement. Setup per
+start checks the threshold, five cutoffs and two modifier definitions
+and retains one calibration key. The test harness also pins the input
+declaration independently.
+
+Both paths still produce the exact bounded base, source trace, coverage,
+distribution, report and decision. Neither saves a pressure evaluation.
+No E1 sharing was enabled. A dedicated single-source branch can skip
+generic work, but total savings depend on binding, validation and merge
+costs. The decoder still needs the bounded value, so comparing that
+value directly with 2/5 would also deserve consideration if already
+available. No net cost or population capacity claim.
+
+For both paths in both primary arms, the [S6 census](#s6-cost-and-stop)
+applies by exact equality. Instants 1, 2, 3 respectively ended with
+18/24/32 stored entries, 4/6/16 mutation diffs, 15/25/65 logical events,
+0/0/2 draws, 8/45/80 outputs added and 1/0/2 episodes added with no
+removals. One settled instant per checkpoint. The receipt's wakes count
+these scheduler advances. The shortcut schedules no wake of its own.
+Absolute process wake counts remain unmeasured. Repeat B has the same
+costs. Each restore replays instants 1 and 2, including 40 logical
+events, one unbound fallback and zero pressure calculations or draws.
+Replay reconstructs existing history and adds no new simulated instant.
+
+## S6 · Hunger versus commitment · 2026-12-14
+
+**Completed · four-strength shortcut rejected.** Can a small increase in hunger
+change the chance of interrupting a task to replenish reserve? S5
+established the sequence of felt needs with just one eligible option
+at each changed reading. That leaves the effect on competition open.
+
+### What the existing records show
+
+The [M517 joint outputs](ASSEMBLED_CHARACTER_M517_NEED_EVIDENCE.json)
+have two choices at 2 with equal odds. Both are supported by hunger.
+At 3, contact one has a Commitment reason **and** an EmbodiedFuelDeficit
+reason. Contact two has the same bodily reason. The odds are 377/432
+and 55/432 respectively. Both bodily reasons use strength 49/109 and
+six-sided dice. Disabling both bodily responses leaves only contact one.
+Neither control isolates a choice between satisfying the need and
+honoring the commitment. The fixture's one-response option keeps the
+first instruction, which also favors the task.
+
+### One new paired counterexample
+
+Start with the [M517 lift](../../src/test/assembledNeedFinal.test.ts)
+of [the current joint fixture](../../src/test/fixtures/assembledNeedCurrent.ts).
+Validate its original registry, inputs, initial state and seed before
+the edits. Preserve seed bytes 7, capacity 100, threshold 60, sensor
+width 1, zero bias, task, permission, intervention schedule and clocks
+except as stated here. These are the stimulus and parameter edits
+for both arms. No new law or priority bonus.
+
+- Start at reserve 23 at instant 0. Drain 1 per instant in A and 4/3 in
+  B. Rate is the only between-arm intervention.
+- Omit only the body sample at 2 so a hunger-only action cannot preempt
+  the conflict. Retain the priority display and ordinary task adoption.
+  Require no earlier feeding, current pressure or competing act.
+- Set the declared Need response to task-instruction-two alone. Keep
+  contact one for the task. Configure the [body effect](../../src/assembled/actionBody.ts)
+  of contact two to request 30 reserve units on success, delay zero.
+  Contact one requests zero. A blocked or unexecuted act earns nothing.
+  This is a controlled refilling action. No learned efficacy, food
+  vocabulary or natural feeding schedule is assumed.
+- End after settling instant 3, including execution, identity qualification,
+  consequences and any pending events. This tests a single opportunity
+  to interrupt the task. It cannot establish a first meal time across a day.
+
+**Why these rates.** The full [pressure](../../src/campaign3/embodiedMath.ts)
+at 3 should use upper bounds 21 and 20, yielding 39/60 and 40/60.
+A single independent positive reason of magnitude p has bounded base
+p/(1+p). The [reason compiler](../../src/assembled/reasons.ts) tests
+that value against the model's declared cutoffs. The two full bases
+13/33 and 2/5 fall just below and exactly on the expected 2/5 boundary.
+Verify the actual loaded calibration and consumers first. No adjustment
+if the anticipated transition is absent.
+
+### Approved observation contract · S6 only
+
+Use 0.186 at 205bd30db as the sole reference. Collect the two intact
+arms first. Require admitted current evidence, separate active nuclei
+for the task on one and the bodily need on two, both options feasible,
+two positive probabilities and a higher probability for refilling in B.
+Record all supporting and modifying signals separately, including the
+effect of pressure on task appraisal. Require equal prior opportunities
+and no competing change to the grounds of the commitment. If altered
+appraisal changes its effective modifier, report the coupled effect
+and leave attribution to the direct route unresolved. If the conflict
+or change in odds is absent, stop as unexposed. No replacement inputs.
+
+Only then switch on the unchanged [S5 classifier and decoder](../../src/test/fixtures/pressureBands.ts)
+for A and B. Fix the implementation at creation and restore. Record
+source, registry, input, seed, model and run fingerprints, actual readers,
+weights, guards, fallback and decoder. No other shortcut. Match inside
+each arm by stimulus, instant, actor, observer, opportunity, option and
+causal occurrence. Never match by winner or reset the character.
+
+- Keep S5's exact world, witness and recipient channels. Require identical
+  eligibility, attempts, target, execution, interruption, timing, order,
+  reserve effects, expression including intensity, speech, reports, access,
+  silence, disclosure and delivery through 3. Preserve actual and perceived
+  facts, unknown versus zero, source support, private boundaries, learned
+  consequences and identity feedback. Match each draw by algorithm,
+  purpose, address, span and result. A different required span is a failure.
+- Only current private pressure, resulting numeric appraisal, concern,
+  reason and arbitration weights and their diagnostic copies may vary
+  under S5's restrictions. Check live consumers, stored state and pending
+  work. Preserve protected probabilities exactly. Stop conditional
+  comparison on the first unmatched causal history or hard breach.
+- At the common pre-choice context report actual probabilities over the
+  union including withholding. Report eligibility separately. Measure the
+  maximum per-action error and total variation, and the same norms for
+  the B minus A intervention. Preserve ties, ordering and direction,
+  including the reference response to depletion. Losing that response
+  fails even if the same action wins. One percentage point flags other
+  odds for review. No general equivalence inference or statistical trial.
+
+**Budget and limits.** One pair, two full starts, two alternatives and,
+if the primary checks survive, a candidate repeat and restore of B from
+its own save at 2. Six starts maximum. Require candidate repeat and
+restore byte equality. Report full and candidate fields, evaluations,
+guard and decoder costs, writes, events, wakes, draws and history per
+settled instant. Separate setup, restore and E1 sharing. Retain the first
+counterexample. Reopen for different response routes, task strength,
+sensor grids, learning or actual meal timing. No automatic follow-up.
+
+### Result · S6 rejected the four-strength shortcut in competition
+
+**RETAINED · the distinction at sensed upper bound 20 for this direct
+Need.** A single unit of additional depletion raised the full chance of
+refilling from 1/3 to 1/2. The replacement gave 1/3 in both arms. It
+erased a 16⅔ percentage point effect, changed the tie to a task advantage
+and changed a required draw. All four runs actually refilled. The common
+winner concealed every one of these differences.
+
+[Trial](../../src/test/characterPressureCompetition.test.ts) ·
+[paired fixture](../../src/test/fixtures/pressureCompetition.ts) ·
+[receipt with compressed checkpoint saves](CHARACTER_REDUCTION_S6.json.gz) ·
+[preflight failure](CHARACTER_REDUCTION_S6_FAILURE.json.gz)
+
+| At instant 3 | Reserve / sensed upper bound | Private pressure | Bounded Need | Need die | Refill probability | Task probability |
+| --- | --- | --- | --- | ---: | --- | --- |
+| A full | 20 / 21 | 13/20 | 13/33 | 4 | 1/3 | 2/3 |
+| A bands | 20 / 21 | 5/8 | 5/13 | 4 | 1/3 | 2/3 |
+| B full | 19 / 20 | 2/3 | 2/5 | 6 | 1/2 | 1/2 |
+| B bands | 19 / 20 | 5/8 | 5/13 | 4 | 1/3 | 2/3 |
+
+**Where the odds changed.** The task had base 1/2 and a six-sided
+die throughout. Its situational strength was 33/433 in A and 1/13 in B,
+versus 13/173 for both alternatives. All effective modifiers remained
+zero. The direct Need alone changed die size. Both options were available
+and supported by distinct motives. Instant 2 had no candidate or action.
+All three pressure readers used the same admitted sample at 3.
+
+A had zero probability error. In B and in the B minus A contrast, maximum
+absolute error and total variation were each 1/6. The one-point flag
+was exceeded. Losing the response and changing the required draw each
+independently reject the shortcut under the approved rule. B changed from
+PlayerFacingRoll to QuietRoll. The reason addresses and keys matched.
+The task draw stayed at zero-based result 1 over span 6. The Need draw
+changed from 4 over 6 to 2 over 4. The first non-exempt change appeared
+at compilation in the Need die (407 field 4), before arbitration.
+
+**What stayed exact.** Both paths in each arm chose contact two and
+completed two protocol counts. Each received 30 units with no overflow,
+ending at 50 in A and 49 in B. All six paired checkpoint states matched.
+The changed authorship potential in B (7/9 → 10/21) produced no identity
+contribution here. CommitmentFidelity was insignificant and Protection
+had no eligible channel. Speech and direct public affect intensity were
+unexposed. No later behavior or general eating frequency was tested.
+
+**A narrower possibility.** For one positive direct Need signal with no
+overlapping support, p = (T − U)/T and its base is p/(1+p). The current
+calibration starts at four sides, advances to six at base ≥ 2/5 and
+cannot reach eight at 3/5 since this base is at most 1/2. The six-sided
+condition reduces to **3U ≤ T**. A future implementation could choose
+the die directly from authorized evidence. Keep unknown and zero
+separate. This algebra covers only the die. Appraisal, evidence,
+relevance, intervention effects and identity still have their own
+readers. No independent shortcut was tested or earned here.
+
+### S6 cost and stop
+
+Per arm across three settled instants, each path made three weight
+evaluations at 3 and none at 1 or 2. Full → bands per arm and change
+per settled instant were 3 → 0 subtractions (−1), 3 → 0 divisions (−1),
+9 → 12 arithmetic comparisons (+1), 0 → 3 reader guards (+1) and
+0 → 3 classifications and lookups each (+1 each). No fallback.
+Setup per threshold adds one validation, a division, two additions,
+three cut points and access to six shared levels. E1 could already
+reduce the full arithmetic to one subtraction and one division plus
+its own guards. Stored facts, independent wakes and history were unchanged.
+
+| Both paths in each arm | 1 | 2 | 3 | Total |
+| --- | ---: | ---: | ---: | ---: |
+| Stored entries | 18 | 24 | 32 | 74 summed, 32 peak and end |
+| Logical events | 15 | 25 | 65 | 105 |
+| Contributions | 16 | 51 | 99 | 166 |
+| Mutation diffs | 4 | 6 | 16 | 26 |
+| Draws | 0 | 0 | 2 | 2 |
+| Episode additions / removals | 1 / 0 | 0 / 0 | 2 / 0 | 3 / 0 |
+| Outputs added | 8 | 45 | 80 | 133 |
+
+All count deltas are zero in this table. Pressure ran inside existing
+readers. Absolute process wakes remain unmeasured. The preflight
+calendar assertion originally omitted the sample at 4. It failed before
+creating a character. Corrected the assertion and retained the future
+event in both arms. The full pair qualified, A matched and B supplied
+the counterexample. Four starts of six. No repeat, restore, tuning or
+further trial after the hard failure. The full engine remains unchanged.
+
+## S5 · How precisely must a character feel a need? · 2026-12-14
+
+**UNRESOLVED · local comparison completed.** Keep what happened
+to the body and what the character sensed exact. Ask whether a few
+strengths suffice for the influence that reading has on a choice.
+See the [result](#result--2026-12-14--local-comparison-passed) and [completed card](CURRENT.md).
+
+### What the reference can tell us
+
+In the [intact census](CHARACTER_REDUCTION_N1.json.gz), count the
+`pressure` calls tagged `context/positive` or `context/zero` once each.
+The offer and reason calls repeat these operands. All thresholds are 60.
+Of 112 opportunities, 14 lacked an input, five yielded known zero and
+93 yielded positive pressure.
+
+| Admitted upper bound | Reference pressure | Readings |
+| --- | ---: | ---: |
+| 1 | 59/60 | 4 |
+| 10 | 5/6 | 73 |
+| 20 | 2/3 | 4 |
+| 30 | 1/2 | 12 |
+| 60, 81 or 100 | 0 | 2, 2 and 1 |
+
+A success on the most frequent input would say little about weak needs.
+The survey contains **no positive pressure below half** and no configured
+Need response. A1 changed the odds in 13 of 91 decisions while preserving
+the visible choices. Several bodily inputs changed together in A1, so it
+cannot tell us how much precision pressure alone needs.
+
+### Rate, relief and return
+
+[Reserve](../../src/campaign3/embodiedMath.ts) already advances across a
+gap in one operation, max(0, amount − rate × elapsed). Keep the amount
+and instant of the last physical change and the configured rate. A band
+alone loses time to the next transition. With unit drain and M507's grid,
+levels 50 and 59 both give upper bound 60 and zero pressure. They reach
+49 after one and ten instants respectively. A character sampled only at
+the end of the gap must still get the correct reading. Crossing a hidden
+boundary grants no observation and schedules no action by itself.
+
+The original proposal used [M517](ASSEMBLED_CHARACTER_M517_RESULT.md)
+with zero passive drain and [sensing](../../src/ui/breadthBaseline.json)
+with repeated readings within each arm. Neither measures relief followed
+by return. Use the existing [M507](ASSEMBLED_CHARACTER_M507_RESULT.md)
+[receipts](ASSEMBLED_CHARACTER_M507_EVIDENCE.json) for two contrasts
+sharing the fast arm. All start at 80 with threshold 60, width 10 and
+seed 0. Preserve the original inputs and endpoint 101.
+
+| Reference arm | Reserve at 1, 31, 41, 61 | Pressure at decisions 31, 41, 61 |
+| --- | --- | --- |
+| Drain 1, delivery at 31 | 79, 49, 69, 49 | 1/6 → 0 → 1/6 |
+| Drain 1/2, same delivery | 79.5, 64.5, 89.5, 79.5 | 0 → 0 → 0 |
+| Drain 1, delivery omitted | 79, 49, 39, 19 | 1/6 → 1/3 → 2/3 |
+
+All nine reference decisions consumed the context and reached execution.
+Check physical reserve before delivery, the admitted interval, pressure at
+each decision and the subsequent delivery or its absence. Require exact onset, relief and
+return at observed opportunities. Preserve equality, increasing pressure
+without delivery, fast versus slow ordering and the separation of reasons
+at 41. Log signed changes per elapsed interval for reserve and private
+pressure separately. No inference about decisions between observations.
+M507 exercises appraisal and reasons. Require reader path witnesses even
+with empty response lists. Direct Need competition and biased
+sensing stay open outside this comparison.
+
+### Tested change to B02 and M01
+
+On an authorized **current** selection only, replace the numeric weighting
+in [joint appraisal](../../src/assembled/appraisal.ts) and both
+[Need readers](../../src/assembled/need.ts). Keep the exact sensor record,
+experience, threshold, access checks and selection. Use its upper bound U
+and positive threshold T. Keep [reference validation](../../src/campaign3/embodiedMath.ts)
+and distinguish denied or absent evidence from a known zero. Recalled
+evidence and B03 capacity vulnerability keep their existing calculations.
+No change to reserve, sleep, stress, intoxication or memory.
+
+| Input after validation | Candidate weight |
+| --- | ---: |
+| No admitted reading | Unavailable |
+| U ≥ T | 0 |
+| 3T/4 ≤ U < T | 1/8 |
+| T/2 ≤ U < 3T/4 | 3/8 |
+| T/4 ≤ U < T/2 | 5/8 |
+| 0 < U < T/4 | 7/8 |
+| U = 0 | 1 |
+
+Four equal intervals with fixed midpoints keep the private error at most
+1/8 and preserve the exact inactive and saturated endpoints. This bound
+says nothing about choice error. Compare against shared threshold cuts
+directly. Never compute exact pressure first, look up a case by identity
+or retain a second pressure meter. The decoder reads its own level.
+Check equality and both sides of each cut, zero, maximum, denial, invalid
+operands and the M517 hidden reserves 11 and 19 with identical admitted
+upper bound 20 at the readers. No extra character executions for these
+controls. Do not infer behavior near a cut from an arithmetic check.
+
+### Approved observation contract · S5 only
+
+- Match full and candidate within each arm by original causal input,
+  actor, authorized observer, opportunity, channel and occurrence. Check
+  order and clock independently. Never pair by winner. Keep the world,
+  each witness and each recipient separate. Distinguish silence, denial,
+  no opportunity and missing observations. Record uncovered channels.
+- Require exact acts, targets, quantities, attempts, completion, failure,
+  outcomes, durations, timing, visible effects, emitted affect including
+  intensity, reports, speech, payloads, access and delivery. Check the
+  whole sequence through the endpoint, including recurrence, persistence,
+  recovery and absence. No extra events, drift or cancellation across arms.
+- Permit changes only to private numeric pressure, the resulting private
+  appraisal, concern and reason weights, and their numerical arbitration
+  records within the limits below. Identify each changed field and its
+  cause, including any copies in diagnostic records. A private Need
+  diagnostic cannot excuse changing an emitted report. Preserve categories,
+  provenance, independent motives, support, permissions, actual and
+  perceived facts, eligibility, thresholds, learning and identity feedback.
+  Match each draw by algorithm, semantic address, purpose, span and result.
+- Before each choice require identical causal inputs apart from this
+  instant's declared weighting. Check all prior consequences and history
+  read by that choice. No resetting either character. Record the first
+  divergence. Stop comparing odds when contexts separate. A changed
+  protected fact fails immediately. Ambiguous correspondence, missing
+  operands or an unexercised required consumer leave the test unresolved.
+- Compare the actual probability of every action in the union including
+  withholding. Record eligibility changes separately as failures. For a
+  matched decision report maximum absolute change and total variation
+  (half the sum of absolute changes), including the corresponding changes
+  in the two intervention contrasts. Require exact direction, ties and
+  null effects. Check opportunities and eligibility even where only one
+  arm acts. Learned, identity-dependent and other protected odds stay exact.
+- Keep one percentage point as a flag for
+  other odds and contrasts. Preserve and report the first crossing and
+  worst change. A flag alone leaves fidelity unresolved and allows the
+  remaining matched observations on this card. No larger margin assumed.
+  A coincident winner cannot excuse a changed probability. Stop on any
+  hard failure. No classification or long-run claim from this screen.
+
+### Cost comparison specified before the trial
+
+A positive reading currently needs a subtraction and division at each
+reader. E1 already permits one evaluation per identical selection.
+Report the full path and S5 separately. Compare the incremental trade
+against one exact evaluation per selection as well, without running E1
+inside S5 or crediting its sharing twice. Charge three shared cut points
+per threshold, construction, validations, comparisons, level reads,
+decoding and downstream arithmetic. No assumed persistent field saving.
+Keep counts per arm and settled instant for evaluations, writes, stored
+facts, events, wakes, draws and history growth. Separate setup, replay,
+diagnostics and unknown counts. Give the break-even condition or record
+no benefit. Reopen on new sensor grids, thresholds, active weak needs,
+recalled evidence, learned relief, expression or new downstream consumers.
+
+### Result · 2026-12-14 · local comparison passed
+
+**The timing survived. The slope changed.** The exact reserve anchor,
+rate, grid and pre-delivery sample still determine when pressure can
+appear. Four interior strengths preserved the order of the readings at
+these decisions. They changed the size of the steps. Keep the exact
+anchor and rate. The replacement weight remains **UNRESOLVED**.
+
+[Trial](../../src/test/characterPressureBands.test.ts) ·
+[adapter and decoder](../../src/test/fixtures/pressureBands.ts) ·
+[receipt](CHARACTER_REDUCTION_S5.json.gz) ·
+[interrupted control](CHARACTER_REDUCTION_S5_FAILURE.json.gz) ·
+[interrupted comparison](CHARACTER_REDUCTION_S5_FAILURE2.json.gz)
+
+| Original M507 arm | Full pressure at 31 → 41 → 61 | S5 pressure | Full → S5 net situational reason at each decision |
+| --- | --- | --- | --- |
+| Fast | 1/6 → 0 → 1/6 | 1/8 → 0 → 1/8 | 49/169 → 63/223, unchanged 7/27, 49/169 → 63/223 |
+| Slow | 0 → 0 → 0 | 0 → 0 → 0 | 7/27 unchanged at all three |
+| Missed refill | 1/6 → 1/3 → 2/3 | 1/8 → 3/8 → 5/8 | 49/169 → 63/223, 7/22 → 77/237, 7/19 → 91/251 |
+
+At 31 the fast and missed arms both sensed the interval ending at 50
+before receiving 30 and 0 units respectively. All physical levels in
+the table above matched exactly. The strongest limit appeared without
+the refill. Over 10 and then 20 instants, full pressure grew by 1/6
+and 1/3, the same mean rate of 1/60 per instant. S5 grew by 1/4 in
+both intervals, first 1/40 and then 1/80 per instant. That is 50%
+faster then 25% slower. These are changes between observations.
+No additional observations were made inside either gap. At all five
+positive probes the absolute error in private pressure was 1/24.
+The approved contract required order and timing, with no slope margin.
+
+**Exposure.** All 66 primary checkpoints through 101 matched on actual
+state, admitted evidence, attempts, outcomes, timing, learning, eligibility
+and addressed draws. Across 45 decisions and 30 between-arm comparisons
+the largest per-option and total variation changes were both zero.
+All nine probes had **one option with probability one** and withheld
+action. The two-option decision at 3 preceded the changed readings.
+The sole applied act per arm was at 2. No speech, public affect intensity
+or live direct Need response was demonstrated. The odds flag had no
+competitive test at a changed pressure. A successful comparison cannot
+establish when a character will interrupt a task for food.
+
+**What changed privately.** All three current readers ran at 31, 41
+and 61 in every arm. A recalled input at 2 kept its exact calculation.
+The first difference was fast at 31. Pressure 1/6 → 1/8 changed both
+appraisal coordinates from 49/120 to 63/160. Concern, task signal,
+net reason, relevance and the pre-choice alignment changed. The frozen
+CommitmentFidelity channel copied 49/218 → 63/286. Authorship and both
+identity contributions remained exactly zero. The receipt records changed
+fields and copies. Fast also changed at 61, missed at 31, 41 and 61.
+Slow had identical saves throughout. Isolated reader controls returned
+5/8 for hidden reserves 11 and 19 on the same grid, zero at 100 and no
+pressure without evidence. Boundary, saturation and invalid input checks
+are local controls only.
+
+**A private copy crossed an instant.** The stress event due one instant
+later stores a copy of joint appraisal in the shared report's attachment.
+[Stress](../../src/assembled/regulatoryStress.ts) reads the status and
+uncontrolled coordinate. Here the status was Unavailable and the
+coordinate list empty on both paths. The comparator checked both exactly.
+Reversing only the recorded private joint scalars in that attachment
+reproduced the full continuation hash, including the entire queue, at
+all five affected saves. The next-instant changes were confined to
+three copied appraisal fields in each trace/output comparison. No
+changed stress input, anchor or hidden read. Reopen if that attachment
+gets a new reader, or a live stress signal, qualifying identity update
+or expression consumes the change.
+
+### Costs per primary arm
+
+Each arm had 22 settled instants. Counts below exclude replay and setup.
+The implementation ran all readers, with E1 disabled. Each row reports
+full → S5 totals followed by the signed change per settled instant.
+
+| Operation | Fast | Slow | Missed refill |
+| --- | --- | --- | --- |
+| Weight evaluations | 10 → 10 (0) | 10 → 10 (0) | 10 → 10 (0) |
+| Subtractions | 10 → 1 (−9/22) | 10 → 1 (−9/22) | 10 → 1 (−9/22) |
+| Divisions | 6 → 0 (−6/22) | 0 → 0 (0) | 9 → 0 (−9/22) |
+| Arithmetic comparisons | 30 → 33 (+3/22) | 30 → 21 (−9/22) | 30 → 39 (+9/22) |
+| Reader guards | 0 → 10 (+10/22) | 0 → 10 (+10/22) | 0 → 10 (+10/22) |
+| Classifications and decoded lookups, each | 0 → 9 (+9/22) | 0 → 9 (+9/22) | 0 → 9 (+9/22) |
+
+Each guard checks current evidence, experience, selection, phase, time
+and threshold as applicable. One fallback per arm. Setup adds three
+cut points per threshold, one validation, one division and two additions.
+Six shared numeric levels and an unavailable case. Existing downstream
+arithmetic still runs. Each path per arm had 990 summed state entries
+(45 per instant, peak and end 48), 912 events, 1,418 contributions,
+231 mutation diffs, two draws, five episode additions, no removals and
+1,206 output additions. Per-instant means for these totals are the
+totals divided by 22. All differences zero. No independent pressure wake
+or history. Absolute process wakes remain unmeasured.
+
+E1 would already permit one exact result per current selection plus
+the recalled calculation. For these operands that leaves four
+subtractions and 2, 0 and 3 divisions respectively, before E1 guards
+and sharing costs. S5 must save enough of that remaining arithmetic to
+pay for guards, cut points, classification and decoding. No general
+net saving demonstrated. No capacity claim.
+
+### Evidence and corrections
+
+Owner approved the revised S5 contract and one replacement control.
+Nine starts total. The first full fast run stopped at 31 because the
+new test compared local outcomes to an M507 window containing all 15
+outcomes through 101. The replacement matched all 16 prior checkpoints,
+checked the local projections and then reconstructed each complete M507
+window against its original hash. All three full arms matched their
+terminal pins. The next stop was the private pending copy above. Both
+failed receipts retain their source hashes and observations.
+
+Reused the completed fast control. The test compared the actual repeated
+candidate prefix with the first 16 candidate checkpoints through 31.
+For fast, reversing recorded numeric differences in comparison data
+had to reproduce the independent full trace and output hashes at each
+changed checkpoint and thereafter. The running character never used
+control values. The uninterrupted suffix matched six restored checkpoints
+byte for byte from its own save at 31, including the pending event at 32.
+Restore replayed one fallback and three band reads, then six band reads
+in the suffix. Slow and missed used direct paired comparisons.
+The original 0.186 engine, O1, M507 and registry dispositions are unchanged.
+Stop with this scoped result. No broader trial or adoption.
 
 ## E8 · Share incident and valence calculations within one target · 2026-12-12
 
