@@ -1,4 +1,4 @@
-# Character optimization · Integration · 2026-12-15
+# Character optimization · Minimum viable character · 2026-12-15
 
 [Plan](CHARACTER_OPTIMIZATION_PLAN.md) · [Reduction map](CHARACTER_REDUCTION_MAP.md)
 
@@ -9,33 +9,31 @@ Preserve 0.186 at 205bd30db, O1, M570, nine conditions, 21 members,
 | --- | --- |
 | Research obligations | **0 active / 18 conditional / 0 unowned** |
 
-## I1–I2 · Research integration complete
+## MVC1–2 · Combined gate passed after correcting the task key
 
-[Integrated character and measurement table](CHARACTER_REDUCTION_MAP.md#integrated-character--2026-12-15)
-· [Rules for combining readers](CHARACTER_REDUCTION_MAP.md#which-rules-compose)
+[Earlier failure](CHARACTER_REDUCTION_MVC1.json.gz) preserved.
+The final live witness failed at characterMinimum.test.ts:158.
+No adjacent plan/visit pair. [MVC2](CHARACTER_REDUCTION_MVC2.json.gz)
+matched all 278 primary checkpoints and 30 saves with 460 live joins.
+Memory B repeat and restore matched. Types and boundaries passed.
 
-**I1.** [Adapter](../../src/test/fixtures/integrated.ts) ·
-[Trial](../../src/test/characterIntegration.test.ts) ·
-[Receipt](CHARACTER_REDUCTION_I1.json.gz).
-30 primary arms, 278 exact checkpoints, 30 exact endpoint saves,
-one repeat and one compact continuation. Same 8,974 events and
-50 addressed draws. No earlier trajectory was regenerated.
+## MVC3 · Both returns preserved behavior
 
-**I2.** [Narrow domains](../../src/test/fixtures/integratedDomains.ts) ·
-[Trial](../../src/test/characterIntegrationDomains.test.ts) ·
-[Receipt](CHARACTER_REDUCTION_I2.json.gz).
-Seven starts and 66 exact comparisons including four initial
-snapshots and two promoted entries. Preserved competing refill
-odds, inhibition, mistaken recall and correction, learned motives
-and archival reasons. Detached reader probes are counted separately.
+[Reduction map](CHARACTER_REDUCTION_MAP.md#minimum-viable-character--2026-12-15)
+and [return evidence](CHARACTER_REDUCTION_MVC3.json.gz).
 
-Both packages used one serial validation job at a time. Focused
-collectors, types and reference boundaries passed. The second
-collector selected only the named test from the historical graph.
-Check the receipts with collection variables unset.
+Four initial starts and four independent restores. A second failure
+led to a route switch. Two successes kept the original route. Both
+M447 terminal saves matched. Both D2 contests preserved different
+refill odds and visibility after promotion through two deadlines.
+Conditional deadline batching leaves the actual decision at full detail.
 
-The switch is test-only. Full audit, exact pressure, protected
-distinctions and the reference remain. No production adoption,
-capacity forecast or follow-on campaign. Keep narrower fallbacks,
-counterexamples, obligations and M570 acceptance requirements open
-as specified in the map.
+Use characterlab/minimum/2 and minimumDecoder/2 for active settlement.
+Use characterlab/minimumReturn/1 and minimumReturnDecoder/1 only at
+save boundaries. The two layouts replace one another. Keep clocks,
+pending events, private knowledge, learned support and the archive.
+
+The bounded MVC investigation is complete. No active validation.
+Keep the reference as default. A whole-character adoption decision
+still requires the original scope, conditions and net portable benefit.
+No change to research obligations or formal semantics.

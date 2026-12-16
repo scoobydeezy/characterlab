@@ -2,6 +2,16 @@
 
 ## What the game can use
 
+**[Minimum viable character · what has to survive a wake](#minimum-viable-character--2026-12-15)**
+
+Keep the character's own evidence, current commitments, unfinished
+consequences and learned support. Let the scheduler hold fixed inputs
+and the archive hold earlier reports. In 30 runs, the compact character
+reached the same 278 checkpoints. In two additional pairs, it still
+changed plans after repeated failure and gave the same different odds
+to two hungry characters who made the same choice. The hardest wake
+still needed 98 dispatches.
+
 **[Integrated character · what can run together](#integrated-character--2026-12-15)**
 
 All 30 primary trajectories retained exact behavior. In the focused
@@ -1179,6 +1189,206 @@ writer, multiple sources, changed order, altered rollback or partial saves.
 No transfer to reward, person, position, reserve or social perception
 has been tested. Preserve B05/B06/B08, MEC-001/003–005/011–019/022
 and RO-C3-008/012/020/022.
+
+## Minimum viable character · 2026-12-15
+
+**Use this as an implementable upper bound.** This is the smallest
+combination exercised here. A character between decisions can be a
+set of current facts, the work still owed and a link to its own past.
+It does not need an active copy of every previous decision or an
+update for every empty instant. The experiments keep the original
+laws and exact observations. They do not prove that every remaining
+fact is indispensable.
+
+### What to build
+
+| Lifetime | Information and work | When it matters |
+| --- | --- | --- |
+| Bound once | Model and rule versions, definitions, holder and access, precision horizon, run and random identity. Bind the ordered input calendar outside cognition. | A change of model, access or run invalidates dependent readers. Calendar entries are never evidence about the future. |
+| Across wakes | Current world and private facts, clock, allocators, addressed random state, active files, tasks, bodily anchors, social estimates, memories and consequences still owed. Use the [owner ledger](#which-rules-compose) for the specific readers. | Facts include absence, both sides of a relationship, support for future learning and the distinction between physical state and the last permitted reading. Keep all unclassified owner entries intact. |
+| Until the next event | One cursor into the bound calendar plus the character's pending events. Take the earlier due time, then phase and sequence. | An inserted delivery can preempt a booked input. An appointment change requires rebinding or the ordinary queue. A threshold crossing cannot invent a decision opportunity. |
+| Within one wake | Reconstruct current owners, combine uninterrupted observation stages, give each reader only its permitted evidence, then build offers, resolve, execute and learn in the original order. | Drop temporary indexes when the evidence changes. Preserve actual rolls, disagreements, consequences of failure and original phase boundaries. Commit once. |
+| Between visits | On a save, share repeated task and holder keys. Keep slot presence, separate values, the exact remaining queue and the archive binding. Only the D2 deadline interval can use the tested cheaper return. | Before interaction, recover the saved evidence and settle intervening work. A newly arrived event, a changed deadline, same-time work or a reader needing the current state ends the quiet interval. |
+| On authorized inspection | Reconstruct reports from the original committed blocks and only the permitted records. Keep the trace and source information available. | A later belief cannot rewrite what was said earlier. A historical query does not create experience. |
+
+[Profile](../../src/test/fixtures/minimum.ts) ·
+[Packet](../../src/test/fixtures/minimumState.ts) ·
+[Calendar](../../src/test/fixtures/minimumCalendar.ts) ·
+[Scheduling](../../src/test/fixtures/minimumSchedule.ts) ·
+[Readers](../../src/test/fixtures/minimumReaders.ts) ·
+[Controls](../../src/test/fixtures/minimumControls.ts) ·
+[Combined comparison](../../src/test/characterMinimum.test.ts)
+
+### MVC1 and MVC2 · Active character
+
+Both versions select [I1](#integrated-character--2026-12-15) on one
+prepared 0.186 character. The default reference remains at 205bd30db.
+The [MVC1 receipt](CHARACTER_REDUCTION_MVC1.json.gz) records all 32
+starts. Its final live-use assertion at characterMinimum.test.ts:158
+failed. Adjacent plan and visit records occurred **zero** times in the
+278 primary snapshots. The synthetic pairing test alone would have
+missed this. Preserve the negative result for characterlab/minimum/1,
+minimumDecoder/1, SHA-256
+`0a9e043291d939de772d9c246eec80cc0a29152d9ea6ccdcbb41dda6daa81f70`.
+
+[MVC2](CHARACTER_REDUCTION_MVC2.json.gz) uses
+`characterlab/minimum/2` and `minimumDecoder/2`. Match on the concrete
+task key, independently of enumeration order. All 30 O1 arms matched
+state, outputs, trace and decision history at every instant, and
+all final saves and player presentations matched. I1 work counters,
+A0 fields and trace counts, MVC1 decision and scheduling observations
+also matched. Memory B repeated 14 instants, then a fresh restore
+replayed 12 through the split at 12 and matched 25 and 26. The
+following totals exclude repetitions and restore work.
+
+| Scope across 278 settled instants | Reference | MVC2 | Work that remains or moves |
+| --- | ---: | ---: | --- |
+| State entries summed after each commit | 13,483 | 12,681 | 802 fewer records (5.9%). Mean 48.50 to 45.62. Packet range 25–61. Rebuild on activation and snapshot. |
+| State entries at the 30 endpoints only | 1,757 | 1,617 | 140 fewer (8.0%). Mean 58.57 to 53.90. These endpoints are already in the row above. |
+| Plan and visit records | 920 | 460 | 460 indexes of visits and 460 plan probes. Keep one task, one matching route, **two clocks** and the visit position per pair. |
+| Active file memberships eligible for masks | 508 | 166 | 1,998 ordinal tests including stops. Other memberships stay explicit. |
+| Route observation rows visited | 3,912 | 712 | 100 builds, 712 latest updates and 270 task lookups. Two availability tests per request remain. This precedes the E7 failure monitor. |
+| Singleton body selections | 132 | 132 | One disposition and single-use view each. No multi-candidate ordering required. No saving in sample count. |
+| Scheduler dispatches | 8,974 | 8,656 | 318 fewer (3.5%). Mean 32.28 to 31.14. Peak 98 on both. Preserve all 8,974 logical events, stage calls and their identities. |
+| Settled instants and addressed draws | 278 and 50 | 278 and 50 | Eight gaps already skip 46 empty instants in the reference. Preserve 2,982 mutation differences. |
+| Output and trace growth | 11,889 and 13,003 | 11,889 and 13,003 | Mean 42.77 and 46.77 per instant. No prior rows enter active settlement. H3 links, H4 inspection costs and the full archive remain as in I1. |
+
+A record here is an owner entry or its replacement. The numbers do
+not measure bytes, independent facts or all character memory. Counts
+over successive snapshots repeatedly include unchanged state. The
+packet encoder inspects the whole owner list on commit and decodes
+11,624 incoming records for forward settlements alone. Snapshots,
+validation, archive reconstruction, readers' own retained state and
+restore replay are extra. **Do not budget a full conversion on each
+game update as a saving.** Use the layout natively only where reduced
+storage and dispatch justify maintaining it.
+
+### Where each shortcut stops
+
+- **MERGED · plan and visit.** Plan 996/1 and performance 996/2
+  have distinct writers. Join only equal task and route with the
+  admitted versions. Reinsert the visit at its original position.
+  A fresh plan can leave the old visit running. Unequal keys, changed
+  routes or a missing partner keep separate records. Reopen for a
+  changed visit rule, owner order or multiple visits per key.
+- **COMPRESSED · active files.** For the fixed observer and explicit
+  true memberships, a 64-bit mask represents a strictly ascending
+  run of at least two ordinals in one file family. Decode set bits
+  in order. Keep sequence, windows and holes. An out-of-order record,
+  a different observer or a larger ordinal ends the run. Charge up
+  to 64 bit positions per decoded mask. Reopen for other membership
+  values or observer semantics.
+- **DERIVED · available routes.** The latest issue per task and route
+  determines the original source, usability and expiry. Keep the
+  first equal issue and test validity at the read. An expired newer
+  report does not expose an older offer. Tests distinguish late
+  arrival, expiry, a different task and an explicit contradiction.
+  The 270 requests kept 132 selections, chose another available
+  route 78 times and found no route 60 times, before monitoring.
+  No live expiry occurred. For R requests on one immutable journal
+  of N observations compare 2RN visits with N visits, up to N index
+  changes and R lookups. Prefer the index for repeated inquiries.
+  Do not reuse it across holders, writes or a changed precedence law.
+- **MERGED · observation dispatch.** One eligible leading chain per
+  instant. Reserve exact child addresses and validate each transition.
+  The 108 batches removed 172 dispatches for position, 70 for body,
+  30 for social, 42 for priority and 4 for strategy. The other 170
+  instants took the ordinary path. An equal or earlier phase blocks
+  the next step. Keep the work limit, actual parentage and rollback.
+  A failed second stage published no state change or history. Stop
+  on nonlinear emission. Reopen for a changed phase, dependency or
+  validation rule. Dispatch savings pay only where those checks cost
+  less than the queue work displaced.
+- **DERIVED · pending order.** The 30 initial calendars hold 1,768
+  appointments. After commits, 10,742 pending queue rows across
+  snapshots consisted of 9,450 unelapsed appointments and 1,292
+  additional rows. The latter averaged 4.65 per snapshot, range
+  0–13. Keep these and one cursor per character, plus the complete
+  bound calendar. The proof adapter scans 7,788 elapsed entries and
+  checks all 10,742 remaining rows across commits, then merges on
+  decode. It rejects stale or missing appointments. Tests include a
+  preempting addition, tied phase, exhaustion and a missing row.
+  Only use this split if the game already owns the schedule or
+  benefits from separating it. With a private duplicate calendar
+  there is no demonstrated total storage saving. Reopen for mutable
+  inputs, cancellation or outside intervention.
+
+### MVC3 · What must survive the return
+
+[Save format](../../src/test/fixtures/minimumTier.ts) ·
+[Return comparison](../../src/test/characterMinimumTier.test.ts) ·
+[Receipt](CHARACTER_REDUCTION_MVC3.json.gz)
+
+`characterlab/minimumReturn/1` and `minimumReturnDecoder/1` use a
+separate representation at a canonical save, where state is a set.
+**MERGED keys, RETAINED values.** Twelve fixed columns cover task
+status, instruction, priority, route plan, visit and outcome, four
+bodily anchors and two goals. Group only identical selectors with
+at least two columns. Each group carries the key, a presence mask
+and each original value in column order. Expanding each set bit
+recovers the original owner and value, including a present zero.
+Keep other entries as-is. Never depend on this unordered layout
+mid-phase. A changed schema needs a new decoder.
+
+| Saved character | Full state entries | Grouped records | Independent checkpoint evidence |
+| --- | ---: | ---: | --- |
+| Two attempts, saved at 5, each arm | 43 | 25 | 22 values under 4 keys plus 21 untouched entries. Restore, process the pending event at 6, decide at 7, continue to 101. |
+| Two goals, state at 3 and world at 5, each arm | 24 | 17 | 9 values under 2 keys plus 15 untouched entries. Preserve the world time, reserved identities and pending queue. |
+
+Across four saves, 134 entries become 84 records. The 62 grouped
+values still exist. Their 62 selector occurrences become 12 plus
+12 masks. Charge a column test per entry, 62 key probes, ordering
+within groups and 12 column tests per decoded group. Keep version
+tags, the trusted seal, full queue, H3 blocks and restore validation.
+This cold encoding replaces the active layout at a save. Never
+add its reduction to MVC2. Reopen if a key stops identifying the
+same owner, permissions change or frequent conversion outweighs
+storage.
+
+**RETAINED · failed attempts within the visit.** In the
+[M447 comparison](../../evidence-archives/ASSEMBLED_CHARACTER_M447_EVIDENCE.json.gz)
+the same first two actions led to counts 0, 1, 2 and actions A, A, B
+after failure. Success gave 0, 0, 0 and A, A, A. Both matched original
+state, outputs, trace and save at 7 and terminal saves at 101. Loading
+the planned route alone would have lost the distinction.
+
+**TIERABLE · isolated deadlines only.** In both
+[D2 contests](CHARACTER_REDUCTION_D2.json.gz) bind the goal identities
+with three initial queue visits and two stored numbers. Promote at
+4 for the early check. On the actual saved path, restore world 5,
+recover both expiries through 6 in one return and use the full wake
+at 7. Interrupted promotion did not double-apply the first expiry.
+Promotion across the decision at 7 was refused. Both saves and
+all pinned state, output, trace, history and player views matched
+at 1–3 and 6–8. The actual and sensed levels at 7 were 20 and 21
+versus 19 and 20. Both characters refilled. The first had odds 1/3
+and a quiet roll, the second 1/2 and a player-facing roll.
+
+Four initial starts and four restores, 30 forward settlements and
+20 replayed instants. The two tier returns additionally project four
+expiry updates. A wrong run or damaged envelope was rejected. These
+focused returns compare to independent originals. No claim of a new
+general tier, removal of replay or universal minimum follows.
+
+### Use and limits
+
+Check stored results with the two named test files and collection
+variables unset. Explicit collectors use `CHARACTER_MINIMUM=collect`
+or `CHARACTER_MINIMUM_TIER=collect` respectively. Filter the latter
+to `MVC3 compact return` because the fixture graph registers other
+tests. They reuse completed receipts. The first comparison pins
+I1 and the failed MVC1 witness. The second pins MVC2, M447 and D2.
+
+**Disposition.** The bounded MVC research candidate is complete.
+The biggest remaining costs are full work at crowded wakes, owner
+conversion, and the still-growing trace and personal history. Keep
+simultaneous work exact and measure the cost of materializing only
+the owners a wake reads before considering a broader cut. Use
+the existing memory counterexamples before discarding any history.
+No production replacement, model change, population estimate or
+whole-character adoption. The remaining gate still includes net
+benefit, the complete 21-member corpus, 15 families, 132 clauses
+and nine M570 conditions.
 
 ## Integrated character · 2026-12-15
 
