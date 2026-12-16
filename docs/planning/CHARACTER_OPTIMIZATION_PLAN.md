@@ -10,6 +10,45 @@ The owner directed work to begin on 2026-12-12 following review of the family
 screen and observation contract v1. [CURRENT](CURRENT.md) bounds the active
 package. No reduction is accepted by starting the survey.
 
+## Character diversity is a condition of acceptance
+
+Owner ruling, 2026-12-16. **We can simplify how individual differences
+are represented, but we cannot simplify away the dimensions along
+which characters can differ.** Apply this to every proposed reduction,
+including approximate ones and combinations. A match on the original
+fixtures alone cannot establish this property.
+
+Before testing, name which parameters, learned differences and
+independent histories the change could couple. Test both kinds of
+variation relevant to the proposal.
+
+- **Between characters**, hold experience and opportunity fixed.
+  Change one constitutional parameter at a time, then cross high and
+  low settings, including unusual combinations. Preserve natural
+  similarities as well as differences. Never require a common rate,
+  fixed ratio, shared baseline or personality type to make a cut fit.
+- **Within a character**, hold constitution fixed. Give two histories
+  the same proposed summary and apply the same next intervention.
+  Vary timing, accumulation and recovery separately. Include a case
+  where an equal current response can hide a different future.
+  Carry the distinction through perception, learning and the next
+  relevant choice or effect, including continuation across a save.
+
+Use the smallest discriminating comparisons. Record unavailable axes
+and unexercised readers as gaps. If a dimension is outside the frozen
+model, use a named, separately scoped control or leave the broader
+claim open. If the proposal cannot touch a given distinction, state
+why. Preserve access, absence, actual versus perceived state, learned
+consequences and the applicable observation contract throughout.
+
+A single lost required contrast rejects the general substitution,
+even if the same action won or aggregate results matched. Retain
+independently changing information where needed. A shared value can
+be a local specialization only with a proven condition, an exact
+fallback for other constitutions and histories, and full accounting
+for retained parameters, exceptions and reconstruction. Never narrow
+the game's character range to the domain of a shortcut.
+
 ## Fixed reference and switchable alternatives
 
 - Freeze the full path and its dependencies at

@@ -2,6 +2,16 @@
 
 ## What the game can use
 
+[**R2–R6 results**](#character-simplification-results) · Hunger, impairment, habit, affect and social judgments.
+
+**[Can one exposure total preserve character diversity?](#r1b--exposure-and-individual-recovery)**
+
+Keep independent recovery. Even with a person's rates and total
+exposure fixed, changing the spacing changed learning and flipped
+the next choice against work. [One tally](#r1--independent-causes-of-behavior)
+remains exact only under the specific shared increments proved for
+the pinned reference.
+
 **[Exact optimization baseline](#exact-optimization-baseline--2026-12-16)**
 
 Use MVC2 for a whole-character comparison and preserve W1–W8 as
@@ -1253,6 +1263,552 @@ writer, multiple sources, changed order, altered rollback or partial saves.
 No transfer to reward, person, position, reserve or social perception
 has been tested. Preserve B05/B06/B08, MEC-001/003–005/011–019/022
 and RO-C3-008/012/020/022.
+
+## Character simplification results
+
+**Preserve how characters can differ.** A later answer can often
+be reconstructed if the character still has the right evidence,
+including its timing and who received it. A current score alone
+can erase how the character got there.
+
+| Study | What the game can use | Limit |
+| --- | --- | --- |
+| [R2 · Hunger](#r2--hunger-and-competing-work) | Keep enough precision for competing concerns. | Three background levels collapsed 1/2 and 25/72 into the same odds. |
+| [R3 · Impairment](#r3--two-questions-about-impairment) | Compare perceived readiness and physical execution separately. | Numeric reports still need the exact operands. |
+| [R4 · Habit](#r4--one-history-for-practice-and-reward) | Use one admitted history for access and prediction. | Reports teach expectations without practicing a cue. |
+| [R5 · Affect](#r5--affect-after-a-change-of-mind) | Derive recall gain from a dated appraisal. | A correction can change belief before the earlier feeling affects recall. |
+| [R6 · Other people](#r6--understanding-another-person) | Derive estimates per holder and target when asked. | Keep sources, current cues, corrections and observer access. |
+
+These are separate reader and component results. They do not
+establish a combined reduction in whole-character cost.
+
+
+## R2 · Hunger and competing work
+
+**RETAINED against a three-level background feeling.** Even with
+the direct food motive exact, the approximation erased a difference
+in how strongly two characters responded to competing work.
+
+[Comparison](../../src/test/characterBackgroundHunger.test.ts) ·
+[receipt](CHARACTER_REDUCTION_R2.json.gz) · [first collection](CHARACTER_REDUCTION_R2_failure1.json.gz).
+The 0.186 S6 A/B controls gave upper bounds 21 and 20 at threshold
+60. Replacing only the current context weight 13/20 and 2/3 with
+1/2 and 5/6 preserved refill odds 1/3 and 1/2. Both saves through
+instant 3 agreed outside the recorded private numbers. No change
+to authoritative state, draw addresses, action or identity effects.
+Each arm had 105 events, 3 wakes, 2 draws, 3 episode additions,
+133 outputs and 32 ending fields. One classification and lookup
+replaced one background subtraction and division. Exact direct
+work remained. No field, wake, event, draw or history saving.
+
+The diversity check used B's saved competition at the **reader**
+boundary. First reproduce the full compiled nuclei. With likelihood
+one, control zero, severity 2/15 and the same observed 20/60, vary
+only concern gain. SplitExposure feeds gain × severity × (1 + weight)/2
+to the situation signal. At 1/9 its bounded value reaches the
+original modifier unit 1/10. Both direct dice remain six-sided.
+
+| Gain | Full concern | Three levels | Exact refill chance | Approximate |
+| --- | ---: | ---: | ---: | ---: |
+| 35/36 | 35/324 | 77/648 | 1/2 | 25/72 |
+| 1 | 1/9 | 11/90 | 25/72 | 25/72 |
+
+The production compiler and exact enumeration of its two distributions
+separate these cases. The same collision occurred at 24/72.
+The first probe changed a labeled signal without rebuilding its
+required matching set. The codec rejected it. Rebuilt both from
+the same operands and reused the two completed arms. No seed search.
+This is a reader counterexample, not a new assembled trajectory.
+Stopped before S5 and S8, restore and any cost claim. Reopen for a
+rule that preserves the competing modifier and other downstream
+boundaries exactly. The earlier proposal below records the plan.
+
+## R3 · Two questions about impairment
+
+**DERIVED at a decision-only reader.** [Test](../../src/test/characterReadinessGates.test.ts)
+· [receipt](CHARACTER_REDUCTION_R3.json.gz). Can I maintain control?
+Use only the permitted sample and known load. Can the body execute?
+Use only actual burden at execution. Keep both answers independent.
+No standing readiness, challenge or combined impairment value is
+needed between requests. The current reference already derives these
+scores. No stored field reduction from 0.186 is claimed.
+
+For a nonnegative integer k, nearest-even rounding of n/2 is at
+most k exactly when n ≤ 2k + 1 − (k mod 2). The tie belongs to k
+only if even. With known load and senses, use k = 1000 − load −
+threshold for the sum of sleepiness, stress, sensed intoxication
+and absolute arousal distance from 500. Negative k fails except
+threshold zero, which always passes a known reading after clamping.
+Missing is unknown even at zero. Disabled control passes regardless.
+At execution use k = competence − 1 against elapsed burden, floor
+burden at zero, fail zero competence. Preserve each person's rates.
+
+14,761 readiness comparisons across all 3,501 sums and selected
+limits, missing operands, varying sleep accumulation and recovery.
+5,038 motor checks covering every burden, competence edges, clearance,
+an encoded split and a last-tick disturbance. S1 arousal 300/700 with
+the same bias gave capacity 850/750 and opposite inhibition at 800.
+S2 had no current sample in either arm. Burdens 598/599 gave challenges
+299/300 and opposite physical permission at competence 300.
+
+Per known control gate exchange one rounded half and capacity clamp
+for a cutoff and parity check. Per physical gate skip projecting
+debt, phase and arousal and one rounded half. Charge cutoff arithmetic,
+retained inputs and a full score calculation when requested. If a
+report is mandatory, compute once and use the result for the gate.
+No advantage claimed on the always-reporting reference. No new
+events, draws, scheduled wakes or history. Reopen on changed rounding,
+other motor inputs or later reports without their original operands.
+
+## R4 · One history for practice and reward
+
+**DERIVED on demand, conditional on keeping the informed journal.**
+[Reader comparison](../../src/test/characterSharedPractice.test.ts) ·
+[receipt](CHARACTER_REDUCTION_R4.json.gz). H1/H7 already share facts.
+For a rarely queried action even their running accumulators can be
+omitted when its ordered, validated 823 evidence is available.
+Keep actual practice, cue visibility, amount and identity per row.
+An outside report contributes to expectation but never trains a cue.
+
+Mean is positive exactly when twice the total exceeds count. Equality
+rounds to even zero. For visible cues consult the last matching
+performed outcome when this test fails or another task needs habit
+access. H7's half threshold is exactly the last success. Omit this
+search for instructed practice or hidden cues. On demand recover
+the exact strength by treating matching outcomes oldest to newest
+as low to high binary digits, and reconstruct 821, supports and
+the full 823 report. No fabricated perception.
+
+The 0.186 candidate and raw reason readers with a live task from S6
+matched across 144 queries and eight serialized prefix continuations.
+At reward 1 followed by a zero report the rounded forecast was zero.
+A practiced success granted access, the same reported success did
+not. Neither generated a positive reward reason. At 800 then 0,
+practice and report both supplied a 2/5 reason but cue strengths
+were 1/2 and zero. After 15 failures a success still contributed
+1/65536. A single learned score fails. Additional general task
+origins were not exercised by the one-task planner.
+
+Against H7, if the archive provides the ID sequence, last time and
+sign, remove five active fields per occupied action and their
+maintenance. Preserve the archive, access permissions and duplicate
+checks. Each query sums n rows and may scan back up to n. Measured
+540 forward visits, 160 reverse, 88 skipped reverse searches.
+A complete report adds n visits and exact division. Keep H7 for
+frequent reads. No new draws, events, wakes or extra history.
+Reopen on separate forgetting, independent 821 writes, changed
+learning rates or wider routes. No whole-character cost claim.
+
+## R5 · Affect after a change of mind
+
+**DERIVED from the prior appraisal, RETAINED against current-only
+reconstruction.** [Test](../../src/test/characterAffectCarry.test.ts)
+· [receipt](CHARACTER_REDUCTION_R5.json.gz). In the existing
+affect-retrieval-component/0.1-candidate two observers reached
+tick 4 with the same belief, current factors, memories, prior
+presentations and cue. One had believed the adverse report when
+appraising it at 3, then learned the correction. The other already
+believed zero. Their gains were 2 and 1, respectively. Recall
+published **episode 1 versus 2**, changing subsequent history.
+
+Preserve the time and permitted inputs of the last completed
+appraisal. Reconstruct exposure E = ps(1 + v)/2 and uncontrolled
+exposure U = E(1 − c). Missing operands stay unavailable even
+when another factor is zero. With full control E can remain one
+and U zero. ExposureGain selected 1 where UncontrolledGain selected
+2. No choice among laws. The [assembled reader](../../src/assembled/affectMemory.ts)
+also distinguishes Deferred. That case is outside this component.
+
+The switched ranking input used only prior permitted factors. Full
+diagnostics remained live for comparison. 20 reference/candidate
+pairs, including denial, hidden truth, partial control, no cue,
+no graph and four feedback laws. The same scores, disclosures,
+publication and saves, including repeat and restore after 3. Each
+side used 80 ranking opportunities, 40 appraisals and 59 presentation
+additions, no draws. 42 component starts. The reference produces
+both coordinates already. No new standing mood state is indicated
+on this path.
+
+For later retrieval only, a fixed law needs its one selected gain
+plus timing and availability. To disclose both coordinates retain
+both or reference the dated inputs. Recomputing from a shared
+archive exchanges two active quantities for a reference and up to
+four factor reads plus arithmetic per request. Storing four new
+factors instead offers no field saving. No whole-model reduction
+claimed. Reopen for lingering effects outside recall, changed laws,
+missing archives, embodied stress or interpersonal expression.
+
+## R6 · Understanding another person
+
+**DERIVED per observer and target. RETAINED evidence boundaries.**
+[Reconstruction](../../src/test/characterSocialJudgments.test.ts) ·
+[receipt](CHARACTER_REDUCTION_R6.json.gz). The [person reader](../../src/assembled/personInferenceExecution.ts)
+already computes estimates from history. A game can leave these
+judgments uncomputed between questions, provided it keeps the
+observations that shaped them. A single shared reputation or one
+opinion of a person loses required differences.
+
+| What is being asked? | Which information survives? |
+| --- | --- |
+| What are they usually like? | Count and sign of prior admitted outcomes, with the ordered source records for explanation. |
+| What are they about to do? | Current permitted cue only. In M454 split, disposition stayed at one while intention moved from one to zero to unknown. |
+| Were they responsible? What are they pursuing? | Latest admitted evidence separately for each contributing factor. M455 wrongdoing changed from 3/4 to 3/8 to 3/28. An alternative interpretation of the route gave 1/4 versus 3/4 goal belief before convergence. |
+| What have I heard and seen? | Direct experience takes precedence. Preserve the distinct speaker and claim tickets, including already counted tickets, for later duplicates. Keep hearsay available even when overridden. |
+| Should I explain? | Own learned proposition and separately attributed knowledge. In M456 the correction changed explain/defer from 0/1 to 1/0. Unknown is distinct from disagreement. |
+
+**Same evidence, opposite goals.** At a goal estimate of 3/4,
+one consumer used 3/4, the other 1/4. The native exposure coordinates
+were 11/160 and 11/480. At 9/10 they were 33/400 and 11/1200.
+Preserve what the observer wants independently of what they believe.
+The two M457 witnesses ended at 2/3 and zero. Swapping access
+swapped the answers. Neither saw the other's private records.
+
+**Scope.** From [M454](ASSEMBLED_CHARACTER_M454_RESULT.md),
+[M455](ASSEMBLED_CHARACTER_M455_RESULT.md), [M456](ASSEMBLED_CHARACTER_M456_RESULT.md)
+and [M457](ASSEMBLED_CHARACTER_M457_RESULT.md), 25 frozen histories,
+100 appraisal points, 488 factor reports and 200 task likelihoods.
+Reconstructed every factor report byte for byte, including its
+ordered support, from serialized prior evidence, current cue,
+own claim and task definitions. Checked 95 live downstream task
+coordinates. Other cases had absent or unavailable coordinates.
+Separately replayed 20 private observer views, 36 visible updates,
+31 distinct retained items and 80 probe reads. These are archived
+reader comparisons. No new speech, choices or full runs generated.
+
+**Cost.** One pass over 150 prior rows for 100 requests, plus
+rendering. The original estimate and attributed status alone each
+traverse those histories, before repeated support lookup. At query
+time charge a disposition support list, up to nine latest evidence
+references, the distinct ticket set, arithmetic and output copies.
+No standing judgment fields required in either design. No evidence
+rows, events, wakes or draws removed. If queries are frequent,
+retaining derived counts may cost less than reading the archive.
+Reopen on forgetting, new relationship effects, decay, cross-target
+inference or different correction rules. No claim about autonomous
+peer simulation or reconstructing an observation that was discarded.
+
+## R1b · Exposure and individual recovery
+
+**RETAINED for the general character.** Keep tolerance and sensitization
+independently recoverable for each relevant exposure. Keep the acquired
+target shift separately for the channel. Knowing the person's rates,
+the count, total, latest amount and time still lost a real choice.
+[R1](#r1--independent-causes-of-behavior) remains a local identity for
+the pinned rules. Never require characters to fit that identity.
+
+### Same character, different spacing
+
+The [test](../../src/test/characterExposureRecovery.test.ts) uses the existing
+Full [dynamics](../../src/campaign3/biologicalDynamics.ts),
+[integration](../../src/campaign3/biologicalIntegration.ts) and
+[choice](../../src/campaign3/biologicalChoice.ts) 0.1-candidate contracts.
+These allow independent recovery. The assembled 0.186 controls have
+fixed increments. Their 30 arms were checked from existing evidence.
+No change to either model.
+
+The [fixture](../../src/test/fixtures/exposureRecovery.ts) applies three
+abstract rewards of 400, 400 and 200. At tick 7 all three histories
+have total 1000, last exposure 200 at tick 6, zero current reward
+and zero satiation. The observer's entire history and the rest of
+the body agree. Tolerance (T) recovers by 200 and sensitization (S)
+by 40 per quiet tick. Give the same activity at 8 with input 500,
+then let it compete freely against work at 9.
+
+| Exposure ticks | T at 7 | S at 7 | Actual, felt and learned at 8 | Chance of activity at 9 | Executed at 9, seed 7 |
+| --- | ---: | ---: | ---: | ---: | --- |
+| A · 1, 2, 6 | 200 | 840 | 767 | 2/3 | Work |
+| B · 1, 5, 6 | 400 | 840 | 657 | 3/5 | Activity |
+| C · 2, 5, 6 | 400 | 880 | 671 | 2/3 | Work |
+
+A/B isolate tolerance. B/C isolate sensitization. All three start
+the contest with the learned pleasure as a reason and work at 400.
+The same two draw addresses use spans 8 and 12 in A/C, 8 and 10 in B.
+The sampled winner can go against the more likely outcome. A and C
+also show why matching odds and actions alone misses learned differences.
+
+### Same experience, different people
+
+| T recovery | S recovery | Learned pleasure A / B / C | Activity chance in B |
+| ---: | ---: | --- | ---: |
+| 200 | 40 | 767 / 657 / 671 | 3/5 |
+| 200 | 200 | 500 / 500 / 500 | 3/5 |
+| 40 | 40 | 500 / 500 / 500 | 3/5 |
+| 40 | 200 | 326 / 380 / 372 | 1/2 |
+
+All four respond with 400 on B's first exposure. Reversing which
+process recovers faster reverses the ordering of the later responses.
+Halving only tolerance gain in B at 200/40 changes T to 100 and
+learned pleasure to 836. The activity chance rises to 2/3.
+
+- **Equal physical response, different feelings.** In two further B
+  controls set displacement gain to 500 and change only its recovery
+  from 20 to 100. At 7 the target shifts are 420 and 200. Both reach
+  657 at 8. They learn pleasure of 237 and 457 and relief of 420 and
+  200 respectively. These characters can already sense the earlier
+  deficits. At 9 the activity chances are 629/768 and 257/320.
+  One works and the other repeats the activity.
+- **Different physical response, same knowledge.** Denying reward
+  and pleasure evidence in the first three histories preserves the
+  physical differences through tick 8. Pleasure estimates stay absent,
+  work is the sole reason at 9 and all three observer histories agree
+  through 12. No private fact supplies a reason.
+
+### What can still be shared
+
+With equal initial values, gains, recovery, inputs and clamps,
+T and S remain equal by induction. Either matched rate in the table
+works. This permits one **recovering** value on that restricted path.
+It still needs the history of quiet intervals or its accumulated
+effect. A cumulative total cannot generally reconstruct it. For
+independent rates, share the exposure input and preserve both effects.
+For example, even the current multiplier can conceal future differences.
+At T = S = 400 or 800 the multiplier is one. After a quiet tick under
+200/40 it becomes 1360/1200 or 1760/1600. Both starting states occur
+in A. This follows from the law without another simulation.
+
+Reopen sharing only with a decoder that preserves the contrasts and
+charges for any additional history, parameters and exceptions. This
+does not prove a minimum field count. The component does not test
+302/4 accumulated load. Multiple exposures sharing a channel, changed
+satiation, longer histories, social reports and nonzero starting
+offsets remain outside this comparison.
+
+[Receipt](CHARACTER_REDUCTION_R1b.json.gz) · 18 primary cases × 12 ticks,
+216 elapsed and 216 consequence evaluations, 216 choice evaluations,
+129 addressed draws, 90 learned samples and 216 rows each of world
+and observer history. Fixed frames, no scheduler comparison. The
+isolated path tracks two exposure magnitudes and a channel shift,
+plus current level and satiation. No savings claimed. Repeat B and
+restore B after tick 7 matched the control byte for byte at 7 and
+12, including the continuation. 20 component starts including replay
+on restore, zero assembled starts. No switchable replacement earned.
+
+## R1 · Independent causes of behavior
+
+**Which intervention can make two otherwise similar people respond
+differently?** The [North Star](../../CharacterLab%20%E2%80%94%20Ideal%20Character%20Architecture%20North%20Star.md)
+§§23, 29, 31–32 asks the game to preserve differences such as
+wanting relief, maintaining a promise, failing to resist a cue and
+learning from the outcome. The [architecture](../../CHARACTER_ARCHITECTURE.md)
+§§5, 7, 12–16 assigns different owners and limits what each may
+know. An explanation still needs the original causes, even when a
+much smaller set of changing numbers can generate them.
+
+### One exposure history can drive four bodily effects
+
+[B11](#bodily-facts-readers-and-limits) identified 65 changes each
+to tolerance, sensitization, regulatory displacement and accumulated
+load. Equal totals would also be possible if they changed at completely
+different times. The [read-only comparison](../../src/test/characterExposureDimensions.test.ts)
+checks the actual 0.186 declarations, starting states and A0 observations
+against the [exact baseline](#exact-optimization-baseline--2026-12-16).
+
+- All 30 arms, across 14 distinct registry images, have one relevant
+  initial 302 entry. Displacement starts at **−20**. The other three
+  start absent. The four registered physical rules match the same
+  exposure referent and use the same phase-140 basis, step +1 and no
+  conditional gate. The tolerance reader points to the same variable.
+- At **65 of 278 instants** all four changed together. At the other
+  213 none changed. Twenty-two arms acquired exposure. At 124
+  snapshots all four entries were present. Only displacement was
+  present at the other 154. These are observations of existing runs.
+- The reason this works is in the [transition](../../src/campaign2/adaptationEvaluation.ts)
+  and [ingress](../../src/assembled/ingress.ts). Let X start at zero
+  and add the admitted physical exposure **count** once per matching
+  update. A count can represent multiple units. No change on a
+  nonmatch. Starting from the declared values, equal increments
+  preserve the following identities after every successful batch.
+
+| Physical fact | Value from X in this profile | What a reader must still get |
+| --- | --- | --- |
+| 302/1 tolerance | X | Attenuation at actual delivery, using the right referent and current law. |
+| 302/2 sensitization | X | Its own typed value and presence. A future independent sensitivity response would invalidate the equality. |
+| 302/3 displacement | −20 + X | Signed shift relative to the original reference. Physical support can mask a deficit without undoing adaptation. |
+| 302/4 accumulated load | X | Its original load key and capacity. This is distinct from the workspace load used for inhibition. |
+
+**DERIVED under this rule set.** One changing scalar suffices for
+all four magnitudes. The negative offset belongs to the initial
+condition. Bind it once for this population of fixtures. For another
+character keep any different starting offsets explicitly. Reconstruct
+zero as an absent record, including if the signed shift reaches zero.
+Keep the typed keys and [domain checks](../../src/campaign2/adaptationDomains.ts)
+for each value, reject collisions and preserve pre-batch reads. A
+physical count is never an observation, a remembered reward, a dose
+request or a reason for acting. A failed attempt does not become
+exposure just because an action was selected.
+
+**Potential cost, not measured implementation savings.** On these
+controls a sparse X with a shared starting offset would require
+124 stored magnitudes summed across snapshots instead of 650
+(278 + 3 × 124), and 22 at endpoints instead of 96. If one slot is
+always allocated the counts become 278 and 30. There are 65
+joint update occasions versus 260 individual field changes. A
+native design could increment once and derive the signed sum on
+read. Charge shared definitions, optional offsets, per-leaf
+validation, keys, provenance and reconstruction. No simulation
+step, random draw, event or history row was removed by this analysis.
+The signed change in total character work remains **UNRESOLVED**.
+
+### When one tally is wrong
+
+- **Different history.** The [absence comparison](ASSEMBLED_CHARACTER_M369_RESULT.md)
+  starts without the target displacement. At level 50, displacement
+  4 creates a deficit of 2/5 under LinearGap. Support 4 removes the
+  deficit while displacement survives. Hard-coding −20 for everyone, equating
+  displacement with discomfort, or counting support as exposure
+  would lose this. [M466](ASSEMBLED_CHARACTER_M466_RESULT.md) also
+  requires earned tolerance 2, 3, 4, 5 to reduce equal deliveries to
+  40/3, 10, 8, 20/3. Preserve what the character could perceive,
+  including a perceived zero after different physical outcomes.
+- **Different recovery.** The wider [biology component](../../src/campaign3/biologicalDynamics.ts)
+  has its own law. With default reward kinetics, a single dose of
+  400 from zero adds 100 tolerance for its exposure. One later quiet
+  whole step removes 20. Giving the same dose on the second step
+  instead leaves 100. The earlier dose leaves 80. The cumulative dose agrees,
+  yet the next response can differ. This is an algebraic boundary
+  example, outside the 0.186 tally claim.
+- **Different causes.** Separate exposure keys, independent recovery,
+  selective gates, clipping, changing rates or another writer require
+  a fresh derivation. Reopen on an intervention that can change one
+  response independently. Retain the full owner until those cases
+  are resolved. Never reuse X as a generic addiction trait.
+
+For the restricted R1 profile only, compare a switchable implementation
+with [M466](ASSEMBLED_CHARACTER_M466_RESULT.md) on delayed delivery,
+hidden exposure, prior displacement and support. Exercise a pending
+receipt across restore and a failed batch. Preserve exact outputs,
+learning, evidence and original identity under decoding. This is a
+dependency finding. No reduced character was executed.
+
+### Where to simplify the character next
+
+Rank by how much of the character model a proposal could remove
+and whether we already have a case that could disprove it. This is
+a research order, not measured savings.
+
+| Priority | Smaller model worth trying | Intervention that must still work |
+| --- | --- | --- |
+| 1 · Motivation | One physical reserve and a permitted reading. Let three urgency levels supply the background effect on task appraisal. Ask separately whether direct or learned relief is strong enough to compete. | A missed meal changes later urgency. Competing work can still win. Changing the reliability of a remedy changes the character's odds without a change in hunger. |
+| 2 · Control under impairment | Ask whether the character has enough perceived capacity for this demand and whether the body can execute this action. Treat sleep drive, felt impairment and the number called readiness as answers at those moments. Keep a separate unknown result, physical causes and any real report. | In [S1](#what-changed-the-characters-behavior), arousal 300 and 700 are equally far from neutral. The same bias of +100 later gives capacities 850 and 750 and opposite inhibition. Missing perception still allows an actual motor failure. A single tiredness score loses these effects. |
+| 3 · Habit and deliberate choice | One episode of practice can support a cue response and a prediction. Find the smallest evidence each needs instead of simulating a separate addiction disposition. | A report can change the forecast without reinforcing practice. A maintained recovery goal can survive a lapse. Keep reward, relief, automatic attraction and the ability to resist independently testable. |
+| 4 · Affect and other people | Explore whether a current concern can be produced directly from an observer's estimate, stakes, vulnerability and available control, with no separately updated mood for this path. | A4, A5 and A10 changed the same three acts but different sets of choices. Change beliefs and control independently. Preserve an unknown forecast, fear despite control, two witnesses' different interpretations and any effect that persists into the next instant. |
+
+The highest-risk false positive is an unchanged action concealing
+a different character. The [bodily screen](#a1--bodily-modulation-2026-12-12)
+kept all 81 public attempts while changing 13 decisions' probabilities.
+That screen changed several causes together. It cannot attribute a
+choice to hunger alone.
+
+### Proposed R2 · How precisely must hunger influence other concerns?
+
+**Original R2 proposal.** See the [result](#r2--hunger-and-competing-work) for the stopping counterexample. The
+question is whether the character needs a continuous private
+hunger strength between the sensor and every use of it. There is
+already no independent hunger meter on the [current path](../../src/assembled/need.ts).
+The potential saving is in the calculations and dependencies that
+feed appraisal, motivation and reasons.
+
+**Proposed replacement.** Preserve the physical anchor, rate, actual
+delivery and the complete authorized sample. For a valid current
+sample let U be its sensed upper bound and T the positive threshold.
+Keep missing, known zero (U ≥ T) and maximum (U = 0) distinct.
+For the background effect on [joint appraisal](../../src/assembled/appraisal.ts),
+use the following table directly. Do not calculate a full pressure
+first. This deliberately sacrifices some private precision.
+
+| Sensed condition inside 0 < U < T | Background urgency | Proposed weight |
+| --- | --- | ---: |
+| 3U > 2T | Mild | 1/6 |
+| T < 3U ≤ 2T | Moderate | 1/2 |
+| 3U ≤ T | Strong | 5/6 |
+
+These are the midpoints of three equal intervals in deficit. The
+largest possible private weighting error is 1/6. That is **not**
+a bound on the choice, expression or future behavior. The strong
+boundary comes from the actual competition rule. Under the S7–8
+single-base calibration, direct Need is active when U < T and
+receives the higher die when **3U ≤ T**. For learned MeanProduct
+relief with an exact authorized expectation E, a positive strength
+requires positive E and U < T. Its higher die requires
+**3E(T − U) ≥ 2T**. This follows by substituting into the existing
+2/3 cutoff. Never multiply the approximate background weight by E
+to decide whether the character has learned enough to act.
+
+Keep original motive identities, distinct supports and thresholds.
+Use the exact path on recalled samples, other calibrations, multiple
+bases or any unclassified reader. Do not count those as reductions.
+Keep the original evidence for an explanation and report what
+actually influenced the choice. A later request cannot replace the
+used band with an invented precise feeling. If learning, a pending
+stress consequence or an expressed report changes, the proposal
+fails. No change to sleep, withdrawal, reward or adaptation belongs
+in this trial.
+
+**Why this differs from S5–S8.** S5 used the same rounding rule for
+all three readers. In [S6](#result--s6-rejected-the-four-strength-shortcut-in-competition),
+20 and 21 both became 5/8. Both characters still refilled, but the
+1/3 versus 1/2 contrast disappeared. S7 and S8 simplified the die
+calculation while retaining exact grading upstream. R2 would remove
+that common graded intermediate for eligible uses. For T = 60, the
+new background bands separate 20 and 21, yet they make a much
+larger change in background concern at the boundary. The competing
+task could therefore change its own modifier. The test must let
+that happen and record it.
+
+### Proposed observation contract and stopping rule
+
+1. **Try to break it first.** Use S6 A/B through instant 3. Require
+   the real contest with a commitment, refill odds 1/3 and 1/2,
+   tie versus disadvantage and the original visible versus quiet
+   roll. Stop at a difference even if the sampled winner agrees.
+2. **Check timing and relief.** Use S5 fast and missed refill
+   through 101. Compare readings and responses at 31, 41 and 61.
+   Demand the same relief, return, strict ordering and onset at the
+   observed opportunities. Keep exact physical depletion between
+   samples. The private numerical slope may differ. No new wake or
+   information at an unobserved crossing.
+3. **Check learning and continuation.** Use the S8 mixed, reliable
+   and correction histories through their recorded ends. Same hunger,
+   different prior reports must produce 1/3 versus 1/2 odds at 3.
+   A later correction must retain its support and consequence.
+   Repeat correction and restore from the candidate's own save at 3.
+
+Use unchanged original arms, world inputs, social dependencies,
+body and seeds. Match within each arm by actor, permitted witness
+or recipient, external opportunity, channel and occurrence. Compare
+order and timing independently, then compare the intervention
+contrasts. Require each changed reader to be live. Keep a first
+difference by cause and stop comparing conditional odds after a
+history diverges. No tuning or seed search.
+
+- **Zero tolerance** for changed opportunities, eligibility, actions
+  including withholding, odds for every option, intervention contrasts,
+  ties, roll visibility, addressed draws, acts, timing, outcomes,
+  expression, speech, silence, access, deliveries, learning, identity
+  effects and any later consequence. Total variation must be zero.
+  Keep actual, sensed and unknown distinct. Unexposed channels
+  remain open. An exact audit of the reference remains unchanged.
+- **Permitted difference under review** is limited to that private
+  background weight (at most 1/6), its private numeric appraisal
+  and concern calculations and diagnostic copies. Record downstream
+  numeric changes, preserve exact categories, support and provenance.
+  The candidate must repeat and resume exactly under its own version.
+- **Cost and budget.** Up to nine candidate starts, no new reference
+  starts. Verify the existing controls have all required observations
+  before execution. Missing coverage leaves the result unresolved.
+  Compare directly against the original and the applicable exact
+  E1/S7/S8 or integrated reader on identical opportunities. Count
+  guards, classifications, threshold products, fallbacks, avoided
+  rational calculations, report decoding, stored fields, updates,
+  draws, events, wakes and history. No credit for a value still built
+  by a later reader. Reject a cost loss even with identical behavior.
+  One serial job, a 45-minute validation cap, ten minutes per arm,
+  at most six test files and five receipts under 5 MiB if approved.
+
+A pass would support this narrow form of private approximation.
+Relaxing odds, timing or observable expression would require a
+different owner decision and evidence. Nothing here changes a
+Campaign 3 verdict or authorizes a broader statistical trial.
 
 ## Exact optimization baseline · 2026-12-16
 
