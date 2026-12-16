@@ -2,6 +2,70 @@
 
 ## What the game can use
 
+**[Exact optimization baseline](#exact-optimization-baseline--2026-12-16)**
+
+Use MVC2 for a whole-character comparison and preserve W1–W8 as
+scoped infrastructure findings. Further scheduler work is parked.
+
+**[On-demand index · when to build a lookup table](#w8--on-demand-history-index)**
+
+For occasional private questions, build the index for the requested
+instant and keep it for nearby questions about that same moment.
+The six histories needed zero forwarding indexes during ordinary
+play. One request per history built 94 fields in total, compared
+with 514 up front. For repeated exports or frequent jumps between
+moments, keeping more of the index can pay off.
+
+**[On-demand history · which records can wait?](#w7--on-demand-observation-history)**
+
+Keep what the character actually perceived and what happened when
+it arrived. Across 50 wakes, all 294 forwarding records could be
+rebuilt from those boundaries, reducing stored trace rows by 7.9%.
+A private audit of one observation needed two or three rows. The
+ordinary decision and player views needed none of the 294.
+
+**[Ordered ranges · how far can the scheduler jump?](#w6--ordered-ranges)**
+
+At both peaks, the scheduler handled 17 forwarding positions with
+five reservations. It retained every ID and causal link. Across
+50 wakes, 54 multi-step ranges covered 216 positions. The other
+78 ranges had no second step to combine. Keep an inexpensive
+single-step path for those interruptions.
+
+**[Direct delivery · when a forwarding step can disappear](#w5--direct-observation-delivery)**
+
+Let the producer authorize an observation once. Keep its place in
+the schedule until the real consumer is ready. In 50 instants,
+110 observations bypassed 294 owner calls. At both busiest moments,
+six transfers replaced 17 calls. The number of actual decisions,
+samples and learning updates stayed the same.
+
+**[Intermediate events · when several observations can travel together](#w4--consolidating-intermediate-events)**
+
+In both busiest moments, 17 forwarding steps fit into five groups.
+That brought scheduler dispatches from 98 to 86. Across 50 tested
+instants, dispatches fell another 6.3% beyond MVC2. Keep the original
+meaning and timing of each step. The benefit depends on the cost of
+the extra checks.
+
+**[Selective activation · which systems need to start?](#w2-and-w3--selective-activation)**
+
+Let a due consequence or a real request start each eligible system.
+Across 86 instants this left 144 of 610 starts. A missing forecast
+could also skip 60 reads and products after 18 initial checks. The
+busiest decisions still needed all 98 dispatches. Use the result to
+design how the character wakes up. Total work depends on the cost of
+checking for demand.
+
+**[What should wake up in the rebuilt engine?](#w1--what-should-wake-up-in-the-rebuilt-engine)**
+
+At one wake the character needed a stress update and no deliberation.
+At another, 98 events ran without a single attempt or die roll. Start
+with two different questions. Which owners must participate, and which
+intermediate results actually need their own scheduled event? The
+[ranked experiments](#what-to-try-first) and [North Star outcomes](#what-the-rebuild-must-still-demonstrate)
+give the proposed cuts and the cases most likely to break them.
+
 **[Minimum viable character · what has to survive a wake](#minimum-viable-character--2026-12-15)**
 
 Keep the character's own evidence, current commitments, unfinished
@@ -1189,6 +1253,1256 @@ writer, multiple sources, changed order, altered rollback or partial saves.
 No transfer to reward, person, position, reserve or social perception
 has been tested. Preserve B05/B06/B08, MEC-001/003–005/011–019/022
 and RO-C3-008/012/020/022.
+
+## Exact optimization baseline · 2026-12-16
+
+**Use the Git tag `character-optimization/exact-v1` to recover this
+comparison point.** Keep the unmodified 0.186 reference at
+`205bd30dbf2ad56f8be9a33d9cc9d8b79bd55963` as the authority for
+what happens. The tag freezes the tests, decoder versions, failed
+comparisons and receipts through W8. It does not promote an
+experimental profile to the reference.
+
+| Question | Frozen comparison | Denominator |
+| --- | --- | --- |
+| What did the character do? | [Breadth inputs](../../src/ui/breadth.json), [original checkpoints](../../src/ui/breadthBaseline.json), [A0 counters](CHARACTER_REDUCTION_CONTROLS.json.gz) | 15 paired cases, 30 primary arms, 278 settled instants |
+| Which exact character reductions ran together? | [I1](CHARACTER_REDUCTION_I1.json.gz) for owner work, identities, input digests and presentations. [MVC2](CHARACTER_REDUCTION_MVC2.json.gz) for active state, scheduling and readers. | Same 30 primary arms. Repeat and restore are separate controls. |
+| What survived interruption? | [MVC3](CHARACTER_REDUCTION_MVC3.json.gz) for failure, success and contested returns | Four focused saves. Both hungry characters refilled, with different odds and roll visibility. |
+| How much infrastructure was needed? | W1–W8 below. [W8](CHARACTER_REDUCTION_W8.json.gz) is the last combined profile on attachment, relapse and sensing. | Six primary arms, 50 instants, 110 chains. Earlier W studies have their own denominators. |
+
+The manifest SHA-256 is
+`e93e0359d922e9050e11767fe9332e0a3daff479ba0d48aa689b139a2f931956`.
+The full-domain active comparator is `characterlab/minimum/2` with
+`minimumDecoder/2`. Its compressed receipt SHA-256 is
+`39f83929900893a427dbb76be1148451af89b7df015b9595dfce0f527dbafa3e`.
+The W8 receipt SHA-256 is
+`146e837639e3b63fd65579916abadc38b970b4b1025af362f30f710d091fa081`.
+
+To compare a future change, select the same case and arm by ID,
+verify model, initial state, ordered inputs, seed and horizon, then
+join primary points by simulated instant. Use the original for
+behavior and the strongest applicable exact alternative for the
+incremental cost. Record the first difference, its cause and what
+each authorized observer can see. Keep the difference between the
+two arms. An altered representation needs an explicit correspondence.
+Retain protected counterfactuals even when sampled actions agree.
+
+Across the 278 primary instants, reference → MVC2 state entries
+summed over snapshots were **13,483 → 12,681** and dispatches were
+**8,974 → 8,656**. Both kept 8,974 logical events and 50 addressed
+draws. Snapshot counts include repeated facts. Count independent
+character variables separately. Never add a save layout, a focused
+index saving and the broad state count into a character percentage.
+The full scope remains the 21 members, 15 families, 132 clauses and
+nine M570 conditions. The 30 runs are a screen.
+
+**Phase boundary.** Park the W8 scheduler follow-up. Resume
+infrastructure work only if a character-level experiment depends on
+it. Changing the character's behavior requires a separate comparison
+contract under the [plan](CHARACTER_OPTIMIZATION_PLAN.md).
+
+## W8 · On-demand history index
+
+**Separate the proof of what happened from the lookup table for
+finding it later.** Across six runs, 50 wakes and 110 observation
+chains, the character settled and the H4 views gave exact answers
+without building a forwarding index. This avoids storing a directory
+when nobody asks. It costs one sealed count per instant, a streaming check on active blocks and extra work
+on a first request. The frequency of requests in the game is unknown.
+
+### What a reader pays
+
+Each row below is an independent access pattern across the same
+six archives. A block covers one instant. Fields count all directory
+entries constructed, including rebuilds. Rows are the retained
+records in indexed blocks, not a count of all visits within W7's
+multi-pass indexer. Children are emitted events inspected. Ordered
+entries are the items W7 sorts to recover allocation order.
+
+| Access pattern | Builds | Hits | Fields built | Rows indexed | Children | Ordered entries | Forwarding rows decoded |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| W7 up front, before requests | 50 | — | 514 | 3,417 | 1,716 | 1,570 | 0 |
+| W8 directory up front | 0 | — | 0 | 0 | 0 | 0 | 0 |
+| First chain of earliest eligible block per run | 6 | 0 | 94 | 510 | 242 | 230 | 12 |
+| Earliest, repeat, latest, return to earliest | 18 | 6 | 272 | 1,565 | 768 | 712 | 48 |
+| All 110 chains grouped by instant, plus 38 immediate repeats | 38 | 110 | 514 | 3,105 | 1,574 | 1,430 | 372 |
+| Full export from an empty cache | 38 | — | 514 | 3,105 | 1,574 | 1,430 | 294 |
+| Full export with earliest eligible block cached | 32 | 6 | 420 | 2,595 | 1,332 | 1,200 | 294 |
+
+A first lookup indexed **23–116 retained rows** and built **4–29
+fields**. All 38 immediate repeats and 72 other requests in the
+same block avoided a rebuild. They still decoded the requested
+chain. For one earliest request per history, **94 of 514 fields**
+were built, 81.7% fewer. This is a chosen workload, not a forecast.
+
+| Per arm, same counts for A and B | W7 resident fields at end | W8 first eligible request | Largest W8 resident directory | Fields built for earliest, repeat, latest, earliest |
+| --- | ---: | ---: | ---: | ---: |
+| Attachment | 66 | 29 | 29 | 77 |
+| Relapse | 171 | 14 | 20 | 47 |
+| Sensing | 20 | 4 | 4 | 12 |
+
+**Counterexample.** In attachment the first and last blocks need 29
+and 19 fields. The return trip builds 29 + 19 + 29 = 77, more than
+all four blocks under W7. A miss builds the new directory before
+discarding the old one, so both can coexist temporarily. The same
+applies to an export borrowing the reader's cache. Resident fields
+exclude temporary work and the block table common to both designs.
+
+### What settlement still pays
+
+The zero-build result applies only to the forwarding index. W8
+performs a separate commit check. W7 combined checking and indexing.
+
+- Twelve blocks had no forwarding work. The scheduler count skipped
+  312 retained rows, 142 child inspections and 140 ordering entries
+  in those blocks. W8 stores **50 counts** across the six histories.
+- At the other 38 wakes the check visited 3,105 retained rows and
+  294 transient marks in a single pass. It inspected **338 children**
+  and sorted zero allocation entries. It recorded 2,302 transient
+  event identities for duplicate checks, at most 98 at once, with
+  up to five pending transfers. Each pending transfer uses its ID,
+  route, stage, sequence, payload reference and parent. Neither
+  structure survives publication. No extra ID exceptions arose.
+- Including validation, one first request per history took
+  **338 + 242 = 580 child inspections** against 1,716 in W7.
+  Reading every eligible block once took **338 + 1,574 = 1,912**.
+  For this one cost, W8 benefits while cumulative cold builds
+  inspect fewer than 1,378 children. The number of builds alone
+  misses block size. Sorting, temporary storage and decoding have
+  their own costs. No net execution or population claim follows.
+- No change to W7's 3,417 retained rows, 2,586 logical events,
+  132 ranges, 746 diffs, 11 addressed draws, 3,262 outputs or
+  50 wakes. The reference comparisons separately forced 118 full
+  exports across the primary runs. Those built 486 temporary
+  directories and reconstructed 3,558 rows. Repeated full snapshots
+  are a poor workload for the single-block strategy.
+
+### What to implement
+
+1. **RETAINED at commit.** Use the scheduler's own counts for the
+   just-completed instant. Only this trusted producer can declare
+   zero work. On a nonempty block, walk the rows and temporary W7
+   marks in order. Check the producer's ownership, original evidence,
+   each allocation, sequence and parent, the real consumer and the
+   remaining counts per route. A second mechanism may record that
+   same event. A habit receipt cannot consume the reward transfer.
+   Publish only a completed block. Keep no offsets into the history.
+2. **COMPRESSED in storage.** Retain the W7 rows, original time key
+   and allocation exceptions. W8 adds a position count to each block
+   and covers it with the versioned run and archive digest. On open,
+   check the trusted digest and block order before issuing private
+   access. Opening still reads the archive to verify and copy it.
+   An empty index on reopen does not make that operation constant cost.
+3. **DERIVED on demand.** Check the private grant before looking up
+   the instant. If the block contains transfers and is absent from
+   the cache, build the W7 directory for that block alone. Select
+   the first child ID, follow its original evidence and consumer,
+   and decode only its two or three rows. Keep one successful
+   directory per archive. Hits reuse offsets and reconstruct the
+   requested records again. A failed search for an unknown ID in a
+   nonempty block can still pay for a build. It cannot displace
+   the last successful request. A denied caller, unknown instant or
+   block with no transfers builds nothing.
+4. **SURFACE-ONLY for a full export.** Borrow an existing directory
+   when available. Process the other nonempty blocks with one
+   temporary directory at a time. Keep the reader's cache unchanged.
+   A save of the compact archive needs no expansion. A reference
+   save still needs every reconstructed row, and restoring the
+   reference character still replays its input prefix.
+
+**Why the exception list agrees with W7.** A two-stage chain already
+names both intermediate IDs. For a three-stage chain, only the first
+allocation after the source may be missing. An ordinary phase 10
+or 120 producer issues the first child after all earlier allocations.
+Its ID therefore supersedes the previous high-water mark. Only
+children issued at that producer phase, its next phase and earlier
+first transfers in that round can affect the prediction. Read these
+in execution order and compare with the real scheduler mark. Save
+the actual middle ID on a mismatch, exactly as W7 does. Monotone
+allocations and the fixed single-child routes are essential. No
+allocation sort is needed during this check.
+
+**Storage boundary.** The private reader is an internal diagnostic
+with a trusted digest and authorization supplied outside the save.
+No new information is visible to the player or to the character.
+The H4 history and player readers still use their separate output
+and protocol directory. They do not need the forwarding index.
+No original experience, learning support or private evidence is
+discarded.
+
+### Evidence and limits
+
+[Experiment](../../src/test/characterLazyHistory.test.ts) ·
+[Commit check](../../src/test/fixtures/lazyCommit.ts) ·
+[Archive](../../src/test/fixtures/lazyArchive.ts) ·
+[Access patterns](../../src/test/fixtures/lazyQueries.ts) ·
+[Controls](../../src/test/fixtures/lazyControls.ts) ·
+[Receipt](CHARACTER_REDUCTION_W8.json.gz)
+
+The [isolated configuration](../../vitest.lazy.config.ts) reuses
+the W7 marks and W6 schedule. `CHARACTER_LAZY_HISTORY=collect` enables
+collection. Ordinary tests check the receipt and constructed controls.
+`characterlab/lazyHistory/1` and `lazyHistoryDecoder/1` use W7's
+per-block index and row decoder. All earlier files and the production
+simulation remain unchanged.
+
+- On 0.186 at 205bd30db all six primary arms matched at all 50
+  instants on identity, state, outputs, decisions and ordered trace.
+  Terminal saves, presentations, H4 views, range and delivery counts
+  matched. Removing only the new counts and using W7's encoding
+  reproduced each prior archive digest. Reopened private reads
+  reproduced all 110 original chain hashes, including distinct
+  reports and sleep observations after subsequent learning.
+- Attachment B repeated, then restored after 1 with its original
+  replay and three continued instants. Both reproduced the same
+  sealed archive and query results. They are outside primary totals.
+- An allocation gap still required the exception **2 → 4**. The
+  consumer had a companion record on the same event. Missing,
+  duplicated, swapped or misnumbered marks, missing or wrong-owner
+  consumers and duplicate publication failed. Changing the position
+  count, exception, block order, contents or run broke the binding.
+  Old grants failed before lookup. An export preserved an existing
+  hit and left a cold reader empty.
+
+**Reopen** if observations can overtake, the input and consequence
+routes overlap, a phase allocates additional children outside the
+recorded order, the owner or payload can change, or committed
+history can be amended in place. Use a new binding and invalidate
+dependent directories on revision. Keep the W6 failure path and W7
+boundaries. No change to authorized readers, production saves,
+character memory or laws, and no population extrapolation.
+
+**Recommendation for the rebuild.** Keep the private directory
+optional. Start with one block when questions are occasional or
+clustered. Group audit requests by instant. If the same history is
+exported repeatedly or readers jump between moments, compare the
+cost of keeping the relevant directories with the measured rebuild
+cost. The next portable question is whether the scheduler can
+certify each transfer as it happens, avoiding the separate walk of
+3,399 records and marks at commit. Preserve the owner, order,
+allocation gap and duplicate-event controls.
+
+## W7 · On-demand observation history
+
+**Keep the original producer and consumer records.**
+In the W6 sample the archive could omit every forwarding record
+for 110 observations. That removes **294 of 3,711 trace rows**
+from storage. The observations, their consequences and everything
+the character learned survived. This measures one part of history.
+It gives no percentage for total character cost or memory.
+
+### How much can wait
+
+| Run | Wakes | Chains | Full rows | Stored rows | Reconstructible | Index fields |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Attachment A | 4 | 14 | 482 | 444 | 38 | 66 |
+| Attachment B | 4 | 14 | 479 | 441 | 38 | 66 |
+| Relapse A | 13 | 36 | 1,035 | 936 | 99 | 171 |
+| Relapse B | 13 | 36 | 1,035 | 936 | 99 | 171 |
+| Sensing A | 8 | 5 | 340 | 330 | 10 | 20 |
+| Sensing B | 8 | 5 | 340 | 330 | 10 | 20 |
+| **Total** | **50** | **110** | **3,711** | **3,417** | **294** | **514** |
+
+The 294 rows cover body tracking and binding (72), person inference
+(24), sleep (36), current reward including reports (90) and reward
+consequences (72). At both attachment peaks, six observations
+accounted for **17 of 133** rows. At relapse 8, four accounted for
+**12 of 35**. Twelve wakes had no eligible rows. The six
+body chains already handled by the compact sensing path stay intact.
+
+| Request | Work on intermediate rows |
+| --- | --- |
+| Forward settlement | Zero complete rows built. The trial still makes and checks one temporary four-number allocation mark per position. |
+| H4 decision history and player presentation | Zero reconstructed. Across the six endpoints H4 indexed 3,417 retained rows. Decision history selected 56 protocol records. Player presentation selected zero traces. Both still use outputs. |
+| One private chain | Two boundary records, two lookups by instant and occurrence, two or three rows reconstructed. No sibling chain. |
+| Every chain once | 110 queries reconstruct 294 rows. Repeating the queries after reopening gives the same bytes. |
+| Full audit or exact reference save | Expand every omitted row in the requested prefix. A full export at each wake repeats work on old history. |
+
+### Costs to carry into the game
+
+- Stored trace growth averaged **74.22 → 68.34 rows per wake**.
+  Each omitted 160/1 trace has 19 top-level fields, or 5,586 field
+  positions altogether. This includes empty lists and excludes
+  nested contents. No new persistent field per chain was needed in
+  these runs. Keep a time key and exception list per block, a run
+  binding and a trusted versioned archive digest. All 74 predicted
+  allocations matched. Each future exception costs two IDs.
+- The derived directory uses four fields per chain
+  (first ID, producer offset, child offset and consumer offset) plus
+  a middle ID for each of the 74 longer chains. The 514 fields exclude
+  block tables, counters and container overhead. They are separate
+  from the saved history and can be rebuilt from it.
+- The trial scans the original rows to separate marks, then visits
+  the 3,417 retained rows for ID membership, route matching and
+  ordering. It inspects 1,716 emitted children and sorts 1,570
+  allocation entries within their wakes. Check 294 marks against
+  reconstructed positions and order. Reopening requires a digest
+  check and repeating the directory construction without the marks.
+  A runtime should weigh this work against actual audit frequency.
+  Twelve empty wakes still incurred 312 retained rows of scanning,
+  142 child inspections and 140 allocation entries. A future design
+  could carry the existing W6 count to skip indexing those blocks.
+- No change to W6's 132 ranges, 2,586 logical events, 2,390 general
+  dispatches, 746 diffs, 11 addressed draws, 3,262 outputs or 50
+  wakes. No new live character state or historical pruning. The
+  game can decide whether it needs an always-ready private index.
+  Constructing every chain for every save leaves no reduction in
+  the number of rows that export must produce.
+
+### What the archive needs
+
+- **RETAINED** for each producer and real consumer. The producer
+  already records the first scheduled child, including the exact
+  observation the character was allowed to receive. The consumer
+  names its immediate parent. Keep the occurrence, subject, seam,
+  version, evidence, order and the distinction between reality and
+  what was perceived. Never regenerate a past observation from the
+  character's current beliefs or the world's present state.
+- **DERIVED** for the appointments between them. Pair first children
+  with their consumers in scheduling order within each route and
+  owning mechanism. Key a request by the committed instant and first
+  child ID inside one run. Two reports can look alike. An ID names
+  the occurrence even when the reported values agree. Preserve
+  ordinary records if the chain has already been recorded in full.
+- **COMPRESSED** for missing allocations. On body routes, the two
+  intermediate IDs are already known. On the other four routes,
+  predict the middle ID as one more than the highest earlier child
+  allocation in schedule order. Compare against the actual allocation
+  before discarding the marks. Save the first ID and real middle ID
+  on any miss. Event sequences advance in lockstep with IDs from
+  the first child. Check each edge, sequence and position before
+  publishing. Reject broken chains.
+- **SURFACE-ONLY** for the empty forwarding records. A private
+  request reads two indexed boundary records, including one child
+  of the source. It creates just the two or three requested rows.
+  Use the original payload, fixed stage types, parentage, identity
+  and trace metadata. A full export merges all reconstructed rows
+  by phase and sequence, preserving the order of other records.
+  No access to a live owner, future inputs, randomness or replay
+  is needed for a historical request.
+
+### What can go wrong
+
+A reward also changed a habit. Both mechanisms recorded **the same
+event**. The [first attempt](CHARACTER_REDUCTION_W7_failure1.json.gz)
+at attachment A stopped at instant 1 before publishing its first
+block. Matching by event type alone mistook the habit record for a
+second reward consumer. The corrected index checks the owning seam.
+Keep the habit update and its history in full. A constructed control
+places the companion record *before* the owner as well.
+
+In a separate allocation example the first intermediate is 2, the
+last is 5 and the consumer is 6. Another allocation took 3. Guessing
+3 would silently invent the wrong parent for 5. The exception **2 → 4**
+survived reopening and reproduced the correct chain and full trace.
+Removing it invalidated the archive. Missing, repeated and reordered
+marks and a duplicate block also failed.
+
+The reader requires a private grant, distinct from knowing a run ID.
+On reopen, bind the decoder version, run, block order, retained rows
+and exceptions to a trusted digest. Issue a fresh grant. Reject an
+old grant before lookup, a wrong run, a cut or reordered archive
+and unknown instants or occurrences. This is an internal research
+reader. A game still needs its own trusted storage and caller
+permissions. Give player views only their existing projections.
+
+### Evidence and limits
+
+[Comparison](../../src/test/characterChainHistory.test.ts) ·
+[Decoder](../../src/test/fixtures/chainCodec.ts) ·
+[Archive](../../src/test/fixtures/chainArchive.ts) ·
+[Controls](../../src/test/fixtures/chainControls.ts) ·
+[Receipt](CHARACTER_REDUCTION_W7.json.gz)
+
+The [test configuration](../../vitest.chain.config.ts) substitutes
+temporary allocation marks at W6's decoder call. Use
+`CHARACTER_CHAIN_HISTORY=collect` with that configuration for
+collection. The ordinary test checks the receipt, source pins and
+constructed controls. Production and previous experiments are
+unchanged. W7 keeps W6's runtime emission checks and logical event
+counts. Its temporary H3 block diagnostic includes marks. Only the
+reconstructed full trace and reference save have reference identity.
+
+`characterlab/chainHistory/1` and `chainHistoryDecoder/1` matched
+the 0.186 reference at 205bd30db on all 50 checkpoints. This covers
+identities, state, outputs, ordered trace and decisions, all six
+terminal saves and presentations, W6 range counters and W5 deliveries
+with forwarding decoding deferred. For each query the comparison
+followed actual parent-child edges in the hash-matched full trace.
+After later learning, fresh readers reconstructed all 110 chains
+from the sealed histories without expanding the whole archive.
+
+Attachment B repeated exactly. At instant 1 the reopened archive
+supplied the trace for the H3 checkpoint. Its decoded save matched
+the reference bytes. Normal character restore **still replayed**
+that instant, then matched all three remaining checkpoints and the
+final archive digest. These checks and the interrupted start are
+outside primary totals. Nine starts including the one replacement.
+
+**Reopen** if an intermediate reads or changes state, changes a
+payload, joins context, consumes randomness, gains a second child
+or can be observed directly. Revisit ordering if allocation counters
+decouple or same-route consumers can overtake one another. Preserve
+full records for unknown routes, social recognition, evidence joins,
+decisions, learning and failed transactions. The trial addresses
+successful committed history only. W6 failure diagnostics still
+need the real prefix. No extrapolation to other pairs or a population.
+
+**Next opportunity.** Take the directory work off the character's
+critical path. The scheduler already knows which blocks contain
+transfers. Test a private reader that builds an index only for the
+requested block and compare its first and repeat query costs against
+the eager directory. Keep proof of the original allocations at
+commit, even if nobody ever asks.
+
+## W6 · Ordered ranges
+
+**Reserve the uninterrupted part of the queue at once.** Across
+the W5 sample, a range replaced the forwarding callbacks inside
+each of 132 passes. The scheduler advanced each participating
+observation directly to its position at the end of the range.
+It never had to run a forwarding callback to find the next slot.
+
+Both attachment peaks had the same partition, **10 + 4 + 1 + 1 + 1**.
+General scheduling still entered five passes among 81 ordinary
+dispatches. Inside the passes, ID and sequence reservations fell from
+17 to five, updates to waiting observations from 17 to 12 and
+checks against the next ordinary event from 35 to 20. Charge 12 new
+slot inspections to find the boundaries. All 17 intermediate events
+still appear in the exact history.
+
+### Measured trade-off
+
+Each arm in a pair had the counts shown below. A reservation advances
+the ID and sequence allocators together. A move updates a pending
+observation or delivers it to its endpoint. A range can move several
+observations and each can visit several positions.
+
+| Case | Wakes | W5 positions | W6 reservations | W6 moves | Head checks W5 → W6 | Range inspections |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Attachment A | 4 | 38 | 14 | 26 | 84 → 52 | 26 |
+| Attachment B | 4 | 38 | 14 | 26 | 84 → 52 | 26 |
+| Relapse A | 13 | 99 | 47 | 68 | 201 → 122 | 68 |
+| Relapse B | 13 | 99 | 47 | 68 | 201 → 122 | 68 |
+| Sensing A | 8 | 10 | 5 | 5 | 15 → 10 | 5 |
+| Sensing B | 8 | 10 | 5 | 5 | 15 → 10 | 5 |
+| **Total** | **50** | **294** | **132** | **198** | **600 → 368** | **198** |
+
+- **MERGED for scheduling.** W5 had one reservation, move and state
+  validation per position. W6 needed 162 fewer reservations, 96 fewer
+  moves and 162 fewer validations of unchanged state. Per wake that
+  is 5.88 → 2.64 reservations and 5.88 → 3.96 moves. Reuse validation
+  only for the pure 0.186 validators and a range with no state writes.
+  All 38 wakes with forwarding work saved moves. Twelve had none.
+- **DERIVED for intermediate identities.** The range decoder expanded
+  all 294 positions for the comparison. Runtime emission checks and
+  trace encoding still run for each. It records real allocations and
+  checks every child against the input-only restriction. The trial did
+  not measure deferred or selective historical decoding.
+- **RETAINED for the rest.** Same 110 W5 grants and transfers,
+  90 intermediate content checks, 70 yields, 2,390 general dispatches,
+  2,586 logical events, 746 diffs, 11 addressed draws, 3,262 outputs
+  and 3,711 trace rows. No extra wake or durable character field.
+  The trial keeps both allocator bases and a length per active range,
+  with one temporary descriptor per participating slot (at most five
+  here). It merged delivered endpoints into the ordinary queue with
+  88 sorts, versus 110 individual endpoint sorts. No pending work
+  survives the transaction.
+
+**Where to use it.** All 78 single-position ranges occurred during
+deliberation. The other 54 ranges handled 216 positions. These were
+22 pairs, two triples, 14 groups of four, twelve of six, two of nine
+and two of ten. At relapse 8 each arm needed only two reservations
+and four moves for twelve positions. At 9 the same character needed
+five reservations and eight moves for eleven.
+
+Net benefit in a new engine remains **UNRESOLVED** until the displaced
+scheduling, repeated checks and moves outweigh the extra bound
+calculations, descriptor work and decoding. Head checks and range
+inspections have different costs. A direct scalar path is a good
+candidate when the next peer already forces a single step. W6 used
+the same range rule even for those cases.
+
+### How to find the safe stopping point
+
+Use the W4 order. A waiting observation has exactly one next step,
+at the next phase in this instant. It keeps the same authorized value
+and issues exactly one child. Only the real consumer can make the
+next change to the character. The current and consequence lanes have
+different starting phases and never borrow from one another.
+
+1. At entry let **n** be the number of waiting observations, in
+   order. Number them from zero. Until something interrupts, slot
+   **i** takes positions **i, i + n, i + 2n, …**. This follows because
+   the child joins the tail after every already waiting position.
+   A partially completed round can leave two adjacent phases waiting.
+2. If slot i has **r** forwarding steps left, its real consumer would
+   come first at position **i + rn** relative to this range. Take the
+   earliest such bound across slots. This matters when body
+   classification is due before another observation freezes.
+3. Also stop before the first ordinary event. An already scheduled
+   peer at a later phase wins the tie against every newly minted
+   child at that phase. At the same phase as a slot's first visit,
+   compare their existing sequences. Ignore peers in future instants.
+   The first slot blocked by the peer or by a real consumer sets the
+   exclusive end. Slots beyond that bound need no inspection.
+4. For a length **L**, advance each participating slot once by
+   **1 + floor((L − 1 − i) / n)** visits. From the two allocator bases,
+   the child at rank **k** gets ID and sequence at offset **k**. Its
+   parent is the slot's initial event on the first visit, then the ID
+   from offset **k − n**. Rotate any unfinished slots into their next
+   order. Transfer only completed grants and merge the real consumers
+   into the ordinary queue before continuing.
+
+**Failure is part of the answer.** Charge the ceiling in logical
+positions. If only **B < L** remain, reconstruct the first blocked
+event at slot **B mod n**, visit **floor(B / n)**. Admit only first
+visits strictly before it. If **B = L** the next ordinary event takes
+its normal turn and may hit the ceiling. An unbound observation must
+lose to an already exhausted budget. Never publish a partially
+processed range. The failure decoder needs the actual chain up to the
+failed position, even when the player will never see that history.
+
+### Evidence and boundaries
+
+[Experiment](../../src/test/characterOrderedRange.test.ts) ·
+[Range arithmetic](../../src/test/fixtures/rangeMath.ts) ·
+[Agenda and decoder](../../src/test/fixtures/orderedRange.ts) ·
+[Controls](../../src/test/fixtures/rangeControls.ts) ·
+[Receipt](CHARACTER_REDUCTION_W6.json.gz)
+
+The [isolated test configuration](../../vitest.range.config.ts) uses
+W4's transaction, W5's live producer bindings and version 2 admission.
+It exposes the existing waiting slots and adds the range branch in
+memory. Production and earlier experiment files are unchanged.
+`CHARACTER_ORDERED_RANGE=collect` with that configuration enables
+collection. The ordinary test checks the receipt and reruns the
+finite arithmetic comparison.
+
+- In 7,719 constructed queues of one to five slots, the scalar
+  comparison covered 42,565 positions and 5,506 partial rounds.
+  It checked mixed route lengths, staggered phases, ties, final
+  cursors, real parentage and distinct ID and sequence bases.
+- Two identical-looking reports with an intervening peer took
+  ranges of one and five. Compare every positive work ceiling
+  through ten. All nine failing cuts matched W5 at events 10–18
+  respectively. At five, failure still belonged to 14 with ancestry
+  1 → 12 → 14. The complete run matched IDs, outputs, trace and final
+  allocators. Missing permission with and without budget, an altered
+  observer, an interrupted peer and a late abort also matched. All
+  14 failures preserved the pre-instant snapshot and closed once.
+- `characterlab/orderedRange/1` and `orderedRangeDecoder/1` matched
+  0.186 at 205bd30db on all 50 checkpoints across the three pairs.
+  Run identities, states, trace, outputs, decisions, all six final
+  saves and presentations matched. W4 pass counts, total positions,
+  interruptions and longest length matched. W4 stored only the
+  maximum length. W6 records every length. W5 delivery counters
+  matched, including zero ordinary forwarding calls. Attachment B
+  repeated exactly and resumed after 1 with one replayed and three
+  continued instants. Neither check enters the primary totals.
+
+**Reopen** if a route gains a phase jump, a second child, a runtime
+allocation, an input-dependent emission check, a state change, an
+externally readable intermediate grant or a new ordering rule.
+Keep consumer work, context joins, visibility, recognition and
+learning outside the range. An unregistered owner keeps ordinary
+delivery. No extrapolation to the other 12 pairs or a population.
+
+**Next question for the rebuild.** Which parts of this history must
+exist before an observer asks? The range result gives a precise
+decoder for empty positions. Test whether an authorized reader can
+recover one causal chain from the original grant and a few allocation
+ranges after an interruption and save, without rebuilding every
+unrelated trace row or disclosing another observer's evidence.
+
+## W5 · Direct observation delivery
+
+**The observation needs an owner and an authorized destination. It
+doesn't need to return to that owner at each empty phase.** On the
+three W4 pairs, all 294 targeted calls could be removed. The strongest
+result is for reward and body observations. Repeated inspection of
+their contents fell from 234 to 90. The same observation still reaches
+the same consumer at the same instant and phase.
+
+### What actually disappeared
+
+One call means running the body's, reward's, person's or sleep system's
+forwarding handler. One transfer means taking a pending observation
+from a producer to an endpoint. A position still advances in the
+ordered pass for each skipped call. W5 preserves the W4 agenda.
+
+| W4 route | Observations | Owner calls W4 → W5 | Intermediate content checks W4 → W5 | Real endpoint retained |
+| --- | ---: | ---: | ---: | --- |
+| Current reward | 30 | 90 → 0 | 90 → 30 | 14, then access at 20 |
+| Reward consequence | 24 | 72 → 0 | 72 → 24 | 124, receipt and habit input |
+| Body tracking and binding | 36 | 72 → 0 | 72 → 36 | 13, including context and extra parent if present |
+| Person inference | 8 | 24 → 0 | 0 → 0 | 14, including the experience reservation |
+| S4 sealed sleep | 12 | 36 → 0 | 0 → 0 | 14, including the full check of the sealed value |
+| **Total** | **110** | **294 → 0** | **234 → 90** | **110 authorizations transferred** |
+
+Content checks count visits to the body sample parser or reward
+carrier validator. The W4 counts follow from the actual positions
+and the unconditional checks in [body](../../src/assembled/body.ts)
+and [reward](../../src/assembled/rewardExperience.ts). W5 checks
+the sample once when issuing a transfer. The checks have different
+costs. Person forwarding already had no sample parser. S4 already
+held its sample out of line. W5 still obtains that sealed value once
+per sleep route to supply the audit record. Never credit an avoided
+sleep sensor reading or an avoided freeze check here.
+
+| Case, both arms | Wakes | W4 calls removed | Transfers | Content checks avoided | General dispatches saved beyond W4 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Attachment | 8 | 76 | 28 | 32 | 0 |
+| Relapse | 26 | 198 | 72 | 102 | 0 |
+| Sensing | 16 | 20 | 10 | 10 | 0 |
+| **Total** | **50** | **294** | **110** | **144** | **0** |
+
+Each arm has half the counts in its row. Per wake, 5.88 owner calls
+disappeared, 2.20 transfers were added and 2.88 fewer intermediate
+content checks ran. These counts overlap. Both attachment peaks still
+take 86 dispatches. Six transfers there include three current reward
+observations, of which two are distinct reports. On each relapse arm
+at 8, one current report, one current body-reward sample, one sleep
+observation and a later reward consequence took four transfers.
+
+### Implementation rule for the rebuild
+
+1. **RETAINED at production.** Authenticate the input and produce
+   only an allowed observation. Bind the exact first child including
+   its occurrence, parent, observer, payload and lane. Keep identical
+   observations separate. An absent or censored reading remains one.
+2. **DERIVED at empty positions.** Use the W4 order and real allocator.
+   From the route and its current index derive the next phase and type.
+   Forward the same permitted value. A position has no observation of
+   its own, state change, output, runtime ID, draw or second parent.
+   Generate its history row from the original model, run, subjects,
+   source IDs and the actual child. The trial expanded all 294 rows
+   immediately. Deferred reconstruction is untested.
+3. **MERGED pending authorization.** Keep the original grant until the
+   final position. Each actual allocation must match the next step and
+   its parent. Exchange the first pending key for the exact endpoint
+   key only once. The consumer still checks and consumes its own key at
+   the scheduled turn. Failure discards the transaction. No unfinished
+   grant crosses settlement.
+
+These rules give a correspondence after every position. The original
+owner would have consumed the current pending entry and installed its
+child. Until the endpoint the alternative represents that same child
+with the original grant and the ordered cursor. The next position has
+the same inputs because no admitted forwarding handler changes them.
+IDs remain unique under the allocator. A skipped ID cannot be
+resubmitted. At the endpoint both paths require the same pending child.
+A competing event can still interrupt the sequence or abort the wake.
+
+**Break-even.** W4's 294 logical positions, transfer guards, validation
+and trace work remain. W5 replaces the intermediate owner's repeated
+admission and binding with 110 initial membership checks, 110 endpoint
+exchanges and 294 small forwarding callbacks, each checking order and
+allocation. Charge the route lookup, decoding, source validation and
+transfer bookkeeping. One temporary record per active transfer holds
+the owner, first key, route, cursor, last allocation and history inputs.
+It references the observation already in the pass. No persistent state
+change or extra wake. The 2,586 logical events, 2,390 dispatches,
+746 diffs, 11 draws, 3,262 outputs and 3,711 trace rows are unchanged.
+Net cost remains **UNRESOLVED** where the transfer checks and decoder
+cost more than the avoided owner work. Use a native authorized slot
+when these facts already live together in the scheduler.
+
+Reopen on any new reader of an intermediate pending or used ID, a
+new handler effect, changed visibility, ownership or reservation
+rules, mutable payload, clock or route changes, or a save inside a
+pass. Keep actual social recognition, body context joins, sensor
+math, experience formation, access and later learning. Other sleep
+implementations and unregistered routes retain ordinary handling.
+
+### Evidence and correction
+
+[Comparison](../../src/test/characterDirectDelivery.test.ts) ·
+[Implementation](../../src/test/fixtures/directDelivery.ts) ·
+[Direct controls](../../src/test/fixtures/directControls.ts) ·
+[Receipt](CHARACTER_REDUCTION_W5.json.gz) ·
+[Source bindings](../../src/test/fixtures/directRevision.ts)
+
+The [isolated collection configuration](../../vitest.direct.config.ts)
+adds access to the producers' existing pending collections in memory
+for this test only. No production edits or alternate serialization.
+The ordinary test checks the receipt and runs the direct controls.
+Collection requires that configuration and
+`CHARACTER_DIRECT_DELIVERY=collect`. It never appends a different
+implementation to the archived run set.
+
+`characterlab/directDelivery/1` with `directDeliveryDecoder/1`
+matched all 50 primary checkpoints of 0.186 at 205bd30db for state,
+outputs, trace and decision history, all six terminal saves and
+presentations, and W4's exact scheduling counts. Attachment B repeated
+and resumed from instant 1 with three further checkpoints. Exclude
+both from costs. Earlier work counters matched after subtracting only
+displaced reward and person gate calls and S4 marker work where measured.
+
+The direct control interleaved a peer between two identical-looking
+reports. Both still arrived with distinct allocated IDs. Altered
+recipient, value, phase, lane, parent, duplicate or skipped position,
+missing source approval, work exhaustion and late failure all blocked
+publication. The late failure happened after both transfers.
+
+**Correction.** The first implementation rejected an unbound child
+too early and identified producer 1. The original receipt preserves
+that diagnostic. `characterlab/directDelivery/2` performs admission
+inside the child's turn, after the work ceiling. The direct controls
+now identify child 10, including a new collision where work exhaustion
+wins. All other recorded controls agree. The eight character starts
+belong to version 1. Version 2 was checked with focused controls and
+the archived comparison. No character replay was needed for this
+timing fix because on a valid W4 turn no producer, allocation or
+change to a pending grant can occur between taking the slot and
+entering its call. No claim about the other 12 pairs or capacity.
+
+**Next research question.** Can one ordered range replace the
+remaining individual callbacks between interruptions? A viable range
+must still locate the first exhausted step, reserve IDs in true
+interleaved order and reconstruct authorized history. The two
+look-alike reports and the ceiling collision are the first tests.
+
+## W4 · Consolidating intermediate events
+
+**Group adjacent forwarding work in execution order.** Two observations
+can travel together through tracking and binding without sharing
+evidence. Conversely, even a single observation may have to yield
+to another event before it can continue.
+
+At both attachment peaks, 17 forwarding steps fit into five passes.
+One pass carried ten steps. Three times the character had to let other
+work run first. The general scheduler handled **81 ordinary dispatches
+and five passes** instead of 98 separate dispatches. All 98 logical
+events, 27 mutation diffs, 114 outputs and 133 trace rows remained
+per peak. Neither peak involved a task attempt or random draw.
+
+### Measured dispatches and replacement work
+
+A dispatch here is a return to general scheduling for one ordinary
+event or a group of consecutive forwarding positions. Inside a pass,
+a preselected handler still executes at each logical position. The
+existing MVC2 comparison counts the expanded positions as before.
+The W4 meter counts actual pass entries and ordinary dispatches
+separately. Use their sum for the new scheduling cost.
+
+| Case | Wakes | Reference | MVC2 | Eligible positions | Passes | W4 | Change vs MVC2 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Attachment A | 4 | 331 | 331 | 38 | 14 | 307 | −24 |
+| Attachment B | 4 | 331 | 331 | 38 | 14 | 307 | −24 |
+| Relapse A | 13 | 707 | 705 | 99 | 47 | 653 | −52 |
+| Relapse B | 13 | 707 | 705 | 99 | 47 | 653 | −52 |
+| Sensing A | 8 | 255 | 240 | 10 | 5 | 235 | −5 |
+| Sensing B | 8 | 255 | 240 | 10 | 5 | 235 | −5 |
+| **Total** | **50** | **2,586** | **2,552** | **294** | **132** | **2,390** | **−162** |
+
+- **3.24 fewer dispatches per wake** beyond MVC2 (51.04 → 47.80).
+  On 30 deliberation wakes, 2,034 → 1,898. On 20 other wakes,
+  518 → 492. Twelve wakes saved nothing. Sensing 5, 6 and 8 on
+  both arms already used MVC2's body prefix. Count those 12
+  overlapping positions only once.
+- **Interruption sets the limit.** On both relapse arms at 8,
+  twelve positions required two passes (33 → 23 dispatches).
+  At 9, eleven needed five (70 → 64). Across the sample 70 passes
+  yielded with work still pending. All 24 separately dispatched
+  social tracking events remained ordinary.
+- **Temporary storage.** 110 slot admissions across 38 wakes,
+  peak five pending, zero after settlement. 294 slot visits including
+  72 body, 24 person, 36 sleep, 90 current reward and 72 consequence
+  reward. The trial keeps logical events for history and constructs
+  the children needed for validation. No durable fields were removed.
+- **Costs.** The prototype bound 574 route steps at wake time,
+  tested 326 possible source emissions, checked readiness 600 times,
+  checked 110 initial transfers and checked 294 successor transfers
+  and payload equalities. It still reserves all logical identifiers,
+  authenticates owners, runs the handlers and produces every report.
+  Eleven addressed draws, 746 mutation diffs, 3,262 outputs and
+  3,711 trace rows remain across the same 50 wakes. No change to
+  history growth, learning, randomness or save obligations.
+
+**MERGED for dispatch only. Net work is UNRESOLVED.** For this mix
+the cost of 162 displaced general dispatches must exceed the added
+binding, routing, slot operations, checks and decoding, including the
+cost of 132 pass entries beyond ordinary dispatch overhead. For the
+game, bind fixed routes once per shared model and use an existing
+phase agenda if available. Do not build a second scheduler per
+character. A cheap existing dispatch or very short runs of eligible
+work can erase the advantage. The 642 W1 candidates across the
+whole screen are an inventory, never a count of avoided dispatches.
+
+### Where a group must stop
+
+| Operation | W4 disposition and limit |
+| --- | --- |
+| [Body](../../src/assembled/body.ts) 11–12 | MERGED scheduling through tracking and binding. Return to normal scheduling at 13. Classification can add position context and a second causal parent. |
+| [Person](../../src/assembled/personInferenceExecution.ts) 11–13 | MERGED scheduling of an already permitted observation. Freeze at 14 consumes its reservation. Never rebuild a person's observation directly from the target's intent or private knowledge. |
+| [Reward](../../src/assembled/rewardExperience.ts) 11–13 and 121–123 | MERGED within each lane. Keep each report, observer and experience separate. A phase 120 sample of the consequence cannot affect a decision made earlier. The two freeze operations at 14 and 124 remain ordinary. |
+| [Sleep](../../src/assembled/sleepControl.ts) 11–13 | MERGED scheduling through classification. Keep the admitted sample or S4 marker, including its binding to the sealed observation. Retain stress, impairment and recovery where they are computed. |
+| [Social tracking](../../src/assembled/socialExecution.ts) | RETAINED. Recognition can change or emit outputs even if the outgoing payload is identical. Neither matching bytes nor an empty state diff is sufficient to join this pass. |
+
+**Order argument.** Only a generated child of a registered source can
+start a pass slot. Initial inputs stay on the ordinary agenda. A slot
+holds the route, position, observation, parent, ID and sequence. The
+instant is shared. Decode phase and type from the route. Distribution
+rights and occurrence stay bound by the original producer and consumer.
+The adapter supplies the original empty dependencies. A sealed sleep
+marker still needs its owner's pending information.
+
+Every enrolled emission targets the next phase in this instant.
+Producers run in nondecreasing phase order and mint increasing sequence
+numbers. Appending their next positions therefore keeps the waiting
+slots ordered. Compare the head with the earliest ordinary event by
+instant, phase and sequence. Advance slots in one pass until ordinary
+work comes first. Allocate each child **at its original turn**, including
+when two observations look alike. This gives the same next event by
+induction and permits an intervening event to allocate IDs or change
+state. Restore the endpoint to ordinary scheduling. No slot can survive
+commit or require catch-up after a save.
+
+Keep the original ownership, state checks, logical work ceiling, trace
+binding and exclusive phase 140 settlement. Require one unchanged
+carrier, one parent, no state replacement, output or runtime allocation
+at each forwarding step. Refuse an unexpected transition atomically.
+Reopen on new dependency, phase jump, observer, parent, mutable
+carrier, side effect, scheduling key or change in producer admission.
+An unknown route stays ordinary. A change to the scheduler contract
+requires a fresh comparison.
+
+### Comparison and failure boundaries
+
+[Comparison](../../src/test/characterObservationPass.test.ts) ·
+[Agenda](../../src/test/fixtures/observationPass.ts) ·
+[Routes and decoder](../../src/test/fixtures/observationRoutes.ts) ·
+[Controls](../../src/test/fixtures/observationPassControls.ts) ·
+[Per-instant receipt](CHARACTER_REDUCTION_W4.json.gz)
+
+`characterlab/observationPass/1` and `observationPassDecoder/1` replace
+the one-instant agenda inside MVC2, with W3 active. Keep the original
+0.186 model, social and body inputs and addressed seeds. The ordinary
+test reads evidence and exercises controls. Only
+`CHARACTER_OBSERVATION_PASS=collect` allows new character starts.
+
+Two identical-looking inputs with a peer in between executed as
+1, 10, 11, 12, 13, 14, 15, 16. Both agendas attributed work exhaustion
+to 14 via 1 → 12 → 14, and a late abort to 16 via 1 → 12 → 14 → 16.
+The changed carrier, extra parent and unexpected output controls
+failed closed at 10, 10 and 13. No partial state, allocator, output,
+queue or trace escaped any failure. These are focused transaction
+controls. General scheduler conformance remains outside this result.
+
+All 50 checkpoints matched the reference for identity, state,
+outputs, trace and decision history. All six final saves and
+presentations matched. MVC2 steps and readers, I1 work and the
+available W3 activation and answer counts (attachment) matched.
+Attachment B repeated exactly and resumed from the first peak with
+one replayed instant and three continued. These two checks are
+excluded from the costs. The other 12 pairs and a population
+workload remain outside the comparison. No production change.
+
+**Next opportunity.** The current pass still calls every forwarding
+handler. For a native implementation, ask whether the producer can
+bind one immutable, permitted observation and the consumer can
+validate a compact sequence of intermediate positions. Start with
+current reward reports because several can arrive simultaneously.
+The hard case is keeping equal-looking reports distinct through an
+interruption, without reading a later consequence or letting a
+private report change recipient. Retain every handler until that
+alternative earns its own comparison.
+
+## W2 and W3 · Selective activation
+
+**Start with due work and let current requests expand it.** On 40 of
+86 instants none of the eligible systems needed to begin. The character
+still processed other work. Most of the opportunity is outside decisions.
+
+| Workload | Instants | Installed starts | W2 on first request | W3 with derived answers | W3 starts per instant |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Deliberation | 24 | 176 | 168 | 120 | 5.00 |
+| Other | 62 | 434 | 34 | 24 | 0.39 |
+| Combined | 86 | 610 | 202 | 144 | 1.67 |
+
+One start means entering an installed system's underlying per-instant
+lifecycle once, regardless of how many requests it serves. The baseline
+counts the lifecycle calls that the ordinary runtime makes for these
+same installed systems. The 466 avoided starts (76%) exclude other
+systems. They measure participation. **Net work remains UNRESOLVED.**
+
+| Eligible owner | Installed | W2 | W3 | W3 decision / other |
+| --- | ---: | ---: | ---: | ---: |
+| Position | 86 | 52 | 18 | 0 / 18 |
+| Horizon forecast | 86 | 22 | 0 | 0 / 0 |
+| Reward | 86 | 24 | 22 | 22 / 0 |
+| Causal attribution | 86 | 24 | 24 | 24 / 0 |
+| Strategy | 86 | 30 | 30 | 24 / 6 |
+| Performance | 86 | 22 | 22 | 22 / 0 |
+| Item | 86 | 20 | 20 | 20 / 0 |
+| Person inference | 8 | 8 | 8 | 8 / 0 |
+
+The two 98-event peaks each went from eight starts to five to four.
+All 98 dispatches remained. Keep the four active systems available.
+Attribution answered 24 early requests with no parents, yet still
+started on every decision. In 18 instants reward had to start after an
+empty reply. Caching absence for the rest of the instant would be wrong.
+
+### Charge the decision to skip work
+
+- Both alternatives keep 610 adapter slots for begin, preparation and
+  close, plus the ordinary owner bindings. W2 checks activation at
+  874 method calls and checks 130 source dates while dormant.
+- W3 checks for a derived answer at 502 calls. Of 874 requests, 678
+  still reach the W2 gate and 196 receive a direct answer (32 context,
+  16 mitigation, 64 reward, 24 parents and 60 forecast). Charge 166
+  dormant source checks. Never add avoided calls and avoided starts
+  as independent savings.
+- Forecasts replace 60 keyed value reads and 60 products with 18
+  initial presence probes, a task set, an eligibility flag and
+  within-instant task tracking. That leaves 42 fewer forecast lookups
+  in this sample. Charge membership tests and report construction.
+  No primary invalidations were needed.
+- No authoritative fields were removed or added. Across the 86 wakes
+  keep 2,006 logical events, 1,870 MVC2 dispatches, eight addressed
+  draws, 680 mutation diffs, 2,676 outputs and 2,877 trace rows.
+  History and wake counts are unchanged.
+
+For the rebuild, use existing event subscriptions and empty input
+slots where possible. Compare the avoided setup and operand work to
+the extra routing, guards, index maintenance and validation. An owner
+whose normal setup is already trivial may be cheaper to leave alone.
+
+### When a system can stay asleep
+
+**EVENT-ONLY for the tested instant-local work.** An owner is the
+part of the character responsible for one system. In 0.186 every
+installed owner begins each instant. W2 leaves event registration and
+pure classification available. Start the underlying owner once, at its
+first operational request. Keep it through preparation and close it even
+after interruption. A dormant owner must still reject a missing due
+source. Neither the scenario name nor future events nor W1's read list
+selects a branch.
+
+**RETAINED** for body, stress and episodic delivery with pending
+consequences, skill with its commit invariant, and unaudited owners.
+Work maintenance was eligible but absent, so it has no live result.
+Reopen any gate on a new implicit effect, elapsed update, outstanding
+child or commit invariant. Preserve one scheduler, phase order,
+interruption, access checks and atomic publication.
+
+**DERIVED** in W3 for four replies before the first active call of the
+instant. There is no position context or mitigation evidence yet, no
+current reward receipt or practice, and no attribution parents. These
+answers convey absence. Never store them as observations. A later
+producer starts the real system immediately. Reopen if a reply gains a
+prior-state dependency or a side effect.
+
+**DERIVED** for motive valuation while all permitted task forecasts
+(1000/2) are absent under the default or policy 1 or 2. Return the base
+value with its exact missing read, absent support and unit-factor
+report. Keep phase 60, time, task and once-per-task checks. Any initial
+forecast, forced policy 3, or the first producer disables this shortcut.
+Even an ultimately invisible display turns it off for the rest of this
+run. Recheck on restore. A new writer, task set or discount law reopens
+the proof.
+
+No primary run produced a forecast. A separate paired control drove
+the actual display, observation, evidence and learning stages. A
+forecast issued at 2 about opening at 4 left motive 8 unchanged at 2,
+then gave **8, 8, 2, 8** over instants 1–4. With access denied it stayed
+**8, 8, 8, 8**. At 4 the values coincide, but only the first character
+has evidence. Retain the distinction even when the product is identical.
+
+### Which accesses can be narrow?
+
+The W2 and W3 paths still expand the MVC2 state. The ordinary mutation
+authority checks writes against that state. The following limits apply
+to **reader input**. They do not eliminate validation or storage.
+
+| Reader and classification | Scope, cost and limit |
+| --- | --- |
+| Stress application · RETAINED | 18 point reads of 455/2. At 5 and 7 in both longitudinal arms, no eligible owner had to start. Priority evidence and the obligation to process the delayed effect survive. Reopen if application reads another field. |
+| Item effect or execution · RETAINED | 20 checks, five keyed reads of 1600/1, three mutation diffs. At attachment 2, arm A read and changed an item. Arm B checked the outcome without reading it. Resolve eligibility before requesting an item. A shared event name cannot decide access. |
+| Episode membership · DERIVED | Phase 20 used the prior committed keys of 346/1 by body, position or social channel, reading current values and preserving canonical order. Mixed intention or attribution queries and unmatched routes keep ordinary recall. Fall back if another writer can change membership before the query. |
+| Association and rehearsal · RETAINED | Eight reads of 631/1 on demand. At longitudinal 21–23 each recall selected two of five entries, read associations and changed memory. At 24 and 26 the same selection needed neither step. Reopen if scoring, presentation or learning changes. |
+
+**Use a channel partition if the store already has one.** Across 22
+queries, 42 episode keys qualified out of 110 in the whole family at
+those times. Maintaining a separate directory cost 116 initial entry
+inspections (zero initial keys), 686 diff notifications and 68 membership
+changes (52 insertions and 16 removals), with up to seven keys held at
+once. Publish changes only after successful settlement. A failed write
+must leave no entry. Even the 68 avoided candidate inspections only tie
+the count of membership changes, before accounting for lookup and
+maintenance. These operations have different costs. A separate index
+remains **UNRESOLVED** pending a heavier recall workload.
+
+### Evidence and scope
+
+[W2 comparison](../../src/test/characterSelective.test.ts) ·
+[W2 receipt](CHARACTER_REDUCTION_W2.json.gz) ·
+[W3 comparison](../../src/test/characterSelectiveAnswers.test.ts) ·
+[W3 receipt](CHARACTER_REDUCTION_W3.json.gz) ·
+[Forecast control](../../src/test/fixtures/answerControls.ts)
+
+Both test-only alternatives compose with MVC2 on 0.186 at 205bd30db.
+W2 uses `characterlab/selective/1` and `selectiveDecoder/1`. W3 adds
+`characterlab/selectiveAnswers/1` and `selectiveAnswersDecoder/1`.
+Receipts bind source hashes, input and model identities, earlier
+controls and actual first opening calls. Collection requires
+`CHARACTER_SELECTIVE=collect` or `CHARACTER_SELECTIVE_ANSWERS=collect`
+respectively. Ordinary tests check the stored comparisons and direct
+controls.
+
+Each alternative matched the original 86 checkpoints of attachment,
+longitudinal and memory A/B for state, outputs, trace and decisions,
+plus all six terminal saves and presentations. MVC2 steps and readers
+and I1 work matched. W2 repeated longitudinal B and resumed an
+archive-restored save at 23 (16 replayed, nine continued). W3 repeated
+memory B and resumed at 12 (12 replayed, two continued). Exclude these
+checks from primary costs. No extrapolation to the other 12 pairs or
+population capacity.
+
+Before W3 collection, direct controls caught an invalid
+[holder](CHARACTER_REDUCTION_W3_failure1.json.gz), a missing
+[empty patch delegate](CHARACTER_REDUCTION_W3_failure2.json.gz)
+and a [counter increment before duplicate rejection](CHARACTER_REDUCTION_W3_failure3.json.gz).
+Corrected all three before any character start. The later TS2352 correction left the control's emitted JavaScript
+identical. The [binding](../../src/test/fixtures/answerBinding.ts)
+keeps both versions of the comparison and control hashes. The
+alternative and original receipt are unchanged.
+
+This settles the tested portion of [W1 priority 1](#what-to-try-first).
+The next question is whether an observation can cross consecutive
+phases without a separately scheduled handoff while retaining order,
+causal identity, interruptions and all original reports.
+
+## W1 · What should wake up in the rebuilt engine?
+
+**Give an event access to just the facts it needs, then let the
+work expand if it creates new consequences.** A delayed stress
+impulse can update one anchor while the rest of the person sleeps.
+A contested commitment can require belief, recall, control and
+action together. A single character-wide detail setting is a poor
+guide to the cost of either case.
+
+This is a research recommendation for Vivarium. W1 measured intact
+behavior. Every new substitution below is **UNRESOLVED**. The existing
+[MVC results](#minimum-viable-character--2026-12-15) keep their own
+bounds. Neither measured coverage nor a count of intermediate events
+is a saving.
+
+### Where the work actually is
+
+[Workload and binding](../../src/test/characterWakeCensus.test.ts) ·
+[Counting rules](../../src/test/fixtures/wakeCensus.ts) ·
+[Per-instant receipt](CHARACTER_REDUCTION_W1.json.gz)
+
+The 15 pinned pairs have 278 settled instants. A wake is classified
+by the presence of a deliberation opportunity and a task attempt,
+regardless of whether the attempt succeeded. No attempt occurred
+outside a deliberation wake here.
+
+| Wake | Instants | Logical events | MVC2 dispatches | Mutation diffs | Addressed draws | Outputs | Trace rows |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Deliberation and attempt | 91 | 4,984 | 4,974 | 1,537 | 50 | 7,450 | 8,136 |
+| Deliberation without attempt | 21 | 1,212 | 1,212 | 387 | 0 | 1,667 | 1,873 |
+| No deliberation | 166 | 2,778 | 2,470 | 1,058 | 0 | 2,772 | 2,994 |
+| Total | 278 | 8,974 | 8,656 | 2,982 | 50 | 11,889 | 13,003 |
+
+- **The expensive part is a crowded opportunity.** The 112 deliberation
+  instants contain 69% of events and 77% of trace rows. MVC2 removed
+  308 dispatches outside these instants and just 10 inside them. All
+  49 wakes with at least 60 events retained every dispatch. The
+  threshold describes this sample only. Both 98-event peaks were
+  attachment at 1, each with 27 mutation diffs, 114 outputs, 133 trace
+  rows, no attempt and no addressed draw.
+- **A character can change without choosing.** Of 166 other wakes,
+  160 had a mutation diff. The six exceptions still answered queries,
+  including memory presentations. Across all 278 wakes the episode
+  owner added 232 entries and removed 22. A screen with no visible
+  action is a weak test of whether the character needs processing.
+- **Do not start by simplifying dice.** All 50 draws were concentrated
+  in 21 wakes. Another 70 attempts occurred without a draw. The
+  [S17 calculation](#result--s17-preserved-live-decisions-and-fractional-standing)
+  can already simplify eligible contests. Preserve the cases in which
+  a different history makes the same contest uncertain again.
+
+### How much prior state was involved?
+
+Six original 0.186 runs supplied the missing read information. They
+cover attachment, memory and longitudinal change, both arms each.
+All 86 checkpoints matched original state, outputs, trace and decision
+history. All six saves matched. The sample deliberately includes the
+peak and long quiet stretches. Do not project its mix onto a population.
+
+| Wakes in this sample | Wakes | Prior entries | Exact paths touched | Including entire named fields | Named per wake / available per wake |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| With deliberation | 24 | 1,210 | 787 | 815 (67%) | 34.0 / 50.4 |
+| Without deliberation | 62 | 2,954 | 450 | 512 (17%) | 8.3 / 47.6 |
+| Combined | 86 | 4,164 | 1,237 | 1,327 (32%) | 15.4 / 48.4 |
+
+For each wake, intersect its starting state with the paths in actual
+reads, derived sources, patches and mutation diffs. Count a path once.
+For the wider column also include registered read domains and every
+starting entry with a named root and field, across all selectors.
+A field is a collection such as the episode store. Only 90 additional
+entries were implicated by this wider rule. This suggests testing
+coarse access by field before building a separate subscription for
+every individual memory.
+
+These are **retrospective counts**. They omit missing keys, temporary
+inputs, hidden costs of enumeration and validation, and entries
+created during the wake. Every one of 600 changed paths across the
+86 state comparisons had a recorded write. This does not establish
+that all dependencies needed to predict a wake are known. Even an
+untouched owner can constrain admissibility.
+
+Three examples determine the design.
+
+1. On both longitudinal arms at 5 and 7, five events ran, including
+   priority evidence. Only the stress anchor 455/2 was named among
+   56 and 58 starting entries respectively. Test a narrow update
+   here first. All priority evidence must still arrive.
+2. At 21–23 the same pair recalled and presented memory, read the
+   association graph 631/1 and changed an episode. At 24 and 26 the
+   same two event kinds ran without that graph read or episode write.
+   A presentation can be a rehearsal. Deciding this from the event
+   name alone loses learning.
+3. In attachment at 2 the two arms had identical event kinds and
+   multiplicities. Only arm 0 read and wrote the world item 1600/1.
+   Both started with 45 entries. Their wider footprints were 42 and
+   41. Keep the actual execution branch responsible for requesting
+   access to the item. Never give that knowledge to the planner.
+
+Across the six runs there were 2,719 primary reads and 54 derived
+source reads. Of these, 978 were absent, 1,675 matched a starting
+value and 120 present reads did not. On **all 24 deliberation wakes**
+at least one path was read with different values or presence within
+the instant. Only six primary reads repeated an identical complete
+read record under the same phase, seam and version. Caching one
+answer per character per instant would mix different states. An
+absence can be a dependency, and an insertion can invalidate it.
+
+### What to try first
+
+Priority reflects the clean rebuild, the observed workload and the
+risk of losing behavior. The largest population risks still lack
+representative frequency and lifetime data.
+
+**1. Wake only participating owners.** Keep one ordered transaction.
+At admission, bind each operation to its authorized fields and
+potential outputs. Start from a due input or promised consequence.
+Request an owner only when its branch runs. Add downstream work in
+phase order. Keep an ordinary full path for unknown dependencies.
+For pending decisions invalidate the affected computations on
+changed evidence, clock boundaries, access changes, new keys, expiry
+or interruption. Within a transaction, use the correct prior or
+staged version for each read. Publish once after validation.
+
+Test the stress, recall and item cases above before widening the
+domain. Count owner activations, membership checks, absent lookups,
+first writes, invalidations, escalation and catch-up. Charge any
+whole-state check still required. Compare to the work of reading
+owners directly in the target engine. The difference between 4,164
+and 1,327 is an opportunity to investigate, **never** a claim of
+2,837 avoidable evaluations.
+
+**2. Carry an observation once through the ordered phases.**
+Of 2,006 events in the detailed sample, 726 had a recorded read,
+patch, diff or draw. The remaining 1,280 had none of these and no
+registered state domain. At each peak the split was 31 and 67.
+That latter set includes arbitration, interpretation and delivery.
+They can still do real work on event inputs.
+
+There is a narrower, inspectable target. These branches forward the
+same payload to their next phase in the reference. Counts below use
+the A0 event kinds across **all 278** instants.
+
+| Candidate handoff | Source rule | Occurrences |
+| --- | --- | ---: |
+| Body tracking and binding | [Body](../../src/assembled/body.ts) indices 0 and 1. Exclude classification because context can join there. | 2 × 132 = 264 |
+| Reward current and consequence lanes | [Reward](../../src/assembled/rewardExperience.ts) phases 11–13 and 121–123 | 3 × (48 + 34) = 246 |
+| Sleep | [Sleep](../../src/assembled/sleepControl.ts) phases 11–13 | 3 × 28 = 84 |
+| Person inference | [Person](../../src/assembled/personInferenceExecution.ts) tracking, binding and classification | 3 × 16 = 48 |
+
+These **642 handoffs** occurred in 134 wakes, including 386 across
+all 49 crowded wakes and 17 in each peak. There is overlap with
+MVC2. Try one immutable observation with its source, observer, lane,
+occurrence and next required phase. Represent empty forwarding steps
+by ordered milestones. Do not advance the consumer early. Preserve
+the relative position of competing work, reserved identifiers,
+validation, transfer rights, causal parentage and failure location.
+A current sample cannot borrow a later consequence. Social tracking
+can actually update recognition even when the payload passes through
+unchanged. Keep that as a negative control. Count new phase checks,
+reservations and historical reconstruction against displaced handoffs.
+
+**3. Keep sparse, directional social knowledge.** Across person
+810/1, relationship 848/1 and communication knowledge 1072/1, 150
+of 274 primary reads in the sample were absent. Store explicit
+evidence only for relevant holders and targets. Derive the correct
+unknown response on a miss. Route one public incident to eligible
+witnesses and bind separate access, perception and attribution per
+witness. A private statement needs its own recipient restriction.
+Test first encounter, hearsay before meeting, denied delivery, two
+different interpretations and contact after separation. Count live
+directed pairs, candidates inspected per incident, actual deliveries,
+misses and updates. A single-character trial cannot measure population
+fan-out. Equal attitudes never license shared private history.
+
+**4. Separate future learning from historical explanation.** Keep
+the effects of an experience at the owner that will use them. Keep
+a frozen account of what was available, chosen, executed, perceived
+and learned, linked by original identifiers. Produce detailed
+explanations on authorized demand. Test the smallest such account
+against H3–H12, including original dice, denied messages, erased
+scenes, wrong guesses, defining experiences, later belief reversal
+and save/load. Count new permanent facts per episode, surviving
+sources, lookup work, reconstruction and worst-case later access.
+The 13,003 lab trace rows measure the audit workload. They do not
+specify a production storage format. Retain the lab archive until
+the smaller explanation answers every required question.
+
+**5. Bound active cognition by causal relevance.** Derive readiness,
+pressure, effective disposition and current candidate scores from
+their permitted contributors when needed. Try entering workspace
+competition only on contention, a maintained commitment, relevant
+recall, control load or a pending interruption. Preserve inhibition,
+lost slots, changing urgency and negative evidence. In [A6](#a6--workspace-and-control)
+two changed maintenance reads and altered carry were associated
+with eleven changed actions. Test relapse and withheld attempts as
+well as successful choices. Charge trigger checks, retained focus
+and rebuilding the candidate set. Keep established full readers
+until interventions show the narrower rule is sufficient.
+
+### What the rebuild must still demonstrate
+
+The [North Star](../../CharacterLab%20%E2%80%94%20Ideal%20Character%20Architecture%20North%20Star.md)
+§32 numbers below describe target outcomes. This is a design guide,
+not a new acceptance verdict. [Architecture](../../CHARACTER_ARCHITECTURE.md)
+§§5, 17–19, 23 and 26 govern ownership, both perception lanes,
+ordering, scale and forbidden collapses. The
+[Research Brief](../../CharacterLab%20%E2%80%94%20Ideal%20Character%20Research%20Program%20Brief.md)
+§§22–23 separates causal reduction from implementation choices.
+
+| Outcomes | Compact representation to investigate | Discriminating case to retain |
+| --- | --- | --- |
+| 1–4, 13–15 | Persistent constitution, dated changes, analytical bodily anchors and permitted samples. Derive current appraisal and affect with any warranted carry. | The same world state means something different to two people. A missed or biased sample changes belief while actual impairment still changes execution. |
+| 5–6, 16–17, 21 | Bounded working set, dormant commitments, visit history and control inputs | A suppressed goal survives, two failures prompt a switch, or control load changes withholding. |
+| 7–9, 36–37 | Indexed recent and defining memories, familiarity, source-bearing imprints and remaining rehearsal dates | The scene disappears, recognition survives, a false reconstruction is later repaired. |
+| 10–12, 23–25 | Frozen expectation, attempted action, actual effect, perceived discrepancy, attributed cause and independent practice state | The same failure means inability, obstruction or low control. Competence can improve without confidence or recall. |
+| 18–20, 22, 26–28 | Temporary contests plus frozen expression, authorship and signed identity support | Opposite histories change the future probability boundary. A forced outcome cannot manufacture a freely chosen identity. |
+| 29–33 | Sparse observer-specific beliefs, directional relationships and addressed communication | Two listeners learn different things. One can be deceived while another hears nothing. |
+| 34–35 | Separate learned cue response, expected benefit, bodily adaptation and maintained recovery goal | A report changes a forecast without practice. Relapse can occur despite an intact goal. |
+| 38–40 | Ordered deadlines and obligations, exact continuation, durable causal references and authorized explanations | A save just before an interruption must reproduce the next choice and later learning. Later knowledge cannot revise the explanation. |
+
+For a new engine compare candidate availability, ranking, distribution,
+the choice under the same addressed draw, intervention response,
+execution, subsequent learning and explanation. Record the recurring
+cost by wake type and the cost of transitions, bursts, witness fan-out
+and retained history separately. No simulated population count,
+capacity estimate, production change or adoption follows from W1.
+Run the focused census test with collection unset to read existing
+evidence. Explicit collection uses `CHARACTER_WAKE_CENSUS=collect`
+and reuses completed arms.
 
 ## Minimum viable character · 2026-12-15
 
