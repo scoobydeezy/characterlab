@@ -2,6 +2,21 @@
 
 ## What the game can use
 
+[**R25 · What can still change a decision**](#r25--what-can-still-change-a-decision)
+
+Disruption research closed. Use the evidence available when choosing.
+Carry forward learned facts. Let a passing offer expire.
+
+[**R24 · When control settles the offer first**](#r24--when-control-settles-the-offer-first)
+
+Once current control excludes the sole reward action, the game can
+skip building its live offer. Keep other goals and the next contest.
+
+[**R23 · When a setback meets a tempting offer**](#r23--when-a-setback-meets-a-tempting-offer)
+
+Two disruptions changed the plan and reopened the original action at
+the same choice. Identical later odds produced a different action.
+
 [**R22 · One character with two ways to reconsider**](#r22--one-character-with-two-ways-to-reconsider)
 
 A learned offer can challenge a goal. A surprising setback can change
@@ -1351,6 +1366,283 @@ writer, multiple sources, changed order, altered rollback or partial saves.
 No transfer to reward, person, position, reserve or social perception
 has been tested. Preserve B05/B06/B08, MEC-001/003–005/011–019/022
 and RO-C3-008/012/020/022.
+
+## R25 · What can still change a decision
+
+**Close the disruption investigation here.** In the game, resolve
+one choice from what the character can use at that opportunity.
+Preserve information learned later for its own next reader. A
+passing cue can vanish while a learned fact remains relevant.
+There is no measured universal grace period or interruption score.
+
+[Timing inputs](../../src/test/fixtures/disruptionTiming.ts) ·
+[Trial](../../src/test/characterDisruptionTiming.test.ts) ·
+[Receipt](CHARACTER_REDUCTION_R25.json.gz)
+
+### When the notice arrives
+
+Use R23's two goals and learned offer. A is the practiced action.
+One goal wants the reward. The other has planned route A and can
+use B instead. A notice says A is unavailable **for that second
+goal**. Keep the same receipt, issue time 8, displays at 8 and 9,
+reward history, spare attention, seed and opportunities. Change
+only when the character can see the notice. No reported failure
+is needed for this comparison. The original 0.186 planner and the
+combined character agreed.
+
+| Notice visible | Knowledge used at 9 | Response at 9 | Plan at 10 | Response at 12 |
+| --- | --- | --- | --- | --- |
+| At 8 | A unavailable | Plan B, withhold | B | Withhold |
+| At 9 | Earlier report that A was available | Plan A, take | B | Withhold |
+| Never | Earlier report that A was available | Plan A, take | A | Take |
+
+The display is scheduled in phase 30. Its observation occurs in
+phase 120 and learning in phase 140. Planning in phase 40 has
+already read the previous knowledge, and execution at 110 precedes
+the new observation. The test links the planner's actual source ID
+to the earlier observation or the new notice. Looking only at final
+state at 9 would put the update on the wrong side of the choice.
+
+The offer still entered at 9 when the notice was known. Only its
+reward origin survived. Theoretical odds of 1/64 meant automatic
+restraint. Learning the notice one instant later left both origins
+intact for that choice and the character acted automatically.
+The two visible cases converged on plan B at 10. In the unseen
+case inhibition at 10 produced the same outward restraint but the
+character still planned A. That difference mattered at 12.
+
+### When the action supplies its own feedback
+
+After three reported successes, withhold the fourth report at 7.
+The character acted on A at 9. Its body reported an applied action
+and it separately heard a failure. The decision at 9 matched R23's
+offer-only control. The planner's journal at that choice contained
+only reports from 4, 5 and 6. At 10 the failure from 9 was available
+and the experimental R19 policy changed the plan to B. The save
+after 9 restored the same continuation through 13.
+
+This is feedback on a different actual attempt from R23's failure
+at 7. It does not simulate delayed delivery of the earlier result.
+The first-failure switch remains optional. A disappointing outcome
+also leaves A usable. At 12 habit could bring A back for the other
+goal. The ensuing 259/384 contest ended in restraint on three draws.
+A notice of unavailability prevented that extra origin and yielded
+automatic restraint instead. Same visible action, different contest.
+
+### When the offer passes
+
+With R23's failure at 7 fixed, make the learned cue visible just
+once during 9–13. The cue is perceived in phase 20. At 9 the
+character had no spare slot, took A on three draws and retained
+plan B. Moving the cue to 10 left A out at 9. At 10 the offer
+entered but inhibition removed it. Both paths withheld at 12
+without a draw. The learned reward was still 200. The cue had
+gone. In R23 the cue was visible again at 12 and the same goal
+did face a fresh contest. Do not put a suppressed offer in a
+queue for the next free moment unless something independently
+keeps it available.
+
+### Portable disposition
+
+* **RETAINED** for what was perceived, what was learned, the
+  source of each belief, the current goal, plan, permission to
+  execute and the result of acting. A route change need not end
+  the goal. Changing a report must not rewrite an earlier choice.
+* **DERIVED** for the current offer and action origins. Combine
+  only reasons admitted at this opportunity. Use R21 and R24
+  inside their guards. Preserve the original intervention and
+  draw rights. A future chance to act needs fresh authorization.
+* **No extra wake was required here.** These trials retained the
+  existing decision calendar. They do not establish when to
+  interrupt an indivisible action, skip a scheduled decision or
+  add a new one. Reopen only if a game mechanic requires such
+  authority or a different lifetime for evidence.
+
+Six paired histories and one restore, 13 starts. Native comparison
+for all three notice histories. Independent full rank plus veto for
+the three feedback and cue histories. R24 matched all 78 primary
+instants and four continuation instants on state, trace, outputs,
+decision history, player presentation and save, plus exact addressed
+draws. Across six combined primaries there were 4,266 active record
+readings, 4,401 events, 4,389 dispatches, 5,372 output entries
+summed at endpoints, 54 decisions, 162 route evaluations, 18 R24
+projections and six draws. No added persistent character field,
+decision or disruption history. These are fixture totals. No new
+production law or performance claim follows.
+
+## R24 · When control settles the offer first
+
+**The game can sometimes rule out an action before calculating
+every reason to take it.** The condition is a current, binding
+control decision on that action. A retained commitment alone is
+insufficient. When the character lacks spare attention, leave the
+offer in contention even if the same commitment was effective a
+moment earlier.
+
+[Live projection](../../src/test/fixtures/inhibitedOffer.ts) ·
+[Joined comparison](../../src/test/characterInhibitedOffer.test.ts) ·
+[Receipt](CHARACTER_REDUCTION_R24.json.gz)
+
+### A portable rule for converging disruptions
+
+1. Admit the character's evidence and carry out the existing
+   workspace allocation and route review. Preserve the result
+   for this actor, action and instant only. Do not infer inhibition
+   from a planned route, preference, physical state or old decision.
+2. When current control inhibits the **sole** reward action outside
+   practice, all additions from reward and general habit access
+   would affect an action that control removes. Skip those additions
+   on the live path. Drop the inhibited action even when several
+   goals support it. Keep the other options and their independent
+   origins. Strip any old reward-task origin on another action just
+   as normal reward replacement would. If it was the only origin,
+   remove that option. Preserve options that started without origins.
+3. Apply the normal withholding availability rule. Continue through
+   normal reasons, arbitration, expression and consequences. If
+   control does not settle access, combine all admitted origins per
+   action before one resolution. Never reuse an earlier roll.
+4. Preserve learning and the ability to explain what control
+   inhibited. A suppressed offer can still matter in the future.
+
+### What the experiment earned
+
+**DERIVED under guards.** In R22 with `characterlab/inhibitedOffer/1`,
+the existing phase 40 control report supplies the gate. The phase
+70 projection takes the pre-reward options. Its output through
+control drives the decision. The separate full expansion supplies
+audit reports and trace via `inhibitedOfferDecoder/1`. Release
+requires exact equality of all surviving options and origins.
+
+Six R23 primaries matched all 78 instants. Restoring the spare
+capacity case after 8 matched its five remaining instants, including
+the newly contested decision at 12. Compared state, outputs, trace,
+decision history, player view, save, active counts, events and
+addressed draws. For these primaries the sums were 4,266 active
+record readings, 4,389 events, 4,377 dispatches and 12 draws.
+No extra persistent fields, history rows, decisions or wakes.
+
+| Candidate work across these six histories | Count |
+| --- | ---: |
+| Instructed practice, left unchanged | 24 |
+| Post-practice opportunities | 30 |
+| Inhibited projections | 19 |
+| Ordinary post-practice expansions | 11 |
+| Options examined by the projections | 38 |
+| Surviving options' origins examined | 35 |
+| Inhibited options dropped | 19 |
+| Habit and reward reads still paid for those audit reports | 38 |
+
+A port can avoid those 19 live expansions if it needs only the
+surviving options. The lab still pays for full expansion and both
+control projections. This result gives no net cost percentage and
+does not remove later reward readers or historical support.
+
+One structural test first failed before character creation because
+placeholder task strings violated the record schema. Replaced them
+with the real joint task keys and an admitted S6 candidate header.
+Eight structural probes cover presence of the blocked option crossed
+with no, reward-only, unrelated-only or mixed origins on the survivor.
+No live case required stripping a stale reward-task origin on a
+survivor. That branch has structural evidence only. Reopen for
+multiple reward actions, changed phase order, an intermediate
+consumer of the removed option, side effects during admission or
+interruption rights that can reverse control before the choice.
+
+### Handoff
+
+R23 and R24 close the single-opportunity comparison with **one
+character, two challenges, one resolution**. The next distinction
+is time. A setback just before the opportunity can change the plan.
+A report received after the opportunity should have to wait for
+another permitted review. This study did not move the decision
+calendar or establish how long an intention can defer that review.
+
+## R23 · When a setback meets a tempting offer
+
+**Changing the plan and choosing an action are separate decisions.**
+A setback made the character change routes. A recently rewarded
+habit then made the original action available for the same goal
+again. The character took that action while keeping the new plan.
+
+[Joint scenario](../../src/test/fixtures/collision.ts) ·
+[Comparison](../../src/test/characterCollision.test.ts) ·
+[Receipt](CHARACTER_REDUCTION_R23.json.gz)
+
+### One opportunity at 9
+
+R23 uses R20's two goals. Make the practiced action A available for
+the other goal from the initial route display. That goal now plans
+A during all four actual practices at 4–7. Add performance reports
+about it. Three successes precede a reported failure at 7. All four
+actions were physically applied and reached level 1000. Keep the
+separate reward correction at 8. No decision occurs at 8.
+
+At 9 the character can first respond to the last report. Present
+or hide the offer's cue independently of that report. The distracting
+card at 9 uses the last spare slot. Keep the preexisting load at 12,
+model, constitution, comparison keys, calibration and seed. Both
+pressures reach one deliberation, one expressed intention and one
+execution. Feedback cannot change the action that generated it.
+
+| What reaches 9 | Plan for the other goal | Grounds remaining for A | Resolution | Action |
+| --- | --- | --- | --- | --- |
+| Neither | A | Other goal | Automatic | A |
+| Offer alone | A | Other goal and reward | Automatic | A |
+| Setback alone | B | None | Automatic | Withhold |
+| Both | B | Other goal through habit, plus reward | Three draws | A |
+
+Neither means the final failure was unheard and the cue unseen.
+The goal itself is still live. **The same physical action in three
+rows has three different explanations.** The unmodified TwoFailures
+character with both signals kept plan A and acted automatically.
+A reported success likewise kept A. In the R22 joint case a single
+unexpected failure reopened the plan. This is an experimental policy.
+
+### Why simple interruption rules fail
+
+* With the same reward mean of 200, moving the one positive practice
+  from last to first reduced habit strength from 1/2 to 1/16.
+  A kept its reward origin but lost the other goal as an origin.
+  Its theoretical win probability went from 259/384 to 1/64.
+  That became automatic restraint. Four rewarding practices gave
+  73/96 and automatic action. A single scalar for value loses which
+  goals can use the action.
+* With the card absent, the same joint signals still changed the
+  route and admitted the offer. One spare slot allowed inhibition
+  to remove A. The character withheld. An offer being eligible
+  does not grant authority to act.
+* In the joint case the goal and plan B survived taking A. Restraint
+  returned at 10 and 11. At 12 the same grounds and 259/384 odds
+  yielded **withhold** on three new addressed draws. The original
+  character still planned A and took A again. Reusing the prior
+  action, or treating a repeated contest as resolved, loses behavior.
+  Every primary withheld at 13. No extra opportunity was introduced.
+
+### Evidence and costs
+
+18 starts. Seven paired full/combined histories agreed through all
+91 instants including state, trace, decisions, player, save and
+addressed draws. Early changes used the original character plus the
+independent R17 full rank and R19 veto. Missing feedback used native
+TwoFailures as the comparison. Also ran native both, a combined
+positive-report control, the combined repeat and restore after 8.
+The repeat and all five remaining points matched. The positive
+report has no separate full run.
+
+Across eight combined primaries, 104 instants, 5,688 active record
+readings, 5,853 events, 5,837 dispatches, 7,166 cumulative output
+entries across endpoints and 12 draws. The 72 decisions included
+58 certainty proofs, 216 route evaluations, five extra reviews and
+38 habit access comparisons. The joint experiment adds no persistent
+disruption field or wake. The new inputs and their reports do cost
+events and history. These counts describe this fixture only.
+
+**RETAINED** for the distinction between route, action, all current
+origins, active control and actual outcome. Resolve each opportunity
+once. Preserve each cause through its own receiver. This tests
+convergence at the same decision, not simultaneous physical delivery
+or arbitrary numbers of unrelated challenges. Reopen for a third
+action, changed eligibility order or a plan that binds execution.
 
 ## R22 · One character with two ways to reconsider
 

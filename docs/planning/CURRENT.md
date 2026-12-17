@@ -13,35 +13,40 @@ Preserve 0.186 at 205bd30db, O1, M570, nine conditions, 21 members,
 [Frozen comparison](CHARACTER_REDUCTION_MAP.md#exact-optimization-baseline--2026-12-16)
 · character-optimization/exact-v1 at 0c9262029. W1–W8 parked.
 
-## R22 · One character with two ways to reconsider · complete
+## R25 · What can still change a decision · complete
 
-[R21](CHARACTER_REDUCTION_MAP.md#r21--the-last-matching-experience)
-closed with exact habit access. Integrate with R18 and R19.
-Keep the test-only 0.186/205bd30db control, canonical state and
-scheduler, MEC001–005/011–020/022, EXP001–013 and RO-C3-001–017/020
-conditions. No production edits, shared disruption value or new law.
+[R24](CHARACTER_REDUCTION_MAP.md#r24--when-control-settles-the-offer-first)
+closed with exact offer projection. Close disruptions on timing.
+0.186/205bd30db, R23 inputs, R24 live selection. Preserve
+MEC001–005/011–020/022 and EXP001–013, RO-C3-001–017/020 conditions.
+No production, law, native phase, seed or opportunity change.
 
-1. One selector with an exact default and separate explicit R19
-   policy. Route review uses a single pass over authorized feedback
-   for R16 rarity and R19 alternative evidence. Compare all binary
-   journals through eight entries. No threshold or authority change.
-2. Same combined policy on R20 recent/high loaded offers, R19
-   rare, return, denied and again. No scenario dispatch in the
-   model. Match every checkpoint hash, run, save, replay, player
-   view, calls and draws where applicable. Resume after 9 on return.
-3. Record portable costs, decoder and actual branch use. Identify
-   the boundary between value, expectation, access and authority.
-   Include limits on any claims of cross-domain interaction.
+1. Same route notice issued at 8, disclosed at 8, at 9, or
+   unseen. Hold the offer, underlying displays, other goal and
+   reaction opportunities fixed. Track what the planner actually
+   knew at 9 and 10, intent, expression, execution and recovery.
+2. Compare a single cue at 9 or 10 with the R23 recurring cue.
+   Check inhibition and the next open contest at 12. Separately,
+   move a reported failure from the practice at 7 to action at 9
+   after three successes. Feedback belongs to the actual attempt.
+   No claim that these are interchangeable delayed messages.
+3. Original full for notice arms. R17 rank plus R19 veto on full
+   for optional early reviews. Compare R24 at every instant, all
+   draws, trace, state, output, decision, replay, player and save.
+   Resume at 9 with newly heard feedback. Compare R23 controls
+   on matched behavioral channels, excluding different input IDs.
+   Inspect plan and action independently. Count events, histories,
+   checks and wakes. Do not turn a cue into a new decision.
 
-characterReconsideration.test.ts plus up to two fixtures. Seven
-starts plus two diagnosed setup replacements. One job, 12 minutes
-per start, 18 minutes total, five receipts within 5 MiB. Preserve
-completed cases on diagnosed stops. Targeted Vitest, types,
-boundaries, research and diff. Done with a composed result and
-remaining work in the map. No wider verification.
+Test-only characterDisruptionTiming.test.ts and up to two fixtures.
+13 starts plus two diagnosed replacements. One job, 12 minutes
+per start, 35 minutes total. Five receipts within 5 MiB. Resume
+completed cases only by pinned digest. Stop on unexplained drift.
+Targeted Vitest, types, boundaries, research and diff. Done with
+timing results, limits and final disruption guidance in the map.
 
-[Results and handoff](CHARACTER_REDUCTION_MAP.md#r22--one-character-with-two-ways-to-reconsider)
-Six continuing histories and one restore matched. Keep R18 as
-the exact comparison and R22 as the opt-in combined experiment.
-Next candidate is a learned offer and failed route reaching the
-same opportunity, with no additional roll. No active campaign.
+[Timing and handoff](CHARACTER_REDUCTION_MAP.md#r25--what-can-still-change-a-decision)
+Six pairs matched through 78 primary instants plus four restored.
+Disruptions closed. Timing follows each evidence channel and the
+existing decision calendar. Keep experimental route review opt-in.
+No active card or follow-on campaign.
