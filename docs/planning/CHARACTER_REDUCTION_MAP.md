@@ -2,6 +2,10 @@
 
 ## What the game can use
 
+[**R32 · Integrated private character**](#r32--integrated-private-character)
+
+The integrated character carried 24.2% fewer private records, including route memory. Decisions and learning stayed exact across all 15 pairs. Wakes and history growth remain substantial.
+
 [**R31 · Dormant goal state and live urgency**](#r31--dormant-goal-state-and-live-urgency)
 
 A small private task roster can replace repeated defaults. Keep urgency and exceptions live.
@@ -1390,6 +1394,166 @@ writer, multiple sources, changed order, altered rollback or partial saves.
 No transfer to reward, person, position, reserve or social perception
 has been tested. Preserve B05/B06/B08, MEC-001/003–005/011–019/022
 and RO-C3-008/012/020/022.
+
+## R32 · Integrated private character
+
+[Receipt](CHARACTER_REDUCTION_R32.json.gz) · [Comparison](../../src/test/characterR32.test.ts) · 0.186 research only.
+
+[Character switch](../../src/test/fixtures/privateCharacter.ts) ·
+[State decoder](../../src/test/fixtures/privatePacket.ts) ·
+[Original comparison](CHARACTER_OPTIMIZATION_O1_RESULT.md) ·
+[Prior integration](#r18--the-combined-decision-path) ·
+[Research checkpoint](#what-the-five-investigations-change-together) at `810ebd8da`.
+
+### What survived integration
+
+**The character carried 24.2% fewer private records.** The reduction held at
+every measured instant, ranging from seven to fifteen fewer records. The
+compact state alone fell 29.1%. Route reuse needs working memory and brings
+the saving down by 4.8 percentage points. These figures describe logical
+records, not bytes or a single percentage for the cost of simulation.
+
+Select `characterlab/privateCharacter/1` with `privateCharacterDecoder/1`
+once per run. The experimental behavior changes stay off. This composes
+the exact R18 decision path with private knowledge, sparse task records,
+independent encounter facets, formation replay, dormant routes and
+cue-sensitive first contact. The reduced packet feeds the next activation.
+The adapter expands it for existing 0.186 readers and observers. The native
+recognition binding scan, permission checks and identity allocations still
+run. The R27 signal-directed cue join remains a component result. No credit
+for skipping those scans or for replacing the full character during a wake.
+
+All 30 pinned arms matched model and run identities, all 278 state,
+output, trace and decision checkpoints, all endpoint saves, replay and
+player views. Each trace matched its event, contribution, mutation,
+episode and draw controls. Relapse B repeated all 13 checkpoints and
+resumed after 8 for five further matches. Exclude both from totals.
+The compact-history probes also checked reversed record order, unpaired
+histories and a nondefault formation rate with mismatched-rate fallback.
+No change to the reference, protected distinctions or conditional obligations.
+
+### State carried between wakes
+
+| Measure | Original | R18 | R32 compact state | R32 including route memory |
+| --- | ---: | ---: | ---: | ---: |
+| Records summed across 278 snapshots | 13,483 | 12,654 | 9,563 | 10,215 |
+| Mean per settled instant | 48.50 | 45.52 | 34.40 | 36.74 |
+| Peak | 66 | 60 | 48 | 52 |
+| Records summed at 30 endpoints | 1,757 | 1,608 | 1,271 | 1,391 |
+| Mean per endpoint | 58.57 | 53.60 | 42.37 | 46.37 |
+
+The inclusive reduction is 19.3% from R18 and 20.8% from the original
+at endpoints alone. Longer arms weigh more in the snapshot mean.
+The endpoint rows are subsets. Exclude the scheduler, model, archived
+trace, output history and measurement apparatus from every state column.
+
+* **COMPRESSED personal knowledge and commitments.** Of 1,924 recognition
+  entries and 1,668 status/instruction entries, 3,580 exact matches became
+  556 masks. Twelve deviations remained literal. Keep all importance and
+  evidence. The dictionary costs eight recognition entries plus six goal
+  entries, fixed for this benchmark and fitted from the seed states.
+  Only full path/value matches can set a bit. Unseen content stays literal.
+  The R31 projection allowed 132 exceptions. Observed exceptions came in
+  120 below that bound.
+* **MERGED encounter headers.** 67 of 110 candidate pairings joined,
+  including 131 shared occurrences over snapshots. Project both histories
+  back in order or fall back. For matched histories, 3,228 top-level
+  fields became 2,688 including pair keys, facet tags and the second
+  position. Keep independent learning and survival. These are repeated
+  readings, not 131 new events. Together with the 120 fewer exceptions,
+  the 67 joins explain the difference between 9,750 projected and 9,563.
+* **DERIVED formation.** 54 entries across 50 standing records kept four
+  inputs each. The decoder folds these with the individual's rate to
+  recover gain, delta and current standing. That is 216 input fields
+  versus 374 including the earlier current values. A changed calibration
+  must either match an exact reconstruction or stay literal. This changes
+  fields within records and contributes no extra record reduction.
+* **EVENT-ONLY route refresh.** Add 486 task records and 166 holder
+  cursors across snapshots. The task records contained 948 journal
+  references and 460 answers. Each answer includes selection and both
+  availability reports. Preserve expiry and source identity. The cursor
+  tracks consumed prefix and clock. No copy of prior journals. Require
+  one immutable forward branch, discarding projections on replacement.
+  The route memory is the 652-record difference between the last columns.
+* **Order cost.** The packet carries 3,647 reference position integers
+  within the masks and unions, including 67 second positions counted above.
+  A mask is one logical record with a bitset and an order vector here.
+  Preserve entry order wherever observable. The previous R31 projection
+  omitted this field cost. Do not translate record savings into memory size.
+
+### Work and growth on the same 278 instants
+
+| Comparable unit | Original | Integrated | Remaining work |
+| --- | ---: | ---: | --- |
+| Base route choices evaluated | 270 | 128 | 270 guards and 142 reused answers at 58 instants |
+| Monitor checks on ongoing visits | 716 | 270 | Monitor remains independent of base choice |
+| General arbitration calls | 112 | 64 | 48 proved choices, all 112 decisions and audits remain |
+| Formation and expression bounds | 235 | 129 | 53 paired projections |
+| Formation and expression products | 144 | 52 | Current meaning and provenance survive |
+| Scheduler dispatches | 8,974 | 8,656 | Same 8,974 logical events |
+| Wakes / addressed draws | 278 / 50 | 278 / 50 | No opportunities removed |
+| Outputs / trace contributions | 11,889 / 13,003 | 11,889 / 13,003 | Same history growth |
+| Episode additions / removals | 232 / 22 | 232 / 22 | No new forgetting |
+| Fields in eligible linked output chains | 12,572 | 2,842 | 679 parent probes, 791 indexed rows, full reconstruction |
+
+The original two route scans visited 3,912 rows. R32 consumed 260 new
+observations, checked 80 prior issue times, checked 244 expiry boundaries
+and visited 488 rows during refresh. R18 already replaced the original
+scans with 712 index visits and 270 lookups. These operations differ.
+Fewer choices alone cannot establish a net work saving over R18.
+
+**DERIVED stranger judgments.** Of 32 dimension requests, 16 used the
+empty answer, four needed a present cue and 12 retained history. Separately
+187 bond and 138 loss reads used empty evidence. Twenty incident and
+20 valence reads used the sparse projection. Each lens also had 12 full
+folds and 24 within-binding reuses. Never add these overlapping counts
+or apply the stranger fraction to every social judgment.
+
+**Reconstruction cost.** The instrumented settlements and their checkpoint
+reads expanded packets 834 times, restoring 10,734 dictionary slots,
+603 encounter rows and 156 formation steps. Final views and saves added
+90 expansions, 1,158 slots, 144 rows and 18 steps. Each pack also scans
+the previous packet and checks reconstruction before joining histories.
+These are real adapter costs. Keep authority and reading projections
+separate in the port. The calendar retains a run-specific source schedule
+(1,768 entries over the 30 runs), a cursor and new pending events. Moving
+that schedule or the output archive off the character does not delete it.
+
+### Distribution by pinned pair
+
+Both arms combined. Counts are sums over checkpoints. The percentage
+compares the last state column with the original.
+
+| Pair | Wakes | Original | Packet | With route memory | Reduction | Route hits / calls | Events | Dispatches |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| relapse | 26 | 1464 | 1050 | 1130 | 22.8% | 42 / 54 | 1414 | 1410 |
+| attachment | 8 | 443 | 321 | 341 | 23.0% | 4 / 12 | 662 | 662 |
+| person | 8 | 414 | 294 | 318 | 23.2% | 6 / 18 | 476 | 476 |
+| need | 8 | 352 | 246 | 254 | 27.8% | 0 / 6 | 244 | 240 |
+| sleep | 16 | 870 | 620 | 660 | 24.1% | 6 / 12 | 620 | 620 |
+| sensing | 16 | 874 | 624 | 664 | 24.0% | 6 / 12 | 510 | 480 |
+| memory | 28 | 1070 | 716 | 756 | 29.3% | 0 / 12 | 438 | 362 |
+| reappraisal | 20 | 648 | 420 | 428 | 34.0% | 0 / 6 | 274 | 212 |
+| intention | 20 | 932 | 702 | 742 | 20.4% | 4 / 6 | 670 | 662 |
+| skill | 20 | 892 | 624 | 688 | 22.9% | 20 / 42 | 552 | 540 |
+| relationship | 22 | 1106 | 753 | 817 | 26.1% | 16 / 24 | 600 | 586 |
+| identity | 8 | 448 | 326 | 346 | 22.8% | 4 / 12 | 598 | 598 |
+| expression | 8 | 426 | 313 | 333 | 21.8% | 4 / 12 | 574 | 574 |
+| opportunity | 20 | 654 | 466 | 474 | 27.5% | 0 / 6 | 436 | 388 |
+| longitudinal | 50 | 2890 | 2088 | 2264 | 21.7% | 30 / 36 | 906 | 846 |
+
+### Port decision
+
+Start with private membership and literal exceptions. Join supported
+encounters only where the independent projections survive. Materialize
+judgments from personal evidence, including the immediate cue. Keep
+individual learning rates. Route reuse is most promising under sustained
+activity. In the longitudinal pair it answered 30 of 36 requests, while
+need, memory, reappraisal and opportunity got no hits. Avoid allocating
+permanent route memory for a single decision. Any eviction must allow
+a cold rebuild at the very next opportunity. Reopen for new duty cycles,
+changing dictionaries, nonappend histories or a change in recognition,
+permissions or learning rules. No population or throughput claim.
 
 ## R31 · Dormant goal state and live urgency
 
