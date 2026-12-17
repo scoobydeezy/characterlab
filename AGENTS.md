@@ -3,8 +3,8 @@
 
 Read [CURRENT.md](docs/planning/CURRENT.md), then
 [ASSEMBLED_CHARACTER_WORK_ORDER.md](docs/planning/ASSEMBLED_CHARACTER_WORK_ORDER.md).
-Studio through UI16 is merged. Read [the optimization proposal](docs/planning/CHARACTER_OPTIMIZATION_PLAN.md).
-CURRENT records the next proposed measurement. Planning alone authorizes no reduction.
+For Vivarium start with the [research handoff and topic index](VIVARIUM_HANDOFF.md).
+R32 closes the [optimization work](docs/planning/CHARACTER_OPTIMIZATION_PLAN.md). Keep the laboratory as a reference until a specific new question arises.
 M570 accepts 0.186 across 21 members, 15 families and 132 clauses. Keep that control.
 The old Workbench remains stopped. Publishing is separate.
 Do not execute historical TODOs, resume old audits, or retain/revisit browser tabs.

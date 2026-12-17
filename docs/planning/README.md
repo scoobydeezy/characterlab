@@ -1,4 +1,8 @@
-# Active Research Planning
+# Research planning and evidence
+
+Start with the [Vivarium handoff and topic index](../../VIVARIUM_HANDOFF.md)
+and [current status](CURRENT.md). The ledgers below retain the evidence
+and scope of earlier campaigns.
 
 These ledgers turn the North Star, canonical architecture, formal contracts, and historical evidence into explicit campaign inputs.
 

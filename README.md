@@ -1,8 +1,9 @@
 # CharacterLab
 
-Current research status: [CURRENT.md](docs/planning/CURRENT.md). Campaign 2's bounded
-scaffold is qualified; [Campaign 3 readiness](docs/planning/CAMPAIGN3_ENTRY_READINESS.md)
-distinguishes preserved results from missing whole-phenomenon setups.
+**Building in Vivarium?** Start with the [research handoff and topic index](VIVARIUM_HANDOFF.md).
+It connects design questions to the reference, measured shortcuts, failed alternatives
+and the tests that distinguish them. [Current status](docs/planning/CURRENT.md)
+records the completed R32 comparison.
 
 
 CharacterLab is the deterministic research proving ground for Vivarium's character architecture. It begins with an intentionally complete causal model, proves each seam, and simplifies only when controlled evidence supports equivalence.
@@ -26,7 +27,15 @@ CharacterLab is the deterministic research proving ground for Vivarium's charact
 
 The historical implementation's full documentation is preserved at [reference/IMPLEMENTATION_README.md](reference/IMPLEMENTATION_README.md). Its behavior and formulas are not current authority merely because they have code and tests.
 
-## Current status
+## Research checkpoints
+
+[M570](docs/planning/ASSEMBLED_CHARACTER_M570_RESULT.md) accepted one continuing
+character on 0.186. [R32](docs/planning/CHARACTER_REDUCTION_MAP.md#r32--integrated-private-character)
+measured the integrated reductions against the original. Preserve both as
+comparators for Vivarium. See [Campaign 3 readiness](docs/planning/CAMPAIGN3_ENTRY_READINESS.md)
+for the earlier scaffold boundary.
+
+## Historical Campaign 1 checkpoint
 
 The conceptual architecture has been reconciled around one canonical topology. Campaign 0 passed on 2026-09-01: identity/encoding, governed content and registries, addressed randomness, analytical time, atomic ordering/save-load, and mutation/structural proof are accepted substrate contracts with passing [Campaign 0 conformance vectors](docs/formal/CONFORMANCE_VECTORS.md). Campaign 1 is active. Exact bounded measurement is accepted and `MATH-006` is closed. Accepted `SEM-001A..H` fix fallible continuant-files, truth binding/event-role grammar, fallible event-files/grouping, deterministic continuant and event-pattern classification, append-only continuant-instance recognition, observer-safe evidence admissibility/causal-role provenance, and exact current/consequence observation lanes through `CV-SEM-090`. Accepted `SEM-001I.1` fixes the canonical schema inventory and occurrence identities; accepted `SEM-001I.2` freezes their permanent numeric allocation and manifest-governed union layouts. Evidence is admitted only through the consuming transition's typed `ReadDomain`; character provenance is separate from omniscient trace, recognition evaluations remain trace-only, and resolution state is self-sufficient. Phase 130 learns only from perceived consequence, and phase 150 is a non-schedulable settlement sentinel. Event patterns do not identify learned action schemas. The parent `SEM-001` remains the P0 boundary: `SEM-001I.3` codecs/persistence and the `SEM-001J` integrated gate must still close. Full ontology inheritance and affordance closure remain separately open under `ONT-001`.
 

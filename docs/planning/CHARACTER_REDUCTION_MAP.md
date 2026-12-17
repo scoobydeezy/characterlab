@@ -1,5 +1,8 @@
 # Character reduction map
 
+[Find a study by Vivarium design question](../../VIVARIUM_HANDOFF.md#topic-index)
+or [start with relationship memory](../../VIVARIUM_HANDOFF.md#relationship-memory-in-vivarium).
+
 ## What the game can use
 
 [**R32 · Integrated private character**](#r32--integrated-private-character)

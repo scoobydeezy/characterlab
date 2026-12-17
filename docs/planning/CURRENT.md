@@ -1,5 +1,9 @@
 # Character optimization · Character simplification · 2026-12-17
 
+[**Vivarium handoff and research index**](../../VIVARIUM_HANDOFF.md)
+links the character model, comparisons, counterexamples and unresolved choices.
+CharacterLab remains the reference. The R32 comparison is pinned at `b14d758ee`.
+
 [Plan](CHARACTER_OPTIMIZATION_PLAN.md) · [Reduction map](CHARACTER_REDUCTION_MAP.md)
 · [W1](CHARACTER_REDUCTION_W1.json.gz)
 
