@@ -2,6 +2,94 @@
 
 ## What the game can use
 
+[**R22 · One character with two ways to reconsider**](#r22--one-character-with-two-ways-to-reconsider)
+
+A learned offer can challenge a goal. A surprising setback can change
+the route while the goal survives. Keep both decisions personal.
+
+[**R21 · The last matching experience**](#r21--the-last-matching-experience)
+
+At the current half threshold, the last matching practice answers
+whether an action can come to mind for another goal.
+
+[**R20 · Temptation during a commitment**](#r20--temptation-during-a-commitment)
+
+Equal average rewards led to an automatic refusal and a real contest.
+A stronger history changed the action. Restraint returned afterward.
+
+[**R19 · When the alternative has failed**](#r19--when-the-alternative-has-failed)
+
+Surprise alone sent the character back to a route that had failed twice.
+The character could check that history without a new score.
+
+[**R18 · The combined decision path**](#r18--the-combined-decision-path)
+
+All 15 pairs matched. Current reasons settled 48 of 112 decisions
+immediately, including ten with two options. Keep the other contests.
+
+[**R17 · Replanning after an unexpected failure**](#r17--replanning-after-an-unexpected-failure)
+
+A learned expectation changed which route the character actually tried.
+Missing feedback, past failures and lack of access each mattered.
+
+[**R16 · Learning what is ordinary**](#r16--learning-what-is-ordinary)
+
+Repeated failure and unexpected failure answer different questions.
+A single prior outlier need not suppress all future attention.
+
+[**R15 · Ice cream and ducks**](#r15--ice-cream-and-ducks)
+
+An offer can matter because of what the person wants. A familiar
+sight can matter because the pattern is unusual here. Both can
+be evaluated from evidence without a permanent disruption meter.
+
+[**R14 · How far one intention can carry a character**](#r14--how-far-one-intention-can-carry-a-character)
+
+One choice can cover routine steps and limited detours when their
+consequences are already within the plan. Keep a separate boundary
+for a new commitment, interruption, failed attempt or uncertain outcome.
+
+[**R13 · What calls for another decision**](#r13--what-calls-for-another-decision)
+
+Activity boundaries determine when a change is possible. Evidence
+and personal history shape the choice. Adding another chance to
+switch can change behavior even when all the odds stay fixed.
+
+[**R12 · When the interruption itself moves**](#r12--when-the-interruption-itself-moves)
+
+Relief before the next reading can prevent a break. A missing
+urgency reading can cost a deadline. Identical odds still allow
+the character to switch tasks.
+
+[**R11 · When motivation interrupts work**](#r11--when-motivation-interrupts-work)
+
+A sensed need can win while work remains more likely. Personal
+thresholds can bound when competition changes. Preserve fresh choices.
+
+[**R10 · Ongoing intentions and partial work**](#r10--ongoing-intentions-and-partial-work)
+
+Keep the goal, current permission and physical progress separate.
+A paused task can keep its place without a new focus score.
+The timed experiment matched on 3,024 interruption schedules.
+
+[**R9 · Sustained work between decisions**](#r9--sustained-work-between-decisions)
+
+The character can return to an interrupted goal from remembered
+progress. A private forecast can bound when hunger first becomes
+possible. Only fresh evidence can make it compete for action.
+
+[**R8 · Focus and interruption**](#r8--focus-and-interruption)
+
+Protected attention can survive a stronger distraction. Nine of 12
+choices were certain from current grounds. All nine were single-option.
+When both tasks competed, identical odds led to different actions.
+
+[**R7 · Combined complexity and character differences**](#r7--combined-complexity-and-character-differences)
+
+The combined version used 6.15% fewer state records than the original
+across 278 matched instants. Relative to MVC2 the change was 0.21%.
+The main additional benefit is inside practice and reward history.
+
 [**R2–R6 results**](#character-simplification-results) · Hunger, impairment, habit, affect and social judgments.
 
 **[Can one exposure total preserve character diversity?](#r1b--exposure-and-individual-recovery)**
@@ -1263,6 +1351,1904 @@ writer, multiple sources, changed order, altered rollback or partial saves.
 No transfer to reward, person, position, reserve or social perception
 has been tested. Preserve B05/B06/B08, MEC-001/003–005/011–019/022
 and RO-C3-008/012/020/022.
+
+## R22 · One character with two ways to reconsider
+
+**Keep the current intention until the character has a reason and
+an opportunity to do something else.** Two paths now run under
+one selection. A learned opportunity can enter a real contest.
+Unexpected feedback can reopen a route while leaving the goal in
+place. Neither needs a persistent disruption score.
+
+[Selector](../../src/test/fixtures/reconsideration.ts) ·
+[Trial](../../src/test/characterReconsideration.test.ts) ·
+[Receipt](CHARACTER_REDUCTION_R22.json.gz)
+
+### Portable handoff
+
+1. Keep the current commitment and progress. Admit only evidence
+   this character received. A failed attempt, a reported failure
+   and silence have different consequences.
+2. For a noticed offer, read personal expected reward and the
+   current cue. Under the R21 law a reverse lookup of the latest
+   matching practice resolves habit access. A report can change
+   the expected value without rehearsing an action. Preserve the
+   other goals the action serves. Respect control and inhibition.
+3. For a route with one reported failure and a usable alternative,
+   the experimental R19 policy checks the history of both routes
+   in one pass. Compare this failure with earlier outcomes on the
+   same route. At the trial quarter cutoff, check whether the two
+   most recent reports on the alternative both failed before taking
+   an early switch. Keep the ordinary two-failure response.
+4. At the existing opportunity, use R18 to settle certain cases
+   or resolve competition with the original addressed draws.
+   Keep expressed intent, actual execution, learned consequences
+   and what the player can see. A lapse need not end the goal.
+
+### What ran
+
+`characterlab/reconsideration/1` combines R7, R18 and R21. It
+replaces the observing route reader at its E7 binding with a
+single monitor. The default retains TwoFailures. R22 explicitly
+selected `characterlab/alternativeEvidence/1` in all seven starts
+and used `reconsiderationDecoder/1`. This is an opt-in research
+selection in the continuing assembled character. No scenario name
+selects a mechanism. The 15-pair exact claim belongs to R18.
+The later behavioral policies are proposals.
+
+| Same selection | Response | Extra feedback rows inspected | Draws |
+| --- | --- | ---: | ---: |
+| Three successes, then one failure | Try the untested route | 4 | 0 |
+| Alternative already failed twice | Keep the current route | 7 | 0 |
+| Missing report | Keep the current route | 0 | 0 |
+| Two failures on the new route | Original switch back | 6 | 0 |
+| Recent reward under load | Withhold after a contest | 0 | 3 |
+| Four rewards under load | Take, then withhold | 0 | 0 |
+
+All six primaries matched R19 or R20 over **70 instants**, plus
+two continuation instants after saving the return case at 9.
+Matched checkpoint state, trace, outputs, decisions, final save,
+active counts, decoded player/history bytes, events and draws.
+The fused reader agreed with independent R16 and R19 queries on
+174,762 route/history combinations through the capacity of eight.
+The 126 original route evaluations in the six primaries led to
+five extra reviews inspecting 17 rows. Separate R19 comparisons
+had inspected 27 including the extra alternative scans. Ten R21
+access queries were exercised with full decoding. No additional
+persistent character fields, history streams, decision times,
+events or random draws to run the comparison. Actual changes of
+route or action can change the number of subsequent events.
+
+### What remains open
+
+The loaded offer and the unexpected setback were separate
+situations on the same path. The next discriminating test is a
+**collision at one opportunity**. Give the character a learned
+alternative just as negative feedback challenges the current
+route. Vary access to each piece of evidence independently. Check
+which goal survives, which action is authorized, what the player
+sees, and whether the character returns to unfinished work. Do
+not grant a second roll for the second cue. Preserve the repeated
+sighting work as a contextual attention candidate. Ducks have
+not acquired an automatic investigation action. No threshold,
+new action, population capacity or production law is accepted.
+
+## R21 · The last matching experience
+
+**For the current half threshold, read the last practice with
+this cue.** In the finite law 1 journal a positive practice sets
+the new strength to (old + 1) / 2. A negative one sets it to
+old / 2. Starting from zero, old is always strictly less than one.
+Thus a positive last match reaches half, even from zero. A negative
+one never does. With no match, access from this source is closed.
+Other cues leave the value alone. Reports can change the reward
+estimate without counting as practice.
+
+[Reader](../../src/test/fixtures/habitAccess.ts) ·
+[Trial](../../src/test/characterHabitAccess.test.ts) ·
+[Receipt](CHARACTER_REDUCTION_R21.json.gz)
+
+### Exact scope
+
+`characterlab/habitAccess/1` supplies this comparison only during
+one-action informed candidate formation with general habit access.
+The actual candidate consumer still enforces visibility, learned
+reward, route access and current task demands. Instructed practice
+stays on the original path. After option formation, the synchronous
+reader restores the complete strength using the R7 calculation
+and emits the original report via `habitAccessDecoder/1`.
+
+All 131,071 sign sequences through 16 matching practices satisfied
+the identity. Both cue queries for all mixed sequences through
+length four (682 cases) matched the original fold. All eight R20
+histories matched at 104 instants, plus the 13-instant repeat
+and five-instant restore of the recent loaded case. This includes
+the original three draws, exact reports, decisions, trace, state,
+save, presentation, decoder output and active counts.
+
+The 32 instructed calls stayed full. The other 40 comparisons read
+40 entries, with 20 positive matches. The full strength calculation
+reads 160 entries across those calls. Here **both** are paid,
+in addition to admission checks. A game that only needs access
+can avoid 120 of the 160 visits on these histories. No new stored
+field, history append, draw, event or wake. If other cues intervene
+a reverse scan can still touch the entire journal.
+
+**DERIVED for access only.** A single positive ends at 1/2 under
+law 1 and 1/4 under law 2. One and two consecutive positives give
+different results at a 3/4 threshold. Preserve exact history for
+other readers, changed laws, provenance, learned consequences and
+reports. Reopen for different rounding, initial strength, saturation,
+observation loss or any additional consumer of the numeric value.
+
+## R20 · Temptation during a commitment
+
+**A remembered reward, a familiar way of acting and a chance to
+act are different facts.** An offer can be desirable for two people
+yet remind only one of them of another way to pursue a goal. The
+order of experiences mattered even with identical average reward,
+current demand, cue, action count and physical training outcomes.
+
+[Trial](../../src/test/characterTemptation.test.ts) ·
+[Observations](../../src/test/fixtures/temptation.ts) ·
+[Receipt](CHARACTER_REDUCTION_R20.json.gz) ·
+[First complete arm](CHARACTER_REDUCTION_R20_failure1.json.gz)
+
+### The same opportunity at 12
+
+Used both pinned restraint arms. Varied only consequence sensing
+at 4–7. Actual reward reached 1000 on each practice in every arm.
+All heard the same later zero at 8. This fifth observation enters
+the reward mean and leaves the practice history alone. My first
+assertion counted only four samples. Retained the complete run
+and reused it by digest after correcting the support check.
+
+| Perceived rewards at 4–7 | Mean | Cue strength | Theoretical win under load | Resolution | Executed |
+| --- | ---: | ---: | ---: | --- | --- |
+| None | 0 | 0 | 0 | Automatic | Withhold |
+| First only | 200 | 1/16 | 1/64 | Automatic | Withhold |
+| Last only | 200 | 1/2 | 259/384 | Three draws | Withhold |
+| All four | 800 | 15/16 | 73/96 | Automatic | Take |
+
+The two middle cases both supplied 1/5 learned reward. Only the
+recent history reached the general habit threshold. The same action
+then had a second task's unit primary reason and its modifier.
+The final column records what happened on the fixed comparison
+keys. The **effective** chances of taking the offer were 0, 0,
+259/384 and 1 respectively. The theoretical odds alone would
+misdescribe the automatic choices. No extra rolls were sampled.
+
+Without the distracting card, inhibition held at 12 in all four
+cases. Even the strongest learned offer was withheld. With the card
+the goal stayed active and the protective reason remained. At 13
+the character withheld again in every case, including after taking
+the offer. Do not convert a lapse into abandonment of a commitment.
+
+### What to carry forward
+
+R18 matched each new full history through all 13 instants. The two
+unchanged arms matched the pinned R18 histories. Matched state,
+outputs, trace, decisions, addressed draws, save and player view,
+including repeat and continuation of the strongest loaded case
+after 8. The eight combined primaries each read 681 active records
+summed over 13 instants. The high loaded history had 708 events,
+the other seven 707 each. Three total draws, all in the recent
+loaded contest. No extra character field, wake or history stream.
+
+**RETAINED** for independent experienced value, cue-specific
+practice, access to other motives, goal maintenance, inhibition and
+the actual mode of decision. This is a learned opportunity in the
+existing model. It does not demonstrate a general preference for a
+food. **DERIVED candidate** for a smaller access test. The half
+threshold suggests testing the latest matching practice while
+retaining complete records for reports, other thresholds and
+further learning. Reopen for other learning laws, control limits,
+obscured cues and changes in which motives can use an action.
+
+## R19 · When the alternative has failed
+
+**A surprising failure is a reason to review the plan. It is weak
+evidence for a particular replacement.** Keep the goal and compare
+the proposed alternative with what this character remembers about it.
+
+[Trial](../../src/test/characterRouteEvidence.test.ts) ·
+[Reader](../../src/test/fixtures/alternativeEvidence.ts) ·
+[Inputs](../../src/test/fixtures/returnJourney.ts) ·
+[Receipt](CHARACTER_REDUCTION_R19.json.gz) ·
+[Setup limit](CHARACTER_REDUCTION_R19_failure1.json.gz)
+
+### A known bad alternative
+
+At 3 and 4 the character heard that A failed. TwoFailures moved the
+plan to B at 5. B then earned three reported successes, followed by
+one failure at 9. All attempts were physically applied. At 11 the
+same goal, two usable routes and identical reports gave three results.
+
+| Policy | Action at 11 | Events through 11 |
+| --- | --- | ---: |
+| Original 0.186 | Stay on B | 278 |
+| R17 through R18 | Switch back to A | 279 |
+| R19 through R18 | Stay on B | 278 |
+
+All checkpoints matched up to the last choice. The R17 change reached
+expressed intent and physical action. The R19 veto restored the entire
+original trajectory, including decision history, player view and save.
+The repeat and restore after 9 matched. In the separate two-failure
+case (B failed at both 8 and 9) both original and R19 returned to A.
+The veto applies **only to the optional early proposal**. It leaves
+a possible loop after repeated trouble on both routes. It does not
+cover deliberate exploration, repaired routes or new causal evidence.
+
+### Cost and limits
+
+`characterlab/alternativeEvidence/1` reads the existing task journal
+only on an R17 early proposal. Walk backwards until a success on the
+alternative, two failures on it, or exhaustion. Two latest failures
+block only the extra switch. The reverse scan agreed with explicit
+filtering for all 174,762 ordered binary outcome and route queries
+through length eight, including both directions. No new persistent
+fields, history rows, draws or scheduled wakes. On the return case
+the surprise checks inspected seven rows in total. The veto inspected
+six more once, finding two on A. In R17's rare case it inspected four
+and found none. The switch still happened. The withheld and double
+failure controls made no veto reads. All three matched the earlier
+R17 paths exactly. All ten completed runs were automatic.
+
+The first extended control exceeded the native practice scale at 11.
+A uses one contact and B two, spending 12 against 10 on AABBBBB.
+Retained that stop through instant 10. Both extended histories now
+use the existing equal one-contact declaration in every arm. Short
+R17 controls keep their original doses. No clipping or limit change.
+
+**RETAINED** for alternative-specific evidence. **DERIVED candidate**
+for the comparison. Preserve task, route, order, availability, access,
+actual result and reported result. Two adverse reports are an
+experimental veto, with no claim about competence or an optimal
+threshold. Reopen for stale evidence, new information about a route,
+or both choices repeatedly failing. No adoption of either early law.
+
+## R18 · The combined decision path
+
+**A certain choice can bypass general arbitration even with two
+options.** Keep the right to reconsider. A proof from the current
+admitted reasons expires with this decision. It says nothing about
+the next opportunity. It grants no permission to advance a goal.
+
+[Switch](../../src/test/fixtures/combinedIntent.ts) ·
+[Comparison](../../src/test/characterCombinedIntent.test.ts) ·
+[Receipt](CHARACTER_REDUCTION_R18.json.gz)
+
+### Exact comparison
+
+Selected `characterlab/combinedIntent/1` with `combinedIntentDecoder/1`
+and the observing route reader. R7 owns the continuing character,
+including the reduced schedule, archive and readers. R8 first tries
+to prove a single grounded action wins. R11 projects supported
+remaining inputs. S17 resolves those and the general live operands,
+falling back to the original resolution where needed. Every successful
+proof checks the mandatory original audit and emits the entire result.
+All R17 behavior changes are off. No new persistent character field,
+history append, event, wake or draw.
+
+All 30 arms matched the 0.186 pinned state, outputs, trace and
+decision bytes at **278 instants**, final save, decision replay and
+player view. Matched the event and mutation counts and exact addressed
+draw records. Unchanged from R7 across these instants were 12,654
+active record readings, 8,974 events, 8,656 dispatches and 50 draws.
+The repeat of relapse arm 1 and restore after 8 matched all 13 and
+all five remaining checkpoints respectively, including path counts.
+No new history or scheduling reduction is counted here.
+
+| Decision work, primary runs | R7 | Combined |
+| --- | ---: | ---: |
+| Opportunities | 112 | 112 |
+| Certain answer from descriptions | 0 | 48 |
+| Live reason analyses | 91 | 43 |
+| Full fallback | 21 | 21 |
+| S17 analytical terms / branches | 220 / 70 | 200 / 60 |
+| Mandatory compiled reasons | 126 | 126 |
+
+Of the 48 proofs, **38** had one option and **10** had two. The
+latter distinction matters for the game. Having another available
+action need not mean anyone currently has a reason to take it.
+Twenty decisions showed competition, 23 opposition and 21 no
+options. Keep those paths. The proof scanned 220 of 270 descriptions
+and checked 50 audited reasons. The second test made 64 attempts
+and inspected 97 rows. Only eight used the direct R11 projection.
+All 270 route checks lacked qualifying feedback for the extra
+comparison. The visit counts are work too. These totals give no
+basis for a net 43% saving. Much of the cheap work was cheap already.
+
+**DERIVED under guards.** A port should try to collect the proof
+while admitting reasons. Separate passes can erase the advantage.
+Preserve calibration, addressed dice, intervention rights, support,
+privacy and distinct opportunities. Reopen for another receiving
+profile, source law, score support, option limit or missing audit.
+The exact arm does not establish any change to which events trigger
+a decision. R17 still needs a counterexample with a known poor
+alternative.
+
+## R17 · Replanning after an unexpected failure
+
+The continuing character changed its approach to the same goal
+after one reported failure when that failure was unusual for this
+character. The reference required two consecutive failures. This
+is a switchable research alternative, not an exact reduction of
+that behavioral law.
+
+[Trial](../../src/test/characterAdaptiveRoute.test.ts) ·
+[Inputs](../../src/test/fixtures/feedbackHistory.ts) ·
+[Planner](../../src/test/fixtures/adaptiveRoute.ts) ·
+[Receipt](CHARACTER_REDUCTION_R17.json.gz) ·
+[Original continuation](CHARACTER_REDUCTION_R17_failure1.json.gz)
+
+### What changed at 11
+
+Extend the M447 success schedule to five opportunities at 3, 5,
+7, 9 and 11. The [performance channel](../../src/assembled/performanceExecution.ts)
+lets the character receive a report even when it differs from
+what happened. In the decisive pair the action at 9 was physically
+applied, yet the observer received failure. Only admitted outcomes
+reached the planner. The first four choices were A.
+
+| Reports before 11 | Known alternative | Original | With earlier replanning |
+| --- | --- | --- | --- |
+| Three successes, failure | Yes | A | B |
+| Failure, two successes, failure | Yes | A | A |
+| Three successes, no final report | Yes | A | A |
+| Three successes, failure | No | A | A |
+| Two successes, two failures | Yes | B | B |
+
+The only new branch inspects an active visit with exactly one
+consecutive reported failure, the same proposed route and a known
+usable alternative. Compare the latest failure to earlier reports
+for that task and route. At 1/4 the proposed planner tried the
+other route. At 2/4 it stayed. The normal repeated-failure rule
+still applies. This changed the option offered to real arbitration,
+the frozen expression and the actual attempt. Each branch remained
+automatic. A fresh positive report about the chosen route was
+received at 11. No new opportunity, draw or goal appeared.
+
+### What the combined character preserves
+
+Within the decisive history, full versus R7 plus the compact
+reader agreed both with the feature disabled and with it enabled.
+Across policies all ten earlier instants agreed, then the changed
+choice reached execution. In the other four histories the optimized
+proposal matched the full control through all 11 instants. Checks
+covered state, outputs, trace, decision and player histories and
+saves. The exact repeat and restore after 9 agreed. The initial
+suffix assertion omitted the nondecision instant at 10. Both 10
+and 11 were preserved and compared before continuing.
+
+Fourteen starts including repeat and restore. In the five primary
+optimized proposal histories, the reader inspected 12 report
+entries across 55 instants. It stored no persistent psychological
+field. It used R7's single character, existing task journals and
+E7 monitor at the ordinary decision. No work saving is attributed
+to behavior changes. The comparison identity includes the policy,
+implementation, sources and inputs. The underlying 0.186 run ID
+alone cannot distinguish these research policies.
+
+**Limits.** No evidence that a surprising failure means another
+route is better. The test exposed an actual change in strategy
+under a deliberately separate rule. Reopen on another opportunity
+with stale feedback, an untried or costly alternative, changes of
+cause, recovery and later learned consequences. The general
+character still uses the original law by default.
+
+## R16 · Learning what is ordinary
+
+The third distinct bird still stood out on the street and did
+not stand out at the park. One previous crowd no longer had to
+silence every later alert. A second such experience could change
+what qualifies as ordinary. Incomplete evidence could leave the
+question open.
+
+[Experiment](../../src/test/characterExpectation.test.ts) ·
+[Reader](../../src/test/fixtures/contextRank.ts) ·
+[Receipt](CHARACTER_REDUCTION_R16.json.gz) ·
+[Preserved duplicate walk](CHARACTER_REDUCTION_R16_failure1.json.gz)
+
+### A comparison learned from earlier observations
+
+**DERIVED, experimental.** Given n comparable earlier exposures,
+count how many were at least as extreme as the current one. Include
+ties. Test (count + 1)/(n + 1) ≤ 1/4 as an illustrative review
+condition. This rank cannot signal on just one or two examples.
+No prior exposure means unknown. The cutoff and the length of
+a comparison are study parameters. No statistical confidence,
+general attention rule or response frequency is established.
+
+Only use the same observer, place and completed earlier stretches.
+Each of four positions can reveal at most one track. Repeated
+tracks count once. An unreadable position can add zero or one.
+For current range [a,b], the least number of prior matches counts
+earlier lower bounds ≥ b, the most counts upper bounds ≥ a.
+Flag only if even the largest rank qualifies. Retain uncertainty
+when the endpoints disagree. Prior supports remain necessary for
+audit, removal and reclassification. The first flag is diagnostic.
+
+With six stretches containing one or two birds and one containing
+four, a third bird gave 2/8. Another four-bird stretch made it
+3/9. A partially observed stretch could instead leave the rank
+between 2/9 and 3/9. Forgetting changes the set of available
+comparisons. An observer cannot borrow somebody else's experience.
+
+### Relevance to action
+
+The same reader can compare an observed failure with earlier
+outcomes of the same task and route. Three successes then failure
+gave 1/4. Failure, two successes and failure gave 2/4. Both are
+one failure into the current streak. [The native monitor](../../src/assembled/performance.ts#L27)
+continues both. It switches after two consecutive observed failures
+if the current route is still selected and another is usable.
+The original M447 failure and success controls reproduced the
+switch and stay respectively. Two failures in a row were sufficient
+to change strategy without the last one being unusual. **Retain
+both the persistence of a problem and its novelty.** A common
+obstruction can still call for a different plan.
+
+### Work and limits
+
+The archive scan and temporary tables agreed across 530 walks
+including serialized prefix reconstruction. All 10,000 assignments
+to 1,296 small interval cases agreed with the bounds. 400 cases
+were ambiguous. The first input accidentally reused a walk ID,
+which the reader rejected. Separate IDs and a corrected E7 file
+pin preserved the comparison.
+
+For width four, two tables of five counts replaced 42,216 endpoint
+tests with 9,020 table updates and 9,374 lookups, before filtering,
+track reconstruction and expiry. No permanent table required.
+Binary reports only require sample and failure counts for this
+query. No extra character events, wakes or draws. A new reader
+of behavior needs a live comparison, especially when uncertain
+feedback, repeated readings of one report or missing alternatives
+can change the conclusion.
+
+## R15 · Ice cream and ducks
+
+**Ask what changed for this character.** An attractive alternative
+can become worth considering without being surprising. A surprising
+pattern can deserve attention without making any action attractive.
+Keep these explanations separate even when both lead to a glance.
+
+[Trial](../../src/test/characterDisruption.test.ts) ·
+[Reward comparison](../../src/test/fixtures/personalOffer.ts) ·
+[Sighting comparison](../../src/test/fixtures/unusualSightings.ts) ·
+[Receipt](CHARACTER_REDUCTION_R15.json.gz)
+
+### What already exists
+
+* [Action reward](../../src/assembled/actionReward.ts#L21) uses the
+  character's own action history, cue access, current task demand
+  and known route. Outside instructed practice, a learned positive
+  estimate or a sufficiently strong matching habit can make an
+  action available. The reward contribution is current demand
+  times expected reward. Habit alone cannot manufacture that base.
+* [Attention](../../src/campaign3/attentionSelection.ts) limits
+  what enters consideration. [Recognition](../../src/assembled/recognition.ts)
+  concerns the observer's identification of a referent. The North
+  Star §12 treats familiarity as contextual and dependent on
+  surviving memory. A familiar object can be part of an unfamiliar
+  pattern. Neither component supplies a general anomaly detector.
+* [EPI](../../src/campaign3/epiMath.ts#L17) already compares a
+  perceived measurement against prior expectation with different
+  treatment for censored evidence. [Effect evidence](../../src/assembled/effectEvidence.ts)
+  uses this in encoding. The surprise of a bodily effect is not a
+  general interrupt command. The missing link for ducks is a
+  comparison of **how many different birds have been seen together
+  here** with comparable remembered experience.
+* [R13](#r13--what-calls-for-another-decision) and
+  [R14](#r14--how-far-one-intention-can-carry-a-character) determine
+  what the current activity allows. Preserve all existing decisions,
+  including quiet and player-facing rolls. Do not turn every change
+  in evidence into another chance to abandon the activity.
+
+### Ice cream · a personal alternative
+
+**DERIVED for this one reward source.** Reused R4's S6 task with
+unit demand. Ice cream is an illustration of the reward route.
+The 64 detached queries used native candidate and raw reason
+readers, crossing four reward amounts, action versus report,
+a later known zero versus no correction, visible versus missing
+cue and known versus unknown route.
+
+| Same visible cue and known route | Habit strength | Reward contribution |
+| --- | ---: | ---: |
+| Personally experienced 800 of 1000 | 1/2 | 4/5 |
+| Personally experienced 200 of 1000 | 1/2 | 1/5 |
+| Experienced 800 then received a zero report | 1/2 | 2/5 |
+| Both 800 and zero were reports | 0 | 2/5 |
+| Experienced 1 then received a zero report | 1/2 | 0, accessible |
+
+In the last case the forecast rounds to zero. There were 53 absent
+offers, one accessible with zero contribution and ten positive
+offers. The same sign, cue strength or accessibility is insufficient
+to recover the other quantities. Keep support and the difference
+between observed zero and missing evidence. The experiment held
+demand fixed. It establishes neither a shared taste nor a full
+food preference law. The quantities are reason strengths, not
+probabilities of stopping. If this source cannot supply a reason,
+other live motives, habits and intervention rights still matter.
+
+### Ducks · a pattern across observations
+
+**Detached candidate only.** Compare the distinct observer-side
+tracks seen in the last four positions with counts in fully observed
+four-position stretches of earlier walks in the same context. For
+each reading, return how many remembered stretches had at least
+that many. For this test alone, flag a possible review the first
+time the current count exceeds every comparable prior count.
+No comparable observation means unknown. No universal threshold
+or automatic investigation follows.
+
+| Remembered counts | After one bird | Two | Three | Four | First flag |
+| --- | ---: | ---: | ---: | ---: | --- |
+| Street, 0 1 1 2 | 3/4 | 1/4 | 0/4 | 0/4 | Third |
+| Park, 3 3 4 4 | 4/4 | 4/4 | 4/4 | 2/4 | None |
+| Street after also retaining a four-bird walk | 4/5 | 2/5 | 1/5 | 1/5 | None |
+| No comparable history | Unknown | Unknown | Unknown | Unknown | None inferred |
+
+These fractions describe the retained examples, not the odds of
+the next sighting. Repeated views of the same track counted once.
+Four birds spaced four positions apart never overlapped. Two
+masked observations left only two known tracks. The current count
+is a lower bound on what might be present. A denied slot supplies
+no hidden identity. A fully observed empty stretch is legitimate
+evidence of zero. The test assumes admitted, stable tracks. It
+does not solve uncertain recognition or detect a bird following
+the character, which would be a different pattern.
+
+**RETAINED distinctions.** Histories 2,2,2,2 and 0,0,4,4 have the
+same mean. Only the former flagged the third bird. After seeing
+A,B or A,C, a further B leaves the first count at two and raises
+the other to three. A scalar count alone fails. Use the authorized
+records or retain identities and expiry. Removing the four-bird
+walk restored the earlier comparison. This test did not introduce
+a forgetting law. A maximum is sensitive to outliers and tiny
+samples. That makes it useful as a counterexample, insufficient
+as a final law of curiosity.
+
+### Portable consequence
+
+For a routine event, ask whether it changes access, supplies or
+changes a relevant reason, invalidates the plan or makes a pattern
+worth inspecting. Use only evidence available to the character.
+If none applies and no review is due, the candidate plan can carry
+on. Still preserve admitted observations for later use. An unusual
+pattern can prompt attention or appraisal. Actually stopping needs
+a relevant motive and an available alternative, or a genuine
+execution constraint. Do not discard small signals before combining
+their support. Do not substitute one weighted score for the
+different readers.
+
+**DERIVED within this comparison.** 523 walks, 4,659 readings.
+Reconstruction and a temporary index matched exactly on current
+tracks, support times, comparable histories, tail membership and
+first flag, including every split rebuild. One walk was repeated.
+Primary past slot reads fell from 74,496 to 8,356 and current slot
+reads from 15,498 to 4,659. Both made 18,624 prior count comparisons.
+The index needs one count and reference per comparable walk plus
+at most four track and last-seen pairs. Charge expiry checks,
+ordering and rebuilding separately. It is optional if the prior
+observations remain accessible. No extra persistent disruption
+field, sampled draw, native event or decision saving is claimed.
+
+Reopen for unreliable tracking, different observation opportunities,
+changing context, confidence, memory loss, independent interests,
+an actual investigation option or a proposed change to review
+timing. No accepted salience, retention or motivation law changed.
+
+## R14 · How far one intention can carry a character
+
+**Authorize a bounded plan.** A person deciding to go home can
+already mean to walk the familiar streets and open their own door.
+A short diversion might still carry out that choice. Paying a toll,
+promising somebody a favor or entering somewhere else changes what
+the person would be committing to. Those differences can matter
+after one step or several hundred.
+
+[Trial](../../src/test/characterAuthority.test.ts) ·
+[Reference reader](../../src/test/fixtures/authorityHistory.ts) ·
+[Journey](../../src/test/fixtures/journey.ts) ·
+[Receipt](CHARACTER_REDUCTION_R14.json.gz)
+
+### What is established in 0.186
+
+The [chosen intent](../../src/assembled/choice.ts) supports one
+protocol plan, attempt and outcome at that opportunity. Expression
+also descends from the intent. The [execution path](../../src/assembled/execution.ts#L316)
+keeps it independent of physical success. One plan can request a
+quantity of two. That quantity supplies no second choice or general
+permission to try again.
+
+| Native evidence | Observation | Consequence for a port |
+| --- | --- | --- |
+| [30 controls](CHARACTER_REDUCTION_CONTROLS.json.gz) | 81 attempts, 49 applied and 32 blocked, plus 10 explicit withholdings. In 16 blocked attempts the protocol completed count equaled the requested count, including one request for two. | A protocol count cannot certify world success. Keep authority, request, permission and actual effect separate. |
+| [M519](ASSEMBLED_CHARACTER_M519_RESULT.md) main | A at 3 and 4, B at 5, no attempt at 6, B at 7. Only the last attempt succeeded. The character received completion evidence and stopped. | A single goal survived four distinct intents. Staying on A, changing route and returning to B all passed through real choice. Retiring the goal after one failure or treating the last choice as still authorized would lose behavior. |
+| M519 noOutcome and hiddenSuccess | Both had the same decision hashes at 3 and 4. At 3 the item had reached its destination in only one history. Neither received feedback or a criterion observation. Both tried again at 4. | A hidden success cannot settle the character's goal. Nor can a hypothetical automatic retry stand in for the new choice. |
+| M519 denied, noDisplay, expiry, duplicate and noAdoption | Denied and absent route displays led to the same attempt at 5. Expiry removed the repeat at 4. Duplicate evidence produced one attempt at each of 3 and 4. With no adoption there were none. | Check what is still known and usable. A plan cannot assume fresh access or transfer to another goal occurrence. |
+| [M539](ASSEMBLED_CHARACTER_M539_RESULT.md) delayed pair | Identical decision, expression, intent, plan, attempt and protocol quantity at 10. One effect was queued and delivered at 12 despite later loss of opportunity. The blocked arm never queued or delivered. | A committed consequence can outlive the chance to act. Do not repeat the action to collect the receipt or cancel a prior effect by revoking future permission. |
+
+The reader linked all 13 attempts across 30 M519 rows to their
+recorded choices, expressions, plans and actual effects. It decoded
+the two M539 terminal saves and linked receipts to the original
+effects. The delivery timing and intervention order come from the
+[original delayed comparison](../../src/test/assembledExecutionOpportunityReceivingFinal.test.ts#L127).
+These are reads of frozen evidence. No existing decision was removed.
+
+### Candidate rule for the game
+
+| At the next step | Responsible operation |
+| --- | --- |
+| Original actor, goal occurrence, intent and target. Routine operation already covered, evidence still valid. | Continue executing. Preserve actual progress and check relevant physical changes. |
+| Different means within a previously accepted range, with no new stakes. | Let ordinary planning repair the route. Reserve the extra cost against the same cumulative allowance. Keep the original choice and record the repair. |
+| Insufficient evidence, no usable route or expired knowledge. | Stop using that plan. Wait, observe or seek a new plan as appropriate. Missing evidence alone cannot justify a fresh roll. |
+| Changed risk, payment, obligation, recipient or cost beyond what was authorized. | Return to evaluation before acting. A new decision may resolve automatically. If contested, preserve current motives, presentation and fresh draws. |
+| Cancellation, expiry, changed goal occurrence or a genuine competing decision. | End or suspend the current permission. Preserve credited work and delivered consequences. Require a valid grant to continue. |
+| Attempt physically prevented. | Record the failed attempt separately. Stop the tested sequence. Preserve what was perceived and what remains unknown. No silent retry or automatic attribution of cause. |
+
+The last two rows apply even to the final step. A pause does not
+erase the goal. A changed means does not retrospectively change
+what the original decision expressed. Keep the [R13 review rule](#r13--what-calls-for-another-decision)
+and [R10 progress distinctions](#r10--ongoing-intentions-and-partial-work).
+An execution stop and a conscious decision are separate events.
+
+### How much freedom did we give the plan?
+
+The detached example starts with a grant to walk three 100-step
+legs to a particular home. Opening one's own door takes one further
+operation and requires explicit coverage. Either of the last two
+legs may take a 110-step side street. Extra effort is reserved at
+entry. The ordinary street has already been accepted. No physical
+energy, money or relationship is implicitly converted into another.
+
+| Same proposed second detour | Cost per extra step | Allowance | Already reserved | Result |
+| --- | ---: | ---: | ---: | --- |
+| No earlier detour | 1 | 10 | 0 | Continue at 201 |
+| Earlier detour | 1 | 10 | 10 | Stop at 211 before entering |
+| Earlier detour | 1 | 20 | 10 | Continue at 211, finish at 321 |
+| Earlier detour | 2 | 20 | 20 | Stop at 211 before entering |
+
+The extra effort is an illustrative personal estimate. A fixed
+step count ignores that distinction. Checking each diversion
+against the original allowance would also let many individually
+small changes escape the original commitment. Keep the remaining
+authorization or derive it from the accepted changes. No new
+persistence variable is required.
+
+Two deliberately stronger alternatives ran alongside the bounded
+rule. Refusing every change of route stopped 38 journeys that the
+bounded rule finished. Checking only the destination while still
+honoring external interrupts and physical blocks finished 346
+journeys that the bounded rule stopped. These are differences
+between proposed policies on a deliberately adversarial panel.
+They supply no measured error rate for the actual game.
+
+### Exact comparison inside the proposed rule
+
+**EVENT-ONLY for stable execution, DERIVED for routine step history.**
+Compare characterlab/grantedStep/1 with grantedLeg/1 and
+journeyDecoder/1. Run to the earliest of leg end, evidence expiry,
+scheduled disturbance or observation cut. The first step beyond
+validity is excluded. A contest, revocation or deadline at a step
+precedes the attempt. Hidden and visible blocks occur after
+authorization and leave one failed attempt. Hidden failure emits
+no perceived failure. Reconstruct every step from its range, leg,
+route, originating intent and applied flag. The optional door
+remains a distinct operation.
+
+Across 1,264 inputs the two methods agreed exactly on every decoded
+attempt, route, time, spend, terminal state, stop cause and disclosed
+result. The direct method also matched after restoring at 205 or
+just before an earlier stop. Repeat, foreign method, changed actor,
+goal, intent and target, and reuse of a spent checkpoint were checked.
+An expiring route stayed valid through 250 and stopped at 251.
+Interference on the last door operation at 321 prevented completion.
+
+| Primary model work | One step at a time | Direct spans |
+| --- | ---: | ---: |
+| Authority checks | 216,866 | 3,140 |
+| Advance operations / stored attempt rows before decoding | 216,262 | 2,536 |
+| Disturbances reached | 630 | 630 |
+| Extra effort reservations | 532 | 532 |
+| Decoded attempted steps including failures | 216,262 | 216,262 |
+
+An ordinary trip with door coverage used four checks and four
+advance operations for 301 attempts. Both paths had the same one
+initial authorization, zero new decisions, zero draws and a single
+terminal record per case. The counts exclude shadows and restores.
+The direct method also needs boundary arithmetic and decoding on
+demand. This is a reduction of routine checks and history rows in
+the detached model only. It earns no reduction in native decision
+count, learning updates or observed effects.
+
+**RETAINED.** The example binds actor, goal occurrence, intent,
+target, door coverage and allowance to the plan. Both methods keep
+five changing fields for time, leg, steps left, reserved effort and
+terminal status. The checkpoint also binds the method, decoder and
+fixture. A future disturbance is input to execution scheduling only.
+It cannot enter planning or cognition before it happens.
+
+**Limits.** We varied effort 1 or 2, allowance 0, 10, 20 or 40,
+earlier diversion, door scope, 12 proposals and five disturbance
+types at 11 positions. No general planner, probability of taking
+a detour or law for setting allowances was tested. This activity
+has no intervening fatigue, practice, feedback or social output
+inside an uninterrupted span. Split or process those effects if
+they can change the next step. Reopen for uncertain costs, competing
+routes with meaningful preferences, changing capacity, partial
+success, active observation or new responsibilities. Choosing which
+actions count as equivalent is a game design decision.
+
+## R13 · What calls for another decision
+
+**How often a character chooses changes what they do.** In one
+twelve-unit example the same person had the same two-to-one
+preference for finishing every time hunger competed. One contest
+gave them a 67% chance of finishing uninterrupted. Nine gave them
+2.6%. Those figures describe a controlled activity experiment.
+The reference has no general rule for choosing a cadence.
+
+[Experiment](../../src/test/characterOpportunity.test.ts) ·
+[Activity study](../../src/test/fixtures/opportunity.ts) ·
+[Reference reader](../../src/test/fixtures/opportunityHistory.ts) ·
+[Receipt](CHARACTER_REDUCTION_R13.json.gz)
+
+### Proposed rule for the game
+
+1. **Let the activity define when a different action is possible.**
+   Keep the grant for the current unit and the rule for pausing it.
+   Finishing a step can require a new plan or permission. An ordinary
+   progress update alone supplies no reason to roll. Cancellation,
+   expiry and physical impossibility must stop invalid work even if
+   the character has yet to find out why. Completion settles once.
+2. **Allow specific events to request an earlier review.** Examples
+   include a newly sensed need, an accessible request with a short
+   deadline or a failed attempt. Only open a review if the activity
+   permits a change then. At a later safe point check what remains
+   relevant. Preserve what was actually learned in the meantime.
+   Coalesce simultaneous triggers for the same decision. Never use
+   private physiology as a thought, or use a future event as evidence.
+3. **Let the person supply the reasons.** Use current access, control,
+   importance, learned expectations and the person's own sensed
+   condition. Preserve automatic resolutions, withholding, quiet
+   contests and player-facing decisions. Keep each authorized draw,
+   expression and consequence. A familiar result does not cancel
+   authorship. No global attention span or persistence trait is
+   needed to produce the differences below.
+
+For example, a walker might be free to turn at a junction, a reader
+might pause at the end of a passage or when addressed, and a cook
+might have to finish a step before switching. These are design
+examples. The reference does not tell us how many seconds to assign
+or which interruptions those activities must admit.
+
+### What the existing character establishes
+
+**RETAINED.** In 0.186, [source admission](../../src/assembled/sourceClock.ts)
+binds an external phase-40 opportunity. The [runtime](../../src/assembled/runtime.ts#L615)
+rejects creating one from an internal event. Across the 30 existing
+[control histories](CHARACTER_REDUCTION_CONTROLS.json.gz), 278
+settled instants included 112 opportunities. Of these, 81 had an
+attempt, 10 had explicit withholding and 21 had no action record.
+On a separate axis 21 opportunities consumed draws, 43 reason faces
+and seven further draws in total. The two counts of 21 refer to
+different questions. Preserve the source even when no action follows.
+
+**DERIVED within the decision.** [Arbitration](../../src/assembled/configurationMath.ts)
+uses the leading probability margin to determine contest. Conflict
+mass and contest together govern player visibility. A strong
+preference can be automatic despite some theoretical opposition.
+The R12 empty result, certain return and fair contest and the R11
+quiet hunger contest anchor the distinctions.
+
+### Personality can change the decision at the same time
+
+[M541](ASSEMBLED_CHARACTER_M541_RESULT.md) compares full and partial
+self-context at 4 in eight matched pairs. Within each seed, acquired
+history and preceding decisions match. We decoded the original
+decisions, using the certain effective winner for automatic cases.
+The first option's probability and the presentation changed together.
+
+| Seeds | Full context | Partial context |
+| --- | --- | --- |
+| 0, 1, 4, 6, 7 | 0%, automatic | 0%, automatic |
+| 2, 3 | 33.30%, quiet | 49.96%, player-facing |
+| 5 | 33.29%, quiet | 0%, automatic |
+
+The three changes reproduce the archived belief contrast. Five
+nulls matter too. Separately, in the two identity histories in
+[A12](#a12--identity-and-disposition), all four original opportunities
+and the resulting actions survived the joint intervention on
+standing and self-belief. At 4 the two intact histories took zero
+and five draws respectively. With those effects withheld both took
+three. This isolates a role for learned self-relevance in choice.
+Neither study supports giving a personality type a fixed review
+interval. No coupling of different random addresses is assumed.
+
+### How much the timing rule matters
+
+A detached activity begins authorized. Each of 12 units takes
+one tick. Review after a unit and before the next. Cancellation
+precedes completion and either precedes review. Compare three
+policies. Scheduled reviews occur every 1, 3, 6 or 12 units.
+Responsive activities also permit a review at a newly visible or
+stronger pressure band, including reacquisition after a missing
+sample. Alert-only omits recurring reviews. A visible offer can
+trigger inspection even when attention subsequently excludes it.
+
+Continue only the branch still doing the original work. At each
+reachable review multiply the chance of reaching it by the current
+conditional chance of leaving. Subtract that mass before proceeding.
+This gives the exact distribution of the **first** interruption for
+these independent fair rolls and specified inputs. It makes no
+prediction after departure. Use the native two-option equations
+with positive unshifted d4/d6 reasons, fair ties and both thresholds
+set to 1/2 for the study. A sole accessible option wins automatically.
+No standing, modifiers, additional causes or changing feedback are
+implicitly projected into later rolls.
+
+**Bodily challenge.** Reserve 65, loss 2.5 per unit, threshold 60,
+unit sensing bins, no bias. Pressure first becomes visible at 3.
+A highly valued activity has a d6 against a d4 need. With the
+smaller work valuation both use d4.
+
+| Legal reviews | Contests before completion | Finish uninterrupted, high value | Lower value |
+| --- | --- | ---: | ---: |
+| Every unit | 3 through 11 | 512/19683 | 1/512 |
+| Every third unit | 3, 6, 9 | 8/27 | 1/8 |
+| Every sixth unit | 6 | 2/3 | 1/2 |
+| Every sixth plus new pressure | 3, 6 | 4/9 | 1/4 |
+| Only new pressure | 3 | 2/3 | 1/2 |
+| Bound until completion | None | 1 | 1 |
+
+Looking only at completion probability loses *when* a break can
+happen. If sample 3 is denied, the responsive first chance moves
+to 4. With threshold 55 it moves to 5 at the same drain. At drain
+5 and threshold 60, it occurs at 2 and the need strengthens at 10.
+The later contest becomes fair. No drain leaves no bodily rival.
+No single rate, importance or common deadline substitutes for
+these inputs. The dense control sensed at unit resolution for
+alerts. The direct version used private R11 crossings, checked
+disclosure and recomputed current evidence at review.
+
+**External challenge.** A rival obligation is offered at 2, expires
+before review at 4 and outranks the work card. With both in attention
+and the lower work valuation, reviewing at 2 and 3 gives a 3/4 chance
+of leaving. Waiting until 6 misses the opportunity entirely. Adding
+an opening at 2 gives a 1/2 chance. With one slot, unprotected work
+is displaced at 2. Protection or a cue for the current task keeps
+it in attention instead. These manipulations use the original WORK
+selection rule. A protected workspace and a person's valuation of
+the work have distinct effects.
+
+Over 320 paired schedules without cancellation, adding alerts
+changed the first-departure distribution in 148 cases and the
+chance of completion in 142. This is a sensitivity panel with
+deliberate repetitions of null and boundary cases. No population
+frequency follows.
+
+### What the game can skip
+
+**EVENT-ONLY for this activity model.** Generate the next legal
+review dates directly from work boundaries and permitted changes.
+Keep terminal events and deduplicate coincidences. The direct
+and scanning implementations matched in 1,040 configurations,
+including both continuations per configuration. The comparison
+includes review origin, time, access, evidence, mode, exact odds,
+first departure mass and terminal outcome. Split after 5 or just
+before an earlier stop. A foreign method or changed configuration
+cannot adopt the checkpoint.
+
+| Model work across the primary calendars | Unit scan | Direct |
+| --- | ---: | ---: |
+| Calendar positions examined or generated, including stops | 10,480 | 4,252 |
+| Pressure rise comparisons | 5,920 | 910 |
+| Paired body forecasts | 0 | 432 |
+| Reachable review evaluations | 3,100 | 3,100 |
+| Quiet / player-facing | 685 / 685 | 685 / 685 |
+| Automatic | 1,730 | 1,730 |
+
+Both calendar builders include planned dates even after inevitable
+departure. Direct generation also places offers and merges and
+orders dates. Those costs preclude treating the position count as
+an overall saving. At most 11 review rows per path, one terminal
+summary, no sampled draws or native events. The analytical
+continuation stores time and remaining probability plus binding
+to the method and configuration. Probability mass is research
+state only. Both methods require the same activity, permission,
+evidence and progress owners. No added permanent personality field,
+native wake saving or reduction in actual draws is credited.
+
+**Limit and reopening rule.** Choosing a new cadence changes the
+law. Keep every reference opportunity. Reopen for interruptible
+fractions of a unit, simultaneous rivals, time-dependent learned
+responses, sensor recalibration or an actual game activity contract.
+The matrix crosses work importance 1/2 or 1 with drain 0, 1, 2.5
+or 5, thresholds 55 or 60 and denial at 3, 6 or neither. The separate
+offer panel crosses one or two slots, protection, cue and expiry at
+4 or 12. Cancellation tests use 2, 3, 6 and 12. No personality
+difference in cadence was stipulated or inferred.
+
+The [initial receipt](CHARACTER_REDUCTION_R13_failure1.json.gz)
+contains the complete comparison. Its summary assertion omitted
+the empty opportunity at 1 in both identity histories. The
+[second read](CHARACTER_REDUCTION_R13_failure2.json.gz) used
+object insertion order to look up a case. The corrected lookup
+uses named dimensions. All three receipts have the same data
+digest. No history or analytical result was regenerated.
+
+## R12 · When the interruption itself moves
+
+**Keep progress while attention shifts. Give the character a fresh
+choice whenever competing reasons can win.** We moved an actual
+interruption by changing when bodily relief became perceptible.
+We also changed which commitments were completed by withholding
+one reading while both goals stayed accessible.
+
+[Trial](../../src/test/characterInterruptionTiming.test.ts) ·
+[Inputs](../../src/test/fixtures/interruptionTiming.ts) ·
+[Receipt](CHARACTER_REDUCTION_R12.json.gz) ·
+[Later delivery](CHARACTER_REDUCTION_R11.json.gz)
+
+### Relief before the next reading
+
+The character had already done two of three units of B. Both
+histories lacked a current hunger sample at 4. Move the same nine
+external units from phase 110 at 5 to phase 110 at 4. The next
+reading is at phase 20 of 5. The long task, body parameters and
+seed stay fixed. Here A is a response to hunger.
+
+| Delivery | Sensed pressure at 5 | What happens at 5 | At 6 | At 7 |
+| --- | --- | --- | --- | --- |
+| After work at 4 | Known zero | B certain, finishes | No choice of action | 1/20, A |
+| After choice at 5 | 7/60 | A wins with chance 1/3, B stays at 2 | B finishes | 1/20, A |
+
+The later relief arrived too late to avert an interruption even
+though the bodies generated the same pressure at 7. The earlier
+delivery prevented one interruption without silencing the next
+need. Use the body's own evidence and effect order. R11's immediate
+reward-linked response has a different effect and cannot stand in
+for either delivery.
+
+### Two commitments without a hunger response
+
+Start from M527 HorizonRelative/shortWeak, seed 7. In this comparison
+A means the short obligation. At 2 and 3 both tasks were accessible,
+each had a half chance and B won both times. The three histories
+agree through 3 on state, outputs and decision history. The trace
+also identifies the different input streams. Change only A's
+urgency display at 4. A is still accessible and due to expire at 5.
+B has strength 1/4 throughout.
+
+| A urgency at 4 | A strength | Chance of A | Action at 4 | Consequence at 5 |
+| --- | ---: | ---: | --- | --- |
+| One | 1/4 | 1/2 | Finish A | Return to B and finish |
+| Known zero | 1/8 | 1/2 | Finish A | Return to B and finish |
+| Same zero withheld | 0 | 0 | Finish B | A expires unfinished |
+
+The known zero still supports action through importance and horizon.
+Both positive strengths use a four-sided die. With no reading the
+goal stays on the board and in the options but lacks a current
+reason. This is a rule of 0.186 for this source. Substituting zero
+for missing evidence would change a deadline outcome.
+
+### What can persist
+
+* **RETAINED** · Goal identity, current permission, actual and
+  acknowledged progress, deadlines and access survive according
+  to their own rules. Preserve the two credited units while B is
+  interrupted. When B returns, it wins on the new grounds.
+* **DERIVED** · Recompute effective dice from current evidence under
+  [R11](#r11--when-motivation-interrupts-work). Revisit on changes
+  in sensed need, display, horizon, access, outcomes and expiry.
+  Retain the exact reasons and presentation even when odds coincide.
+* **RETRACTED** · Continuing the prior winner until the contest
+  changes. In shadow, compare ordered options, reason identities
+  and effective die operands with the preceding choice. Five
+  opportunities matched. Copying the winner would be wrong twice,
+  at 4 in each visible arm. Even with urgency fixed at one the
+  sequence was B, B, A on identical odds. These are paired examples
+  on one seed, not an estimate of interruption frequency.
+
+### Cost and scope
+
+Four new full histories, 32 settled instants, 23 decision records
+(8 contested, 7 certain, 8 empty), 16 draws, 1,198 events, 32 wakes,
+1,672 outputs and 1,947 trace entries. The comparison used one
+previous profile and winner per history in the test only. Skipping
+the five repeated contests would suppress ten required draws on
+these recorded paths. No stored field, wake or history saving
+credited. The R11 control and restored suffix are excluded from
+those totals.
+
+The ordinary arm reproduced M527's registry, ordered inputs,
+decision hashes and credited progress. Restoring the withheld arm
+after 3 matched all five remaining checkpoints including state,
+outputs, trace, decision history and final save. The comparison
+never fed the copied winner back into the character.
+
+**Engine boundary.** Carry an intention across time between genuine
+opportunities. At a decision, check current grounds, resolve any
+live contest and credit only executed work. A changed motive can
+alter the odds without causing a switch. Even unchanged odds can
+interrupt work. No mid-unit cancellation, continuous reconsideration
+or new persistence preference was tested here. Reopen if the game
+changes when decisions are allowed, how partial work is committed
+or how long an action binds the character.
+
+## R11 · When motivation interrupts work
+
+**Predict when a competing reason can change. Keep the actual choice
+at the opportunity.** In these histories the character left a task
+that was still accessible, acted on a need and came back. Even the
+same odds can produce either response. A timer that commits to a
+switch or promises uninterrupted work would lose that distinction.
+
+[Trial](../../src/test/characterMotivationInterrupt.test.ts) ·
+[Inputs](../../src/test/fixtures/interruptScenario.ts) ·
+[Forecast and live projection](../../src/test/fixtures/interruptBands.ts) ·
+[Receipt](CHARACTER_REDUCTION_R11.json.gz) ·
+[Preserved first comparison](CHARACTER_REDUCTION_R11_failure1.json.gz)
+
+### What the character had to decide
+
+Use R9's missing-sample history, 0.186, seed 7. The long task B
+needs three credited units. A also serves a direct bodily need.
+At 2 the character works. At 3 the sensed upper bound of 58 is
+below threshold 60 but there is no opportunity. At 4 the current
+sample is missing. The earlier feeling cannot replace it. The
+character works again. At 5 the short goal expires, B is still
+accessible and the current upper bound of 53 yields pressure
+7/60. A competes **as a need response** even though its former
+short goal has expired.
+
+The comparison holds the character's importance, visible horizon,
+access, hunger and remaining work fixed at 5 when varying task
+urgency. It separately holds the decision conditions fixed when
+varying bodily consequences. No authored decision, new persistence
+bonus, common drain rate or inferred private state.
+
+### Same action, different competition
+
+All six histories chose work at 2 and 4, the need response at 5,
+work at 6 and the need response again at 7. The long goal remained
+at two acknowledged successes during the interruption and closed
+at 6. Replaying each choice stream through both detached R10 methods
+and both pause policies gave the same pause at tick 12 and return
+at 16. Retention finished at 19. Restart expired at 24. Those ticks
+belong to the separate duration experiment.
+
+| Intervention | Chance of B at 5 | Pressure at 6 | Chance of B at 6 | Pressure at 7 |
+| --- | ---: | ---: | ---: | ---: |
+| No relief | 2/3 | 3/20 | 2/3 | 1/5 |
+| A requested nine units at 5 | 2/3 | 1/10 | 2/3 | 3/20 |
+| External nine units after sample 5 | 2/3 | Known zero | 1 | 1/20 |
+| Same external delivery after sample 6 | 2/3 | 3/20 | 2/3 | 1/20 |
+| B urgency 1/3 at 5 | 2/3 | 3/20 | 2/3 | 1/5 |
+| B urgency 33/100 at 5 | 1/2 | 3/20 | 2/3 | 1/5 |
+
+* The two urgency values differ by 1/300. Task strength changed
+  from 2/3 to 133/200, its die from six to four, and presentation
+  from quiet to player-facing. The draw span changed. Do not
+  compare the sampled task faces as the same random trial.
+* The action response passed through the body's tolerance law.
+  The next unit-width upper bound changed from 51 to 54 instead
+  of 60. The physical effect reduced pressure without changing
+  its die. The external pair isolates arrival time. Early delivery
+  gave upper 60 at 6 and no rival. The next sample at 7 gave 57
+  and the need returned. Late delivery at phase 110 missed the
+  phase-20 reading at 6 even though both reached the same bin at 7.
+* [Model admission](../../src/assembled/model.ts#L436) requires
+  zero delay on this reward-linked action. The first package
+  preserved the failed delayed declaration and four completed
+  runs. Their fixture hashes were rebound. The separate timing
+  experiment uses the ordinary external body delivery channel
+  with no direct action effect. It does not establish delayed
+  reward behavior. No dose or seed search.
+
+The original no-relief run already demonstrates why predicting
+the winner is unsafe. At 5 and 6 work had the same 2/3 probability.
+The character switched away at 5 and back at 6 on fresh draws.
+Waiting for the rival to become more likely than work would miss
+the interruption.
+
+### How to anticipate a challenge
+
+**CLOSED-FORM for direct hunger within a fixed physical segment.**
+Keep the [R9 activation boundary](#first-possible-pressure). For
+this calibration a positive raw reason x up to one becomes x/(1+x).
+Its die changes from four to six sides exactly at x ≥ 2/3. For
+pressure (T − U)/T this means sensed upper edge U ≤ T/3. With
+sensor width w the last qualifying upper edge is w × floor(T/(3w)).
+Subtract the individual's sensing offset to obtain the cutoff on
+physical reserve. The reserve must fall *strictly below* that
+cutoff. Use the same strict crossing arithmetic, impossible-bin,
+clamp and zero-drain cases as R9. A missing or denied reading still
+cannot introduce the need.
+
+**DERIVED for a single commitment base.** With importance I, current
+urgency u and horizon factor H, the positive base is IH(1+u)/2.
+Six sides require 3IH(1+u) ≥ 4. Missing urgency or importance
+provides no base. Observed urgency zero can still leave a base.
+No fixed urgency threshold applies across all people or horizons.
+Reconsider on new evidence, access, deadline, adoption, cancellation
+and horizon transitions. Apply the other signed influences as usual.
+
+The body owns both forecasts. Reset them after actual effects, on
+restore and when any governing parameter changes. The instantaneous
+reading, exact strength, reports, provenance, learned effects and
+any other use of the same body signal stay live. A stable die does
+not imply a stable reason, stable odds, the same mode or the same
+draw. Do not pass a private forecast into thought or speech.
+
+The dense comparison used 1,200 profiles crossing five reserves,
+four drain rates, three widths, four thresholds and five sensing
+biases. Across 44,400 instants the predicted bands matched full
+materialization, calibration, binning, pressure and die assignment.
+There were 217 band changes and 14,298 six-sided readings. All
+36,000 suffix comparisons after splitting at 7 agreed. Fifty
+priority combinations included missing, zero, weak, boundary and
+full inputs at both horizon factors. No rate or personality axis
+was merged.
+
+### What ran and what it cost
+
+**DERIVED within this profile.** characterlab/interrupt/1 and
+interruptDecoder/1 feed S17's live arbitration. On authenticated
+0.186 Commitment and direct Need sources with at most two actions
+and two reasons, each nonzero role must occur just once per group.
+The first signal in each role has no prior overlap. Use its raw
+positive unit base directly for the die and keep the signed
+situation and context modifiers separately bounded and truncated.
+Fall back on unsupported calibration, repeated roles, standing,
+nonpositive or ungrounded groups and other motives. The full
+compiler still supplies audit evidence and binds the actual rolls.
+All 30 opportunities took the direct path. No fallback saving or
+broader admissibility is inferred.
+
+The six primary paths matched all 48 native checkpoints and endpoint
+saves, including input and run identities, states, outputs, traces
+and decision histories. Five full controls were new and one came
+from R9. Immediate action relief repeated exactly. Restoring the
+late external arm at 5 matched through 8. No changed draw within
+a comparison. The time forecast ran alongside these paths and had
+no authority to wake a character.
+
+Across 48 instants the alternative inspected 59 descriptions and
+used 41 direct base comparisons instead of up to five cut tests
+per base on the general live projection. It still processed 18
+modifiers, grouping, identity, domain and role checks, model
+binding, 44 odds terms and 22 draws. Forecasts were built or
+recomputed 36 times, including after zero-amount re-anchoring.
+Keeping both deadlines would cost two optional times per body
+segment. At this density they do not justify an extra permanent
+cache. Both sets of primary runs had 2,012 events, 48 wakes, 2,594
+outputs, 3,092 trace entries and all 41 compiled reasons. No
+production state, psychological variable or decision was removed.
+
+**Limit.** The same action sequence throughout this panel leaves
+a distinct question about when the interruption itself moves.
+Reopen on a changed first opportunity, an independent competing
+goal, new calibration or different sources. The personal forecasts
+belong to these direct inputs. There is no tested clock for
+boredom, anxiety or curiosity. No changes to [research obligations](RESEARCH_OBLIGATIONS.json).
+
+## R10 · Ongoing intentions and partial work
+
+**Carry the unfinished goal and the work it has earned. Give the
+current attempt a separate lifetime.** A character can still intend
+to finish a task while thinking about something else. They can also
+be trying to work while nothing moves. A single "focused" flag loses
+both distinctions.
+
+[Trial](../../src/test/characterOngoingActivity.test.ts) ·
+[Counted goal reader](../../src/test/fixtures/activityCount.ts) ·
+[Two execution paths](../../src/test/fixtures/activitySpan.ts) ·
+[Receipt](CHARACTER_REDUCTION_R10.json.gz) ·
+[Prior decisions](#r9--sustained-work-between-decisions)
+
+### What the game needs to remember
+
+| Question | Owner and sufficient information in the tested domain | Limit |
+| --- | --- | --- |
+| Do I still mean to finish this? | **RETAINED** goal occurrence, lifecycle, target, deadline, adopted plan and its evidence. Keep the existing owner. | Pausing an attempt does not cancel its goal. A new occurrence cannot use the old one's authorization. |
+| How far do I believe I got? | **DERIVED** count of admitted unit successes for this goal. While open, subtract that count from the target. | Absence differs from an open goal at zero. Physical success can go unheard and a false report can be believed. |
+| May I continue now? | **RETAINED** current choice and its binding to the goal and route. A pause releases that permission. | A reminder, a recovered rate or the end of another action cannot resume a paused attempt by itself. |
+| How far has this attempt actually advanced? | **CLOSED-FORM** within one authorized interval of fixed rate. Keep exact work so far, rate, position in time, current permission and terminal result. | A stalled attempt with permission resumes when speed recovers. A paused attempt with the same work and no permission must wait. |
+| What must interrupt it? | **EVENT-ONLY** for the tested execution inputs. Keep the next completion, deadline, authorization and rate changes, pauses, cancellations, disclosures and save boundaries in order. | An interruption rule is part of the activity. Dropping a required choice or letting hidden progress create a motive changes the character. |
+
+This is one representation for the [architecture's prospective
+state](../../CHARACTER_ARCHITECTURE.md#111-prospective-state).
+Keep bodily evidence, inhibition, access and learned consequences
+with their owners. A hunger forecast can bound when a sample
+might matter. Only admitted
+evidence and an actual opportunity can make hunger compete.
+A visible distraction may change access. Neither signal implies
+a switch. Preserve all real decisions, their reasons, dice,
+expression, attempt, outcome and later learning.
+
+### Native result · no second progress meter
+
+Nine archived 0.186 histories from [M527](ASSEMBLED_CHARACTER_M527_RESULT.md)
+and [M528](ASSEMBLED_CHARACTER_M528_RESULT.md) cover 72 instants
+and 144 task views. Both goals were absent throughout the denied
+adoption history. The other 128 views had a lifecycle supplied by
+the goal owner. Replaying only the character's counted observations
+in order gave 18 credited successes from 23 received outcomes.
+All progress readings agreed, including after splitting the journal
+between 3 and 4. Terminal receipt identities, timestamps, counts,
+status and physical totals matched the original saves. Status was
+read from its owner, never inferred from the count.
+
+The [counted goal contract](../../src/assembled/countedGoal.ts)
+requires the count to equal receipt cardinality. Successful receipts
+on an open goal append one distinct dated entry. Keep the support.
+For a collection with known cardinality, this avoids at most one
+independent count per present progress record. There were 64 such
+records summed across snapshots. With a length field already
+charged for the collection, no additional cached count is required.
+With a sequential representation, charge a scan or retain the count.
+The lab still writes its original records. No change to history,
+events, decisions or native state is claimed.
+
+Two limiting pairs had identical private progress views. Without
+receipts the long task expired at zero known successes whether the
+world had four or none. With affirmative reports it closed at three
+whether the world had three or none. Cancellation, expiry and failure
+also stayed distinct. A status or receipt cannot be recovered from
+the amount of physical work. Reopen cardinality on weighted or partial
+credit, corrections, forgotten support or merged receipts.
+
+### Timed work · separate experiment
+
+0.186 resolves attempts in one instant. To study duration without
+changing that law, compare two test-only execution methods under
+the same supplied commands. characterlab/activityStep/1 advances
+one productive tick at a time. characterlab/activitySpan/1 jumps
+to a boundary. Both use activityDecoder/1. The experiment starts
+with a valid permit and one finite work quota. It never generates
+beliefs, chooses on behalf of the character or credits the native
+goal. It tests the interval inside one piece of work.
+
+For positive integer speed v, current work p and quota Q, the
+first possible completion is ceil((Q − p) / v) productive ticks
+away. Over n uninterrupted ticks the result is min(Q, p + nv).
+Successive capped additions give this same amount. Emit completion
+once at the crossing, even if the next request is much later.
+With no permission or zero speed, no work accrues. Recompute at
+every input. If input comes first at t, finish the old interval
+through t − 1, apply the ordered inputs and use the new state for
+tick t. Otherwise include t in the old interval. The deadline
+precedes other controls within their group. No fractional work is
+rounded away on save.
+
+The selector crosses 3 quotas, 4 initial rates, 3 subsequent rates,
+2 pause rules, 2 orders, 3 times around completion and 7 interventions.
+All **3,024 paired schedules** agreed on exact work, permit, terminal
+state, dated lifecycle events and permitted observations. Each path
+also continued from its own split with the same history and final
+packet. 2,160 schedules completed. Controls include zero speed,
+a last-tick change, collision, denial, a wrong route, a new goal
+occurrence, a save during motion or pause, and stale version rejection.
+The experiment assumes a trusted ordered input stream and intact
+saves. It does not authenticate commands for a game.
+
+* At 6 of 12 units two equal observations were followed by independent
+  rates 1 and 3. Completion was at ticks 9 and 5. A percentage alone
+  cannot predict completion.
+* A pause after tick 3 and fresh authorization after 7 gave completion
+  at 10 with retained work, 13 with restart. Without a new grant,
+  even a speed increase left the attempt paused until expiry.
+* Cancellation at 5 prevented a finish due at 6. At 7 it was too late.
+  At 6 itself, working first completed the task and taking input first
+  cancelled it. Both orders are reproducible. Neither is selected as
+  a universal rule.
+* Two denied reads returned no progress in both an uninterrupted
+  attempt and a hidden stall. Actual completion moved from 6 to 11.
+  The execution log is private to the comparison. A game must still
+  deliver actual outcomes through permitted observation.
+
+### What the previous choices would do to an ongoing attempt
+
+Use the six R9 decision histories for quiet, fast drain, missing
+sample, visible cue, hidden cue and both triggers as **fixed inputs**.
+Treat the first B decision as authorization at tick 0. Space each
+native instant four ticks apart. At the remaining opportunities
+(8, 12, 16, 20), a B choice renews or resumes the same route. Any
+other result withdraws permission. Reaching quota or expiry ends
+the exercise. Use quota 15, speed 1, deadline 24 and work before
+input. These numbers expose the timing difference. They are not
+game calibration. No alternative outcome feeds back into R9.
+
+| Earlier decisions | What happened in the timed exercise | Keep work | Restart |
+| --- | --- | ---: | ---: |
+| Quiet, fast drain or hidden cue | Continued through two B renewals | 15 | 15 |
+| Visible cue, alone or with fast drain | Paused at 8, resumed at 12 | 19 | Expired |
+| Missing current sample | Paused at 12, resumed at 16 | 19 | Expired |
+
+These are completion ticks. In the restart cases permission was
+withdrawn again at 20 before enough fresh work could accumulate.
+The six histories crossed with two pause rules also matched on
+repeat and after a save at 9. These are execution comparisons,
+not new choices, additional characters or estimates of how often
+a person will switch tasks.
+
+### Cost and limits
+
+Twelve fixed schedules, each 24 ticks. The totals below include
+the deadline and later controls even after terminal resolution.
+A wake counts a distinct productive or input boundary for this
+activity. A progress advance includes the write. Neither path
+charges a productive update during a pause or stall.
+
+| Operation over 288 ticks | Step | Span | Change |
+| --- | ---: | ---: | ---: |
+| Progress advances | 183 | 36 | −147 |
+| Advances per tick | 0.635 | 0.125 | −0.510 |
+| Completion forecasts | 0 | 36 | +36 |
+| Activity wakes | 216 | 69 | −147 |
+| Wakes per tick | 0.750 | 0.240 | −0.510 |
+| Ordered inputs / grant checks | 60 / 24 | 60 / 24 | 0 / 0 |
+| Completions / lifecycle records | 9 / 45 | 9 / 45 | 0 / 0 |
+| New decisions / random draws | 0 / 0 | 0 / 0 | 0 / 0 |
+
+Each method holds four variable fields for one activity (amount,
+rate, permit and end state), its clock position, and six binding
+and rule inputs (goal, route, quota, deadline, pause rule and
+order). The binding can reference existing ownership. Save envelopes
+also identify the execution method and decoder. The span method
+needs one transient crossing calculation per productive segment.
+Each check uses a subtraction, division, ceiling and comparison,
+then a capped write or elapsed multiply and addition. Both use
+the same ordered controls. The test groups them by time and the
+span path orders those groups. No detached input calendar is counted
+as native character memory. All 45 history entries were retained,
+none removed. Counts exclude repetitions and split controls.
+
+| Intermediate reads in a 120-tick task | Step advances | Span advances and forecasts, each | Span advances with a save at 61 |
+| ---: | ---: | ---: | ---: |
+| 0 | 120 | 1 | 2 |
+| 1 | 120 | 2 | 3 |
+| 6 | 120 | 7 | 8 |
+| 119 | 120 | 120 | 120 |
+
+Each row has one completion, one deadline and one history entry.
+One read per requested observation. Span wakes equal span advances
+here. A forced save can add one reconstruction boundary. When every
+tick is observed there is no reduction and the forecasts cost extra.
+Use this representation only where productive intervals are long
+enough to repay their boundary checks. These figures concern the
+detached execution model only. They do not add to R7 or measure
+a whole character.
+
+**Milestone disposition.** Keep the ongoing goal, separate its
+execution permission and make the interruption policy explicit per
+activity. Retain independent pace, access, world facts and receipt
+history. No global focus score or persistence bonus is needed for
+these results. Reopen for nonlinear fatigue or skill within an
+interval, concurrent actions, partial consumption, intermediate
+effects on learning, stochastic hazards, or a character who can
+notice progress and revise a decision mid-attempt. Each such reader
+or threshold can create an earlier boundary. The frozen simulation
+cannot establish those duration laws. This does not change any
+[research obligation](RESEARCH_OBLIGATIONS.json), in particular
+RO-C3-008, 012, 013, 017 and 019.
+
+## R9 · Sustained work between decisions
+
+**Carry the unfinished goal. Reconsider the next unit when its
+opportunity arrives.** A visible rival displaced the work for one
+opportunity. The character came back and finished without adopting
+the goal again. Hunger could introduce a genuine choice without
+displacing the work from attention.
+
+[Comparison](../../src/test/characterSustainedWork.test.ts) ·
+[Scenarios](../../src/test/fixtures/sustainedWork.ts) ·
+[Pressure calculation](../../src/test/fixtures/pressureWake.ts) ·
+[Receipt](CHARACTER_REDUCTION_R9.json.gz) ·
+[Counted work](ASSEMBLED_CHARACTER_M527_RESULT.md) ·
+[Focus](#r8--focus-and-interruption)
+
+### What actually continued
+
+The 0.186 [execution path](../../src/assembled/execution.ts) emits
+intent, plan, attempt and protocol outcome at the same instant.
+Its [counted work](../../src/assembled/countedGoalExecution.ts)
+can span many opportunities. A delayed benefit is a later effect
+of an attempt. It supplies no right to cancel an in-flight action.
+
+Use M527 HorizonRelative on ordinary nonsocial inputs, seed 7.
+A short task A requires one success by deadline 5. B requires three
+by deadline 8. Both goals are adopted at 1. There is one task slot.
+Only B has a visible card initially. A is also the sole configured
+response to the bodily need. Actions deliver zero reserve. This
+isolates competition from relief. The same action can serve different
+motives. Only a route grounded in the counted goal can advance it.
+
+All eight histories take B successfully at 2 and receive credit.
+At 3 a body sample and work board can change, with **no decision,
+attempt or new work**. There are real opportunities at 4–7. At 8
+the comparison ends. The board is observed at phase 120 and learned
+at 140, after workspace selection at 40, so new access can first
+matter at 4. A body signal must be selected in the current instant
+at 20. Neither a predicted crossing nor yesterday's evidence is a
+current motive.
+
+### What interrupted the work
+
+| Intervention | Action sequence at 2, 4, 5, 6, 7 | First difference from quiet | B recognized complete | Actual units |
+| --- | --- | --- | --- | ---: |
+| Slow drain | B B B – – | Control | 5 | 3 |
+| Fast drain | B B B A A | B fell to 1/2 at 4, player-facing | 5 | 3 |
+| Fast, no sample at 4 | B B A B A | At 4 evidence was unavailable. A competed at 5 and won | 6 | 3 |
+| Visible short task | B A B B – | A displaced B at 4 | 6 | 3 |
+| Same raised priority, hidden | B B B – – | No change in access, actions or completion | 5 | 3 |
+| Visible and fast | B A B B A | A had two reasons at 4 | 6 | 3 |
+| Failed B unit at 4 | B B B B – | Attempted B with certainty but earned no progress | 6 | 3 |
+| Success at 4 went unheard | B B B B – | Earned actual progress without a receipt | 6 | 4 |
+
+A dash means the opportunity produced no chosen action.
+Both rates start at 65 with capacity 100, threshold 60, width 1
+and zero sensing bias. Drain 1/2 first permits a positive bin at
+13, outside the observation window. Drain 5/2 reaches it at 3.
+The fast character sensed an upper bound of 58 in the gap. At 4
+the fresh upper bound of 56 gave 1/15 pressure. Suppressing that
+one sample removed the rival while leaving bodily drain intact.
+At 5 both fast histories had pressure 7/60, B at 2/3 and a quiet
+roll. One continued and one switched. Those are recorded examples
+with separate draws. No claim that a missed sample *caused* the
+later roll to favor A. No seed search or frequency estimate.
+
+The visible short task still left the long goal open at one
+received unit. It took the single slot at 4, succeeded and retired.
+B returned at 5. With both triggers, A won with certainty at 4,
+then B returned at 13/16 in automatic mode, falling to 2/3 in a
+quiet roll at 6. Do not treat automatic mode as proof of no rival.
+A chosen only as a need response after the short goal expires does
+not resurrect that goal or earn short-task progress.
+
+**RETAINED acknowledged progress and separate world work.**
+At 5 in the unheard case the world already held three successes
+but the character knew of only two. Stopping work then would use
+private world truth. The failed and unheard cases produced the same
+action sequence, with different work done. Keep individual receipt
+support, status, deadline, opportunity, attempt and execution.
+
+### First possible pressure
+
+**CLOSED-FORM in the body.** Use characterlab/pressureWake/1
+and pressureWakeDecoder/1 on a fixed reserve segment. Let R be
+the current reserve at t, d the nonnegative drain, C capacity,
+w grid width, b calibration in thousandths of C and T the deficit
+threshold. For admitted 0 < T ≤ C and integer C/w compute
+
+```text
+boundary = w × (ceil(T / w) − 1)
+cut      = boundary − C × b / 1000
+```
+
+The sensed bin's upper edge must be strictly below T. If boundary
+or cut is nonpositive, pressure cannot become positive by decay.
+If R < cut it already qualifies. Otherwise zero drain never crosses.
+For positive drain the first possible integer instant is
+
+```text
+t + floor((R − cut) / d) + 1
+```
+
+Equality remains quiet. These cases account for the lower clamp
+on reserve and both clamps on sensed level. Use exact ratios. The
+top bin's inclusive endpoint can never give positive pressure.
+This predicts possible activation of this one need. The exact
+pressure, selected evidence and other readers remain due.
+
+The independent dense comparison uses the original reserve,
+calibration, bin and pressure functions. All 20,400 observations
+over 1,200 profiles (times 0–16) and all 1,200 splits at 7 agreed.
+The grid crosses five starting levels, four rates, three widths,
+four thresholds and five signed biases. With R=65, d=2, T=60,
+w=1 and b=0, instant 3 gives upper 60. The crossing is at 4.
+Adding six units at 3 moves it to 7. Discard a forecast on delivery,
+rate, threshold, grid, capacity or calibration change and recompute
+from the new anchor. A change to permission, selection or sampling
+can change the first **usable** signal independently.
+
+**Cost and ownership.** The body can derive a forecast when needed
+or keep one optional instant per linear segment. No additional
+psychological variable. One ceiling, offset and boundary tests,
+at most one elapsed division and floor per forecast. Compare the
+time and check current selection per query. In the dense grid one
+forecast covers 17 queried instants, plus a rebuild in the split
+control. The existing body already advances over gaps. This does
+not remove a single required sample, trace, wake or draw there.
+Never wake the conscious character from a private physical forecast
+alone. Do not expose the crossing through speech or observation.
+
+### What the shortcut earned
+
+**DERIVED status and conditional choice, RETAINED fresh challenges.**
+The comparison used two shadow calculations on native histories.
+The forecast decoded the three-way need status at all 40 opportunities.
+The other asked whether previous acknowledged work, a current sole
+B route, known zero pressure and a fresh R8 proof would justify
+continuing. Nine choices qualified. All nine were already certain
+under R8. **Additional decisions eliminated by remembering the
+previous action alone — zero.** Prior focus still matters for
+attention when protected as in R8.
+
+Across 64 settled instants there were 47 selected samples, 40
+opportunities, 33 choices and seven empty opportunities. The R8
+check visited 66 descriptions and identified 27 certain actions.
+Six competitions required fresh analysis. Five used rolls. The
+other one still had unequal nonzero probabilities. Retain all 40
+compiled reasons, 10 draws, 2,647 logical events, 3,346 outputs
+and 4,065 trace entries. No changes to native work, state fields
+or history growth in this shadow test. The narrower continuation
+check additionally reads the last acknowledged success (or carries
+one flag), open status, current task origin and current need status.
+No reason here to add a persistent focus score.
+
+The combined arm was saved after 3 and restored with its own inputs.
+Both the private forecast and the prior success were reconstructed
+from the save. All five subsequent state, output, trace and decision
+history hashes, observations, run identity and endpoint save agreed.
+Eight native histories and one restore. No new law, production
+change or qualification of [conditional obligations](RESEARCH_OBLIGATIONS.json).
+In particular RO-C3-008, 012, 017 and 019 remain conditional.
+
+**Limit for the game.** Let a task persist through the quiet gap
+with its existing progress. Keep sensing, cues, deadlines and
+world consequences on their own schedules. At a genuine opportunity
+first check access and current competition, then resolve and
+execute a fresh unit. A continuous physical action needs a separate
+contract for interruptible points, partial effects and restart
+costs. Reopen before skipping an opportunity, removing a motion
+already underway, assuming relief, or predicting how characters
+with different task persistence would respond. The frozen model
+does not settle those questions.
+
+## R8 · Focus and interruption
+
+**A character can keep a task in mind through a stronger distraction.
+Whether they do so depends on their current protection and capacity.**
+Preserve the goal while it is out of attention. An accessible plan
+still needs a valid opportunity, grounds to act and an execution
+attempt. Distinguish all of these from the outcome of the attempt.
+
+[Trial](../../src/test/characterTaskFocus.test.ts) ·
+[Alternatives](../../src/test/fixtures/taskFocus.ts) ·
+[Receipt](CHARACTER_REDUCTION_R8.json.gz) ·
+[Setup failure](CHARACTER_REDUCTION_R8_failure1.json.gz) ·
+[Original WORK](ASSEMBLED_CHARACTER_M446_RESULT.md) ·
+[Workspace ablation](#a6--workspace-and-control)
+
+### What challenges focus?
+
+* **Access.** Recheck which tasks are still live, admitted observations,
+  free capacity, support and cue. A displaced goal can be remembered
+  again. An expired one cannot be revived by a reminder.
+* **Choice.** Check current opportunities, alternatives and grounds,
+  including private bodily evidence and learned consequences. Keep
+  the character's own calibration. Resolve fresh draws whenever due.
+  If the character sees only one viable way forward, it can sometimes
+  be identified before working out the exact weights.
+* **Execution.** Keep the fresh attempt, its success or failure, what
+  the character found out and the consequences for later choices.
+  WORK repeats opportunities with unsuccessful physical execution.
+  It does not demonstrate uninterrupted successful activity.
+
+### Where repeating the last answer fails
+
+The following are reads of preserved decisions, independent of the
+live test. They challenge stronger shortcuts. No trajectory credit.
+
+| Evidence | What stayed the same | What changed |
+| --- | --- | --- |
+| [M472](ASSEMBLED_CHARACTER_M472_RESULT.md), seeds 0 and 1 | Goal maintained, actual withholding at 9–11 | One neutral card consumed spare capacity at 12. The learned action went from absent to 259/384 with three reason rolls. Seed 0 still withheld, seed 1 acted. Without the card both withheld. At 13 withholding was certain again. |
+| [M479](ASSEMBLED_CHARACTER_M479_RESULT.md), seed 0 | Same action, automatic choice and uninterrupted goal at 12–13 under load | When harm was learned the probability fell from 377/432 to 73/96. With feedback withheld it stayed at 377/432. Without load withholding stayed certain. |
+| [S6](CHARACTER_REDUCTION_S6.json.gz), two full controls | Same refill choice at instant 3 | Different hunger rates moved its probability from 1/3 to 1/2 and the roll from quiet to player-facing. This is a between-run contrast. |
+
+A goal can stay active even as inhibition fails. A habit can win
+again while becoming less attractive. A changed probability can
+matter immediately to the player even when the character acts the
+same way. Do not reuse an old decision, old dice, or old support.
+
+### Four paired histories
+
+At 6–8 the same two goals are live. B becomes the stronger
+distraction at 7 in all except the weak case. A reminder reaches
+the workspace at 8. There is one usable slot except in the wide
+case. A and B identify tasks and their distinct routes here only.
+
+| Condition | Accessible in order at 6, 7, 8 | Choices | Before reason aggregation |
+| --- | --- | --- | --- |
+| Unsupported | A, B, A | A, B, A | 3 certain |
+| Protected | A, A, A | A, A, A | 3 certain |
+| Weak distraction | A, A, A | A, A, A | 3 certain |
+| Two slots | AB, BA, AB | A, B, A | 3 full contests |
+
+The first and last rows have identical action sequences. Their
+odds and presentations differ at every choice. The last row has
+three player-facing 50/50 contests and fresh draws. Even the same
+two options at the same odds cannot authorize repeating the last
+choice. In all four arms only a neutral card remains at 9 and 10.
+The late reminder creates neither a live goal nor an action.
+
+* **Access was compared in shadow.** The native selector still ran.
+  On 15 one-slot reports, two protected continuations and two cues
+  avoided priority comparison. The other 11 scans inspected 26
+  priorities. Eight privileged card ID inspections in total. Keep
+  all five wide reports native. The weak distractor needed a real
+  comparison even though the winning task stayed the same.
+* **Choice ran live.** Of 20 opportunities the early proof settled
+  nine, all single-option. Three competitions and eight empty
+  opportunities passed through. Cost 20 option counts, 15 option
+  entries and 16 of 19 description visits including six visits
+  before falling back on competition. Charge profile, identity,
+  sign, role and threshold checks plus fresh output construction.
+  Nine ordinary arbitration calls avoided against 0.186. All 15
+  reason records were still compiled. No two-option certainty hit.
+  No evidence that remembering the last action improves this cut.
+* **Across 88 paired checkpoints**, 1,438 logical events, eight
+  draws, 2,050 outputs and 2,146 trace rows per side. No change
+  in those totals, wake count, history growth or persistent fields.
+  Match run identity, state, output, trace, decision history and
+  terminal save exactly. Zero drift in reached channels. No extra
+  time skip, whole-character percentage or population estimate.
+  Do not add these counts to the R7 denominator.
+
+### Two separate reductions
+
+**RETAINED carry, DERIVED selection for one available slot.** Use
+the existing ordered work access list at 1014/2, owned by the
+character's workspace. A prior selection matters even when every
+current priority agrees between characters. Use only the evidence
+that reached the character by this phase. WORK observes the board
+at 120 and learns it at 140, after workspace selection at 40.
+The board change at 6 can influence selection at 7.
+
+In work maintenance 0.1 only card 1 has special protection. Once
+eligibility has been checked, an eligible, protected incumbent in
+that slot outranks every challenger. A valid reminder can also
+select it directly. Protection wins the control label when both
+apply. Otherwise take the maximum current priority, breaking ties
+by lower ID. Leave other capacities on the ordinary path. Never
+generalize the privilege of card 1 to whatever won last time.
+
+The alternative selector reads already filtered cards, previous
+access, free slots, support and cue. It matched selected order and
+control on the 4,096 M446 combinations and three additional cases
+including missing cards and reversed ties. With one slot there
+were 1,024 rankings of three cards. Direct protection settled 128,
+reminders 448. This cost 576 card ID checks with card 1 first and
+1,344 priority inspections in 448 remaining contests. All 1,024
+full sorts can be replaced, but only 576 avoid comparing priorities.
+Of 768 one-slot cases with a prior card, blindly keeping it picked
+the wrong card 478 times. These are constructed counts, not a
+frequency estimate. Some cards are neutral. The direct check can
+scan all IDs if the privileged card is absent. Existing goal and
+observation reads, prior membership and eligibility still cost work.
+
+**DERIVED choice on sufficient current grounds.** Under 0.186
+SourceCoverage the strongest positive base in its group counts in
+full. The [0.186 receiver](../../src/assembled/model.ts#L338) requires
+exactly zero activation threshold. A strictly positive base stays
+positive after bounding. Require all nonzero base signals to be
+positive and support the same offered action. If a second option
+exists, reject negative modifiers too. Then any further same-sign
+support can only maintain or increase the base. With two options
+every grounded score is strictly positive even at the lowest face
+and rounding outcome. The other has zero mass. With one option
+only an active reason is needed. The choice is certain, margin one,
+zero contest, conflict, stake and authorship, automatic, no draws.
+An absent base, competing motive, possible cancellation, or an
+unsupported domain takes the ordinary path.
+
+**Boundary for the rebuild.** Do not take the test helper's raw
+strength comparison outside the admitted profile. At a nonzero
+personal threshold of 2/5, a lone raw base of 1/2 would appear to
+qualify but becomes 1/3 after bounding. Reopen with a lower bound
+on the actual bounded magnitude or keep ordinary reasoning. Preserve
+all independent thresholds and signed effects. No new uniformity
+requirement is justified by this check.
+
+This moves the [S12](#s12--certain-choices--2026-12-14) test earlier,
+before aggregation. It needs no previous choice or focus timer.
+The native compiler still builds every report and reason for the
+decoder, trace and later readers. There is no saving on that audit
+path. On a separate live path the proof can avoid projecting dice
+for those choices. [S17](#s17--four-fields-for-a-live-reason--2026-12-15)
+already spends zero probability terms on a single option, so no
+second saving there.
+
+Test-only characterlab/taskFocus/1 with taskFocusDecoder/1 versus
+0.186, original M446 inputs and seeds, four full and four alternative
+starts. Initial fixture loading registered a nested test before
+any start. Preserved that receipt and moved the import to collection.
+No replacement starts. [M2 and obligations](RESEARCH_OBLIGATIONS.json)
+remain unchanged, in particular RO-C3-012 on maintained access.
+No production, formal contract or acceptance change.
+
+**Reopen** for more than one protected item, different cue semantics,
+independent activation thresholds or different sign and rounding
+laws. The open question is whether a successful ongoing action can
+continue *between* decision opportunities. Test a task with actual
+duration and a personal need that becomes competitive mid-task.
+Compare a disturbance just before the crossing, an unseen disturbance,
+completion and a save during the task. Require fresh appraisal and
+preserve the first eligible interruption, any draw and its consequence.
+These data give no permission to take attention away from an incoming
+signal, suppress reconsideration at a real choice, or invent inertia.
+
+## R7 · Combined complexity and character differences
+
+**The extra reduction is small across the character and large inside
+practice history.** The combined character held 6.15% fewer state
+records across the measured instants than the original. MVC2 already
+accounted for 802 of the 829 removed records. The incremental change
+was 27 records, **0.21% of MVC2**. A record may contain one value
+or an entire journal. This percentage describes one measure of
+working state. There is no defensible single percentage for total
+character complexity.
+
+[Comparison](../../src/test/characterCombinedDiversity.test.ts) ·
+[Combined readers](../../src/test/fixtures/diverse.ts) ·
+[Packet and decoder](../../src/test/fixtures/diversePacket.ts) ·
+[Evidence](CHARACTER_REDUCTION_R7.json.gz) ·
+[Frozen comparison](#exact-optimization-baseline--2026-12-16)
+
+### Same 30 runs and 278 settled instants
+
+| Measure | Original 0.186 | Exact v1, MVC2 | R7 | Change from MVC2 |
+| --- | ---: | ---: | ---: | ---: |
+| State records summed over snapshots | 13,483 | 12,681 | 12,654 | −27 |
+| Mean per settled instant | 48.50 | 45.62 | 45.52 | −0.10 |
+| Peak in one snapshot | 66 | 61 | 60 | −1 |
+| Records at 30 endpoints only | 1,757 | 1,617 | 1,608 | −9 |
+| Mean at an endpoint | 58.57 | 53.90 | 53.60 | −0.30 |
+| Dispatches | 8,974 | 8,656 | 8,656 | 0 |
+| Logical events | 8,974 | 8,974 | 8,974 | 0 |
+| Settled wakes / addressed draws | 278 / 50 | 278 / 50 | 278 / 50 | 0 |
+| Output / trace growth | 11,889 / 13,003 | 11,889 / 13,003 | 11,889 / 13,003 | 0 |
+
+The endpoint count is a subset of the snapshots. R7 held 8.48%
+fewer records there than the original and 0.56% fewer than MVC2.
+The existing 3.54% dispatch reduction remains entirely attributable
+to MVC2. All 2,982 mutation differences remain. No saving in
+simulation steps, draws, independent personality parameters or
+archive retention. These scenarios give different weights to long
+and short histories. No population mix, byte count, speed or
+capacity estimate follows.
+
+### What actually shrank
+
+**R4 · COMPRESSED for an exact matching archive.** At commit keep
+the admitted observations once per holder and action. Derive the
+forecast, support list and practice journal at activation. Remove
+821 only when the performed, cue-visible subset of 823 matches it
+exactly. Keep the practice position to restore original entry order.
+Nonmatching histories, different subjects, unsupported formats and
+unmatched practice records stay separate. An absent observation
+does not become a negative observation.
+
+| Paired scenarios | Original records | MVC2 | R7 | Fields inside eligible reward records, original → R7 |
+| --- | ---: | ---: | ---: | ---: |
+| Relapse | 1,464 | 1,382 | 1,362 | 1,048 → 500 |
+| Attachment | 443 | 427 | 425 | 202 → 110 |
+| Person | 414 | 392 | 390 | 34 → 14 |
+| Identity | 448 | 432 | 430 | 202 → 110 |
+| Expression | 426 | 410 | 409 | 189 → 103 |
+| Other ten pairs | 10,288 | 9,638 | 9,638 | No eligible rows |
+
+Across 46 snapshots, 70 occupied action histories contained 135
+observations and 75 practiced outcomes. Twenty-seven journals could
+be removed. Under the H1 convention an occupied history with n
+observations and h practice rows took 7n + 6h + 4 fields in the
+original packet. Charge R7 six per observation including the sign,
+plus one position per removed journal. **1,675 → 837 fields (50.03% fewer)** across
+snapshots and **357 → 183 (48.74% fewer)** at endpoints. This excludes keys,
+type tags and container lengths on both sides. Even charging a fixed
+position slot for all 70 histories gives 880 fields. These counts
+are inside the records above. Do not add their percentages.
+
+MVC2 additionally kept the H7 summary for both relapse runs.
+R7 removed its ten occupied updates and its n + 5 active fields
+per occupied action (180 repeated fields over snapshots, 20 at
+endpoints if IDs are separate). Count only five fields per occupied
+summary when IDs are shared. Prediction and habit strength remain
+separate answers. A report changes expectation without training
+the associated action.
+
+### What the smaller representation costs
+
+- **Conversion.** The comparison adapter scans the MVC2 packet
+  twice at commit. It checked 70 forecasts against 135 sample rows,
+  filtered practice and compared 27 journals. Restore order, exact
+  rounding, support validation and canonical reconstruction still
+  cost work. A native design would have to maintain this layout
+  directly to avoid paying for those conversions.
+- **Reconstruction.** The 278 forward wakes require rebuilding 54
+  occupied forecasts from their incoming packets, including 106
+  observations and 60 practice rows. With the requested snapshots,
+  history and endpoint checks, 924 packet decodes rebuilt 242 means
+  and 255 practice rows. The decoder recorded 783 row inputs to
+  forecast reconstruction and practice filtering combined. These
+  are not total operations. Forecast validation, addition, support
+  extraction and journal allocation are extra.
+- **Reads.** In place of two H7 summaries, 36 reward reads referenced
+  124 samples and 18 exact strength requests visited 52 practice
+  rows. An admitted report can expose an existing value without
+  scanning all its samples. Keep the summary for frequent decisions
+  if those repeated scans exceed the benefit of fewer updates and
+  retained fields. No unconditional computation saving is established.
+
+### What preserved individual differences
+
+- **R1 and R2.** Kept all four physical adaptation coordinates
+  and the exact graded hunger path. R1b's independent recovery
+  witness and R2's lost concern contrast still rule out pooling
+  them. Neither rejected shortcut contributed to the totals.
+- **R3.** Preserved all 112 readiness checks. Ten were known and
+  102 were unavailable. The score and rounding report were still
+  required, so the gate generated no additional saving. The 91
+  zero-burden motor projections already belong to S2. Beyond those
+  fixtures, 300 comparisons crossed thresholds, load, arousal,
+  missing evidence and debt. At the same physical burden, clearance
+  100 versus 101 changed permission. Sensory values 400 and 800
+  gave opposite control answers. No common constitution was imposed.
+- **R4.** Seven packet controls included different holders, unmatched
+  histories, reports without practice and reversed record order.
+  Only matching practice could merge. Shared evidence preserves
+  the direction and timing of learning. Retain separate histories
+  after any independent forgetting or changed support.
+- **R5.** At 12 retrieval reads, two used a known earlier appraisal
+  and ten had no prior carry. The report was already required. Kept
+  that existing reader and gave no credit for reconstructing an
+  already available value. The wider R5 component was not inserted
+  as a substitute for the assembled character.
+- **R6.** The existing H9 authorized estimate fold also computed
+  attributed status. Reusing that answer six times in attachment
+  avoided 12 repeated history-row visits. Charge the temporary
+  binding and the identity guard. Ten other calls kept the original
+  lookup. The actual source lists, current cue, own claim and
+  observer-specific histories remained intact.
+
+### Comparison and limits
+
+The explicit test profile `characterlab/diverse/1` with
+`diverseDecoder/1` composes over MVC2 using the original identities,
+scheduled inputs, actor permissions and seeds. No production code
+changed. Compared state, output, ordered trace and decision history
+hashes with O1 after every settlement. All final saves, decision
+presentations, action effects and addressed draws matched. Of 139
+aligned A/B time points, 25 across nine pairs had distinct decision
+history bytes in the reference. The candidate preserved all 25
+differences and all 114 equalities. These are cumulative histories,
+not counts of different choices. Outputs differed at 58 aligned
+points across 14 pairs. The exercise includes null contrasts.
+
+The repeat of relapse B matched all 13 instants. Restoring its
+own save at 8 replayed eight instants, decoded ten packets including
+the save check, rebuilt six means and 18 practice rows, then matched
+9–13. All repeat and restore costs are outside the 30 primary arms.
+[Receipt](CHARACTER_REDUCTION_R7.json.gz) SHA-256
+`69a990e5e641fa5412e860933ea13ec98509e1718dfd9df0b4e6e15e90a73790`.
+
+**Recommendation.** Use one authoritative history where the two
+views agree. Derive rarely requested judgments. Retain an exact
+summary for an action used often enough to justify it. Do not
+require a fresh journal conversion on every game step. The comparison
+supports a storage trade. It does not establish a net reduction in
+all work, a universal minimum or coverage of unseen constitutions.
+The 21 members, 15 families, 132 clauses and nine conditions remain
+the original acceptance scope. This experiment compared the pinned
+15 pairs and scoped controls only. Reopen for new constitutions,
+changes to observation access, loss of archives, altered recovery
+laws or a materially different mix of observation and practice.
 
 ## Character simplification results
 
