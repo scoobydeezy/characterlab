@@ -2,6 +2,30 @@
 
 ## What the game can use
 
+[**R31 · Dormant goal state and live urgency**](#r31--dormant-goal-state-and-live-urgency)
+
+A small private task roster can replace repeated defaults. Keep urgency and exceptions live.
+
+[**R30 · Individual differences without redundant traits**](#r30--individual-differences-without-redundant-traits)
+
+Rebuild the learning history from its inputs. Keep the individual rates.
+
+[**R29 · One encounter with independent consequences**](#r29--one-encounter-with-independent-consequences)
+
+Store an encounter once and let its consequences survive independently.
+
+[**R28 · Social judgment without a standing relationship**](#r28--social-judgment-without-a-standing-relationship)
+
+A stranger can feel unsafe before a relationship exists.
+
+[**R27 · Private recognition from shared definitions**](#r27--private-recognition-from-shared-definitions)
+
+Share recognition definitions. Let each observer decide which signals mean anything.
+
+[**R26 · Dormant route decisions**](#r26--dormant-route-decisions)
+
+Carry a supported route forward. Leave the decision open.
+
 [**R25 · What can still change a decision**](#r25--what-can-still-change-a-decision)
 
 Disruption research closed. Use the evidence available when choosing.
@@ -1366,6 +1390,201 @@ writer, multiple sources, changed order, altered rollback or partial saves.
 No transfer to reward, person, position, reserve or social perception
 has been tested. Preserve B05/B06/B08, MEC-001/003–005/011–019/022
 and RO-C3-008/012/020/022.
+
+## R31 · Dormant goal state and live urgency
+
+[Receipt](CHARACTER_REDUCTION_R31.json.gz) · [Comparison](../../src/test/characterR31.test.ts) · 0.186 research only.
+
+**COMPRESSED task status and instruction, RETAINED importance.** task-roster/1
+has three immutable default pairs keyed by exact task. A private three-bit
+mask says which complete pairs exist. Explicit values override the defaults.
+Missing half, changed instruction, terminal status, deadline or cancellation
+evidence stays literal. Do not infer adoption from a task's existence in
+the domain. Compare exact holder keys, including observer/actor namespace.
+No state outside the two slots changed. One pack pass and per-task lookup
+or expansion on demand. No extra history, draws, wakes or events.
+
+All 30 starting states (168 matching entries, no deviations) and 12 S6 saves
+decoded to identical canonical states. S6 is a useful loss case. Its 16
+status/instruction rows cost 12 exceptions plus 12 masks. Prefer literal
+storage for sparse or novel rosters, charging a selector if mixed. Seven
+boundary cases matched deadline and priority readers. At importance 1/2,
+absent, zero and maximal urgency produce 0, 1/4 and 1/2 before eligibility
+gating. A closed task remains closed. Reopen for unreported changes,
+mutable defaults or different actor/task identities.
+
+### What the five investigations change together
+
+For the pinned inputs, [R7](#r7--combined-complexity-and-character-differences)
+already joins plan/visit, file masks and practice/reward. Its packet leaves
+the R27 and R31 slots separate. This permits a **storage projection** for
+just these two cuts, using the existing [controls](CHARACTER_REDUCTION_CONTROLS.json.gz).
+Count one private record for each mask per snapshot, with the dictionary
+version fixed by the model. The eight recognition definitions and three
+task pairs are shared costs. The character never sees the dictionary
+outside its memberships.
+
+| Across 278 settled instants | Previous records | Projected private records |
+| --- | ---: | ---: |
+| Candidate, symbol, observer entries, zero traced changes | 1,924 | 278 |
+| Task status and instruction, 12 and 6 changes | 1,668 | 278 + at most 132 exceptions |
+| Importance and its evidence | 810 | 810 |
+
+For the task bound, every snapshot has three of each slot. Within each
+arm count every change from the seed through that instant as a persistent
+exception, capped at six. This overcharges adoptions matching defaults
+and repeated edits. It assumes the same complete keyed roster and traced
+writes. Under these assumptions R7's 12,654 records project to at most
+9,750 (35.07 per instant versus 45.52 in R7 and 48.50 originally).
+The projection covers private records only. Combined execution, byte cost,
+total work and population capacity remain unmeasured. It excludes any R26 route
+projections, social history changes and calibration overhead. The S6 loss
+case shows why to measure private exceptions in the game's actual content.
+
+For the rebuild, start with personal membership and deviations. Resolve
+permitted cues through that knowledge, then keep a single private occurrence
+when two independent histories admit it. Materialize relationship judgments
+at contact. Retain earned evidence and each individual's learning and recovery
+settings. A supported route can survive many decisions, but a decision still
+belongs to this person at this moment. No new global traits, no automatic
+forgetting and no replacement of the exact baseline.
+
+## R30 · Individual differences without redundant traits
+
+[Receipt](CHARACTER_REDUCTION_R30.json.gz) · [Comparison](../../src/test/characterR30.test.ts) · 0.186 research only.
+
+**COMPRESSED formation, DERIVED contextual standing, RETAINED constitution.**
+earned-standing/1 keeps qualification ID, time, signed contribution and
+developmental phase per event plus one current standing per channel. Each
+qualification still applies the original gain and clamp. Derive each offered
+direction from that standing and the current meaning contrast. Rebuild gain and
+delta in order on historical demand. Five entries plus current standing
+cost 21 instead of 31 logical fields, excluding common wrappers. One update
+per qualification, one ordered fold per reconstruction, same source list and
+alignment work. No draw, event or wake change. This does not remove other
+sources of personality, affect, identity, recovery or action.
+
+The full 2 × 2 × 2 × 2 × 2 × 2 LearningProfile grid gave 64 different
+response sequences. Each single-axis intervention distinguished all 32
+matched pairs. Native practice, interference, disuse interval and retention,
+expectation and formation rates stayed independent. All 320 prefixes
+recovered exact formation records. In 960 two-option contexts using an S6
+header and varied meanings, decoded signals, direct strengths and ordered
+support matched. These are component responses, not 64 distinct actions.
+Two early successes saturated every standing at 1/2. After two reversals
+the two formation rates gave +5/64 and −11/32 under the same evidence.
+A shared personality label would conceal opposite contributions. Keep even
+a zero-delta qualification for support. Reopen on changing calibration
+within a history (retain event-time version), new readers or alternate
+clamps. R1b's independent bodily recovery limit still applies.
+
+## R29 · One encounter with independent consequences
+
+[Receipt](CHARACTER_REDUCTION_R29.json.gz) · [Comparison](../../src/test/characterR29.test.ts) · 0.186 research only.
+
+**MERGED occurrence, RETAINED independent learning.** encounter-union/1
+stores a private directed pair, then an ordered stream with occurrence ID,
+time and a facet mask. Only admitted own and person tails survive (five
+and seven fields). Append together only on the same recognized occurrence,
+holder, target and time. Preserve independent person receipt deduplication,
+participant access and optionals. Rejection of a duplicate receipt did
+not block an own interaction. Equal times did not merge distinct events.
+
+Five component prefixes, all 64 selective removals of the six admitted
+facets and 64 later disclosures matched both canonical histories, confidence,
+source lists and R28 versus original appraisal. Betrayal survived in 21
+removals and was present in 32 continuations. These removals test storage
+semantics only. They confer no right to forget receipts or learn twice.
+Three direction/identity/replay conflicts rejected. A fully hidden event
+added nothing. A shared event grows by 15 top-level fields versus 20.
+For the mixed stream six rows became four, 60 fields became 50 counting
+the two pair keys and each mask. Nested fields stay intact. Across the
+64 branches 44 were smaller (1,760 vs 1,920 fields summed), 63 after
+continuation (2,496 vs 2,848). One isolated facet can cost more. Keep
+singletons literal when worthwhile. No claim against a baseline that
+already factors pair keys. Pay both admissions, union scan per requested
+view and separate folds. No draw, event or wake saving. Reopen if facets
+arrive out of order, permissions diverge within a payload or links can
+change after recognition. Never use world identity to repair a mistake.
+
+## R28 · Social judgment without a standing relationship
+
+[Receipt](CHARACTER_REDUCTION_R28.json.gz) · [Comparison](../../src/test/characterR28.test.ts) · 0.186 research only.
+
+**DERIVED first contact, RETAINED direction and evidence.** In the earlier
+N1 census 435 of 472 relationship judgments had absent histories. That alone
+does not establish eligibility. Query the private holder and target for
+**both** own and person evidence. If either exists, keep the full reader.
+Otherwise one shared empty answer per rules version covers five folds
+(dimensions, attachment, loss, incidents, valence). With a cue derive comfort
+and provenance, perceived absence times zero bond, and the incident link.
+Generate the reports on request. No individual standing scores or new wakes.
+
+R28 matched values, ordered sources and exact reports for 49 cue conditions
+through five history transitions. 2 empty and 96 cue cases bypassed all five
+folds, 147 used the original reader. Three reversed or unrelated pairs saw
+nothing. Charge the two presence checks, permitted cue fields and report
+assembly. Of the 98 empty-history cases, 50 had unknown missing and 48
+known zero. Comfort was known in 24, unsafe in 12. A generic neutral stranger
+would lose those distinctions. No change to retained evidence, growth, draws,
+events, recognition, contact offers or opportunity timing. Reopen for priors
+on strangers, transferred beliefs or new cue channels.
+
+## R27 · Private recognition from shared definitions
+
+[Receipt](CHARACTER_REDUCTION_R27.json.gz) · [Comparison](../../src/test/characterR27.test.ts) · 0.186 research only.
+
+**COMPRESSED seeds, DERIVED candidate cues, RETAINED personal knowledge.**
+private-knowledge/1 decoded 212 path/value pairs exactly across the 30 starting
+states. Here eight immutable definitions (four candidates, two symbol mappings,
+two observer paths) plus a private eight-bit membership field per arm suffice.
+Three masks occurred. No mutations to those slots in 278 control checkpoints.
+This is an offline dictionary fit to those inputs. The alternatives are not a
+population sample. New path, observer, occurrence, domain or partial template
+requires a literal exception or a new versioned slot. Never inherit a suppressed
+entry. Private references and their contents stay behind the holder boundary.
+
+Four knowledge variants × all 2,187 ternary patterns over five templates and
+two symbols. Full and signal-directed joins matched cue IDs, order, sources
+and native SEM-001F derivation in 34,992 current-candidate contexts. Each variant
+visited 10,206 matching slots versus 15,309 scanned, plus reverse lookups,
+membership checks and ordering. Keep reserved identities even for absent
+signals. A denied signal yielded no visible template. With no knowledge all
+2,187 results were unqualified. Removing one template from a two-template
+entry required one literal and changed assertions from 3,648 to 3,552.
+A mask alone would leak or erase knowledge. Reopen for remapped symbols,
+colliding token kinds, changing knowledge or shared tracks. Index by kind and
+token and retain exact binding order. Component result only. No reduction to
+perceptual tracking, history, draws, events or wakes. [First collection](CHARACTER_REDUCTION_R27_failure1.json.gz)
+stopped on a bigint in the harness membership key, corrected before cue comparison.
+
+## R26 · Dormant route decisions
+
+[Receipt](CHARACTER_REDUCTION_R26.json.gz) · [Comparison](../../src/test/characterR26.test.ts) · 0.186 research only.
+
+**EVENT-ONLY base route, RETAINED opportunity.** private-route/1 keeps two latest private
+report references per task by issue, one inclusive validity boundary and the previous
+answer (selection and two status/source pairs, usability derivable). A forward journal
+cursor per holder feeds appended observations. Replacement, rewind or change of holder
+requires cold reconstruction. Check expiry lazily at the next query. An unexpired
+answer fed its own selection is a fixed point, including no plan. Newer knowledge,
+expiry of either route or a different incoming plan requires fresh evaluation.
+
+| R18 arm 0 | Instants | Queries | Held | Recomputed | MVC2 index row visits | New observations consumed |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| relapse | 13 | 27 | 21 | 6 | 84 | 12 |
+| intention | 10 | 3 | 2 | 1 | 18 | 6 |
+
+Both reached six references over three tasks. Pay 30 guards and seven direct
+evaluations on up to two rows each, including their expiry checks. Counts exclude
+the harness's prefix assertion and side-by-side MVC2 and full readers. Journal
+retention, draws, history growth, events and wakes unchanged. All queries including
+sources matched both readers. All 23 pinned state/output/trace/decision checkpoints,
+identities, final saves and player presentations matched. Ten component queries also
+matched cold rebuilds. A late older positive must stay buried after the latest expires.
+A negative expiring changes the report even if the plan stays absent. Reopen on
+revocation, nonappend edits or a new route operand. Recall, monitoring, urgency,
+commitments and action remain live. No permission to sleep the entire goal.
 
 ## R25 · What can still change a decision
 
